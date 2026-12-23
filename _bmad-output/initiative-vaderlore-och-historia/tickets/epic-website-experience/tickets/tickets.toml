@@ -1,0 +1,80 @@
+# Entries of epic-website-experience. Table order is build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "The site meets an accessibility target the builder has decided"
+description = "The builder decides the accessibility target (WCAG 2.2 AA or another) and the existing pages are checked and fixed against it."
+verify = "The decided target is recorded, and an accessibility check of the saying and event pages passes it."
+covers = ["NFR-ACC-04"]
+invariants = ["INV-7"]
+after = ["2.5"]
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "A static year schedule is proposed and the builder chooses it"
+description = "A proposed schedule gives each day a saying (day-matched sayings first) and a history item by date precision; the builder chooses and it is stored a year ahead."
+verify = "The stored schedule covers the agreed days; 2 February gets a Kyndelsmäss saying; every slot is builder-approved."
+covers = ["FR-CNT-10", "FR-WEB-02", "NFR-OPS-01", "NFR-UX-02"]
+invariants = ["INV-1"]
+after = ["1.6", "3.2", "4.1", "6.2"]
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "The start page shows Dagens ordspråk with click-to-reveal and the daily history item"
+description = "Each day the start page shows the scheduled saying with a guess and a one-click reveal of its verdict, plus the history item, with nothing recorded."
+verify = "On 27 July the start page shows the Sjusovardagen saying; clicking reveal shows the verdict and a link to Ordagrant/Testbart; the history item for the date is shown."
+covers = ["FR-WEB-01", "FR-WEB-02", "FR-TST-04", "FR-TST-05", "NFR-UX-01", "NFR-UX-02", "NFR-PRIV-01"]
+invariants = ["INV-1", "INV-4", "INV-5"]
+after = [2]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Prediction days show the saying's variants side by side"
+description = "On prediction days such as Kyndelsmäss, the daily saying shows its variants in other languages side by side."
+verify = "On 2 February the start page shows the Swedish Kyndelsmäss saying with its English, German and French variants side by side."
+covers = ["FR-WEB-06"]
+invariants = ["INV-4"]
+after = ["3.2", 3]
+hitl = false
+risk = "low"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "Visitors can browse sayings and stories and filter to observable sayings"
+description = "Visitors explore beyond the daily items in the ways the builder decides, including a filter to observable sayings for scout planning."
+verify = "From the start page a visitor reaches any saying or event, and the observable filter lists only observable sayings."
+covers = ["FR-WEB-04", "FR-WEB-07"]
+invariants = ["INV-4"]
+after = [3]
+hitl = false
+risk = "low"
+refine = true
+unknown = "OQ-11: which ways of browsing does the site need (topic, date, language, verdict, observable)?"
+
+[[entry]]
+id = 6
+type = "story"
+title = "Today's hemma weather is compared with the same date in the past"
+description = "Today's SMHI weather for the hemma region is shown beside the historical values for the date, and the corner hides gracefully when the API fails."
+verify = "The corner shows today's temperature beside the historical mean for the date; with the API blocked, the page still loads without the corner."
+covers = ["FR-WEB-05", "FR-DAT-02", "NFR-OPS-01"]
+invariants = ["INV-1", "INV-2"]
+after = ["5.1", "5.3", "2.5"]
+hitl = false
+risk = "low"
+refine = true

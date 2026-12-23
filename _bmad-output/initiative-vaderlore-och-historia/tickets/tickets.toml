@@ -1,0 +1,80 @@
+# Epics of initiative-vaderlore-och-historia. Table order is build order.
+
+[[epic]]
+id = 1
+slug = "epic-groundwork-and-prior-work-research"
+title = "Groundwork and prior-work research"
+description = "We know what similar work exists, which lore sources and data we may legally use, how much dated content exists, and where the site will be hosted."
+covers = ["E1"]
+
+[[epic]]
+id = 2
+slug = "epic-knowledge-graph-foundation"
+title = "Knowledge graph foundation, published as pages"
+description = "Sayings, verdicts and events live as Turtle files in git under one model, and a static site built from them is live."
+covers = ["E2"]
+after = [{ epic = 1, needs = "the prior-work survey and the hosting choice" }]
+
+[[epic]]
+id = 3
+slug = "epic-sayings-corpus"
+title = "Corpus of sayings"
+description = "Swedish, English and other-language sayings are in the graph with attestations, translations, variant links, day names and testability class."
+covers = ["E3"]
+after = [{ epic = 1, needs = "the vetted lore sources" }, { epic = 2, needs = "the sayings and verdict model" }]
+
+[[epic]]
+id = 6
+slug = "epic-weather-that-changed-history"
+title = "Weather that changed history"
+description = "The history seeds are verified and written up as short factual events, dated at their precision and linked to sayings by topic."
+covers = ["E6"]
+after = [{ epic = 2, needs = "the event model" }]
+
+[[epic]]
+id = 5
+slug = "epic-weather-data-pipeline"
+title = "Weather data pipeline"
+description = "SMHI series are turned into derived results with provenance, feeding tests, the temperature-trend story and the today-versus-past corner."
+covers = ["E5"]
+after = [{ epic = 1, needs = "the SMHI series spike" }, { epic = 2, needs = "the graph model, the data-modelling spike and the live site" }]
+
+[[epic]]
+id = 4
+slug = "epic-testing-and-verdicts"
+title = "Testing and verdicts"
+description = "Each saying carries attributed verdicts based on prior work, our own tests or observation, with Ordagrant and Testbart shown."
+covers = ["E4"]
+after = [{ epic = 1, needs = "the prior-work survey" }, { epic = 2, needs = "the verdict model" }, { epic = 3, needs = "the sayings" }, { epic = 5, needs = "derived results" }]
+
+[[epic]]
+id = 7
+slug = "epic-website-experience"
+title = "Website daily experience"
+description = "Visitors get Dagens ordspråk with click-to-reveal and a daily history item from a static year schedule, and can explore further."
+covers = ["E7"]
+after = [{ epic = 1, needs = "the content-volume spike" }, { epic = 2, needs = "the live site" }, { epic = 3, needs = "the sayings" }, { epic = 4, needs = "the verdicts" }, { epic = 5, needs = "derived results and the SMHI API spike" }, { epic = 6, needs = "the events" }]
+
+[[epic]]
+id = 8
+slug = "epic-operations-privacy-compliance"
+title = "Operations, privacy and compliance"
+description = "Content is backed up and restorable, the launch audit passes, and Kerstin approves the site so the content is locked."
+covers = ["E8"]
+after = [{ epic = 1, needs = "the hosting and backup choice" }, { epic = 2, needs = "the live site" }, { epic = 7, needs = "the daily experience" }]
+
+[[epic]]
+id = 9
+slug = "epic-kerstins-agent"
+title = "Kerstin's conversational agent (P2)"
+description = "Kerstin converses in Swedish with an agent grounded in the locked graph, behind a secret link."
+covers = ["E9"]
+after = [{ epic = 8, needs = "the gate: Kerstin's approval and the content lock" }]
+
+[[epic]]
+id = 10
+slug = "epic-later-ideas"
+title = "Later ideas"
+description = "Could-have ideas are kept ready for after launch."
+covers = ["E10"]
+after = [{ epic = 8, needs = "the launched site" }]

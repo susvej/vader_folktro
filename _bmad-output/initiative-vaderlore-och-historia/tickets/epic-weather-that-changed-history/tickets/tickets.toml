@@ -1,0 +1,27 @@
+# Entries of epic-weather-that-changed-history. Table order is build order.
+
+[[entry]]
+id = 1
+type = "spike"
+title = "Which history seeds hold up, and on what sources?"
+description = "Each history seed and its climate-context claims are checked against sources, with dates, precision and evidence type."
+verify = "A seed sheet lists each seed as confirmed, revised or dropped, with sources, date precision and evidence type."
+covers = ["RT-10"]
+invariants = ["INV-1"]
+after = []
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "The verified seeds are short factual event pages linked to sayings"
+description = "Each verified seed becomes a short factual event in the graph, dated at its precision, with evidence type, sourced climate context only, and shared topics."
+verify = "The 1658 Belts event page shows a dated factual text under 100 words, its evidence type, sources, and a linked saying."
+covers = ["FR-HIS-01", "FR-HIS-02", "FR-HIS-03", "FR-HIS-04", "FR-HIS-05", "FR-HIS-06", "FR-HIS-08", "FR-KG-10", "NFR-UX-01", "NFR-RIG-01"]
+invariants = ["INV-1", "INV-2", "INV-3", "INV-4"]
+after = [1, "2.4"]
+hitl = false
+risk = "medium"
+refine = true

@@ -1,0 +1,77 @@
+# Entries of epic-groundwork-and-prior-work-research. Table order is build order.
+
+[[entry]]
+id = 1
+type = "spike"
+title = "How far have others already tested weather sayings?"
+description = "A survey of sites, books and apps in Swedish, English and other languages that already test or explain weather sayings, with their verdicts and credibility. Story 1: comes first."
+verify = "The survey table lists each work with its tier, the sayings it gives verdicts on, and how we build on it without copying."
+covers = ["RT-01"]
+invariants = ["INV-3"]
+after = []
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "spike"
+title = "Which Swedish and English lore editions and scans may we quote?"
+description = "Bondepraktikan, Hildebrandsson, märkesdagar collections, Inwards and Dunwoody are located with edition, digitised copy and rights."
+verify = "Each source has a row naming edition, scan URL, rights holder and a quote yes/no verdict."
+covers = ["RT-03", "RT-12"]
+invariants = ["INV-2"]
+after = [1]
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 3
+type = "spike"
+title = "Which weather-lore sources exist in other languages?"
+description = "Lore collections in German, Danish/Norwegian, Finnish, French, Latin and others are found with availability and licence."
+verify = "A table lists each found collection with language, access URL, licence and usability verdict."
+covers = ["RT-02"]
+invariants = ["INV-2"]
+after = [1]
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
+id = 4
+type = "spike"
+title = "What do the SMHI long series and regional precipitation series offer?"
+description = "The Uppsala and Stockholm series and any long regional precipitation series are described with variables, coverage, versions, licence and attribution wording."
+verify = "A data sheet names each series, its variables, years covered, observed or homogenised version, licence and the exact credit text."
+covers = ["RT-04", "RT-06"]
+invariants = ["INV-2"]
+after = []
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "spike"
+title = "Where should the static site and its backups run, at what cost?"
+description = "Static-site hosting and off-site backup options are compared on running cost, maintenance and lock-in, and one is chosen."
+verify = "A comparison table and a recorded hosting choice with monthly cost exist."
+covers = ["RT-13"]
+after = []
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
+id = 6
+type = "spike"
+title = "Is there enough dated content to fill 365 days?"
+description = "The number of date-tied sayings and events available in the vetted sources is estimated per month, to re-check the 365-day target."
+verify = "A per-month count table and a fill-or-shrink recommendation exist."
+covers = ["RT-11"]
+after = [2, 3]
+hitl = true
+risk = "medium"
+refine = true

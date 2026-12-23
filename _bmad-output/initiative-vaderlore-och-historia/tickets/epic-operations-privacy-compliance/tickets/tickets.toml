@@ -1,0 +1,41 @@
+# Entries of epic-operations-privacy-compliance. Table order is build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "Content is backed up off-site and a restore has been tested"
+description = "The git repository and site are backed up off-site automatically in open formats, and a restore to a clean machine is rehearsed."
+verify = "Restore the latest backup on a clean machine and rebuild; the result matches the live site."
+covers = ["NFR-DUR-01", "NFR-DUR-03", "NFR-OPS-01"]
+invariants = ["INV-6"]
+after = ["1.5", "2.5"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "The site passes a licence, attribution and privacy audit before launch"
+description = "The builder audits every page for source, licence, SMHI credit, cleared editions, no copying, no tracking and Kerstin's consent, and fixes every finding."
+verify = "The audit checklist is complete with zero open findings."
+covers = ["NFR-LIC-01", "NFR-LIC-02", "NFR-LIC-03", "NFR-LIC-04", "FR-WEB-08", "NFR-PRIV-01", "NFR-PRIV-02", "FR-EXP-02"]
+invariants = ["INV-2", "INV-3", "INV-5"]
+after = ["7.3"]
+hitl = true
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Kerstin approves the site and the content is locked"
+description = "Kerstin reviews the site and gives explicit approval; the content is then locked as defined under OQ-08, opening P2. Kerstin reviews and approves."
+verify = "Kerstin's approval is recorded with its date, and the lock (a tagged commit or as OQ-08 defines) is in place."
+covers = []
+invariants = ["INV-6"]
+after = [2]
+hitl = true
+risk = "medium"
+refine = true
+unknown = "OQ-08: what exactly does 'lock the contents' mean, and how is content changed after the lock?"

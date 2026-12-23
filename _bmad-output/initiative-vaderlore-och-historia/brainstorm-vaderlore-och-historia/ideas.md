@@ -1,0 +1,168 @@
+---
+topic: 'Website + Swedish conversational agent for Kerstin: Weather lore, tested + Weather that changed history'
+goal: A personal, scientifically rigorous, bite-sized daily site and agent for the builder's mother Kerstin (retired meteorologist, scout leader, climate coach, gardener, history lover); end with brainstorm summary, Project Brief with traceable tagged requirements, and epic outline
+mode: partner
+created: 2026-12-21T11:19
+status: complete
+---
+
+- (direction by user) Target user Kerstin, Sweden: retired meteorologist (expert, spots scientific nonsense), scout leader (wants material for scouts), newly certified climate change & sustainable living coach, big garden (currently winter), loves history/trivia but will NOT read long texts: bite-sized, daily, browsable or conversational
+- (direction by user) Builder: ontologist/linguist, works with RDF knowledge graphs, has built similar LLM agents (letter archives, Churchill letters site + chat agent, cocktail-history agent)
+- (direction by user) Concept combines two halves: (1) WEATHER LORE, TESTED - collect traditional weather sayings and test against real met data, explain which hold and why; (2) WEATHER THAT CHANGED HISTORY - bite-sized stories where weather decided historical outcomes
+- (direction by user) Requested outputs: brainstorm summary (grouped, preferences marked); Project Brief (goals, target user, MVP, out-of-scope, numbered FR+NFR incl language and attribution/licensing, data sources+licences, similar work, open questions, risks, research tasks) with every requirement tagged for traceability, unverified items flagged as assumption/research task; suggested epic outline (no stories)
+- (direction by user) Explore list from user: core experience (daily card/quiz/chat/calendar by date); how testing works (verdict scale, method transparency, data/charts, Kerstin challenging/refining tests); linking the two halves; scout use (activities, printables, kids quizzes in Swedish); climate angle (do sayings break down as climate shifts); Kerstin pure user vs contributor; bilingual/multilingual variant linking; KG design (sayings, variants, languages, sources, regions, phenomena, tests/verdicts, events, external verdicts, PROV-O); attribution/licensing; agent behaviour; MVP vs later; NFRs (mobile/desktop, accessibility for older user, hosting, cost, maintenance)
+- (decision by user) Site language and all analysis/explanation in SWEDISH; agent converses in Swedish by default
+- (decision by user) English sources used: English sayings/quotes shown in original English with Swedish analysis (optional short Swedish gloss)
+- (decision by user) Sayings/quotes from OTHER languages also very welcome, shown with Swedish translations; other-language sources should be explored (research task)
+- (decision by user) Default (to confirm in brainstorm): BUILD ON SMHI 'Kuriosa om vader', DON'T COPY: own analysis, cite+link SMHI verdict (kalla: SMHI, page title, date), note agreement/disagreement; never copy SMHI text/photos; SMHI open data CC BY 4.0 credited + 'data processed' statement; 'Om sajten / Kallor' page acknowledging SMHI as precedent
+- (decision by user) Same build-on-don't-copy rule applies to any other similar site found (research task)
+- (direction by user) Candidate lore sources (verify availability/licence): Bondepraktikan (Swedish ed. 1662, 50+ eds, experience rules from 1733); Hildebrandsson 1883 folk weather signs + 'Om vaderleksmarken' 1894 (Project Runeberg); Markesdagar; Inwards 'Weather Lore' 1898 (PD); Dunwoody 'Weather Proverbs' (US Signal Service, Gutenberg)
+- (direction by user) Candidate test data: Uppsala daily temp & pressure from 1722 (SMHI, observed + homogenised); Stockholm from 1756; other SMHI open data CC BY 4.0
+- (direction by user) History seeds (need research): Karl X Gustav march over frozen Belts 1658; Armfeldt's Carolean army Norwegian mountains 1718-19; famine years 1867-69; D-Day forecast 1944; battles decided by fog/storm/frost; Little Ice Age events
+- (technique) Planned batch (coach chosen, partner mode): 1 Role Playing (Kerstin's hats + other stakeholders), 2 Morphological Analysis (experience, testing method, linking halves), 3 Proverb Mining (multilingual lore corpus & variants), 4 Worst Possible Idea (agent behaviour, rigour, licensing, NFR, risks)
+- (technique) started Role Playing
+- (direction by user) User asked for 4 new techniques instead of / alongside the planned batch
+- (technique) Invented: Almanac Walk - step through the year date by date (marksdagar, seasons); at each stop ask what Kerstin sees, does and wants that day (garden, scouts, weather, history) to surface daily-rhythm and calendar ideas
+- (technique) Invented: Put the Saying on Trial - one concrete saying gets a courtroom: prosecutor, defence, expert witness (Kerstin), jury of scouts, court historian; each role generates needs for evidence, method, verdict scale, appeals
+- (technique) Invented: Triple Storm - state ideas as subject-predicate-object triples; every new node or edge type must earn its place by naming a feature or experience it unlocks (KG design and product ideas together)
+- (technique) Invented: Three Witnesses to the Storm - retell one weather-changed-history seed from three vantage points (person in the event, a forecaster then/now, a farmer/bystander) and spin out formats, links to sayings, scout activities
+- (decision by user) Batch approved: Almanac Walk (only a handful of stops, NOT 365 days), Put the Saying on Trial, Triple Storm, Three Witnesses; then Worst Possible Idea for agent/rigour/licensing/NFR
+- (technique) started Almanac Walk (stops: midwinter today 21 Dec, Tjugondag Knut/January cold, Kyndelsmass Feb, vardagjamning/Marie bebadelse Mar, Valborg, midsommar, sjusovardagen Jul, autumn/hostdagjamning, Anders 30 Nov)
+- (idea by user) 'This weather in the past' corner for Kerstin's home region: Stockholm, plus Uppsala, Sodertalje, Norrtalje, Vasteras count as 'home'
+- (idea by user) Fetch today's weather (e.g. SMHI API) and compare a few data points (temperature, precipitation/cloudiness) with historical data for the same date
+- (idea by user) Daily 'weather that affected history' pop-up tied to the date at varying granularity: exact date, month+year (e.g. December 1650), or season/year (e.g. hard winter of X -> famine -> consequences)
+- (idea by user) Daily sayings teaser: opening to explore fun sayings, Kerstin guesses true/false, must act (click a button) to reveal the answer; guess need not be recorded
+- (decision by user) Plan for a 365-day daily content experience (every day has something); re-evaluate scope later
+- (idea by coach) Reveal is layered: one-line verdict first, then optional tap for mini chart, then 'why people believed it' (physics/folk logic), then sources - bite-sized depth on demand
+- (question) Research: SMHI open-data APIs for current observations/forecasts and which stations near Stockholm/Uppsala/Sodertalje/Norrtalje/Vasteras have long series; licence CC BY 4.0?
+- (direction by user) Rejected coach idea of layered multi-tap reveal; no chart needed in the reveal - keep it simple
+- (idea by user) Scout field activity from sayings: around 13 Jan Kerstin plans a winter scout activity where scouts go into the forest and check whether some sayings are true by observing (sayings with observable signs)
+- (idea by coach) Sayings tagged 'observable by kids' (animal tracks, snow on branches, sky colour, smoke rising, ice sounds) so Kerstin can filter for field-testable ones
+- (idea by user) Scout activity format: a pair of sayings - one observable that may turn out relevant to weather, one where no evidence can be found
+- (insight by user) A 'no evidence' outcome is fine for scouts - being out in the forest is a goal in itself; activity results need not be recorded or fed back to the site
+- (idea by coach) Kyndelsmass (2 Feb) as a 'groundhog day' bridge: Swedish candlemas sayings next to English/German/French candlemas variants (Candlemas fair -> winter returns) - one prediction rule across languages
+- (direction by user) Correction: scout activities do NOT need to use a pair of sayings - too restrictive; the pair was just one example
+- (decision by user) Sayings are marked in general as observable (field-testable) or not
+- (idea by user) Prediction days (e.g. Kyndelsmass): show multilingual variants of the same saying side by side
+- (idea by user) Climate-coach use: historical temperature trends for the date/season (e.g. long Uppsala/Stockholm series) that Kerstin can post about online and show people - shareable
+- (idea by coach) Shareable 'card' export: a saying + verdict or a trend fact as an image/link with source credit baked in (attribution travels with the share)
+- (decision by user) Scope boundary: the site is NOT a garden guide (that would be a different product); don't try to be something it isn't
+- (insight by user) Usage is seasonal: in garden season Kerstin may not use the site at all - it must tolerate absence (no guilt, nothing breaks or piles up)
+- (insight by user) Core value: provide fun anecdotes Kerstin can share with her husband (builder's dad) and friends - social, conversational payoff
+- (idea by coach) No streaks/badges/'you missed 12 days'; instead a gentle 'medan du var borta' (while you were away) digest of the best items when she returns
+- (decision by user) No tracking of Kerstin's activity at all (rejects coach's 'while you were away' digest, streaks etc.)
+- (idea by user) Story type 'widespread but false': saying X exists in many countries/languages even though it is not true and there is no evidence - the paradox itself is the anecdote
+- (idea by coach) Each widespread saying gets a 'how did it travel?' line: likely route (e.g. via almanac translations, Latin/German sources) with the oldest attestation per language - flagged as hypothesis where unsure
+- (decision by user) Accepted coach idea: 'how did it travel?' line per widespread saying (likely route, oldest attestation per language, hypothesis flagged)
+- (decision by user) Keep the old Swedish names of calendar days (e.g. Sjusovardagen, Kyndelsmass, Tjugondag Knut) as much as possible, alongside the modern date
+- (idea by user) Sayings are not tested verbatim: each is operationalised into a testable claim (e.g. Sjusovardagen -> if it rains on 27 Jul, the next 7 weeks get more rain than when it doesn't rain on that day)
+- (idea by user) Two test modes: (a) we carry out the test on data, OR (b) a 'test recipe' - if you can find the data, this is how you could test it - and Kerstin can do it herself
+- (idea by coach) Every tested saying shows 'Ordagrant' (the literal claim) vs 'Testbart' (the operationalised claim) explicitly, so the expert sees exactly what was tested and can dispute the operationalisation
+- (idea by user) Agent/content theme: nature-connected holidays - many Swedish holidays (Valborg, midsommar etc.) have deep nature and therefore weather/climate connections; Kerstin could explore these in conversation
+- (idea by coach) Holiday 'then vs now' angle for climate coach: e.g. was there typically snow/leaf-out/ice at Valborg or Lucia in 1800s vs today, from long series and phenology records
+- (question) Research: Swedish phenology data (e.g. Svenska fenologinatverket, historical leaf-out/ice-break records) availability and licence for holiday 'then vs now' comparisons
+- (insight by user) Kerstin won't cross-check SMHI's verdicts independently; duplicating sayings SMHI already tested is fine - SMHI citation is about honesty/attribution, not a comparison feature to design around
+- (technique) Almanac Walk complete (8 stops)
+- (technique) started Put the Saying on Trial (case: 'Kvallsrott och morgongratt...' / 'Red sky at night, shepherd's delight' - bilingual)
+- (idea by user) Testing workflow step 1: first look for prior work - has someone already analysed the saying (webpages, institutions) - before running our own test
+- (idea by user) Example prior-work source: Library of Congress 'Everyday Mysteries' page on red sky at night (loc.gov) - user sees .gov + meteorology in URL as solid
+- (question by user) Can the agent/LLM recognise more trustworthy websites than others? (source credibility assessment)
+- (insight by coach) URL cues mislead: loc.gov is the Library of Congress (reputable reference librarians, secondary source), not a meteorological agency; 'meteorology' is just a category path - credibility needs explicit criteria, not domain/URL heuristics
+- (idea by coach) Explicit source-credibility tiers stored per source: T1 primary data & national met services/peer-reviewed; T2 reputable institutional secondary (libraries, museums, encyclopaedias, universities' outreach); T3 popular/blogs/news; each with reason, reviewed by builder/Kerstin, LLM only proposes
+- (idea by coach) Prior-work findings recorded as 'external verdicts' with source, tier, date accessed and whether they cite data or just assert
+- (decision by user) Accepted source-credibility tiers T1-T3 (with reason, LLM proposes, human confirms)
+- (decision by user) Verdict policy: a credible prior-work source (e.g. T2) can be enough for a verdict; own test not always required
+- (idea by user) If no prior work is found: propose an observation test (e.g. observe sky morning and evening for 30 days and see if it holds) - for sayings that historical statistics cannot test
+- (idea by user) Some sayings can be checked against actual historical data; others only by observation
+- (idea by coach) Testability class per saying: (1) testable on historical data, (2) testable by own observation (protocol given), (3) settled by credible prior work, (4) not testable (vague/symbolic) - drives which verdict path and which UI
+- (idea by user) Kids' natural objections as content: 'aren't all skies red at sunset?', 'is summer different from winter?' - anticipate children's questions per saying
+- (idea by user) Observation protocols must be practical for kids: in Swedish summer sunsets are too late for scouts' bedtime - protocols need season/age feasibility
+- (insight by user) Season matters: sayings may hold differently in summer vs winter (and at Swedish latitudes light conditions vary hugely) - verdicts may need seasonal qualification
+- (idea by coach) Verdict can carry conditions ('stammer oftare pa vintern', 'bara vid vastlig vind') rather than a single global label
+- (idea by coach) Per saying: 'Fragor scouterna brukar stalla' (questions scouts tend to ask) with short answers Kerstin can use on the spot
+- (direction by user) Rejected per-saying 'questions scouts tend to ask' list - too complicated
+- (decision by user) Verdict scale: Stammer / Stammer delvis / Stammer inte + a fourth category for hard-to-test (working label 'Svart att testa', open to better term)
+- (idea by coach) Fourth verdict label suggestion: 'Gar inte att avgora' (cannot be determined) - covers both vague sayings and missing data; alternatives 'Oprovat', 'Obevisat'
+- (decision by user) Website and agent are separate things that share the same information; treat them as separate products/components (requirements, epics) over a shared knowledge base
+- (idea by coach) Shared knowledge graph is the single source of truth; website renders it, agent is grounded in it (retrieval over the same graph) - so an expert correction made once shows up in both
+- (idea by user) Website: Kerstin can communicate corrections in a low-tech way (e.g. email to builder); corrections are added to the KG as quotes with Kerstin as the source (expert commentary with provenance)
+- (idea by user) Agent: explore giving the agent the right to post CONSTRUCT queries to the KG endpoint
+- (direction by user) Builder learning goal: the project is also a vehicle for the builder to learn (e.g. agent-to-KG query/write patterns)
+- (insight by coach) Terminology check: SPARQL CONSTRUCT is a read query that returns a new graph; it writes nothing. Writing needs SPARQL Update (INSERT DATA / INSERT WHERE). Clarify which is meant
+- (idea by coach) Agent proposes triples (CONSTRUCT output or INSERT) into a separate staging named graph with PROV-O (prov:wasAttributedTo agent, prov:wasDerivedFrom conversation); builder reviews and promotes to the main graph
+- (decision by user) Agent KG access: user meant SPARQL Update (write) - agent may write to the KG via SPARQL Update (combine with coach's staging named graph + human review idea, to confirm)
+- (idea by coach) Court historian: saying's origin story as content - oldest attestation (e.g. red-sky rule appears in Matthew 16:2-3), source text quoted in original language with Swedish translation
+- (idea by user) Saying history: many first-hand historical sources (attestations) per saying across time, not just the oldest one
+- (idea by coach) Attestation timeline per saying: each first-hand occurrence (date, work, edition, language, original wording, Swedish translation, link to scan e.g. Runeberg/Gutenberg) - shows how wording drifted
+- (technique) Put the Saying on Trial complete
+- (technique) started Triple Storm
+- (idea by user) KG: :variantOf as a SYMMETRIC property between sayings, so neither is asserted as older or as having given the saying to the other language
+- (idea by user) KG: :Saying :hasPrimarySource :PrimarySource; :PrimarySource a :Source; bibliographic datatype properties on :Source (e.g. :hasTitle owl:DatatypeProperty, domain :Source, range xsd:string, etc.)
+- (idea by user) KG: :Saying :hasID 'SayingX' - stable ID used in URL for a page per saying
+- (idea by user) KG: :Saying :hasTopic :Topic; topics carry multilingual skos:altLabel (e.g. @sv, @de)
+- (idea by user) KG: :Saying :hasTruthVerdict :TruthVerdict; :hasTruthComment :TruthComment; :hasPossibleTestMethod :TestMethod; etc.
+- (idea by coach) KG: keep symmetric :variantOf as neutral default, plus an optional directional :derivedFrom (subPropertyOf prov:wasDerivedFrom) asserted only with evidence and a confidence/qualification - powers 'how did it travel?' without forcing claims
+- (idea by coach) KG: verdict as its own node (n-ary): value from a SKOS concept scheme (Stammer/Delvis/Inte/Gar inte att avgora), conditions (season, wind), basis (own test / external source / observation), prov:wasAttributedTo (us, SMHI, Kerstin), date - allows several verdicts per saying
+- (idea by coach) KG: :Attestation node per first-hand occurrence (saying, source, page/locator, original wording @lang, date, Swedish translation) - powers attestation timeline
+- (idea by coach) KG: Topic as SKOS concept scheme of weather phenomena, optionally aligned (skos:exactMatch) to Wikidata/other vocabularies
+- (idea by coach) KG: mint dereferenceable IRIs so the saying's IRI is also its web page (Cool URIs / linked data), hasID as slug
+- (decision by user) Accepted all coach KG ideas so far: optional directional :derivedFrom with evidence/confidence, verdict as n-ary node, :Attestation node, SKOS topic scheme aligned to Wikidata, dereferenceable IRIs
+- (idea by user) KG: e.g. :CrossingDanishBigBelt a :WeatherRelatedEvent; :WeatherRelatedEvent subclass of an existing event ontology's Event (gives start/end date, place etc.)
+- (idea by user) KG: :WeatherRelatedEvent :hasTopic :Topic - shared topics are where the sayings graph and the history graph connect
+- (idea by coach) Reuse an event ontology (candidates: Simple Event Model, LODE, CIDOC-CRM E5, schema:Event) + places via Wikidata/GeoNames; research task to choose
+- (idea by coach) Dates with uncertain granularity (exact day / month+year / season / year) via EDTF or OWL-Time intervals - powers the date-matched daily history pop-up
+- (idea by coach) Reuse :Attestation for history: first-hand sources about events (chronicles, letters, diaries) quoted in original language + Swedish
+- (idea by coach) Pre-instrumental events (e.g. 1658 predates the 1722 Uppsala series) need proxy evidence (chronicles, ice/harvest records, reconstructions) - evidence type recorded per claim
+- (question by user) Research: how existing open weather databases model/serve data, and whether there is a reusable weather ontology (decides whether measurements live in the KG or are referenced)
+- (idea by coach) Candidates to research: W3C SOSA/SSN (observations), RDF Data Cube (statistical series), DCAT (dataset descriptions), WMO Codes Registry (RDF code lists), CF standard names
+- (idea by coach) Hybrid pattern hypothesis: raw series stay as files/API (described with DCAT + licence + PROV 'processed by'), while the KG stores derived results (test statistics, date climatologies) linked to verdicts
+- (technique) Triple Storm complete
+- (technique) started Three Witnesses to the Storm (case: Karl X Gustav's march over the frozen Belts, 1658)
+- (direction by user) Rejected invented/fictional narration (e.g. present-tense soldier hook)
+- (decision by user) History stories written in factual history-book style (no invented text, no dramatised first-person); no need to quote actual history books
+- (insight by user) Builder asked for plain-language explanation of the raw-data-vs-KG split (files/API + DCAT catalogue card + PROV; KG stores derived results) - understood as hypothesis pending research
+- (insight by user) Climate-period context (e.g. Little Ice Age) is what makes the weather the main character in history stories
+- (idea by coach) Climate periods as KG nodes (Little Ice Age, volcanic winters e.g. 1816, modern warming) linking events AND sayings - every history story states its climate context
+- (idea by coach) Climate angle bridge: many Swedish sayings (Bondepraktikan 1662+, Hildebrandsson's collection) were formed during the Little Ice Age - 'a saying made for a colder climate': test whether it held better then (early series) than now
+- (direction by user) Challenged 'every history story states its climate period' - do we know enough? Little Ice Age is known (cold)
+- (decision by user) Accepted: test whether sayings 'held better then than now' (Little Ice Age-era sayings vs early vs recent data) - user: brilliant
+- (decision) Refined: climate-period context is stated only when supported by a cited source and with its uncertainty (period boundaries debated, regional variation, warm spells within LIA); otherwise omitted - no blanket rule
+- (note) Farmer witness: user unsure - no ideas generated; Three Witnesses complete
+- (technique) started Worst Possible Idea (agent behaviour, rigour, licensing, NFR)
+- (idea by user) Worst: site/agent says untrue things -> flip: every factual claim grounded in a KG fact or cited source; refuse rather than guess
+- (idea by user) Worst: it invents things (quotes, sources, sayings) -> flip: no fabricated quotes/sources/sayings; quotes only verbatim from stored attestations
+- (idea by user) Worst: impolite or fawning -> flip: tone respectful, collegial, matter-of-fact - neither rude nor sycophantic (no flattery, no 'what a great question')
+- (idea by coach) Agent says 'det vet jag inte' / 'det finns inte i mina kallor' openly and distinguishes three registers: from the KG (cited), general meteorological knowledge (flagged), speculation (flagged or avoided)
+- (idea by coach) Agent talks to Kerstin as a colleague-expert: may disagree with her, but backs it with sources; accepts correction and offers to record it (SPARQL Update)
+- (idea by coach) Automated check: every quote/citation in agent output must resolve to a KG node (attestation/source IRI) - unresolved quote = blocked or flagged
+- (idea by user) Worst: having to sign in -> flip: no login/account needed to use the site
+- (idea by user) Worst: having to download a specific app -> flip: runs in an ordinary web browser on phone and desktop, no app install
+- (idea by coach) Optional 'add to home screen' (PWA-style icon) for one-tap access - never required
+- (idea by coach) Tension: an open, login-free LLM agent can be abused and run up API costs -> e.g. personal secret link/bookmark with token, rate limits, spend cap
+- (question) Who is the audience beyond Kerstin: is the site public (scouts, friends, anyone) or private to family? Affects agent access control, cost, licensing exposure
+- (decision by user) The site is open/public (not a private family site)
+- (insight by coach) Public site raises the bar on licensing/attribution (everything published), accessibility, and privacy: Kerstin named publicly as source of corrections needs her consent (GDPR - name as personal data)
+- (insight by coach) Public site makes the agent's cost/abuse exposure real - agent access policy needs deciding separately from site access
+- (decision by user) The agent is Kerstin's, not public: protected access (e.g. secret link), visitors see only the website
+- (idea by coach) Others can still benefit from the agent indirectly: corrections/insights Kerstin records via the agent show up on the public site (with consent)
+- (idea by user) Worst (builder, one year on): we lose all the content -> flip: content must be durable, backed up and recoverable
+- (idea by coach) KG master copy as Turtle/TriG files in git (every change a commit); triple store is a rebuildable cache
+- (idea by coach) Agent's SPARQL Updates are also exported/committed regularly (nightly dump to git) so nothing exists only in the live store
+- (idea by coach) Automated off-site backups + a tested restore procedure; open formats only, no vendor lock-in
+- (technique) Worst Possible Idea complete; batch spent
+- (direction by user) User chose to converge
+- (technique) Converge: Affinity Clustering (8 clusters) then MoSCoW for MVP scoping - coach proposes placement, user judges
+- (decision by user) C3 'how did it travel?' kept as Could but low investment - likely hard, don't sink much time into making it work (timebox)
+- (decision by user) Phasing: build the WEBSITE first; once Kerstin likes the site, lock the contents (content/model freeze), THEN build the agent (phase 2) - all F items move to phase 2
+- (decision by user) Coach MoSCoW proposal accepted otherwise (A-H clusters as proposed, F moved to phase 2)
+- (decision by user) Content gathering: sayings with no evidence (unsupported/false) are perfectly fine to record - must be noted in the information-gathering requirements
+- (decision by user) SHOULD story: a story about historical temperature trends (static info, should be easy)
+- (decision by user) Story note for adding tests to claims: state that sayings are not tested word for word (operationalised claims, Ordagrant vs Testbart)
+- (decision by user) Story 1 (FIRST thing): research to what extent someone else has already done this (existing similar work/sites, prior verdicts)
+- (decision by user) KG story must include the symmetric :variantOf and :hasTopic (sayings-history joint) notes
+- (insight by coach) Synthesis: one 'observable' field + testability class 2 (observation protocol) IS the scout activity feature - same data drives both
+- (insight by coach) Synthesis: 'prior work first' works at two levels with one model - project level (similar sites, Story 1) and per saying (external verdicts with T1-T3); SMHI rule is just a T1 instance
+- (insight by coach) Synthesis: negative results are content, not failure - 'no evidence' records, 'Stammer inte', 'spread everywhere but untrue' and 'held better then than now' are the anecdote engine
+- (insight by coach) Synthesis: one derived-data pipeline (raw SMHI series -> script -> derived results with DCAT/PROV) feeds the static temperature-trends story, today-vs-past corner, own tests, and 'held better then' - build once
+- (insight by coach) Synthesis: website-first + content lock answers the open agent-write question: post-lock, agent SPARQL Updates go to a staging graph for builder review (proposed, to confirm)
+- (insight by coach) Synthesis: no login + no tracking + secret agent link keeps privacy simple; only personal data is Kerstin's name as a cited source (consent)

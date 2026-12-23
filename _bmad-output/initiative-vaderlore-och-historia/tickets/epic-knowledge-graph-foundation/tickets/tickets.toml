@@ -1,0 +1,66 @@
+# Entries of epic-knowledge-graph-foundation. Table order is build order.
+
+[[entry]]
+id = 1
+type = "spike"
+title = "Should weather measurements live in the graph or beside it?"
+description = "Reusable weather vocabularies (SOSA/SSN, RDF Data Cube, DCAT, WMO codes, CF names) are reviewed and the hybrid data pattern (A-05) is confirmed or replaced."
+verify = "A recorded decision states where raw series and derived results live, with the vocabularies chosen."
+covers = ["RT-07"]
+after = []
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "Sayings, sources, attestations and topics live as Turtle in git and pass a build check"
+description = "The core sayings model with symmetric variants and shared topics is in place, and a check rejects any item without source, licence or language tag."
+verify = "Commit a seed saying in Swedish and its English variant; the check passes; remove a licence and the check fails."
+covers = ["FR-KG-01", "FR-KG-02", "FR-KG-03", "FR-KG-04", "FR-KG-06", "FR-KG-09", "NFR-LANG-02", "NFR-DUR-01"]
+invariants = ["INV-2", "INV-6"]
+after = ["1.1"]
+hitl = false
+risk = "high"
+refine = true
+
+[[entry]]
+id = 3
+type = "story"
+title = "Verdicts, external verdicts and test descriptions have a model"
+description = "Verdicts are their own nodes on a four-value scale, with tiers, Ordagrant and Testbart, and testability class; the fourth label is decided here."
+verify = "A seed saying carries two attributed verdicts with different bases, and the check validates both."
+covers = ["FR-KG-05", "FR-TST-02", "FR-TST-04", "FR-TST-05", "FR-TST-06", "FR-TST-11"]
+invariants = ["INV-1", "INV-2"]
+after = [2]
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 4
+type = "story"
+title = "Events, dates with precision and climate periods have a minimal model"
+description = "A local event class records date with precision, place, evidence type and topics shared with sayings; climate periods link only through a source."
+verify = "A seed event dated to a season shares a topic with a seed saying, and the check rejects a climate-period link without a source."
+covers = ["FR-KG-04", "FR-KG-10", "FR-HIS-02", "FR-HIS-06"]
+invariants = ["INV-1", "INV-2"]
+after = [2]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 5
+type = "story"
+title = "The graph is published as a static Swedish site, live"
+description = "A build turns the Turtle files into saying and event pages, the Om sajten / Källor page and a corrections link, deployed to the chosen hosting."
+verify = "Open a saying's IRI in a phone browser and a desktop browser; its Swedish page shows source and licence, with no login and no tracking script."
+covers = ["FR-WEB-03", "FR-WEB-08", "FR-WEB-09", "NFR-LIC-01", "NFR-LANG-01", "NFR-ACC-01", "NFR-ACC-02", "NFR-PRIV-01", "NFR-COST-01", "NFR-DUR-01"]
+invariants = ["INV-2", "INV-4", "INV-5", "INV-6", "INV-7"]
+after = ["1.5", 3, 4]
+hitl = false
+risk = "high"
+refine = true
+unknown = "OQ-09: what is the site's name and domain?"

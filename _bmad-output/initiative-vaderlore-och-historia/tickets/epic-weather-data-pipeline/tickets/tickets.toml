@@ -1,0 +1,40 @@
+# Entries of epic-weather-data-pipeline. Table order is build order.
+
+[[entry]]
+id = 1
+type = "story"
+title = "SMHI series become derived results in the graph, with DCAT and provenance"
+description = "Scripts read the SMHI series and write per-date derived results into the graph, with each series described in DCAT and every result traced to dataset, script and run."
+verify = "Rerun the pipeline from a fresh clone; the per-date Uppsala mean for 2 February is regenerated with dataset version, script version and run date."
+covers = ["FR-DAT-01", "FR-DAT-03", "FR-KG-09", "FR-KG-11", "NFR-LIC-03"]
+invariants = ["INV-1", "INV-2", "INV-6"]
+after = ["1.4", "2.1", "2.2"]
+hitl = false
+risk = "medium"
+refine = true
+
+[[entry]]
+id = 2
+type = "story"
+title = "A static story shows historical temperature trends from the long series"
+description = "A static, shareable page shows how temperatures have changed over the Uppsala/Stockholm series, with SMHI credit and the data-processed statement."
+verify = "The trend story page is live, shows the long-series trend, and credits SMHI with the processed statement."
+covers = ["FR-HIS-07", "NFR-LIC-03"]
+invariants = ["INV-1", "INV-2"]
+after = [1, "2.5"]
+hitl = false
+risk = "low"
+refine = true
+
+[[entry]]
+id = 3
+type = "spike"
+title = "What does SMHI's current-weather API offer for the hemma region?"
+description = "SMHI's open-data API for current observations and forecasts, its licence, and the hemma stations with long records are established."
+verify = "A sheet names the API endpoints, licence, rate limits and the hemma stations with their record lengths."
+covers = ["RT-05"]
+invariants = ["INV-2"]
+after = []
+hitl = true
+risk = "low"
+refine = true
