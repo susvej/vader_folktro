@@ -30,6 +30,7 @@ In each case we quote **only short wording, transcribed by us from the page imag
 | G-5 | German | Müldener, *Das Buch vom Wetter oder das Wetter im Sprüchwort* (c. 1880) | MDZ / Bayerische Staatsbibliothek, NoC-NC | Medardus | yes with credit: "Digitalisat: Bayerische Staatsbibliothek München, urn:nbn:de:bvb:12-bsb11641441-4" |
 | PL-1 | Polish | Adalberg, *Księga przysłów* (1889–94) | Polish Wikisource transcription | Gromnica (Candlemas), Siedmiu Braci śpiących; Medard only in the scan | yes with credit: "Transkrypcja: Wikiźródła, <page URL>" |
 | FI-1 | Finnish | Lönnrot, *Suomen Kansan Sanalaskuja* (1842) | Project Gutenberg #65851 | Perttuli, Tuomas, Matti (no Juhannus) | yes |
+| IS-3 | Icelandic | Jón Árnason, *Íslenzkar þjóðsögur og æfintýri*, vol. 2 (1862–64), pp. 562–564 | archive.org `Islenzkarthjodso000197672v2JonReyk` (National Library of Iceland scan) | Pálsmessa, Kyndilmessa (with verse), Matthíasmessa, Marteinsmessa, Jónsmessa | yes (found 2026-12-24; owner to confirm) |
 
 **Back-up sources** (verdict yes, for variants only):
 - Harrebomée, Dutch, 1858–62 (NL-1): Maria Lichtmis.
@@ -37,13 +38,14 @@ In each case we quote **only short wording, transcribed by us from the page imag
 - Wiedemann, Estonian, 1876 (ET-1): küünlapäev. Use only sayings given in Estonian.
 
 **Short quotes only** (in copyright; a handful of sayings each, full citation):
-- Tõllasepp, *Vanasõnad ilmadest*, Estonian, 1920 (ET-3): protected until 2041. Not yet checked whether DIGAR opens it to outside readers.
 - *Eesti vanasõnad*, Estonian (ET-2): calendar-day sayings confirmed in its word index (küünlapäev, jaanipäev, mihklipäev, mardipäev and others).
-- Hodne, *Folkelige værvarsler*, Norwegian, 2005 (NO-2), and Árni Björnsson, *Saga daganna*, Icelandic (IS-2): not digitised, so they need a printed copy. Both languages are in scope (owner, 2026-12-24), and the owner is getting the books.
 
 **Not needed or not usable:**
 - Wander on zeno.org and Harrebomée on DBNL: the same texts are available with fewer conditions (G-1, NL-1).
 - Hellmann 1904 and Sébillot: no calendar-day sayings.
+- Hodne, *Folkelige værvarsler*, Norwegian, 2005 (NO-2), and Árni Björnsson, *Saga daganna*, Icelandic (IS-2): not digitised, and no printed copy can be had (owner, 2026-12-24). Norwegian rests on Aasen (NO-1). Icelandic is covered instead by Jón Árnason (IS-3, found 2026-12-24). A search for a free Norwegian replacement found nothing better than Aasen.
+- Danish bondepraktika (DA-2): none located; kb.dk can't be searched. Mau (DA-1) covers Danish.
+- Tõllasepp, *Vanasõnad ilmadest*, Estonian, 1920 (ET-3): dropped (owner, 2026-12-24). The DIGAR viewer is too broken to use, and *Eesti vanasõnad* (ET-2) covers the same ground.
 
 ## Decisions for you
 
@@ -52,9 +54,9 @@ In each case we quote **only short wording, transcribed by us from the page imag
 ## Open items before or during 3.2
 
 1. Latin calendar verses: Hellmann's *Neudrucke* no. 5 is now on archive.org (G-7, yes), and its introduction quotes the Latin Pauli verse (LA-1). No. 1 is still missing.
-2. Danish bondepraktika: search kb.dk's catalogue by hand (automated searches found nothing).
+2. ~~Danish bondepraktika~~: dropped (owner, 2026-12-24); kb.dk can't be searched.
 3. Adalberg: Siedmiu Śpiących is done. Medard is not transcribed on Wikisource, so read it from the Commons scan.
-4. Tõllasepp: check whether DIGAR lets outside readers open it. The record says "Copyrighted until 01.01.2041" and the viewer needs a browser.
+4. ~~Tõllasepp~~: dropped (owner, 2026-12-24); the DIGAR viewer is too broken to use.
 5. ~~Internet Archive terms~~: not needed under the quote-freely instruction.
 
 ---

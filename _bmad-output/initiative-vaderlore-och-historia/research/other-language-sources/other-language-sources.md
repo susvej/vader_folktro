@@ -63,7 +63,7 @@ Three findings drive the answer:
 
 **Lönnrot** (1842; Project Gutenberg #65851, transcribed by Jari Koivisto) has about 25 proverbs naming a saint's day. About ten of them concern weather or season: Perttuli frost, Tuomas snow, Antti/Tuomas winds, Matti, Kynteli. None is a Juhannus weather saying (*medium*: a stem search) [12]. Project Gutenberg says no permission is needed to quote, and citing it is optional [12].
 
-**Wiedemann** (1876; Google scan, NOT_IN_COPYRIGHT) has a küünlapäev saying in Estonian. Many of its other weather beliefs are given only in German paraphrase [11]. The modern *Eesti vanasõnad* edition on folklore.ee has no site licence, and the Estonian Literary Museum only asks for a citation. Its word index lists many calendar-day sayings: küünlapäev on 64 index lines, plus Midsummer, Michaelmas, Martinmas, St Matthias, St George, St Lawrence and St Catherine [24]. Tõllasepp (1920) is protected until 2041 [14], so only short quotes with citation. The Icelandic sources found are modern; *Saga daganna* can be quoted in short excerpts from a printed copy.
+**Wiedemann** (1876; Google scan, NOT_IN_COPYRIGHT) has a küünlapäev saying in Estonian. Many of its other weather beliefs are given only in German paraphrase [11]. The modern *Eesti vanasõnad* edition on folklore.ee has no site licence, and the Estonian Literary Museum only asks for a citation. Its word index lists many calendar-day sayings: küünlapäev on 64 index lines, plus Midsummer, Michaelmas, Martinmas, St Matthias, St George, St Lawrence and St Catherine [24]. Tõllasepp (1920) is protected until 2041 [14], so only short quotes with citation. **Jón Árnason, *Íslenzkar þjóðsögur og æfintýri*** (vol. 2, 1862–64; National Library of Iceland scan on archive.org) has a section "Merkidagar í hverjum mánuði" (pp. 562–564): month-by-month märkesdag weather rules for Pálsmessa, Kyndilmessa (with the verse "Ef í heiði sólin sést / á sjálfa Kyndilmessu"), Matthíasmessa, Marteinsmessa and Christmas, followed by a rhymed month list with Jónsmessa [26]. It replaces *Saga daganna*, for which no printed copy can be had (2026-12-24).
 
 ### French and Polish
 
@@ -89,12 +89,12 @@ The verbatim terms are in the source sheet. In short:
 
 1. **3.2 builds from the six primary collections in the executive summary, plus Müldener** (owner decision 2026-12-24; feeds 3.2 Requirements; spike 6 content volume). Confidence: high for rights labels (checked by the lead) and for content in Wander, Le Roux de Lincy, Reinsberg and Adalberg's Gromnica. Medium for Mau and Lönnrot counts, which are OCR or stem searches.
 2. **Cite the copy named in the sheet**, transcribed from page images. Prefer it over zeno.org, DBNL or unlabelled scans, which carry more conditions or no statement (NFR-LIC-04).
-3. **Owner decided (2026-12-24):** the project is non-commercial, and short quotation of in-copyright works with citation is allowed. Modern works (Tõllasepp, *Eesti vanasõnad*, Hodne, *Saga daganna*) can therefore supply a handful of sayings each.
+3. **Owner decided (2026-12-24):** the project is non-commercial, and short quotation of in-copyright works with citation is allowed. Modern works can therefore supply a handful of sayings each. In practice only *Eesti vanasõnad* is reachable: Tõllasepp's DIGAR viewer is broken, and no printed copy of Hodne or *Saga daganna* can be had (owner, 2026-12-24), Icelandic is covered instead by Jón Árnason (1862–64) [26]. A search on 2026-12-24 for a free Norwegian replacement (archive.org; Storaker's *Tiden i den norske folketro* not found online; lokalhistoriewiki.no unreachable) found nothing better than Aasen.
 
 ## Open questions
 
 1. **Latin calendar verses.** No. 5 was found on archive.org [25]. No. 1 (Reynman, *Wetterbüchlein*) is still missing as a separate scan; check the 1902 Neudrucke volume (bub_gb_cla4AAAAIAAJ), which cites it.
-2. **Danish bondepraktika.** Search kb.dk's catalogue by hand. Automated searches on 2026-12-24 found nothing: LIBRIS has only a catalogue card, and archive.org and Danish Wikisource have no copy.
+2. ~~**Danish bondepraktika.**~~ Closed 2026-12-24: automated searches found nothing (LIBRIS has only a catalogue card; archive.org and Danish Wikisource have no copy), and the owner can't search kb.dk.
 3. **Müldener's death year.** The GND gives "Müldener, Rudolph", born 1829, with no death date. Nothing depends on it.
 4. **Adalberg's Medard entry.** It is not transcribed on Wikisource. Find its djvu page (between 321 and 548) in the Commons scan and read it from the image. Gloger's *Rok polski* is still unchecked. (Siedmiu Śpiących: done [22].)
 5. ~~Polona, Europeana and MDZ terms.~~ Not needed under the owner's quote-freely instruction of 2026-12-24.
@@ -127,6 +127,7 @@ The verbatim terms are in the source sheet. In short:
 | [23] | Adalberg: 331 of the book's pages are transcribed, Medard is not; Commons scan PD-old-70-1923, source WBC Poznań | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Samuel_-_Adalberg_-_Księga_przysłów.djvu) | 2026-06 | 2026-12-24 | high |
 | [24] | *Eesti vanasõnad* word index: küünlapäev, jaani-, mihkli-, mardi-, madise-, jüri-, lauritsa-, kadripäev sayings | [Eesti Kirjandusmuuseum (folklore.ee)](https://www.folklore.ee/rl/pubte/ee/evs/eestivanas6nad_IV_1.pdf) | 2016 | 2026-12-24 | high |
 | [25] | Hellmann (ed.), *Die Bauern-Praktik 1508* (Neudrucke no. 5, 1896): Public Domain Mark; Latin Pauli verse quoted in the introduction | [Internet Archive (Google Books)](https://archive.org/details/bub_gb_fDQ7AQAAIAAJ) | 1896 | 2026-12-24 | high |
+| [26] | Jón Árnason, *Íslenzkar þjóðsögur og æfintýri* vol. 2, "Merkidagar í hverjum mánuði", pp. 562–564; no rights field; authors died 1888/1889 | [Internet Archive (Landsbókasafn)](https://archive.org/details/Islenzkarthjodso000197672v2JonReyk) | 1862–64 | 2026-12-24 | high (OCR read in context) |
 | [21] | Gallica: non-commercial reuse with source line; commercial reuse needs a licence | [BnF Gallica (Wayback)](https://web.archive.org/web/20250102064820/https://gallica.bnf.fr/edit/und/conditions-dutilisation-des-contenus-de-gallica) | 2025-01 | 2026-12-23 | medium (2025 capture) |
 
 ## Staleness map
