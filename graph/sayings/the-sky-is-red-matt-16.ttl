@@ -9,6 +9,11 @@
 @prefix dct:         <http://purl.org/dc/terms/> .
 @prefix agent:       <https://example.org/vaderlore/agent/> .
 @prefix prov:        <http://www.w3.org/ns/prov#> .
+@prefix verdict:     <https://example.org/vaderlore/verdict/> .
+@prefix value:       <https://example.org/vaderlore/verdict-value/> .
+@prefix basis:       <https://example.org/vaderlore/basis/> .
+@prefix tier:        <https://example.org/vaderlore/tier/> .
+@prefix testability: <https://example.org/vaderlore/testability/> .
 @prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
 
 saying:the-sky-is-red-matt-16
@@ -18,6 +23,8 @@ saying:the-sky-is-red-matt-16
     :hasPrimarySource source:king-james-bible ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
     prov:wasDerivedFrom attestation:the-sky-is-red-matt-16-kjv ;
+    :hasTestabilityClass testability:observation ;
+    :hasTruthVerdict verdict:the-sky-is-red-matt-16-vaderlore , verdict:the-sky-is-red-matt-16-loc ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
 
 attestation:the-sky-is-red-matt-16-kjv
@@ -32,3 +39,34 @@ attestation:the-sky-is-red-matt-16-kjv
     :swedishText "Han svarade och sade till dem: När det är kväll säger ni: Det blir vackert väder, för himlen är röd. Och på morgonen: Det blir oväder i dag, för himlen är röd och mulen."@sv ;
     :translatedBy agent:claude ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+# Our verdict (story 2.3), resting on the Library of Congress verdict below.
+verdict:the-sky-is-red-matt-16-vaderlore
+    a :Verdict ;
+    :hasVerdictValue value:stammer-delvis ;
+    :hasBasis basis:external-source ;
+    :hasCondition "vid västliga vindar"@sv , "på mellanbreddgrader"@sv ;
+    prov:wasAttributedTo agent:vaderlore ;
+    dct:date "2026-12-24"^^xsd:date ;
+    # Rests on the Library of Congress verdict, which holds the source and its tier.
+    prov:wasDerivedFrom verdict:the-sky-is-red-matt-16-loc .
+
+# External verdict (story 2.3): the Library of Congress, Science Reference Section, on
+# the red-sky saying (survey row E5). Paraphrased: true within limits, because weather
+# in the mid-latitudes mostly moves with the westerlies. Its basis is assertion with a
+# physical explanation and no data, so :citesData is false. Its date is the page's last
+# update. T2, proposed by Claude and confirmed by the builder on 2026-12-23.
+verdict:the-sky-is-red-matt-16-loc
+    a :Verdict ;
+    :hasVerdictValue value:stammer-delvis ;
+    :hasBasis basis:external-source ;
+    :hasCondition "vid västliga vindar"@sv , "på mellanbreddgrader"@sv ;
+    prov:wasAttributedTo agent:loc-science-reference-section ;
+    dct:date "2024-06-04"^^xsd:date ;
+    :verdictSource source:loc-everyday-mysteries-red-sky ;
+    :hasTier tier:t2 ;
+    :tierReason "Nationalbibliotekets folkbildning, skriven av vetenskapliga referensbibliotekarier; en förklaring, inte ett test."@sv ,
+        "National library outreach by science reference librarians; an explanation, not a test."@en ;
+    :tierConfirmedBy agent:susanne ;   # confirmed 2026-12-23 (survey-table.md, row E5)
+    :accessedOn "2026-12-23"^^xsd:date ;
+    :citesData false .

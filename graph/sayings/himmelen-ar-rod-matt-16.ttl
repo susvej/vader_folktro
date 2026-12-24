@@ -5,8 +5,13 @@
 @prefix saying:      <https://example.org/vaderlore/saying/> .
 @prefix attestation: <https://example.org/vaderlore/attestation/> .
 @prefix source:      <https://example.org/vaderlore/source/> .
+@prefix agent:       <https://example.org/vaderlore/agent/> .
 @prefix dct:         <http://purl.org/dc/terms/> .
 @prefix prov:        <http://www.w3.org/ns/prov#> .
+@prefix verdict:     <https://example.org/vaderlore/verdict/> .
+@prefix value:       <https://example.org/vaderlore/verdict-value/> .
+@prefix basis:       <https://example.org/vaderlore/basis/> .
+@prefix testability: <https://example.org/vaderlore/testability/> .
 @prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
 
 saying:himmelen-ar-rod-matt-16
@@ -17,6 +22,8 @@ saying:himmelen-ar-rod-matt-16
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
     :variantOf saying:the-sky-is-red-matt-16 ;
     prov:wasDerivedFrom attestation:himmelen-ar-rod-matt-16-bibeln-1917 ;
+    :hasTestabilityClass testability:observation ;
+    :hasTruthVerdict verdict:himmelen-ar-rod-matt-16-vaderlore ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
 
 attestation:himmelen-ar-rod-matt-16-bibeln-1917
@@ -29,3 +36,15 @@ attestation:himmelen-ar-rod-matt-16-bibeln-1917
     # The original is Swedish, so no :swedishText is needed.
     :originalText "Men han svarade och sade till dem: »Om aftonen sägen I: 'Det bliver klart väder, ty himmelen är röd', och om morgonen: 'Det bliver oväder i dag, ty himmelen är mulen och röd.'"@sv ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+# Our verdict (story 2.3). It rests on the Library of Congress verdict on the English
+# wording of the same Matthew 16 saying (sayings/the-sky-is-red-matt-16.ttl).
+verdict:himmelen-ar-rod-matt-16-vaderlore
+    a :Verdict ;
+    :hasVerdictValue value:stammer-delvis ;
+    :hasBasis basis:external-source ;
+    :hasCondition "vid västliga vindar"@sv , "på mellanbreddgrader"@sv ;
+    prov:wasAttributedTo agent:vaderlore ;
+    dct:date "2026-12-24"^^xsd:date ;
+    # Rests on the Library of Congress verdict, which holds the source and its tier.
+    prov:wasDerivedFrom verdict:the-sky-is-red-matt-16-loc .

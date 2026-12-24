@@ -113,3 +113,11 @@ def variants_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[UR
     found = set(graph.objects(saying, variant_of)) | set(graph.subjects(variant_of, saying))
     found.discard(saying)
     return {v for v in found if isinstance(v, URIRef)}
+
+
+def verdicts_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[URIRef]:
+    """The verdicts on ``saying`` (``:hasTruthVerdict``): ours, external ones and others,
+    each its own node with value, basis, attribution and date (FR-KG-05, FR-TST-11).
+    ``base`` defaults to the configured base, matching what ``load()`` returns.
+    """
+    return {v for v in graph.objects(saying, vocab(base).hasTruthVerdict) if isinstance(v, URIRef)}

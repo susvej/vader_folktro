@@ -1,5 +1,5 @@
-"""Tests for the loader and build check: one per I/O matrix row of story 2.2,
-the real graph, and the verify case. Fixture graphs are validated with the real
+"""Tests for the loader and build check: one per I/O matrix row of stories 2.2
+and 2.3, the real graph, and the verify cases. Fixture graphs are validated with the real
 shapes in graph/shapes/."""
 
 from pathlib import Path
@@ -7,11 +7,11 @@ from pathlib import Path
 import shutil
 
 import pytest
-from rdflib import Graph, Literal, URIRef
-from rdflib.namespace import DCTERMS
+from rdflib import RDF, Graph, Literal, Namespace, URIRef
+from rdflib.namespace import DCTERMS, PROV, SKOS
 
 from vaderlore.check import check, check_graph, main
-from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, LoadedGraph, load, variants_of, vocab
+from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, LoadedGraph, load, variants_of, verdicts_of, vocab
 
 FIXTURES = Path(__file__).parent / "fixtures"
 SHAPES = GRAPH_DIR / "shapes"
@@ -100,7 +100,7 @@ def test_incomplete_attestation_fails_naming_the_node(fixture, missing):
 def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
-    assert capsys.readouterr().out.startswith("OK: 2 sayings, 2 attestations, 2 sources")
+    assert capsys.readouterr().out.startswith("OK: 2 sayings, 2 attestations, 3 sources, 3 verdicts")
 
 
 def test_real_graph_variants_are_symmetric():
@@ -182,3 +182,275 @@ def test_check_graph_fails_without_shapes():
     loaded = load(FIXTURES / "missing-licence", SHAPES)
     problems = check_graph(LoadedGraph(data=loaded.data, shapes=Graph(), base=loaded.base))
     assert [p.rule for p in problems] == ["shapes"]
+
+
+# =========================================================================================
+# Story 2.3: verdicts, external verdicts and test descriptions
+# =========================================================================================
+
+SH = Namespace("http://www.w3.org/ns/shacl#")
+
+
+def verdict_summary(loaded, verdict):
+    """Value, basis, attribution and conditions of a verdict, as local names."""
+    v = vocab(loaded.base)
+    g = loaded.data
+
+    def local(node):
+        return str(node)[len(loaded.base):]
+
+    return {
+        "value": local(g.value(verdict, v.hasVerdictValue)),
+        "basis": local(g.value(verdict, v.hasBasis)),
+        "attributed_to": local(g.value(verdict, PROV.wasAttributedTo)),
+        "tier": local(g.value(verdict, v.hasTier)) if g.value(verdict, v.hasTier) else None,
+        "conditions": {str(c) for c in g.objects(verdict, v.hasCondition)},
+    }
+
+
+# --- FR-TST-11: two verdicts ---------------------------------------------------------------
+
+def test_saying_with_our_verdict_and_an_external_verdict_returns_both():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    found = {verdict_summary(loaded, x)["attributed_to"]: verdict_summary(loaded, x)
+             for x in verdicts_of(loaded.data, iri(loaded, "saying/red-en"))}
+    assert set(found) == {"agent/ours", "agent/a"}
+    assert found["agent/ours"]["basis"] == "basis/own-test"
+    assert found["agent/a"]["basis"] == "basis/external-source"
+    assert all(s["value"] == "verdict-value/stammer-delvis" for s in found.values())
+    assert check_graph(loaded) == []
+
+
+# --- FR-TST-04: value outside the scheme ---------------------------------------------------
+
+def test_verdict_value_outside_the_scheme_fails_naming_the_verdict():
+    problems = run("verdict-value-outside-scheme")
+    assert failing_nodes(problems) == {"verdict:red-en-ours"}
+    assert any(":hasVerdictValue" in p.message for p in problems)
+
+
+# --- FR-TST-02: unconfirmed tier -----------------------------------------------------------
+
+def test_tier_without_a_confirming_person_fails_naming_the_verdict():
+    problems = run("tier-unconfirmed")
+    assert failing_nodes(problems) == {"verdict:red-en-ext"}
+    assert any(":tierConfirmedBy" in p.message for p in problems)
+
+
+# --- FR-TST-02: incomplete external verdict ------------------------------------------------
+
+@pytest.mark.parametrize(
+    "fixture, missing",
+    [
+        ("external-verdict-no-source", ":verdictSource"),
+        ("external-verdict-no-tier-reason", ":tierReason"),
+        ("external-verdict-no-accessed", ":accessedOn"),
+        ("external-verdict-no-cites-data", ":citesData"),
+    ],
+)
+def test_incomplete_external_verdict_fails_naming_the_verdict(fixture, missing):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {"verdict:red-en-ext"}
+    assert any(missing in p.message for p in problems)
+
+
+def test_tier_confirmed_by_a_software_agent_fails_naming_the_verdict():
+    problems = run("tier-confirmed-by-software")
+    assert failing_nodes(problems) == {"verdict:red-en-ext"}
+    assert any(":tierConfirmedBy" in p.message for p in problems)
+
+
+def _add_external_basis_verdict(loaded, derived_from=None):
+    """Add verdict:red-en-derived on red-en: basis external source, none of the fields."""
+    v = vocab(loaded.base)
+    verdict = iri(loaded, "verdict/red-en-derived")
+    g = loaded.data
+    g.add((iri(loaded, "saying/red-en"), v.hasTruthVerdict, verdict))
+    g.add((verdict, RDF.type, v.Verdict))
+    g.add((verdict, v.hasVerdictValue, iri(loaded, "verdict-value/stammer-delvis")))
+    g.add((verdict, v.hasBasis, iri(loaded, "basis/external-source")))
+    g.add((verdict, PROV.wasAttributedTo, iri(loaded, "agent/ours")))
+    g.add((verdict, DCTERMS.date, Literal("2026-12-24", datatype=URIRef("http://www.w3.org/2001/XMLSchema#date"))))
+    if derived_from is not None:
+        g.add((verdict, PROV.wasDerivedFrom, iri(loaded, derived_from)))
+    return verdict
+
+
+def test_our_verdict_derived_from_a_complete_external_verdict_passes():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    _add_external_basis_verdict(loaded, derived_from="verdict/red-en-ext")
+    assert check_graph(loaded) == []
+
+
+@pytest.mark.parametrize("derived_from", [None, "verdict/red-en-ours"])
+def test_external_basis_with_neither_fields_nor_external_verdict_fails_naming_it(derived_from):
+    # verdict/red-en-ours is a verdict, but on our own test, so it does not count.
+    loaded = load(FIXTURES / "valid", SHAPES)
+    _add_external_basis_verdict(loaded, derived_from=derived_from)
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"verdict:red-en-derived"}
+    assert any(":verdictSource" in p.message for p in problems)
+
+
+def test_external_fields_are_not_required_when_the_basis_is_not_external():
+    # verdict:red-en-ours (own test) and verdict:red-sv-ours (observation) have none of them.
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    for local in ("verdict/red-en-ours", "verdict/red-sv-ours"):
+        assert loaded.data.value(iri(loaded, local), v.verdictSource) is None
+    assert check_graph(loaded) == []
+
+
+# --- FR-TST-06: two classes, or none -------------------------------------------------------
+
+@pytest.mark.parametrize("fixture", ["testability-two-classes", "testability-none"])
+def test_saying_without_exactly_one_testability_class_fails_naming_the_saying(fixture):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {"saying:red-en"}
+    assert any(":hasTestabilityClass" in p.message for p in problems)
+
+
+# --- FR-KG-05: incomplete verdict ----------------------------------------------------------
+
+@pytest.mark.parametrize(
+    "fixture, missing",
+    [
+        ("verdict-no-value", ":hasVerdictValue"),
+        ("verdict-no-basis", ":hasBasis"),
+        ("verdict-no-attribution", "prov:wasAttributedTo"),
+        ("verdict-no-date", "dct:date"),
+    ],
+)
+def test_incomplete_verdict_fails_naming_the_verdict(fixture, missing):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {"verdict:red-en-ours"}
+    assert any(missing in p.message for p in problems)
+
+
+# --- FR-KG-05: zero, one and two conditions ------------------------------------------------
+
+def test_verdicts_with_zero_one_and_two_conditions_pass():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    counts = {
+        local: len(list(loaded.data.objects(iri(loaded, local), v.hasCondition)))
+        for local in ("verdict/red-sv-ours", "verdict/red-en-ext", "verdict/red-en-ours")
+    }
+    assert counts == {"verdict/red-sv-ours": 0, "verdict/red-en-ext": 1, "verdict/red-en-ours": 2}
+    assert check_graph(loaded) == []
+
+
+def test_condition_not_in_swedish_fails_naming_the_verdict():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    verdict = iri(loaded, "verdict/red-en-ours")
+    loaded.data.add((verdict, vocab(loaded.base).hasCondition, Literal("with westerly winds", lang="en")))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"verdict:red-en-ours"}
+
+
+# --- Test method (minimal) -----------------------------------------------------------------
+
+def test_test_method_without_a_description_fails_naming_it():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    method = iri(loaded, "test-method/red-watch")
+    loaded.data.remove((method, vocab(loaded.base).hasDescription, None))
+    assert failing_nodes(check_graph(loaded)) == {"testmethod:red-watch"}
+
+
+# --- The schemes ---------------------------------------------------------------------------
+
+def _scheme_members(loaded, scheme_local):
+    return set(loaded.data.subjects(SKOS.inScheme, iri(loaded, scheme_local)))
+
+
+def _sh_in_values(loaded, path_local):
+    """The sh:in list on the property shape for a path (in any shape)."""
+    path = vocab(loaded.base)[path_local]
+    for prop in loaded.shapes.subjects(SH.path, path):
+        lst = loaded.shapes.value(prop, SH["in"])
+        if lst is not None:
+            return set(loaded.shapes.items(lst))
+    raise AssertionError(f"no sh:in for :{path_local}")
+
+
+def test_verdict_scale_has_exactly_the_four_values():
+    loaded = load()
+    values = _scheme_members(loaded, "scheme/verdict-values")
+    labels = {str(label) for c in values for label in loaded.data.objects(c, SKOS.prefLabel)
+              if label.language == "sv"}
+    assert labels == {"Stämmer", "Stämmer delvis", "Stämmer inte", "Kan ej avgöras"}
+
+
+@pytest.mark.parametrize(
+    "scheme, path, size",
+    [
+        ("scheme/verdict-values", "hasVerdictValue", 4),
+        ("scheme/bases", "hasBasis", 3),
+        ("scheme/tiers", "hasTier", 3),
+        ("scheme/testability-classes", "hasTestabilityClass", 4),
+    ],
+)
+def test_shapes_allow_exactly_the_scheme_concepts(scheme, path, size):
+    loaded = load()
+    members = _scheme_members(loaded, scheme)
+    assert len(members) == size
+    assert _sh_in_values(loaded, path) == members
+    for concept in members:
+        assert (concept, RDF.type, SKOS.Concept) in loaded.data
+        assert {l.language for l in loaded.data.objects(concept, SKOS.prefLabel)} == {"sv", "en"}
+
+
+# --- The verify case (story 2.3) -----------------------------------------------------------
+
+def test_verify_case_red_sky_sayings_carry_their_verdicts():
+    loaded = load()
+    conditions = {"vid västliga vindar", "på mellanbreddgrader"}
+    en = iri(loaded, "saying/the-sky-is-red-matt-16")
+    sv = iri(loaded, "saying/himmelen-ar-rod-matt-16")
+
+    en_verdicts = {verdict_summary(loaded, x)["attributed_to"]: verdict_summary(loaded, x)
+                   for x in verdicts_of(loaded.data, en)}
+    assert set(en_verdicts) == {"agent/vaderlore", "agent/loc-science-reference-section"}
+    external = en_verdicts["agent/loc-science-reference-section"]
+    assert external["tier"] == "tier/t2"
+    assert external["basis"] == "basis/external-source"
+    assert external["conditions"] == conditions
+    ours = en_verdicts["agent/vaderlore"]
+    assert ours["basis"] == "basis/external-source"
+    assert ours["conditions"] == conditions
+
+    (sv_verdict,) = verdicts_of(loaded.data, sv)
+    sv_ours = verdict_summary(loaded, sv_verdict)
+    assert sv_ours["attributed_to"] == "agent/vaderlore"
+    assert sv_ours["basis"] == "basis/external-source"
+    assert sv_ours["conditions"] == conditions
+
+    v = vocab(loaded.base)
+    for saying in (en, sv):
+        assert loaded.data.value(saying, v.hasTestabilityClass) == iri(loaded, "testability/observation")
+    external_iri = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
+    assert loaded.data.value(external_iri, v.tierConfirmedBy) == iri(loaded, "agent/susanne")
+    # Our verdicts keep no copy of the tier assessment; they rest on the external verdict.
+    for verdict in (verdicts_of(loaded.data, en) - {external_iri}) | {sv_verdict}:
+        assert loaded.data.value(verdict, PROV.wasDerivedFrom) == external_iri
+        assert loaded.data.value(verdict, v.hasTier) is None
+    assert check_graph(loaded) == []
+
+
+def test_real_sayings_carry_no_ordagrant_or_testbart_until_tested():
+    loaded = load()
+    v = vocab(loaded.base)
+    assert not set(loaded.data.subject_objects(v.literalClaim))
+    assert not set(loaded.data.subject_objects(v.testableClaim))
+
+
+def test_verify_case_removing_the_tier_confirmation_fails_naming_the_verdict():
+    loaded = load()
+    external = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
+    loaded.data.remove((external, vocab(loaded.base).tierConfirmedBy, None))
+    # Our verdicts rest on it, so they fail too: the external verdict is no longer complete.
+    assert failing_nodes(check_graph(loaded)) == {
+        "verdict:the-sky-is-red-matt-16-loc",
+        "verdict:the-sky-is-red-matt-16-vaderlore",
+        "verdict:himmelen-ar-rod-matt-16-vaderlore",
+    }

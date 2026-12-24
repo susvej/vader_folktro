@@ -1,0 +1,117 @@
+# Fixture (story 2.3): saying:red-en has two testability classes (FR-TST-06)
+# Fixture: a valid pair; sv asserted :variantOf en only; two English topics each (FR-KG-03, FR-KG-04).
+# Story 2.3: one testability class each (FR-TST-06); red-en has our verdict (own test, two
+# conditions) and an external verdict (one condition) (FR-TST-11, FR-TST-02); red-sv has
+# our verdict by observation (no condition) (FR-KG-05); red-en has a test method.
+# The matrix fixtures of story 2.3 are this file with one change each.
+@prefix :            <https://example.org/vaderlore/> .
+@prefix saying:      <https://example.org/vaderlore/saying/> .
+@prefix attestation: <https://example.org/vaderlore/attestation/> .
+@prefix source:      <https://example.org/vaderlore/source/> .
+@prefix agent:       <https://example.org/vaderlore/agent/> .
+@prefix dct:         <http://purl.org/dc/terms/> .
+@prefix prov:        <http://www.w3.org/ns/prov#> .
+@prefix rdfs:        <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix testability: <https://example.org/vaderlore/testability/> .
+@prefix verdict:     <https://example.org/vaderlore/verdict/> .
+@prefix testmethod:  <https://example.org/vaderlore/test-method/> .
+@prefix value:       <https://example.org/vaderlore/verdict-value/> .
+@prefix basis:       <https://example.org/vaderlore/basis/> .
+@prefix tier:        <https://example.org/vaderlore/tier/> .
+@prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
+
+source:s
+    a :Source ;
+    :hasTitle "Fixture source"@en ;
+    dct:source <https://example.org/copy> ;
+    prov:wasAttributedTo agent:a ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+agent:a a prov:Agent ; rdfs:label "Fixture agent"@en .
+
+saying:red-en
+    a :Saying ;
+    :hasTestabilityClass testability:observation , testability:historical-data ;
+    :hasID "red-en"^^xsd:token ;
+    :hasText "Red sky."@en ;
+    :hasPrimarySource source:s ;
+    :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
+    prov:wasDerivedFrom attestation:red-en ;
+    :literalClaim "Röd himmel ger vackert väder."@sv ;
+    :testableClaim "Efter röd kvällshimmel blir det oftare uppehåll."@sv ;
+    :hasTruthVerdict verdict:red-en-ours , verdict:red-en-ext ;
+    :hasPossibleTestMethod testmethod:red-watch ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+saying:red-sv
+    a :Saying ;
+    :hasTestabilityClass testability:observation ;
+    :hasID "red-sv"^^xsd:token ;
+    :hasText "Röd himmel."@sv ;
+    :hasPrimarySource source:s ;
+    :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
+    prov:wasDerivedFrom attestation:red-sv ;
+    :hasTruthVerdict verdict:red-sv-ours ;
+    :variantOf saying:red-en ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+attestation:red-en
+    a :Attestation ;
+    :attests saying:red-en ;
+    :hasSource source:s ;
+    prov:wasDerivedFrom source:s ;
+    :locator "p. 1"@en ;
+    :attestedDate "1900"^^xsd:gYear ;
+    :originalText "Red sky."@en ;
+    :swedishText "Röd himmel."@sv ;
+    :translatedBy agent:a ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/>
+    .
+
+attestation:red-sv
+    a :Attestation ;
+    :attests saying:red-sv ;
+    :hasSource source:s ;
+    prov:wasDerivedFrom source:s ;
+    :locator "p. 1"@en ;
+    :attestedDate "1900"^^xsd:gYear ;
+    :originalText "Röd himmel."@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/>
+    .
+
+agent:ours a prov:Agent ; rdfs:label "Fixture site"@sv .
+agent:person a prov:Agent , prov:Person ; rdfs:label "Fixture person"@sv .
+
+verdict:red-en-ours
+    a :Verdict ;
+    :hasVerdictValue value:stammer-delvis ;
+    :hasBasis basis:own-test ;
+    :hasCondition "vid västliga vindar"@sv ;
+    :hasCondition "på mellanbreddgrader"@sv ;
+    prov:wasAttributedTo agent:ours ;
+    dct:date "2026-12-24"^^xsd:date .
+
+verdict:red-en-ext
+    a :Verdict ;
+    :hasVerdictValue value:stammer-delvis ;
+    :hasBasis basis:external-source ;
+    :hasCondition "vid västliga vindar"@sv ;
+    prov:wasAttributedTo agent:a ;
+    dct:date "2024-06-04"^^xsd:date ;
+    :verdictSource source:s ;
+    :hasTier tier:t2 ;
+    :tierReason "Ett bibliotek."@sv , "A library."@en ;
+    :tierConfirmedBy agent:person ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    :citesData false .
+
+verdict:red-sv-ours
+    a :Verdict ;
+    :hasVerdictValue value:kan-ej-avgoras ;
+    :hasBasis basis:observation ;
+    prov:wasAttributedTo agent:ours ;
+    dct:date "2026-12-24"^^xsd:date .
+
+testmethod:red-watch
+    a :TestMethod ;
+    :hasDescription "Titta på himlen varje kväll."@sv .

@@ -143,6 +143,7 @@ def counts(loaded: LoadedGraph) -> dict[str, int]:
         "sayings": len(set(loaded.data.subjects(RDF.type, v.Saying))),
         "attestations": len(set(loaded.data.subjects(RDF.type, v.Attestation))),
         "sources": len(set(loaded.data.subjects(RDF.type, v.Source))),
+        "verdicts": len(set(loaded.data.subjects(RDF.type, v.Verdict))),
         "triples": len(loaded.data),
     }
 
@@ -174,7 +175,7 @@ def main(argv: list[str] | None = None) -> int:
     c = counts(loaded)
     print(
         f"OK: {c['sayings']} sayings, {c['attestations']} attestations, "
-        f"{c['sources']} sources, {c['triples']} triples ({len(loaded.files)} files)"
+        f"{c['sources']} sources, {c['verdicts']} verdicts, {c['triples']} triples ({len(loaded.files)} files)"
     )
     return 0
 

@@ -1,4 +1,5 @@
-# Agents who made or checked content in this graph (translators, checkers).
+# Agents who made or checked content in this graph (translators, checkers, the site
+# and the builder, who own verdicts and confirm tiers).
 # Agents behind a source's work sit in that source's file.
 
 @prefix agent: <https://example.org/vaderlore/agent/> .
@@ -8,3 +9,14 @@
 agent:claude
     a prov:Agent , prov:SoftwareAgent ;
     rdfs:label "Claude (AI-assistent från Anthropic)"@sv , "Claude (AI assistant by Anthropic)"@en .
+
+# The site itself: "our" verdicts are attributed to it (story 2.3, builder's decision
+# 2026-12-24). The name is the working title until the site has a name (OQ-09).
+agent:vaderlore
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Väderlore"@sv , "Väderlore"@en .
+
+# The builder, by first name: confirms credibility tiers (FR-TST-02) and checks content.
+agent:susanne
+    a prov:Agent , prov:Person ;
+    rdfs:label "Susanne"@sv , "Susanne"@en .

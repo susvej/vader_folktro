@@ -9,11 +9,12 @@ generated from these files at build time.
 
 | Path | What it holds |
 |---|---|
-| `graph/ontology/vaderlore.ttl` | Classes and properties: `:Saying`, `:Source`, `:Attestation` and their properties |
+| `graph/ontology/vaderlore.ttl` | Classes and properties: `:Saying`, `:Source`, `:Attestation`, `:Verdict`, `:TestMethod` and their properties |
+| `graph/schemes/verdicts.ttl` | SKOS schemes: the four verdict values, the bases, the tiers T1–T3 and the four testability classes |
 | `graph/shapes/shapes.ttl` | SHACL shapes the build check validates against (configuration, not content) |
-| `graph/sayings/` | One file per saying, together with its attestations |
+| `graph/sayings/` | One file per saying, together with its attestations and verdicts |
 | `graph/sources/` | One file per source, together with the agent behind the work |
-| `graph/agents/agents.ttl` | Agents who made or checked content, such as translators |
+| `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who confirms tiers) |
 | `src/vaderlore/` | The loader (`graph.py`) and the build check (`check.py`) |
 | `tests/` | Tests and small fixture graphs |
 
@@ -39,7 +40,12 @@ naming the node, and exits 1. It checks:
   primary source, at least one topic, a licence and provenance; every attestation has
   its source, locator, year, original wording and, when the original is not Swedish,
   a Swedish translation with who translated it; every source has a title, the copy
-  consulted, a licence and the agent behind it;
+  consulted, a licence and the agent behind it; every saying has exactly one
+  testability class; every verdict has a value from the four-value scale, a basis, an
+  attribution and a date, and its conditions are Swedish text; a verdict whose basis is
+  an external source also has its source, tier, tier reason, date accessed and
+  cites-data flag, or rests (`prov:wasDerivedFrom`) on an external verdict that has
+  them; and every tier names the person (`prov:Person`) who confirmed it;
 - that every `:hasID` is unique across the graph;
 - that every text literal carries a language tag (`"..."@sv`, `"..."@en`). Typed
   values such as `"1917"^^xsd:gYear` and IRIs are exempt, and so is `graph/shapes/`.
@@ -67,6 +73,45 @@ Run the tests with `uv run pytest -q`.
 5. Copy the existing red-sky files (`graph/sayings/the-sky-is-red-matt-16.ttl` and
    `graph/sayings/himmelen-ar-rod-matt-16.ttl`) as templates.
 6. Run `uv run vaderlore-check` and fix what it names.
+
+## Adding a verdict
+
+A verdict is its own node, `verdict:<saying-id>-<whose>`, in the saying's file, linked
+from the saying with `:hasTruthVerdict`. A saying can have several: ours, SMHI's,
+Kerstin's. The red-sky files are the template.
+
+1. **Every verdict** has `:hasVerdictValue` (`value:stammer`, `value:stammer-delvis`,
+   `value:stammer-inte` or `value:kan-ej-avgoras`), `:hasBasis` (`basis:own-test`,
+   `basis:external-source` or `basis:observation`), `prov:wasAttributedTo` the agent whose
+   verdict it is (`agent:vaderlore` for ours) and `dct:date` (`xsd:date`). Add zero or
+   more `:hasCondition "..."@sv`, one literal per condition, such as
+   `"vid västliga vindar"@sv , "på mellanbreddgrader"@sv`. A condition must be supported
+   by a source.
+2. **An external verdict** (SMHI's, the Library of Congress's) has basis
+   `basis:external-source` and is attributed to the publisher. It also gives
+   `:verdictSource` (a `:Source` in `graph/sources/`, with its licence and publisher;
+   a web page with no open licence gets
+   `<http://rightsstatements.org/vocab/CNE/1.0/>`), `:hasTier` (`tier:t1`–`tier:t3`),
+   `:tierReason` (`@sv` and/or `@en`: who stands behind the source and what kind of work
+   it is), `:tierConfirmedBy` (the person who confirmed the tier, typed `prov:Person`:
+   never an AI agent, and never decided from the URL alone), `:accessedOn` (`xsd:date`)
+   and `:citesData` (`true` if the source cites data, `false` if it only asserts). Link and paraphrase
+   the source; never copy its text.
+3. **Our verdict resting on an external verdict** also has basis `basis:external-source`,
+   but instead of repeating those fields it gives `prov:wasDerivedFrom` the external
+   verdict, so the tier assessment is kept in one place. The check accepts a verdict
+   with external basis when it has either all the fields or `prov:wasDerivedFrom` a
+   complete external verdict.
+4. **On the saying**, set exactly one `:hasTestabilityClass` (`testability:historical-data`,
+   `testability:observation`, `testability:prior-work` or `testability:not-testable`).
+   Only once the saying has been tested, add `:literalClaim` (Ordagrant) and `:testableClaim`
+   (Testbart), each one Swedish text `@sv`. A minimal test description is a
+   `:TestMethod` with `:hasDescription "..."@sv`, linked with `:hasPossibleTestMethod`.
+5. Run `uv run vaderlore-check` and fix what it names.
+
+The values are SKOS concepts in `graph/schemes/verdicts.ttl`. The shapes list the
+allowed concepts with `sh:in`, so a new concept goes into both files (a test checks
+that they agree).
 
 **Every content change is a git commit.** The repository is the master copy of the
 content; a change that is not committed does not exist.

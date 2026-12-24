@@ -1,7 +1,10 @@
-# Väderlore ontology: sayings, sources and attestations (story 2.2).
+# Väderlore ontology: sayings, sources and attestations (story 2.2), verdicts,
+# external verdicts and test descriptions (story 2.3).
 #
-# Scope: only what story 2.2 needs. Verdict nodes and the verdict scale come in 2.3,
-# the event class, dates and climate periods in 2.4. The directional :derivedFrom is
+# Scope: only what stories 2.2 and 2.3 need. The verdict scale, bases, tiers and
+# testability classes are SKOS schemes in graph/schemes/verdicts.ttl. The event class,
+# dates and climate periods come in 2.4; statistical tests and derived results in
+# epic 5; test recipes and observation protocols in epic 4. The directional :derivedFrom is
 # deliberately absent (epic-later-ideas).
 #
 # The IRI base https://example.org/vaderlore/ is a placeholder (OQ-09). It is set in
@@ -22,8 +25,8 @@
 <https://example.org/vaderlore/ontology>
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
-    rdfs:comment "Sayings, their sources and first-hand attestations, and the hooks for verdicts and topics. Story 2.2."@en ;
-    owl:versionInfo "0.1.0 (approved at the modelling review, 2026-12-24)"@en .
+    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3)."@en ;
+    owl:versionInfo "0.2.0 (story 2.3, 2026-12-24; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -84,7 +87,8 @@
     a owl:ObjectProperty ;
     rdfs:domain :Saying ;
     rdfs:label "har sanningsbedömning"@sv , "has truth verdict"@en ;
-    rdfs:comment "Hook for a verdict node. The verdict class, its range and the four-value scale are defined in story 2.3 (FR-KG-05)."@en .
+    rdfs:range :Verdict ;
+    rdfs:comment "A verdict on whether the saying holds. A saying may have several, with different attributions: ours, SMHI's, Kerstin's (FR-TST-11)."@en .
 
 :hasTruthComment
     a owl:DatatypeProperty ;
@@ -97,7 +101,8 @@
     a owl:ObjectProperty ;
     rdfs:domain :Saying ;
     rdfs:label "har möjlig testmetod"@sv , "has possible test method"@en ;
-    rdfs:comment "Hook for a test description (recipe or observation protocol). Its range is defined in story 2.3 (FR-TST-08)."@en .
+    rdfs:range :TestMethod ;
+    rdfs:comment "A test description. In story 2.3 a minimal :TestMethod with a description; recipes and observation protocols come in epic 4 (FR-TST-08)."@en .
 
 :variantOf
     a owl:ObjectProperty , owl:SymmetricProperty ;
@@ -105,6 +110,27 @@
     rdfs:range :Saying ;
     rdfs:label "variant av"@sv , "variant of"@en ;
     rdfs:comment "Two sayings are variants of each other, across or within a language. Symmetric, so neither saying nor language is asserted as the older one or the origin (FR-KG-03). Asserting one direction is enough; the loader computes the other, with no reasoner."@en .
+
+:hasTestabilityClass
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har testbarhetsklass"@sv , "has testability class"@en ;
+    rdfs:comment "How the saying can be tested: one of the four concepts in the testability-class scheme (graph/schemes/verdicts.ttl). Every saying has exactly one (FR-TST-06)."@en .
+
+:literalClaim
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "ordagrant"@sv , "literal claim"@en ;
+    rdfs:comment "Ordagrant: what the saying claims, taken literally, written in Swedish (@sv). Shown next to :testableClaim on each tested saying, since sayings are not tested word for word (FR-TST-05)."@en .
+
+:testableClaim
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "testbart"@sv , "testable claim"@en ;
+    rdfs:comment "Testbart: the testable claim we actually check, written in Swedish (@sv) (FR-TST-05)."@en .
 
 # ---------------------------------------------------------------------------------------
 # Source properties: bibliographic data (FR-KG-02)
@@ -137,10 +163,10 @@
 
 :accessedOn
     a owl:DatatypeProperty ;
-    rdfs:domain :Source ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Source :Verdict ) ] ;
     rdfs:range xsd:date ;
     rdfs:label "konsulterad"@sv , "accessed on"@en ;
-    rdfs:comment "The date the online copy given by dct:source was consulted to check the wording."@en .
+    rdfs:comment "On a :Source, the date the online copy given by dct:source was consulted to check the wording. On an external verdict, the date its source was read (FR-TST-01). The domain was widened from :Source in story 2.3."@en .
 
 # ---------------------------------------------------------------------------------------
 # Attestation properties (FR-KG-06, FR-CNT-05)
@@ -238,4 +264,94 @@
     a owl:ObjectProperty ;
     rdfs:range sosa:Observation ;
     rdfs:label "stöds av"@sv , "supported by"@en ;
-    rdfs:comment "Links a verdict to a derived result that supports it. Its domain, the verdict class, comes in story 2.3."@en .
+    rdfs:domain :Verdict ;
+    rdfs:comment "Links a verdict to a derived result that supports it (FR-KG-11). First used in epic 5."@en .
+
+# ---------------------------------------------------------------------------------------
+# Verdicts (story 2.3: FR-KG-05, FR-TST-01, FR-TST-02, FR-TST-04, FR-TST-09, FR-TST-11)
+#
+# One :Verdict class. "External" is a basis value (basis:external-source), not a
+# subclass. Who a verdict belongs to (ours, SMHI's, Kerstin's) is its attribution,
+# prov:wasAttributedTo. Also used on a :Verdict: dct:date (xsd:date, the date of the
+# verdict) and :accessedOn (on an external verdict, when its source was read).
+# ---------------------------------------------------------------------------------------
+
+:Verdict
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Bedömning"@sv , "Verdict"@en ;
+    rdfs:comment "A verdict on whether a saying holds, as its own node: its value, basis, zero or more conditions, attribution and date (FR-KG-05). A verdict whose basis is an external source also records the source, its credibility tier with a reason and the person who confirmed the tier, the date accessed and whether it cites data (FR-TST-01, FR-TST-02), unless it is prov:wasDerivedFrom an external verdict that records them, as our verdict resting on another's does."@en .
+
+:hasVerdictValue
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har bedömningsvärde"@sv , "has verdict value"@en ;
+    rdfs:comment "One of the four values of the verdict scale: Stämmer, Stämmer delvis, Stämmer inte, Kan ej avgöras (FR-TST-04, OQ-01)."@en .
+
+:hasBasis
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har grund"@sv , "has basis"@en ;
+    rdfs:comment "What the verdict rests on: our own test, an external source or observation (FR-KG-05, INV-1)."@en .
+
+:hasCondition
+    a owl:DatatypeProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har villkor"@sv , "has condition"@en ;
+    rdfs:comment "A condition under which the verdict holds, such as a season or wind direction, as free Swedish text (@sv). Zero or more per verdict, one literal per condition (FR-TST-09). May become a fixed list later (builder's decision, 2026-12-24)."@en .
+
+:verdictSource
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:domain :Verdict ;
+    rdfs:range :Source ;
+    rdfs:label "bedömningens källa"@sv , "verdict source"@en ;
+    rdfs:comment "The source an external verdict comes from, such as a web page. Its licence and publisher are on the :Source (INV-1, INV-2)."@en .
+
+:hasTier
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har trovärdighetsnivå"@sv , "has tier"@en ;
+    rdfs:comment "The credibility tier of an external verdict's source, T1-T3. A person confirms it (:tierConfirmedBy); it is never inferred from the domain name or URL (FR-TST-02)."@en .
+
+:tierReason
+    a owl:DatatypeProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range rdf:langString ;
+    rdfs:label "skäl för nivå"@sv , "tier reason"@en ;
+    rdfs:comment "Why the source has its tier: who stands behind it and what kind of work it is, in Swedish and/or English (FR-TST-02)."@en .
+
+:tierConfirmedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range prov:Person ;
+    rdfs:label "nivå bekräftad av"@sv , "tier confirmed by"@en ;
+    rdfs:comment "The person (the builder or Kerstin) who confirmed the tier. A prov:Person: an LLM may propose a tier but never confirm it (FR-TST-02)."@en .
+
+:citesData
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "hänvisar till data"@sv , "cites data"@en ;
+    rdfs:comment "Whether the external source cites data for its verdict (true) or only asserts it (false) (FR-TST-01)."@en .
+
+# ---------------------------------------------------------------------------------------
+# Test descriptions (story 2.3, minimal; recipes and protocols come in epic 4)
+# ---------------------------------------------------------------------------------------
+
+:TestMethod
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Testmetod"@sv , "Test method"@en ;
+    rdfs:comment "A description of how a saying could be tested. Minimal for now: a description only. Test recipes and observation protocols, with feasibility by season and age, come in epic 4 (FR-TST-08)."@en .
+
+:hasDescription
+    a owl:DatatypeProperty ;
+    rdfs:domain :TestMethod ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har beskrivning"@sv , "has description"@en ;
+    rdfs:comment "What the test method does, in Swedish (@sv)."@en .

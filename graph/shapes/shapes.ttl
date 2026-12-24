@@ -1,7 +1,15 @@
-# SHACL shapes for sayings, sources and attestations (story 2.2).
+# SHACL shapes for sayings, sources and attestations (story 2.2), and verdicts,
+# external verdicts and test methods (story 2.3).
 #
 # Covers FR-KG-02 (one :hasID, a primary source), FR-KG-06 (complete attestation) and
 # FR-KG-09 / INV-2 (source, licence and PROV-O provenance on saying, attestation and source).
+# Story 2.3 adds FR-KG-05 (complete verdict), FR-TST-04 (value in the four-value scale),
+# FR-TST-02 (an external verdict's source, tier, tier reason, confirmer, date accessed and
+# cites-data flag; a tier is always confirmed by a person), FR-TST-06 (exactly one
+# testability class per saying) and INV-1 (a verdict states its basis).
+#
+# Scheme values are checked with sh:in against the concept IRIs in
+# graph/schemes/verdicts.ttl, so a fixture graph needs no copy of the schemes.
 #
 # Two rules are scripted in the build check instead (phase B), because SHACL cannot state
 # them without listing every property: :hasID unique across the whole graph, and every
@@ -18,6 +26,10 @@
 @prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
 @prefix dct:    <http://purl.org/dc/terms/> .
 @prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix value:  <https://example.org/vaderlore/verdict-value/> .
+@prefix basis:  <https://example.org/vaderlore/basis/> .
+@prefix tier:   <https://example.org/vaderlore/tier/> .
+@prefix testability: <https://example.org/vaderlore/testability/> .
 
 # ---------------------------------------------------------------------------------------
 # Saying
@@ -61,6 +73,31 @@ shape:SayingShape
         sh:path :variantOf ;
         sh:class :Saying ;
         sh:message "A :variantOf value must be a :Saying (FR-KG-03)."@en
+    ] , [
+        sh:path :hasTestabilityClass ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( testability:historical-data testability:observation testability:prior-work testability:not-testable ) ;
+        sh:message "A saying needs exactly one :hasTestabilityClass from the four testability classes (FR-TST-06)."@en
+    ] , [
+        sh:path :literalClaim ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:maxCount 1 ;
+        sh:message ":literalClaim (Ordagrant) is at most one Swedish text tagged @sv (FR-TST-05)."@en
+    ] , [
+        sh:path :testableClaim ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:maxCount 1 ;
+        sh:message ":testableClaim (Testbart) is at most one Swedish text tagged @sv (FR-TST-05)."@en
+    ] , [
+        sh:path :hasTruthVerdict ;
+        sh:class :Verdict ;
+        sh:message "A :hasTruthVerdict value must be a :Verdict (FR-KG-05)."@en
+    ] , [
+        sh:path :hasPossibleTestMethod ;
+        sh:class :TestMethod ;
+        sh:message "A :hasPossibleTestMethod value must be a :TestMethod (FR-TST-08)."@en
     ] .
 
 # ---------------------------------------------------------------------------------------
@@ -171,4 +208,167 @@ shape:TranslatorShape
         sh:path :translatedBy ;
         sh:minCount 1 ;
         sh:message "An attestation with a :swedishText needs :translatedBy, naming who translated it."@en
+    ] .
+
+# ---------------------------------------------------------------------------------------
+# Verdict (FR-KG-05, FR-TST-04, FR-TST-09, FR-TST-11, INV-1)
+# ---------------------------------------------------------------------------------------
+
+shape:VerdictShape
+    a sh:NodeShape ;
+    sh:targetClass :Verdict ;
+    sh:property [
+        sh:path [ sh:inversePath :hasTruthVerdict ] ;
+        sh:minCount 1 ;
+        sh:class :Saying ;
+        sh:message "A verdict must be the :hasTruthVerdict of a :Saying (FR-KG-05)."@en
+    ] , [
+        sh:path :hasVerdictValue ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( value:stammer value:stammer-delvis value:stammer-inte value:kan-ej-avgoras ) ;
+        sh:message "A verdict needs exactly one :hasVerdictValue: Stämmer, Stämmer delvis, Stämmer inte or Kan ej avgöras (FR-TST-04)."@en
+    ] , [
+        sh:path :hasBasis ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( basis:own-test basis:external-source basis:observation ) ;
+        sh:message "A verdict needs exactly one :hasBasis: own test, external source or observation (FR-KG-05, INV-1)."@en
+    ] , [
+        sh:path prov:wasAttributedTo ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "A verdict needs prov:wasAttributedTo the agent whose verdict it is (FR-KG-05, FR-TST-11)."@en
+    ] , [
+        sh:path dct:date ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message "A verdict needs exactly one dct:date, typed xsd:date (FR-KG-05)."@en
+    ] , [
+        sh:path :hasCondition ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "Each :hasCondition is one condition as Swedish text tagged @sv (FR-TST-09)."@en
+    ] , [
+        sh:path :verdictSource ;
+        sh:maxCount 1 ;
+        sh:class :Source ;
+        sh:message ":verdictSource must be a single :Source (INV-2)."@en
+    ] , [
+        sh:path :hasTier ;
+        sh:maxCount 1 ;
+        sh:in ( tier:t1 tier:t2 tier:t3 ) ;
+        sh:message ":hasTier must be one of T1, T2, T3 (FR-TST-02)."@en
+    ] , [
+        sh:path :tierReason ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" "en" ) ;
+        sh:uniqueLang true ;
+        sh:message ":tierReason is text tagged @sv or @en, at most one per language (FR-TST-02)."@en
+    ] , [
+        sh:path :tierConfirmedBy ;
+        sh:class prov:Person ;
+        sh:message ":tierConfirmedBy must point to a prov:Person: a person confirms a tier, never a software agent (FR-TST-02)."@en
+    ] , [
+        sh:path :accessedOn ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message ":accessedOn must be a single xsd:date (FR-TST-01)."@en
+    ] , [
+        sh:path :citesData ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:boolean ;
+        sh:message ":citesData must be a single xsd:boolean (FR-TST-01)."@en
+    ] , [
+        sh:path :supportedBy ;
+        sh:class <http://www.w3.org/ns/sosa/Observation> ;
+        sh:message ":supportedBy must point to a sosa:Observation (FR-KG-11)."@en
+    ] .
+
+# A tier is always confirmed by a person; it is never inferred from the URL (FR-TST-02).
+shape:TierConfirmationShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasTier ;
+    sh:property [
+        sh:path :tierConfirmedBy ;
+        sh:minCount 1 ;
+        sh:message "A verdict with a :hasTier needs :tierConfirmedBy, naming the person who confirmed the tier (FR-TST-02)."@en
+    ] .
+
+# ---------------------------------------------------------------------------------------
+# External verdict (FR-TST-01, FR-TST-02, INV-1, INV-2)
+#
+# "External" is the basis value basis:external-source, not a class. Each shape below
+# targets every verdict with a :hasBasis and passes it when the basis is not external,
+# when the field is present, or when the verdict is prov:wasDerivedFrom a complete
+# external verdict (shape:CompleteExternalVerdict), as our verdict resting on SMHI's
+# is. So the tier assessment is kept once, on the external verdict, and a failure names
+# the missing field. The confirming person follows from the tier
+# (shape:TierConfirmationShape). The licence and publisher are on the :Source
+# (shape:SourceShape).
+# ---------------------------------------------------------------------------------------
+
+shape:NotExternalBasis
+    a sh:NodeShape ;
+    sh:not [ sh:path :hasBasis ; sh:hasValue basis:external-source ] .
+
+# An external verdict with every field; another verdict may rest on it.
+shape:CompleteExternalVerdict
+    a sh:NodeShape ;
+    sh:class :Verdict ;
+    sh:property [ sh:path :hasBasis ; sh:hasValue basis:external-source ] ,
+        [ sh:path :verdictSource ; sh:minCount 1 ] ,
+        [ sh:path :hasTier ; sh:minCount 1 ] ,
+        [ sh:path :tierReason ; sh:minCount 1 ] ,
+        [ sh:path :tierConfirmedBy ; sh:minCount 1 ] ,
+        [ sh:path :accessedOn ; sh:minCount 1 ] ,
+        [ sh:path :citesData ; sh:minCount 1 ] .
+
+shape:DerivedFromExternalVerdict
+    a sh:PropertyShape ;
+    sh:path prov:wasDerivedFrom ;
+    sh:qualifiedValueShape shape:CompleteExternalVerdict ;
+    sh:qualifiedMinCount 1 .
+
+shape:ExternalVerdictSourceShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasBasis ;
+    sh:or ( shape:NotExternalBasis [ sh:path :verdictSource ; sh:minCount 1 ] shape:DerivedFromExternalVerdict ) ;
+    sh:message "A verdict whose basis is an external source needs :verdictSource, the :Source it comes from, or prov:wasDerivedFrom a complete external verdict (FR-TST-01, INV-1)."@en .
+
+shape:ExternalVerdictTierShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasBasis ;
+    sh:or ( shape:NotExternalBasis [ sh:path :hasTier ; sh:minCount 1 ] shape:DerivedFromExternalVerdict ) ;
+    sh:message "A verdict whose basis is an external source needs :hasTier, T1-T3, confirmed by a person, or prov:wasDerivedFrom a complete external verdict (FR-TST-02)."@en .
+
+shape:ExternalVerdictTierReasonShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasBasis ;
+    sh:or ( shape:NotExternalBasis [ sh:path :tierReason ; sh:minCount 1 ] shape:DerivedFromExternalVerdict ) ;
+    sh:message "A verdict whose basis is an external source needs :tierReason, saying why the source has its tier, or prov:wasDerivedFrom a complete external verdict (FR-TST-02)."@en .
+
+shape:ExternalVerdictAccessedShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasBasis ;
+    sh:or ( shape:NotExternalBasis [ sh:path :accessedOn ; sh:minCount 1 ] shape:DerivedFromExternalVerdict ) ;
+    sh:message "A verdict whose basis is an external source needs :accessedOn, the date the source was read, or prov:wasDerivedFrom a complete external verdict (FR-TST-01)."@en .
+
+shape:ExternalVerdictCitesDataShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasBasis ;
+    sh:or ( shape:NotExternalBasis [ sh:path :citesData ; sh:minCount 1 ] shape:DerivedFromExternalVerdict ) ;
+    sh:message "A verdict whose basis is an external source needs :citesData, true if the source cites data and false if it only asserts, or prov:wasDerivedFrom a complete external verdict (FR-TST-01)."@en .
+
+# ---------------------------------------------------------------------------------------
+# Test method (FR-TST-08, minimal)
+# ---------------------------------------------------------------------------------------
+
+shape:TestMethodShape
+    a sh:NodeShape ;
+    sh:targetClass :TestMethod ;
+    sh:property [
+        sh:path :hasDescription ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A test method needs a :hasDescription in Swedish, tagged @sv (FR-TST-08)."@en
     ] .

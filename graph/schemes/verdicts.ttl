@@ -1,0 +1,163 @@
+# SKOS schemes for verdicts and testing (story 2.3).
+#
+# - Verdict values (FR-TST-04): the four-step scale. The fourth label, "Kan ej avgöras",
+#   was decided by the builder on 2026-12-24 (OQ-01).
+# - Bases (FR-KG-05, INV-1): what a verdict rests on.
+# - Credibility tiers (FR-TST-02): T1-T3, with the definitions from the project brief.
+# - Testability classes (FR-TST-06): exactly one per saying.
+#
+# The shapes check verdict values, bases, tiers and testability classes against these
+# concept IRIs with sh:in (graph/shapes/shapes.ttl); a new concept here must be added
+# there too.
+
+@prefix :             <https://example.org/vaderlore/> .
+@prefix scheme:       <https://example.org/vaderlore/scheme/> .
+@prefix value:        <https://example.org/vaderlore/verdict-value/> .
+@prefix basis:        <https://example.org/vaderlore/basis/> .
+@prefix tier:         <https://example.org/vaderlore/tier/> .
+@prefix testability:  <https://example.org/vaderlore/testability/> .
+@prefix skos:         <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:          <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------------------------------
+# Verdict values (FR-TST-04)
+# ---------------------------------------------------------------------------------------
+
+scheme:verdict-values
+    a skos:ConceptScheme ;
+    skos:prefLabel "Bedömningsskalan"@sv , "Verdict scale"@en ;
+    skos:definition "De fyra värden en bedömning av ett ordspråk kan ha."@sv ,
+        "The four values a verdict on a saying can have."@en ;
+    skos:hasTopConcept value:stammer , value:stammer-delvis , value:stammer-inte , value:kan-ej-avgoras .
+
+value:stammer
+    a skos:Concept ;
+    skos:inScheme scheme:verdict-values ; skos:topConceptOf scheme:verdict-values ;
+    skos:notation "1"^^xsd:token ;
+    skos:prefLabel "Stämmer"@sv , "Holds"@en .
+
+value:stammer-delvis
+    a skos:Concept ;
+    skos:inScheme scheme:verdict-values ; skos:topConceptOf scheme:verdict-values ;
+    skos:notation "2"^^xsd:token ;
+    skos:prefLabel "Stämmer delvis"@sv , "Holds in part"@en ;
+    skos:scopeNote "Används också när ordspråket stämmer bara under vissa villkor; villkoren anges på bedömningen."@sv ,
+        "Also used when the saying holds only under certain conditions; the conditions are given on the verdict."@en .
+
+value:stammer-inte
+    a skos:Concept ;
+    skos:inScheme scheme:verdict-values ; skos:topConceptOf scheme:verdict-values ;
+    skos:notation "3"^^xsd:token ;
+    skos:prefLabel "Stämmer inte"@sv , "Does not hold"@en .
+
+value:kan-ej-avgoras
+    a skos:Concept ;
+    skos:inScheme scheme:verdict-values ; skos:topConceptOf scheme:verdict-values ;
+    skos:notation "4"^^xsd:token ;
+    skos:prefLabel "Kan ej avgöras"@sv , "Cannot be decided"@en ;
+    skos:definition "Ordspråket går inte att testa eller avgöra."@sv ,
+        "The saying cannot be tested or decided."@en .
+
+# ---------------------------------------------------------------------------------------
+# Bases (FR-KG-05, INV-1)
+# ---------------------------------------------------------------------------------------
+
+scheme:bases
+    a skos:ConceptScheme ;
+    skos:prefLabel "Grunder för bedömningar"@sv , "Verdict bases"@en ;
+    skos:hasTopConcept basis:own-test , basis:external-source , basis:observation .
+
+basis:own-test
+    a skos:Concept ;
+    skos:inScheme scheme:bases ; skos:topConceptOf scheme:bases ;
+    skos:prefLabel "Eget test"@sv , "Own test"@en ;
+    skos:definition "Bedömningen vilar på vårt eget test mot data."@sv ,
+        "The verdict rests on our own test against data."@en .
+
+basis:external-source
+    a skos:Concept ;
+    skos:inScheme scheme:bases ; skos:topConceptOf scheme:bases ;
+    skos:prefLabel "Extern källa"@sv , "External source"@en ;
+    skos:definition "Bedömningen vilar på en extern källa. Källan, dess trovärdighetsnivå med skäl, vem som bekräftade nivån, när källan lästes och om den hänvisar till data ska anges."@sv ,
+        "The verdict rests on an external source. The source, its tier with a reason, who confirmed the tier, when the source was read and whether it cites data must be given."@en .
+
+basis:observation
+    a skos:Concept ;
+    skos:inScheme scheme:bases ; skos:topConceptOf scheme:bases ;
+    skos:prefLabel "Observation"@sv , "Observation"@en ;
+    skos:definition "Bedömningen vilar på observationer."@sv ,
+        "The verdict rests on observation."@en .
+
+# ---------------------------------------------------------------------------------------
+# Credibility tiers (FR-TST-02). A person confirms a tier; it is never inferred from a
+# domain name or URL alone.
+# ---------------------------------------------------------------------------------------
+
+scheme:tiers
+    a skos:ConceptScheme ;
+    skos:prefLabel "Källors trovärdighetsnivåer"@sv , "Source credibility tiers"@en ;
+    skos:hasTopConcept tier:t1 , tier:t2 , tier:t3 .
+
+tier:t1
+    a skos:Concept ;
+    skos:inScheme scheme:tiers ; skos:topConceptOf scheme:tiers ;
+    skos:notation "T1"^^xsd:token ;
+    skos:prefLabel "T1"@sv , "T1"@en ;
+    skos:definition "Primärdata, nationella vädertjänster, referentgranskad forskning."@sv ,
+        "Primary data, national weather services, peer-reviewed research."@en .
+
+tier:t2
+    a skos:Concept ;
+    skos:inScheme scheme:tiers ; skos:topConceptOf scheme:tiers ;
+    skos:notation "T2"^^xsd:token ;
+    skos:prefLabel "T2"@sv , "T2"@en ;
+    skos:definition "Ansedda institutionella andrahandskällor: bibliotek, museer, uppslagsverk, universitetens folkbildning."@sv ,
+        "Reputable institutional secondary sources: libraries, museums, encyclopaedias, university outreach."@en .
+
+tier:t3
+    a skos:Concept ;
+    skos:inScheme scheme:tiers ; skos:topConceptOf scheme:tiers ;
+    skos:notation "T3"^^xsd:token ;
+    skos:prefLabel "T3"@sv , "T3"@en ;
+    skos:definition "Populära webbplatser, bloggar och nyheter."@sv ,
+        "Popular sites, blogs and news."@en .
+
+# ---------------------------------------------------------------------------------------
+# Testability classes (FR-TST-06)
+# ---------------------------------------------------------------------------------------
+
+scheme:testability-classes
+    a skos:ConceptScheme ;
+    skos:prefLabel "Testbarhetsklasser"@sv , "Testability classes"@en ;
+    skos:hasTopConcept testability:historical-data , testability:observation ,
+        testability:prior-work , testability:not-testable .
+
+testability:historical-data
+    a skos:Concept ;
+    skos:inScheme scheme:testability-classes ; skos:topConceptOf scheme:testability-classes ;
+    skos:notation "1"^^xsd:token ;
+    skos:prefLabel "Testbart på historiska data"@sv , "Testable on historical data"@en .
+
+testability:observation
+    a skos:Concept ;
+    skos:inScheme scheme:testability-classes ; skos:topConceptOf scheme:testability-classes ;
+    skos:notation "2"^^xsd:token ;
+    skos:prefLabel "Testbart genom observation"@sv , "Testable by observation"@en ;
+    skos:definition "Testbart genom observation, med ett protokoll."@sv ,
+        "Testable by observation, with a protocol."@en .
+
+testability:prior-work
+    a skos:Concept ;
+    skos:inScheme scheme:testability-classes ; skos:topConceptOf scheme:testability-classes ;
+    skos:notation "3"^^xsd:token ;
+    skos:prefLabel "Avgjort av tidigare arbete"@sv , "Settled by prior work"@en ;
+    skos:definition "Avgjort av trovärdigt tidigare arbete."@sv ,
+        "Settled by credible prior work."@en .
+
+testability:not-testable
+    a skos:Concept ;
+    skos:inScheme scheme:testability-classes ; skos:topConceptOf scheme:testability-classes ;
+    skos:notation "4"^^xsd:token ;
+    skos:prefLabel "Inte testbart"@sv , "Not testable"@en ;
+    skos:definition "Inte testbart: vagt eller symboliskt."@sv ,
+        "Not testable: vague or symbolic."@en .

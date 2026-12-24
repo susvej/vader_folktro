@@ -1,0 +1,36 @@
+# Source: Library of Congress, Science Reference Section, Everyday Mysteries:
+# "Is the old adage 'Red sky at night, sailors delight. Red sky in morning, sailors
+# warning' true or is it just an old wives' tale?" Published 2019-11-19, updated
+# 2024-06-04. Survey row E5 (research/similar-work/survey-table.md), accessed
+# 2026-12-23. The page returns 403 to tools; it was read from the page text the
+# builder supplied.
+#
+# Used as the source of an external verdict (story 2.3). No open licence is stated on
+# the page and its rights were not evaluated, so it carries rightsstatements.org
+# "Copyright Not Evaluated". We only link to it and paraphrase it (NFR-LIC-02).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:loc-everyday-mysteries-red-sky
+    a :Source ;
+    rdfs:label "Library of Congress, Everyday Mysteries: röd himmel"@sv ;
+    :hasTitle "Is the old adage “Red sky at night, sailors delight. Red sky in morning, sailors warning” true or is it just an old wives’ tale?"@en ;
+    :hasEdition "Web page, published 2019-11-19, updated 2024-06-04"@en ;
+    :hasPublicationYear "2019"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:loc-science-reference-section ;
+    dct:source <https://www.loc.gov/everyday-mysteries/categories/meteorology-climatology/item/is-the-old-adage-red-sky-at-night-sailors-delight-red-sky-in-morning-sailors-warning-true-or-is-it-just-an-old-wives-tale/> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:loc-science-reference-section
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Library of Congress, Science Reference Section"@en ,
+        "Library of Congress, avdelningen för naturvetenskaplig referens"@sv .
