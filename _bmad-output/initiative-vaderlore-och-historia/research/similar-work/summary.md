@@ -2,7 +2,7 @@
 title: 'RT-01 summary: how far others have already tested weather sayings'
 ticket: spike-how-far-have-others-already-tested-weather-sayings (id 1)
 date: 2026-12-23
-status: awaiting builder sign-off
+status: signed-off
 ---
 
 # Summary: how far has this work already been done?
@@ -61,5 +61,5 @@ Full details:
 
 ---
 
-**Sign-off:** I have reviewed the proposed tiers and this summary. ☐ Approved ☐ Approved with changes (noted in survey-table.md)
-Builder: ____________________  Date: ____________
+**Sign-off:** I have reviewed the proposed tiers and this summary. x Approved ☐ Approved with changes (noted in survey-table.md)
+Builder: Susanne  Date: Dec 23 2026_

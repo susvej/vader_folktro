@@ -41,3 +41,4 @@ created: 2026-12-23T17:40
 - (source) Round 4: Garriott 1903 second half (full), Humphreys 1911 PSM article (full, Wikisource); Humphreys 1923/1934 book loan-only; digest humphreys-garriott-r4-1
 - (claim) ref=[30] status=unverified class=verdict pub=1911-05 — Humphreys 1911 justifies red/grey sky, halo, corona, twinkling, mackerel sky by physics; rejects moon (records), groundhog and saints' days
 - (claim) ref=[26] status=unverified class=verdict pub=1903-01 — Garriott read in full: no red-sky verdict, no conclusion; ~130 station entries are instrument/cloud signs with rough observer tallies (no n)
+- (decision) Owner sign-off given in chat 2026-12-23; summary.md status set to signed-off
