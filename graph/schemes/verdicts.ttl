@@ -78,8 +78,8 @@ basis:external-source
     a skos:Concept ;
     skos:inScheme scheme:bases ; skos:topConceptOf scheme:bases ;
     skos:prefLabel "Extern källa"@sv , "External source"@en ;
-    skos:definition "Bedömningen vilar på en extern källa. Källan, dess trovärdighetsnivå med skäl, vem som bekräftade nivån, när källan lästes och om den hänvisar till data ska anges."@sv ,
-        "The verdict rests on an external source. The source, its tier with a reason, who confirmed the tier, when the source was read and whether it cites data must be given."@en .
+    skos:definition "Bedömningen vilar på en extern källa. Källan, dess trovärdighetsnivå med skäl och vem som föreslog eller bekräftade den, när källan lästes och om den hänvisar till data ska anges."@sv ,
+        "The verdict rests on an external source. The source, its tier with a reason and who proposed or confirmed it, when the source was read and whether it cites data must be given."@en .
 
 basis:observation
     a skos:Concept ;
@@ -89,7 +89,8 @@ basis:observation
         "The verdict rests on observation."@en .
 
 # ---------------------------------------------------------------------------------------
-# Credibility tiers (FR-TST-02). A person confirms a tier; it is never inferred from a
+# Credibility tiers (FR-TST-02). The proposer is recorded and a person may spot-check
+# and confirm a tier; it is never inferred from a
 # domain name or URL alone.
 # ---------------------------------------------------------------------------------------
 

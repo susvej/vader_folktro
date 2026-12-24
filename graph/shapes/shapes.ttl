@@ -5,7 +5,7 @@
 # FR-KG-09 / INV-2 (source, licence and PROV-O provenance on saying, attestation and source).
 # Story 2.3 adds FR-KG-05 (complete verdict), FR-TST-04 (value in the four-value scale),
 # FR-TST-02 (an external verdict's source, tier, tier reason, confirmer, date accessed and
-# cites-data flag; a tier is always confirmed by a person), FR-TST-06 (exactly one
+# cites-data flag; a tier names who proposed it or the person who confirmed it), FR-TST-06 (exactly one
 # testability class per saying) and INV-1 (a verdict states its basis).
 #
 # Scheme values are checked with sh:in against the concept IRIs in
@@ -264,6 +264,10 @@ shape:VerdictShape
         sh:uniqueLang true ;
         sh:message ":tierReason is text tagged @sv or @en, at most one per language (FR-TST-02)."@en
     ] , [
+        sh:path :tierProposedBy ;
+        sh:class prov:Agent ;
+        sh:message ":tierProposedBy must point to a prov:Agent (FR-TST-02)."@en
+    ] , [
         sh:path :tierConfirmedBy ;
         sh:class prov:Person ;
         sh:message ":tierConfirmedBy must point to a prov:Person: a person confirms a tier, never a software agent (FR-TST-02)."@en
@@ -283,15 +287,17 @@ shape:VerdictShape
         sh:message ":supportedBy must point to a sosa:Observation (FR-KG-11)."@en
     ] .
 
-# A tier is always confirmed by a person; it is never inferred from the URL (FR-TST-02).
+# A tier names who proposed it (:tierProposedBy), the person who spot-checked and
+# confirmed it (:tierConfirmedBy), or both. It is never inferred from the URL (FR-TST-02).
+shape:TierProposedOrConfirmed
+    a sh:NodeShape ;
+    sh:or ( [ sh:path :tierProposedBy ; sh:minCount 1 ] [ sh:path :tierConfirmedBy ; sh:minCount 1 ] ) .
+
 shape:TierConfirmationShape
     a sh:NodeShape ;
     sh:targetSubjectsOf :hasTier ;
-    sh:property [
-        sh:path :tierConfirmedBy ;
-        sh:minCount 1 ;
-        sh:message "A verdict with a :hasTier needs :tierConfirmedBy, naming the person who confirmed the tier (FR-TST-02)."@en
-    ] .
+    sh:node shape:TierProposedOrConfirmed ;
+    sh:message "A verdict with a :hasTier needs :tierProposedBy (who proposed the tier) or :tierConfirmedBy (the person who confirmed it) (FR-TST-02)."@en .
 
 # ---------------------------------------------------------------------------------------
 # External verdict (FR-TST-01, FR-TST-02, INV-1, INV-2)
@@ -301,7 +307,7 @@ shape:TierConfirmationShape
 # when the field is present, or when the verdict is prov:wasDerivedFrom a complete
 # external verdict (shape:CompleteExternalVerdict), as our verdict resting on SMHI's
 # is. So the tier assessment is kept once, on the external verdict, and a failure names
-# the missing field. The confirming person follows from the tier
+# the missing field. Who proposed or confirmed the tier follows from the tier
 # (shape:TierConfirmationShape). The licence and publisher are on the :Source
 # (shape:SourceShape).
 # ---------------------------------------------------------------------------------------
@@ -318,9 +324,9 @@ shape:CompleteExternalVerdict
         [ sh:path :verdictSource ; sh:minCount 1 ] ,
         [ sh:path :hasTier ; sh:minCount 1 ] ,
         [ sh:path :tierReason ; sh:minCount 1 ] ,
-        [ sh:path :tierConfirmedBy ; sh:minCount 1 ] ,
         [ sh:path :accessedOn ; sh:minCount 1 ] ,
-        [ sh:path :citesData ; sh:minCount 1 ] .
+        [ sh:path :citesData ; sh:minCount 1 ] ;
+    sh:node shape:TierProposedOrConfirmed .
 
 shape:DerivedFromExternalVerdict
     a sh:PropertyShape ;
@@ -338,7 +344,7 @@ shape:ExternalVerdictTierShape
     a sh:NodeShape ;
     sh:targetSubjectsOf :hasBasis ;
     sh:or ( shape:NotExternalBasis [ sh:path :hasTier ; sh:minCount 1 ] shape:DerivedFromExternalVerdict ) ;
-    sh:message "A verdict whose basis is an external source needs :hasTier, T1-T3, confirmed by a person, or prov:wasDerivedFrom a complete external verdict (FR-TST-02)."@en .
+    sh:message "A verdict whose basis is an external source needs :hasTier, T1-T3, with who proposed or confirmed it, or prov:wasDerivedFrom a complete external verdict (FR-TST-02)."@en .
 
 shape:ExternalVerdictTierReasonShape
     a sh:NodeShape ;

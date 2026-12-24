@@ -37,6 +37,7 @@ context:
 - OQ-01: the fourth verdict value is labelled *Kan ej avgöras*. The scale is Stämmer / Stämmer delvis / Stämmer inte / Kan ej avgöras.
 - Conditions are free Swedish text (@sv), zero or more literals per verdict; they may become a fixed list later.
 - The sample's condition is "vid västliga vindar, på mellanbreddgrader" (supported by SMHI, NOAA and the Library of Congress in spike 1.1), not a season, so it stays sourced (INV-1).
+- Tier confirmation is an optional spot-check (builder, 2026-12-24, after 2.3 was built): every tier records `:tierProposedBy` (may be Claude) or `:tierConfirmedBy` (a person), at least one. This relaxes FR-TST-02's "unconfirmed tier fails" rule.
 - Our verdicts are attributed to an agent for the site ("Väderlore"); tier confirmations to the builder by first name ("Susanne").
 
 ## I/O & Edge-Case Matrix

@@ -67,6 +67,7 @@ verdict:the-sky-is-red-matt-16-loc
     :hasTier tier:t2 ;
     :tierReason "Nationalbibliotekets folkbildning, skriven av vetenskapliga referensbibliotekarier; en förklaring, inte ett test."@sv ,
         "National library outreach by science reference librarians; an explanation, not a test."@en ;
+    :tierProposedBy agent:claude ;     # proposed in spike 1.1 (survey-table.md, row E5)
     :tierConfirmedBy agent:susanne ;   # confirmed 2026-12-23 (survey-table.md, row E5)
     :accessedOn "2026-12-23"^^xsd:date ;
     :citesData false .

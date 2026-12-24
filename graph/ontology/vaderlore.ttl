@@ -280,7 +280,7 @@
     a owl:Class ;
     rdfs:subClassOf prov:Entity ;
     rdfs:label "Bedömning"@sv , "Verdict"@en ;
-    rdfs:comment "A verdict on whether a saying holds, as its own node: its value, basis, zero or more conditions, attribution and date (FR-KG-05). A verdict whose basis is an external source also records the source, its credibility tier with a reason and the person who confirmed the tier, the date accessed and whether it cites data (FR-TST-01, FR-TST-02), unless it is prov:wasDerivedFrom an external verdict that records them, as our verdict resting on another's does."@en .
+    rdfs:comment "A verdict on whether a saying holds, as its own node: its value, basis, zero or more conditions, attribution and date (FR-KG-05). A verdict whose basis is an external source also records the source, its credibility tier with a reason and who proposed it (and, when a person has spot-checked it, who confirmed it), the date accessed and whether it cites data (FR-TST-01, FR-TST-02), unless it is prov:wasDerivedFrom an external verdict that records them, as our verdict resting on another's does."@en .
 
 :hasVerdictValue
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -316,7 +316,7 @@
     rdfs:domain :Verdict ;
     rdfs:range skos:Concept ;
     rdfs:label "har trovärdighetsnivå"@sv , "has tier"@en ;
-    rdfs:comment "The credibility tier of an external verdict's source, T1-T3. A person confirms it (:tierConfirmedBy); it is never inferred from the domain name or URL (FR-TST-02)."@en .
+    rdfs:comment "The credibility tier of an external verdict's source, T1-T3. Whoever proposed it is recorded (:tierProposedBy), often an LLM; a person may spot-check and confirm it (:tierConfirmedBy). It is never inferred from the domain name or URL (FR-TST-02)."@en .
 
 :tierReason
     a owl:DatatypeProperty ;
@@ -325,12 +325,19 @@
     rdfs:label "skäl för nivå"@sv , "tier reason"@en ;
     rdfs:comment "Why the source has its tier: who stands behind it and what kind of work it is, in Swedish and/or English (FR-TST-02)."@en .
 
+:tierProposedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range prov:Agent ;
+    rdfs:label "nivå föreslagen av"@sv , "tier proposed by"@en ;
+    rdfs:comment "The agent who proposed the tier, often an LLM (agent:claude). A tier names its proposer, its confirmer, or both (builder's decision, 2026-12-24: tiers are spot-checked, not all confirmed) (FR-TST-02)."@en .
+
 :tierConfirmedBy
     a owl:ObjectProperty ;
     rdfs:domain :Verdict ;
     rdfs:range prov:Person ;
     rdfs:label "nivå bekräftad av"@sv , "tier confirmed by"@en ;
-    rdfs:comment "The person (the builder or Kerstin) who confirmed the tier. A prov:Person: an LLM may propose a tier but never confirm it (FR-TST-02)."@en .
+    rdfs:comment "The person (the builder or Kerstin) who spot-checked and confirmed the tier. Optional: set only when a person has checked it. A prov:Person: an LLM may propose a tier but never confirm it (FR-TST-02)."@en .
 
 :citesData
     a owl:DatatypeProperty , owl:FunctionalProperty ;

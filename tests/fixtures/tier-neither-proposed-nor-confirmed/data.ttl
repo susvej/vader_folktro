@@ -1,4 +1,4 @@
-# Fixture (story 2.3): verdict:red-en-ext has a tier but no :tierConfirmedBy (FR-TST-02)
+# Fixture (story 2.3): verdict:red-en-ext has a tier but neither :tierProposedBy nor :tierConfirmedBy (FR-TST-02)
 # Fixture: a valid pair; sv asserted :variantOf en only; two English topics each (FR-KG-03, FR-KG-04).
 # Story 2.3: one testability class each (FR-TST-06); red-en has our verdict (own test, two
 # conditions) and an external verdict (one condition) (FR-TST-11, FR-TST-02); red-sv has

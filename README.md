@@ -14,7 +14,7 @@ generated from these files at build time.
 | `graph/shapes/shapes.ttl` | SHACL shapes the build check validates against (configuration, not content) |
 | `graph/sayings/` | One file per saying, together with its attestations and verdicts |
 | `graph/sources/` | One file per source, together with the agent behind the work |
-| `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who confirms tiers) |
+| `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who spot-checks tiers) |
 | `src/vaderlore/` | The loader (`graph.py`) and the build check (`check.py`) |
 | `tests/` | Tests and small fixture graphs |
 
@@ -45,7 +45,8 @@ naming the node, and exits 1. It checks:
   attribution and a date, and its conditions are Swedish text; a verdict whose basis is
   an external source also has its source, tier, tier reason, date accessed and
   cites-data flag, or rests (`prov:wasDerivedFrom`) on an external verdict that has
-  them; and every tier names the person (`prov:Person`) who confirmed it;
+  them; and every tier names who proposed it or the person (`prov:Person`) who
+  confirmed it;
 - that every `:hasID` is unique across the graph;
 - that every text literal carries a language tag (`"..."@sv`, `"..."@en`). Typed
   values such as `"1917"^^xsd:gYear` and IRIs are exempt, and so is `graph/shapes/`.
@@ -93,10 +94,13 @@ Kerstin's. The red-sky files are the template.
    a web page with no open licence gets
    `<http://rightsstatements.org/vocab/CNE/1.0/>`), `:hasTier` (`tier:t1`–`tier:t3`),
    `:tierReason` (`@sv` and/or `@en`: who stands behind the source and what kind of work
-   it is), `:tierConfirmedBy` (the person who confirmed the tier, typed `prov:Person`:
-   never an AI agent, and never decided from the URL alone), `:accessedOn` (`xsd:date`)
+   it is), `:tierProposedBy` (who proposed the tier, often `agent:claude`) and/or
+   `:tierConfirmedBy` (a person, typed `prov:Person`, never an AI agent), `:accessedOn` (`xsd:date`)
    and `:citesData` (`true` if the source cites data, `false` if it only asserts). Link and paraphrase
-   the source; never copy its text.
+   the source; never copy its text. A tier needs at least one of `:tierProposedBy` and
+   `:tierConfirmedBy`, and is never decided from the URL alone. Confirming is an optional
+   spot-check: the builder does not confirm every tier, and adds `:tierConfirmedBy` only
+   to tiers that have been checked.
 3. **Our verdict resting on an external verdict** also has basis `basis:external-source`,
    but instead of repeating those fields it gives `prov:wasDerivedFrom` the external
    verdict, so the tier assessment is kept in one place. The check accepts a verdict

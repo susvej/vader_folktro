@@ -229,12 +229,22 @@ def test_verdict_value_outside_the_scheme_fails_naming_the_verdict():
     assert any(":hasVerdictValue" in p.message for p in problems)
 
 
-# --- FR-TST-02: unconfirmed tier -----------------------------------------------------------
+# --- FR-TST-02: who proposed or confirmed a tier -----------------------------------------
 
-def test_tier_without_a_confirming_person_fails_naming_the_verdict():
-    problems = run("tier-unconfirmed")
+def test_tier_with_neither_proposer_nor_confirmer_fails_naming_the_verdict():
+    problems = run("tier-neither-proposed-nor-confirmed")
     assert failing_nodes(problems) == {"verdict:red-en-ext"}
-    assert any(":tierConfirmedBy" in p.message for p in problems)
+    assert any(":tierProposedBy" in p.message for p in problems)
+
+
+def test_tier_with_only_a_proposer_passes():
+    # Tiers are spot-checked, not all confirmed (builder's decision, 2026-12-24).
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    verdict = iri(loaded, "verdict/red-en-ext")
+    loaded.data.remove((verdict, v.tierConfirmedBy, None))
+    loaded.data.add((verdict, v.tierProposedBy, iri(loaded, "agent/a")))
+    assert check_graph(loaded) == []
 
 
 # --- FR-TST-02: incomplete external verdict ------------------------------------------------
@@ -430,6 +440,7 @@ def test_verify_case_red_sky_sayings_carry_their_verdicts():
         assert loaded.data.value(saying, v.hasTestabilityClass) == iri(loaded, "testability/observation")
     external_iri = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
     assert loaded.data.value(external_iri, v.tierConfirmedBy) == iri(loaded, "agent/susanne")
+    assert loaded.data.value(external_iri, v.tierProposedBy) == iri(loaded, "agent/claude")
     # Our verdicts keep no copy of the tier assessment; they rest on the external verdict.
     for verdict in (verdicts_of(loaded.data, en) - {external_iri}) | {sv_verdict}:
         assert loaded.data.value(verdict, PROV.wasDerivedFrom) == external_iri
@@ -444,10 +455,19 @@ def test_real_sayings_carry_no_ordagrant_or_testbart_until_tested():
     assert not set(loaded.data.subject_objects(v.testableClaim))
 
 
-def test_verify_case_removing_the_tier_confirmation_fails_naming_the_verdict():
+def test_verify_case_removing_only_the_tier_confirmation_passes():
     loaded = load()
     external = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
     loaded.data.remove((external, vocab(loaded.base).tierConfirmedBy, None))
+    assert check_graph(loaded) == []
+
+
+def test_verify_case_removing_tier_proposer_and_confirmation_fails_naming_the_verdict():
+    loaded = load()
+    v = vocab(loaded.base)
+    external = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
+    loaded.data.remove((external, v.tierConfirmedBy, None))
+    loaded.data.remove((external, v.tierProposedBy, None))
     # Our verdicts rest on it, so they fail too: the external verdict is no longer complete.
     assert failing_nodes(check_graph(loaded)) == {
         "verdict:the-sky-is-red-matt-16-loc",
