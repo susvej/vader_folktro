@@ -83,3 +83,5 @@ This is recorded as a target of **0 kr/month in extra running cost** for hosting
 I confirm the choice above against the budget (OQ-04).
 
 **Signed:** Susanne (the builder, in chat) · **Date:** 2026-12-23
+
+**Amendment of 2026-12-24 (GitHub Pages, public repository) approved:** Susanne (the builder, in chat) · **Date:** 2026-12-24

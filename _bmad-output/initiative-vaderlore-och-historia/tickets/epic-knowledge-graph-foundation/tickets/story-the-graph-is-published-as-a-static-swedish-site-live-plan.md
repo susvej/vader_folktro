@@ -3,7 +3,7 @@ title: 'The graph is published as a static Swedish site, live'
 type: feature
 ticket: '5'
 created: '2026-12-24'
-status: built
+status: done
 baseline_revision: 'b585d94234d9cc552a748189d5d776e1c2151abe'
 route: full
 route_source: auto
@@ -92,6 +92,11 @@ context:
 
 **Manual checks:**
 - Open the deployed seed saying IRI on phone and desktop; inspect network requests: no third-party or tracking requests.
+
+## Implementation Notes
+
+- 2026-12-24: hosting moved to GitHub Pages at vader.vejdemo.se in commit 31c0bc3 (another session; amendment in research/hosting/summary.md, approved by the builder 2026-12-24). The own-server deploy files from 6d1288c were removed there.
+- 2026-12-24: verify case confirmed by the builder: the seed saying's IRI opens on phone and desktop with source, licence and the corrections link, no login, and no requests outside vader.vejdemo.se.
 
 ## Review Triage Log
 

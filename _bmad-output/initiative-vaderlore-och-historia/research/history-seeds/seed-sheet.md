@@ -81,3 +81,14 @@ Most of these fall after 1753, so there are no calendar issues, and after 1722, 
 | Västmanland 2014 / drought 2018; Tuve 1977; New Year's hurricane 1992 (Norway) | **reserve**: weather was enabling, one factor among several, or not Swedish | [62] SMHI, T1 · [63] SGI, T1 · [64] MET Norway, T1 | exact days | instrumental | none | Official reports (public documents) || Susanne, 2026-12-24 |
 | 1816; 1740–43; 1315–17; the Vega frozen in, 1878–79 | **reserve**: thin weather evidence, or only a snippet | [68] T2 · [69] T1 · [81] Runeberg, T1: primary | — | — | — | Nordenskiöld's account [81]: public domain || Susanne, 2026-12-24 |
 | Vasaloppet / Gustav Vasa 1520–21; summers of 1955 and 1992 | **dropped**: no weather evidence | — | — | — | — | — || Susanne, 2026-12-24 |
+
+## Unverified candidates from SMHI (added 2026-12-24, not signed off)
+
+Found in a quick web search for sites about weather in history. **None is verified**: each needs an RT-10 check (sources, date and precision, evidence type, climate context, first-hand sources) before it can become an event. SMHI is a national weather service (proposed T1), but only search-result excerpts were seen.
+
+| Candidate | Verdict | Leads (unread) | Date and precision (unverified) | Notes |
+|---|---|---|---|---|
+| **Yrväderstisdagen, the snowstorm of 29 Jan 1850** | **unverified** | SMHI kunskapsbanken, "Yrväderstisdagen 1850": https://www.smhi.se/kunskapsbanken/meteorologi/stormar-i-sverige/yrvaderstisdagen-1850 · SMHI blog, "175 år sedan Yrväderstisdagen" (2025-01-29): https://www.smhi.se/blogg/blogg/2025-01-29-175-ar-sedan-yrvaderstisdagen | Exact day: 29 Jan 1850, G | SMHI calls it one of the worst snowstorms in Swedish history. After 1753 and 1722, so Gregorian and instrumental evidence possible. |
+| **The storm of 23 Oct 1921 and the record low pressure of 1 Nov 1921** | **unverified** | SMHI blog, "Det svåra ovädret den 23 oktober 1921": https://www.smhi.se/blogg/blogg/2021-10-21-det-svara-ovadret-den-23-oktober-1921 · SMHI blog, "Rekordlågtrycket den 1 november 1921": https://www.smhi.se/blogg/blogg/2021-11-01-rekordlagtrycket-den-1-november-1921 | Exact days: 23 Oct and 1 Nov 1921, G | Possibly one event or two. The excerpt says the November low set records for air pressure and snow-depth increase that still stand. Instrumental. |
+| **Valerius snöoväder** | **unverified** | SMHI, *Medvind* 2026 no. 1 (PDF): https://www.smhi.se/download/18.3b0c31d719c28a35067729d/1773753264018/Medvind%20Aktuellt%20fr%C3%A5n%20SMHI%202026%20nr%201.pdf | Unknown (the excerpt was cut off) | The excerpt calls it probably Sweden's most severe weather-related disaster of the last 200 years by number of victims. Date, place and toll not yet seen. |
+| | | | | **Confirmed by:** |
