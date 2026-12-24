@@ -1,0 +1,51 @@
+# Event: Jostedalsbreen at its Little Ice Age maximum: Nigardsbreen and the farm Nigard,
+# 1743-1748 (story 6.2). From research/history-seeds/seed-sheet.md, row "Jostedalsbreen
+# at its maximum about 1750: farms Nigard and Tungøyane destroyed" (verdict confirmed,
+# conditionally: read [46] first; signed off by Susanne, 2026-12-24). Condition met: the
+# full text of Gjerde, Hoel & Nesje 2023 [46] was read on 2026-12-24.
+#
+# Date: [46] narrows "about 1750" to exact years: the houses of Nigard were demolished by
+# the ice in 1743 and Nigardsbreen reached its maximum in 1748 (pp. 8, 9, 12). So the
+# event is the range 1743/1748 (precision years), not the decade 175X. The sources give
+# years only, so no :hasCalendar. Tungøyane (Brenndalsbreen, Oldedalen) rests on the park
+# authority [45], which dates the maximum to about 1750; the text attributes it.
+# Framing from [46]: the long-cited onset in 1710 rests on one sentence by vicar
+# Wiingaard and is rejected (pp. 7-8, 11-12); farm productivity in Mjølver village fell
+# from the 1620s (pp. 6-7, 12).
+# Evidence: documentary (court records 1723-1742, tax lists, the vicar's chronicle of
+# 1750) and proxy (a radiocarbon-dated pine overrun c. 1680, moraines). No instrumental
+# evidence is cited, so none is recorded.
+# Climate context: the Little Ice Age, cited to [46] and [45].
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1743-1748-nigardsbreen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Nigardsbreen tar gården Nigard, 1743–1748"@sv ,
+        "Nigardsbreen overruns the farm Nigard, 1743–1748"@en ;
+    :hasText "Nigardsbreen är en utlöpare från Jostedalsbreen i västra Norge. Under lilla istiden växte glaciären ner i dalen mot gården Nigard. Enligt Marthe Gjerde, Oddmund Løkensgard Hoel och Atle Nesje (2023) skadade isen gårdens marker redan 1723. Gården övergavs 1738, och 1743 krossade isen husen. År 1748 nådde glaciären sin största utbredning; sedan dess har den dragit sig tillbaka nästan fem kilometer. Det ofta citerade startåret 1710 bygger enligt forskarna bara på en mening av en präst och bör strykas. Skattelängder visar att gårdarna i byn fick sämre avkastning redan på 1620-talet. Enligt nationalparksstyrelsen förstörde Brenndalsbreen omkring 1750 också gården Tungøyane i Oldedalen."@sv ;
+    :hasDate "1743/1748"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :sourceDate "husen på Nigard förstördes 1743; glaciärens största utbredning 1748 (Gjerde, Hoel och Nesje 2023); omkring 1750 enligt nationalparksstyrelsen"@sv ;
+    :hasEvidenceType evidence:documentary , evidence:proxy ;
+    :hasTopic "glacier"@en , "snow"@en ;
+    dct:source source:gjerde-hoel-nesje-2023-holocene , source:jostedalsbreen-historical-usage ;
+    :hasClimateContext climatecontext:1743-1748-nigardsbreen-little-ice-age .
+
+climatecontext:1743-1748-nigardsbreen-little-ice-age
+    a :ClimateContext ;
+    :climatePeriod climateperiod:little-ice-age ;
+    :citedSource source:gjerde-hoel-nesje-2023-holocene , source:jostedalsbreen-historical-usage ;
+    :uncertainty "Gjerde, Hoel och Nesje (2023) beskriver framstöten som lilla istidens och sätter maximum till 1748, men påpekar att det inte finns någon vetenskaplig enighet om när lilla istiden började eller slutade. Som trolig orsak till framstöten nämner de, med hänvisning till tidigare studier, mildare och snörikare vintrar tillsammans med kalla somrar. Nationalparksstyrelsen anger lilla istidens maximum till omkring 1750."@sv .

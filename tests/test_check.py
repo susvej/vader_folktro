@@ -103,7 +103,7 @@ def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
     assert capsys.readouterr().out.startswith(
-        "OK: 2 sayings, 2 attestations, 51 sources, 3 verdicts, 16 events, 2 climate periods"
+        "OK: 2 sayings, 2 attestations, 53 sources, 3 verdicts, 17 events, 2 climate periods"
     )
 
 
@@ -800,7 +800,7 @@ def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_eviden
 
     assert check_graph(loaded) == []
     assert main([]) == 0
-    assert "16 events" in capsys.readouterr().out
+    assert "17 events" in capsys.readouterr().out
 
 
 def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event():

@@ -1,0 +1,34 @@
+# Source: Jostedalsbreen nasjonalparkstyre, "Historical usage". Story 6.2 (epic 6, story
+# 2), from research/history-seeds/history-seeds.md, source appendix [45], accessed
+# 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, public national-park authority. Tiers as data come later (deferred work).
+#
+# Supports the Little Ice Age maximum of Jostedalsbreen around 1750, Nigardsbreen
+# destroying the farm Nigard and Brenndalsbreen destroying the farm Tungøyane in
+# Oldedalen. No licence stated; rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:jostedalsbreen-historical-usage
+    a :Source ;
+    rdfs:label "Jostedalsbreen nasjonalparkstyre: Historical usage"@sv ;
+    :hasTitle "Historical usage"@en ;
+    :hasEdition "Jostedalsbreen nasjonalparkstyre, web page (English), undated"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:jostedalsbreen-nasjonalparkstyre ;
+    dct:source <https://jostedalsbreen.no/en/historical-usage/> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:jostedalsbreen-nasjonalparkstyre
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Jostedalsbreen nasjonalparkstyre"@sv , "Jostedalsbreen National Park Board"@en .

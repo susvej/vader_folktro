@@ -11,15 +11,13 @@ from vaderlore.graph import GRAPH_DIR, load, vocab
 from vaderlore.site import main as site_main
 
 # The confirmed or revised seeds of the signed-off seed sheet (FR-HIS-08), by event slug.
-# Jostedalsbreen c. 1750 is left out: its condition, reading Gjerde, Hoel & Nesje 2023
-# [46] in full first, could not be met (only the abstract was reachable).
 SEEDS = {
     "1658-crossing-of-the-belts", "1719-armfeldts-karoliner", "1867-1869-nodaren",
     "1944-d-dagen", "1809-overgangen-over-kvarken", "1709-stora-frostvintern",
     "1632-slaget-vid-lutzen", "1601-finland-efter-huaynaputina", "1695-1697-stora-svalten",
     "1872-backafloden", "2005-stormen-gudrun", "1998-snofallet-i-gavle",
     "1783-1785-laki-och-moduhardindin", "1771-1773-svalten-i-sverige",
-    "1897-andrees-ballongfard", "1722-uppsalaserien-borjar",
+    "1897-andrees-ballongfard", "1722-uppsalaserien-borjar", "1743-1748-nigardsbreen",
 }
 MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
 # Words that name a climate period in a text; a text may use them only when the event
@@ -93,7 +91,7 @@ def test_ranges_are_used_where_the_seed_sheet_says_years(loaded):
     v = vocab(loaded.base)
     by_slug = events(loaded)
     for slug in ("1867-1869-nodaren", "1695-1697-stora-svalten", "1771-1773-svalten-i-sverige",
-                 "1783-1785-laki-och-moduhardindin"):
+                 "1783-1785-laki-och-moduhardindin", "1743-1748-nigardsbreen"):
         event = by_slug[slug]
         assert str(loaded.data.value(event, v.hasDatePrecision)).endswith("/years"), slug
         assert "/" in str(loaded.data.value(event, v.hasDate)), slug

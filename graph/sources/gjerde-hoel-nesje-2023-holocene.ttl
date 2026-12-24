@@ -1,0 +1,42 @@
+# Source: Gjerde, Hoel & Nesje 2023, The Holocene. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [46]. The appendix had the
+# abstract only; the full published PDF was read on 2026-12-24 (downloaded by the builder
+# from the NVA repository record, https://nva.sikt.no/registration/0198cc8f40ae-c38fe808-6565-4200-a54d-d200cbd5ab96).
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports, with page numbers of the published article: the LIA maximum of Nigardsbreen in
+# 1748 (pp. 1, 9, 12); farmland of Nigard damaged in 1723 (p. 8, p. 12); Nigard abandoned
+# in 1738 and its houses demolished by the ice in 1743 (pp. 8, 12); the "1710 onset"
+# resting on one sentence by vicar Wiingaard and rejected (pp. 7-8, 11, 12); farm
+# productivity in Mjølver village falling from the 1620s (pp. 6-7, 12); a retreat of
+# 4983 m from 1748 to 2022 (p. 12); no consensus on LIA onset or end dates (p. 10).
+# Licence: CC BY 4.0 according to the NVA repository record of the published version
+# ("Copyright 2023 The Author(s)"); the PDF itself states only "The Author(s) 2023".
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:gjerde-hoel-nesje-2023-holocene
+    a :Source ;
+    rdfs:label "Gjerde, Hoel och Nesje 2023, The Holocene"@sv ;
+    :hasTitle "The ‘Little Ice Age’ advance of Nigardsbreen, Norway: A cross-disciplinary revision of the chronological framework"@en ;
+    :hasEdition "The Holocene 33(11), 2023, doi:10.1177/09596836231185830 (published version, PDF from the NVA repository)"@en ;
+    :hasPublicationYear "2023"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:gjerde-hoel-nesje ;
+    dct:source <https://doi.org/10.1177/09596836231185830> ;
+    :accessedOn "2026-12-24"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+agent:gjerde-hoel-nesje
+    a prov:Agent , prov:Person ;
+    rdfs:label "Marthe Gjerde, Oddmund Løkensgard Hoel och Atle Nesje"@sv ,
+        "Marthe Gjerde, Oddmund Løkensgard Hoel and Atle Nesje"@en .
