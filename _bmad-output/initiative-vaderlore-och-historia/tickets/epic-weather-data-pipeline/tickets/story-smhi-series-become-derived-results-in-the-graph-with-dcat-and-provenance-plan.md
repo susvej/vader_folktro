@@ -3,7 +3,7 @@ title: 'SMHI series become derived results in the graph, with DCAT and provenanc
 type: feature
 ticket: 1
 created: '2026-12-24'
-status: built
+status: done
 baseline_revision: '9d8e00e79c24358311cb7d7104839553ffec2548'
 route: full
 route_source: auto
