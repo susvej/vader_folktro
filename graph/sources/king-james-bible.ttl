@@ -1,0 +1,29 @@
+# Source: the King James Bible (1611), as the standard modern-spelling text.
+# Wording checked 2026-12-24 against Project Gutenberg eBook #10, Matthew 16:2-3.
+# Public domain. Gutenberg's text uses the later standard spelling, not the
+# printing of 1611, which has older spellings; :hasEdition says which text is used.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:king-james-bible
+    a :Source ;
+    rdfs:label "King James-bibeln"@sv ;
+    :hasTitle "The King James Version of the Bible"@en ;
+    :hasEdition "Standard modern-spelling text, as published by Project Gutenberg (eBook #10)"@en ;
+    :hasPublicationYear "1611"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:king-james-translators ;
+    dct:source <https://www.gutenberg.org/ebooks/10> ;
+    :accessedOn "2026-12-24"^^xsd:date ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+agent:king-james-translators
+    a prov:Agent , prov:Organization ;
+    rdfs:label "King James Version translators"@en , "översättarna av King James-bibeln"@sv .

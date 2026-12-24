@@ -1,0 +1,10 @@
+# Agents who made or checked content in this graph (translators, checkers).
+# Agents behind a source's work sit in that source's file.
+
+@prefix agent: <https://example.org/vaderlore/agent/> .
+@prefix prov:  <http://www.w3.org/ns/prov#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+
+agent:claude
+    a prov:Agent , prov:SoftwareAgent ;
+    rdfs:label "Claude (AI-assistent från Anthropic)"@sv , "Claude (AI assistant by Anthropic)"@en .

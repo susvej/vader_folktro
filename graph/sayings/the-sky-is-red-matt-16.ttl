@@ -1,0 +1,34 @@
+# Saying (en): the red-sky saying of Matthew 16:2-3, King James Bible.
+# Its Swedish variant is sayings/himmelen-ar-rod-matt-16.ttl, which asserts :variantOf;
+# this file does not repeat it, since :variantOf is symmetric.
+
+@prefix :            <https://example.org/vaderlore/> .
+@prefix saying:      <https://example.org/vaderlore/saying/> .
+@prefix attestation: <https://example.org/vaderlore/attestation/> .
+@prefix source:      <https://example.org/vaderlore/source/> .
+@prefix dct:         <http://purl.org/dc/terms/> .
+@prefix agent:       <https://example.org/vaderlore/agent/> .
+@prefix prov:        <http://www.w3.org/ns/prov#> .
+@prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
+
+saying:the-sky-is-red-matt-16
+    a :Saying ;
+    :hasID "the-sky-is-red-matt-16"^^xsd:token ;
+    :hasText "It will be fair weather: for the sky is red. … It will be foul weather to day: for the sky is red and lowering."@en ;
+    :hasPrimarySource source:king-james-bible ;
+    :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
+    prov:wasDerivedFrom attestation:the-sky-is-red-matt-16-kjv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+attestation:the-sky-is-red-matt-16-kjv
+    a :Attestation ;
+    :attests saying:the-sky-is-red-matt-16 ;
+    :hasSource source:king-james-bible ;
+    prov:wasDerivedFrom source:king-james-bible ;
+    :locator "Matthew 16:2–3"@en ;
+    :attestedDate "1611"^^xsd:gYear ;
+    :originalText "He answered and said unto them, When it is evening, ye say, It will be fair weather: for the sky is red. And in the morning, It will be foul weather to day: for the sky is red and lowering."@en ;
+    # Translated by Claude; add :translationCheckedBy once the builder has checked it.
+    :swedishText "Han svarade och sade till dem: När det är kväll säger ni: Det blir vackert väder, för himlen är röd. Och på morgonen: Det blir oväder i dag, för himlen är röd och mulen."@sv ;
+    :translatedBy agent:claude ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

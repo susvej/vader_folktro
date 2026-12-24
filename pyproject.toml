@@ -1,0 +1,32 @@
+[project]
+name = "vaderlore"
+version = "0.1.0"
+description = "Knowledge graph and build check for Väderlore & väderhistoria"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "rdflib>=7.1",
+    "pyshacl>=0.29",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+]
+
+# The placeholder IRI base (OQ-09). This is the one place it is set; the loader
+# in phase B swaps it in when the real domain is chosen, before story 2.5 deploys.
+[tool.vaderlore]
+base-iri = "https://example.org/vaderlore/"
+
+[project.scripts]
+vaderlore-check = "vaderlore.check:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vaderlore"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

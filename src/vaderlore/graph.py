@@ -1,0 +1,115 @@
+"""Load the knowledge graph from the Turtle files under graph/ (FR-KG-01, INV-6).
+
+The Turtle files are the only content store. Everything under ``graph/`` except
+``graph/shapes/`` is content and is loaded into one data graph; ``graph/shapes/``
+holds the SHACL shapes, which are validator configuration and are loaded apart.
+
+The files are written with the placeholder base ``https://example.org/vaderlore/``
+(OQ-09). The base actually used is set in one place, ``[tool.vaderlore] base-iri``
+in ``pyproject.toml``; when it differs from the placeholder, the loader rewrites
+every IRI under the placeholder to the configured base.
+"""
+
+from __future__ import annotations
+
+import tomllib
+from dataclasses import dataclass, field
+from pathlib import Path
+
+from rdflib import Graph, Namespace, URIRef
+from rdflib.term import Node
+
+REPO_ROOT = Path(__file__).resolve().parents[2]
+GRAPH_DIR = REPO_ROOT / "graph"
+SHAPES_SUBDIR = "shapes"
+
+PLACEHOLDER_BASE = "https://example.org/vaderlore/"
+
+
+def configured_base(pyproject: Path = REPO_ROOT / "pyproject.toml") -> str:
+    """Return the IRI base from ``[tool.vaderlore] base-iri``, or the placeholder."""
+    if not pyproject.is_file():
+        return PLACEHOLDER_BASE
+    with pyproject.open("rb") as f:
+        config = tomllib.load(f)
+    return config.get("tool", {}).get("vaderlore", {}).get("base-iri", PLACEHOLDER_BASE)
+
+
+def vocab(base: str | None = None) -> Namespace:
+    """The ontology namespace (the ``:`` prefix), under ``base`` or the configured base."""
+    return Namespace(base if base is not None else configured_base())
+
+
+@dataclass
+class LoadedGraph:
+    data: Graph
+    shapes: Graph
+    base: str = PLACEHOLDER_BASE
+    files: list[Path] = field(default_factory=list)
+    # Files under graph/ that are not Turtle (.ttl) and so are never loaded or checked.
+    unsupported: list[Path] = field(default_factory=list)
+
+
+def _rebase(graph: Graph, base: str) -> Graph:
+    if base == PLACEHOLDER_BASE:
+        return graph
+
+    def swap(term: Node) -> Node:
+        if isinstance(term, URIRef) and str(term).startswith(PLACEHOLDER_BASE):
+            return URIRef(base + str(term)[len(PLACEHOLDER_BASE):])
+        return term
+
+    out = Graph()
+    for prefix, ns in graph.namespaces():
+        out.bind(prefix, swap(URIRef(ns)), replace=True)
+    for s, p, o in graph:
+        out.add((swap(s), swap(p), swap(o)))
+    return out
+
+
+def load(
+    graph_dir: Path | str = GRAPH_DIR,
+    shapes_dir: Path | str | None = None,
+    base: str | None = None,
+) -> LoadedGraph:
+    """Load every ``*.ttl`` under ``graph_dir`` into one data graph.
+
+    ``shapes_dir`` defaults to ``graph_dir/shapes``; files under it go into the
+    shapes graph instead of the data graph. ``base`` defaults to the configured base.
+    """
+    graph_dir = Path(graph_dir).resolve()
+    shapes_dir = (Path(shapes_dir) if shapes_dir is not None else graph_dir / SHAPES_SUBDIR).resolve()
+    base = base if base is not None else configured_base()
+    if not graph_dir.is_dir():
+        raise FileNotFoundError(f"graph directory not found: {graph_dir}")
+
+    data, shapes = Graph(), Graph()
+    files: list[Path] = []
+    unsupported = sorted(
+        p for p in graph_dir.rglob("*")
+        if p.is_file() and p.suffix.lower() not in (".ttl", ".md")
+    )
+    for path in sorted(graph_dir.rglob("*.ttl")):
+        if shapes_dir in path.resolve().parents:
+            continue
+        data.parse(path, format="turtle")
+        files.append(path)
+    if shapes_dir.is_dir():
+        for path in sorted(shapes_dir.rglob("*.ttl")):
+            shapes.parse(path, format="turtle")
+            files.append(path)
+
+    return LoadedGraph(data=_rebase(data, base), shapes=_rebase(shapes, base), base=base, files=files, unsupported=unsupported)
+
+
+def variants_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[URIRef]:
+    """Variants of ``saying``, honouring the symmetry of ``:variantOf`` (FR-KG-03).
+
+    One asserted direction is enough: A ``:variantOf`` B makes A a variant of B and
+    B a variant of A. Computed here, with no reasoner. ``base`` defaults to the
+    configured base, matching what ``load()`` returns.
+    """
+    variant_of = vocab(base).variantOf
+    found = set(graph.objects(saying, variant_of)) | set(graph.subjects(variant_of, saying))
+    found.discard(saying)
+    return {v for v in found if isinstance(v, URIRef)}

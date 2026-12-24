@@ -51,3 +51,4 @@ Verify: The 1658 Belts seed event, dated by season, shares the topic "is" with a
 ## Notes
 
 - Assumption: Dates are stored as EDTF strings in P1, which keeps the P2 OWL-Time choice open.
+- From 2.2 (2026-12-24): :hasTopic is a datatype property holding short English texts (@en), one or more per item; events must use the same texts as sayings to share a topic. The SKOS topic scheme is deferred (deferred-work.md).

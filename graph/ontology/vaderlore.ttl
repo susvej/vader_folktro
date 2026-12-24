@@ -1,0 +1,241 @@
+# Väderlore ontology: sayings, sources and attestations (story 2.2).
+#
+# Scope: only what story 2.2 needs. Verdict nodes and the verdict scale come in 2.3,
+# the event class, dates and climate periods in 2.4. The directional :derivedFrom is
+# deliberately absent (epic-later-ideas).
+#
+# The IRI base https://example.org/vaderlore/ is a placeholder (OQ-09). It is set in
+# one place, [tool.vaderlore] base-iri in pyproject.toml, and is swapped before 2.5
+# deploys. Prefixes follow research/weather-data-modelling/examples/a-sosa-prov-dcat.ttl.
+
+@prefix :       <https://example.org/vaderlore/> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix sosa:   <http://www.w3.org/ns/sosa/> .
+
+<https://example.org/vaderlore/ontology>
+    a owl:Ontology ;
+    rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
+    rdfs:comment "Sayings, their sources and first-hand attestations, and the hooks for verdicts and topics. Story 2.2."@en ;
+    owl:versionInfo "0.1.0 (approved at the modelling review, 2026-12-24)"@en .
+
+# ---------------------------------------------------------------------------------------
+# Classes
+# ---------------------------------------------------------------------------------------
+
+:Saying
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    owl:hasKey ( :hasID ) ;
+    rdfs:label "Ordspråk"@sv , "Saying"@en ;
+    rdfs:comment "A traditional weather saying in one language. True and false sayings are equally valid entries (FR-CNT-02). Its language is the language tag of its :hasText."@en .
+
+:Source
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Källa"@sv , "Source"@en ;
+    rdfs:comment "A bibliographic source: a book, collection, edition or other work that sayings and attestations come from. Described with bibliographic datatype properties such as :hasTitle (FR-KG-02)."@en .
+
+:Attestation
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Belägg"@sv , "Attestation"@en ;
+    rdfs:comment "One first-hand occurrence of a saying in a source: the source, locator, date, original wording with its language tag and, when the original is not Swedish, a Swedish translation (FR-KG-06). A saying may have several attestations across time (FR-CNT-05)."@en .
+
+# ---------------------------------------------------------------------------------------
+# Saying properties (FR-KG-02, FR-KG-03, FR-KG-04)
+# ---------------------------------------------------------------------------------------
+
+:hasID
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range xsd:token ;
+    rdfs:label "har id"@sv , "has ID"@en ;
+    rdfs:comment "The saying's slug, unique across the graph; the saying's page URL is built from it (FR-WEB-03). Typed xsd:token, not a plain string, because it is an identifier and not text in a language."@en .
+
+:hasText
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har text"@sv , "has text"@en ;
+    rdfs:comment "The saying's wording, with its language tag. The verbatim first-hand wording lives on each :Attestation; this is the form the site shows."@en .
+
+:hasPrimarySource
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf dct:source ;
+    rdfs:domain :Saying ;
+    rdfs:range :Source ;
+    rdfs:label "har primärkälla"@sv , "has primary source"@en ;
+    rdfs:comment "The main source the saying is taken from (FR-KG-02)."@en .
+
+:hasTopic
+    a owl:DatatypeProperty ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har ämne"@sv , "has topic"@en ;
+    rdfs:comment "A topic, one value per topic: a saying has one or more. The joint between the sayings graph and the history graph: sayings and events (2.4) share topics by the same text, so no domain is set (FR-KG-04). For now each topic is a short English text tagged @en (builder's decision, 2026-12-24); once the content is in, the topics are reviewed and turned into a controlled list (enum), such as a SKOS scheme."@en .
+
+:hasTruthVerdict
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:label "har sanningsbedömning"@sv , "has truth verdict"@en ;
+    rdfs:comment "Hook for a verdict node. The verdict class, its range and the four-value scale are defined in story 2.3 (FR-KG-05)."@en .
+
+:hasTruthComment
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har sanningskommentar"@sv , "has truth comment"@en ;
+    rdfs:comment "A short free-text comment on whether the saying holds. Story 2.3 may refine it."@en .
+
+:hasPossibleTestMethod
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:label "har möjlig testmetod"@sv , "has possible test method"@en ;
+    rdfs:comment "Hook for a test description (recipe or observation protocol). Its range is defined in story 2.3 (FR-TST-08)."@en .
+
+:variantOf
+    a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range :Saying ;
+    rdfs:label "variant av"@sv , "variant of"@en ;
+    rdfs:comment "Two sayings are variants of each other, across or within a language. Symmetric, so neither saying nor language is asserted as the older one or the origin (FR-KG-03). Asserting one direction is enough; the loader computes the other, with no reasoner."@en .
+
+# ---------------------------------------------------------------------------------------
+# Source properties: bibliographic data (FR-KG-02)
+# Also used on a :Source: dct:language (IRI), dct:source (the online copy consulted),
+# prov:wasAttributedTo (the author, translator or body behind the work), dct:license.
+# ---------------------------------------------------------------------------------------
+
+:hasTitle
+    a owl:DatatypeProperty ;
+    rdfs:subPropertyOf dct:title ;
+    rdfs:domain :Source ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har titel"@sv , "has title"@en ;
+    rdfs:comment "The title of the work, tagged with the language of the title."@en .
+
+:hasEdition
+    a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range rdf:langString ;
+    rdfs:label "har utgåva"@sv , "has edition"@en ;
+    rdfs:comment "Which edition, printing or text form is used. Needed because rights and wording can differ between editions of an old text (NFR-LIC-04)."@en .
+
+:hasPublicationYear
+    a owl:DatatypeProperty ;
+    rdfs:subPropertyOf dct:issued ;
+    rdfs:domain :Source ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "har utgivningsår"@sv , "has publication year"@en ;
+    rdfs:comment "The year the work (or the edition named in :hasEdition) was first published."@en .
+
+:accessedOn
+    a owl:DatatypeProperty ;
+    rdfs:domain :Source ;
+    rdfs:range xsd:date ;
+    rdfs:label "konsulterad"@sv , "accessed on"@en ;
+    rdfs:comment "The date the online copy given by dct:source was consulted to check the wording."@en .
+
+# ---------------------------------------------------------------------------------------
+# Attestation properties (FR-KG-06, FR-CNT-05)
+# ---------------------------------------------------------------------------------------
+
+:attests
+    a owl:ObjectProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:label "belägger"@sv , "attests"@en ;
+    rdfs:comment "The saying this attestation is an occurrence of. No range is set, because story 2.4 lets attestations be about events too; for now the shapes require a :Saying."@en .
+
+:hasSource
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:domain :Attestation ;
+    rdfs:range :Source ;
+    rdfs:label "har källa"@sv , "has source"@en ;
+    rdfs:comment "The source the attestation was transcribed from."@en .
+
+:locator
+    a owl:DatatypeProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:range rdf:langString ;
+    rdfs:label "ställe"@sv , "locator"@en ;
+    rdfs:comment "Where in the source the occurrence is: page, verse, column or entry number."@en .
+
+:attestedDate
+    a owl:DatatypeProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:range xsd:gYear ;
+    rdfs:label "beläggsår"@sv , "attested date"@en ;
+    rdfs:comment "The year of the occurrence, used for the attestation timeline (FR-CNT-05)."@en .
+
+:originalText
+    a owl:DatatypeProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:range rdf:langString ;
+    rdfs:label "originaltext"@sv , "original text"@en ;
+    rdfs:comment "The wording exactly as it stands in the source, tagged with its language. Never normalised or modernised."@en .
+
+:swedishText
+    a owl:DatatypeProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:range rdf:langString ;
+    rdfs:label "svensk text"@sv , "Swedish text"@en ;
+    rdfs:comment "A Swedish translation of :originalText, tagged @sv. Required when the original is not Swedish (FR-CNT-03, FR-KG-06)."@en .
+
+:translatedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:range prov:Agent ;
+    rdfs:label "översatt av"@sv , "translated by"@en ;
+    rdfs:comment "Who made the :swedishText translation."@en .
+
+:translationCheckedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:range prov:Agent ;
+    rdfs:label "översättning granskad av"@sv , "translation checked by"@en ;
+    rdfs:comment "Who checked the :swedishText translation. Absent until someone has checked it."@en .
+
+:hasScan
+    a owl:ObjectProperty ;
+    rdfs:domain :Attestation ;
+    rdfs:label "har skanning"@sv , "has scan"@en ;
+    rdfs:comment "Optional link to a scan of the page, where one exists (FR-CNT-05)."@en .
+
+# ---------------------------------------------------------------------------------------
+# Local terms from spike 2.1, R2 (research/weather-data-modelling/summary.md).
+# Declared here; first used by the data pipeline (5.1) and verdicts (2.3).
+# ---------------------------------------------------------------------------------------
+
+:downloadedOn
+    a owl:DatatypeProperty ;
+    rdfs:domain dcat:Distribution ;
+    rdfs:range xsd:date ;
+    rdfs:label "nedladdad"@sv , "downloaded on"@en ;
+    rdfs:comment "The date a raw or derived data file was downloaded. DCAT has no term for this."@en .
+
+:calendarDay
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:gMonthDay ;
+    rdfs:label "kalenderdag"@sv , "calendar day"@en ;
+    rdfs:comment "The day of the year a derived result is for, such as --02-02."@en .
+
+:sampleSize
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:integer ;
+    rdfs:label "urvalsstorlek"@sv , "sample size"@en ;
+    rdfs:comment "How many values (for example years with a value) a derived result is based on."@en .
+
+:supportedBy
+    a owl:ObjectProperty ;
+    rdfs:range sosa:Observation ;
+    rdfs:label "stöds av"@sv , "supported by"@en ;
+    rdfs:comment "Links a verdict to a derived result that supports it. Its domain, the verdict class, comes in story 2.3."@en .

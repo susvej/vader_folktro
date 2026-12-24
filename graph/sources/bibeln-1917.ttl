@@ -1,0 +1,28 @@
+# Source: Bibeln 1917 (the Swedish Church Bible of 1917).
+# Wording checked 2026-12-24 against Swedish Wikisource, "Bibeln 1917/Matteusevangeliet",
+# chapter 16 verses 2-3. Public domain.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:bibeln-1917
+    a :Source ;
+    rdfs:label "Bibeln 1917"@sv ;
+    :hasTitle "Bibeln eller Den heliga skrift"@sv ;
+    :hasEdition "1917 års kyrkobibel, text enligt svenska Wikisource"@sv ;
+    :hasPublicationYear "1917"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:bibelkommissionen ;
+    dct:source <https://sv.wikisource.org/wiki/Bibeln_1917/Matteusevangeliet> ;
+    :accessedOn "2026-12-24"^^xsd:date ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
+
+agent:bibelkommissionen
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Bibelkommissionen"@sv , "the Swedish Bible Commission"@en .

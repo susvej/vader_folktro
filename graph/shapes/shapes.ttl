@@ -1,0 +1,174 @@
+# SHACL shapes for sayings, sources and attestations (story 2.2).
+#
+# Covers FR-KG-02 (one :hasID, a primary source), FR-KG-06 (complete attestation) and
+# FR-KG-09 / INV-2 (source, licence and PROV-O provenance on saying, attestation and source).
+#
+# Two rules are scripted in the build check instead (phase B), because SHACL cannot state
+# them without listing every property: :hasID unique across the whole graph, and every
+# string literal carrying a language tag (NFR-LANG-02).
+#
+# The shapes graph is validator configuration, not content: sh:languageIn takes plain
+# strings ("sv"), so the scripted language-tag rule skips this file.
+
+@prefix :       <https://example.org/vaderlore/> .
+@prefix shape:  <https://example.org/vaderlore/shape/> .
+@prefix sh:     <http://www.w3.org/ns/shacl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+
+# ---------------------------------------------------------------------------------------
+# Saying
+# ---------------------------------------------------------------------------------------
+
+shape:SayingShape
+    a sh:NodeShape ;
+    sh:targetClass :Saying ;
+    sh:property [
+        sh:path :hasID ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:token ;
+        sh:message "A saying needs exactly one :hasID, typed xsd:token (FR-KG-02)."@en
+    ] , [
+        sh:path :hasText ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "A saying needs its wording in :hasText, with a language tag."@en
+    ] , [
+        sh:path :hasPrimarySource ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :Source ;
+        sh:message "A saying needs exactly one :hasPrimarySource that is a :Source (FR-KG-02, INV-2)."@en
+    ] , [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "A saying needs a licence: dct:license <IRI> (FR-KG-09, INV-2)."@en
+    ] , [
+        sh:path prov:wasDerivedFrom ;
+        sh:minCount 1 ;
+        sh:class :Attestation ;
+        sh:message "A saying needs PROV-O provenance: prov:wasDerivedFrom an :Attestation (FR-KG-09)."@en
+    ] , [
+        sh:path :hasTopic ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "en" ) ;
+        sh:message "A saying needs at least one :hasTopic, each a short English text tagged @en (FR-KG-04)."@en
+    ] , [
+        sh:path :variantOf ;
+        sh:class :Saying ;
+        sh:message "A :variantOf value must be a :Saying (FR-KG-03)."@en
+    ] .
+
+# ---------------------------------------------------------------------------------------
+# Source
+# ---------------------------------------------------------------------------------------
+
+shape:SourceShape
+    a sh:NodeShape ;
+    sh:targetClass :Source ;
+    sh:property [
+        sh:path :hasTitle ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "A source needs a :hasTitle with a language tag (FR-KG-02)."@en
+    ] , [
+        sh:path :hasPublicationYear ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:gYear ;
+        sh:message ":hasPublicationYear must be a single xsd:gYear."@en
+    ] , [
+        sh:path dct:source ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "A source needs dct:source <IRI>: where the copy that was consulted can be found (INV-2)."@en
+    ] , [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "A source needs a licence: dct:license <IRI> (FR-KG-09, INV-2)."@en
+    ] , [
+        sh:path prov:wasAttributedTo ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "A source needs PROV-O provenance: prov:wasAttributedTo the agent behind the work (FR-KG-09)."@en
+    ] .
+
+# ---------------------------------------------------------------------------------------
+# Attestation (FR-KG-06)
+# ---------------------------------------------------------------------------------------
+
+shape:AttestationShape
+    a sh:NodeShape ;
+    sh:targetClass :Attestation ;
+    sh:property [
+        sh:path :attests ;
+        sh:minCount 1 ;
+        sh:class :Saying ;
+        sh:message "An attestation needs :attests pointing to a :Saying (FR-KG-06)."@en
+    ] , [
+        sh:path :hasSource ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :Source ;
+        sh:message "An attestation needs exactly one :hasSource that is a :Source (FR-KG-06, INV-2)."@en
+    ] , [
+        sh:path :locator ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "An attestation needs a :locator (page or verse) with a language tag (FR-KG-06)."@en
+    ] , [
+        sh:path :attestedDate ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:gYear ;
+        sh:message "An attestation needs exactly one :attestedDate, typed xsd:gYear (FR-KG-06)."@en
+    ] , [
+        sh:path :originalText ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "An attestation needs exactly one :originalText with a language tag (FR-KG-06)."@en
+    ] , [
+        sh:path :swedishText ;
+        sh:languageIn ( "sv" ) ;
+        sh:message ":swedishText must be tagged @sv."@en
+    ] , [
+        sh:path :translatedBy ;
+        sh:class prov:Agent ;
+        sh:message ":translatedBy must point to a prov:Agent."@en
+    ] , [
+        sh:path :translationCheckedBy ;
+        sh:class prov:Agent ;
+        sh:message ":translationCheckedBy must point to a prov:Agent."@en
+    ] , [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "An attestation needs a licence: dct:license <IRI> (FR-KG-09, INV-2)."@en
+    ] , [
+        sh:path prov:wasDerivedFrom ;
+        sh:minCount 1 ;
+        sh:class :Source ;
+        sh:message "An attestation needs PROV-O provenance: prov:wasDerivedFrom its source (FR-KG-09)."@en
+    ] .
+
+# Swedish text is required only when the original is not Swedish (FR-CNT-03, FR-KG-06).
+shape:AttestationTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass :Attestation ;
+    sh:or (
+        [ sh:path :originalText ; sh:languageIn ( "sv" ) ]
+        [ sh:path :swedishText ; sh:minCount 1 ]
+    ) ;
+    sh:message "An attestation whose original is not Swedish needs a :swedishText @sv (FR-KG-06)."@en .
+
+# Whoever translated is recorded with every Swedish translation.
+shape:TranslatorShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :swedishText ;
+    sh:property [
+        sh:path :translatedBy ;
+        sh:minCount 1 ;
+        sh:message "An attestation with a :swedishText needs :translatedBy, naming who translated it."@en
+    ] .
