@@ -416,9 +416,9 @@ shape:WeatherRelatedEventShape
         sh:message "An event needs exactly one :hasDatePrecision: day, month, season or year (FR-HIS-02)."@en
     ] , [
         sh:path :hasCalendar ;
-        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:maxCount 1 ;
         sh:in ( calendar:julian calendar:gregorian calendar:swedish-1700-1712 ) ;
-        sh:message "An event needs exactly one :hasCalendar, the calendar its sources use: Julian, Gregorian or Swedish 1700-12 (FR-HIS-02)."@en
+        sh:message "An event has at most one :hasCalendar, the calendar its sources use: Julian, Gregorian or Swedish 1700-12. Omit it when the sources do not state the calendar (FR-HIS-02, INV-1)."@en
     ] , [
         sh:path :sourceDate ;
         sh:datatype rdf:langString ;
@@ -486,6 +486,14 @@ shape:ClimateLinkShape
         sh:node shape:ClimateContextContent ;
         sh:message "A climate context needs to be a :ClimateContext with exactly one :climatePeriod (a :ClimatePeriod), at least one :citedSource (a :Source) and, if given, its :uncertainty as Swedish text @sv (FR-KG-10, FR-HIS-03, INV-1)."@en
     ] .
+
+# A climate period is reached only through a climate context node, never directly
+# from an event, saying or anything else (FR-KG-10).
+shape:ClimatePeriodLinkShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :climatePeriod ;
+    sh:class :ClimateContext ;
+    sh:message "Only a :ClimateContext may carry :climatePeriod; link an event or saying to a period through :hasClimateContext and a context node with a cited source (FR-KG-10)."@en .
 
 # A climate context belongs to an event or saying; an orphan link to a period is an error.
 shape:ClimateContextShape

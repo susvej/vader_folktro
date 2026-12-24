@@ -49,7 +49,7 @@ naming the node, and exits 1. It checks:
   an external source also has its source, tier, tier reason, date accessed and
   cites-data flag, or rests (`prov:wasDerivedFrom`) on an external verdict that has
   them; and every tier names who proposed it or the person (`prov:Person`) who
-  confirmed it; every event has a name, one date, exactly one precision, one calendar,
+  confirmed it; every event has a name, one date, exactly one precision, at most one calendar,
   one or more evidence types from the scheme, at least one topic and at least one
   source; and every climate context on an event or saying has its period and a cited
   source (a failure names the event or saying);
@@ -152,10 +152,14 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    | `precision:season` | `YYYY-21` spring, `-22` summer, `-23` autumn, `-24` winter | `"1658-24"^^edtf:EDTF` |
    | `precision:year` | `YYYY` | `"1722"^^edtf:EDTF` |
 
+   A winter that spans two years takes the year of its January: December 1657 to
+   February 1658 is `"1658-24"^^edtf:EDTF`.
+
    Ranges such as 1867–69 are not supported yet: date the event by its start or its
    central year, and say so in `:sourceDate`.
-4. **The calendar.** `:hasCalendar` is the calendar the sources use: `calendar:julian`,
-   `calendar:gregorian` or `calendar:swedish-1700-1712`. Sweden was Julian until 1753
+4. **The calendar.** `:hasCalendar` (at most one) is the calendar the sources use:
+   `calendar:julian`, `calendar:gregorian` or `calendar:swedish-1700-1712`. Omit it when
+   the sources do not state the calendar; do not guess one. Sweden was Julian until 1753
    (with its own calendar in 1700–12); Denmark and Norway were Gregorian from 1700. Convert
    the date to Gregorian for `:hasDate` and give the date as the sources state it in
    `:sourceDate "30 januari 1658 (g.s.)"@sv`.

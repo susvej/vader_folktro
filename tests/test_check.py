@@ -543,6 +543,7 @@ def test_bad_event_date_fails_naming_the_event(fixture, expected):
         ("1658", "year"), ("1658-02-30", None), ("1658-13", None), ("1658-25", None),
         ("1658-00", None), ("winter 1658", None), ("1867/1869", None), ("58", None),
         ("１６５８", None),  # full-width digits are not EDTF
+        ("1658-02-09\n", None), ("1658\n", None),  # no trailing newline
     ],
 )
 def test_edtf_forms(value, form):
@@ -630,7 +631,9 @@ def test_event_without_a_source_fails_naming_the_event():
 def test_climate_context_without_a_cited_source_fails_naming_the_event_or_saying(fixture, node):
     problems = run(fixture)
     assert failing_nodes(problems) == {node}
-    assert any(":citedSource" in p.message for p in problems)
+    # The folded sh:detail part, in [...], names the missing :citedSource on the context.
+    details = [p.message.split(" [", 1)[1] for p in problems if " [" in p.message]
+    assert details and all(":citedSource" in d and "climatecontext:" in d for d in details)
 
 
 def test_climate_context_on_something_else_than_an_event_or_saying_fails():
@@ -645,6 +648,27 @@ def test_climate_context_linked_from_nothing_fails_naming_it():
     v = vocab(loaded.base)
     loaded.data.remove((iri(loaded, "event/frost-1658"), v.hasClimateContext, None))
     assert failing_nodes(check_graph(loaded)) == {"climatecontext:frost-1658-lia"}
+
+
+def test_event_without_a_calendar_passes():
+    # Some sources do not state the calendar (Öland 1676, Uppsala 1722): omit it (INV-1).
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.remove((iri(loaded, "event/frost-1658"), vocab(loaded.base).hasCalendar, None))
+    assert check_graph(loaded) == []
+
+
+def test_event_with_two_calendars_fails_naming_the_event():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.add((iri(loaded, "event/frost-1658"), vocab(loaded.base).hasCalendar, iri(loaded, "calendar/gregorian")))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any(":hasCalendar" in p.message for p in problems)
+
+
+def test_climate_period_carried_directly_by_an_event_fails_naming_the_event():
+    problems = run("event-climate-period-direct")
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any(":climatePeriod" in p.message for p in problems)
 
 
 def test_direct_climate_period_link_is_not_a_climate_context():

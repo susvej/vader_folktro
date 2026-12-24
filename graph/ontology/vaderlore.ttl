@@ -385,7 +385,7 @@
     rdfs:domain :WeatherRelatedEvent ;
     rdfs:range <http://id.loc.gov/datatypes/edtf/EDTF> ;
     rdfs:label "har datum"@sv , "has date"@en ;
-    rdfs:comment "The date of the event as an EDTF literal, typed <http://id.loc.gov/datatypes/edtf/EDTF>, in the proleptic Gregorian calendar so that it can be matched against today's date. Its form must fit :hasDatePrecision: day YYYY-MM-DD, month YYYY-MM, season YYYY-21 (spring) to YYYY-24 (winter), year YYYY. The build check validates the form (FR-HIS-02)."@en .
+    rdfs:comment "The date of the event as an EDTF literal, typed <http://id.loc.gov/datatypes/edtf/EDTF>, in the proleptic Gregorian calendar so that it can be matched against today's date. Its form must fit :hasDatePrecision: day YYYY-MM-DD, month YYYY-MM, season YYYY-21 (spring) to YYYY-24 (winter), year YYYY. A winter that spans two years takes the year of its January, so December 1657 to February 1658 is 1658-24. The build check validates the form (FR-HIS-02)."@en .
 
 :hasDatePrecision
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -399,7 +399,7 @@
     rdfs:domain :WeatherRelatedEvent ;
     rdfs:range skos:Concept ;
     rdfs:label "har kalender"@sv , "has calendar"@en ;
-    rdfs:comment "The calendar the sources give the date in: Julian, Gregorian or the Swedish calendar of 1700-12 (graph/schemes/events.ttl). :hasDate is always proleptic Gregorian; this records what it was converted from (FR-HIS-02)."@en .
+    rdfs:comment "The calendar the sources give the date in: Julian, Gregorian or the Swedish calendar of 1700-12 (graph/schemes/events.ttl). :hasDate is always proleptic Gregorian; this records what it was converted from. At most one; omitted when the sources do not state the calendar, rather than asserting one they do not support (FR-HIS-02, INV-1)."@en .
 
 :sourceDate
     a owl:DatatypeProperty ;

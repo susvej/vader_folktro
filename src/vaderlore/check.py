@@ -157,7 +157,7 @@ def edtf_form(value: str) -> str | None:
     ``None`` when it is not a valid date in one of those forms. Checks that the month and
     day exist, so ``1658-02-30`` and ``1658-13`` are not valid."""
     for form, pattern in _EDTF_FORMS.items():
-        match = pattern.match(value)
+        match = pattern.fullmatch(value)
         if not match:
             continue
         year = int(match.group(1))
