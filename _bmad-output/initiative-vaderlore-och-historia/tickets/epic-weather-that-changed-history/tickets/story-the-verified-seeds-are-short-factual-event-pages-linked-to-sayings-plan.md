@@ -69,7 +69,7 @@ context:
 - [x] Model -- ontology, scheme, shapes, check: `:hasText` on events, `years` and `decade` precisions with tests -- FR-HIS-02, INV-4
 - [x] Site -- `event_date`, `event_page` text and absence line, with tests -- FR-HIS-04
 - [x] Tracer -- 1658 Belts text (corrected island route; Dahlbergh's role as his own claim), shown on its page -- verify case
-- [x] Remaining 15 events (Jostedalsbreen left out: [46] unreadable, see deferred-work) with sources and licences, each text checked against its seed-sheet row and the report section -- FR-HIS-01/03/06/08, NFR-RIG-01
+- [x] Remaining 16 events (Nigardsbreen added 2026-12-24 from [46], dated 1743/1748, precision years) with sources and licences, each text checked against its seed-sheet row and the report section -- FR-HIS-01/03/06/08, NFR-RIG-01
 - [x] Real-graph tests: seed count, word limit, every event has evidence type and source -- NFR-UX-01
 - [x] `README.md` -- event text and the new date forms in "Adding an event"
 
