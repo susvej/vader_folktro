@@ -1,0 +1,41 @@
+# Event: The D-Day forecast, 1944 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "The D-Day forecast, 1944 (verdict
+# confirmed); report section 4" (signed off by Susanne, 2026-12-24).
+#
+# Date: exact day, 6 June 1944 (Gregorian), postponed from 5 June.
+# Framing: three forecast teams, not a Stagg-Krick duel; Blacksod as one important
+# observation, with its date disputed (3 June [22], 4 June [25]); Petterssen as the
+# Nordic angle [22]. Evidence: instrumental (synoptic charts), documentary (Stagg's diary,
+# [21]) and a modern reanalysis [23], recorded as proxy or reconstruction.
+# Climate context: none.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1944-d-dagen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Väderprognosen inför D-dagen, 1944"@sv ,
+        "The D-Day forecast, 1944"@en ;
+    :hasText "De allierades landstigning i Normandie var planerad till den 5 juni 1944. Chefsmeteorologen James Stagg bedömde vädret den dagen som för dåligt, och Eisenhower sköt upp invasionen. Den 6 juni bedömde Stagg som knapp men tillräcklig. Prognoserna togs fram av tre grupper på olika platser, inte i en duell mellan två meteorologer. I en av grupperna, i Dunstable, arbetade norrmannen Sverre Petterssen. Observationer från Blacksod på Irlands västkust var ett viktigt underlag; källorna är oeniga om de kom den 3 eller den 4 juni. En nutida återanalys från ECMWF visar storm med 2–3 meter höga vågor i Engelska kanalen den 5 juni."@sv ;
+    :hasDate "1944-06-06"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary , evidence:proxy ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:met-office-archive-d-day ,
+        source:met-office-blog-pressure ,
+        source:ecmwf-d-day-analyses ,
+        source:rmets-d-day ,
+        source:sweeney-2014-weather .

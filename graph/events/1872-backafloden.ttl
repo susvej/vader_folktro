@@ -1,0 +1,39 @@
+# Event: Backafloden, the Baltic storm surge of 1872 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Backafloden: the Baltic storm surge, 13 Nov
+# 1872 (verdict confirmed); report section 7a" (signed off by Susanne, 2026-12-24).
+#
+# Date: exact day, the peak on 13 November 1872 (the surge lasted 12–14 November).
+# Gregorian. Evidence: instrumental (harbour gauges [55]) and documentary.
+# The toll differs by source: "several hundred" in the text, with each figure
+# attributed (NFR-RIG-01). The reference-flood claim rests on a snippet [56] and is not
+# used. Climate context: none.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1872-backafloden
+    a :WeatherRelatedEvent ;
+    rdfs:label "Backafloden, stormfloden 1872"@sv ,
+        "Backafloden, the Baltic storm surge of 1872"@en ;
+    :hasText "Den 13 november 1872 drabbades södra Östersjön av en stormflod, i Skåne kallad Backafloden. Under ungefär en vecka hade västliga vindar drivit upp vatten i östra Östersjön. Sedan vände vinden till nordost och ost med orkanstyrka och pressade in vattnet i havets trattformade sydvästra del. Vid Ystad steg vattnet omkring 2,0 meter över det normala, vid Falsterbo omkring 2,4 meter och i Danmark 3–4 meter. Flera hundra människor omkom, men källorna anger olika tal: omkring 300 i tre länder (Lunds universitet), minst 23 i Sverige (Hallin med flera) och för Danmark omkring 100 på land och minst 250 till sjöss (Jesper Theilgaard). Efteråt byggdes skyddsvallar på Lolland och Falster."@sv ;
+    :hasDate "1872-11-13"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en , "storm surge"@en ;
+    dct:source source:smhi-150-ar-sedan-backafloden ,
+        source:lex-dk-stormfloden-1872 ,
+        source:lu-backafloden ,
+        source:hallin-2021-water .

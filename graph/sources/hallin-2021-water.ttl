@@ -1,0 +1,34 @@
+# Source: Hallin med flera 2021, Water. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [55], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports water levels of about 2.0 m at Ystad and 2.4 m at Falsterbo, and at least 23
+# dead in Sweden. CC BY 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:hallin-2021-water
+    a :Source ;
+    rdfs:label "Hallin med flera 2021, Water"@sv ;
+    :hasTitle "A Comparative Study of the Effects of the 1872 Storm and Coastal Flood Risk Management in Denmark, Germany, and Sweden"@en ;
+    :hasEdition "Water 13(12):1697, 2021"@en ;
+    :hasPublicationYear "2021"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:caroline-hallin ;
+    dct:source <https://www.mdpi.com/2073-4441/13/12/1697/html> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+agent:caroline-hallin
+    a prov:Agent , prov:Person ;
+    rdfs:label "Caroline Hallin med flera"@sv , "Caroline Hallin et al."@en .

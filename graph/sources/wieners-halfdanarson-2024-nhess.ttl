@@ -1,0 +1,34 @@
+# Source: Wieners och Hálfdanarson 2024, NHESS. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [65], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports Iceland's population, about 8,000 excess deaths in 1784–85, the causes of
+# death and the weather that worsened the famine. CC BY 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:wieners-halfdanarson-2024-nhess
+    a :Source ;
+    rdfs:label "Wieners och Hálfdanarson 2024, NHESS"@sv ;
+    :hasTitle "“More poison than words can describe”: what did people die of after the 1783 Laki eruption in Iceland?"@en ;
+    :hasEdition "Natural Hazards and Earth System Sciences 24(9):2971–2994, 2024"@en ;
+    :hasPublicationYear "2024"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:wieners-halfdanarson ;
+    dct:source <https://nhess.copernicus.org/articles/24/2971/2024/> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+agent:wieners-halfdanarson
+    a prov:Agent , prov:Person ;
+    rdfs:label "Claudia E. Wieners och Guðmundur Hálfdanarson"@sv , "Claudia E. Wieners and Guðmundur Hálfdanarson"@en .

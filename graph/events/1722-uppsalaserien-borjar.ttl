@@ -1,0 +1,36 @@
+# Event: The start of the Uppsala series, 1722 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "The start of the Uppsala series, 1722
+# (verdict confirmed, a story about the source itself: Burman began, with Celsius; not
+# uninterrupted); report section 7g" (signed off by Susanne, 2026-12-24).
+#
+# Date: year, 1722. The 12 January start day rests on one source [78] and its calendar
+# is unresolved, so the year only (until Bergström & Moberg 2002 has been read); no
+# :hasCalendar. Evidence: instrumental (the series itself). Climate context: none.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1722-uppsalaserien-borjar
+    a :WeatherRelatedEvent ;
+    rdfs:label "Uppsalaserien börjar, 1722"@sv ,
+        "The start of the Uppsala series, 1722"@en ;
+    :hasText "År 1722 började professor Erik Burman göra dagliga väderobservationer i Uppsala, med studenten Anders Celsius som medhjälpare. Från 1729 hade Celsius ensam ansvaret. Det var alltså inte Celsius som startade serien. Den äldsta bevarade journalen är från 1722, och journalerna finns i Uppsala universitetsbibliotek. Före 1722 finns inga instrumentella mätningar av vädret i Sverige. Serien är inte obruten: enligt SMHI är värdena före omkring 1860 osäkrare, och luckor före 1773 har fyllts med mätningar från andra orter. Uppsala universitet anger den 12 januari som startdag, men det är ännu inte bekräftat av någon annan källa."@sv ;
+    :hasDate "1722"^^edtf:EDTF ;
+    :hasDatePrecision precision:year ;
+    :hasEvidenceType evidence:instrumental ;
+    :hasTopic "temperature"@en ;
+    dct:source source:uu-celsiusjubileum-2022 ,
+        source:smhi-uppsalas-temperaturserie ,
+        source:uu-bergstrom-long-climate-record .

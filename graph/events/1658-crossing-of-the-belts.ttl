@@ -10,7 +10,10 @@
 # Climate context: the Little Ice Age, cited to Bengtsson 2017 [2] with its uncertainty.
 # The Maunder Minimum link rests on journalism only [3] and is not used.
 # Topics: no saying with these topics exists yet; epic 3 or 6 supplies one.
-# The story about the event (texts for the site) comes in epic 6 story 2.
+# Text (:hasText, story 6.2): our own words, Swedish, under 100 words; the corrected story
+# from the seed sheet: the island route via Langeland, Lolland and Falster, not across the
+# open Great Belt [2][3], and Dahlbergh's role as his own later claim [4][5]. The ice
+# figures are Bengtsson's [2], the frozen straits Neumann's [1], the Roskilde date from [5].
 
 @prefix :               <https://example.org/vaderlore/> .
 @prefix event:          <https://example.org/vaderlore/event/> .
@@ -28,6 +31,7 @@ event:1658-crossing-of-the-belts
     a :WeatherRelatedEvent ;
     rdfs:label "Tåget över Bälten: överfarten över Lilla Bält, 1658"@sv ,
         "The March Across the Belts: crossing the Little Belt, 1658"@en ;
+    :hasText "Vintern 1657–58 var så sträng att de danska sunden frös. Den 30 januari 1658 enligt den julianska kalendern gick Karl X Gustavs armé över isen på Lilla Bält till Fyn. Isen på Stora Bält var för svag, så armén tog vägen söderut över Langeland, Lolland och Falster till Själland. Enligt hydrologen Lars Bengtsson behövdes minst omkring 20 centimeter is; kungens släde bröt igenom vid omkring 17 centimeter. En hel del soldater drunknade. Erik Dahlbergh hävdade senare att det var han som övertygade kungen, men historiker har länge tvivlat på det. Freden i Roskilde slöts den 26 februari (g.s.)."@sv ;
     :hasDate "1658-02-09"^^edtf:EDTF ;
     :hasDatePrecision precision:day ;
     :hasCalendar calendar:julian ;

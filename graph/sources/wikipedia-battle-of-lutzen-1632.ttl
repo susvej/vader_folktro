@@ -1,0 +1,29 @@
+# Source: Wikipedia (engelska): Battle of Lützen (1632). Story 6.2 (epic 6, story 2),
+# from research/history-seeds/history-seeds.md, source appendix [39], accessed
+# 2026-12-23, snippet.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T3, Wikipedia. Tiers as data come later (deferred work).
+#
+# Supports that morning mist delayed the battle and smoke is named beside the fog. Text
+# licensed CC BY-SA 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:wikipedia-battle-of-lutzen-1632
+    a :Source ;
+    rdfs:label "Wikipedia (engelska): Battle of Lützen (1632)"@sv ;
+    :hasTitle "Battle of Lützen (1632)"@en ;
+    :hasEdition "English Wikipedia article, version of 2026-12-23"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:wikipedia-contributors ;
+    dct:source <https://en.wikipedia.org/wiki/Battle_of_L%C3%BCtzen_(1632)> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> .

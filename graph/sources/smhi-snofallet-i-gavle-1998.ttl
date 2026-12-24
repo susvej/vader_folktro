@@ -1,0 +1,29 @@
+# Source: SMHI Kunskapsbanken: Snöfallet i Gävle 4–7 december 1998. Story 6.2 (epic 6,
+# story 2), from research/history-seeds/history-seeds.md, source appendix [60], accessed
+# 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, national weather service. Tiers as data come later (deferred work).
+#
+# Supports the slow low, the snow band, 1 to 131 cm in Gävle, about 107 mm, 132 cm at
+# Hedesunda and the city cut off on 6 December. No licence stated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:smhi-snofallet-i-gavle-1998
+    a :Source ;
+    rdfs:label "SMHI Kunskapsbanken: Snöfallet i Gävle 4–7 december 1998"@sv ;
+    :hasTitle "Snöfallet i Gävle 4–7 december 1998"@sv ;
+    :hasEdition "SMHI Kunskapsbanken, odaterad"@sv ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:smhi ;
+    dct:source <https://www.smhi.se/kunskapsbanken/meteorologi/omfattande-snofall/snofallet-i-gavle-4-7-december-1998> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

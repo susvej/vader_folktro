@@ -1,0 +1,33 @@
+# Source: Brönnimann med flera 2024, Climate of the Past. Story 6.2 (epic 6, story 2),
+# from research/history-seeds/history-seeds.md, source appendix [34], accessed
+# 2026-12-23, snippet (citation checked against Crossref).
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed open access. Tiers as data come later (deferred work).
+#
+# Supports that 1739/40 rivals 1708/09 as the coldest winter. CC BY 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:bronnimann-2024-climate-of-the-past
+    a :Source ;
+    rdfs:label "Brönnimann med flera 2024, Climate of the Past"@sv ;
+    :hasTitle "The weather of 1740, the coldest year in central Europe in 600 years"@en ;
+    :hasEdition "Climate of the Past 20(10):2219–2235, 2024"@en ;
+    :hasPublicationYear "2024"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:stefan-bronnimann ;
+    dct:source <https://cp.copernicus.org/articles/20/2219/2024/> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+agent:stefan-bronnimann
+    a prov:Agent , prov:Person ;
+    rdfs:label "Stefan Brönnimann med flera"@sv , "Stefan Brönnimann et al."@en .

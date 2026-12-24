@@ -1,0 +1,34 @@
+# Source: Luterbacher med flera 2004, Science. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [32], accessed 2026-12-23,
+# snippet (seen via search summaries; title and citation checked against Crossref).
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed reconstruction. Tiers as data come later (deferred work).
+#
+# Supports that winter 1708/09 was Europe's coldest since 1500. Rights not evaluated;
+# link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:luterbacher-2004-science
+    a :Source ;
+    rdfs:label "Luterbacher med flera 2004, Science"@sv ;
+    :hasTitle "European Seasonal and Annual Temperature Variability, Trends, and Extremes Since 1500"@en ;
+    :hasEdition "Science 303(5663):1499–1503, 2004"@en ;
+    :hasPublicationYear "2004"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:jurg-luterbacher ;
+    dct:source <https://doi.org/10.1126/science.1093877> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:jurg-luterbacher
+    a prov:Agent , prov:Person ;
+    rdfs:label "Jürg Luterbacher med flera"@sv , "Jürg Luterbacher et al."@en .

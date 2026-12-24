@@ -59,6 +59,8 @@ LICENCE_LABELS = {
     "creativecommons.org/licenses/by/4.0": "CC BY 4.0",
     "creativecommons.org/licenses/by-sa/4.0": "CC BY-SA 4.0",
     "creativecommons.org/licenses/by-nc/4.0": "CC BY-NC 4.0",
+    "creativecommons.org/licenses/by-nc-nd/4.0": "CC BY-NC-ND 4.0",
+    "www.nationalarchives.gov.uk/doc/open-government-licence/version/3": "Open Government Licence 3.0 (brittisk, Crown Copyright)",
     "rightsstatements.org/vocab/CNE/1.0": "Upphovsrätten ej utredd – vi länkar och citerar kort",
     "rightsstatements.org/vocab/InC/1.0": "Upphovsrättsskyddad – vi länkar och citerar kort",
 }

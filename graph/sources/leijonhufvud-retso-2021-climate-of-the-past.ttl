@@ -1,0 +1,34 @@
+# Source: Leijonhufvud och Retsö 2021, Climate of the Past. Story 6.2 (epic 6, story 2),
+# from research/history-seeds/history-seeds.md, source appendix [66], accessed
+# 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports the drought of 1780–83 before Laki, the drought period of 1771–76 and the
+# Stockholm summers about 1 °C above the 1756–1816 mean. CC BY 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:leijonhufvud-retso-2021-climate-of-the-past
+    a :Source ;
+    rdfs:label "Leijonhufvud och Retsö 2021, Climate of the Past"@sv ;
+    :hasTitle "Documentary evidence of droughts in Sweden between the Middle Ages and ca. 1800 CE"@en ;
+    :hasEdition "Climate of the Past 17(5):2015–2029, 2021"@en ;
+    :hasPublicationYear "2021"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:leijonhufvud-retso ;
+    dct:source <https://cp.copernicus.org/articles/17/2015/2021/> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+agent:leijonhufvud-retso
+    a prov:Agent , prov:Person ;
+    rdfs:label "Lotta Leijonhufvud och Dag Retsö"@sv , "Lotta Leijonhufvud and Dag Retsö"@en .

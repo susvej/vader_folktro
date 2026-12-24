@@ -1,0 +1,34 @@
+# Source: Sveriges Radio: 20 år sedan snökanonen lamslog Gävle. Story 6.2 (epic 6, story
+# 2), from research/history-seeds/history-seeds.md, source appendix [61], accessed
+# 2026-12-23, snippet.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T3, news retrospective. Tiers as data come later (deferred work).
+#
+# Supports that traffic stopped and no lives were lost. Rights not evaluated; link and
+# cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:sr-20-ar-sedan-snokanonen
+    a :Source ;
+    rdfs:label "Sveriges Radio: 20 år sedan snökanonen lamslog Gävle"@sv ;
+    :hasTitle "20 år sedan snökanonen lamslog Gävle"@sv ;
+    :hasEdition "Sveriges Radio, webbartikel, 2018"@sv ;
+    :hasPublicationYear "2018"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:sveriges-radio ;
+    dct:source <https://www.sverigesradio.se/artikel/20-ar-sedan-snokanonen-lamslog-gavle> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:sveriges-radio
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Sveriges Radio"@sv , "Sveriges Radio (Swedish public radio)"@en .

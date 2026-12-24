@@ -1,0 +1,46 @@
+# Event: The great famine of 1695–1697 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "The great famine of 1695–97 (verdict
+# confirmed: more than a quarter of Finland died, not "a third"); report section 6b"
+# (signed off by Susanne, 2026-12-24).
+#
+# Date: a range of years, 1695–1697 (precision years, story 6.2); Julian calendar in the
+# sources. The cold summer of 1695 is given in the text.
+# Evidence: proxy and documentary (tithes, weather diaries [44], ice break-up).
+# Climate context: the overlap with the Little Ice Age, cited to Huhtamaa et al. 2022
+# [43], with the uncertain volcanic contribution in its uncertainty.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1695-1697-stora-svalten
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora svälten 1695–1697"@sv ,
+        "The great famine of 1695–1697"@en ;
+    :hasText "Under den stora svälten 1695–97 dog mer än en fjärdedel av Finlands befolkning, enligt Heli Huhtamaa och kollegor (2022). Det är färre än den tredjedel som ofta nämns. Sommaren 1695 var omkring 1,8 °C kallare än normalt, och skörden blev mer än 56 procent mindre än vanligt. En kall vinter och en sen islossning gjorde det värre. Kunskapen bygger på trädringar, tiondelängder och väderdagböcker. Om ett vulkanutbrott 1695 bidrog till kylan är osäkert, eftersom utbrottet inte är identifierat. Enligt studien sammanföll perioden med lilla istiden."@sv ;
+    :hasDate "1695/1697"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "1695–1697"@sv ;
+    :hasEvidenceType evidence:proxy , evidence:documentary ;
+    :hasTopic "harvest failure"@en , "cold summer"@en ;
+    dct:source source:huhtamaa-2022-climate-of-the-past ,
+        source:holopainen-helama-2009-human-ecology ;
+    :hasClimateContext climatecontext:1695-1697-stora-svalten-little-ice-age .
+
+climatecontext:1695-1697-stora-svalten-little-ice-age
+    a :ClimateContext ;
+    :climatePeriod climateperiod:little-ice-age ;
+    :citedSource source:huhtamaa-2022-climate-of-the-past ;
+    :uncertainty "Huhtamaa, Stoffel och Corona (2022) skriver bara att perioden sammanföll med lilla istiden. Om ett vulkanutbrott bidrog till kylan 1695 är osäkert, eftersom utbrottet inte är identifierat."@sv .

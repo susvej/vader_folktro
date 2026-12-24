@@ -54,7 +54,7 @@ naming the node, and exits 1. It checks:
   an external source also has its source, tier, tier reason, date accessed and
   cites-data flag, or rests (`prov:wasDerivedFrom`) on an external verdict that has
   them; and every tier names who proposed it or the person (`prov:Person`) who
-  confirmed it; every event has a name, one date, exactly one precision, at most one calendar,
+  confirmed it; every event has a name, at most one text (Swedish, `@sv`), one date, exactly one precision, at most one calendar,
   one or more evidence types from the scheme, at least one topic and at least one
   source; and every climate context on an event or saying has its period and a cited
   source (a failure names the event or saying);
@@ -63,7 +63,8 @@ naming the node, and exits 1. It checks:
   values such as `"1917"^^xsd:gYear`, EDTF dates and IRIs are exempt, and so is
   `graph/shapes/`;
 - that every event date is valid EDTF and its form fits its precision;
-- that no event before 1722 has the evidence type instrumental.
+- that no event before 1722 has the evidence type instrumental (a range or decade counts
+  from its start year).
 
 Run the tests with `uv run pytest -q`.
 
@@ -142,8 +143,8 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    rightsstatements.org IRI: `<http://rightsstatements.org/vocab/CNE/1.0/>` when its rights
    were not evaluated, `<http://rightsstatements.org/vocab/InC/1.0/>` when it states that
    reuse is restricted. Put the proposed tier and its reason in the file's header comment.
-2. **The event.** Give it `rdfs:label` (Swedish and English), `dct:source` (each source
-   it rests on) and at least one `:hasTopic`: a short English text `@en`, the same text
+2. **The event.** Give it `rdfs:label` (Swedish and English), `:hasText` (see below),
+   `dct:source` (each source it rests on) and at least one `:hasTopic`: a short English text `@en`, the same text
    sayings on that topic use, so that the event and the sayings reach each other.
 3. **The date.** `:hasDate` is an EDTF literal typed `edtf:EDTF`
    (`@prefix edtf: <http://id.loc.gov/datatypes/edtf/>`), always in the **Gregorian**
@@ -156,12 +157,16 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    | `precision:month` | `YYYY-MM` | `"1867-05"^^edtf:EDTF` |
    | `precision:season` | `YYYY-21` spring, `-22` summer, `-23` autumn, `-24` winter | `"1658-24"^^edtf:EDTF` |
    | `precision:year` | `YYYY` | `"1722"^^edtf:EDTF` |
+   | `precision:years` | `YYYY/YYYY`, first year before the last | `"1867/1869"^^edtf:EDTF` |
+   | `precision:decade` | `YYYX` | `"175X"^^edtf:EDTF` (the 1750s) |
 
    A winter that spans two years takes the year of its January: December 1657 to
    February 1658 is `"1658-24"^^edtf:EDTF`.
 
-   Ranges such as 1867–69 are not supported yet: date the event by its start or its
-   central year, and say so in `:sourceDate`.
+   A range of whole years such as 1867–69 is `"1867/1869"^^edtf:EDTF` with
+   `precision:years`; the site shows "1867–1869". A decade is `"175X"^^edtf:EDTF` with
+   `precision:decade`; the site shows "1750-talet". The pre-1722 rule (step 5) uses the
+   start year.
 4. **The calendar.** `:hasCalendar` (at most one) is the calendar the sources use:
    `calendar:julian`, `calendar:gregorian` or `calendar:swedish-1700-1712`. Omit it when
    the sources do not state the calendar; do not guess one. Sweden was Julian until 1753
@@ -176,7 +181,18 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    `:hasClimateContext`. It needs `:climatePeriod`, at least one `:citedSource` (the source
    that makes the link) and, ideally, `:uncertainty "..."@sv`. Without a source, there is
    no climate link: "none" is the right default. Never link a period directly.
-7. Run `uv run vaderlore-check` and fix what it names.
+7. **The text.** `:hasText "..."@sv`, at most one per event, is the short factual story the
+   event page shows first (FR-HIS-01, NFR-UX-01). Write it in Swedish, in your own words,
+   history-book style: third person, past tense, no invented scenes, dialogue or drama,
+   and no moral at the end. Keep it to about 100 words (a test fails above 110). Every
+   claim must rest on a source in `dct:source`, following the seed sheet's verdict and
+   framing; copy nothing from a source. Attribute figures ("enligt SMHI"), and where
+   sources disagree on a date or a toll, give both. Name a climate period only when the
+   event carries it as a climate context with a cited source.
+8. Run `uv run vaderlore-check` and fix what it names.
+
+The page lists the sayings that share a topic with the event, or says that none exists
+yet, and then the other events on the same topics.
 
 The precision, evidence and calendar values are SKOS concepts in
 `graph/schemes/events.ttl`, listed in the shapes with `sh:in`; a new concept goes into

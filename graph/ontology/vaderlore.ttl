@@ -29,7 +29,7 @@
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
     rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4)."@en ;
-    owl:versionInfo "0.3.0 (story 2.4, 2026-12-24; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    owl:versionInfo "0.4.0 (story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -67,10 +67,10 @@
 
 :hasText
     a owl:DatatypeProperty ;
-    rdfs:domain :Saying ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Saying :WeatherRelatedEvent ) ] ;
     rdfs:range rdf:langString ;
     rdfs:label "har text"@sv , "has text"@en ;
-    rdfs:comment "The saying's wording, with its language tag. The verbatim first-hand wording lives on each :Attestation; this is the form the site shows."@en .
+    rdfs:comment "On a :Saying, the saying's wording, with its language tag; the verbatim first-hand wording lives on each :Attestation, and this is the form the site shows. On a :WeatherRelatedEvent, the short factual text about the event, in Swedish (@sv), at most one per event and about 100 words, in our own words and resting only on the event's sources (FR-HIS-01, NFR-UX-01, INV-1, INV-3, INV-4). The domain was widened to events in epic 6 story 2."@en .
 
 :hasPrimarySource
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -385,14 +385,14 @@
     rdfs:domain :WeatherRelatedEvent ;
     rdfs:range <http://id.loc.gov/datatypes/edtf/EDTF> ;
     rdfs:label "har datum"@sv , "has date"@en ;
-    rdfs:comment "The date of the event as an EDTF literal, typed <http://id.loc.gov/datatypes/edtf/EDTF>, in the proleptic Gregorian calendar so that it can be matched against today's date. Its form must fit :hasDatePrecision: day YYYY-MM-DD, month YYYY-MM, season YYYY-21 (spring) to YYYY-24 (winter), year YYYY. A winter that spans two years takes the year of its January, so December 1657 to February 1658 is 1658-24. The build check validates the form (FR-HIS-02)."@en .
+    rdfs:comment "The date of the event as an EDTF literal, typed <http://id.loc.gov/datatypes/edtf/EDTF>, in the proleptic Gregorian calendar so that it can be matched against today's date. Its form must fit :hasDatePrecision: day YYYY-MM-DD, month YYYY-MM, season YYYY-21 (spring) to YYYY-24 (winter), year YYYY, years YYYY/YYYY (an EDTF interval of whole years, start before end; story 6.2), decade YYYX (an EDTF decade such as 175X, the 1750s; story 6.2). A winter that spans two years takes the year of its January, so December 1657 to February 1658 is 1658-24. The build check validates the form (FR-HIS-02)."@en .
 
 :hasDatePrecision
     a owl:ObjectProperty , owl:FunctionalProperty ;
     rdfs:domain :WeatherRelatedEvent ;
     rdfs:range skos:Concept ;
     rdfs:label "har datumprecision"@sv , "has date precision"@en ;
-    rdfs:comment "How precise :hasDate is: one of day, month, season or year in the precision scheme (graph/schemes/events.ttl). Exactly one per event (FR-HIS-02)."@en .
+    rdfs:comment "How precise :hasDate is: one of day, month, season, year, years (a range of years) or decade in the precision scheme (graph/schemes/events.ttl). Exactly one per event (FR-HIS-02)."@en .
 
 :hasCalendar
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -413,7 +413,7 @@
     rdfs:domain :WeatherRelatedEvent ;
     rdfs:range skos:Concept ;
     rdfs:label "har evidenstyp"@sv , "has evidence type"@en ;
-    rdfs:comment "What kind of evidence the event's weather rests on: instrumental, documentary or chronicle, proxy or reconstruction (graph/schemes/events.ttl). One or more per event. An event before 1722, when the Uppsala series starts, is never instrumental; the build check enforces this (FR-HIS-06)."@en .
+    rdfs:comment "What kind of evidence the event's weather rests on: instrumental, documentary or chronicle, proxy or reconstruction (graph/schemes/events.ttl). One or more per event. An event before 1722, when the Uppsala series starts, is never instrumental; the build check enforces this, using the start year of a range or decade (FR-HIS-06)."@en .
 
 # ---------------------------------------------------------------------------------------
 # Climate periods (story 2.4: FR-KG-10, FR-HIS-03)

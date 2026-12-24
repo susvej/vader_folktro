@@ -1,0 +1,35 @@
+# Source: Sweeney 2014, Weather. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [25], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed, but only a passing remark. Tiers as data come later (deferred
+# work).
+#
+# Supports that the Blacksod report was sent on 4 June. Rights not evaluated; link and
+# cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:sweeney-2014-weather
+    a :Source ;
+    rdfs:label "Sweeney 2014, Weather"@sv ;
+    :hasTitle "Regional weather and climates of the British Isles – Part 6: Ireland"@en ;
+    :hasEdition "Weather 69(1):20–27, January 2014, doi:10.1002/wea.2230; read in the Maynooth University repository (MURAL)"@en ;
+    :hasPublicationYear "2014"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:john-sweeney ;
+    dct:source <https://mural.maynoothuniversity.ie/9221/1/JS_Weather%202014.pdf> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:john-sweeney
+    a prov:Agent , prov:Person ;
+    rdfs:label "John Sweeney (Maynooth University)"@sv , "John Sweeney (Maynooth University)"@en .

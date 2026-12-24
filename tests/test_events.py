@@ -1,0 +1,116 @@
+"""Real-graph tests for story 6.2: the verified history seeds as short factual event
+pages (FR-HIS-01..08, NFR-UX-01, INV-1..4)."""
+
+import re
+import pytest
+from rdflib import RDF
+from rdflib.namespace import DCTERMS
+
+from vaderlore.check import FIRST_INSTRUMENTAL_YEAR, check_graph, event_year
+from vaderlore.graph import GRAPH_DIR, load, vocab
+from vaderlore.site import main as site_main
+
+# The confirmed or revised seeds of the signed-off seed sheet (FR-HIS-08), by event slug.
+# Jostedalsbreen c. 1750 is left out: its condition, reading Gjerde, Hoel & Nesje 2023
+# [46] in full first, could not be met (only the abstract was reachable).
+SEEDS = {
+    "1658-crossing-of-the-belts", "1719-armfeldts-karoliner", "1867-1869-nodaren",
+    "1944-d-dagen", "1809-overgangen-over-kvarken", "1709-stora-frostvintern",
+    "1632-slaget-vid-lutzen", "1601-finland-efter-huaynaputina", "1695-1697-stora-svalten",
+    "1872-backafloden", "2005-stormen-gudrun", "1998-snofallet-i-gavle",
+    "1783-1785-laki-och-moduhardindin", "1771-1773-svalten-i-sverige",
+    "1897-andrees-ballongfard", "1722-uppsalaserien-borjar",
+}
+MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
+# Words that name a climate period in a text; a text may use them only when the event
+# carries a climate context with a cited source (FR-HIS-03).
+CLIMATE_WORDS = re.compile(r"lilla istiden|maunderminimum", re.I)
+
+
+@pytest.fixture(scope="module")
+def loaded():
+    return load()
+
+
+def events(loaded):
+    v = vocab(loaded.base)
+    return {str(e)[len(loaded.base) + len("event/"):]: e for e in loaded.data.subjects(RDF.type, v.WeatherRelatedEvent)}
+
+
+def test_one_event_per_seed_and_the_graph_passes(loaded):
+    assert set(events(loaded)) == SEEDS
+    assert check_graph(loaded) == []
+
+
+def test_every_event_has_one_swedish_text_of_at_most_110_words(loaded):
+    v = vocab(loaded.base)
+    for slug, event in sorted(events(loaded).items()):
+        texts = list(loaded.data.objects(event, v.hasText))
+        assert len(texts) == 1 and texts[0].language == "sv", slug
+        words = len(str(texts[0]).split())
+        assert words <= MAX_WORDS, f"{slug}: {words} words"
+
+
+def test_every_event_has_evidence_and_licensed_sources(loaded):
+    v = vocab(loaded.base)
+    for slug, event in sorted(events(loaded).items()):
+        assert list(loaded.data.objects(event, v.hasEvidenceType)), slug
+        sources = list(loaded.data.objects(event, DCTERMS.source))
+        assert sources, slug
+        for source in sources:
+            assert loaded.data.value(source, DCTERMS.license) is not None, (slug, source)  # INV-2
+
+
+def test_nothing_before_1722_is_instrumental(loaded):
+    v = vocab(loaded.base)
+    for slug, event in sorted(events(loaded).items()):
+        year = event_year(str(loaded.data.value(event, v.hasDate)))
+        kinds = {str(x).rsplit("/", 1)[-1] for x in loaded.data.objects(event, v.hasEvidenceType)}
+        if year < FIRST_INSTRUMENTAL_YEAR:
+            assert "instrumental" not in kinds, slug
+
+
+def test_climate_period_named_in_a_text_only_with_a_cited_context(loaded):
+    v = vocab(loaded.base)
+    for slug, event in sorted(events(loaded).items()):
+        text = str(loaded.data.value(event, v.hasText))
+        if CLIMATE_WORDS.search(text):
+            contexts = list(loaded.data.objects(event, v.hasClimateContext))
+            assert contexts, slug
+            assert all(list(loaded.data.objects(c, v.citedSource)) for c in contexts), slug
+
+
+def test_ranges_are_used_where_the_seed_sheet_says_years(loaded):
+    v = vocab(loaded.base)
+    by_slug = events(loaded)
+    for slug in ("1867-1869-nodaren", "1695-1697-stora-svalten", "1771-1773-svalten-i-sverige",
+                 "1783-1785-laki-och-moduhardindin"):
+        event = by_slug[slug]
+        assert str(loaded.data.value(event, v.hasDatePrecision)).endswith("/years"), slug
+        assert "/" in str(loaded.data.value(event, v.hasDate)), slug
+
+
+# --- The verify case: the 1658 Belts page -------------------------------------------------
+
+def test_verify_case_1658_belts_page(tmp_path):
+    out = tmp_path / "site"
+    assert site_main([str(GRAPH_DIR), "--out", str(out)]) == 0
+    page = (out / "event" / "1658-crossing-of-the-belts" / "index.html").read_text(encoding="utf-8")
+    story = re.search(r'<p class="story">(.*?)</p>', page, re.S).group(1)
+    assert len(story.split()) < 100
+    assert "Langeland, Lolland och Falster" in story  # the corrected island route
+    assert "Dahlbergh hävdade senare" in story  # his role as his own claim
+    assert "9 februari 1658" in page and "Dag" in page  # date and precision
+    assert "Dokument eller krönika" in page and "Proxy eller rekonstruktion" in page
+    sources = page.split("<h2>Källor</h2>", 1)[1].split("</section>", 1)[0]
+    assert sources.count("<cite>") == 5 and sources.count("<dt>Licens</dt>") == 5
+    related = page.split("<h2>Ordspråk på samma ämne</h2>", 1)[1].split("</section>", 1)[0]
+    assert 'href="/saying/' in related or "Inget ordspråk på samma ämne finns på sajten ännu." in related
+
+
+def test_range_dates_are_shown_on_the_pages(tmp_path):
+    out = tmp_path / "site"
+    assert site_main([str(GRAPH_DIR), "--out", str(out)]) == 0
+    page = (out / "event" / "1867-1869-nodaren" / "index.html").read_text(encoding="utf-8")
+    assert "<dt>Datum</dt><dd>1867–1869 (gregorianska kalendern)</dd>" in page
+    assert "<dt>Precision</dt><dd>Årsintervall</dd>" in page

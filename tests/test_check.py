@@ -103,7 +103,7 @@ def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
     assert capsys.readouterr().out.startswith(
-        "OK: 2 sayings, 2 attestations, 9 sources, 3 verdicts, 1 events, 1 climate periods"
+        "OK: 2 sayings, 2 attestations, 51 sources, 3 verdicts, 16 events, 2 climate periods"
     )
 
 
@@ -402,7 +402,7 @@ def test_verdict_scale_has_exactly_the_four_values():
         ("scheme/bases", "hasBasis", 3),
         ("scheme/tiers", "hasTier", 3),
         ("scheme/testability-classes", "hasTestabilityClass", 4),
-        ("scheme/date-precision", "hasDatePrecision", 4),
+        ("scheme/date-precision", "hasDatePrecision", 6),
         ("scheme/evidence-types", "hasEvidenceType", 3),
         ("scheme/calendars", "hasCalendar", 3),
     ],
@@ -541,7 +541,10 @@ def test_bad_event_date_fails_naming_the_event(fixture, expected):
     [
         ("1658-02-09", "day"), ("1658-02", "month"), ("1658-24", "season"), ("1658-21", "season"),
         ("1658", "year"), ("1658-02-30", None), ("1658-13", None), ("1658-25", None),
-        ("1658-00", None), ("winter 1658", None), ("1867/1869", None), ("58", None),
+        ("1658-00", None), ("winter 1658", None), ("58", None),
+        # story 6.2: ranges of whole years (start before end) and decades
+        ("1867/1869", "years"), ("1869/1867", None), ("1867/1867", None), ("1867/69", None),
+        ("1867-05/1869", None), ("175X", "decade"), ("17X5", None), ("17XX", None), ("175x", None),
         ("１６５８", None),  # full-width digits are not EDTF
         ("1658-02-09\n", None), ("1658\n", None),  # no trailing newline
     ],
@@ -559,6 +562,80 @@ def test_event_date_as_a_plain_string_fails_naming_the_event():
     problems = check_graph(loaded)
     assert failing_nodes(problems) == {"event:frost-1658"}
     assert any(":hasDate" in p.message for p in problems)
+
+
+# --- FR-HIS-02 (story 6.2): ranges of years and decades -------------------------------------
+
+def with_date(date: str, precision: str):
+    """The valid fixture with event:frost-1658 dated ``date`` at ``precision``."""
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    event = iri(loaded, "event/frost-1658")
+    loaded.data.set((event, v.hasDate, Literal(date, datatype=EDTF)))
+    loaded.data.set((event, v.hasDatePrecision, iri(loaded, f"precision/{precision}")))
+    return loaded
+
+
+@pytest.mark.parametrize("date, precision", [("1867/1869", "years"), ("175X", "decade")])
+def test_range_and_decade_pass(date, precision):
+    assert check_graph(with_date(date, precision)) == []
+
+
+@pytest.mark.parametrize(
+    "date, precision, expected",
+    [
+        ("1869/1867", "years", "not a valid EDTF date"),
+        ("1867/1869", "year", "form of a years"),
+        ("17X5", "decade", "not a valid EDTF date"),
+        ("1750", "decade", "form of a year"),
+        ("175X", "year", "form of a decade"),
+    ],
+)
+def test_bad_range_or_decade_fails_naming_the_event(date, precision, expected):
+    problems = check_graph(with_date(date, precision))
+    assert [(p.node, p.rule) for p in problems] == [("event:frost-1658", "edtf-date")]
+    assert expected in problems[0].message
+
+
+@pytest.mark.parametrize(
+    "date, precision, fails",
+    [("1721/1723", "years", True), ("1722/1723", "years", False),
+     ("172X", "decade", True), ("173X", "decade", False)],
+)
+def test_instrumental_rule_uses_the_start_year(date, precision, fails):
+    loaded = with_date(date, precision)
+    v = vocab(loaded.base)
+    loaded.data.add((iri(loaded, "event/frost-1658"), v.hasEvidenceType, iri(loaded, "evidence-type/instrumental")))
+    problems = check_graph(loaded)
+    assert [(p.node, p.rule) for p in problems] == ([("event:frost-1658", "pre-1722-instrumental")] if fails else [])
+
+
+# --- INV-4 (story 6.2): the event text --------------------------------------------------------
+
+def test_event_with_one_swedish_text_passes():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    loaded.data.add((iri(loaded, "event/frost-1658"), v.hasText, Literal("Vintern var kall.", lang="sv")))
+    assert check_graph(loaded) == []
+
+
+@pytest.mark.parametrize(
+    "texts",
+    [
+        [Literal("The winter was cold.", lang="en")],
+        [Literal("Vintern var kall.")],
+        [Literal("Vintern var kall.", lang="sv"), Literal("Vintern var mycket kall.", lang="sv")],
+    ],
+    ids=["english", "untagged", "two"],
+)
+def test_event_text_not_swedish_or_two_fails_naming_the_event(texts):
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    for t in texts:
+        loaded.data.add((iri(loaded, "event/frost-1658"), v.hasText, t))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any(":hasText" in p.message for p in problems)
 
 
 # --- FR-HIS-06: evidence type ----------------------------------------------------------------
@@ -723,7 +800,7 @@ def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_eviden
 
     assert check_graph(loaded) == []
     assert main([]) == 0
-    assert "1 events" in capsys.readouterr().out
+    assert "16 events" in capsys.readouterr().out
 
 
 def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event():

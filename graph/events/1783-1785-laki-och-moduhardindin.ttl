@@ -1,0 +1,42 @@
+# Event: The Laki eruption and Iceland's famine, 1783–1785 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Laki 1783 and Iceland's famine, 1784–85
+# (verdict revised: volcano, weather and hunger together; deaths through livestock and
+# famine; about 8,000 excess deaths); report section 7d" (signed off by Susanne,
+# 2026-12-24).
+#
+# Date: a range of years, 1783–1785 (precision years, story 6.2), from the eruption in
+# June 1783 [68] to the famine of 1784–85 [65]; both are in :sourceDate. Gregorian
+# (Denmark and Iceland from 1700). Evidence: documentary and instrumental (in Europe).
+# Climate context: none as a period. The seed sheet names volcanic forcing with natural
+# variability, which is the event itself; no climate period is linked.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1783-1785-laki-och-moduhardindin
+    a :WeatherRelatedEvent ;
+    rdfs:label "Lakiutbrottet och svälten på Island, 1783–1785"@sv ,
+        "The Laki eruption and Iceland's famine, 1783–1785"@en ;
+    :hasText "I juni 1783 började ett långt utbrott vid Laki på Island. Fluorhaltig aska och dis dödade boskap, och svält och sjukdom följde. Enligt Wieners och Hálfdanarson (2024) dog människorna av svält och sjukdom, inte av direkt förgiftning. Hårda vintrar, havsis våren 1784 och en blöt höskörd samma år gjorde nöden värre. Islands befolkning sjönk från omkring 49 600 till omkring 40 400 mellan 1783 och 1786, och omkring 8 000 fler än normalt dog 1784–85. Den äldre uppgiften att en fjärdedel dog är högre. I södra Skandinavien hade torkan börjat före utbrottet, och hur stor Lakis del i krisen var där är omstritt."@sv ;
+    :hasDate "1783/1785"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasCalendar calendar:gregorian ;
+    :sourceDate "utbrottet i juni 1783; svälten 1784–1785"@sv ;
+    :hasEvidenceType evidence:documentary , evidence:instrumental ;
+    :hasTopic "volcano"@en , "harvest failure"@en , "sea ice"@en ;
+    dct:source source:wieners-halfdanarson-2024-nhess ,
+        source:leijonhufvud-retso-2021-climate-of-the-past ,
+        source:collet-2026-egusphere ,
+        source:dribe-olsson-svensson-2015-lund-papers .

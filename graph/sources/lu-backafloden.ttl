@@ -1,0 +1,34 @@
+# Source: Lunds universitet: Backafloden – den bortglömda stormfloden. Story 6.2 (epic
+# 6, story 2), from research/history-seeds/history-seeds.md, source appendix [54],
+# accessed 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, university outreach article. Tiers as data come later (deferred work).
+#
+# Supports about 300 dead in total across Sweden, Denmark and Germany. Rights not
+# evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:lu-backafloden
+    a :Source ;
+    rdfs:label "Lunds universitet: Backafloden – den bortglömda stormfloden"@sv ;
+    :hasTitle "Backafloden – den bortglömda stormfloden som kan lära oss om framtiden"@sv ;
+    :hasEdition "Lunds universitet, webbartikel, 2022-11-16 (titeln återgiven efter sidans adress; slutet ej kontrollerat)"@sv ;
+    :hasPublicationYear "2022"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:lunds-universitet ;
+    dct:source <https://www.lu.se/artikel/backafloden-den-bortglomda-stormfloden-som-kan-lara-oss-framtiden> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:lunds-universitet
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Lunds universitet"@sv , "Lund University"@en .

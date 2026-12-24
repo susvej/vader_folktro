@@ -1,0 +1,35 @@
+# Source: Dribe, Olsson och Svensson 2015, Lund Papers in Economic History. Story 6.2
+# (epic 6, story 2), from research/history-seeds/history-seeds.md, source appendix [68],
+# accessed 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, university working paper, not peer-reviewed. Tiers as data come later (deferred
+# work).
+#
+# Supports the 1771–73 sequence, rye prices and deaths, the June 1783 eruption and
+# Vasey's older 26 % figure for Iceland. Rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:dribe-olsson-svensson-2015-lund-papers
+    a :Source ;
+    rdfs:label "Dribe, Olsson och Svensson 2015, Lund Papers in Economic History"@sv ;
+    :hasTitle "Famines in the Nordic countries, AD 536–1875"@en ;
+    :hasEdition "Lund Papers in Economic History 138, Lund University, 2015 (open-access PDF)"@en ;
+    :hasPublicationYear "2015"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:dribe-olsson-svensson ;
+    dct:source <https://lup.lub.lu.se/record/8001054> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:dribe-olsson-svensson
+    a prov:Agent , prov:Person ;
+    rdfs:label "Martin Dribe, Mats Olsson och Patrick Svensson (Lunds universitet)"@sv , "Martin Dribe, Mats Olsson and Patrick Svensson (Lund University)"@en .

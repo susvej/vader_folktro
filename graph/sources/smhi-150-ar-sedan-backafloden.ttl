@@ -1,0 +1,34 @@
+# Source: SMHI-bloggen: 150 år sedan Backafloden. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [52], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, national weather service oceanographer. Tiers as data come later (deferred work).
+#
+# Supports the weather sequence: a week of westerlies, then hurricane-force
+# north-easterly to easterly winds. No licence stated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:smhi-150-ar-sedan-backafloden
+    a :Source ;
+    rdfs:label "SMHI-bloggen: 150 år sedan Backafloden"@sv ;
+    :hasTitle "150 år sedan Backafloden – katastrofen som ödelade Skånes kust"@sv ;
+    :hasEdition "SMHI:s blogg, 2022-11-11"@sv ;
+    :hasPublicationYear "2022"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:jorgen-oberg ;
+    dct:source <https://www.smhi.se/blogg/blogg/2022-11-11-150-ar-sedan-backafloden---katastrofen-som-odelade-skanes-kust> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:jorgen-oberg
+    a prov:Agent , prov:Person ;
+    rdfs:label "Jörgen Öberg (oceanograf, SMHI)"@sv , "Jörgen Öberg (oceanographer, SMHI)"@en .

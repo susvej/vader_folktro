@@ -1,0 +1,34 @@
+# Source: Met Office Library and Archive: D-Day. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [21], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, the national weather service on its own archive. Tiers as data come later
+# (deferred work).
+#
+# Supports the postponement from 5 June, Stagg's judgement of 6 June and the archive
+# holdings. Crown Copyright under the Open Government Licence, according to the page.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:met-office-archive-d-day
+    a :Source ;
+    rdfs:label "Met Office Library and Archive: D-Day"@sv ;
+    :hasTitle "D-Day"@en ;
+    :hasEdition "Met Office Library and Archive, Archive hidden treasures, web page, n.d."@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:met-office ;
+    dct:source <https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/d-day> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> .
+
+agent:met-office
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Met Office (Storbritanniens vädertjänst)"@sv , "Met Office (UK national weather service)"@en .

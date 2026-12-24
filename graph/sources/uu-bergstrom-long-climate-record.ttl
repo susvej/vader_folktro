@@ -1,0 +1,34 @@
+# Source: Uppsala universitet (Bergström): The long climate record of Uppsala. Story 6.2
+# (epic 6, story 2), from research/history-seeds/history-seeds.md, source appendix [80],
+# accessed 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, university page by the series' co-author. Tiers as data come later (deferred
+# work).
+#
+# Supports that Burman started the observations, Celsius assisted and took over in 1729,
+# and the oldest journal is from 1722. Rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:uu-bergstrom-long-climate-record
+    a :Source ;
+    rdfs:label "Uppsala universitet (Bergström): The long climate record of Uppsala"@sv ;
+    :hasTitle "The long climate record of Uppsala"@en ;
+    :hasEdition "Uppsala University, Department of Earth Sciences, web page, n.d."@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:hans-bergstrom ;
+    dct:source <https://celsius.met.uu.se/default.aspx?pageid=31> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:hans-bergstrom
+    a prov:Agent , prov:Person ;
+    rdfs:label "Hans Bergström (Uppsala universitet)"@sv , "Hans Bergström (Uppsala University)"@en .

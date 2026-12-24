@@ -1,0 +1,34 @@
+# Source: Royal Meteorological Society: How a weather forecast made history. Story 6.2
+# (epic 6, story 2), from research/history-seeds/history-seeds.md, source appendix [24],
+# accessed 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, a learned society's outreach page, unsigned, with references. Tiers as data come
+# later (deferred work).
+#
+# Supports the ship report of 4 June and the go decision at about 04:30 on 5 June.
+# Rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:rmets-d-day
+    a :Source ;
+    rdfs:label "Royal Meteorological Society: How a weather forecast made history"@sv ;
+    :hasTitle "How a weather forecast made history – the D-Day Landings"@en ;
+    :hasEdition "Royal Meteorological Society, MetMatters, web page, n.d."@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:rmets ;
+    dct:source <https://www.rmets.org/metmatters/how-weather-forecast-made-history-d-day-landings> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:rmets
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Royal Meteorological Society"@sv , "Royal Meteorological Society"@en .

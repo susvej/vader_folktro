@@ -1,0 +1,35 @@
+# Source: Voutilainen 2022, Economic History Review. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [16], accessed 2026-12-23,
+# abstract.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports that inequality amplified famine mortality in Finland in the 1860s: the
+# weather was the trigger, poverty decided who died. Rights not evaluated; link and cite
+# only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:voutilainen-2022-economic-history-review
+    a :Source ;
+    rdfs:label "Voutilainen 2022, Economic History Review"@sv ;
+    :hasTitle "Income inequality and famine mortality: evidence from the Finnish famine of the 1860s"@en ;
+    :hasEdition "Economic History Review 75(2):503–529, 2022, doi:10.1111/ehr.13095"@en ;
+    :hasPublicationYear "2022"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:miikka-voutilainen ;
+    dct:source <https://doi.org/10.1111/ehr.13095> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:miikka-voutilainen
+    a prov:Agent , prov:Person ;
+    rdfs:label "Miikka Voutilainen"@sv , "Miikka Voutilainen"@en .
