@@ -50,3 +50,4 @@ Story 1, decided as the first thing to do. Before we collect or test anything, w
 ## Notes
 
 - Assumption: bmad-deep-recon output lands in the research folder named above.
+- 2026-12-23: Deep recon done. Summary: [summary.md](../../../research/similar-work/summary.md). Survey, verdict and leads tables, plus the full report, are in the same folder. The builder's tier confirmation and sign-off are still open.
