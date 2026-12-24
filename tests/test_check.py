@@ -103,7 +103,7 @@ def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
     assert capsys.readouterr().out.startswith(
-        "OK: 2 sayings, 2 attestations, 8 sources, 3 verdicts, 1 events, 1 climate periods"
+        "OK: 2 sayings, 2 attestations, 9 sources, 3 verdicts, 1 events, 1 climate periods"
     )
 
 

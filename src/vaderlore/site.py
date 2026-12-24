@@ -43,7 +43,8 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
-SMHI_KURIOSA = "https://www.smhi.se/kunskapsbanken/meteorologi/kuriosa-om-vader"
+# The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
+PRECEDENT_SOURCE = "source/smhi-kuriosa-om-vader"
 
 # The page paths a content IRI may map to: <kind>/<slug>, nothing else.
 _PAGE_PATH = re.compile(r"^(saying|event)/[A-Za-z0-9][A-Za-z0-9._-]*$")
@@ -428,8 +429,10 @@ class Site:
     # home, about and 404
 
     def home_page(self) -> str:
-        sayings = [f"{self.link(s)} <span class=\"meta\">({e(', '.join(language_name(t.language) for t in sorted(self.g.objects(s, self.v.hasText), key=str) if isinstance(t, Literal) and t.language))})</span>"
-                   for s in self.sayings]
+        sayings = []
+        for s in self.sayings:
+            langs = sorted({t.language for t in self.g.objects(s, self.v.hasText) if isinstance(t, Literal) and t.language})
+            sayings.append(f"{self.link(s)} <span class=\"meta\">({e(', '.join(language_name(x) for x in langs))})</span>")
         events = []
         for ev in self.events:
             precision = self.g.value(ev, self.v.hasDatePrecision)
@@ -457,18 +460,27 @@ class Site:
             "filer i ett git-arkiv och sajten byggs om från dem.</p>\n"
             f'<p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{e(self.config.email)}">'
             f"{e(self.config.email)}</a>.</p>\n</section>\n"
-            "<section>\n<h2>Förebild</h2>\n"
-            f"<p>SMHI:s artikelserie {external_link(URIRef(SMHI_KURIOSA), '<cite>Kuriosa om väder</cite>')} "
-            "prövar några kända väderspråk mot SMHI:s mätningar och är en förebild för den här sajten. "
-            "Vi bygger vidare på den med egna analyser och hänvisar till SMHI; vi kopierar inte "
-            "SMHI:s texter eller bilder.</p>\n</section>\n"
-            "<section>\n<h2>Källor</h2>\n"
+            + self.precedent()
+            + "<section>\n<h2>Källor</h2>\n"
             "<p>Alla källor som sajten bygger på, med licens. Texter som inte är fria länkar vi "
             "till och citerar bara kort, med källa.</p>\n"
             + self.ul([self.source_html(s, uses=True) for s in self.sorted_sources(self.sources)])
             + "</section>\n"
         )
         return self.page("om-sajten", f"Om sajten / Källor – {SITE_NAME}", body)
+
+    def precedent(self) -> str:
+        """The acknowledgement of SMHI's Kuriosa om väder (FR-WEB-08). The citation, link
+        and licence come from its source node in the graph; without it, nothing is shown."""
+        source = URIRef(self.base + PRECEDENT_SOURCE)
+        if source not in set(self.sources):
+            return ""
+        return self.section("Förebild", (
+            "<p>SMHI:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "
+            "är en förebild för den här sajten. Vi bygger vidare på den med egna analyser och "
+            "hänvisar till SMHI; vi kopierar inte SMHI:s texter eller bilder.</p>\n"
+            + self.source_html(source)
+        ))
 
     def _source_sort(self, source: Node) -> str:
         lit = _pick(self.g, source, self.v.hasTitle, RDFS.label)

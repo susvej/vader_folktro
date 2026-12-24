@@ -251,9 +251,11 @@ One-time setup (the builder does this; it needs access to the server, DNS and Gi
    command="rrsync /var/www/vader.vejdemo.se",restrict ssh-ed25519 AAAA... vader-deploy
    ```
 
-   `rrsync` ships with rsync 3.2.4 and later (`/usr/bin/rrsync`; on older Debian or
-   Ubuntu it is `/usr/share/doc/rsync/scripts/rrsync`, to be unpacked and made
-   executable). With it the key can only run rsync inside the web root, and paths are
+   `rrsync` ships with rsync 3.2.4 and later as `/usr/bin/rrsync`. On older Debian or
+   Ubuntu it is only in `/usr/share/doc/rsync/scripts/rrsync.gz` and is not on the
+   PATH: install it with
+   `gunzip -c /usr/share/doc/rsync/scripts/rrsync.gz | sudo tee /usr/local/bin/rrsync >/dev/null && sudo chmod 755 /usr/local/bin/rrsync`,
+   or write its full path in `command="/usr/local/bin/rrsync …"`. With it the key can only run rsync inside the web root, and paths are
    relative to it, so `DEPLOY_PATH` is `.`.
 5. **GitHub secrets** (repository `susvej/vader_folktro`, Settings → Secrets and
    variables → Actions), or with `gh secret set NAME`:

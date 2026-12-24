@@ -11,7 +11,10 @@ from rdflib import RDF
 from rdflib.namespace import DCTERMS
 
 from vaderlore.graph import GRAPH_DIR, configured_base, load, vocab
-from vaderlore.site import MARKER, SMHI_KURIOSA, event_date, main, render
+from vaderlore import site as site_module
+from vaderlore.site import MARKER, SITE_NAME, event_date, main, render
+
+SMHI_KURIOSA = "https://www.smhi.se/kunskapsbanken/meteorologi/kuriosa-om-vader"
 
 FIXTURES = Path(__file__).parent / "fixtures"
 SHAPES = GRAPH_DIR / "shapes"
@@ -103,8 +106,6 @@ def test_every_source_block_has_a_licence(site):
         content = read(page)
         blocks = content.split("<cite>")[1:]
         for block in blocks:
-            if "Kuriosa om väder" in block.split("</cite>")[0]:
-                continue  # the precedent on the about page, not a source of content
             assert "<dt>Licens</dt><dd><a " in block, page
 
 
@@ -167,12 +168,13 @@ def test_about_page_lists_every_real_source_and_smhi(site):
     loaded = load()
     vb = vocab(loaded.base)
     sources = set(loaded.data.subjects(RDF.type, vb.Source))
-    assert len(sources) == 8
     for source in sources:
         for url in loaded.data.objects(source, DCTERMS.source):
             assert f'href="{str(url)}"' in about, source
     assert f'href="{SMHI_KURIOSA}"' in about
-    assert "Kuriosa om väder" in about
+    precedent = about.split("<h2>Förebild</h2>", 1)[1].split("</section>", 1)[0]
+    assert f'href="{SMHI_KURIOSA}"' in precedent and "Kuriosa om väder" in precedent
+    assert 'href="http://rightsstatements.org/vocab/CNE/1.0/"' in precedent  # its licence, from the graph
 
 
 # --- FR-WEB-09: corrections link on every page --------------------------------------------
@@ -291,9 +293,15 @@ def test_event_dates_in_swedish(value, precision, expected):
 
 
 def test_swedish_name_uses_folktro_not_lore(site):
-    """Builder's decision (2026-12-24): in Swedish, "folktro" replaces "lore"."""
+    """Builder's decision (2026-12-24): in Swedish, "folktro" replaces "lore". Checks the
+    interface text only (site name, header, title suffix, fixed strings), not graph content."""
+    assert SITE_NAME == "Väderfolktro & väderhistoria"
+    loaded = load()
+    s = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL))
+    shell = s.page("x", f"T – {SITE_NAME}", "")
+    fixed = shell + s.home_page().split("<section>")[0] + s.not_found_page()
+    assert "lore" not in fixed.lower().replace("vaderlore", "")
     for page in html_pages(site):
         content = read(page)
-        assert "Väderfolktro &amp; väderhistoria" in content, page
-        visible = re.sub(r'(href|class)="[^"]*"', "", content)
-        assert "lore" not in visible.lower(), page
+        assert f'<a class="site-name" href="/">Väderfolktro &amp; väderhistoria</a>' in content, page
+        assert re.search(r"<title>.*Väderfolktro &amp; väderhistoria</title>", content), page

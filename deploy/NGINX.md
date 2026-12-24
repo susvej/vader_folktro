@@ -6,14 +6,16 @@ configuration below with **certbot and its standard automatic renewal** (the sys
 timer or cron job the certbot package installs). Do not schedule renewals by hand:
 Let's Encrypt is shortening certificate lifetimes to 45 days.
 
-Both configurations do the same as the Caddyfile:
+Both configurations aim to match the Caddyfile; the differences are noted below
+(Caddy also compresses with zstd and hides its `Server` header, which these do not):
 
 - serve the web root `/var/www/vader.vejdemo.se`, which `deploy/deploy.sh` keeps an
   exact copy of `site/`;
 - serve a saying's IRI, `https://vader.vejdemo.se/saying/<id>`, straight from
   `saying/<id>/index.html` with no redirect, so the IRI itself opens the page;
 - send the security headers (no scripts, no third-party resources) and `404.html` for
-  missing pages;
+  missing pages. HSTS (`Strict-Transport-Security`) belongs on the HTTPS (443) block
+  only, which certbot creates: add the line shown after running certbot;
 - add no access logging beyond the server's default (NFR-PRIV-01).
 
 ## nginx
@@ -52,6 +54,17 @@ sudo nginx -t && sudo systemctl reload nginx
 sudo certbot --nginx -d vader.vejdemo.se   # adds the 443 server block and the redirect
 sudo certbot renew --dry-run               # checks that automatic renewal works
 ```
+
+In the `listen 443 ssl` server block certbot wrote, add HSTS next to the other headers,
+then `sudo nginx -t && sudo systemctl reload nginx`:
+
+```nginx
+    add_header Strict-Transport-Security "max-age=31536000" always;
+```
+
+nginx does not inherit `add_header` lines into a block that has its own, so if certbot
+put the 443 block in a separate `server { }`, copy the other three `add_header` lines
+there too.
 
 ## Apache
 
@@ -92,4 +105,11 @@ Then:
 sudo a2ensite vader.vejdemo.se && sudo apachectl configtest && sudo systemctl reload apache2
 sudo certbot --apache -d vader.vejdemo.se
 sudo certbot renew --dry-run
+```
+
+certbot copies the vhost into `vader.vejdemo.se-le-ssl.conf` (`<VirtualHost *:443>`).
+Add HSTS there, then `sudo apachectl configtest && sudo systemctl reload apache2`:
+
+```apache
+    Header always set Strict-Transport-Security "max-age=31536000"
 ```
