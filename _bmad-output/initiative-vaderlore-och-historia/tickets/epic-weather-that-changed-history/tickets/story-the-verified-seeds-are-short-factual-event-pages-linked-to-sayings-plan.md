@@ -3,14 +3,14 @@ title: 'The verified seeds are short factual event pages linked to sayings'
 type: feature
 ticket: '2'
 created: '2026-12-24'
-status: in-progress
+status: built
 baseline_revision: '8f7f5a70804486ed2816eb263d82cde3e4e641cf'
 route: full
 route_source: auto
 risk: medium
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md
@@ -66,12 +66,12 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] Model -- ontology, scheme, shapes, check: `:hasText` on events, `years` and `decade` precisions with tests -- FR-HIS-02, INV-4
-- [ ] Site -- `event_date`, `event_page` text and absence line, with tests -- FR-HIS-04
-- [ ] Tracer -- 1658 Belts text (corrected island route; Dahlbergh's role as his own claim), shown on its page -- verify case
-- [ ] Remaining 16 events with sources and licences, each text checked against its seed-sheet row and the report section -- FR-HIS-01/03/06/08, NFR-RIG-01
-- [ ] Real-graph tests: seed count, word limit, every event has evidence type and source -- NFR-UX-01
-- [ ] `README.md` -- event text and the new date forms in "Adding an event"
+- [x] Model -- ontology, scheme, shapes, check: `:hasText` on events, `years` and `decade` precisions with tests -- FR-HIS-02, INV-4
+- [x] Site -- `event_date`, `event_page` text and absence line, with tests -- FR-HIS-04
+- [x] Tracer -- 1658 Belts text (corrected island route; Dahlbergh's role as his own claim), shown on its page -- verify case
+- [x] Remaining 15 events (Jostedalsbreen left out: [46] unreadable, see deferred-work) with sources and licences, each text checked against its seed-sheet row and the report section -- FR-HIS-01/03/06/08, NFR-RIG-01
+- [x] Real-graph tests: seed count, word limit, every event has evidence type and source -- NFR-UX-01
+- [x] `README.md` -- event text and the new date forms in "Adding an event"
 
 **Acceptance Criteria:**
 - Verify case: WHEN the 1658 Belts page is opened, it shall show a factual Swedish text under 100 words, its date and precision, evidence types, sources with licences, and either a linked saying sharing a topic or the line saying none exists yet.
@@ -87,3 +87,19 @@ context:
 - `uv run pytest -q` -- expected: all pass
 - `uv run vaderlore-check` -- expected: exit 0, 16 or 17 events
 - `uv run vaderlore-site --out site` -- expected: exit 0
+
+## Review Triage Log
+
+Note: the build landed on `main` (`cad5298`) and deployed before review, because another session switched the checkout to `main` and moved hosting to GitHub Pages (`31c0bc3`, which also swept in part of the 6.2 code).
+
+| # | Finding | Verdict | Route | Evidence |
+|---|---------|---------|-------|----------|
+| 1 | Four overdue re-checks ([32], [37]/[38], [25], [23]) not done before use | medium | patch | history-seeds.md staleness table requires them before story 2; no record in the event files. |
+| 2 | Uppsala text claims no instrumental measurements before 1722 | medium | patch | Sources support no instrumental *series*; reworded. |
+| 3 | D-Day text has a sentence with no object | medium | patch | Garbled Swedish on a live page. |
+| 4 | Armfeldt lacks `:hasCalendar` though seed sheet says Gregorian | low | patch | Seed sheet: 11 Jan G [8] / 12 Jan G [9]. |
+| 5 | Jostedalsbreen omission noted only in a test comment | low | patch | Plan says "left out and noted"; deferred-work entry added. |
+| 6 | Diff includes the GitHub Pages migration (`31c0bc3`) with loose ends | — | reject | Another session's work, not this change; loose ends (private-mirror tick, amendment sign-off) reported to the builder. |
+| 7 | `title_plain` would use an event's text as title | low | patch | No current event hits it; direct correction. |
+| 8 | FR-HIS-03 text guard matches only two spellings | low | patch | Regex widened; direct correction. |
+| 9 | "has the form of a years" | low | patch | Direct wording fix. |
