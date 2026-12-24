@@ -22,8 +22,8 @@ Row IDs refer to [source-sheet.md](source-sheet.md), where each verdict waits fo
 | S7 | Hildebrandsson, "Samling af bemärkelsedagar, tecken, märken, ordspråk och skrock rörande väderleken", *Antiqvarisk tidskrift för Sverige* 7:2 (1883), pp. 1–106. https://archive.org/details/antiqvarisktidsk07kung. The largest märkesdag collection. The OCR is poor. | normal citation |
 | S6 | Hildebrandsson, *Om väderleksmärken. Deras betydelse och ursprung* (1894). https://runeberg.org/hhhomvader/ | normal citation |
 | S1 (+ S2) | *Bonde Practica eller Wäderbook* (Stockholm 1662), KB copy on Litteraturbanken. https://litteraturbanken.se/forfattare/ArosiandrinusAJ/titlar/BondePractica/sida/7/faksimil. Runeberg's OCR of the 1901 facsimile (https://runeberg.org/bondprac/) is a reading aid. | **"Kungl. biblioteket – Litteraturbanken.se"** |
-| S4, S5 | Other Bondepraktikan editions (about 50 in LIBRIS, 1670–1882), Svensson's edition (1968), Rehnberg (1954) and the Rediviva facsimile (1976): print only | normal citation |
-| S10 | Nyberg, *Vädermärken att lita på* (1980): mainly a verdict source, but quoting is fine | normal citation |
+| S4, S5 | Other Bondepraktikan editions (about 50 in LIBRIS, 1670–1882), Svensson's edition (1968), Rehnberg (1954) and the Rediviva facsimile (1976): print only, and no copies can be had (owner, 2026-12-24), so not used | — |
+| S10 | Nyberg, *Vädermärken att lita på* (1980): **dropped**, no copy can be had (owner, 2026-12-24) | — |
 
 Not usable: Rosman's 1901 "Historik" (S3; an essay about the book, not lore) and Svea Folk-Kalender 1858 (S9; no lore found). The 1871 Hildebrandsson lecture (S8) is quotable, but its contents are unchecked.
 
@@ -49,7 +49,7 @@ Not usable: Rosman's 1901 "Historik" (S3; an essay about the book, not lore) and
 2. **What Litteraturbanken's "pd" means: no longer needed.** LIBRIS's own record for the 1662 facsimile (libris.kb.se/bib/12055275) links straight to Litteraturbanken's rights page. Under the quote-freely rule, nothing depends on the code.
 3. **Swainson: settled enough.** The Library of Congress has a separate authority record for the folklorist "Swainson, Charles" (author of *Provincial names and folk lore of British birds*), distinct from C. A. Swainson (1820–1887). So the 1820–1887 attribution in one Internet Archive record is probably wrong. Nothing depends on it.
 
-Still open: Nyberg's details in LIBRIS (owner).
+Nyberg (S10) and the modern Bondepraktikan editions (S5) are dropped: the owner can't check LIBRIS or get printed copies (2026-12-24). Nothing is still open.
 
 ---
 

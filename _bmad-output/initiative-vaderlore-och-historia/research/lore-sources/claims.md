@@ -42,3 +42,4 @@ created: 2026-12-23T22:46
 - (claim) ref=[29] status=verified class=locate pub=2026-12 — LIBRIS: ~50 Swedish Bondepraktikan editions 1662-1915; 1733-1882 print only
 - (claim) ref=[30] status=unverified class=fact pub=2026-12 — Swainson author likely the folklorist Charles Swainson (separate LC authority), not C. A. Swainson 1820-1887
 - (decision) Owner 2026-12-24: all verdicts confirmed (Confirmed-by column filled) and summary signed off
+- (decision) Owner 2026-12-24: can't check LIBRIS or get printed copies; S10 Nyberg -> no (unreachable, details unverified), S5 modern editions -> no (unreachable; S4b covers)
