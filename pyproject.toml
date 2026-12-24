@@ -1,7 +1,7 @@
 [project]
 name = "vaderlore"
 version = "0.1.0"
-description = "Knowledge graph and build check for Väderlore & väderhistoria"
+description = "Knowledge graph, build check and static site for Väderfolktro & väderhistoria"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "rdflib>=7.1",
@@ -13,13 +13,17 @@ dev = [
     "pytest>=8",
 ]
 
-# The placeholder IRI base (OQ-09). This is the one place it is set; the loader
-# in phase B swaps it in when the real domain is chosen, before story 2.5 deploys.
+# The IRI base (OQ-09, decided 2026-12-24). This is the one place it is set: the
+# Turtle files keep the placeholder https://example.org/vaderlore/ and the loader
+# rewrites it to this base. A saying's IRI, and its page, is <base>saying/<id>.
+# corrections-email is the address every page links to for corrections (FR-WEB-09).
 [tool.vaderlore]
-base-iri = "https://example.org/vaderlore/"
+base-iri = "https://vader.vejdemo.se/"
+corrections-email = "susanne+vader@vejdemo.se"
 
 [project.scripts]
 vaderlore-check = "vaderlore.check:main"
+vaderlore-site = "vaderlore.site:main"
 
 [build-system]
 requires = ["hatchling"]

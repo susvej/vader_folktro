@@ -1,0 +1,35 @@
+# Caddy site block for vader.vejdemo.se (story 2.5; spike 1.5, option A).
+#
+# Add this block to the server's Caddyfile (or `import` this file) and reload Caddy:
+#   sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
+# Caddy gets and renews the HTTPS certificate itself once the DNS record for
+# vader.vejdemo.se points at the server and ports 80 and 443 are open.
+#
+# No `log` directive: Caddy then writes no access log beyond its default runtime log
+# (NFR-PRIV-01: standard logs only, no analytics).
+
+vader.vejdemo.se {
+	root * /var/www/vader.vejdemo.se
+
+	# A saying's IRI, https://vader.vejdemo.se/saying/<id>, is served straight from
+	# saying/<id>/index.html with no redirect, so the IRI itself opens the page.
+	try_files {path} {path}/index.html
+	file_server {
+		hide .vaderlore-site
+	}
+	encode zstd gzip
+
+	header {
+		# No scripts, no third-party resources: the pages need only their own CSS.
+		Content-Security-Policy "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+		Referrer-Policy no-referrer
+		X-Content-Type-Options nosniff
+		Strict-Transport-Security "max-age=31536000"
+		-Server
+	}
+
+	handle_errors {
+		rewrite * /404.html
+		file_server
+	}
+}

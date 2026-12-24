@@ -1,0 +1,76 @@
+# Test, check, build and deploy the site (story 2.5; spike 1.5, option A).
+#
+# Every push runs the tests, the graph check and the site build, so a branch shows
+# whether it would build. Only a push to main (or a manual run on main) deploys, and
+# only when all deploy secrets are set; without them the deploy step is skipped.
+#
+# Repository secrets (Settings > Secrets and variables > Actions), see README.md "Deploy":
+#   DEPLOY_HOST         the server's host name
+#   DEPLOY_USER         the SSH user that owns the web root
+#   DEPLOY_PATH         the web root, or "." when the key is restricted with rrsync
+#   DEPLOY_SSH_KEY      the private deploy key (ed25519, no passphrase)
+#   DEPLOY_KNOWN_HOSTS  the server's host key line(s), from ssh-keyscan
+#   DEPLOY_PORT         optional, default 22
+
+name: site
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      DEPLOY_HOST: ${{ secrets.DEPLOY_HOST }}
+      DEPLOY_USER: ${{ secrets.DEPLOY_USER }}
+      DEPLOY_PATH: ${{ secrets.DEPLOY_PATH }}
+      DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+      DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+      DEPLOY_PORT: ${{ secrets.DEPLOY_PORT }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Install
+        run: uv sync --locked
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Graph check
+        run: uv run vaderlore-check
+
+      - name: Build the site
+        run: uv run vaderlore-site --out site
+
+      - name: Site fingerprint
+        # Same commit, same bytes (NFR-DUR-01): compare this with a local build.
+        run: (cd site && find . -type f | LC_ALL=C sort | xargs sha256sum) | sha256sum
+
+      - name: Decide whether to deploy
+        id: gate
+        run: |
+          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
+            echo "Not main: build only, no deploy."
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          elif [ -z "$DEPLOY_HOST" ] || [ -z "$DEPLOY_USER" ] || [ -z "$DEPLOY_PATH" ] \
+               || [ -z "$DEPLOY_SSH_KEY" ] || [ -z "$DEPLOY_KNOWN_HOSTS" ]; then
+            echo "::notice::Deploy secrets are not all set; the deploy step is skipped."
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Deploy
+        if: steps.gate.outputs.deploy == 'true'
+        run: bash deploy/deploy.sh site

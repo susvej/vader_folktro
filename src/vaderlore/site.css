@@ -1,0 +1,97 @@
+/* Väderfolktro & väderhistoria: one small stylesheet, no external fonts or images (NFR-PRIV-01).
+   Works on phone and desktop (NFR-ACC-02): large readable text, good contrast,
+   large tap targets. */
+
+:root {
+  --text: #1a1a1a;
+  --muted: #555;
+  --bg: #fdfdfb;
+  --line: #d6d6d0;
+  --link: #0b4f8a;
+  --accent: #eef3f7;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #eceae4;
+    --muted: #b5b3ad;
+    --bg: #161616;
+    --line: #3a3a38;
+    --link: #8cc4f2;
+    --accent: #1f2a33;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 112.5%; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header, main, footer {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.site-name { font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text); }
+
+a { color: var(--link); text-underline-offset: 0.15em; }
+a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+
+header a, footer a, li > a:first-child { display: inline-block; padding: 0.35rem 0; }
+
+h1 { font-size: 1.6rem; line-height: 1.3; margin: 0.5rem 0 1rem; }
+h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.25rem; }
+
+.kind { margin: 1.5rem 0 0; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.85rem; }
+.meta { color: var(--muted); }
+
+dl { display: grid; grid-template-columns: minmax(7rem, max-content) 1fr; gap: 0.35rem 1rem; margin: 0.75rem 0; }
+dt { font-weight: 600; }
+dd { margin: 0; overflow-wrap: anywhere; }
+dd ul { margin: 0; padding-left: 1.1rem; }
+
+@media (max-width: 32rem) {
+  dl { grid-template-columns: 1fr; gap: 0 0; }
+  dd { margin-bottom: 0.5rem; }
+}
+
+ul { padding-left: 1.25rem; }
+section > ul > li { margin-bottom: 1rem; }
+
+blockquote {
+  margin: 0.75rem 0;
+  padding: 0.5rem 1rem;
+  background: var(--accent);
+  border-left: 4px solid var(--line);
+}
+blockquote p { margin: 0; }
+
+cite { font-style: italic; }
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  padding-bottom: 2rem;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+}

@@ -14,7 +14,7 @@ agent:claude
 # 2026-12-24). The name is the working title until the site has a name (OQ-09).
 agent:vaderlore
     a prov:Agent , prov:Organization ;
-    rdfs:label "Väderlore"@sv , "Väderlore"@en .
+    rdfs:label "Väderfolktro"@sv , "Väderlore"@en .
 
 # The builder, by first name: confirms credibility tiers (FR-TST-02) and checks content.
 agent:susanne

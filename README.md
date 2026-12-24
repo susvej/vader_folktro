@@ -1,4 +1,8 @@
-# Väderlore & väderhistoria: the knowledge graph
+# Väderfolktro & väderhistoria: the knowledge graph and site
+
+The site's Swedish name is **Väderfolktro & väderhistoria**: in Swedish, "folktro"
+replaces "lore". Code names (the `vaderlore` package, the `vaderlore-*` commands) and
+IRIs keep "vaderlore". The repository is `susvej/vader_folktro` on GitHub (private).
 
 The content of the site is an RDF knowledge graph kept as **Turtle files in this
 repository**. The files under `graph/` are the only content store: there is no
@@ -18,7 +22,9 @@ generated from these files at build time.
 | `graph/climate/` | One file per climate period (the Little Ice Age) |
 | `graph/sources/` | One file per source, together with the agent behind the work |
 | `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who spot-checks tiers) |
-| `src/vaderlore/` | The loader (`graph.py`) and the build check (`check.py`) |
+| `src/vaderlore/` | The loader (`graph.py`), the build check (`check.py`) and the site builder (`site.py`, `site.css`) |
+| `deploy/` | `deploy.sh` (rsync to the server), `Caddyfile`, and `NGINX.md` for nginx or Apache |
+| `.github/workflows/site.yml` | CI: tests, check, build and deploy |
 | `tests/` | Tests and small fixture graphs |
 
 ## Setup
@@ -182,8 +188,88 @@ content; a change that is not committed does not exist.
 
 ## The IRI base
 
-The files use the placeholder base `https://example.org/vaderlore/` until the site
-has a domain (OQ-09). The base is set in one place, `[tool.vaderlore] base-iri` in
-`pyproject.toml`; when it is changed, the loader rewrites every IRI under the
-placeholder to the new base when the graph is loaded. The Turtle files keep the
-placeholder.
+The site's base is `https://vader.vejdemo.se/` (OQ-09, decided 2026-12-24). It is set
+in one place, `[tool.vaderlore] base-iri` in `pyproject.toml`. The Turtle files keep
+the placeholder base `https://example.org/vaderlore/`, and the loader rewrites every
+IRI under the placeholder to the configured base when the graph is loaded. A saying's
+IRI is `https://vader.vejdemo.se/saying/<id>`, and that is also its page address.
+
+## Build the site
+
+```sh
+uv run vaderlore-site            # writes site/
+uv run vaderlore-site --out DIR  # or another directory
+```
+
+The builder loads the graph and runs the same check as `vaderlore-check`; if the graph
+fails, it prints the problems, exits 1 and writes nothing. Otherwise it writes plain
+HTML with no scripts and no third-party resources:
+
+| Path | Page |
+|---|---|
+| `index.html` | Home: links to every saying and event |
+| `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
+| `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
+| `om-sajten/index.html` | Om sajten / Källor: every source with its licence, and SMHI's *Kuriosa om väder* as precedent |
+| `404.html`, `site.css` | The not-found page and the one stylesheet |
+
+Every page is `lang="sv"` and links to the corrections address,
+`[tool.vaderlore] corrections-email` in `pyproject.toml`. The same commit always gives
+byte-identical output (no timestamps, sorted lists). The output directory is replaced
+on each build; the builder refuses to replace a non-empty directory that it did not
+build (it marks its own with `.vaderlore-site`). Licence IRIs get Swedish labels from
+`LICENCE_LABELS` in `site.py`; an unknown licence is shown as its IRI, so add a label
+when a new licence appears.
+
+To look at the site locally: `uv run python -m http.server -d site 8000` and open
+<http://localhost:8000/>.
+
+## Deploy
+
+The site runs on the builder's own server in the EU (spike 1.5, option A). GitHub
+Actions (`.github/workflows/site.yml`) runs on every push: install, `pytest`,
+`vaderlore-check`, `vaderlore-site --out site`, and prints a fingerprint of the built
+tree. On `main` (push or manual run) it then deploys with `deploy/deploy.sh`, which
+rsyncs `site/` with `--delete` to the web root over SSH. If any deploy secret is
+missing, the deploy step is skipped and the run still passes.
+
+One-time setup (the builder does this; it needs access to the server, DNS and GitHub):
+
+1. **DNS.** Add a record for `vader.vejdemo.se` pointing at the server (an `A`/`AAAA`
+   record, or a `CNAME` to the server's host name).
+2. **Web root.** On the server: `sudo mkdir -p /var/www/vader.vejdemo.se` and give it to
+   a deploy user, e.g. `sudo adduser --disabled-password deploy-vader` and
+   `sudo chown deploy-vader: /var/www/vader.vejdemo.se`.
+3. **Web server.** With Caddy, add `deploy/Caddyfile` to the server's Caddyfile and
+   reload; Caddy gets the certificate itself. With nginx or Apache, follow
+   `deploy/NGINX.md` (certbot with its standard automatic renewal).
+4. **Deploy key, restricted to the web root.** Make a key pair with no passphrase:
+   `ssh-keygen -t ed25519 -N "" -C vader-deploy -f vader-deploy`. On the server, add the
+   public key to `~deploy-vader/.ssh/authorized_keys` as one line:
+
+   ```
+   command="rrsync /var/www/vader.vejdemo.se",restrict ssh-ed25519 AAAA... vader-deploy
+   ```
+
+   `rrsync` ships with rsync 3.2.4 and later (`/usr/bin/rrsync`; on older Debian or
+   Ubuntu it is `/usr/share/doc/rsync/scripts/rrsync`, to be unpacked and made
+   executable). With it the key can only run rsync inside the web root, and paths are
+   relative to it, so `DEPLOY_PATH` is `.`.
+5. **GitHub secrets** (repository `susvej/vader_folktro`, Settings → Secrets and
+   variables → Actions), or with `gh secret set NAME`:
+
+   | Secret | Value |
+   |---|---|
+   | `DEPLOY_HOST` | the server's host name |
+   | `DEPLOY_USER` | `deploy-vader` |
+   | `DEPLOY_PATH` | `.` (with rrsync), otherwise `/var/www/vader.vejdemo.se` |
+   | `DEPLOY_SSH_KEY` | the private key file `vader-deploy` |
+   | `DEPLOY_KNOWN_HOSTS` | the output of `ssh-keyscan -t ed25519 <host>`, checked against the server's own key |
+   | `DEPLOY_PORT` | optional, if SSH is not on port 22 |
+
+6. **First deploy.** Push to `main`, or run the workflow by hand (Actions → site → Run
+   workflow). Then open <https://vader.vejdemo.se/saying/himmelen-ar-rod-matt-16> on a
+   phone and a desktop.
+
+To deploy from your own machine instead, set the same variables in the shell and run
+`bash deploy/deploy.sh site`.

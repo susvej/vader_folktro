@@ -6,3 +6,7 @@ __pycache__/
 *.egg-info/
 build/
 dist/
+
+# Built site (vaderlore-site)
+site/
+.site-*/

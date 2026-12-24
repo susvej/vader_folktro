@@ -1,0 +1,299 @@
+"""Tests for the static site builder (story 2.5): one per I/O matrix row, plus
+determinism and the output-directory guard. The real graph is built once; the fixture
+graphs are validated with the real shapes in graph/shapes/."""
+
+import re
+import shutil
+from pathlib import Path
+
+import pytest
+from rdflib import RDF
+from rdflib.namespace import DCTERMS
+
+from vaderlore.graph import GRAPH_DIR, configured_base, load, vocab
+from vaderlore.site import MARKER, SMHI_KURIOSA, event_date, main, render
+
+FIXTURES = Path(__file__).parent / "fixtures"
+SHAPES = GRAPH_DIR / "shapes"
+EMAIL = "susanne+vader@vejdemo.se"
+BASE = "https://vader.vejdemo.se/"
+
+
+def build(out: Path, graph_dir: Path = GRAPH_DIR, shapes: Path = SHAPES) -> int:
+    return main([str(graph_dir), "--shapes", str(shapes), "--out", str(out)])
+
+
+@pytest.fixture(scope="module")
+def site(tmp_path_factory) -> Path:
+    out = tmp_path_factory.mktemp("site") / "site"
+    assert build(out) == 0
+    return out
+
+
+def html_pages(root: Path) -> list[Path]:
+    return sorted(root.rglob("*.html"))
+
+
+def read(path: Path) -> str:
+    return path.read_text(encoding="utf-8")
+
+
+def test_configured_base_is_the_live_domain():
+    assert configured_base() == BASE
+
+
+# --- FR-WEB-03: a page per saying and per event at the path of its IRI ------------------
+
+def test_saying_page_at_the_path_of_its_iri(site):
+    page = site / "saying" / "himmelen-ar-rod-matt-16" / "index.html"
+    assert page.is_file()
+    content = read(page)
+    assert f'<link rel="canonical" href="{BASE}saying/himmelen-ar-rod-matt-16">' in content
+    assert "Det bliver klart väder, ty himmelen är röd." in content
+    assert "Stämmer delvis" in content and "vid västliga vindar" in content
+    # its variant is linked by the IRI path
+    assert 'href="/saying/the-sky-is-red-matt-16"' in content
+
+
+def test_event_page_at_the_path_of_its_iri(site):
+    page = site / "event" / "1658-crossing-of-the-belts" / "index.html"
+    assert page.is_file()
+    content = read(page)
+    assert f'href="{BASE}event/1658-crossing-of-the-belts"' in content
+    assert "Tåget över Bälten" in content
+    assert "9 februari 1658" in content and "30 januari 1658 (g.s.)" in content
+    assert "Julianska kalendern" in content
+    assert "Lilla istiden" in content and "Osäkerhet" in content
+
+
+def test_every_saying_and_event_has_a_page(site):
+    loaded = load()
+    vb = vocab(loaded.base)
+    nodes = set(loaded.data.subjects(RDF.type, vb.Saying)) | set(loaded.data.subjects(RDF.type, vb.WeatherRelatedEvent))
+    for node in nodes:
+        assert (site / str(node)[len(BASE):] / "index.html").is_file(), node
+
+
+# --- NFR-LIC-01: credit shown ----------------------------------------------------------
+
+def test_saying_page_shows_its_source_and_licence_linked(site):
+    content = read(site / "saying" / "himmelen-ar-rod-matt-16" / "index.html")
+    assert '<a href="https://sv.wikisource.org/wiki/Bibeln_1917/Matteusevangeliet"' in content
+    assert "Bibeln eller Den heliga skrift" in content
+    assert '<a href="https://creativecommons.org/publicdomain/mark/1.0/" rel="noreferrer">Fri från upphovsrätt' in content
+
+
+def test_event_page_shows_every_source_with_its_licence(site):
+    content = read(site / "event" / "1658-crossing-of-the-belts" / "index.html")
+    for url in (
+        "https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf",
+        "https://lex.dk/Erik_Dahlbergh",
+        "https://videnskab.dk/kultur-samfund/kan-svensken-komme-over-isen-igen/",
+        "https://en.wikipedia.org/wiki/March_Across_the_Belts",
+    ):
+        assert f'href="{url}"' in content
+    assert 'href="http://rightsstatements.org/vocab/CNE/1.0/"' in content
+    assert 'href="http://rightsstatements.org/vocab/InC/1.0/"' in content
+    assert ">CC BY-SA 4.0</a>" in content
+
+
+def test_every_source_block_has_a_licence(site):
+    """Each rendered source (a <cite>) is followed by its licence row (INV-2)."""
+    for page in html_pages(site):
+        content = read(page)
+        blocks = content.split("<cite>")[1:]
+        for block in blocks:
+            if "Kuriosa om väder" in block.split("</cite>")[0]:
+                continue  # the precedent on the about page, not a source of content
+            assert "<dt>Licens</dt><dd><a " in block, page
+
+
+def with_schemes(tmp_path: Path, fixture: str) -> Path:
+    """A copy of a fixture graph together with the real SKOS schemes, whose Swedish
+    labels the pages show."""
+    graph_dir = tmp_path / "graph"
+    shutil.copytree(FIXTURES / fixture, graph_dir)
+    shutil.copytree(GRAPH_DIR / "schemes", graph_dir / "schemes")
+    return graph_dir
+
+
+def test_external_verdict_shows_its_source_tier_and_licence(tmp_path):
+    loaded = load(with_schemes(tmp_path, "valid"), SHAPES)
+    files = render(loaded, EMAIL)
+    content = files["saying/red-en/index.html"].decode("utf-8")
+    assert "Fixture source" in content
+    assert "T2 – Ett bibliotek." in content
+    assert "Hänvisar till data</dt><dd>nej" in content
+    assert "Titta på himlen varje kväll." in content  # the test method
+    sv = files["saying/red-sv/index.html"].decode("utf-8")
+    assert "Kan ej avgöras" in sv
+    assert "Lilla istiden" in sv  # the saying's own climate context
+    assert 'href="/event/frost-1658"' in sv  # shares the topic "frost"
+    event = files["event/frost-1658/index.html"].decode("utf-8")
+    assert "vintern 1657–1658" in event
+
+
+# --- FR-WEB-08: Om sajten / Källor lists every source ------------------------------------
+
+def test_about_page_lists_a_new_source_with_its_licence(tmp_path):
+    graph_dir = with_schemes(tmp_path, "valid")
+    (graph_dir / "new-source.ttl").write_text(
+        """@prefix :     <https://example.org/vaderlore/> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix source: <https://example.org/vaderlore/source/> .
+@prefix agent:  <https://example.org/vaderlore/agent/> .
+source:new a :Source ;
+    :hasTitle "En alldeles ny källa"@sv ;
+    dct:source <https://example.org/new> ;
+    prov:wasAttributedTo agent:new ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+agent:new a prov:Agent ; rdfs:label "Ny upphovsperson"@sv .
+""",
+        encoding="utf-8",
+    )
+    out = tmp_path / "site"
+    assert build(out, graph_dir) == 0
+    about = read(out / "om-sajten" / "index.html")
+    block = about.split("En alldeles ny källa", 1)[1].split("</li>", 1)[0]
+    assert 'href="https://creativecommons.org/licenses/by/4.0/"' in block
+    assert ">CC BY 4.0</a>" in block
+    assert "Fixture source" in about
+
+
+def test_about_page_lists_every_real_source_and_smhi(site):
+    about = read(site / "om-sajten" / "index.html")
+    loaded = load()
+    vb = vocab(loaded.base)
+    sources = set(loaded.data.subjects(RDF.type, vb.Source))
+    assert len(sources) == 8
+    for source in sources:
+        for url in loaded.data.objects(source, DCTERMS.source):
+            assert f'href="{str(url)}"' in about, source
+    assert f'href="{SMHI_KURIOSA}"' in about
+    assert "Kuriosa om väder" in about
+
+
+# --- FR-WEB-09: corrections link on every page --------------------------------------------
+
+def test_every_page_has_the_corrections_link(site):
+    pages = html_pages(site)
+    assert len(pages) >= 6
+    for page in pages:
+        assert f'href="mailto:{EMAIL}?subject=' in read(page), page
+
+
+# --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------
+
+def test_no_scripts_or_third_party_resources(site):
+    for page in html_pages(site):
+        content = read(page)
+        assert "<script" not in content.lower(), page
+        assert re.search(r"\ssrc\s*=", content, re.I) is None, page
+        assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
+        assert re.search(r"\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers
+        assert "style=" not in content, page
+        for tag in re.findall(r"<link\b[^>]*>", content):
+            href = re.search(r'href="([^"]*)"', tag).group(1)
+            if 'rel="canonical"' in tag:
+                assert href.startswith(BASE), tag
+            else:
+                assert href.startswith("/") and not href.startswith("//"), tag
+    css = read(site / "site.css")
+    assert "@import" not in css and "url(" not in css
+
+
+# --- NFR-LANG-01: Swedish -----------------------------------------------------------------
+
+def test_every_page_is_swedish(site):
+    for page in html_pages(site):
+        content = read(page)
+        assert content.startswith('<!DOCTYPE html>\n<html lang="sv">'), page
+        assert "Om sajten / Källor" in content and "Skicka en rättelse" in content, page
+
+
+def test_content_in_another_language_is_tagged(site):
+    content = read(site / "saying" / "the-sky-is-red-matt-16" / "index.html")
+    assert '<h1><span lang="en">It will be fair weather' in content
+    assert "<dt>Språk</dt><dd>engelska</dd>" in content
+    assert "<dt>Svensk översättning</dt>" in content
+
+
+# --- NFR-DUR-01: rebuildable, byte for byte -----------------------------------------------
+
+def tree(root: Path) -> dict[str, bytes]:
+    return {p.relative_to(root).as_posix(): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
+
+
+def test_two_builds_are_byte_identical(tmp_path, site):
+    # The second build reads a copy of the graph from another directory, as a fresh
+    # clone would.
+    graph_copy = tmp_path / "clone" / "graph"
+    shutil.copytree(GRAPH_DIR, graph_copy)
+    out = tmp_path / "second"
+    assert build(out, graph_copy, graph_copy / "shapes") == 0
+    assert tree(out) == tree(site)
+
+
+def test_rebuild_replaces_an_earlier_build(tmp_path):
+    out = tmp_path / "site"
+    assert build(out) == 0
+    stale = out / "saying" / "gone" / "index.html"
+    stale.parent.mkdir(parents=True)
+    stale.write_text("stale", encoding="utf-8")
+    assert build(out) == 0
+    assert not stale.exists()
+    assert (out / MARKER).is_file()
+
+
+def test_refuses_to_replace_a_directory_that_is_not_a_build(tmp_path, capsys):
+    out = tmp_path / "mine"
+    out.mkdir()
+    keep = out / "keep.txt"
+    keep.write_text("mine", encoding="utf-8")
+    assert build(out) == 2
+    assert keep.read_text(encoding="utf-8") == "mine"
+    assert "refusing" in capsys.readouterr().out
+
+
+# --- FR-KG-01: a graph that fails the check builds nothing --------------------------------
+
+def test_bad_graph_exits_non_zero_and_writes_nothing(tmp_path, capsys):
+    out = tmp_path / "site"
+    assert build(out, FIXTURES / "missing-licence") == 1
+    assert not out.exists()
+    assert list(tmp_path.iterdir()) == []
+    printed = capsys.readouterr().out
+    assert "FAIL attestation:red-en" in printed
+    assert "no site was built" in printed
+
+
+def test_bad_graph_leaves_an_earlier_build_untouched(tmp_path):
+    out = tmp_path / "site"
+    assert build(out) == 0
+    before = tree(out)
+    assert build(out, FIXTURES / "missing-licence") == 1
+    assert tree(out) == before
+
+
+# --- dates ----------------------------------------------------------------------------------
+
+@pytest.mark.parametrize("value, precision, expected", [
+    ("1658-02-09", "day", "9 februari 1658"),
+    ("1867-05", "month", "maj 1867"),
+    ("1658-24", "season", "vintern 1657–1658"),
+    ("1709-21", "season", "våren 1709"),
+    ("1722", "year", "1722"),
+])
+def test_event_dates_in_swedish(value, precision, expected):
+    assert event_date(value, precision) == expected
+
+
+def test_swedish_name_uses_folktro_not_lore(site):
+    """Builder's decision (2026-12-24): in Swedish, "folktro" replaces "lore"."""
+    for page in html_pages(site):
+        content = read(page)
+        assert "Väderfolktro &amp; väderhistoria" in content, page
+        visible = re.sub(r'(href|class)="[^"]*"', "", content)
+        assert "lore" not in visible.lower(), page
