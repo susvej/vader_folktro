@@ -26,7 +26,7 @@ event:1722-uppsalaserien-borjar
     a :WeatherRelatedEvent ;
     rdfs:label "Uppsalaserien börjar, 1722"@sv ,
         "The start of the Uppsala series, 1722"@en ;
-    :hasText "År 1722 började professor Erik Burman göra dagliga väderobservationer i Uppsala, med studenten Anders Celsius som medhjälpare. Från 1729 hade Celsius ensam ansvaret. Det var alltså inte Celsius som startade serien. Den äldsta bevarade journalen är från 1722, och journalerna finns i Uppsala universitetsbibliotek. Serien är den äldsta svenska temperaturserien. Den är inte obruten: enligt SMHI är värdena före omkring 1860 osäkrare, och luckor före 1773 har fyllts med mätningar från andra orter. Uppsala universitet anger den 12 januari som startdag, men det är ännu inte bekräftat av någon annan källa."@sv ;
+    :hasText "År 1722 började professor Erik Burman göra dagliga väderobservationer i Uppsala, med studenten Anders Celsius som medhjälpare. Från 1729 hade Celsius ensam ansvaret. Det var alltså inte Celsius som startade serien. Den äldsta bevarade journalen är från 1722, och journalerna finns i Uppsala universitetsbibliotek. Serien är inte obruten: enligt SMHI är värdena före omkring 1860 osäkrare, och luckor före 1773 har fyllts med mätningar från andra orter. Uppsala universitet anger den 12 januari som startdag, men det är ännu inte bekräftat av någon annan källa."@sv ;
     :hasDate "1722"^^edtf:EDTF ;
     :hasDatePrecision precision:year ;
     :hasEvidenceType evidence:instrumental ;
