@@ -16,7 +16,7 @@ import tomllib
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from rdflib import Graph, Namespace, URIRef
+from rdflib import RDF, Graph, Namespace, URIRef
 from rdflib.term import Node
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
@@ -121,3 +121,21 @@ def verdicts_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[UR
     ``base`` defaults to the configured base, matching what ``load()`` returns.
     """
     return {v for v in graph.objects(saying, vocab(base).hasTruthVerdict) if isinstance(v, URIRef)}
+
+
+def sharing_topic(graph: Graph, node: URIRef, base: str | None = None) -> set[URIRef]:
+    """The sayings and events that share at least one ``:hasTopic`` with ``node``
+    (FR-KG-04, FR-HIS-04).
+
+    Topics are matched by the same text and language tag ("frost"@en), which is how
+    sayings and events are joined. ``node`` itself is left out. ``base`` defaults to the
+    configured base, matching what ``load()`` returns.
+    """
+    v = vocab(base)
+    kinds = {v.Saying, v.WeatherRelatedEvent}
+    found: set[URIRef] = set()
+    for topic in graph.objects(node, v.hasTopic):
+        for other in graph.subjects(v.hasTopic, topic):
+            if isinstance(other, URIRef) and other != node and kinds & set(graph.objects(other, RDF.type)):
+                found.add(other)
+    return found

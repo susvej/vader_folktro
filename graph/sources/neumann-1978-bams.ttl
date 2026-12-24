@@ -1,0 +1,35 @@
+# Source: J. Neumann, Bulletin of the American Meteorological Society 59(11), 1978,
+# from p. 1432. Seed sheet row 1, source [1] (research/history-seeds/history-seeds.md,
+# source appendix), accessed 2026-12-23, abstract only.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet): T1,
+# peer-reviewed AMS journal, meteorologist author.
+#
+# The title is given as far as the DOI's SICI ("GHETWS") and the seed sheet confirm it:
+# the publisher's page returns 403 to tools, so the part title was not verified.
+# Rights not evaluated: link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:neumann-1978-bams
+    a :Source ;
+    rdfs:label "Neumann 1978, Bulletin of the American Meteorological Society"@sv ;
+    :hasTitle "Great Historical Events That Were Significantly Affected by the Weather"@en ;
+    :hasEdition "Bulletin of the American Meteorological Society 59(11), from p. 1432 (part title not verified)"@en ;
+    :hasPublicationYear "1978"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:j-neumann ;
+    dct:source <https://doi.org/10.1175/1520-0477(1978)059%3C1432:GHETWS%3E2.0.CO;2> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:j-neumann
+    a prov:Agent , prov:Person ;
+    rdfs:label "J. Neumann"@en , "J. Neumann"@sv .

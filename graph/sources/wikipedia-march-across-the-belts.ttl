@@ -1,0 +1,30 @@
+# Source: Wikipedia (English), "March Across the Belts". Seed sheet row 1, source [5]
+# (research/history-seeds/history-seeds.md, source appendix), accessed 2026-12-23, read.
+#
+# Tier (proposed, confirmed on the signed-off seed sheet): T3, Wikipedia; used only to
+# chase citations, and for its note that the article's dates are Julian (+10 days).
+# Text licensed CC BY-SA 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:wikipedia-march-across-the-belts
+    a :Source ;
+    rdfs:label "Wikipedia (engelska): March Across the Belts"@sv ;
+    :hasTitle "March Across the Belts"@en ;
+    :hasEdition "English Wikipedia article, version of 2026-12-23"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:wikipedia-contributors ;
+    dct:source <https://en.wikipedia.org/wiki/March_Across_the_Belts> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> .
+
+agent:wikipedia-contributors
+    a prov:Agent ;
+    rdfs:label "Wikipedias skribenter"@sv , "Wikipedia contributors"@en .

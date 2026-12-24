@@ -1,5 +1,5 @@
-"""Tests for the loader and build check: one per I/O matrix row of stories 2.2
-and 2.3, the real graph, and the verify cases. Fixture graphs are validated with the real
+"""Tests for the loader and build check: one per I/O matrix row of stories 2.2,
+2.3 and 2.4, the real graph, and the verify cases. Fixture graphs are validated with the real
 shapes in graph/shapes/."""
 
 from pathlib import Path
@@ -10,8 +10,10 @@ import pytest
 from rdflib import RDF, Graph, Literal, Namespace, URIRef
 from rdflib.namespace import DCTERMS, PROV, SKOS
 
-from vaderlore.check import check, check_graph, main
-from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, LoadedGraph, load, variants_of, verdicts_of, vocab
+from vaderlore.check import EDTF, check, check_graph, edtf_form, main
+from vaderlore.graph import (
+    GRAPH_DIR, PLACEHOLDER_BASE, LoadedGraph, load, sharing_topic, variants_of, verdicts_of, vocab,
+)
 
 FIXTURES = Path(__file__).parent / "fixtures"
 SHAPES = GRAPH_DIR / "shapes"
@@ -100,7 +102,9 @@ def test_incomplete_attestation_fails_naming_the_node(fixture, missing):
 def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
-    assert capsys.readouterr().out.startswith("OK: 2 sayings, 2 attestations, 3 sources, 3 verdicts")
+    assert capsys.readouterr().out.startswith(
+        "OK: 2 sayings, 2 attestations, 8 sources, 3 verdicts, 1 events, 1 climate periods"
+    )
 
 
 def test_real_graph_variants_are_symmetric():
@@ -398,6 +402,9 @@ def test_verdict_scale_has_exactly_the_four_values():
         ("scheme/bases", "hasBasis", 3),
         ("scheme/tiers", "hasTier", 3),
         ("scheme/testability-classes", "hasTestabilityClass", 4),
+        ("scheme/date-precision", "hasDatePrecision", 4),
+        ("scheme/evidence-types", "hasEvidenceType", 3),
+        ("scheme/calendars", "hasCalendar", 3),
     ],
 )
 def test_shapes_allow_exactly_the_scheme_concepts(scheme, path, size):
@@ -474,3 +481,229 @@ def test_verify_case_removing_tier_proposer_and_confirmation_fails_naming_the_ve
         "verdict:the-sky-is-red-matt-16-vaderlore",
         "verdict:himmelen-ar-rod-matt-16-vaderlore",
     }
+
+
+# =========================================================================================
+# Story 2.4: events, dates with precision and climate periods
+# =========================================================================================
+
+def local(loaded, node) -> str:
+    return str(node)[len(loaded.base):]
+
+
+def event_summary(loaded, event):
+    """Date, precision, calendar and evidence types of an event, as local names."""
+    v = vocab(loaded.base)
+    g = loaded.data
+    return {
+        "date": g.value(event, v.hasDate),
+        "precision": local(loaded, g.value(event, v.hasDatePrecision)),
+        "calendar": local(loaded, g.value(event, v.hasCalendar)),
+        "evidence": {local(loaded, e) for e in g.objects(event, v.hasEvidenceType)},
+    }
+
+
+# --- FR-HIS-02: season date ----------------------------------------------------------------
+
+def test_event_dated_by_season_passes_and_returns_date_and_precision():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    summary = event_summary(loaded, iri(loaded, "event/frost-1658"))
+    assert summary["date"] == Literal("1658-24", datatype=EDTF)
+    assert summary["precision"] == "precision/season"
+    assert summary["calendar"] == "calendar/julian"
+    assert check_graph(loaded) == []
+
+
+# --- FR-HIS-02: missing precision, or two ----------------------------------------------------
+
+@pytest.mark.parametrize("fixture", ["event-no-precision", "event-two-precisions"])
+def test_event_without_exactly_one_precision_fails_naming_the_event(fixture):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any(":hasDatePrecision" in p.message for p in problems)
+
+
+# --- FR-HIS-02: bad date ---------------------------------------------------------------------
+
+@pytest.mark.parametrize(
+    "fixture, expected",
+    [("event-date-not-edtf", "not a valid EDTF date"), ("event-date-wrong-precision", "form of a day")],
+)
+def test_bad_event_date_fails_naming_the_event(fixture, expected):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert [p.rule for p in problems] == ["edtf-date"]
+    assert expected in problems[0].message
+
+
+@pytest.mark.parametrize(
+    "value, form",
+    [
+        ("1658-02-09", "day"), ("1658-02", "month"), ("1658-24", "season"), ("1658-21", "season"),
+        ("1658", "year"), ("1658-02-30", None), ("1658-13", None), ("1658-25", None),
+        ("1658-00", None), ("winter 1658", None), ("1867/1869", None), ("58", None),
+        ("１６５８", None),  # full-width digits are not EDTF
+    ],
+)
+def test_edtf_forms(value, form):
+    assert edtf_form(value) == form
+
+
+def test_event_date_as_a_plain_string_fails_naming_the_event():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    event = iri(loaded, "event/frost-1658")
+    loaded.data.remove((event, v.hasDate, None))
+    loaded.data.add((event, v.hasDate, Literal("1658-24", lang="en")))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any(":hasDate" in p.message for p in problems)
+
+
+# --- FR-HIS-06: evidence type ----------------------------------------------------------------
+
+@pytest.mark.parametrize("fixture", ["event-no-evidence-type", "event-evidence-outside-scheme"])
+def test_event_evidence_type_missing_or_outside_the_scheme_fails_naming_the_event(fixture):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any(":hasEvidenceType" in p.message for p in problems)
+
+
+# --- FR-HIS-06: pre-1722 instrumental --------------------------------------------------------
+
+def test_instrumental_evidence_before_1722_fails_naming_the_event():
+    problems = run("event-pre-1722-instrumental")
+    assert [(p.node, p.rule) for p in problems] == [("event:frost-1658", "pre-1722-instrumental")]
+
+
+@pytest.mark.parametrize("date, precision, fails", [("1721-12-31", "day", True), ("1722", "year", False)])
+def test_instrumental_evidence_boundary_is_1722(date, precision, fails):
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    event = iri(loaded, "event/frost-1658")
+    loaded.data.set((event, v.hasDate, Literal(date, datatype=EDTF)))
+    loaded.data.set((event, v.hasDatePrecision, iri(loaded, f"precision/{precision}")))
+    loaded.data.add((event, v.hasEvidenceType, iri(loaded, "evidence-type/instrumental")))
+    problems = check_graph(loaded)
+    assert bool(problems) == fails
+    if fails:
+        assert [(p.node, p.rule) for p in problems] == [("event:frost-1658", "pre-1722-instrumental")]
+
+
+# --- FR-KG-04: shared topic ------------------------------------------------------------------
+
+def test_event_and_saying_sharing_a_topic_reach_each_other():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    event, saying = iri(loaded, "event/frost-1658"), iri(loaded, "saying/red-sv")
+    frost = Literal("frost", lang="en")
+    assert frost in set(loaded.data.objects(event, vocab(loaded.base).hasTopic))
+    assert frost in set(loaded.data.objects(saying, vocab(loaded.base).hasTopic))
+    assert sharing_topic(loaded.data, event) == {saying}
+    # red-sv shares its red-sky topics with red-en, and frost with the event.
+    assert sharing_topic(loaded.data, saying) == {event, iri(loaded, "saying/red-en")}
+    assert check_graph(loaded) == []
+
+
+def test_event_topic_not_in_english_fails_naming_the_event():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    event = iri(loaded, "event/frost-1658")
+    loaded.data.add((event, vocab(loaded.base).hasTopic, Literal("frost", lang="sv")))
+    assert failing_nodes(check_graph(loaded)) == {"event:frost-1658"}
+
+
+def test_event_without_a_source_fails_naming_the_event():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    event = iri(loaded, "event/frost-1658")
+    loaded.data.remove((event, DCTERMS.source, None))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"event:frost-1658"}
+    assert any("dct:source" in p.message for p in problems)
+
+
+# --- FR-KG-10: unsourced climate link --------------------------------------------------------
+
+@pytest.mark.parametrize(
+    "fixture, node",
+    [("event-climate-context-no-source", "event:frost-1658"),
+     ("saying-climate-context-no-source", "saying:red-sv")],
+)
+def test_climate_context_without_a_cited_source_fails_naming_the_event_or_saying(fixture, node):
+    problems = run(fixture)
+    assert failing_nodes(problems) == {node}
+    assert any(":citedSource" in p.message for p in problems)
+
+
+def test_climate_context_on_something_else_than_an_event_or_saying_fails():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.add((iri(loaded, "source/s"), vocab(loaded.base).hasClimateContext,
+                     iri(loaded, "climate-context/frost-1658-lia")))
+    assert failing_nodes(check_graph(loaded)) == {"source:s"}
+
+
+def test_climate_context_linked_from_nothing_fails_naming_it():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    loaded.data.remove((iri(loaded, "event/frost-1658"), v.hasClimateContext, None))
+    assert failing_nodes(check_graph(loaded)) == {"climatecontext:frost-1658-lia"}
+
+
+def test_direct_climate_period_link_is_not_a_climate_context():
+    # A period linked directly, with no context node, fails on the event.
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    loaded.data.add((iri(loaded, "event/frost-1658"), v.hasClimateContext, iri(loaded, "climate-period/lia")))
+    assert failing_nodes(check_graph(loaded)) == {"event:frost-1658"}
+
+
+# --- :attests widened to events --------------------------------------------------------------
+
+def test_attestation_of_an_event_passes():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    attestation = iri(loaded, "attestation/red-sv")
+    loaded.data.set((attestation, v.attests, iri(loaded, "event/frost-1658")))
+    loaded.data.remove((iri(loaded, "saying/red-sv"), PROV.wasDerivedFrom, attestation))
+    loaded.data.add((iri(loaded, "saying/red-sv"), PROV.wasDerivedFrom, iri(loaded, "attestation/red-en")))
+    assert check_graph(loaded) == []
+
+
+def test_attestation_of_a_source_fails_naming_the_attestation():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.set((iri(loaded, "attestation/red-sv"), vocab(loaded.base).attests, iri(loaded, "source/s")))
+    assert failing_nodes(check_graph(loaded)) == {"attestation:red-sv"}
+
+
+# --- The verify case (story 2.4) -------------------------------------------------------------
+
+def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_evidence(capsys):
+    loaded = load()
+    v = vocab(loaded.base)
+    event = iri(loaded, "event/1658-crossing-of-the-belts")
+    assert event_summary(loaded, event) == {
+        "date": Literal("1658-02-09", datatype=EDTF),
+        "precision": "precision/day",
+        "calendar": "calendar/julian",
+        "evidence": {"evidence-type/documentary", "evidence-type/proxy"},
+    }
+    assert loaded.data.value(event, v.sourceDate) == Literal("30 januari 1658 (g.s.)", lang="sv")
+    assert set(loaded.data.objects(event, v.hasTopic)) == {Literal("sea ice", lang="en"), Literal("frost", lang="en")}
+    sources = {local(loaded, s) for s in loaded.data.objects(event, DCTERMS.source)}
+    assert "source/bengtsson-2017-vatten" in sources and "source/neumann-1978-bams" in sources
+    for source in loaded.data.objects(event, DCTERMS.source):
+        assert loaded.data.value(source, DCTERMS.license) is not None  # INV-2
+
+    (context,) = loaded.data.objects(event, v.hasClimateContext)
+    assert local(loaded, loaded.data.value(context, v.climatePeriod)) == "climate-period/little-ice-age"
+    assert local(loaded, loaded.data.value(context, v.citedSource)) == "source/bengtsson-2017-vatten"
+    assert loaded.data.value(context, v.uncertainty).language == "sv"
+
+    assert check_graph(loaded) == []
+    assert main([]) == 0
+    assert "1 events" in capsys.readouterr().out
+
+
+def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event():
+    loaded = load()
+    context = iri(loaded, "climate-context/1658-crossing-of-the-belts-little-ice-age")
+    loaded.data.remove((context, vocab(loaded.base).citedSource, None))
+    assert failing_nodes(check_graph(loaded)) == {"event:1658-crossing-of-the-belts"}

@@ -1,0 +1,46 @@
+# Event: Karl X Gustav's march across the Belts, 1658: the crossing of the Little Belt
+# (story 2.4 seed). From research/history-seeds/seed-sheet.md, row 1 (verdict confirmed,
+# signed off by Susanne, 2026-12-24).
+#
+# Date: exact day. The sources give 30 January 1658 in the Julian calendar (old style),
+# which is 9 February 1658 in the Gregorian calendar; :hasDate is always Gregorian
+# (builder's decision, 2026-12-24: exact day from the seed sheet, not a season).
+# Evidence: documentary (contemporary accounts) and a physical ice model [2]; no
+# instrumental series exists for the 1600s, so never instrumental.
+# Climate context: the Little Ice Age, cited to Bengtsson 2017 [2] with its uncertainty.
+# The Maunder Minimum link rests on journalism only [3] and is not used.
+# Topics: no saying with these topics exists yet; epic 3 or 6 supplies one.
+# The story about the event (texts for the site) comes in epic 6 story 2.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1658-crossing-of-the-belts
+    a :WeatherRelatedEvent ;
+    rdfs:label "Tåget över Bälten: överfarten över Lilla Bält, 1658"@sv ,
+        "The March Across the Belts: crossing the Little Belt, 1658"@en ;
+    :hasDate "1658-02-09"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "30 januari 1658 (g.s.)"@sv ;
+    :hasEvidenceType evidence:documentary , evidence:proxy ;
+    :hasTopic "sea ice"@en , "frost"@en ;
+    dct:source source:neumann-1978-bams , source:bengtsson-2017-vatten ,
+        source:lex-dk-erik-dahlbergh , source:videnskab-dk-svensken-over-isen ,
+        source:wikipedia-march-across-the-belts ;
+    :hasClimateContext climatecontext:1658-crossing-of-the-belts-little-ice-age .
+
+climatecontext:1658-crossing-of-the-belts-little-ice-age
+    a :ClimateContext ;
+    :climatePeriod climateperiod:little-ice-age ;
+    :citedSource source:bengtsson-2017-vatten ;
+    :uncertainty "Bengtsson (2017), som hänvisar till Luoto 2013 (som vi inte har läst), anger att mitten av 1600-talet var särskilt kallt, omkring 2 °C kallare än i dag. Osäkerheten är stor: proxydata speglar mest somrar, och en enskild vinters temperatur går inte att få fram."@sv .

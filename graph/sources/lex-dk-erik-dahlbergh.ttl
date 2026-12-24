@@ -1,0 +1,37 @@
+# Source: "Erik Dahlbergh", Lex – Danmarks Nationalleksikon (text from Den Store
+# Danske), by Karl-Erik Frandsen and Jürgen Beyer; last changed 28 June 2026. Seed sheet
+# row 1, source [4] (research/history-seeds/history-seeds.md, source appendix),
+# accessed 2026-12-23, read.
+#
+# Tier (proposed, confirmed on the signed-off seed sheet): T2, signed national-
+# encyclopaedia article. Supports that Dahlbergh's role is his own later claim.
+# The article states "begrænset genbrug" (restricted reuse), so it is In Copyright:
+# link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:lex-dk-erik-dahlbergh
+    a :Source ;
+    rdfs:label "Lex (Den Store Danske): Erik Dahlbergh"@sv ;
+    :hasTitle "Erik Dahlbergh"@da ;
+    :hasEdition "Lex – Danmarks Nationalleksikon, online article (text from Den Store Danske), last changed 2026-06-28"@en ;
+    dct:language lang:da ;
+    prov:wasAttributedTo agent:karl-erik-frandsen , agent:jurgen-beyer ;
+    dct:source <https://lex.dk/Erik_Dahlbergh> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/InC/1.0/> .
+
+agent:karl-erik-frandsen
+    a prov:Agent , prov:Person ;
+    rdfs:label "Karl-Erik Frandsen (Københavns Universitet)"@sv , "Karl-Erik Frandsen (University of Copenhagen)"@en .
+
+agent:jurgen-beyer
+    a prov:Agent , prov:Person ;
+    rdfs:label "Jürgen Beyer"@sv , "Jürgen Beyer"@en .

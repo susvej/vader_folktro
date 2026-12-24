@@ -1,0 +1,116 @@
+# SKOS schemes for weather-related events (story 2.4).
+#
+# - Date precision (FR-HIS-02): how precise an event's EDTF date is. The build check
+#   checks that the date's form fits the precision.
+# - Evidence types (FR-HIS-06): what the event's weather rests on. Nothing before 1722
+#   is instrumental: the Uppsala series starts in 1722 (research/history-seeds).
+# - Calendars (FR-HIS-02): the calendar the sources give the date in. Sweden was Julian
+#   until 1753, except for its own calendar in 1700-12; Denmark and Norway were
+#   Gregorian from 1700; Russia was Julian.
+#
+# The shapes check these concepts with sh:in (graph/shapes/shapes.ttl); a new concept
+# here must be added there too (a test checks that they agree).
+
+@prefix :          <https://example.org/vaderlore/> .
+@prefix scheme:    <https://example.org/vaderlore/scheme/> .
+@prefix precision: <https://example.org/vaderlore/precision/> .
+@prefix evidence:  <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:  <https://example.org/vaderlore/calendar/> .
+@prefix skos:      <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd:       <http://www.w3.org/2001/XMLSchema#> .
+
+# ---------------------------------------------------------------------------------------
+# Date precision (FR-HIS-02)
+# ---------------------------------------------------------------------------------------
+
+scheme:date-precision
+    a skos:ConceptScheme ;
+    skos:prefLabel "Datumprecision"@sv , "Date precision"@en ;
+    skos:definition "Hur exakt en händelses datum är känt."@sv ,
+        "How precisely an event's date is known."@en ;
+    skos:hasTopConcept precision:day , precision:month , precision:season , precision:year .
+
+precision:day
+    a skos:Concept ;
+    skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
+    skos:prefLabel "Dag"@sv , "Day"@en ;
+    skos:definition "Exakt dag. EDTF-form ÅÅÅÅ-MM-DD."@sv , "Exact day. EDTF form YYYY-MM-DD."@en .
+
+precision:month
+    a skos:Concept ;
+    skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
+    skos:prefLabel "Månad"@sv , "Month"@en ;
+    skos:definition "Månad. EDTF-form ÅÅÅÅ-MM."@sv , "Month. EDTF form YYYY-MM."@en .
+
+precision:season
+    a skos:Concept ;
+    skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
+    skos:prefLabel "Årstid"@sv , "Season"@en ;
+    skos:definition "Årstid. EDTF-form ÅÅÅÅ-21 (vår), -22 (sommar), -23 (höst) eller -24 (vinter)."@sv ,
+        "Season. EDTF form YYYY-21 (spring), -22 (summer), -23 (autumn) or -24 (winter)."@en .
+
+precision:year
+    a skos:Concept ;
+    skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
+    skos:prefLabel "År"@sv , "Year"@en ;
+    skos:definition "År. EDTF-form ÅÅÅÅ."@sv , "Year. EDTF form YYYY."@en .
+
+# ---------------------------------------------------------------------------------------
+# Evidence types (FR-HIS-06)
+# ---------------------------------------------------------------------------------------
+
+scheme:evidence-types
+    a skos:ConceptScheme ;
+    skos:prefLabel "Evidenstyper"@sv , "Evidence types"@en ;
+    skos:definition "Vad kunskapen om vädret vid en händelse vilar på."@sv ,
+        "What the knowledge of the weather at an event rests on."@en ;
+    skos:hasTopConcept evidence:instrumental , evidence:documentary , evidence:proxy .
+
+evidence:instrumental
+    a skos:Concept ;
+    skos:inScheme scheme:evidence-types ; skos:topConceptOf scheme:evidence-types ;
+    skos:prefLabel "Instrumentell"@sv , "Instrumental"@en ;
+    skos:definition "Mätserier från instrument. Finns inte före 1722, då Uppsalaserien börjar."@sv ,
+        "Measured series from instruments. None exist before 1722, when the Uppsala series starts."@en .
+
+evidence:documentary
+    a skos:Concept ;
+    skos:inScheme scheme:evidence-types ; skos:topConceptOf scheme:evidence-types ;
+    skos:prefLabel "Dokument eller krönika"@sv , "Documentary or chronicle"@en ;
+    skos:definition "Samtida skrivna källor: dagböcker, krönikor, brev, rapporter, register."@sv ,
+        "Contemporary written sources: diaries, chronicles, letters, reports, registers."@en .
+
+evidence:proxy
+    a skos:Concept ;
+    skos:inScheme scheme:evidence-types ; skos:topConceptOf scheme:evidence-types ;
+    skos:prefLabel "Proxy eller rekonstruktion"@sv , "Proxy or reconstruction"@en ;
+    skos:definition "Indirekta data eller modeller: trädringar, iskärnor, fysikaliska modeller, rekonstruktioner."@sv ,
+        "Indirect data or models: tree rings, ice cores, physical models, reconstructions."@en .
+
+# ---------------------------------------------------------------------------------------
+# Calendars (FR-HIS-02)
+# ---------------------------------------------------------------------------------------
+
+scheme:calendars
+    a skos:ConceptScheme ;
+    skos:prefLabel "Kalendrar"@sv , "Calendars"@en ;
+    skos:definition "Den kalender källorna anger datumet i. Själva datumet lagras alltid i gregoriansk kalender."@sv ,
+        "The calendar the sources give the date in. The date itself is always stored in the Gregorian calendar."@en ;
+    skos:hasTopConcept calendar:julian , calendar:gregorian , calendar:swedish-1700-1712 .
+
+calendar:julian
+    a skos:Concept ;
+    skos:inScheme scheme:calendars ; skos:topConceptOf scheme:calendars ;
+    skos:prefLabel "Julianska kalendern (g.s.)"@sv , "Julian calendar (old style)"@en .
+
+calendar:gregorian
+    a skos:Concept ;
+    skos:inScheme scheme:calendars ; skos:topConceptOf scheme:calendars ;
+    skos:prefLabel "Gregorianska kalendern (n.s.)"@sv , "Gregorian calendar (new style)"@en .
+
+calendar:swedish-1700-1712
+    a skos:Concept ;
+    skos:inScheme scheme:calendars ; skos:topConceptOf scheme:calendars ;
+    skos:prefLabel "Svenska kalendern 1700–1712"@sv , "Swedish calendar 1700–1712"@en ;
+    skos:definition "Sveriges egen kalender 1 mars 1700 till 30 februari 1712, en dag före den julianska."@sv ,
+        "Sweden's own calendar from 1 March 1700 to 30 February 1712, one day ahead of the Julian."@en .

@@ -3,6 +3,11 @@
 # conditions) and an external verdict (one condition) (FR-TST-11, FR-TST-02); red-sv has
 # our verdict by observation (no condition) (FR-KG-05); red-en has a test method.
 # The matrix fixtures of story 2.3 are this file with one change each.
+# Story 2.4: event:frost-1658 is dated winter 1658 (EDTF 1658-24, precision season), with
+# a Little Ice Age climate context cited to source:s; red-sv carries the topic "frost"@en
+# too, shared with the event (FR-KG-04), and a climate context of its own (FR-KG-10).
+# The matrix fixtures of story 2.4 (event-*, *-climate-context-*) are this file with
+# one change each.
 @prefix :            <https://example.org/vaderlore/> .
 @prefix saying:      <https://example.org/vaderlore/saying/> .
 @prefix attestation: <https://example.org/vaderlore/attestation/> .
@@ -18,6 +23,13 @@
 @prefix basis:       <https://example.org/vaderlore/basis/> .
 @prefix tier:        <https://example.org/vaderlore/tier/> .
 @prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
+@prefix event:       <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix precision:   <https://example.org/vaderlore/precision/> .
+@prefix evidence:    <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:    <https://example.org/vaderlore/calendar/> .
+@prefix edtf:        <http://id.loc.gov/datatypes/edtf/> .
 
 source:s
     a :Source ;
@@ -48,7 +60,8 @@ saying:red-sv
     :hasID "red-sv"^^xsd:token ;
     :hasText "Röd himmel."@sv ;
     :hasPrimarySource source:s ;
-    :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
+    :hasTopic "red sky at evening"@en , "red sky at morning"@en , "frost"@en ;
+    :hasClimateContext climatecontext:red-sv-lia ;
     prov:wasDerivedFrom attestation:red-sv ;
     :hasTruthVerdict verdict:red-sv-ours ;
     :variantOf saying:red-en ;
@@ -114,3 +127,28 @@ verdict:red-sv-ours
 testmethod:red-watch
     a :TestMethod ;
     :hasDescription "Titta på himlen varje kväll."@sv .
+
+event:frost-1658
+    a :WeatherRelatedEvent ;
+    rdfs:label "Frostvintern 1658"@sv ;
+    :hasDate "1658-24"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "vintern 1657–58"@sv ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "frost"@en ;
+    dct:source source:s ;
+    :hasClimateContext climatecontext:frost-1658-lia .
+
+climateperiod:lia a :ClimatePeriod ; rdfs:label "Lilla istiden"@sv .
+
+climatecontext:frost-1658-lia
+    a :ClimateContext ;
+    :climatePeriod climateperiod:lia ;
+    :citedSource source:s ;
+    :uncertainty "Stor osäkerhet."@sv .
+
+climatecontext:red-sv-lia
+    a :ClimateContext ;
+    :climatePeriod climateperiod:lia ;
+    :citedSource source:s .

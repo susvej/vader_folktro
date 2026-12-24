@@ -1,13 +1,19 @@
 """Build check for the knowledge graph: ``uv run vaderlore-check``.
 
-Runs the SHACL shapes in ``graph/shapes/`` plus two scripted rules that SHACL
-cannot state without listing every property:
+Runs the SHACL shapes in ``graph/shapes/`` plus scripted rules that SHACL
+cannot state without listing every property or parsing a literal:
 
 * every ``:hasID`` is unique across the graph (FR-KG-02);
 * every literal in the content carries a language tag (NFR-LANG-02), unless its
   datatype is on an explicit allowlist of non-text types (dates, times, years,
   numbers, booleans, xsd:anyURI) or is xsd:token, the approved type of ``:hasID``.
   ``graph/shapes/`` is exempt: it is validator configuration, not content.
+  EDTF dates (``edtf:EDTF``) are on the allowlist;
+* every event date is valid EDTF and its form fits the event's precision
+  (FR-HIS-02): day ``YYYY-MM-DD``, month ``YYYY-MM``, season ``YYYY-21`` to
+  ``YYYY-24``, year ``YYYY``;
+* no event before 1722 carries the evidence type instrumental (FR-HIS-06): the
+  Uppsala series, the first instrumental series, starts in 1722.
 
 It also fails on any file under ``graph/`` that is not Turtle (``.ttl``), since such
 a file would never be loaded or checked (``.md`` notes are allowed).
@@ -19,18 +25,26 @@ exits 0 when the graph passes.
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass
+from datetime import date
 from pathlib import Path
 
 from pyshacl import validate
-from rdflib import RDF, XSD, Graph, Literal, Namespace
+from rdflib import RDF, XSD, Graph, Literal, Namespace, URIRef
 from rdflib.term import Node
 
 from vaderlore.graph import GRAPH_DIR, LoadedGraph, load, vocab
 
 SH = Namespace("http://www.w3.org/ns/shacl#")
+
+# The datatype of EDTF literals (Library of Congress), used by :hasDate (story 2.4).
+EDTF = URIRef("http://id.loc.gov/datatypes/edtf/EDTF")
+
+# The first year with an instrumental series: the Uppsala series starts in 1722 (FR-HIS-06).
+FIRST_INSTRUMENTAL_YEAR = 1722
 
 # Datatypes whose literals are not text in a language and so need no language tag.
 NON_TEXT_DATATYPES = frozenset(
@@ -45,7 +59,17 @@ NON_TEXT_DATATYPES = frozenset(
         "float", "double", "boolean", "anyURI",
         "token",  # the approved type of :hasID (modelling review, 2026-12-24)
     )
-)
+) | {EDTF}  # event dates (story 2.4)
+
+# The EDTF forms the precision scheme allows, by the local name of the precision concept.
+# A date outside these forms (intervals, uncertainty marks, sub-year groupings other than
+# the four seasons) is not supported yet and fails the check.
+_EDTF_FORMS = {
+    "day": re.compile(r"^([0-9]{4})-([0-9]{2})-([0-9]{2})$"),
+    "month": re.compile(r"^([0-9]{4})-([0-9]{2})$"),
+    "season": re.compile(r"^([0-9]{4})-(2[1-4])$"),
+    "year": re.compile(r"^([0-9]{4})$"),
+}
 
 
 @dataclass(frozen=True, order=True)
@@ -71,15 +95,30 @@ def shacl_problems(data: Graph, shapes: Graph) -> list[Problem]:
     )
     if conforms:
         return []
-    problems = []
-    for result in results.subjects(RDF.type, SH.ValidationResult):
-        focus = results.value(result, SH.focusNode)
+    def describe(result: Node) -> str:
         path = results.value(result, SH.resultPath)
         message = results.value(result, SH.resultMessage)
         text = str(message) if message is not None else "SHACL constraint violated"
         if path is not None:
             text = f"{_name(data, path)}: {text}"
-        problems.append(Problem(_name(data, focus), "shacl", text))
+        return text
+
+    # A result nested under another with sh:detail (from sh:node, such as a climate
+    # context checked from its event or saying) is folded into its parent's message, so
+    # the failure names the node that carries the link and still says what is missing.
+    nested = set(results.objects(None, SH.detail))
+    problems = []
+    for result in results.subjects(RDF.type, SH.ValidationResult):
+        if result in nested:
+            continue
+        text = describe(result)
+        details = sorted(
+            f"{_name(data, results.value(d, SH.focusNode))} {describe(d)}"
+            for d in results.objects(result, SH.detail)
+        )
+        if details:
+            text += " [" + "; ".join(details) + "]"
+        problems.append(Problem(_name(data, results.value(result, SH.focusNode)), "shacl", text))
     return problems
 
 
@@ -113,6 +152,80 @@ def language_tag_problems(data: Graph) -> list[Problem]:
     return sorted(problems)
 
 
+def edtf_form(value: str) -> str | None:
+    """The precision an EDTF date's form expresses (day, month, season or year), or
+    ``None`` when it is not a valid date in one of those forms. Checks that the month and
+    day exist, so ``1658-02-30`` and ``1658-13`` are not valid."""
+    for form, pattern in _EDTF_FORMS.items():
+        match = pattern.match(value)
+        if not match:
+            continue
+        year = int(match.group(1))
+        if form == "day":
+            try:
+                date(year, int(match.group(2)), int(match.group(3)))
+            except ValueError:
+                return None
+        elif form == "month" and not 1 <= int(match.group(2)) <= 12:
+            continue  # 21-24 are seasons, matched next; 13-20 and 25+ fall through to None
+        return form
+    return None
+
+
+def event_date_problems(data: Graph, base: str | None = None) -> list[Problem]:
+    """Every event date is valid EDTF and its form fits the event's single precision
+    (FR-HIS-02). A missing date or precision, or two, is left to the SHACL shapes."""
+    v = vocab(base)
+    precision_ns = str(v) + "precision/"
+    problems = []
+    for event in sorted(set(data.subjects(RDF.type, v.WeatherRelatedEvent))):
+        dates = list(data.objects(event, v.hasDate))
+        precisions = list(data.objects(event, v.hasDatePrecision))
+        if len(dates) != 1:
+            continue
+        value = str(dates[0])
+        form = edtf_form(value)
+        if form is None:
+            problems.append(Problem(
+                _name(data, event), "edtf-date",
+                f':hasDate "{value}" is not a valid EDTF date of the form YYYY-MM-DD, '
+                "YYYY-MM, YYYY-21..24 (season) or YYYY (FR-HIS-02)",
+            ))
+            continue
+        if len(precisions) != 1 or not str(precisions[0]).startswith(precision_ns):
+            continue
+        precision = str(precisions[0])[len(precision_ns):]
+        if precision in _EDTF_FORMS and precision != form:
+            problems.append(Problem(
+                _name(data, event), "edtf-date",
+                f':hasDate "{value}" has the form of a {form}, but :hasDatePrecision is '
+                f"{precision} (FR-HIS-02)",
+            ))
+    return problems
+
+
+def event_year(value: str) -> int | None:
+    """The year of an EDTF date in a supported form, or ``None``."""
+    return int(value[:4]) if edtf_form(value) is not None else None
+
+
+def instrumental_problems(data: Graph, base: str | None = None) -> list[Problem]:
+    """No event before 1722 has the evidence type instrumental (FR-HIS-06)."""
+    v = vocab(base)
+    instrumental = URIRef(str(v) + "evidence-type/instrumental")
+    problems = []
+    for event in sorted(set(data.subjects(v.hasEvidenceType, instrumental))):
+        for value in data.objects(event, v.hasDate):
+            year = event_year(str(value))
+            if year is not None and year < FIRST_INSTRUMENTAL_YEAR:
+                problems.append(Problem(
+                    _name(data, event), "pre-1722-instrumental",
+                    f":hasEvidenceType instrumental on an event dated {value}: there is no "
+                    f"instrumental series before {FIRST_INSTRUMENTAL_YEAR} (FR-HIS-06)",
+                ))
+    return problems
+
+
 def file_problems(loaded: LoadedGraph) -> list[Problem]:
     return [
         Problem(str(path), "turtle-only", "only .ttl files are loaded; this file is never checked")
@@ -129,6 +242,8 @@ def check_graph(loaded: LoadedGraph) -> list[Problem]:
         + shacl_problems(loaded.data, loaded.shapes)
         + duplicate_id_problems(loaded.data, loaded.base)
         + language_tag_problems(loaded.data)
+        + event_date_problems(loaded.data, loaded.base)
+        + instrumental_problems(loaded.data, loaded.base)
     )
     return sorted(set(problems))
 
@@ -144,6 +259,8 @@ def counts(loaded: LoadedGraph) -> dict[str, int]:
         "attestations": len(set(loaded.data.subjects(RDF.type, v.Attestation))),
         "sources": len(set(loaded.data.subjects(RDF.type, v.Source))),
         "verdicts": len(set(loaded.data.subjects(RDF.type, v.Verdict))),
+        "events": len(set(loaded.data.subjects(RDF.type, v.WeatherRelatedEvent))),
+        "climate periods": len(set(loaded.data.subjects(RDF.type, v.ClimatePeriod))),
         "triples": len(loaded.data),
     }
 
@@ -175,7 +292,8 @@ def main(argv: list[str] | None = None) -> int:
     c = counts(loaded)
     print(
         f"OK: {c['sayings']} sayings, {c['attestations']} attestations, "
-        f"{c['sources']} sources, {c['verdicts']} verdicts, {c['triples']} triples ({len(loaded.files)} files)"
+        f"{c['sources']} sources, {c['verdicts']} verdicts, {c['events']} events, "
+        f"{c['climate periods']} climate periods, {c['triples']} triples ({len(loaded.files)} files)"
     )
     return 0
 

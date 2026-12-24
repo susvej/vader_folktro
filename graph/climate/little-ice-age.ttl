@@ -1,0 +1,15 @@
+# Climate period: the Little Ice Age (story 2.4, FR-KG-10).
+#
+# The period carries no dates: sources and regions date it differently, so each climate
+# context states its own source and, in epic 6, that source's dates
+# (research/history-seeds/seed-sheet.md, "Open seed: Little Ice Age events").
+
+@prefix :              <https://example.org/vaderlore/> .
+@prefix climateperiod: <https://example.org/vaderlore/climate-period/> .
+@prefix rdfs:          <http://www.w3.org/2000/01/rdf-schema#> .
+
+climateperiod:little-ice-age
+    a :ClimatePeriod ;
+    rdfs:label "Lilla istiden"@sv , "Little Ice Age"@en ;
+    rdfs:comment "En kall period i Europa ungefär mellan 1300-talet och 1800-talet. Källor och regioner daterar den olika, så varje koppling anger sin egen källa."@sv ,
+        "A cold period in Europe roughly between the 14th and 19th centuries. Sources and regions date it differently, so each link states its own source."@en .

@@ -3,8 +3,8 @@ title: 'Events, dates with precision and climate periods have a minimal model'
 type: feature
 ticket: '4'
 created: '2026-12-24'
-status: ready-for-dev
-baseline_revision: ''
+status: in-progress
+baseline_revision: 'eb8dc5c3b03f026911dd4feefb6c4cbc0a888723'
 route: full
 route_source: auto
 risk: medium
@@ -65,13 +65,13 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `graph/ontology/vaderlore.ttl` -- `:WeatherRelatedEvent` (prov:Entity) with `rdfs:label`, `:hasDate` (EDTF literal), `:hasDatePrecision`, `:hasCalendar`, `:sourceDate` (@sv, the date as the sources give it), `:hasEvidenceType` (1..n), `:hasTopic`, `dct:source` (1..n `:Source`); `:ClimatePeriod`; `:hasClimateContext` → `:ClimateContext` with `:climatePeriod`, `:citedSource`, `:uncertainty` (@sv) -- FR-HIS-02/06, FR-KG-10
-- [ ] `graph/schemes/events.ttl` -- SKOS: precision (day, month, season, year), evidence types (instrumental, documentary or chronicle, proxy or reconstruction), calendars (Julian, Gregorian, Swedish 1700–12) -- FR-HIS-02/06
-- [ ] `graph/shapes/shapes.ttl` -- event shape, climate-context shape (period and cited source required), climate-period shape -- matrix rows
-- [ ] `src/vaderlore/check.py`, `src/vaderlore/graph.py` -- EDTF/precision rule, pre-1722 instrumental rule, counts, `sharing_topic` -- matrix rows
-- [ ] `graph/climate/little-ice-age.ttl`, `graph/events/1658-crossing-of-the-belts.ttl`, `graph/sources/*.ttl` -- the Little Ice Age period; the 1658 event with its sources from the seed sheet and a Little Ice Age context cited to Bengtsson 2017 with its uncertainty -- verify case
-- [ ] `tests/test_check.py`, `tests/fixtures/` -- one test per matrix row plus the verify case -- matrix coverage
-- [ ] `README.md` -- "Adding an event" section -- usability
+- [x] `graph/ontology/vaderlore.ttl` -- `:WeatherRelatedEvent` (prov:Entity) with `rdfs:label`, `:hasDate` (EDTF literal), `:hasDatePrecision`, `:hasCalendar`, `:sourceDate` (@sv, the date as the sources give it), `:hasEvidenceType` (1..n), `:hasTopic`, `dct:source` (1..n `:Source`); `:ClimatePeriod`; `:hasClimateContext` → `:ClimateContext` with `:climatePeriod`, `:citedSource`, `:uncertainty` (@sv) -- FR-HIS-02/06, FR-KG-10
+- [x] `graph/schemes/events.ttl` -- SKOS: precision (day, month, season, year), evidence types (instrumental, documentary or chronicle, proxy or reconstruction), calendars (Julian, Gregorian, Swedish 1700–12) -- FR-HIS-02/06
+- [x] `graph/shapes/shapes.ttl` -- event shape, climate-context shape (period and cited source required), climate-period shape -- matrix rows
+- [x] `src/vaderlore/check.py`, `src/vaderlore/graph.py` -- EDTF/precision rule, pre-1722 instrumental rule, counts, `sharing_topic` -- matrix rows
+- [x] `graph/climate/little-ice-age.ttl`, `graph/events/1658-crossing-of-the-belts.ttl`, `graph/sources/*.ttl` -- the Little Ice Age period; the 1658 event with its sources from the seed sheet and a Little Ice Age context cited to Bengtsson 2017 with its uncertainty -- verify case
+- [x] `tests/test_check.py`, `tests/fixtures/` -- one test per matrix row plus the verify case -- matrix coverage
+- [x] `README.md` -- "Adding an event" section -- usability
 
 **Acceptance Criteria:**
 - Verify case: WHEN the real graph is queried, the 1658 Belts event shall return its date, precision, calendar and evidence types, and `uv run vaderlore-check` shall pass.

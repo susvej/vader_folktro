@@ -9,11 +9,17 @@
 # testability class per saying) and INV-1 (a verdict states its basis).
 #
 # Scheme values are checked with sh:in against the concept IRIs in
-# graph/schemes/verdicts.ttl, so a fixture graph needs no copy of the schemes.
+# graph/schemes/verdicts.ttl and graph/schemes/events.ttl, so a fixture graph needs no copy of the schemes.
 #
-# Two rules are scripted in the build check instead (phase B), because SHACL cannot state
-# them without listing every property: :hasID unique across the whole graph, and every
-# string literal carrying a language tag (NFR-LANG-02).
+# Story 2.4 adds FR-HIS-02 (an event's date with exactly one precision and a calendar),
+# FR-HIS-06 (one or more evidence types from the scheme), FR-KG-10 / INV-1 (an event names
+# its sources; a climate period is linked only through a climate context with a cited
+# source) and widens :attests to events.
+#
+# Some rules are scripted in the build check instead (phase B), because SHACL cannot state
+# them without listing every property or parsing a literal: :hasID unique across the whole
+# graph, every string literal carrying a language tag (NFR-LANG-02), an event's EDTF date
+# being valid and fitting its precision, and no instrumental evidence before 1722.
 #
 # The shapes graph is validator configuration, not content: sh:languageIn takes plain
 # strings ("sv"), so the scripted language-tag rule skips this file.
@@ -30,6 +36,10 @@
 @prefix basis:  <https://example.org/vaderlore/basis/> .
 @prefix tier:   <https://example.org/vaderlore/tier/> .
 @prefix testability: <https://example.org/vaderlore/testability/> .
+@prefix precision: <https://example.org/vaderlore/precision/> .
+@prefix evidence: <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar: <https://example.org/vaderlore/calendar/> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 
 # ---------------------------------------------------------------------------------------
 # Saying
@@ -144,8 +154,8 @@ shape:AttestationShape
     sh:property [
         sh:path :attests ;
         sh:minCount 1 ;
-        sh:class :Saying ;
-        sh:message "An attestation needs :attests pointing to a :Saying (FR-KG-06)."@en
+        sh:or ( [ sh:class :Saying ] [ sh:class :WeatherRelatedEvent ] ) ;
+        sh:message "An attestation needs :attests pointing to a :Saying or a :WeatherRelatedEvent (FR-KG-06, FR-HIS-05)."@en
     ] , [
         sh:path :hasSource ;
         sh:minCount 1 ; sh:maxCount 1 ;
@@ -377,4 +387,112 @@ shape:TestMethodShape
         sh:datatype rdf:langString ;
         sh:languageIn ( "sv" ) ;
         sh:message "A test method needs a :hasDescription in Swedish, tagged @sv (FR-TST-08)."@en
+    ] .
+
+# ---------------------------------------------------------------------------------------
+# Weather-related event (story 2.4: FR-HIS-02, FR-HIS-06, FR-KG-04, INV-1)
+#
+# The date's EDTF form and its fit with the precision, and the pre-1722 instrumental
+# rule, are scripted in the build check (src/vaderlore/check.py).
+# ---------------------------------------------------------------------------------------
+
+shape:WeatherRelatedEventShape
+    a sh:NodeShape ;
+    sh:targetClass :WeatherRelatedEvent ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "An event needs a name in rdfs:label, with a language tag."@en
+    ] , [
+        sh:path :hasDate ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype <http://id.loc.gov/datatypes/edtf/EDTF> ;
+        sh:message "An event needs exactly one :hasDate, an EDTF literal typed <http://id.loc.gov/datatypes/edtf/EDTF> (FR-HIS-02)."@en
+    ] , [
+        sh:path :hasDatePrecision ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( precision:day precision:month precision:season precision:year ) ;
+        sh:message "An event needs exactly one :hasDatePrecision: day, month, season or year (FR-HIS-02)."@en
+    ] , [
+        sh:path :hasCalendar ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( calendar:julian calendar:gregorian calendar:swedish-1700-1712 ) ;
+        sh:message "An event needs exactly one :hasCalendar, the calendar its sources use: Julian, Gregorian or Swedish 1700-12 (FR-HIS-02)."@en
+    ] , [
+        sh:path :sourceDate ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message ":sourceDate is the date as the sources give it, as Swedish text tagged @sv (FR-HIS-02)."@en
+    ] , [
+        sh:path :hasEvidenceType ;
+        sh:minCount 1 ;
+        sh:in ( evidence:instrumental evidence:documentary evidence:proxy ) ;
+        sh:message "An event needs one or more :hasEvidenceType: instrumental, documentary or chronicle, proxy or reconstruction (FR-HIS-06)."@en
+    ] , [
+        sh:path :hasTopic ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "en" ) ;
+        sh:message "An event needs at least one :hasTopic, each a short English text tagged @en, the same text sayings on that topic use (FR-KG-04)."@en
+    ] , [
+        sh:path dct:source ;
+        sh:minCount 1 ;
+        sh:class :Source ;
+        sh:message "An event needs dct:source, one or more :Source it rests on (INV-1)."@en
+    ] .
+
+# ---------------------------------------------------------------------------------------
+# Climate period and climate context (story 2.4: FR-KG-10, FR-HIS-03, INV-1)
+#
+# A failure on a climate link names the event or saying that carries it: the context's
+# content is checked through sh:node from the :hasClimateContext link.
+# ---------------------------------------------------------------------------------------
+
+shape:ClimatePeriodShape
+    a sh:NodeShape ;
+    sh:targetClass :ClimatePeriod ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:minCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "A climate period needs a name in rdfs:label, with a language tag (FR-KG-10)."@en
+    ] .
+
+shape:ClimateContextContent
+    a sh:NodeShape ;
+    sh:class :ClimateContext ;
+    sh:property [
+        sh:path :climatePeriod ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :ClimatePeriod
+    ] , [
+        sh:path :citedSource ;
+        sh:minCount 1 ;
+        sh:class :Source
+    ] , [
+        sh:path :uncertainty ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" )
+    ] .
+
+shape:ClimateLinkShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasClimateContext ;
+    sh:or ( [ sh:class :WeatherRelatedEvent ] [ sh:class :Saying ] ) ;
+    sh:message "Only a :WeatherRelatedEvent or a :Saying may carry a :hasClimateContext (FR-KG-10)."@en ;
+    sh:property [
+        sh:path :hasClimateContext ;
+        sh:node shape:ClimateContextContent ;
+        sh:message "A climate context needs to be a :ClimateContext with exactly one :climatePeriod (a :ClimatePeriod), at least one :citedSource (a :Source) and, if given, its :uncertainty as Swedish text @sv (FR-KG-10, FR-HIS-03, INV-1)."@en
+    ] .
+
+# A climate context belongs to an event or saying; an orphan link to a period is an error.
+shape:ClimateContextShape
+    a sh:NodeShape ;
+    sh:targetClass :ClimateContext ;
+    sh:property [
+        sh:path [ sh:inversePath :hasClimateContext ] ;
+        sh:minCount 1 ;
+        sh:message "A climate context must be the :hasClimateContext of an event or saying (FR-KG-10)."@en
     ] .

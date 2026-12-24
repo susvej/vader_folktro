@@ -9,10 +9,13 @@ generated from these files at build time.
 
 | Path | What it holds |
 |---|---|
-| `graph/ontology/vaderlore.ttl` | Classes and properties: `:Saying`, `:Source`, `:Attestation`, `:Verdict`, `:TestMethod` and their properties |
+| `graph/ontology/vaderlore.ttl` | Classes and properties: `:Saying`, `:Source`, `:Attestation`, `:Verdict`, `:TestMethod`, `:WeatherRelatedEvent`, `:ClimatePeriod`, `:ClimateContext` and their properties |
 | `graph/schemes/verdicts.ttl` | SKOS schemes: the four verdict values, the bases, the tiers T1–T3 and the four testability classes |
+| `graph/schemes/events.ttl` | SKOS schemes: date precision (day, month, season, year), evidence types and calendars |
 | `graph/shapes/shapes.ttl` | SHACL shapes the build check validates against (configuration, not content) |
 | `graph/sayings/` | One file per saying, together with its attestations and verdicts |
+| `graph/events/` | One file per weather-related event, together with its climate contexts |
+| `graph/climate/` | One file per climate period (the Little Ice Age) |
 | `graph/sources/` | One file per source, together with the agent behind the work |
 | `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who spot-checks tiers) |
 | `src/vaderlore/` | The loader (`graph.py`) and the build check (`check.py`) |
@@ -46,10 +49,16 @@ naming the node, and exits 1. It checks:
   an external source also has its source, tier, tier reason, date accessed and
   cites-data flag, or rests (`prov:wasDerivedFrom`) on an external verdict that has
   them; and every tier names who proposed it or the person (`prov:Person`) who
-  confirmed it;
+  confirmed it; every event has a name, one date, exactly one precision, one calendar,
+  one or more evidence types from the scheme, at least one topic and at least one
+  source; and every climate context on an event or saying has its period and a cited
+  source (a failure names the event or saying);
 - that every `:hasID` is unique across the graph;
 - that every text literal carries a language tag (`"..."@sv`, `"..."@en`). Typed
-  values such as `"1917"^^xsd:gYear` and IRIs are exempt, and so is `graph/shapes/`.
+  values such as `"1917"^^xsd:gYear`, EDTF dates and IRIs are exempt, and so is
+  `graph/shapes/`;
+- that every event date is valid EDTF and its form fits its precision;
+- that no event before 1722 has the evidence type instrumental.
 
 Run the tests with `uv run pytest -q`.
 
@@ -116,6 +125,53 @@ Kerstin's. The red-sky files are the template.
 The values are SKOS concepts in `graph/schemes/verdicts.ttl`. The shapes list the
 allowed concepts with `sh:in`, so a new concept goes into both files (a test checks
 that they agree).
+
+## Adding an event
+
+A weather-related event is `event:<slug>` in `graph/events/<slug>.ttl`.
+`graph/events/1658-crossing-of-the-belts.ttl` is the template. Take the facts from the
+signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
+
+1. **Sources.** Add each source to `graph/sources/` as for a saying (title, the copy
+   consulted, licence, the agent behind it). A source with no open licence gets a
+   rightsstatements.org IRI: `<http://rightsstatements.org/vocab/CNE/1.0/>` when its rights
+   were not evaluated, `<http://rightsstatements.org/vocab/InC/1.0/>` when it states that
+   reuse is restricted. Put the proposed tier and its reason in the file's header comment.
+2. **The event.** Give it `rdfs:label` (Swedish and English), `dct:source` (each source
+   it rests on) and at least one `:hasTopic`: a short English text `@en`, the same text
+   sayings on that topic use, so that the event and the sayings reach each other.
+3. **The date.** `:hasDate` is an EDTF literal typed `edtf:EDTF`
+   (`@prefix edtf: <http://id.loc.gov/datatypes/edtf/>`), always in the **Gregorian**
+   calendar, so it can be matched against today's date. Set exactly one
+   `:hasDatePrecision`; the date's form must fit it:
+
+   | Precision | Form | Example |
+   |---|---|---|
+   | `precision:day` | `YYYY-MM-DD` | `"1658-02-09"^^edtf:EDTF` |
+   | `precision:month` | `YYYY-MM` | `"1867-05"^^edtf:EDTF` |
+   | `precision:season` | `YYYY-21` spring, `-22` summer, `-23` autumn, `-24` winter | `"1658-24"^^edtf:EDTF` |
+   | `precision:year` | `YYYY` | `"1722"^^edtf:EDTF` |
+
+   Ranges such as 1867–69 are not supported yet: date the event by its start or its
+   central year, and say so in `:sourceDate`.
+4. **The calendar.** `:hasCalendar` is the calendar the sources use: `calendar:julian`,
+   `calendar:gregorian` or `calendar:swedish-1700-1712`. Sweden was Julian until 1753
+   (with its own calendar in 1700–12); Denmark and Norway were Gregorian from 1700. Convert
+   the date to Gregorian for `:hasDate` and give the date as the sources state it in
+   `:sourceDate "30 januari 1658 (g.s.)"@sv`.
+5. **Evidence.** One or more `:hasEvidenceType`: `evidence:instrumental`,
+   `evidence:documentary` (documentary or chronicle) or `evidence:proxy` (proxy or
+   reconstruction). Never instrumental before 1722: the Uppsala series starts then.
+6. **Climate context (only with a source).** To link the event (or a saying) to a climate
+   period in `graph/climate/`, add a `:ClimateContext` node and link it with
+   `:hasClimateContext`. It needs `:climatePeriod`, at least one `:citedSource` (the source
+   that makes the link) and, ideally, `:uncertainty "..."@sv`. Without a source, there is
+   no climate link: "none" is the right default. Never link a period directly.
+7. Run `uv run vaderlore-check` and fix what it names.
+
+The precision, evidence and calendar values are SKOS concepts in
+`graph/schemes/events.ttl`, listed in the shapes with `sh:in`; a new concept goes into
+both files.
 
 **Every content change is a git commit.** The repository is the master copy of the
 content; a change that is not committed does not exist.

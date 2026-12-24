@@ -1,9 +1,12 @@
 # Väderlore ontology: sayings, sources and attestations (story 2.2), verdicts,
-# external verdicts and test descriptions (story 2.3).
+# external verdicts and test descriptions (story 2.3), weather-related events, dates
+# with precision and climate periods (story 2.4).
 #
-# Scope: only what stories 2.2 and 2.3 need. The verdict scale, bases, tiers and
-# testability classes are SKOS schemes in graph/schemes/verdicts.ttl. The event class,
-# dates and climate periods come in 2.4; statistical tests and derived results in
+# Scope: only what stories 2.2-2.4 need. The verdict scale, bases, tiers and
+# testability classes are SKOS schemes in graph/schemes/verdicts.ttl; date precision,
+# evidence types and calendars are in graph/schemes/events.ttl. The event class is a
+# minimal local class: no reused event ontology, OWL-Time or external places (those
+# are P2, FR-KG-07/08, epic 9). Statistical tests and derived results in
 # epic 5; test recipes and observation protocols in epic 4. The directional :derivedFrom is
 # deliberately absent (epic-later-ideas).
 #
@@ -25,8 +28,8 @@
 <https://example.org/vaderlore/ontology>
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
-    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3)."@en ;
-    owl:versionInfo "0.2.0 (story 2.3, 2026-12-24; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4)."@en ;
+    owl:versionInfo "0.3.0 (story 2.4, 2026-12-24; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -176,7 +179,7 @@
     a owl:ObjectProperty ;
     rdfs:domain :Attestation ;
     rdfs:label "belägger"@sv , "attests"@en ;
-    rdfs:comment "The saying this attestation is an occurrence of. No range is set, because story 2.4 lets attestations be about events too; for now the shapes require a :Saying."@en .
+    rdfs:comment "The saying or weather-related event this attestation is an occurrence or first-hand record of. No range is set; the shapes require a :Saying or a :WeatherRelatedEvent (widened in story 2.4; attestations of events come in epic 6, FR-HIS-05)."@en .
 
 :hasSource
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -362,3 +365,100 @@
     rdfs:range rdf:langString ;
     rdfs:label "har beskrivning"@sv , "has description"@en ;
     rdfs:comment "What the test method does, in Swedish (@sv)."@en .
+
+# ---------------------------------------------------------------------------------------
+# Weather-related events (story 2.4: FR-HIS-02, FR-HIS-06, FR-KG-04)
+#
+# Also used on a :WeatherRelatedEvent: rdfs:label (its name, with a language tag),
+# :hasTopic (shared with sayings by the same @en text, FR-KG-04) and dct:source (one or
+# more :Source, INV-1).
+# ---------------------------------------------------------------------------------------
+
+:WeatherRelatedEvent
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Väderrelaterad händelse"@sv , "Weather-related event"@en ;
+    rdfs:comment "A historical event in which the weather played a part. A minimal local class: a name, one EDTF date with its precision, the calendar the sources use, the date as the sources give it, one or more evidence types, topics and its sources (FR-HIS-02, FR-HIS-06). No reused event ontology (P2, FR-KG-07). The stories about events come in epic 6."@en .
+
+:hasDate
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range <http://id.loc.gov/datatypes/edtf/EDTF> ;
+    rdfs:label "har datum"@sv , "has date"@en ;
+    rdfs:comment "The date of the event as an EDTF literal, typed <http://id.loc.gov/datatypes/edtf/EDTF>, in the proleptic Gregorian calendar so that it can be matched against today's date. Its form must fit :hasDatePrecision: day YYYY-MM-DD, month YYYY-MM, season YYYY-21 (spring) to YYYY-24 (winter), year YYYY. The build check validates the form (FR-HIS-02)."@en .
+
+:hasDatePrecision
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har datumprecision"@sv , "has date precision"@en ;
+    rdfs:comment "How precise :hasDate is: one of day, month, season or year in the precision scheme (graph/schemes/events.ttl). Exactly one per event (FR-HIS-02)."@en .
+
+:hasCalendar
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har kalender"@sv , "has calendar"@en ;
+    rdfs:comment "The calendar the sources give the date in: Julian, Gregorian or the Swedish calendar of 1700-12 (graph/schemes/events.ttl). :hasDate is always proleptic Gregorian; this records what it was converted from (FR-HIS-02)."@en .
+
+:sourceDate
+    a owl:DatatypeProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range rdf:langString ;
+    rdfs:label "datum enligt källorna"@sv , "source date"@en ;
+    rdfs:comment "The date as the sources give it, in their calendar, as Swedish text (@sv), such as \"30 januari 1658 (g.s.)\"@sv."@en .
+
+:hasEvidenceType
+    a owl:ObjectProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range skos:Concept ;
+    rdfs:label "har evidenstyp"@sv , "has evidence type"@en ;
+    rdfs:comment "What kind of evidence the event's weather rests on: instrumental, documentary or chronicle, proxy or reconstruction (graph/schemes/events.ttl). One or more per event. An event before 1722, when the Uppsala series starts, is never instrumental; the build check enforces this (FR-HIS-06)."@en .
+
+# ---------------------------------------------------------------------------------------
+# Climate periods (story 2.4: FR-KG-10, FR-HIS-03)
+#
+# A climate period is linked to an event or saying only through a :ClimateContext node,
+# so the cited source and the uncertainty sit on the link itself.
+# ---------------------------------------------------------------------------------------
+
+:ClimatePeriod
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Klimatperiod"@sv , "Climate period"@en ;
+    rdfs:comment "A climate period such as the Little Ice Age or a volcanic winter. It carries no dates of its own, because sources and regions date it differently; each climate context states its own source (FR-KG-10)."@en .
+
+:ClimateContext
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Klimatsammanhang"@sv , "Climate context"@en ;
+    rdfs:comment "The link between an event or saying and a climate period, as its own node: the period, the cited source that makes the link and how uncertain the link is (FR-KG-10, FR-HIS-03, INV-1)."@en .
+
+:hasClimateContext
+    a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :WeatherRelatedEvent :Saying ) ] ;
+    rdfs:range :ClimateContext ;
+    rdfs:label "har klimatsammanhang"@sv , "has climate context"@en ;
+    rdfs:comment "A climate context of an event or saying. The only way to link either to a :ClimatePeriod (FR-KG-10)."@en .
+
+:climatePeriod
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :ClimateContext ;
+    rdfs:range :ClimatePeriod ;
+    rdfs:label "klimatperiod"@sv , "climate period"@en ;
+    rdfs:comment "The climate period this context links to."@en .
+
+:citedSource
+    a owl:ObjectProperty ;
+    rdfs:subPropertyOf prov:wasDerivedFrom ;
+    rdfs:domain :ClimateContext ;
+    rdfs:range :Source ;
+    rdfs:label "citerad källa"@sv , "cited source"@en ;
+    rdfs:comment "The source that links the event or saying to the climate period. At least one per climate context (FR-KG-10, INV-1)."@en .
+
+:uncertainty
+    a owl:DatatypeProperty ;
+    rdfs:domain :ClimateContext ;
+    rdfs:range rdf:langString ;
+    rdfs:label "osäkerhet"@sv , "uncertainty"@en ;
+    rdfs:comment "How uncertain the climate link is and why, as Swedish text (@sv) (FR-HIS-03)."@en .

@@ -1,0 +1,38 @@
+# Source: Lars Bengtsson, "De första stegen mot grundandet av Lunds universitet – tåget
+# över Bälten", VATTEN – Journal of Water Management and Research 73:19–24, Lund 2017.
+# Seed sheet row 1, source [2] (research/history-seeds/history-seeds.md, source
+# appendix), accessed 2026-12-23, read in full.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet): T1,
+# reviewed water-science journal, Lund University hydrologist.
+#
+# Supports the 1658 event's ice estimate and route, that no 1600s temperature data exist,
+# and its Little Ice Age context (citing Luoto 2013, which we have not read).
+# Rights not evaluated: link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:bengtsson-2017-vatten
+    a :Source ;
+    rdfs:label "Bengtsson 2017, VATTEN"@sv ;
+    :hasTitle "De första stegen mot grundandet av Lunds universitet – tåget över Bälten"@sv ,
+        "The first steps towards the foundation of Lund University – the march over the Danish sounds"@en ;
+    :hasEdition "VATTEN – Journal of Water Management and Research 73:19–24, Lund 2017 (PDF)"@en ;
+    :hasPublicationYear "2017"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:lars-bengtsson ;
+    dct:source <https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:lars-bengtsson
+    a prov:Agent , prov:Person ;
+    rdfs:label "Lars Bengtsson (Teknisk vattenresurslära, Lunds universitet)"@sv ,
+        "Lars Bengtsson (Water Resources Engineering, Lund University)"@en .

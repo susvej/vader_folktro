@@ -1,0 +1,33 @@
+# Source: Irene Petersen, "Kan svensken komme over isen igen?", videnskab.dk, first
+# published 16 February 2010 (the page also shows 25 Feb 2018). Seed sheet row 1,
+# source [3] (research/history-seeds/history-seeds.md, source appendix), accessed
+# 2026-12-23, read.
+#
+# Tier (proposed, confirmed on the signed-off seed sheet): T3, science journalism, even
+# though it quotes named experts. Supports the island route only; its Maunder Minimum
+# framing is not used. Rights not evaluated: link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:videnskab-dk-svensken-over-isen
+    a :Source ;
+    rdfs:label "videnskab.dk: Kan svensken komme over isen igen?"@sv ;
+    :hasTitle "Kan svensken komme over isen igen?"@da ;
+    :hasEdition "Web article, first published 2010-02-16"@en ;
+    :hasPublicationYear "2010"^^xsd:gYear ;
+    dct:language lang:da ;
+    prov:wasAttributedTo agent:irene-petersen ;
+    dct:source <https://videnskab.dk/kultur-samfund/kan-svensken-komme-over-isen-igen/> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:irene-petersen
+    a prov:Agent , prov:Person ;
+    rdfs:label "Irene Petersen (journalist, videnskab.dk)"@sv , "Irene Petersen (journalist, videnskab.dk)"@en .
