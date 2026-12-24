@@ -1,0 +1,42 @@
+# Event: Andrée's balloon expedition, 1897 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Andrée's balloon expedition, July 1897
+# (verdict revised: fog and icing brought the balloon down, with lost drag ropes and gas
+# loss underneath; the deaths are unexplained); report section 7f" (signed off by
+# Susanne, 2026-12-24).
+#
+# Date: exact day, the launch on 11 July 1897 (the landing on the ice on 14 July [70]).
+# Gregorian. Evidence: documentary (diaries and notes found in 1930) and a reanalysis
+# (20CR, [73]), recorded as proxy or reconstruction. The fog bank, 41 hours of dragging
+# and the 20:11 GMT touchdown come only from popular sources and are not used.
+# Climate context: none. The diaries' and photographs' rights are unclear, so no
+# attestation and no images.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1897-andrees-ballongfard
+    a :WeatherRelatedEvent ;
+    rdfs:label "Andrées ballongfärd mot Nordpolen, 1897"@sv ,
+        "Andrée's balloon expedition, 1897"@en ;
+    :hasText "Den 11 juli 1897 lyfte S. A. Andrées vätgasballong från Svalbard mot Nordpolen. Redan vid starten förlorades ungefär två tredjedelar av släplinorna, så ballongen gick inte att styra, och arrangörerna hade varnats för att dimma kunde göra den för tung. Regn och dimma bildade is på höljet, och tillsammans med gasförlusten tvingade det ner ballongen på packisen den 14 juli. En återanalys av vindarna visar att även en felfri ballong knappast hade nått polen. De tre männen dog månader senare på Kvitøya, och dödsorsaken är okänd. Deras dagböcker hittades 1930."@sv ;
+    :hasDate "1897-07-11"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:documentary , evidence:proxy ;
+    :hasTopic "fog"@en , "ice"@en ;
+    dct:source source:lantz-2019-polar-record ,
+        source:svalbard-museum-andree ,
+        source:snl-salomon-august-andree ,
+        source:etling-2017-meteorologische-zeitschrift .

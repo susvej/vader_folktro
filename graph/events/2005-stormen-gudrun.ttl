@@ -1,0 +1,37 @@
+# Event: Storm Gudrun, 2005 (story 6.2). From research/history-seeds/seed-sheet.md, row
+# "Storm Gudrun, 8–9 Jan 2005 (verdict confirmed: gusts of about 30 m/s on vulnerable
+# forest, not record wind everywhere); report section 7b" (signed off by Susanne,
+# 2026-12-24).
+#
+# Date: exact day, 8 January 2005 (the storm crossed Sweden overnight to 9 January).
+# Evidence: instrumental. Skogsstyrelsen's 75 million m³ [59] is preferred to "about 70
+# million". Climate context: none (SMHI makes no climate attribution).
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2005-stormen-gudrun
+    a :WeatherRelatedEvent ;
+    rdfs:label "Stormen Gudrun, 2005"@sv ,
+        "Storm Gudrun, 2005"@en ;
+    :hasText "Stormen Gudrun nådde Sverige den 8 januari 2005 och drog över landet under natten till den 9 januari. Lägsta lufttrycket var omkring 960 hektopascal. På Hanö, en fyrplats omkring 55 meter över havet, uppmätte SMHI 33 meter per sekund i medelvind och 42 meter per sekund i byarna. Sju människor omkom, och 415 000 hushåll blev utan ström. Omkring 75 miljoner kubikmeter skog föll, enligt Skogsstyrelsen. SMHI förklarar skadorna med byar kring 30 meter per sekund i sårbar skog, gammal gran på ofrusen mark, inte med rekordvind överallt."@sv ;
+    :hasDate "2005-01-08"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:instrumental ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:smhi-gudrun-januaristormen-2005 ,
+        source:smhi-hogsta-vindhastigheter-i-januari ,
+        source:skogsstyrelsen-rapport-efter-gudrun .

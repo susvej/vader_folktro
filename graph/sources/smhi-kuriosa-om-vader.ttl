@@ -1,0 +1,33 @@
+# Source: SMHI Kunskapsbanken, "Kuriosa om väder" (landing page of SMHI's articles
+# that explain or test weather sayings). Survey row W1
+# (research/similar-work/digests/sv-r1-1.md), accessed 2026-12-23.
+#
+# Acknowledged on the Om sajten / Källor page as the site's precedent (FR-WEB-08).
+# No author is named; the publisher is SMHI. No licence is stated on the page and its
+# rights were not evaluated, so it carries rightsstatements.org "Copyright Not
+# Evaluated". We link to it and never copy its text or photos (NFR-LIC-02).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:smhi-kuriosa-om-vader
+    a :Source ;
+    rdfs:label "SMHI: Kuriosa om väder"@sv ;
+    :hasTitle "Kuriosa om väder"@sv ;
+    :hasEdition "Webbsidor i SMHI:s kunskapsbank"@sv ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:smhi ;
+    dct:source <https://www.smhi.se/kunskapsbanken/meteorologi/kuriosa-om-vader> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:smhi
+    a prov:Agent , prov:Organization ;
+    rdfs:label "SMHI (Sveriges meteorologiska och hydrologiska institut)"@sv ,
+        "SMHI (Swedish Meteorological and Hydrological Institute)"@en .

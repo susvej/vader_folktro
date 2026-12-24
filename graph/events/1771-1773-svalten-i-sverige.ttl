@@ -1,0 +1,39 @@
+# Event: The Swedish famine of 1771–1773 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Swedish famine, 1771–73 (verdict confirmed:
+# drought, then harvest rain; deaths through prices and dysentery); report section 7e"
+# (signed off by Susanne, 2026-12-24).
+#
+# Date: a range of years, 1771–1773 (precision years, story 6.2). Gregorian (Sweden from
+# 1753). Evidence: documentary and instrumental (Stockholm from 1756 [66]).
+# Climate context: none; no volcanic cause is stated [66], and 1770–1800 was less cold
+# than earlier work suggested [69]. The 1772 coup is not linked: the claim rests on a
+# thesis abstract only and is left out.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1771-1773-svalten-i-sverige
+    a :WeatherRelatedEvent ;
+    rdfs:label "Svälten i Sverige 1771–1773"@sv ,
+        "The Swedish famine of 1771–1773"@en ;
+    :hasText "Sommaren 1771 var mycket torr i Sverige, och sedan regnade det kraftigt under skörden. Missväxten fortsatte 1772. Rågpriset 1771 låg omkring 35 procent över trenden, den största avvikelsen mellan 1750 och 1875 enligt Martin Dribe, Mats Olsson och Patrick Svensson. Dödligheten nådde sin topp 1773, omkring dubbelt så hög som normalt i mellersta Sverige, och ungefär hälften av överdödligheten det året orsakades av rödsot. Människor dog alltså genom höga priser och epidemier, inte direkt av vädret. Stockholms mätserie visar att somrarna under torrperioden 1771–76 var omkring 1 °C varmare än genomsnittet för 1756–1816."@sv ;
+    :hasDate "1771/1773"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:documentary , evidence:instrumental ;
+    :hasTopic "drought"@en , "rain"@en , "harvest failure"@en ;
+    dct:source source:dribe-olsson-svensson-2015-lund-papers ,
+        source:leijonhufvud-retso-2021-climate-of-the-past ,
+        source:skoglund-2022-climate-of-the-past .

@@ -1,0 +1,34 @@
+# Source: Skogsstyrelsen: Rapport efter Gudrun. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [59], accessed 2026-12-23,
+# snippet.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, national forest authority report. Tiers as data come later (deferred work).
+#
+# Supports about 75 million m³ of forest felled. A public document; rights not
+# evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:skogsstyrelsen-rapport-efter-gudrun
+    a :Source ;
+    rdfs:label "Skogsstyrelsen: Rapport efter Gudrun"@sv ;
+    :hasTitle "Rapport efter Gudrun"@sv ;
+    :hasEdition "Skogsstyrelsen, rapport, 2006 (PDF)"@sv ;
+    :hasPublicationYear "2006"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:skogsstyrelsen ;
+    dct:source <https://www.skogsstyrelsen.se/globalassets/bruka-skog/skogsskador/rapport-efter-gudrun.pdf> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:skogsstyrelsen
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Skogsstyrelsen"@sv , "Swedish Forest Agency"@en .

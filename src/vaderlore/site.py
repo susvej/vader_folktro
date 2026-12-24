@@ -1,0 +1,598 @@
+"""Build the static Swedish site from the graph: ``uv run vaderlore-site``.
+
+Reads the Turtle files under ``graph/`` (FR-KG-01), refuses to build when the graph
+fails ``vaderlore-check``, and writes plain HTML with no scripts (NFR-PRIV-01):
+
+* ``saying/<id>/index.html`` and ``event/<id>/index.html``, at the path of the node's
+  IRI minus the base, so the IRI opens its page (FR-WEB-03);
+* ``om-sajten/index.html``, the "Om sajten / Källor" page listing every source and
+  its licence (FR-WEB-08);
+* ``index.html``, ``404.html`` and ``site.css``.
+
+Every page is in Swedish (``<html lang="sv">``, NFR-LANG-01), shows its sources and
+their licences (NFR-LIC-01, INV-2) and carries the corrections ``mailto:`` link
+(FR-WEB-09). The same graph always gives byte-identical output: no timestamps, and
+every list is sorted (NFR-DUR-01).
+"""
+
+from __future__ import annotations
+
+import argparse
+import re
+import shutil
+import sys
+import tempfile
+import tomllib
+from collections.abc import Iterable
+from dataclasses import dataclass
+from html import escape
+from pathlib import Path
+from urllib.parse import quote
+
+from rdflib import RDF, RDFS, Graph, Literal, URIRef
+from rdflib.namespace import DCTERMS, PROV, SKOS
+from rdflib.term import Node
+
+from vaderlore.check import check_graph
+from vaderlore.graph import GRAPH_DIR, REPO_ROOT, LoadedGraph, load, sharing_topic, variants_of, verdicts_of, vocab
+
+# The Swedish name: "folktro" replaces "lore" in Swedish (builder, 2026-12-24).
+SITE_NAME = "Väderfolktro & väderhistoria"
+DEFAULT_OUT = REPO_ROOT / "site"
+DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
+CSS_FILE = Path(__file__).with_name("site.css")
+# Written into every output directory, so a later build knows it may replace it.
+MARKER = ".vaderlore-site"
+# No scripts, no third-party resources: the pages need only their own CSS.
+# (frame-ancestors is ignored in a meta tag, so it is left out.)
+CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+# The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
+PRECEDENT_SOURCE = "source/smhi-kuriosa-om-vader"
+
+# The page paths a content IRI may map to: <kind>/<slug>, nothing else.
+_PAGE_PATH = re.compile(r"^(saying|event)/[A-Za-z0-9][A-Za-z0-9._-]*$")
+
+# Swedish labels for the licence IRIs in use, keyed without scheme and trailing slash.
+LICENCE_LABELS = {
+    "creativecommons.org/publicdomain/mark/1.0": "Fri från upphovsrätt (Public Domain Mark 1.0)",
+    "creativecommons.org/publicdomain/zero/1.0": "CC0 1.0 (avstår upphovsrätt)",
+    "creativecommons.org/licenses/by/4.0": "CC BY 4.0",
+    "creativecommons.org/licenses/by-sa/4.0": "CC BY-SA 4.0",
+    "creativecommons.org/licenses/by-nc/4.0": "CC BY-NC 4.0",
+    "creativecommons.org/licenses/by-nc-nd/4.0": "CC BY-NC-ND 4.0",
+    "www.nationalarchives.gov.uk/doc/open-government-licence/version/3": "Open Government Licence 3.0 (brittisk, Crown Copyright)",
+    "rightsstatements.org/vocab/CNE/1.0": "Upphovsrätten ej utredd – vi länkar och citerar kort",
+    "rightsstatements.org/vocab/InC/1.0": "Upphovsrättsskyddad – vi länkar och citerar kort",
+}
+
+LANGUAGE_NAMES = {
+    "sv": "svenska", "en": "engelska", "da": "danska", "no": "norska", "nb": "norska",
+    "nn": "nynorska", "fi": "finska", "de": "tyska", "fr": "franska", "la": "latin",
+    "is": "isländska", "nl": "nederländska", "et": "estniska", "se": "nordsamiska",
+}
+
+MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti",
+          "september", "oktober", "november", "december"]
+SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
+
+
+@dataclass(frozen=True)
+class Config:
+    base: str
+    email: str
+
+
+def corrections_email(pyproject: Path = REPO_ROOT / "pyproject.toml") -> str:
+    """The corrections address from ``[tool.vaderlore] corrections-email``."""
+    if not pyproject.is_file():
+        return DEFAULT_CORRECTIONS_EMAIL
+    with pyproject.open("rb") as f:
+        config = tomllib.load(f)
+    return config.get("tool", {}).get("vaderlore", {}).get("corrections-email", DEFAULT_CORRECTIONS_EMAIL)
+
+
+class SiteError(Exception):
+    """The graph passed the check but cannot be published as it stands."""
+
+
+# --- small helpers -----------------------------------------------------------------------
+
+def e(value: object) -> str:
+    return escape(str(value), quote=True)
+
+
+def _sorted_nodes(nodes: Iterable[Node]) -> list[Node]:
+    return sorted(set(nodes), key=str)
+
+
+def _pick(graph: Graph, node: Node, *preds: URIRef) -> Literal | None:
+    """One literal of ``node`` under the first predicate that has any: Swedish first,
+    then English, then the first in sorted order."""
+    for pred in preds:
+        lits = [o for o in graph.objects(node, pred) if isinstance(o, Literal)]
+        if lits:
+            for lang in ("sv", "en"):
+                for lit in sorted(lits, key=str):
+                    if lit.language == lang:
+                        return lit
+            return sorted(lits, key=lambda x: (x.language or "", str(x)))[0]
+    return None
+
+
+def _swedish(graph: Graph, node: Node, pred: URIRef) -> list[Literal]:
+    return sorted((o for o in graph.objects(node, pred) if isinstance(o, Literal) and o.language == "sv"), key=str)
+
+
+def text(lit: Literal | str | None) -> str:
+    """Escaped text, wrapped in its language when that is not Swedish (NFR-LANG-02)."""
+    if lit is None:
+        return ""
+    lang = lit.language if isinstance(lit, Literal) else None
+    if lang and lang != "sv":
+        return f'<span lang="{e(lang)}">{e(lit)}</span>'
+    return e(lit)
+
+
+def label(graph: Graph, node: Node, *more: URIRef) -> str:
+    """A node's label (SKOS, then RDFS, then ``more``), Swedish first; else its local name."""
+    lit = _pick(graph, node, SKOS.prefLabel, RDFS.label, *more)
+    if lit is not None:
+        return text(lit)
+    return e(str(node).rstrip("/").rsplit("/", 1)[-1])
+
+
+def external_link(url: Node, body: str) -> str:
+    """A link to a page outside the site: only http(s), and never loaded by the page."""
+    s = str(url)
+    if s.startswith(("https://", "http://")):
+        return f'<a href="{e(s)}" rel="noreferrer">{body}</a>'
+    return body
+
+
+def licence_label(iri: Node) -> str:
+    key = re.sub(r"^https?://", "", str(iri)).rstrip("/")
+    return LICENCE_LABELS.get(key, str(iri))
+
+
+def licence_html(iri: Node) -> str:
+    return external_link(iri, e(licence_label(iri)))
+
+
+def language_name(code: str) -> str:
+    return LANGUAGE_NAMES.get(code.lower(), code)
+
+
+def swedish_date(value: str) -> str:
+    """``2026-12-24`` as ``24 december 2026``; other forms unchanged."""
+    m = re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", value)
+    if m and 1 <= int(m.group(2)) <= 12:
+        return f"{int(m.group(3))} {MONTHS[int(m.group(2)) - 1]} {m.group(1)}"
+    return value
+
+
+def event_date(value: str, precision: str | None) -> str:
+    """An EDTF event date (always Gregorian) in Swedish, at its precision."""
+    if m := re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", value):
+        return swedish_date(value)
+    if (m := re.fullmatch(r"(\d{4})-(\d{2})", value)) is not None:
+        year, part = m.groups()
+        if part in SEASONS:
+            if part == "24":  # a winter takes the year of its January
+                return f"vintern {int(year) - 1}–{year}"
+            return f"{SEASONS[part]} {year}"
+        if 1 <= int(part) <= 12:
+            return f"{MONTHS[int(part) - 1]} {year}"
+    if (m := re.fullmatch(r"(\d{4})/(\d{4})", value)) is not None:
+        return f"{m.group(1)}–{m.group(2)}"  # a range of years, with an en dash
+    if (m := re.fullmatch(r"(\d{3})X", value)) is not None:
+        return f"{m.group(1)}0-talet"  # a decade: 175X is 1750-talet
+    return value
+
+
+# --- the site ----------------------------------------------------------------------------
+
+class Site:
+    def __init__(self, loaded: LoadedGraph, config: Config):
+        self.g = loaded.data
+        self.base = loaded.base
+        self.config = config
+        self.v = vocab(loaded.base)
+        self.sayings = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.Saying) if isinstance(s, URIRef))
+        self.events = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.WeatherRelatedEvent) if isinstance(s, URIRef))
+        self.sources = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.Source) if isinstance(s, URIRef))
+        for node in self.sayings + self.events:
+            self.page_path(node)  # fail early on an IRI that cannot be a page
+
+    def label(self, node: Node) -> str:
+        return label(self.g, node, self.v.hasTitle)
+
+    # paths and links
+
+    def page_path(self, node: Node) -> str:
+        s = str(node)
+        if not s.startswith(self.base) or not _PAGE_PATH.fullmatch(s[len(self.base):]):
+            raise SiteError(f"{s} is not <base>saying/<id> or <base>event/<id> and cannot be a page")
+        return s[len(self.base):]
+
+    def link(self, node: Node) -> str:
+        return f'<a href="/{e(self.page_path(node))}">{self.title_html(node)}</a>'
+
+    def title_html(self, node: Node) -> str:
+        if (node, RDF.type, self.v.Saying) in self.g:
+            return text(_pick(self.g, node, self.v.hasText))
+        return self.label(node)
+
+    def title_plain(self, node: Node) -> str:
+        lit = _pick(self.g, node, self.v.hasText, RDFS.label)
+        return str(lit) if lit is not None else self.page_path(node)
+
+    # layout
+
+    def page(self, path: str, title: str, body: str, canonical: bool = True) -> str:
+        subject = quote(f"Rättelse: /{path}" if path else "Rättelse", safe="")
+        canon = f'\n<link rel="canonical" href="{e(self.base + path)}">' if canonical else ""
+        return (
+            "<!DOCTYPE html>\n"
+            '<html lang="sv">\n<head>\n<meta charset="utf-8">\n'
+            '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            # GitHub Pages sends no custom headers, so the policy rides in the page.
+            f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
+            '<meta name="referrer" content="no-referrer">\n'
+            f"<title>{e(title)}</title>\n"
+            f'<link rel="stylesheet" href="/site.css">{canon}\n'
+            "</head>\n<body>\n"
+            f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
+            '<nav><a href="/om-sajten">Om sajten / Källor</a></nav></header>\n'
+            f"<main>\n{body}</main>\n"
+            "<footer>\n"
+            f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
+            f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
+            '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten och källorna</a>.</p>\n'
+            "</footer>\n</body>\n</html>\n"
+        )
+
+    @staticmethod
+    def section(heading: str, inner: str) -> str:
+        return f"<section>\n<h2>{e(heading)}</h2>\n{inner}</section>\n" if inner else ""
+
+    @staticmethod
+    def dl(rows: list[tuple[str, str]]) -> str:
+        rows = [(k, v) for k, v in rows if v]
+        if not rows:
+            return ""
+        return "<dl>\n" + "".join(f"<dt>{e(k)}</dt><dd>{v}</dd>\n" for k, v in rows) + "</dl>\n"
+
+    @staticmethod
+    def ul(items: list[str]) -> str:
+        return "<ul>\n" + "".join(f"<li>{i}</li>\n" for i in items) + "</ul>\n" if items else ""
+
+    def agents(self, node: Node, pred: URIRef) -> str:
+        return ", ".join(self.label(a) for a in _sorted_nodes(self.g.objects(node, pred)))
+
+    def licences(self, node: Node) -> str:
+        return ", ".join(licence_html(lic) for lic in _sorted_nodes(self.g.objects(node, DCTERMS.license)))
+
+    def topics(self, node: Node) -> str:
+        lits = sorted(self.g.objects(node, self.v.hasTopic), key=lambda x: (getattr(x, "language", "") or "", str(x)))
+        return ", ".join(text(t) for t in lits)
+
+    # sources (NFR-LIC-01, INV-2)
+
+    def source_html(self, source: Node, uses: bool = False) -> str:
+        """A source with its title, maker, copy consulted and licence."""
+        title_lit = _pick(self.g, source, self.v.hasTitle)
+        title = text(title_lit) if title_lit is not None else self.label(source)
+        copies = _sorted_nodes(self.g.objects(source, DCTERMS.source))
+        heading = external_link(copies[0], title) if copies else title
+        parts = [f"<cite>{heading}</cite>"]
+        if by := self.agents(source, PROV.wasAttributedTo):
+            parts.append(f"av {by}")
+        year = self.g.value(source, self.v.hasPublicationYear)
+        edition = _pick(self.g, source, self.v.hasEdition)
+        details = ", ".join(x for x in (text(edition) if edition is not None else "", e(year) if year is not None else "") if x)
+        line = " ".join(parts) + (f". {details}" if details else "")
+        rows = [("Licens", self.licences(source) or "<strong>Licens saknas</strong>")]
+        accessed = self.g.value(source, self.v.accessedOn)
+        if accessed is not None:
+            rows.append(("Läst", e(swedish_date(str(accessed)))))
+        if uses:
+            rows.append(("Används på", ", ".join(self.link(n) for n in self.users_of(source))))
+        return f"<p>{line}</p>\n" + self.dl(rows)
+
+    def users_of(self, source: Node) -> list[Node]:
+        """The sayings and events whose pages show ``source``."""
+        g, v = self.g, self.v
+        found: set[Node] = set(g.subjects(v.hasPrimarySource, source)) | set(g.subjects(DCTERMS.source, source))
+        for att in g.subjects(v.hasSource, source):
+            found |= set(g.objects(att, v.attests))
+        for verdict in g.subjects(v.verdictSource, source):
+            found |= set(g.subjects(v.hasTruthVerdict, verdict))
+        for ctx in g.subjects(v.citedSource, source):
+            found |= set(g.subjects(v.hasClimateContext, ctx))
+        pages = set(self.sayings) | set(self.events)
+        return sorted((n for n in found if n in pages), key=str)
+
+    def sources_list(self, sources: Iterable[Node]) -> str:
+        return self.ul([self.source_html(s) for s in self.sorted_sources(sources)])
+
+    def sorted_sources(self, sources: Iterable[Node]) -> list[Node]:
+        return sorted(set(sources), key=lambda s: (self._source_sort(s), str(s)))
+
+    # shared blocks
+
+    def climate_contexts(self, node: Node) -> str:
+        items = []
+        for ctx in _sorted_nodes(self.g.objects(node, self.v.hasClimateContext)):
+            period = self.g.value(ctx, self.v.climatePeriod)
+            rows = [("Period", self.label(period) if period is not None else "")]
+            comment = _swedish(self.g, period, RDFS.comment) if period is not None else []
+            rows.append(("Om perioden", " ".join(text(c) for c in comment)))
+            rows.append(("Osäkerhet", " ".join(text(u) for u in _swedish(self.g, ctx, self.v.uncertainty))))
+            items.append(self.dl(rows) + "<p>Källa för kopplingen:</p>\n"
+                         + self.sources_list(self.g.objects(ctx, self.v.citedSource)))
+        return self.section("Klimatsammanhang", self.ul(items))
+
+    def related(self, node: Node) -> str:
+        items = [self.link(n) for n in sorted(sharing_topic(self.g, node, self.base), key=str)
+                 if n in set(self.sayings) | set(self.events)]
+        return self.section("Samma ämne", self.ul(items))
+
+    def event_related(self, event: Node) -> str:
+        """The sayings that share a topic with an event, or a line saying that none does
+        yet (FR-HIS-04); then the other events on the same topics."""
+        shared = sorted(sharing_topic(self.g, event, self.base), key=str)
+        sayings = [self.link(n) for n in shared if n in set(self.sayings)]
+        events = [self.link(n) for n in shared if n in set(self.events)]
+        inner = self.ul(sayings) or "<p>Inget ordspråk på samma ämne finns på sajten ännu.</p>\n"
+        return (self.section("Ordspråk på samma ämne", inner)
+                + self.section("Händelser på samma ämne", self.ul(events)))
+
+    # saying pages (FR-WEB-03)
+
+    def verdict_html(self, verdict: Node) -> str:
+        g, v = self.g, self.v
+        value = g.value(verdict, v.hasVerdictValue)
+        heading = f"<p><strong>{self.label(value) if value is not None else 'Bedömning'}</strong></p>\n"
+        rows = [
+            ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
+            ("Grund", ", ".join(self.label(b) for b in _sorted_nodes(g.objects(verdict, v.hasBasis)))),
+            ("Bedömd av", self.agents(verdict, PROV.wasAttributedTo)),
+            ("Datum", ", ".join(e(swedish_date(str(d))) for d in _sorted_nodes(g.objects(verdict, DCTERMS.date)))),
+            ("Kommentar", " ".join(text(c) for c in _swedish(g, verdict, v.hasTruthComment))),
+            ("Källa", "".join(self.source_html(s) for s in _sorted_nodes(g.objects(verdict, v.verdictSource)))),
+        ]
+        tier = g.value(verdict, v.hasTier)
+        if tier is not None:
+            reason = _pick(g, verdict, v.tierReason)
+            rows.append(("Källans trovärdighet", self.label(tier) + (f" – {text(reason)}" if reason is not None else "")))
+        cites = g.value(verdict, v.citesData)
+        if cites is not None:
+            rows.append(("Hänvisar till data", "ja" if cites.toPython() is True else "nej"))
+        derived = [d for d in _sorted_nodes(g.objects(verdict, PROV.wasDerivedFrom)) if (d, RDF.type, v.Verdict) in g]
+        if derived:
+            based = []
+            for d in derived:
+                dv = g.value(d, v.hasVerdictValue)
+                based.append(f"bedömningen av {self.agents(d, PROV.wasAttributedTo)}"
+                             + (f" ({self.label(dv)})" if dv is not None else ""))
+            rows.append(("Bygger på", ", ".join(based)))
+        return heading + self.dl(rows)
+
+    def attestation_html(self, att: Node) -> str:
+        g, v = self.g, self.v
+        original = sorted((o for o in g.objects(att, v.originalText) if isinstance(o, Literal)), key=str)
+        quote_html = "".join(f"<blockquote><p>{text(o)}</p></blockquote>\n" for o in original)
+        rows = [
+            ("Ställe", ", ".join(text(x) for x in sorted(g.objects(att, v.locator), key=str))),
+            ("År", ", ".join(e(x) for x in sorted(g.objects(att, v.attestedDate), key=str))),
+            ("Svensk översättning", " ".join(text(s) for s in _swedish(g, att, v.swedishText))),
+            ("Översatt av", self.agents(att, v.translatedBy)),
+            ("Översättningen granskad av", self.agents(att, v.translationCheckedBy)),
+            ("Licens", self.licences(att)),
+        ]
+        return quote_html + self.dl(rows) + "<p>Källa:</p>\n" + self.sources_list(g.objects(att, v.hasSource))
+
+    def saying_page(self, saying: Node) -> str:
+        g, v = self.g, self.v
+        path = self.page_path(saying)
+        texts = sorted((o for o in g.objects(saying, v.hasText) if isinstance(o, Literal)), key=str)
+        langs = sorted({t.language for t in texts if t.language})
+        h1 = "<br>\n".join(text(t) for t in texts)
+        testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n" + self.dl([
+            ("Språk", ", ".join(e(language_name(x)) for x in langs)),
+            ("Ämnen", self.topics(saying)),
+            ("Testbarhet", testability),
+            ("Ordagrant", " ".join(text(x) for x in _swedish(g, saying, v.literalClaim))),
+            ("Testbart påstående", " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))),
+            ("Licens för texten", self.licences(saying)),
+        ])
+        body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
+        verdicts = sorted(verdicts_of(g, saying, self.base), key=str)
+        body += self.section("Bedömningar", self.ul([self.verdict_html(x) for x in verdicts]))
+        methods = []
+        for m in _sorted_nodes(g.objects(saying, v.hasPossibleTestMethod)):
+            methods.extend(text(d) for d in _swedish(g, m, v.hasDescription))
+        body += self.section("Hur det kan testas", self.ul(methods))
+        attestations = _sorted_nodes(g.subjects(v.attests, saying))
+        body += self.section("Belägg", self.ul([self.attestation_html(a) for a in attestations]))
+        body += self.climate_contexts(saying)
+        variants = sorted(variants_of(g, saying, self.base), key=str)
+        body += self.section("Varianter", self.ul([self.link(x) for x in variants if x in set(self.sayings)]))
+        body += self.related(saying)
+        return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
+
+    # event pages (FR-WEB-03)
+
+    def event_page(self, event: Node) -> str:
+        g, v = self.g, self.v
+        path = self.page_path(event)
+        name = _swedish(g, event, RDFS.label)
+        h1 = text(name[0]) if name else self.label(event)
+        precision = g.value(event, v.hasDatePrecision)
+        precision_local = str(precision).rstrip("/").rsplit("/", 1)[-1] if precision is not None else None
+        dates = sorted(str(d) for d in g.objects(event, v.hasDate))
+        calendar = g.value(event, v.hasCalendar)
+        source_date = " ".join(text(x) for x in _swedish(g, event, v.sourceDate))
+        story = "".join(f'<p class="story">{text(t)}</p>\n' for t in _swedish(g, event, v.hasText))
+        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{story}" + self.dl([
+            ("Datum", ", ".join(e(event_date(d, precision_local)) + " (gregorianska kalendern)" for d in dates)),
+            ("Precision", self.label(precision) if precision is not None else ""),
+            ("Datum i källorna", source_date),
+            ("Källornas kalender", self.label(calendar) if calendar is not None else ""),
+            ("Belagt genom", ", ".join(self.label(x) for x in _sorted_nodes(g.objects(event, v.hasEvidenceType)))),
+            ("Ämnen", self.topics(event)),
+        ])
+        body += self.section("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
+        body += self.climate_contexts(event)
+        body += self.event_related(event)
+        plain = str(name[0]) if name else self.title_plain(event)
+        return self.page(path, f"{plain} – {SITE_NAME}", body)
+
+    # home, about and 404
+
+    def home_page(self) -> str:
+        sayings = []
+        for s in self.sayings:
+            langs = sorted({t.language for t in self.g.objects(s, self.v.hasText) if isinstance(t, Literal) and t.language})
+            sayings.append(f"{self.link(s)} <span class=\"meta\">({e(', '.join(language_name(x) for x in langs))})</span>")
+        events = []
+        for ev in self.events:
+            precision = self.g.value(ev, self.v.hasDatePrecision)
+            local = str(precision).rstrip("/").rsplit("/", 1)[-1] if precision is not None else None
+            dates = sorted(str(d) for d in self.g.objects(ev, self.v.hasDate))
+            events.append(self.link(ev) + (f" <span class=\"meta\">({e(event_date(dates[0], local))})</span>" if dates else ""))
+        body = (
+            f"<h1>{e(SITE_NAME)}</h1>\n"
+            "<p>Väderspråk och bondepraktika prövade mot källor och mätningar, och väder som "
+            "ändrade historien. Sajten byggs upp steg för steg.</p>\n"
+            + self.section("Ordspråk", self.ul(sayings))
+            + self.section("Händelser", self.ul(events))
+        )
+        return self.page("", SITE_NAME, body)
+
+    def about_page(self) -> str:
+        body = (
+            "<h1>Om sajten / Källor</h1>\n"
+            "<section>\n<h2>Om sajten</h2>\n"
+            f"<p>{e(SITE_NAME)} samlar väderspråk på svenska och andra språk, prövar dem mot "
+            "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
+            "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
+            "<p>Sajten är en vanlig webbplats utan inloggning, kakor, skript eller spårning. "
+            "Den ligger på GitHub Pages: GitHub (USA) för vanliga serverloggar med besökarnas "
+            "IP-adresser, som vi själva inte ser. Innehållet hålls som öppna filer i ett "
+            'publikt git-arkiv, <a href="https://github.com/susvej/vader_folktro">'
+            "github.com/susvej/vader_folktro</a>, och sajten byggs om från dem.</p>\n"
+            f'<p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{e(self.config.email)}">'
+            f"{e(self.config.email)}</a>.</p>\n</section>\n"
+            + self.precedent()
+            + "<section>\n<h2>Källor</h2>\n"
+            "<p>Alla källor som sajten bygger på, med licens. Texter som inte är fria länkar vi "
+            "till och citerar bara kort, med källa.</p>\n"
+            + self.ul([self.source_html(s, uses=True) for s in self.sorted_sources(self.sources)])
+            + "</section>\n"
+        )
+        return self.page("om-sajten", f"Om sajten / Källor – {SITE_NAME}", body)
+
+    def precedent(self) -> str:
+        """The acknowledgement of SMHI's Kuriosa om väder (FR-WEB-08). The citation, link
+        and licence come from its source node in the graph; without it, nothing is shown."""
+        source = URIRef(self.base + PRECEDENT_SOURCE)
+        if source not in set(self.sources):
+            return ""
+        return self.section("Förebild", (
+            "<p>SMHI:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "
+            "är en förebild för den här sajten. Vi bygger vidare på den med egna analyser och "
+            "hänvisar till SMHI; vi kopierar inte SMHI:s texter eller bilder.</p>\n"
+            + self.source_html(source)
+        ))
+
+    def _source_sort(self, source: Node) -> str:
+        lit = _pick(self.g, source, self.v.hasTitle, RDFS.label)
+        return str(lit).casefold() if lit is not None else str(source)
+
+    def not_found_page(self) -> str:
+        body = ("<h1>Sidan finns inte</h1>\n"
+                '<p>Adressen leder inte till någon sida. Börja på <a href="/">startsidan</a>.</p>\n')
+        return self.page("", f"Sidan finns inte – {SITE_NAME}", body, canonical=False)
+
+    def pages(self) -> dict[str, bytes]:
+        """Every output file, by its path under the output directory."""
+        out: dict[str, str] = {
+            "index.html": self.home_page(),
+            "om-sajten/index.html": self.about_page(),
+            "404.html": self.not_found_page(),
+        }
+        for s in self.sayings:
+            out[f"{self.page_path(s)}/index.html"] = self.saying_page(s)
+        for ev in self.events:
+            out[f"{self.page_path(ev)}/index.html"] = self.event_page(ev)
+        files = {path: content.encode("utf-8") for path, content in out.items()}
+        files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
+        return dict(sorted(files.items()))
+
+
+# --- building ----------------------------------------------------------------------------
+
+def render(loaded: LoadedGraph, email: str | None = None) -> dict[str, bytes]:
+    """The site for a graph that has already passed the check."""
+    return Site(loaded, Config(loaded.base, email or corrections_email())).pages()
+
+
+def write(files: dict[str, bytes], out: Path) -> None:
+    """Replace ``out`` with ``files``. ``out`` must be absent, empty or an earlier build."""
+    out = out.resolve()
+    if out.exists():
+        if not out.is_dir():
+            raise SiteError(f"{out} exists and is not a directory")
+        if any(out.iterdir()) and not (out / MARKER).is_file():
+            raise SiteError(f"{out} is not empty and is not an earlier site build; refusing to replace it")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp(prefix=f".{out.name}-", dir=out.parent))
+    try:
+        for rel, content in files.items():
+            path = tmp / rel
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(content)
+        if out.exists():
+            shutil.rmtree(out)
+        tmp.rename(out)
+    except BaseException:
+        shutil.rmtree(tmp, ignore_errors=True)
+        raise
+
+
+def main(argv: list[str] | None = None) -> int:
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    parser = argparse.ArgumentParser(prog="vaderlore-site", description=__doc__.splitlines()[0])
+    parser.add_argument("graph_dir", nargs="?", default=str(GRAPH_DIR), help="graph directory (default: graph/)")
+    parser.add_argument("--shapes", default=None, help="shapes directory (default: GRAPH_DIR/shapes)")
+    parser.add_argument("--out", default=str(DEFAULT_OUT), help="output directory (default: site/)")
+    args = parser.parse_args(argv)
+
+    try:
+        loaded = load(args.graph_dir, args.shapes)
+    except Exception as exc:
+        print(f"FAIL could not load the graph: {exc}")
+        return 1
+    problems = check_graph(loaded)
+    if problems:
+        for problem in problems:
+            print(problem)
+        print(f"{len(problems)} problem(s): the graph fails vaderlore-check, so no site was built")
+        return 1
+    try:
+        files = render(loaded)
+        write(files, Path(args.out))
+    except SiteError as exc:
+        print(f"FAIL {exc}")
+        return 2
+    pages = sum(1 for p in files if p.endswith(".html"))
+    print(f"OK: {pages} pages written to {Path(args.out)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

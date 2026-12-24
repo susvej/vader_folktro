@@ -1,6 +1,7 @@
 # SKOS schemes for weather-related events (story 2.4).
 #
-# - Date precision (FR-HIS-02): how precise an event's EDTF date is. The build check
+# - Date precision (FR-HIS-02): how precise an event's EDTF date is (story 6.2 adds a
+#   range of years and a decade). The build check
 #   checks that the date's form fits the precision.
 # - Evidence types (FR-HIS-06): what the event's weather rests on. Nothing before 1722
 #   is instrumental: the Uppsala series starts in 1722 (research/history-seeds).
@@ -28,7 +29,8 @@ scheme:date-precision
     skos:prefLabel "Datumprecision"@sv , "Date precision"@en ;
     skos:definition "Hur exakt en händelses datum är känt."@sv ,
         "How precisely an event's date is known."@en ;
-    skos:hasTopConcept precision:day , precision:month , precision:season , precision:year .
+    skos:hasTopConcept precision:day , precision:month , precision:season , precision:year ,
+        precision:years , precision:decade .
 
 precision:day
     a skos:Concept ;
@@ -54,6 +56,20 @@ precision:year
     skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
     skos:prefLabel "År"@sv , "Year"@en ;
     skos:definition "År. EDTF-form ÅÅÅÅ."@sv , "Year. EDTF form YYYY."@en .
+
+precision:years
+    a skos:Concept ;
+    skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
+    skos:prefLabel "Årsintervall"@sv , "Range of years"@en ;
+    skos:definition "Ett intervall av hela år, första året före det sista. EDTF-form ÅÅÅÅ/ÅÅÅÅ, till exempel 1867/1869."@sv ,
+        "A range of whole years, the first before the last. EDTF form YYYY/YYYY, such as 1867/1869."@en .
+
+precision:decade
+    a skos:Concept ;
+    skos:inScheme scheme:date-precision ; skos:topConceptOf scheme:date-precision ;
+    skos:prefLabel "Årtionde"@sv , "Decade"@en ;
+    skos:definition "Ett årtionde. EDTF-form ÅÅÅX, till exempel 175X för 1750-talet."@sv ,
+        "A decade. EDTF form YYYX, such as 175X for the 1750s."@en .
 
 # ---------------------------------------------------------------------------------------
 # Evidence types (FR-HIS-06)

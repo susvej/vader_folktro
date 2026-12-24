@@ -4,3 +4,8 @@
 data/raw/** binary
 data/derived/** -text
 tests/fixtures/pipeline/** -text
+
+# Keep shell scripts and CI files LF on every platform (deploy.sh runs on Linux).
+*.sh text eol=lf
+*.yml text eol=lf
+deploy/Caddyfile text eol=lf

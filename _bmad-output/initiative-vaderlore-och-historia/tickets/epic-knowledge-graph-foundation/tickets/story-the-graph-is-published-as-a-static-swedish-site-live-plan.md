@@ -3,14 +3,14 @@ title: 'The graph is published as a static Swedish site, live'
 type: feature
 ticket: '5'
 created: '2026-12-24'
-status: in-progress
+status: built
 baseline_revision: 'b585d94234d9cc552a748189d5d776e1c2151abe'
 route: full
 route_source: auto
 risk: high
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md
@@ -67,13 +67,13 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `src/vaderlore/site.py` -- builder: load, gate on `check_graph`, render saying, event, home and `om-sajten` pages with stdlib `html` escaping into `site/` (or `--out`); Swedish licence labels for known licence IRIs, else the IRI -- FR-WEB-03/08/09, NFR-LIC-01
-- [ ] `src/vaderlore/site.css` (inlined or copied) -- one small responsive stylesheet, no external assets -- NFR-ACC-02
-- [ ] `pyproject.toml`, `.gitignore` -- `vaderlore-site` script; ignore `site/` -- NFR-DUR-01
-- [ ] `tests/test_site.py` -- one test per matrix row, plus determinism (two builds into temp dirs compared byte for byte)
-- [ ] `deploy/` -- `Caddyfile` for vader.vejdemo.se (static root, `index.html`, no logs beyond default), plus `deploy/NGINX.md` notes for nginx/Apache with certbot automatic renewal; `deploy/deploy.sh` (rsync `--delete` of `site/` to `$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH` with `$DEPLOY_SSH_KEY`) -- NFR-COST-01
-- [ ] `.github/workflows/site.yml` -- on push to main and manual dispatch: setup uv, `uv run pytest -q`, `uv run vaderlore-check`, `uv run vaderlore-site --out site`, deploy via `deploy/deploy.sh` using repository secrets `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PATH`, `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`; skip the deploy step when secrets are absent -- NFR-DUR-01, NFR-COST-01
-- [ ] `README.md` -- build and deploy sections
+- [x] `src/vaderlore/site.py` -- builder: load, gate on `check_graph`, render saying, event, home and `om-sajten` pages with stdlib `html` escaping into `site/` (or `--out`); Swedish licence labels for known licence IRIs, else the IRI -- FR-WEB-03/08/09, NFR-LIC-01
+- [x] `src/vaderlore/site.css` (inlined or copied) -- one small responsive stylesheet, no external assets -- NFR-ACC-02
+- [x] `pyproject.toml`, `.gitignore` -- `vaderlore-site` script; ignore `site/` -- NFR-DUR-01
+- [x] `tests/test_site.py` -- one test per matrix row, plus determinism (two builds into temp dirs compared byte for byte)
+- [x] `deploy/` -- `Caddyfile` for vader.vejdemo.se (static root, `index.html`, no logs beyond default), plus `deploy/NGINX.md` notes for nginx/Apache with certbot automatic renewal; `deploy/deploy.sh` (rsync `--delete` of `site/` to `$DEPLOY_USER@$DEPLOY_HOST:$DEPLOY_PATH` with `$DEPLOY_SSH_KEY`) -- NFR-COST-01
+- [x] `.github/workflows/site.yml` -- on push to main and manual dispatch: setup uv, `uv run pytest -q`, `uv run vaderlore-check`, `uv run vaderlore-site --out site`, deploy via `deploy/deploy.sh` using repository secrets `DEPLOY_HOST`, `DEPLOY_USER`, `DEPLOY_PATH`, `DEPLOY_SSH_KEY`, `DEPLOY_KNOWN_HOSTS`; skip the deploy step when secrets are absent -- NFR-DUR-01, NFR-COST-01
+- [x] `README.md` -- build and deploy sections
 
 **Acceptance Criteria:**
 - Verify case: WHEN a seed saying's IRI is opened on a phone and on a desktop, the site shall serve its Swedish page with source, licence and the corrections link, and no login prompt.
@@ -92,3 +92,20 @@ context:
 
 **Manual checks:**
 - Open the deployed seed saying IRI on phone and desktop; inspect network requests: no third-party or tracking requests.
+
+## Review Triage Log
+
+| # | Finding | Verdict | Route | Evidence |
+|---|---------|---------|-------|----------|
+| 1 | SMHI Kuriosa precedent hardcoded, shown without licence | medium | patch | String constants in `about_page()`; test skips it; INV-2/FR-KG-01. Moved into the graph as a `:Source`. |
+| 2 | Home page lists every saying and event (browsing is out) | false | reject | A flat list of the few pages is a minimal home, not the browsing feature (ways of browsing by topic/date etc., OQ-11). |
+| 3 | Workflow triggers on every branch | false | reject | Deploy still gated to main with all secrets; build-only CI on branches causes no bad outcome. |
+| 4 | Deploy secrets in job-level env; actions pinned by tag | medium | patch | Private key visible to `uv sync`/pytest/build; scoped to gate and deploy steps. Tag pinning: common practice, rejected as low. |
+| 5 | README rrsync path fails on older Debian/Ubuntu | low | patch | `command="rrsync …"` needs PATH; direct doc correction. |
+| 6 | NGINX.md claims parity but lacks HSTS | low | patch | Caddyfile sets HSTS, nginx/Apache do not; direct doc correction. |
+| 7 | `len(sources) == 8` breaks CI on a new source | medium | patch | CI runs pytest before deploy; count removed. |
+| 8 | "No lore" test fails on legitimate content | medium | patch | English titles such as "folklore" would block deploys; restricted to interface text. |
+| 9 | Duplicate language names on home page | low | patch | `home_page()` lacks the set used in `saying_page()`. |
+| 10 | agents.ttl comment outdated | low | patch | Says working title until OQ-09; OQ-09 decided. |
+| 11 | Plan checkboxes not ticked | — | reject | Plan file only, no code defect; ticked at completion. |
+| 12 | Verify (live) not met | — | reject | Not a code defect: going live waits on the builder's DNS, server and secrets steps. |

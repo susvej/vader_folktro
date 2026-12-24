@@ -1,0 +1,38 @@
+# Event: Armfeldt's Carolean army in the mountains, 1719 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Armfeldt's Carolean army, 1718–19 (verdict
+# revised); report section 2" (signed off by Susanne, 2026-12-24).
+#
+# Date: exact day, disputed by one day. Store norske leksikon [8] puts the start of the
+# storm on 11 January 1719, English Wikipedia [9] on 12 January (Gregorian). [8] appears
+# to mix calendars and does not state one, so :hasCalendar is omitted (INV-1) and both
+# dates go into :sourceDate. :hasDate takes the T2 source's day.
+# Evidence: documentary only; before 1722, so never instrumental; no reconstruction.
+# Climate context: none. No first-hand account is named yet, so no attestation.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1719-armfeldts-karoliner
+    a :WeatherRelatedEvent ;
+    rdfs:label "Armfeldts karoliner på fjället, 1719"@sv ,
+        "Armfeldt's Carolean army in the mountains, 1719"@en ;
+    :hasText "Hösten 1718 gick general Carl Gustaf Armfeldts armé in i Trøndelag. Efter Karl XII:s död vände den tillbaka över fjällen mot Jämtland. Enligt Store norske leksikon började soldater utan tält och ordentliga kläder dö av kyla redan i slutet av december, och förråden räckte inte efter missväxten i Jämtland. Uppstigningen mot Blåhammeren började den 11 januari 1719, och vid middagstid drog en svår snöstorm in över kalfjället, där det inte fanns ved. Engelska Wikipedia sätter stormen till den 12 januari. Dödstalet beror på vad som räknas: omkring 3 000 under återtåget, eller 4 273 för hela fälttåget, varav omkring 900 dog senare av köldskador."@sv ;
+    :hasDate "1719-01-11"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :sourceDate "11 januari 1719 enligt Store norske leksikon, 12 januari 1719 (gregoriansk) enligt engelska Wikipedia"@sv ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "snow"@en , "storm"@en , "frost"@en ;
+    dct:source source:snl-felttoget-i-trondelag ,
+        source:wikipedia-carolean-death-march .

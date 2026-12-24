@@ -4,11 +4,26 @@ ticket: spike-where-should-the-static-site-and-its-backups-run-at-what-cost (id 
 covers: [RT-13]
 related: [NFR-COST-01, NFR-DUR-03, NFR-OPS-01, NFR-PRIV-01, OQ-04, OQ-09]
 report: hosting.md
-status: signed-off
+status: signed-off (hosting amended 2026-12-24)
 date: 2026-12-23
 ---
 
 # Summary and decision: hosting and backup for Väderlore P1
+
+> **Amended 2026-12-24: hosting is now C, GitHub Pages.** The builder chose GitHub Pages
+> over the own server, at `vader.vejdemo.se`, with the domain verified on the GitHub
+> account. The repository `susvej/vader_folktro` was made **public** the same day:
+> Pages on a private repo needs GitHub Pro, which would break the 0 kr budget. Cost
+> stays 0 kr/month. What this gives up, as the comparison below says:
+> - **Headers.** No custom headers. The CSP and referrer policy are `<meta>` tags in
+>   each page, and HSTS and frame-ancestors are lost.
+> - **Redirects.** No server-side redirects, so a moved IRI only gets a meta-refresh.
+> - **Logs.** GitHub (US, under the EU–US Data Privacy Framework) logs visitor IPs, and
+>   the owner can't see those logs. The about page says so.
+> - **P2.** No shared server for P2's triple store.
+>
+> **Backup:** the plan still holds, but with a public repo the mirror can be Codeberg
+> as well as GitLab. The rest of this page is the original 2026-12-23 decision.
 
 Full evidence, comparison tables and sources: [hosting.md](hosting.md). Claims ledger: [claims.md](claims.md).
 
@@ -57,7 +72,7 @@ This is recorded as a target of **0 kr/month in extra running cost** for hosting
 
 ## Recorded choice
 
-- Hosting: [x] A. Own server (recommended) · [ ] B. Cloudflare Workers · [ ] Other: ______
+- Hosting: [ ] A. Own server (recommended; chosen 2026-12-23) · [ ] B. Cloudflare Workers · [x] Other: **C. GitHub Pages, from 2026-12-24**
 - Backup: [x] 1 + 2, a private GitLab push mirror + an encrypted restic snapshot in Backblaze B2, with a monthly restore test · [ ] 1 + 3, second git remote + own server · [ ] Other: ______
 - Monthly cost of the chosen combination: **0 kr extra** (domain fee separate)
 

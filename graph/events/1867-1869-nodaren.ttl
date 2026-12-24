@@ -1,0 +1,40 @@
+# Event: The famine years, 1867–1869 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "The famine years, 1867–69 (verdict
+# revised); report section 3" (signed off by Susanne, 2026-12-24).
+#
+# Date: a range of years, 1867–1869 (precision years, story 6.2). The extremes inside it
+# (13 May, 9 June 1867) are given in the text. Gregorian calendar throughout.
+# Evidence: instrumental (27 stations, SMHI [12][13]) and documentary (ice record, harvest
+# reports). Climate context: none; no source links 1867 to the Little Ice Age.
+# Emigration: "coincided with" wording only, and no number until BiSOS has been read.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1867-1869-nodaren
+    a :WeatherRelatedEvent ;
+    rdfs:label "Nödåren 1867–1869"@sv ,
+        "The famine years, 1867–1869"@en ;
+    :hasText "Maj 1867 var den kallaste maj som uppmätts vid alla de 27 svenska väderstationer som då fanns, enligt SMHI. Den 13 maj visade termometern −11,8 °C i Uppsala. Vid Haparanda bröt isen i Torne älv upp först den 9 juni. Kylan drabbade främst östra Norrland och Svealand; i västra Sverige var sommaren nära det normala. Frosten kom tidigt, och på hösten stoppade havsis fartygen med hjälp. Sommaren 1868 blev i stället varm och torr, med torka i delar av Småland, Älvsborgs län och Norrland. Vädret utlöste nöden, men fattigdom, dåliga förbindelser och stoppad hjälp avgjorde vem som dog. Nödåren sammanföll med den första stora utvandringsvågen."@sv ;
+    :hasDate "1867/1869"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "frost"@en , "sea ice"@en , "drought"@en , "harvest failure"@en ;
+    dct:source source:smhi-den-exceptionellt-kalla-majmanaden-1867 ,
+        source:smhi-nodaren-1867-1868 ,
+        source:smhi-1868-ett-av-nodaren ,
+        source:voutilainen-2022-economic-history-review ,
+        source:forsberg-2023-scandia .

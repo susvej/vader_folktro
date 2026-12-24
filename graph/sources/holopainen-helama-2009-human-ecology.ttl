@@ -1,0 +1,34 @@
+# Source: Holopainen och Helama 2009, Human Ecology. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [44], accessed 2026-12-23,
+# abstract.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports the use of weather diaries and rye records for Little Ice Age Finland. Rights
+# not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:holopainen-helama-2009-human-ecology
+    a :Source ;
+    rdfs:label "Holopainen och Helama 2009, Human Ecology"@sv ;
+    :hasTitle "Little Ice Age Farming in Finland: Preindustrial Agriculture on the Edge of the Grim Reaper’s Scythe"@en ;
+    :hasEdition "Human Ecology 37(2):213–225, 2009"@en ;
+    :hasPublicationYear "2009"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:holopainen-helama ;
+    dct:source <https://doi.org/10.1007/s10745-009-9225-6> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:holopainen-helama
+    a prov:Agent , prov:Person ;
+    rdfs:label "Jari Holopainen och Samuli Helama"@sv , "Jari Holopainen and Samuli Helama"@en .

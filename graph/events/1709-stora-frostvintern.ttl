@@ -1,0 +1,49 @@
+# Event: The Great Frost of 1708–09 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Frost: the Great Frost of 1708–09 and the
+# Carolean army (verdict revised: "the frost weakened the army", not "the frost lost
+# Poltava"); report section 5b" (signed off by Susanne, 2026-12-24).
+#
+# Date: season, winter 1708–09, which takes the year of its January: 1709-24. No
+# calendar is stated for a season.
+# Evidence: proxy and documentary reconstruction [32]; no Swedish instrumental series.
+# Climate context: the Late Maunder Minimum (1675–1715), cited to Luterbacher et al. 2000
+# [33]; the ranking of 1708/09 [32] is contested by [34], as the text says. Skåne parish
+# registers via Granrot 2003, reported by Bengtsson [2]. Troop-loss figures are T3 only
+# and are not given.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1709-stora-frostvintern
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora frostvintern 1708–09"@sv ,
+        "The Great Frost of 1708–09"@en ;
+    :hasText "Vintern 1708–09 var enligt en rekonstruktion av Jürg Luterbacher och kollegor (2004) den kallaste i Europa sedan år 1500. En studie från 2024 menar att vintern 1739–40 kan mäta sig med den. Vintern föll i slutet av det sena Maunderminimum, en kall period som forskarna daterar till 1675–1715. I Skåne syns kylan i kyrkböckerna. Karl XII:s armé befann sig då på fälttåg i Ukraina. Den polske historikern Zbigniew Anusik menar att naturen, både väder och terräng, försvagade armén före slaget vid Poltava sommaren 1709. Att frosten ensam förlorade slaget är en legend, och siffror på frusna soldater kommer bara från osäkra källor."@sv ;
+    :hasDate "1709-24"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasEvidenceType evidence:proxy , evidence:documentary ;
+    :hasTopic "frost"@en , "snow"@en ;
+    dct:source source:luterbacher-2004-science ,
+        source:luterbacher-2000-ijc ,
+        source:bronnimann-2024-climate-of-the-past ,
+        source:anusik-2020-przeglad-nauk-historycznych ,
+        source:bengtsson-2017-vatten ;
+    :hasClimateContext climatecontext:1709-stora-frostvintern-late-maunder-minimum .
+
+climatecontext:1709-stora-frostvintern-late-maunder-minimum
+    a :ClimateContext ;
+    :climatePeriod climateperiod:late-maunder-minimum ;
+    :citedSource source:luterbacher-2000-ijc ;
+    :uncertainty "Luterbacher med flera (2000) avgränsar det sena Maunderminimum till 1675–1715; vi har bara sett uppgiften i sammanfattning. Att vintern 1708–09 var Europas kallaste sedan 1500 bygger på en rekonstruktion från 2004, och en studie från 2024 menar att 1739–40 kan mäta sig med den."@sv .

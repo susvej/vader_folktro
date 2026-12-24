@@ -1,0 +1,35 @@
+# Event: The Gävle snowfall, 1998 (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "The Gävle snowfall, 4–7 Dec 1998 (verdict
+# confirmed: the measured 131 cm, not the popular "1.5 m"); report section 7c" (signed
+# off by Susanne, 2026-12-24).
+#
+# Date: exact day, the start of the snowfall on 4 December 1998 (it lasted to 7 December).
+# Evidence: instrumental (SMHI's Gävle station). Climate context: none.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1998-snofallet-i-gavle
+    a :WeatherRelatedEvent ;
+    rdfs:label "Snöfallet i Gävle, 1998"@sv ,
+        "The Gävle snowfall, 1998"@en ;
+    :hasText "Den 4–7 december 1998 föll så mycket snö över Gävle att staden var avskuren den 6 december. Ett lågtryck rörde sig mycket långsamt österut och höll kvar ett band av kraftigt snöfall över trakten, den så kallade snökanonen. Enligt SMHI ökade snödjupet i Gävle från 1 till 131 centimeter, med omkring 107 millimeter nederbörd, och i Hedesunda uppmättes 132 centimeter. Uppgifter om en och en halv meter snö är alltså något överdrivna. Tåg, bussar och flyg stod still, men ingen omkom, enligt Sveriges Radio."@sv ;
+    :hasDate "1998-12-04"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:gregorian ;
+    :hasEvidenceType evidence:instrumental ;
+    :hasTopic "snow"@en ;
+    dct:source source:smhi-snofallet-i-gavle-1998 ,
+        source:sr-20-ar-sedan-snokanonen .

@@ -1,0 +1,35 @@
+# Source: Uppsala universitet: Celsiusjubileum 2022 – 300 år av vädermätningar. Story
+# 6.2 (epic 6, story 2), from research/history-seeds/history-seeds.md, source appendix
+# [78], accessed 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, university news item. Tiers as data come later (deferred work).
+#
+# Supports Burman with Celsius from 1722, Celsius alone from 1729, the journals at the
+# university library and 12 January as the start day (one source only). Rights not
+# evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:uu-celsiusjubileum-2022
+    a :Source ;
+    rdfs:label "Uppsala universitet: Celsiusjubileum 2022 – 300 år av vädermätningar"@sv ;
+    :hasTitle "Celsiusjubileum 2022 – 300 år av vädermätningar"@sv ;
+    :hasEdition "Uppsala universitet, institutionen för geovetenskaper, nyhet 2022-01-11"@sv ;
+    :hasPublicationYear "2022"^^xsd:gYear ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:uppsala-universitet ;
+    dct:source <https://www.uu.se/institution/geovetenskaper/nyheter/2022/2022-01-11-celsiusjubileum-2022---300-ar-av-vadermatningar> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:uppsala-universitet
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Uppsala universitet, institutionen för geovetenskaper"@sv , "Uppsala University, Department of Earth Sciences"@en .

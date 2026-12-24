@@ -1,0 +1,37 @@
+# Event: The fog at Lützen, 1632 (story 6.2). From research/history-seeds/seed-sheet.md,
+# row "Fog: Lützen, 1632 (verdict revised: the fog shaped the king's death, not the
+# outcome); report section 5c" (signed off by Susanne, 2026-12-24).
+#
+# Date: exact day, 6 November 1632 (Julian) = 16 November (Gregorian).
+# Evidence: documentary. Battlefield archaeology (Schürger 2015, [38]) is not used: the
+# thesis has not been read. No instrumental series (before 1722).
+# Climate context: none.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1632-slaget-vid-lutzen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Dimman vid Lützen, 1632"@sv ,
+        "The fog at Lützen, 1632"@en ;
+    :hasText "Slaget vid Lützen i Sachsen stod den 6 november 1632 enligt den julianska kalendern, den 16 november enligt den gregorianska. Dagen firas i Sverige som Gustav Adolfsdagen. Morgondimma försenade striden, och krutrök nämns vid sidan av dimman. Enligt den danske historikern Leon Jespersen kom Gustav II Adolf i tät dimma bort från sitt kavalleri och träffades av fiendens eld. Kungen dog, men svenskarna vann slaget. Dimman avgjorde alltså inte slaget, men den formade omständigheterna kring kungens död. Vid vilken tid på dagen det hände är omstritt."@sv ;
+    :hasDate "1632-11-16"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "6 november 1632 (g.s.)"@sv ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "fog"@en ;
+    dct:source source:lex-dk-slaget-ved-lutzen ,
+        source:wikipedia-battle-of-lutzen-1632 .

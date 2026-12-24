@@ -1,0 +1,33 @@
+# Source: Svalbard Museum: The Andrée expedition. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [71], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, museum. Tiers as data come later (deferred work).
+#
+# Supports that rain and fog iced the balloon down. Rights not evaluated; link and cite
+# only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:svalbard-museum-andree
+    a :Source ;
+    rdfs:label "Svalbard Museum: The Andrée expedition"@sv ;
+    :hasTitle "The Andrée expedition"@en ;
+    :hasEdition "Svalbard Museum, web page, n.d."@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:svalbard-museum ;
+    dct:source <https://svalbardmuseum.no/en/the-andre-expedition> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:svalbard-museum
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Svalbard Museum"@sv , "Svalbard Museum"@en .

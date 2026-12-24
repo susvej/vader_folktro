@@ -1,0 +1,35 @@
+# Source: ECMWF: D-Day Analyses. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [23], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, an intergovernmental weather centre's own reanalysis. Tiers as data come later
+# (deferred work).
+#
+# Supports the storm with 2–3 m waves in the Channel on 5 June 1944 and the team split
+# on 3 June. Rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:ecmwf-d-day-analyses
+    a :Source ;
+    rdfs:label "ECMWF: D-Day Analyses"@sv ;
+    :hasTitle "D-Day Analyses"@en ;
+    :hasEdition "ECMWF web article, 2014-06-06"@en ;
+    :hasPublicationYear "2014"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:ecmwf ;
+    dct:source <https://www.ecmwf.int/node/20967> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:ecmwf
+    a prov:Agent , prov:Organization ;
+    rdfs:label "ECMWF (Europeiska centrumet för medellånga väderprognoser)"@sv , "ECMWF (European Centre for Medium-Range Weather Forecasts)"@en .

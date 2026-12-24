@@ -11,9 +11,11 @@ cannot state without listing every property or parsing a literal:
   EDTF dates (``edtf:EDTF``) are on the allowlist;
 * every event date is valid EDTF and its form fits the event's precision
   (FR-HIS-02): day ``YYYY-MM-DD``, month ``YYYY-MM``, season ``YYYY-21`` to
-  ``YYYY-24``, year ``YYYY``;
+  ``YYYY-24``, year ``YYYY``, a range of years ``YYYY/YYYY`` (start before end) and
+  a decade ``YYYX`` (story 6.2);
 * no event before 1722 carries the evidence type instrumental (FR-HIS-06): the
-  Uppsala series, the first instrumental series, starts in 1722.
+  Uppsala series, the first instrumental series, starts in 1722. A range or decade
+  counts from its start year.
 
 It also fails on any file under ``graph/`` that is not Turtle (``.ttl``), since such
 a file would never be loaded or checked (``.md`` notes are allowed).
@@ -65,14 +67,19 @@ NON_TEXT_DATATYPES = frozenset(
 ) | {EDTF}  # event dates (story 2.4)
 
 # The EDTF forms the precision scheme allows, by the local name of the precision concept.
-# A date outside these forms (intervals, uncertainty marks, sub-year groupings other than
-# the four seasons) is not supported yet and fails the check.
+# "years" is an EDTF interval of whole years (start before end) and "decade" an EDTF
+# decade with an unspecified last digit, such as 175X (story 6.2). A date outside these
+# forms (other intervals, uncertainty marks, sub-year groupings other than the four
+# seasons) is not supported and fails the check.
 _EDTF_FORMS = {
     "day": re.compile(r"^([0-9]{4})-([0-9]{2})-([0-9]{2})$"),
     "month": re.compile(r"^([0-9]{4})-([0-9]{2})$"),
     "season": re.compile(r"^([0-9]{4})-(2[1-4])$"),
     "year": re.compile(r"^([0-9]{4})$"),
+    "years": re.compile(r"^([0-9]{4})/([0-9]{4})$"),
+    "decade": re.compile(r"^([0-9]{3})X$"),
 }
+_FORM_TEXT = "YYYY-MM-DD, YYYY-MM, YYYY-21..24 (season), YYYY, YYYY/YYYY (years) or YYYX (decade)"
 
 
 @dataclass(frozen=True, order=True)
@@ -156,14 +163,19 @@ def language_tag_problems(data: Graph) -> list[Problem]:
 
 
 def edtf_form(value: str) -> str | None:
-    """The precision an EDTF date's form expresses (day, month, season or year), or
-    ``None`` when it is not a valid date in one of those forms. Checks that the month and
-    day exist, so ``1658-02-30`` and ``1658-13`` are not valid."""
+    """The precision an EDTF date's form expresses (day, month, season, year, years or
+    decade), or ``None`` when it is not a valid date in one of those forms. Checks that
+    the month and day exist, so ``1658-02-30`` and ``1658-13`` are not valid, and that a
+    range of years starts before it ends, so ``1869/1867`` and ``1867/1867`` are not."""
     for form, pattern in _EDTF_FORMS.items():
         match = pattern.fullmatch(value)
         if not match:
             continue
+        if form == "decade":
+            return form
         year = int(match.group(1))
+        if form == "years":
+            return form if year < int(match.group(2)) else None
         if form == "day":
             try:
                 date(year, int(match.group(2)), int(match.group(3)))
@@ -191,8 +203,7 @@ def event_date_problems(data: Graph, base: str | None = None) -> list[Problem]:
         if form is None:
             problems.append(Problem(
                 _name(data, event), "edtf-date",
-                f':hasDate "{value}" is not a valid EDTF date of the form YYYY-MM-DD, '
-                "YYYY-MM, YYYY-21..24 (season) or YYYY (FR-HIS-02)",
+                f':hasDate "{value}" is not a valid EDTF date of the form {_FORM_TEXT} (FR-HIS-02)',
             ))
             continue
         if len(precisions) != 1 or not str(precisions[0]).startswith(precision_ns):
@@ -208,8 +219,14 @@ def event_date_problems(data: Graph, base: str | None = None) -> list[Problem]:
 
 
 def event_year(value: str) -> int | None:
-    """The year of an EDTF date in a supported form, or ``None``."""
-    return int(value[:4]) if edtf_form(value) is not None else None
+    """The (start) year of an EDTF date in a supported form, or ``None``: the first year
+    of a range, and the first year of a decade (``175X`` is 1750)."""
+    form = edtf_form(value)
+    if form is None:
+        return None
+    if form == "decade":
+        return int(value[:3]) * 10
+    return int(value[:4])
 
 
 def instrumental_problems(data: Graph, base: str | None = None) -> list[Problem]:

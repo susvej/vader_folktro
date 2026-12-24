@@ -1,4 +1,8 @@
-# Väderlore & väderhistoria: the knowledge graph
+# Väderfolktro & väderhistoria: the knowledge graph and site
+
+The site's Swedish name is **Väderfolktro & väderhistoria**: in Swedish, "folktro"
+replaces "lore". Code names (the `vaderlore` package, the `vaderlore-*` commands) and
+IRIs keep "vaderlore". The repository is `susvej/vader_folktro` on GitHub (public).
 
 The content of the site is an RDF knowledge graph kept as **Turtle files in this
 repository**. The files under `graph/` are the only content store: there is no
@@ -18,7 +22,8 @@ generated from these files at build time.
 | `graph/climate/` | One file per climate period (the Little Ice Age) |
 | `graph/sources/` | One file per source, together with the agent behind the work |
 | `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who spot-checks tiers) |
-| `src/vaderlore/` | The loader (`graph.py`) and the build check (`check.py`) |
+| `src/vaderlore/` | The loader (`graph.py`), the build check (`check.py`) and the site builder (`site.py`, `site.css`) |
+| `.github/workflows/site.yml` | CI: tests, check, build and deploy to GitHub Pages |
 | `tests/` | Tests and small fixture graphs |
 
 ## Setup
@@ -49,7 +54,7 @@ naming the node, and exits 1. It checks:
   an external source also has its source, tier, tier reason, date accessed and
   cites-data flag, or rests (`prov:wasDerivedFrom`) on an external verdict that has
   them; and every tier names who proposed it or the person (`prov:Person`) who
-  confirmed it; every event has a name, one date, exactly one precision, at most one calendar,
+  confirmed it; every event has a name, at most one text (Swedish, `@sv`), one date, exactly one precision, at most one calendar,
   one or more evidence types from the scheme, at least one topic and at least one
   source; and every climate context on an event or saying has its period and a cited
   source (a failure names the event or saying);
@@ -58,7 +63,8 @@ naming the node, and exits 1. It checks:
   values such as `"1917"^^xsd:gYear`, EDTF dates and IRIs are exempt, and so is
   `graph/shapes/`;
 - that every event date is valid EDTF and its form fits its precision;
-- that no event before 1722 has the evidence type instrumental.
+- that no event before 1722 has the evidence type instrumental (a range or decade counts
+  from its start year).
 
 Run the tests with `uv run pytest -q`.
 
@@ -137,8 +143,8 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    rightsstatements.org IRI: `<http://rightsstatements.org/vocab/CNE/1.0/>` when its rights
    were not evaluated, `<http://rightsstatements.org/vocab/InC/1.0/>` when it states that
    reuse is restricted. Put the proposed tier and its reason in the file's header comment.
-2. **The event.** Give it `rdfs:label` (Swedish and English), `dct:source` (each source
-   it rests on) and at least one `:hasTopic`: a short English text `@en`, the same text
+2. **The event.** Give it `rdfs:label` (Swedish and English), `:hasText` (see below),
+   `dct:source` (each source it rests on) and at least one `:hasTopic`: a short English text `@en`, the same text
    sayings on that topic use, so that the event and the sayings reach each other.
 3. **The date.** `:hasDate` is an EDTF literal typed `edtf:EDTF`
    (`@prefix edtf: <http://id.loc.gov/datatypes/edtf/>`), always in the **Gregorian**
@@ -151,12 +157,16 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    | `precision:month` | `YYYY-MM` | `"1867-05"^^edtf:EDTF` |
    | `precision:season` | `YYYY-21` spring, `-22` summer, `-23` autumn, `-24` winter | `"1658-24"^^edtf:EDTF` |
    | `precision:year` | `YYYY` | `"1722"^^edtf:EDTF` |
+   | `precision:years` | `YYYY/YYYY`, first year before the last | `"1867/1869"^^edtf:EDTF` |
+   | `precision:decade` | `YYYX` | `"175X"^^edtf:EDTF` (the 1750s) |
 
    A winter that spans two years takes the year of its January: December 1657 to
    February 1658 is `"1658-24"^^edtf:EDTF`.
 
-   Ranges such as 1867–69 are not supported yet: date the event by its start or its
-   central year, and say so in `:sourceDate`.
+   A range of whole years such as 1867–69 is `"1867/1869"^^edtf:EDTF` with
+   `precision:years`; the site shows "1867–1869". A decade is `"175X"^^edtf:EDTF` with
+   `precision:decade`; the site shows "1750-talet". The pre-1722 rule (step 5) uses the
+   start year.
 4. **The calendar.** `:hasCalendar` (at most one) is the calendar the sources use:
    `calendar:julian`, `calendar:gregorian` or `calendar:swedish-1700-1712`. Omit it when
    the sources do not state the calendar; do not guess one. Sweden was Julian until 1753
@@ -171,7 +181,18 @@ signed-off seed sheet (`research/history-seeds/seed-sheet.md`), not from memory.
    `:hasClimateContext`. It needs `:climatePeriod`, at least one `:citedSource` (the source
    that makes the link) and, ideally, `:uncertainty "..."@sv`. Without a source, there is
    no climate link: "none" is the right default. Never link a period directly.
-7. Run `uv run vaderlore-check` and fix what it names.
+7. **The text.** `:hasText "..."@sv`, at most one per event, is the short factual story the
+   event page shows first (FR-HIS-01, NFR-UX-01). Write it in Swedish, in your own words,
+   history-book style: third person, past tense, no invented scenes, dialogue or drama,
+   and no moral at the end. Keep it to about 100 words (a test fails above 110). Every
+   claim must rest on a source in `dct:source`, following the seed sheet's verdict and
+   framing; copy nothing from a source. Attribute figures ("enligt SMHI"), and where
+   sources disagree on a date or a toll, give both. Name a climate period only when the
+   event carries it as a climate context with a cited source.
+8. Run `uv run vaderlore-check` and fix what it names.
+
+The page lists the sayings that share a topic with the event, or says that none exists
+yet, and then the other events on the same topics.
 
 The precision, evidence and calendar values are SKOS concepts in
 `graph/schemes/events.ttl`, listed in the shapes with `sh:in`; a new concept goes into
@@ -182,11 +203,72 @@ content; a change that is not committed does not exist.
 
 ## The IRI base
 
-The files use the placeholder base `https://example.org/vaderlore/` until the site
-has a domain (OQ-09). The base is set in one place, `[tool.vaderlore] base-iri` in
-`pyproject.toml`; when it is changed, the loader rewrites every IRI under the
-placeholder to the new base when the graph is loaded. The Turtle files keep the
-placeholder.
+The site's base is `https://vader.vejdemo.se/` (OQ-09, decided 2026-12-24). It is set
+in one place, `[tool.vaderlore] base-iri` in `pyproject.toml`. The Turtle files keep
+the placeholder base `https://example.org/vaderlore/`, and the loader rewrites every
+IRI under the placeholder to the configured base when the graph is loaded. A saying's
+IRI is `https://vader.vejdemo.se/saying/<id>`, and that is also its page address.
+
+## Build the site
+
+```sh
+uv run vaderlore-site            # writes site/
+uv run vaderlore-site --out DIR  # or another directory
+```
+
+The builder loads the graph and runs the same check as `vaderlore-check`; if the graph
+fails, it prints the problems, exits 1 and writes nothing. Otherwise it writes plain
+HTML with no scripts and no third-party resources:
+
+| Path | Page |
+|---|---|
+| `index.html` | Home: links to every saying and event |
+| `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
+| `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
+| `om-sajten/index.html` | Om sajten / Källor: every source with its licence, and SMHI's *Kuriosa om väder* as precedent |
+| `404.html`, `site.css` | The not-found page and the one stylesheet |
+
+Every page is `lang="sv"` and links to the corrections address,
+`[tool.vaderlore] corrections-email` in `pyproject.toml`. The same commit always gives
+byte-identical output (no timestamps, sorted lists). The output directory is replaced
+on each build; the builder refuses to replace a non-empty directory that it did not
+build (it marks its own with `.vaderlore-site`). Licence IRIs get Swedish labels from
+`LICENCE_LABELS` in `site.py`; an unknown licence is shown as its IRI, so add a label
+when a new licence appears.
+
+To look at the site locally: `uv run python -m http.server -d site 8000` and open
+<http://localhost:8000/>.
+
+## Deploy
+
+The site is served by GitHub Pages at <https://vader.vejdemo.se/> (changed from the
+own server on 2026-12-24; see `research/hosting/summary.md`). GitHub Actions
+(`.github/workflows/site.yml`) runs on every push: install, `pytest`,
+`vaderlore-check`, `vaderlore-site --out site`, and prints a fingerprint of the built
+tree. On `main` (push or manual run) it uploads `site/` and deploys it to Pages. No
+secrets are needed.
+
+GitHub Pages sends no custom headers and does no server-side redirects. So the
+Content-Security-Policy and referrer policy are `<meta>` tags in every page, and a moved
+IRI can only get a meta-refresh page. Pages answers `/saying/<id>` with a 301 to
+`/saying/<id>/`, which then serves `index.html`.
+
+One-time setup (the builder does this; it needs access to DNS and GitHub):
+
+1. **Verify the domain** (GitHub → your settings → Pages → Add a domain). Add the TXT
+   record GitHub shows, `_github-pages-challenge-susvej.vader` in the `vejdemo.se`
+   zone, and keep it there.
+2. **DNS.** `CNAME` record `vader` → `susvej.github.io.`
+3. **Pages source.** Repository → Settings → Pages → Build and deployment → Source:
+   **GitHub Actions**.
+4. **Custom domain.** Same page: enter `vader.vejdemo.se`, save, wait for the DNS
+   check, then tick **Enforce HTTPS** once the certificate is issued.
+5. **First deploy.** Push to `main`, or run the workflow by hand (Actions → site → Run
+   workflow). Then open <https://vader.vejdemo.se/saying/himmelen-ar-rod-matt-16> on a
+   phone and a desktop.
+
+The earlier own-server setup (Caddyfile, nginx notes, rsync deploy script) is in the git
+history at commit `6d1288c`, under `deploy/`.
 
 ## Weather data pipeline
 

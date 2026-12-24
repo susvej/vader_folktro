@@ -1,0 +1,34 @@
+# Source: Etling 2017, Meteorologische Zeitschrift. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [73], accessed 2026-12-23,
+# snippet.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports that a reanalysis shows the winds were unfavourable, so even a perfect
+# balloon would not have reached the Pole. Rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:etling-2017-meteorologische-zeitschrift
+    a :Source ;
+    rdfs:label "Etling 2017, Meteorologische Zeitschrift"@sv ;
+    :hasTitle "Meteorological aspects of Salomon August Andrée’s attempt to reach the North Pole by balloon in 1897 based on 20CR data"@en ;
+    :hasEdition "Meteorologische Zeitschrift 26(5):567–580, 2017 (citation checked against Crossref)"@en ;
+    :hasPublicationYear "2017"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:dieter-etling ;
+    dct:source <https://doaj.org/article/be91602b94c14f1088980cece2dc00a6> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:dieter-etling
+    a prov:Agent , prov:Person ;
+    rdfs:label "Dieter Etling"@sv , "Dieter Etling"@en .

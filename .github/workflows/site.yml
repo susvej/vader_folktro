@@ -1,0 +1,68 @@
+# Test, check, build and deploy the site to GitHub Pages (story 2.5; hosting changed
+# from the own server to GitHub Pages on 2026-12-24, see research/hosting/summary.md).
+#
+# Every push runs the tests, the graph check and the site build, so a branch shows
+# whether it would build. Only a push to main (or a manual run on main) deploys.
+#
+# One-time setup, see README.md "Deploy": Settings > Pages > Source "GitHub Actions",
+# custom domain vader.vejdemo.se, "Enforce HTTPS".
+
+name: site
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Install
+        run: uv sync --locked
+
+      - name: Tests
+        run: uv run pytest -q
+
+      - name: Graph check
+        run: uv run vaderlore-check
+
+      - name: Build the site
+        run: uv run vaderlore-site --out site
+
+      - name: Site fingerprint
+        # Same commit, same bytes (NFR-DUR-01): compare this with a local build.
+        run: (cd site && find . -type f | LC_ALL=C sort | xargs sha256sum) | sha256sum
+
+      - name: Upload the site for Pages
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
+
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

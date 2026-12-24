@@ -1,0 +1,34 @@
+# Source: Lantz 2019, Polar Record. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [70], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, peer-reviewed. Tiers as data come later (deferred work).
+#
+# Supports the launch on 11 July and landing on 14 July 1897, and gas loss with moisture
+# and ice on the envelope. CC BY 4.0.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:lantz-2019-polar-record
+    a :Source ;
+    rdfs:label "Lantz 2019, Polar Record"@sv ;
+    :hasTitle "Ice drift during the 1897 Andrée balloon expedition"@en ;
+    :hasEdition "Polar Record 55(6):385–391, 2019 (citation checked against Crossref)"@en ;
+    :hasPublicationYear "2019"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:bjorn-lantz ;
+    dct:source <https://www.cambridge.org/core/product/A2AC379FC918B2F0C37DA46F29B4A1AE/core-reader> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> .
+
+agent:bjorn-lantz
+    a prov:Agent , prov:Person ;
+    rdfs:label "Björn Lantz"@sv , "Björn Lantz"@en .

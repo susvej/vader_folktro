@@ -1,0 +1,31 @@
+# Source: Met Office-bloggen: How accurate was the movie Pressure?. Story 6.2 (epic 6,
+# story 2), from research/history-seeds/history-seeds.md, source appendix [22], accessed
+# 2026-12-23, read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, a popular blog without academic references (T1 arguable, as the national weather
+# service). Tiers as data come later (deferred work).
+#
+# Supports the three teams, Petterssen at Dunstable and the Blacksod observations as
+# crucial, on 3 June. Blog page; rights not evaluated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:met-office-blog-pressure
+    a :Source ;
+    rdfs:label "Met Office-bloggen: How accurate was the movie Pressure?"@sv ;
+    :hasTitle "How accurate was the movie Pressure?"@en ;
+    :hasEdition "Met Office blog, 2026-09-24"@en ;
+    :hasPublicationYear "2026"^^xsd:gYear ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:met-office ;
+    dct:source <https://www.metoffice.gov.uk/blog/2026/how-accurate-was-the-movie-pressure> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

@@ -1,0 +1,34 @@
+# Source: Store norske leksikon: Salomon August Andrée. Story 6.2 (epic 6, story 2),
+# from research/history-seeds/history-seeds.md, source appendix [72], accessed
+# 2026-12-23, snippet.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T2, signed encyclopaedia (author not recorded). Tiers as data come later (deferred
+# work).
+#
+# Supports the fog warning and about two-thirds of the drag ropes lost at launch.
+# Licence not recorded; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:snl-salomon-august-andree
+    a :Source ;
+    rdfs:label "Store norske leksikon: Salomon August Andrée"@sv ;
+    :hasTitle "Salomon August Andrée"@no ;
+    :hasEdition "Store norske leksikon, online article, n.d."@en ;
+    dct:language lang:no ;
+    prov:wasAttributedTo agent:store-norske-leksikon ;
+    dct:source <https://snl.no/Salomon_August_Andr%C3%A9e> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:store-norske-leksikon
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Store norske leksikon"@sv , "Store norske leksikon"@en .

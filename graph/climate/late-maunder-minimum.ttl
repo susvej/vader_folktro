@@ -1,0 +1,15 @@
+# Climate period: the Late Maunder Minimum (story 6.2, FR-KG-10).
+#
+# Linked only from the Great Frost of 1708–09, through a climate context cited to
+# Luterbacher et al. 2000 (research/history-seeds/seed-sheet.md, the frost table). Like
+# every period, it carries no dates of its own: each climate context states its source's.
+
+@prefix :              <https://example.org/vaderlore/> .
+@prefix climateperiod: <https://example.org/vaderlore/climate-period/> .
+@prefix rdfs:          <http://www.w3.org/2000/01/rdf-schema#> .
+
+climateperiod:late-maunder-minimum
+    a :ClimatePeriod ;
+    rdfs:label "Det sena Maunderminimum"@sv , "Late Maunder Minimum"@en ;
+    rdfs:comment "En särskilt kall fas av lilla istiden i Europa, mot slutet av 1600-talet och i början av 1700-talet. Källor daterar den olika, så varje koppling anger sin egen källa."@sv ,
+        "A particularly cold phase of the Little Ice Age in Europe, in the late 17th and early 18th centuries. Sources date it differently, so each link states its own source."@en .

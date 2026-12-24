@@ -11,10 +11,11 @@ agent:claude
     rdfs:label "Claude (AI-assistent från Anthropic)"@sv , "Claude (AI assistant by Anthropic)"@en .
 
 # The site itself: "our" verdicts are attributed to it (story 2.3, builder's decision
-# 2026-12-24). The name is the working title until the site has a name (OQ-09).
+# 2026-12-24). The site's name is Väderfolktro & väderhistoria (OQ-09, decided
+# 2026-12-24; in Swedish "folktro" replaces "lore"), so the Swedish label is Väderfolktro.
 agent:vaderlore
     a prov:Agent , prov:Organization ;
-    rdfs:label "Väderlore"@sv , "Väderlore"@en .
+    rdfs:label "Väderfolktro"@sv , "Väderlore"@en .
 
 # The builder, by first name: confirms credibility tiers (FR-TST-02) and checks content.
 agent:susanne

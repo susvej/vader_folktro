@@ -1,0 +1,42 @@
+# Event: The cold summer of 1601 in Finland (story 6.2). From
+# research/history-seeds/seed-sheet.md, row "Finland 1601, after the Huaynaputina
+# eruption (verdict confirmed: harvest failure; war named too; not called a famine);
+# report section 6a" (signed off by Susanne, 2026-12-24).
+#
+# Date: season, summer 1601 (about −2.7 °C June–August [43]). No calendar for a season.
+# Evidence: proxy (tree rings) and documentary (tithe records). No instrumental series.
+# Climate context: the overlap with the Little Ice Age, cited to Huhtamaa et al. 2022
+# [43]; the volcanic forcing (Huaynaputina, 1600) is given in its uncertainty.
+#
+# Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
+# source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1601-finland-efter-huaynaputina
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den kalla sommaren 1601 i Finland"@sv ,
+        "The cold summer of 1601 in Finland"@en ;
+    :hasText "År 1600 hade vulkanen Huaynaputina i Peru ett mycket stort utbrott. Sommaren efter, 1601, var omkring 2,7 °C kallare än normalt i Finland, enligt trädringar som Heli Huhtamaa och hennes kollegor har analyserat (2022). Skördarna blev så dåliga att inga tionden togs ut det året. Forskarna pekar också på kriget som orsak till nöden: klubbekriget 1596–97, ryska härjningar och inbördes strider. De kallar inte 1601 för en svältkatastrof. Enligt studien sammanföll perioden med lilla istiden."@sv ;
+    :hasDate "1601-22"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasEvidenceType evidence:proxy , evidence:documentary ;
+    :hasTopic "harvest failure"@en , "cold summer"@en ;
+    dct:source source:huhtamaa-2022-climate-of-the-past ;
+    :hasClimateContext climatecontext:1601-finland-efter-huaynaputina-little-ice-age .
+
+climatecontext:1601-finland-efter-huaynaputina-little-ice-age
+    a :ClimateContext ;
+    :climatePeriod climateperiod:little-ice-age ;
+    :citedSource source:huhtamaa-2022-climate-of-the-past ;
+    :uncertainty "Huhtamaa, Stoffel och Corona (2022) skriver bara att den tidigmoderna perioden sammanföll med lilla istiden. Den kalla sommaren 1601 förklarar de främst med Huaynaputinas utbrott år 1600. Lilla istiden dateras olika av olika källor och för olika regioner."@sv .

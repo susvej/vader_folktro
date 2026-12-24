@@ -390,7 +390,8 @@ shape:TestMethodShape
     ] .
 
 # ---------------------------------------------------------------------------------------
-# Weather-related event (story 2.4: FR-HIS-02, FR-HIS-06, FR-KG-04, INV-1)
+# Weather-related event (story 2.4: FR-HIS-02, FR-HIS-06, FR-KG-04, INV-1; story 6.2:
+# the event text, FR-HIS-01, INV-4, and the years and decade precisions)
 #
 # The date's EDTF form and its fit with the precision, and the pre-1722 instrumental
 # rule, are scripted in the build check (src/vaderlore/check.py).
@@ -412,8 +413,14 @@ shape:WeatherRelatedEventShape
     ] , [
         sh:path :hasDatePrecision ;
         sh:minCount 1 ; sh:maxCount 1 ;
-        sh:in ( precision:day precision:month precision:season precision:year ) ;
-        sh:message "An event needs exactly one :hasDatePrecision: day, month, season or year (FR-HIS-02)."@en
+        sh:in ( precision:day precision:month precision:season precision:year precision:years precision:decade ) ;
+        sh:message "An event needs exactly one :hasDatePrecision: day, month, season, year, years (a range) or decade (FR-HIS-02)."@en
+    ] , [
+        sh:path :hasText ;
+        sh:maxCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "An event has at most one :hasText, its short factual text in Swedish, tagged @sv (FR-HIS-01, INV-4)."@en
     ] , [
         sh:path :hasCalendar ;
         sh:maxCount 1 ;

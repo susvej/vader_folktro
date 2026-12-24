@@ -1,0 +1,29 @@
+# Source: SMHI Kunskapsbanken: 1868 – ett av nödåren. Story 6.2 (epic 6, story 2), from
+# research/history-seeds/history-seeds.md, source appendix [14], accessed 2026-12-23,
+# read.
+#
+# Tier (proposed by the researcher, confirmed on the signed-off seed sheet, 2026-12-24):
+# T1, national weather service. Tiers as data come later (deferred work).
+#
+# Supports the drought of 1868 in parts of Småland, Älvsborg county and Norrland. No
+# licence stated; link and cite only.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix source:  <https://example.org/vaderlore/source/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:    <http://id.loc.gov/vocabulary/iso639-1/> .
+
+source:smhi-1868-ett-av-nodaren
+    a :Source ;
+    rdfs:label "SMHI Kunskapsbanken: 1868 – ett av nödåren"@sv ;
+    :hasTitle "1868 – ett av nödåren"@sv ;
+    :hasEdition "SMHI Kunskapsbanken, odaterad (skriven efter 2019)"@sv ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:smhi ;
+    dct:source <https://www.smhi.se/kunskapsbanken/hydrologi/historiska-torrperioder/1868---ett-av-nodaren> ;
+    :accessedOn "2026-12-23"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
