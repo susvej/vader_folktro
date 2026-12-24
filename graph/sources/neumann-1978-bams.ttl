@@ -5,8 +5,8 @@
 # Tier (proposed by the researcher, confirmed on the signed-off seed sheet): T1,
 # peer-reviewed AMS journal, meteorologist author.
 #
-# The title is given as far as the DOI's SICI ("GHETWS") and the seed sheet confirm it:
-# the publisher's page returns 403 to tools, so the part title was not verified.
+# Full title and pages verified against the DOI's Crossref record on 2026-12-24
+# (the publisher's page returns 403 to tools).
 # Rights not evaluated: link and cite only.
 
 @prefix :        <https://example.org/vaderlore/> .
@@ -21,8 +21,8 @@
 source:neumann-1978-bams
     a :Source ;
     rdfs:label "Neumann 1978, Bulletin of the American Meteorological Society"@sv ;
-    :hasTitle "Great Historical Events That Were Significantly Affected by the Weather"@en ;
-    :hasEdition "Bulletin of the American Meteorological Society 59(11), from p. 1432 (part title not verified)"@en ;
+    :hasTitle "Great Historical Events That Were Significantly Affected by the Weather: 3, The Cold Winter of 1657–58, The Swedish Army Crosses Denmark's Frozen Sea Areas"@en ;
+    :hasEdition "Bulletin of the American Meteorological Society 59(11), pp. 1432–1437"@en ;
     :hasPublicationYear "1978"^^xsd:gYear ;
     dct:language lang:en ;
     prov:wasAttributedTo agent:j-neumann ;
