@@ -3,14 +3,14 @@ title: 'Events, dates with precision and climate periods have a minimal model'
 type: feature
 ticket: '4'
 created: '2026-12-24'
-status: in-progress
+status: built
 baseline_revision: 'eb8dc5c3b03f026911dd4feefb6c4cbc0a888723'
 route: full
 route_source: auto
 risk: medium
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md
@@ -88,3 +88,16 @@ context:
 **Commands:**
 - `uv run pytest -q` -- expected: all tests pass
 - `uv run vaderlore-check` -- expected: exit 0, OK line counting events
+
+## Review Triage Log
+
+| # | Finding | Verdict | Route | Evidence |
+|---|---------|---------|-------|----------|
+| 1 | Direct `:climatePeriod` link on an event/saying passes with no context or source | medium | patch | No shape targets subjects of `:climatePeriod`; violates FR-KG-10 "only through a context node". |
+| 2 | EDTF form regex accepts a trailing newline | low | patch | `re.match` with `$` matches before a final `\n`; direct correction (`fullmatch`). |
+| 3 | `:hasCalendar` required though seed sheet has unstated calendars | medium | patch | Seed sheet: Öland 1676 "calendar not stated", Uppsala 1722 "unresolved"; required field forces unsupported claims (INV-1). Made optional. |
+| 4 | No convention for the year of a winter spanning two years | low | patch | Fixture `1658-24` = "vintern 1657–58", matrix "winter 1658"; only consistent reading is the year of January; documented. |
+| 5 | Climate-context test passes on the static message, not the folded detail | low | patch | Static `sh:message` contains ":citedSource" regardless of cause; assert on folded detail. |
+| 6 | `sh:detail` folding changes message format for 2.3 failures | false | reject | Focus nodes unchanged, messages only gain detail; no named harm, all 2.3 tests pass. |
+| 7 | Source tiers only in header comments, not queryable | low | defer | `:hasTier` is verdict-only (2.3); plan defers FR-HIS-05 event attestations to epic 6, where tiers attach. |
+| 8 | "1 events" plural in OK line | low | reject | Same pre-existing pattern as other counts; cosmetic. |
