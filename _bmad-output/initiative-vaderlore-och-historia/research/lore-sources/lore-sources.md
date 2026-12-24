@@ -86,7 +86,7 @@ The red-team pass was off. Every source carries one standing counter-point: Hath
 1. **Bondepraktikan 1733+:** is any edition containing the vädermärken section digitised, for example on KB/Alvin, Google Books or LIBRIS? Answering needs a browser search of Alvin and LIBRIS, which both blocked automation.
 2. **Meaning of Litteraturbanken's "pd" code:** check the item's "Mer om boken" page in a browser, where LB says per-work terms are shown [15].
 3. **Swainson's identity and death year:** check VIAF or the LC authority file. This is for the record only, since owner decision 2 means it no longer blocks W1 and W2.
-4. **Nyberg bibliographic details:** confirm in LIBRIS (owner is checking).
+4. ~~**Nyberg bibliographic details**~~: closed 2026-12-24; the owner can't check LIBRIS, so the details stay unverified and S10 is dropped.
 5. **KB terms and the 1871 lecture:** read both by browser, only if 3.1 needs them.
 6. **HathiTrust item-page "Rights:" lines:** read by browser to confirm the API's "pd" codes. The codes are mapped through the rights-database page in the meantime.
 

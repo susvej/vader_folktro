@@ -52,3 +52,7 @@ created: 2026-12-23T22:50
 - (claim) ref=[25] status=verified class=content pub=1896 — Hellmann Neudrucke no. 5 Bauern-Praktik 1508 on IA bub_gb_fDQ7AQAAIAAJ (PDM); intro quotes Latin Pauli verse 'Clara dies Pauli...'
 - (event) 2026-12-24 todo sweep: G-7 found on IA -> yes; LA-1 partly located; Müldener GND born 1829 no death date; DIGAR Tõllasepp viewer needs login (owner); Danish bondepraktika not found (LIBRIS card only, IA, da.wikisource) (owner); MDZ/IA/DTA terms checks dropped (quote freely); human-todo.md rewritten to cover 1.2 and 1.3
 - (decision) Owner 2026-12-24: all verdicts confirmed and summary signed off; Norwegian and Icelandic in scope for 3.2 (owner obtaining Hodne and Saga daganna in print)
+- (decision) Owner 2026-12-24: ET-3 Tõllasepp dropped; DIGAR viewer (nlib-digar:433658) too broken to use; ET-2 covers Estonian calendar sayings
+- (decision) Owner 2026-12-24: can't get kb.dk, LIBRIS or printed copies; DA-2 stays no, NO-2 and IS-2 -> no (unreachable); Icelandic left with no usable source; Norwegian on Aasen NO-1 only
+- (claim) ref=[26] status=verified class=content pub=1862 — Jón Árnason Íslenzkar þjóðsögur vol 2 (IA Islenzkarthjodso000197672v2JonReyk, Landsbókasafn scan, no rights field) pp. 562-564 'Merkidagar í hverjum mánuði': Pálsmessa, Kyndilmessa verse, Matthíasmessa, Marteinsmessa, Jónsmessa -> new row IS-3 yes
+- (event) 2026-12-24 Norwegian replacement search: IA only Aasen 1881; Storaker not online; lokalhistoriewiki.no timed out; UiO Eriksen 2011 page has a few uncited sayings (not added)
