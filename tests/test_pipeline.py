@@ -318,20 +318,19 @@ def test_every_dataset_has_a_licence_and_the_check_names_a_missing_one(root):
 
 
 @pytest.mark.parametrize(
-    "predicate, node",
+    "predicate",
     [
-        ("http://www.w3.org/ns/dcat#landingPage", "dataset:uppsala-temperature"),
-        ("https://example.org/vaderlore/creditText", "dataset:uppsala-temperature"),
-        ("https://example.org/vaderlore/processingNote", "dataset:uppsala-temperature"),
-        ("http://purl.org/dc/terms/publisher", "dataset:uppsala-temperature"),
+        "http://www.w3.org/ns/dcat#landingPage",
+        "{base}creditText",
+        "{base}processingNote",
+        "http://purl.org/dc/terms/publisher",
     ],
 )
-def test_check_names_a_dataset_missing_a_field(root, predicate, node):
+def test_check_names_a_dataset_missing_a_field(root, predicate):
     loaded = load(root / "graph", SHAPES)
-    if loaded.base != "https://example.org/vaderlore/":
-        pytest.skip("the IRIs above use the placeholder base")
-    loaded.data.remove((URIRef(loaded.base + "dataset/uppsala-temperature"), URIRef(predicate), None))
-    assert {p.node for p in check_graph(loaded)} == {node}
+    dataset = URIRef(loaded.base + "dataset/uppsala-temperature")
+    loaded.data.remove((dataset, URIRef(predicate.format(base=loaded.base)), None))
+    assert {p.node for p in check_graph(loaded)} == {"dataset:uppsala-temperature"}
 
 
 def test_check_names_a_distribution_without_its_download_date(root):
