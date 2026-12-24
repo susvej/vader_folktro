@@ -1,0 +1,16 @@
+# Digest D2 — Stockholm series (round 1, lead, inline)
+Accessed 2026-12-23. Sources: SMHI page "Stockholms temperaturserie" (updated 2026-11-11); Bolin Centre Database collection page (doi 10.17043/stockholm-4); daily-temperature dataset page (doi 10.17043/stockholm-historical-daily-temperature-2); sub-daily SLP dataset page (doi 10.17043/stockholm-historical-daily-slp-1); downloaded files.
+
+| claim | source | publisher | pub_date | confidence | class |
+|---|---|---|---|---|---|
+| SMHI hosts no Stockholm download: "Värdena till diagrammet ovan har bearbetats från data som görs tillgängliga av Bolincentret vid Stockholms universitet … möjlighet att ladda ned dataserierna för egna studier." | SMHI page | SMHI | 2026-11 | high | provenance |
+| Collection holds air temperature, air pressure, cloud amount, daily/monthly mean temperature since 1756, max snow depth since 1904/05; licence ODC-By; version 4 (2021-02-11) | Bolin collection page | Bolin Centre, Stockholm Univ. | 2021-02 | high | version |
+| Daily temperature CSV: https://bolin.su.se/data/data/stockholm_daily_mean_temperature.csv (the page's relative link resolves there). Columns date, raw, homo, adjust, site; °C to 0.1; missing code −999.0 in raw | dataset page + download | Bolin Centre | 2020-01 | high (downloaded) | format |
+| Variants: raw = non-homogenised; homo = urban-heat-island adjusted after 1870 (post-1967 on average 0.8 °C colder than raw) plus Uppsala infill 1756/1763 and a −0.7 °C fix 1819-08-01..1825-01-13; adjust = homo plus May–Aug correction before 1859 (−0.7 °C Jun/Jul, −0.3 °C average May/Aug) | dataset page | Bolin Centre | 2020-01 | high | version |
+| Site codes: 1 Stockholm manual; 2 Uppsala adjusted (only homo/adjust, 1756 and 1763); 3 SMHI AWS 98230 from 2013 | dataset page; local analysis | Bolin Centre | 2020-01 | high | format |
+| Updated daily: data from 2013-01-01 are fetched automatically from SMHI Öppna Data station 98230 and used unchanged in 'raw' | dataset page | Bolin Centre | 2020-01 | high | provenance |
+| Coverage measured: 1756-01-01 → 2026-12-22, 98,972 rows, every calendar day; 7 raw values = −999; site 1: 93,652, site 2: 216, site 3: 5,104 | local analysis | — | — | high | coverage |
+| Citation: "Anders Moberg (2020) Stockholm Historical Weather Observations — Daily mean air temperatures since 1756. Dataset version 2. Bolin Centre Database. https://doi.org/10.17043/stockholm-historical-daily-temperature-2" | dataset page | Bolin Centre | 2020-01 | high | attribution |
+| Sub-daily sea-level pressure 1756–2012 (hom and nonhom), hPa, morning/noon/evening, NaN missing; 2 obs/day to 1784-05-31, then 3; zip https://bolin.su.se/data/data/stockholm-historical-slp-daily.zip; not updated after 2012 | SLP page + download | Bolin Centre | 2019 | high (downloaded) | coverage |
+| SLP citation: "Anders Moberg (2019) Stockholm Historical Weather Observations — Sub-daily sea level pressure since 1756. Dataset version 1. Bolin Centre Database. https://doi.org/10.17043/stockholm-historical-daily-slp-1" | SLP page | Bolin Centre | 2019 | high | attribution |
+| Bolin collection has no precipitation dataset | collection page (dataset tabs: Temperature, Pressure, Clouds, Snow, Observation times) | Bolin Centre | 2021-02 | high | coverage |

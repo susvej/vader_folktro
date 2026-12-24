@@ -1,0 +1,35 @@
+﻿Stationsnamn;Stationsnummer;Stationsnät;Mäthöjd (meter över marken)
+Stockholm-Observatoriekullen A;98230;SMHIs stationsnät;2.0
+
+Parameternamn;Beskrivning;Enhet
+Lufttemperatur;medelvärde 1 dygn, 1 gång/dygn, kl 00;celsius
+
+Tidsperiod (fr.o.m);Tidsperiod (t.o.m);Höjd (meter över havet);Latitud (decimalgrader);Longitud (decimalgrader)
+1996-10-01 00:00:00;2026-12-19 16:20:16;43.133;59.3417;18.0549
+
+Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;Lufttemperatur;Kvalitet;;Tidsutsnitt:
+1996-10-01 00:00:01;1996-10-02 00:00:00;1996-10-01;11.1;Y;;Kvalitetskontrollerade historiska data (utom de senaste 3 mån)
+1996-10-02 00:00:01;1996-10-03 00:00:00;1996-10-02;8.6;Y;;Tidsperiod (fr.o.m.) = 1996-10-01 00:00:00 (UTC)
+1996-10-03 00:00:01;1996-10-04 00:00:00;1996-10-03;9.3;Y;;Tidsperiod (t.o.m.) = 2026-09-01 06:00:00 (UTC)
+1996-10-04 00:00:01;1996-10-05 00:00:00;1996-10-04;11.5;Y;;Medelvärdet är beräknat för = 24 timmar
+1996-10-05 00:00:01;1996-10-06 00:00:00;1996-10-05;9.4;Y;;
+1996-10-06 00:00:01;1996-10-07 00:00:00;1996-10-06;10.2;Y;;Kvalitetskoderna:
+1996-10-07 00:00:01;1996-10-08 00:00:00;1996-10-07;12.6;Y;;Grön (G) = Kontrollerade och godkända värden.
+1996-10-08 00:00:01;1996-10-09 00:00:00;1996-10-08;13.2;Y;;Gul (Y) = Misstänkta eller aggregerade värden. Grovt kontrollerade arkivdata och okontrollerade realtidsdata (senaste 2 tim).
+1996-10-09 00:00:01;1996-10-10 00:00:00;1996-10-09;11.3;Y;;
+1996-10-10 00:00:01;1996-10-11 00:00:00;1996-10-10;8.8;Y;;Nätinformation:
+1996-10-11 00:00:01;1996-10-12 00:00:00;1996-10-11;6.8;Y;;SMHIs Stationsnät: Data samlas in och lagras i SMHIs databaser. Data kvalitetskontrolleras vilket innebär att felaktiga data korrigeras och att databortfall kompletteras utifrån expertbedömning där det är möjligt. De flesta stationerna övervakas, inspekteras och underhålls löpande av SMHI.
+1996-10-12 00:00:01;1996-10-13 00:00:00;1996-10-12;10.1;Y;;Övriga stationer: Data samlas in och lagras i SMHIs databaser. Datakvaliteten är för SMHI okänd då SMHI varken utför kvalitetskontroll på data eller inspektioner på stationerna.
+1996-10-13 00:00:01;1996-10-14 00:00:00;1996-10-13;8.1;Y;;
+1996-10-14 00:00:01;1996-10-15 00:00:00;1996-10-14;8.1;Y;;Möjliga orsaker till saknade data:
+1996-10-15 00:00:01;1996-10-16 00:00:00;1996-10-15;9.2;Y;;– stationen eller givaren har varit ur funktion.
+1996-10-16 00:00:01;1996-10-17 00:00:00;1996-10-16;9.0;Y;;– stationen har endast levererat värden med kvalitetskod Röd (R). Dessa levereras ej.
+1996-10-17 00:00:01;1996-10-18 00:00:00;1996-10-17;10.5;Y
+1996-10-18 00:00:01;1996-10-19 00:00:00;1996-10-18;10.4;Y
+1996-10-19 00:00:01;1996-10-20 00:00:00;1996-10-19;8.2;Y
+1996-10-20 00:00:01;1996-10-21 00:00:00;1996-10-20;6.8;Y
+1996-10-21 00:00:01;1996-10-22 00:00:00;1996-10-21;5.6;Y
+1996-10-22 00:00:01;1996-10-23 00:00:00;1996-10-22;5.4;Y
+1996-10-23 00:00:01;1996-10-24 00:00:00;1996-10-23;7.5;Y
+1996-10-24 00:00:01;1996-10-25 00:00:00;1996-10-24;6.7;Y
+1996-10-25 0

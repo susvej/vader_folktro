@@ -49,3 +49,4 @@ Verify: Rerun the pipeline from a fresh clone; the per-date Uppsala mean for 2 F
 
 - parent — _bmad-output/initiative-vaderlore-och-historia/tickets/epic-weather-data-pipeline/epic-weather-data-pipeline.md, section Requirements
 - brief — _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md, section 7.7, FR-KG-11, NFR-LIC-03
+- decision (spike 2.1, A-05) — _bmad-output/initiative-vaderlore-och-historia/research/weather-data-modelling/summary.md; pattern in research/weather-data-modelling/examples/a-sosa-prov-dcat.ttl

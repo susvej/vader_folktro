@@ -1,0 +1,21 @@
+source: https://www.smhi.se/data/om-smhis-data/uppdateringar-oppna-data/uppdateringar-i-smhis-oppna-data/2026-03-16-api-for-pmp3-avvecklas-31-mars | accessed 2026-12-23
+API för PMP3 avvecklas 31 mars
+ — SMHI 
+ Huvudinnehåll
+ Data 
+ API för PMP3 avvecklas 31 mars 
+ Uppdaterad 
+ 16 mars 2026 
+ ❘
+ Publicerad 
+ 16 mars 2026 
+ Den 31 mars avvecklas SMHIs äldre API:er för meteorologiska prognoser och analyser. De ersätts av nya API:er som lanserades under hösten 2025. Förändringen är ett led i modernisering av den tekniska plattformen där äldre teknik ersätts med ny. Detaljer finns i metadata och API-dokumentation. 
+ API för meteorologiska prognoser
+ Det nya API:et för meteorologiska prognoser, SNOW1gv1, ersätter det tidigare API:et, PMP3gv2. PMP3gv2 kommer fortsätta att fungera under en övergångsperiod fram till att det avvecklas 31:e mars 2026.
+ API-dokumentation för Meteorologisk prognos (SNOW1gv1) Länk till annan webbplats. 
+ Metadata för Meteorologisk prognos (SNOW1gv1) Länk till annan webbplats. 
+ API för meteorologiska analyser
+ Det nya API:et för meteorologiska analyser, Mesan2gv2, ersätter det tidigare API:et Mesan2gv1. Mesan2gv1 kommer fortsätta att fungera under en övergångsperiod fram till att det avvecklas 31:e mars 2026.
+ API-dokumentation för Meteorologisk analys (Mesan2gv2) Länk till annan webbplats. 
+ Metadata för Meteorologisk analys (Mesan2gv2) Länk till annan webbplats. 
+ Dela sidan på : Dela sidan på Facebook Dela sidan på LinkedIn Dela sidan på X

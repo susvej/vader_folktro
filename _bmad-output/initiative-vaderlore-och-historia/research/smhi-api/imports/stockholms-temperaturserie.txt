@@ -1,0 +1,24 @@
+source: https://www.smhi.se/data/temperatur-och-vind/temperatur/stockholms-temperaturserie | accessed 2026-12-23
+Stockholms temperaturserie
+ — SMHI 
+ Huvudinnehåll
+ Data 
+ Stockholms temperaturserie
+ Uppdaterad 
+ 11 november 2026 
+ ❘
+ Publicerad 
+ 21 juli 2011 
+ Stockholms temperaturserie har, med hjälp av data från bland annat Uppsala, korrigerats främst med hänsyn till att staden blivit varmare under 1900-talet. De nyare värdena har justerats nedåt för att motsvara gångna tiders mer lantliga miljö. Värdena före 1860 är relativt osäkra.
+ Mer information och data
+ Värdena till diagrammet ovan har bearbetats från data som görs tillgängliga av Bolincentret vid Stockholms universitet. På Bolincentrets webbplats finns en presentation av historiken (på engelska) för den långa väderobservationsserien från Stockholm. Där finns även interaktiva diagram för både dygnstemperaturer och månadstemperaturer samt möjlighet att ladda ned dataserierna för egna studier. Bolincentrets data och diagram för Stockholm uppdateras dagligen. Där finns också data för några andra vädervariabler.
+ Presentation av historiken (bolin.su.se) (på engelska) Länk till annan webbplats. 
+ Mer om dygnstemperaturer (bolin.su.se) (på engelska) Länk till annan webbplats. 
+ Mer om månadstemperaturer (bolin.su.se) (påengelska) Länk till annan webbplats. 
+ Referenser
+ Moberg A, Bergström H, Ruiz Krigsman J, Svanered O. 2002: Daily air temperature and pressure series for Stockholm (1756–1998). Climatic Change 53: 171–212. https://doi.org/10.1023/A:1014966724670 Länk till annan webbplats. 
+ Moberg A, Alexandersson H, Bergström H, Jones PD. 2003: Were Southern Swedish summer temperatures before 1860 as warm as measured? Int. J. Climatol. 23: 1495–1521. https://doi.org/10.1002/joc.945 Länk till annan webbplats. 
+ Moberg A. (2020): Stockholm Historical Weather Observations. Dataset version 3.0. Bolin Centre Database. https://doi.org/10.17043/stockholm Länk till annan webbplats. 
+ Dela sidan på : Dela sidan på Facebook Dela sidan på LinkedIn Dela sidan på X 
+ Relaterade sidor
+ Väderobservationer vid Stockholms observatorium 250 år

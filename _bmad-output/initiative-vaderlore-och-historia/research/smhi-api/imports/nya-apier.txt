@@ -1,0 +1,25 @@
+source: https://www.smhi.se/data/om-smhis-data/uppdateringar-oppna-data/uppdateringar-i-smhis-oppna-data/2025-09-12-nya-apier-for-meteorologiska-prognoser-och-analyser | accessed 2026-12-23
+Nya API:er för meteorologiska prognoser och analyser
+ — SMHI 
+ Huvudinnehåll
+ Data 
+ Nya API:er för meteorologiska prognoser och analyser 
+ Uppdaterad 
+ 4 februari 2026 
+ ❘
+ Publicerad 
+ 12 september 2025 
+ SMHI genomför förändringar i API:er för meteorologiska prognoser och analyser. Det är ett led i modernisering av den tekniska plattformen där äldre teknik ersätts med ny. De tidigare API:erna kommer att avvecklas under våren 2026. Detaljer finns i metadata och API-dokumentation. 
+ API för meteorologiska prognoser
+ Det nya API:et för meteorologiska prognoser, SNOW1gv1, ersätter det tidigare API:et, PMP3gv2. PMP3gv2 kommer fortsätta att fungera under en övergångsperiod fram till att det avvecklas 31:e mars 2026.
+ API-dokumentation för Meteorologisk prognos (SNOW1gv1) Länk till annan webbplats. 
+ Metadata för Meteorologisk prognos (SNOW1gv1) Länk till annan webbplats. 
+ API för meteorologiska analyser
+ Det nya API:et för meteorologiska analyser, Mesan2gv2, ersätter det tidigare API:et Mesan2gv1. Mesan2gv1 kommer fortsätta att fungera under en övergångsperiod fram till att det avvecklas 31:e mars 2026.
+ API-dokumentation för Meteorologisk analys (Mesan2gv2) Länk till annan webbplats. 
+ Metadata för Meteorologisk analys (Mesan2gv2) Länk till annan webbplats. 
+ Dela sidan på : Dela sidan på Facebook Dela sidan på LinkedIn Dela sidan på X 
+ Relaterade länkar
+ Lär dig mer
+ Rubrik till info
+ Brödtext

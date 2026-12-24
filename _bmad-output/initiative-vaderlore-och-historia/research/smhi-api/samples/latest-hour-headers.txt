@@ -1,0 +1,16 @@
+HTTP/1.1 200 OK
+Cache-Control: max-age=600
+Content-Type: application/json;charset=UTF-8
+Date: Wed, 23 Dec 2026 22:22:50 GMT
+x-name: download_metobs_portal_b1
+Vary: Accept-Encoding
+X-Varnish: 2472517841 2501777352
+Age: 1104
+Via: 1.1 lxserv2756.smhi.se (Varnish/7.6)
+Accept-Ranges: bytes
+X-hits: 58
+Access-Control-Allow-Origin: *
+Last-Modified: Wed, 23 Dec 2026 22:41:14 GMT
+Content-Length: 2728
+Connection: keep-alive
+

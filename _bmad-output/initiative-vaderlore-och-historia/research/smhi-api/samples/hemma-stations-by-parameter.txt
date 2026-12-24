@@ -1,0 +1,264 @@
+== parameter 2: Lufttemperatur: Välj station (sedan tidsutsnitt) | medelvärde 1 dygn, 1 gång/dygn, kl 00 | celsius
+Norrtälje | 26 | 98590 | Väddö | False | 1945-01-01 | 1972-04-01 | CORE | 59.9833 | 18.8166
+Norrtälje | 27 | 98400 | Kårsta | False | 1952-10-01 | 1992-03-01 | CORE | 59.6575 | 18.2718
+Norrtälje | 1 | 98460 | Norrtälje 2 | False | 1961-01-01 | 1984-04-01 | CORE | 59.7506 | 18.7091
+Norrtälje | 29 | 98290 | Husarö | False | 1969-06-01 | 2015-01-01 | CORE | 59.5052 | 18.8417
+Norrtälje | 10 | 98510 | Norrtälje-Väsby | False | 1989-01-01 | 1994-11-01 | CORE | 59.8524 | 18.7296
+Norrtälje | 9 | 98490 | Svanberga A | True | 1995-08-01 | 2026-12-23 | CORE | 59.8317 | 18.6313
+Stockholm | 2 | 98210 | Stockholm-Observatoriekullen | False | 1859-01-01 | 2024-04-01 | CORE | 59.3417 | 18.0549
+Stockholm | 28 | 98610 | Berga | False | 1945-01-01 | 1969-02-28 | CORE | 59.0833 | 18.1166
+Stockholm | 2 | 98100 | Skansen | False | 1945-01-01 | 1952-03-01 | CORE | 59.3252 | 18.1019
+Stockholm | 17 | 98620 | Farsta | False | 1945-02-01 | 1970-09-30 | CORE | 59.3165 | 18.3664
+Stockholm | 14 | 97260 | Barkarby | False | 1949-01-01 | 1973-07-31 | CORE | 59.4166 | 17.8833
+Stockholm | 7 | 97200 | Stockholm-Bromma Flygplats | True | 1949-01-01 | 2026-12-23 | CORE | 59.3537 | 17.9513
+Stockholm | 4 | 98640 | Experimentalfältet | False | 1951-01-01 | 1963-01-01 | CORE | 59.3664 | 18.0633
+Stockholm | 29 | 98040 | Berga | True | 1952-11-01 | 2026-12-23 | CORE | 59.068 | 18.115
+Stockholm | 11 | 98260 | Röskär | False | 1953-01-01 | 1979-11-30 | CORE | 59.4166 | 18.1666
+Stockholm | 11 | 97190 | Beckomberga | False | 1957-01-01 | 1987-01-01 | CORE | 59.3658 | 17.8974
+Stockholm | 3 | 98200 | Värtan | False | 1968-10-18 | 1973-01-01 | CORE | 59.35 | 18.1
+Stockholm | 17 | 98180 | Gustavsberg | False | 1971-01-01 | 2015-02-01 | CORE | 59.3226 | 18.3725
+Stockholm | 20 | 98140 | Stormyra | False | 1978-11-01 | 1981-07-31 | CORE | 59.2024 | 18.3272
+Stockholm | 2 | 98230 | Stockholm-Observatoriekullen A | True | 1996-10-01 | 2026-12-23 | CORE | 59.3417 | 18.0549
+Södertälje | 2 | 97120 | Södertälje | True | 1921-07-01 | 2026-12-23 | CORE | 59.2141 | 17.6291
+Södertälje | 11 | 97070 | Wiad | False | 1921-07-01 | 1962-02-28 | CORE | 59.1116 | 17.7219
+Södertälje | 12 | 97180 | Nyckelby | False | 1945-01-01 | 1972-07-31 | CORE | 59.3 | 17.7166
+Södertälje | 26 | 97620 | Vängsö | False | 1949-01-01 | 1962-04-01 | CORE | 59.1166 | 17.2
+Södertälje | 16 | 97100 | Tullinge | True | 1951-01-01 | 2026-12-23 | CORE | 59.1776 | 17.9067
+Södertälje | 19 | 97220 | Svartsjö | False | 1959-05-01 | 1962-10-31 | CORE | 59.3595 | 17.7392
+Södertälje | 22 | 97240 | Lyckås | False | 1961-01-01 | 1974-04-30 | CORE | 59.4 | 17.6666
+Södertälje | 23 | 97560 | Solsidan | False | 1962-07-01 | 1963-01-01 | CORE | 59.4 | 17.5639
+Södertälje | 28 | 97750 | Skeppsta | False | 1962-10-01 | 1963-05-01 | CORE | 59.1417 | 17.15
+Södertälje | 23 | 97170 | Mariefred | False | 1981-10-01 | 1983-02-01 | CORE | 59.2661 | 17.2342
+Södertälje | 19 | 97280 | Adelsö A | True | 1995-12-15 | 2026-12-23 | CORE | 59.3579 | 17.5213
+Uppsala | 1 | 97520 | Uppsala | False | 1840-01-01 | 1985-06-30 | CORE | 59.8585 | 17.6219
+Uppsala | 5 | 97490 | Ultuna | False | 1923-09-01 | 2003-09-30 | CORE | 59.8139 | 17.6469
+Uppsala | 5 | 97530 | Uppsala Flygplats | True | 1944-07-01 | 2026-12-23 | CORE | 59.9 | 17.593
+Uppsala | 27 | 97630 | Aske | False | 1947-09-01 | 1963-10-31 | CORE | 59.6166 | 17.65
+Uppsala | 20 | 97700 | Ålandsdal | False | 1951-06-01 | 1963-03-01 | CORE | 59.8663 | 17.2799
+Uppsala | 23 | 107020 | Viksta | False | 1952-07-01 | 1953-04-30 | CORE | 60.0694 | 17.6181
+Uppsala | 22 | 107040 | Björklinge | False | 1953-04-01 | 1955-01-31 | CORE | 60.0514 | 17.5667
+Uppsala | 27 | 97390 | Arlanda | False | 1960-01-01 | 2013-09-30 | CORE | 59.66 | 17.9208
+Uppsala | 16 | 107050 | Sandbro | False | 1962-07-01 | 1962-11-01 | CORE | 60.0042 | 17.5833
+Uppsala | 2 | 97510 | Uppsala Aut | True | 1985-06-01 | 2026-12-23 | CORE | 59.8471 | 17.632
+Västerås | 3 | 96350 | Västerås | True | 1858-12-01 | 2026-12-23 | CORE | 59.5972 | 16.6001
+Västerås | 25 | 96230 | Eskilstuna | False | 1937-04-01 | 1984-01-01 | CORE | 59.385 | 16.4598
+Västerås | 5 | 96370 | Västerås-Hässlö | False | 1944-01-01 | 1998-01-01 | CORE | 59.5888 | 16.6299
+Västerås | 21 | 96480 | Tomta | False | 1945-01-01 | 1970-10-31 | CORE | 59.8 | 16.55
+Västerås | 26 | 96190 | Eskilstuna A | True | 1990-11-01 | 2026-12-23 | CORE | 59.3825 | 16.4522
+== parameter 1: Lufttemperatur: Välj station (sedan tidsutsnitt) | momentanvärde, 1 gång/tim | celsius
+Norrtälje | 26 | 98590 | Väddö | False | 1945-01-01 | 1972-03-31 | CORE | 59.9833 | 18.8166
+Norrtälje | 27 | 98400 | Kårsta | False | 1952-10-01 | 1992-02-29 | CORE | 59.6575 | 18.2718
+Norrtälje | 1 | 98460 | Norrtälje 2 | False | 1961-01-01 | 1984-03-31 | CORE | 59.7506 | 18.7091
+Norrtälje | 29 | 98290 | Husarö | False | 1969-06-01 | 2014-12-31 | CORE | 59.5052 | 18.8417
+Norrtälje | 10 | 98510 | Norrtälje-Väsby | False | 1989-01-01 | 1994-10-31 | CORE | 59.8524 | 18.7296
+Norrtälje | 9 | 98490 | Svanberga A | True | 1995-08-01 | 2026-12-23 | CORE | 59.8317 | 18.6313
+Stockholm | 2 | 98210 | Stockholm-Observatoriekullen | False | 1859-01-01 | 2024-03-31 | CORE | 59.3417 | 18.0549
+Stockholm | 28 | 98610 | Berga | False | 1945-01-01 | 1969-01-31 | CORE | 59.0833 | 18.1166
+Stockholm | 8 | 98280 | Brevik | False | 1945-01-01 | 1948-06-30 | CORE | 59.35 | 18.2
+Stockholm | 2 | 98100 | Skansen | False | 1945-01-01 | 1952-02-29 | CORE | 59.3252 | 18.1019
+Stockholm | 17 | 98620 | Farsta | False | 1945-02-01 | 1970-09-30 | CORE | 59.3165 | 18.3664
+Stockholm | 14 | 97260 | Barkarby | False | 1949-01-01 | 1973-09-30 | CORE | 59.4166 | 17.8833
+Stockholm | 7 | 97200 | Stockholm-Bromma Flygplats | True | 1949-01-01 | 2026-12-23 | CORE | 59.3537 | 17.9513
+Stockholm | 4 | 98640 | Experimentalfältet | False | 1951-01-01 | 1962-12-31 | CORE | 59.3664 | 18.0633
+Stockholm | 29 | 98040 | Berga | True | 1952-11-01 | 2026-12-23 | CORE | 59.068 | 18.115
+Stockholm | 11 | 98260 | Röskär | False | 1953-01-01 | 1979-10-31 | CORE | 59.4166 | 18.1666
+Stockholm | 11 | 97190 | Beckomberga | False | 1957-01-01 | 1986-12-31 | CORE | 59.3658 | 17.8974
+Stockholm | 15 | 97610 | Hässelby | False | 1962-09-01 | 1963-05-31 | CORE | 59.3727 | 17.8197
+Stockholm | 3 | 98200 | Värtan | False | 1968-10-18 | 1972-12-31 | CORE | 59.35 | 18.1
+Stockholm | 17 | 98180 | Gustavsberg | False | 1971-01-01 | 2015-01-31 | CORE | 59.3226 | 18.3725
+Stockholm | 20 | 98140 | Stormyra | False | 1978-11-01 | 1990-05-31 | CORE | 59.2024 | 18.3272
+Stockholm | 2 | 98230 | Stockholm-Observatoriekullen A | True | 1996-10-01 | 2026-12-23 | CORE | 59.3417 | 18.0549
+Stockholm | 24 | 1 | Akalla | False | 2013-01-01 | 2013-04-30 | ADDITIONAL | 59.5 | 17.8
+Stockholm | 15 | 20 | Huddinge | False | 2013-01-01 | 2016-10-31 | ADDITIONAL | 59.2 | 18.0
+Stockholm | 19 | 10 | Solna | False | 2013-01-01 | 2015-01-31 | ADDITIONAL | 59.5 | 18.0
+Södertälje | 2 | 97120 | Södertälje | True | 1921-07-01 | 2026-12-23 | CORE | 59.2141 | 17.6291
+Södertälje | 11 | 97070 | Wiad | False | 1921-07-01 | 1970-05-31 | CORE | 59.1116 | 17.7219
+Södertälje | 27 | 97730 | Söderby | False | 1938-01-01 | 1948-12-31 | CORE | 59.0889 | 17.2083
+Södertälje | 12 | 97180 | Nyckelby | False | 1945-01-01 | 1972-06-30 | CORE | 59.3 | 17.7166
+Södertälje | 16 | 97100 | Tullinge | True | 1949-01-01 | 2026-12-23 | CORE | 59.1776 | 17.9067
+Södertälje | 26 | 97620 | Vängsö | False | 1949-01-01 | 1962-03-31 | CORE | 59.1166 | 17.2
+Södertälje | 19 | 97220 | Svartsjö | False | 1959-05-01 | 1962-09-30 | CORE | 59.3595 | 17.7392
+Södertälje | 22 | 97240 | Lyckås | False | 1961-01-01 | 1974-03-31 | CORE | 59.4 | 17.6666
+Södertälje | 11 | 97160 | Norsborg 2 | False | 1961-01-01 | 1970-04-30 | CORE | 59.2524 | 17.7989
+Södertälje | 23 | 97560 | Solsidan | False | 1962-07-01 | 1962-12-31 | CORE | 59.4 | 17.5639
+Södertälje | 28 | 97750 | Skeppsta | False | 1962-10-01 | 1963-05-01 | CORE | 59.1417 | 17.15
+Södertälje | 23 | 97170 | Mariefred | False | 1981-10-01 | 1983-01-31 | CORE | 59.2661 | 17.2342
+Södertälje | 19 | 97280 | Adelsö A | True | 1995-12-15 | 2026-12-23 | CORE | 59.3579 | 17.5213
+Södertälje | 15 | 2 | Högdalen | False | 2013-01-01 | 2013-04-30 | ADDITIONAL | 59.3 | 17.8
+Uppsala | 1 | 97520 | Uppsala | False | 1840-01-01 | 1985-05-31 | CORE | 59.8585 | 17.6219
+Uppsala | 5 | 97490 | Ultuna | False | 1923-09-01 | 2003-08-31 | CORE | 59.8139 | 17.6469
+Uppsala | 5 | 97530 | Uppsala Flygplats | True | 1944-07-01 | 2026-12-23 | CORE | 59.9 | 17.593
+Uppsala | 27 | 97630 | Aske | False | 1947-09-01 | 1963-09-30 | CORE | 59.6166 | 17.65
+Uppsala | 20 | 97700 | Ålandsdal | False | 1951-06-01 | 1963-02-28 | CORE | 59.8663 | 17.2799
+Uppsala | 23 | 107020 | Viksta | False | 1952-07-01 | 1953-03-31 | CORE | 60.0694 | 17.6181
+Uppsala | 22 | 107040 | Björklinge | False | 1953-04-01 | 1954-12-31 | CORE | 60.0514 | 17.5667
+Uppsala | 27 | 97390 | Arlanda | False | 1960-01-01 | 2013-08-31 | CORE | 59.66 | 17.9208
+Uppsala | 16 | 107050 | Sandbro | False | 1962-07-01 | 1962-10-31 | CORE | 60.0042 | 17.5833
+Uppsala | 2 | 97510 | Uppsala Aut | True | 1985-06-01 | 2026-12-23 | CORE | 59.8471 | 17.632
+Uppsala | 18 | 3 | Sigtuna | False | 2013-01-01 | 2013-04-30 | ADDITIONAL | 59.7 | 17.7
+Uppsala | 28 | 2098 | Arlanda 2 | False | 2025-09-11 | 2025-10-15 | ADDITIONAL | 59.6435 | 17.8933
+Västerås | 3 | 96350 | Västerås | True | 1858-12-01 | 2026-12-23 | CORE | 59.5972 | 16.6001
+Västerås | 25 | 96230 | Eskilstuna | False | 1937-04-01 | 1983-12-31 | CORE | 59.385 | 16.4598
+Västerås | 5 | 96370 | Västerås-Hässlö | False | 1944-01-01 | 1997-12-31 | CORE | 59.5888 | 16.6299
+Västerås | 21 | 96480 | Tomta | False | 1945-01-01 | 1970-09-30 | CORE | 59.8 | 16.55
+Västerås | 26 | 96190 | Eskilstuna A | True | 1990-11-01 | 2026-12-23 | CORE | 59.3825 | 16.4522
+Västerås | 27 | 18 | Enköping | False | 2013-01-01 | 2022-02-28 | ADDITIONAL | 59.7 | 17.0
+Västerås | 4 | 28 | Västerås | False | 2020-02-13 | 2021-10-31 | ADDITIONAL | 59.6448 | 16.5748
+Västerås | 17 | 19099 | Sagån | False | 2025-08-14 | 2025-12-31 | ADDITIONAL | 59.6338 | 16.8557
+== parameter 5: Nederbördsmängd: Välj station (sedan tidsutsnitt) | summa 1 dygn, 1 gång/dygn, kl 06 | millimeter
+Norrtälje | 22 | 99610 | Marö | False | 1945-01-01 | 1957-10-31 | CORE | 59.6996 | 19.0631
+Norrtälje | 1 | 98450 | Norrtälje 1 | False | 1945-01-01 | 1965-07-31 | CORE | 59.7667 | 18.7167
+Norrtälje | 16 | 98500 | Norrveda | True | 1945-01-01 | 2026-12-23 | CORE | 59.8294 | 18.949
+Norrtälje | 26 | 98590 | Väddö | False | 1945-01-01 | 1972-04-01 | CORE | 59.9833 | 18.8166
+Norrtälje | 24 | 98330 | Östanå | False | 1945-01-01 | 2011-10-01 | CORE | 59.5544 | 18.5766
+Norrtälje | 29 | 98530 | Myra | False | 1949-04-01 | 1950-05-01 | CORE | 59.9933 | 18.4583
+Norrtälje | 23 | 98580 | Björksättra | False | 1950-05-01 | 1954-09-01 | CORE | 59.9333 | 18.4833
+Norrtälje | 19 | 98410 | Beateberg | False | 1952-10-01 | 1982-06-01 | CORE | 59.6576 | 18.4206
+Norrtälje | 27 | 98400 | Kårsta | False | 1952-10-01 | 1992-03-01 | CORE | 59.6575 | 18.2718
+Norrtälje | 15 | 98440 | Rimbo | True | 1952-10-01 | 2026-12-23 | CORE | 59.7101 | 18.4487
+Norrtälje | 9 | 98480 | Erken | False | 1957-10-01 | 1960-01-01 | CORE | 59.8333 | 18.6292
+Norrtälje | 17 | 98520 | Västernäs | False | 1957-12-01 | 1959-12-01 | CORE | 59.7111 | 18.9833
+Norrtälje | 18 | 99710 | Östernäs | False | 1960-02-01 | 1964-05-31 | CORE | 59.7166 | 19.0
+Norrtälje | 1 | 98460 | Norrtälje 2 | False | 1961-01-01 | 1984-04-01 | CORE | 59.7506 | 18.7091
+Norrtälje | 25 | 98720 | Västra Lagnö | False | 1963-08-01 | 1966-12-01 | CORE | 59.5333 | 18.75
+Norrtälje | 21 | 99650 | Koholma | False | 1964-05-01 | 1970-05-01 | CORE | 59.7333 | 19.0666
+Norrtälje | 29 | 98290 | Husarö | False | 1969-06-01 | 2015-01-01 | CORE | 59.5052 | 18.8417
+Norrtälje | 23 | 98470 | Rånäs | False | 1970-03-01 | 1972-04-01 | CORE | 59.7833 | 18.3
+Norrtälje | 30 | 98570 | Vällnora | True | 1970-04-01 | 2026-12-23 | CORE | 59.9568 | 18.3418
+Norrtälje | 10 | 98510 | Norrtälje-Väsby | False | 1989-01-01 | 1994-11-01 | CORE | 59.8524 | 18.7296
+Norrtälje | 9 | 98490 | Svanberga A | True | 1995-08-01 | 2026-12-23 | CORE | 59.8317 | 18.6313
+Norrtälje | 15 | 98420 | Bergshamra | True | 2024-09-18 | 2026-12-23 | CORE | 59.6275 | 18.6264
+Stockholm | 2 | 98210 | Stockholm-Observatoriekullen | False | 1859-01-01 | 2024-04-01 | CORE | 59.3417 | 18.0549
+Stockholm | 28 | 98610 | Berga | False | 1945-01-01 | 1970-04-30 | CORE | 59.0833 | 18.1166
+Stockholm | 8 | 98280 | Brevik | False | 1945-01-01 | 1960-12-01 | CORE | 59.35 | 18.2
+Stockholm | 17 | 98620 | Farsta | False | 1945-01-01 | 1970-10-31 | CORE | 59.3165 | 18.3664
+Stockholm | 12 | 97740 | Tureberg | False | 1945-01-01 | 1950-04-30 | CORE | 59.4264 | 17.9667
+Stockholm | 24 | 98080 | Västerhaninge | True | 1945-01-01 | 2026-12-23 | CORE | 59.1106 | 18.1059
+Stockholm | 7 | 97200 | Stockholm-Bromma Flygplats | False | 1949-01-01 | 1998-01-31 | CORE | 59.3537 | 17.9513
+Stockholm | 14 | 97260 | Barkarby | False | 1951-01-01 | 1973-07-31 | CORE | 59.4166 | 17.8833
+Stockholm | 19 | 98250 | Rindö | False | 1951-08-01 | 1979-03-01 | CORE | 59.4166 | 18.3666
+Stockholm | 11 | 98260 | Röskär | False | 1952-04-01 | 1979-11-30 | CORE | 59.4166 | 18.1666
+Stockholm | 26 | 97320 | Sätra Gård | False | 1952-10-01 | 2019-05-01 | CORE | 59.5339 | 17.8446
+Stockholm | 21 | 98310 | Vallentuna | True | 1952-10-01 | 2026-12-23 | CORE | 59.5185 | 18.0792
+Stockholm | 29 | 98040 | Berga | True | 1952-11-01 | 2026-12-23 | CORE | 59.068 | 18.115
+Stockholm | 14 | 98130 | Nyboda | False | 1953-11-01 | 1954-10-01 | CORE | 59.2389 | 18.2306
+Stockholm | 26 | 98320 | Siggesta | False | 1953-11-01 | 1957-12-01 | CORE | 59.3736 | 18.5306
+Stockholm | 22 | 98300 | Österåker | False | 1953-11-01 | 1999-12-01 | CORE | 59.4897 | 18.2937
+Stockholm | 15 | 98150 | Tyresö | False | 1954-10-01 | 1971-01-01 | CORE | 59.25 | 18.2833
+Stockholm | 25 | 97420 | Frölunda | False | 1957-10-01 | 1962-09-01 | CORE | 59.4597 | 17.7125
+Stockholm | 13 | 97430 | Lovö kyrka | False | 1959-04-01 | 1962-04-01 | CORE | 59.3236 | 17.8417
+Stockholm | 7 | 98220 | Lidingö | False | 1960-12-01 | 1986-07-01 | CORE | 59.3701 | 18.16
+Stockholm | 4 | 98640 | Experimentalfältet | False | 1961-01-01 | 1963-01-01 | CORE | 59.3664 | 18.0633
+Stockholm | 22 | 98120 | Vissvass | False | 1970-07-01 | 1976-08-01 | CORE | 59.2 | 18.3666
+Stockholm | 17 | 98180 | Gustavsberg | False | 1971-01-01 | 2015-02-01 | CORE | 59.3226 | 18.3725
+Stockholm | 13 | 98240 | Bogesund | False | 1974-09-01 | 1990-02-01 | CORE | 59.4084 | 18.2314
+Stockholm | 20 | 98140 | Stormyra | True | 1976-08-01 | 2026-12-23 | CORE | 59.2024 | 18.3272
+Stockholm | 29 | 97340 | Runsa | False | 1990-04-01 | 1992-09-30 | CORE | 59.5593 | 17.8252
+Stockholm | 2 | 98230 | Stockholm-Observatoriekullen A | True | 1996-10-01 | 2026-12-23 | CORE | 59.3417 | 18.0549
+Stockholm | 29 | 98090 | Dalarö D | True | 2010-10-01 | 2026-12-23 | CORE | 59.1339 | 18.4111
+Stockholm | 25 | 98350 | Åkersberga | False | 2024-09-18 | 2025-05-31 | CORE | 59.5001 | 18.367
+Södertälje | 11 | 97070 | Wiad | False | 1922-05-01 | 2018-11-01 | CORE | 59.1106 | 17.7182
+Södertälje | 6 | 97130 | Bergaholm | False | 1945-01-01 | 1990-10-01 | CORE | 59.2291 | 17.7164
+Södertälje | 13 | 97060 | Hamra | False | 1945-01-01 | 1961-10-31 | CORE | 59.2167 | 17.85
+Södertälje | 10 | 97140 | Norsborg 1 | False | 1945-01-01 | 1985-06-01 | CORE | 59.2401 | 17.7834
+Södertälje | 12 | 97180 | Nyckelby | False | 1945-01-01 | 1976-08-01 | CORE | 59.3 | 17.7166
+Södertälje | 27 | 97730 | Söderby | False | 1945-01-01 | 1949-01-01 | CORE | 59.0889 | 17.2083
+Södertälje | 2 | 97120 | Södertälje | True | 1945-01-01 | 2026-12-23 | CORE | 59.2141 | 17.6291
+Södertälje | 11 | 97710 | Vibynäs | False | 1945-01-01 | 1960-11-30 | CORE | 59.1664 | 17.4466
+Södertälje | 16 | 97100 | Tullinge | True | 1949-01-01 | 2026-12-23 | CORE | 59.1776 | 17.9067
+Södertälje | 26 | 97620 | Vängsö | False | 1949-01-01 | 1962-03-31 | CORE | 59.1166 | 17.2
+Södertälje | 25 | 97250 | Sättra | False | 1950-09-01 | 2012-01-01 | CORE | 59.4115 | 17.4754
+Södertälje | 23 | 97170 | Mariefred | True | 1951-05-01 | 2026-12-23 | CORE | 59.281 | 17.2541
+Södertälje | 19 | 97220 | Svartsjö | False | 1952-11-01 | 2004-12-31 | CORE | 59.3628 | 17.722
+Södertälje | 19 | 97050 | Grindsjön | False | 1953-11-01 | 2015-08-31 | CORE | 59.0809 | 17.8617
+Södertälje | 28 | 87590 | Sjögärde | True | 1953-11-01 | 2026-12-23 | CORE | 58.9748 | 17.8384
+Södertälje | 16 | 97720 | Kurön | False | 1954-11-01 | 1956-07-31 | CORE | 59.325 | 17.4972
+Södertälje | 22 | 97240 | Lyckås | False | 1959-04-01 | 1974-04-30 | CORE | 59.4 | 17.6666
+Södertälje | 11 | 97040 | Nibbla | False | 1959-04-01 | 1962-04-01 | CORE | 59.2889 | 17.7292
+Södertälje | 12 | 97020 | Rastaborg | False | 1959-04-01 | 1962-07-01 | CORE | 59.3042 | 17.6542
+Södertälje | 23 | 97560 | Solsidan | False | 1959-04-01 | 1963-01-01 | CORE | 59.4 | 17.5639
+Södertälje | 16 | 97570 | Stenhamra | False | 1959-04-01 | 1961-11-01 | CORE | 59.3389 | 17.675
+Södertälje | 20 | 97300 | Sätra | False | 1959-04-01 | 1962-07-01 | CORE | 59.3819 | 17.5958
+Södertälje | 11 | 97360 | Ekerö kyrka | False | 1959-05-01 | 1962-07-01 | CORE | 59.2806 | 17.7514
+Södertälje | 21 | 97080 | Ängsäter | False | 1959-05-01 | 1962-07-01 | CORE | 59.3833 | 17.7
+Södertälje | 11 | 97160 | Norsborg 2 | True | 1959-09-01 | 2026-12-23 | CORE | 59.2518 | 17.796
+Södertälje | 28 | 97750 | Skeppsta | False | 1962-10-01 | 1963-05-01 | CORE | 59.1417 | 17.15
+Södertälje | 21 | 97030 | Gnesta | True | 1964-05-01 | 2026-12-23 | CORE | 59.0958 | 17.3201
+Södertälje | 19 | 97280 | Adelsö A | True | 1995-12-15 | 2026-12-23 | CORE | 59.3579 | 17.5213
+Uppsala | 2 | 97520 | Uppsala | True | 1836-01-01 | 2026-12-23 | CORE | 59.8471 | 17.632
+Uppsala | 21 | 107011 | Salsta | False | 1888-01-01 | 1905-01-01 | CORE | 60.0451 | 17.7397
+Uppsala | 5 | 97530 | Uppsala Flygplats | True | 1944-07-01 | 2026-12-23 | CORE | 59.9 | 17.593
+Uppsala | 15 | 97590 | Drälinge | False | 1945-01-01 | 2007-09-01 | CORE | 59.9923 | 17.5736
+Uppsala | 14 | 97550 | Frötuna | False | 1945-01-01 | 1987-06-30 | CORE | 59.9077 | 17.8611
+Uppsala | 24 | 97670 | Neder-Hassla | False | 1945-01-01 | 1957-08-01 | CORE | 59.6496 | 17.5299
+Uppsala | 5 | 97490 | Ultuna | False | 1945-01-01 | 2003-09-30 | CORE | 59.8139 | 17.6469
+Uppsala | 19 | 107010 | Vattholma D | True | 1945-01-01 | 2026-12-23 | CORE | 60.0286 | 17.7207
+Uppsala | 27 | 97630 | Aske | False | 1947-09-01 | 1963-10-31 | CORE | 59.6166 | 17.65
+Uppsala | 20 | 97700 | Ålandsdal | False | 1951-05-01 | 1963-03-01 | CORE | 59.8663 | 17.2799
+Uppsala | 23 | 107020 | Viksta | False | 1952-01-01 | 1953-04-30 | CORE | 60.0694 | 17.6181
+Uppsala | 29 | 97460 | Halmsjön | False | 1952-10-01 | 1954-04-01 | CORE | 59.6583 | 17.3042
+Uppsala | 18 | 97440 | Knivsta | False | 1952-10-01 | 1981-11-01 | CORE | 59.7243 | 17.8078
+Uppsala | 20 | 107040 | Björklinge D | True | 1953-04-01 | 2026-12-23 | CORE | 60.0399 | 17.5587
+Uppsala | 30 | 106710 | Högskogen | False | 1955-04-01 | 1966-04-01 | CORE | 60.0166 | 17.2166
+Uppsala | 16 | 107050 | Sandbro | False | 1959-05-01 | 1962-11-01 | CORE | 60.0042 | 17.5833
+Uppsala | 23 | 97410 | Österby | False | 1959-05-01 | 1993-10-01 | CORE | 59.6563 | 17.6469
+Uppsala | 23 | 97470 | Hjälsta by | False | 1959-08-01 | 1961-09-01 | CORE | 59.6944 | 17.3944
+Uppsala | 27 | 97390 | Arlanda | False | 1960-01-01 | 2013-09-30 | CORE | 59.66 | 17.9208
+Uppsala | 29 | 97650 | Tjusta | False | 1963-10-01 | 1970-07-01 | CORE | 59.6 | 17.6333
+Uppsala | 29 | 108610 | Tuna | False | 1969-12-01 | 1970-03-01 | CORE | 60.0166 | 18.05
+Uppsala | 2 | 97510 | Uppsala Aut | True | 1985-06-01 | 2026-12-23 | CORE | 59.8471 | 17.632
+Uppsala | 24 | 98560 | Almunge | False | 1988-05-01 | 2019-06-01 | CORE | 59.9334 | 18.0446
+Uppsala | 17 | 97480 | Vassunda | True | 2020-04-14 | 2026-12-23 | CORE | 59.7155 | 17.723
+Västerås | 3 | 96350 | Västerås | True | 1858-12-01 | 2026-12-23 | CORE | 59.5972 | 16.6001
+Västerås | 5 | 96370 | Västerås-Hässlö | False | 1944-01-01 | 1998-01-01 | CORE | 59.5888 | 16.6299
+Västerås | 29 | 97380 | Enköping | True | 1945-01-01 | 2026-12-23 | CORE | 59.6406 | 17.0655
+Västerås | 10 | 96380 | Lillhärad | False | 1945-01-01 | 1945-09-01 | CORE | 59.6528 | 16.3861
+Västerås | 29 | 96420 | Lisjö | False | 1945-01-01 | 2014-01-01 | CORE | 59.7017 | 16.0615
+Västerås | 13 | 96440 | Skultuna | False | 1945-01-01 | 2026-11-30 | CORE | 59.7134 | 16.4325
+Västerås | 29 | 96740 | Sätra Brunn | False | 1945-01-01 | 1957-01-01 | CORE | 59.8663 | 16.4634
+Västerås | 21 | 96480 | Tomta | False | 1945-01-01 | 1978-06-01 | CORE | 59.8 | 16.55
+Västerås | 26 | 96540 | Tärna | False | 1945-01-01 | 1957-11-01 | CORE | 59.8168 | 16.7472
+Västerås | 27 | 96760 | Öster Säby | False | 1945-01-01 | 1957-07-01 | CORE | 59.433 | 16.2302
+Västerås | 25 | 96230 | Eskilstuna | True | 1947-01-01 | 2026-12-23 | CORE | 59.385 | 16.4598
+Västerås | 21 | 96430 | Surahammar | False | 1951-06-01 | 1983-08-01 | CORE | 59.701 | 16.2202
+Västerås | 29 | 96720 | Torpaslätt | False | 1957-07-01 | 1968-09-01 | CORE | 59.4166 | 16.2
+Västerås | 15 | 96390 | Hallstaberg | True | 1959-08-01 | 2026-12-23 | CORE | 59.6542 | 16.797
+Västerås | 27 | 97640 | Hjulsta | False | 1960-08-01 | 1970-03-01 | CORE | 59.55 | 17.0166
+Västerås | 20 | 96730 | Oxelby | False | 1960-08-01 | 1968-06-01 | CORE | 59.55 | 16.2166
+Västerås | 11 | 96410 | Sundby | False | 1960-08-01 | 2002-01-01 | CORE | 59.6962 | 16.6606
+Västerås | 16 | 96330 | Kolbäck D | False | 1970-01-01 | 2008-09-01 | CORE | 59.5554 | 16.2875
+Västerås | 29 | 97310 | Nybyholm | False | 1970-03-01 | 1995-04-01 | CORE | 59.5296 | 17.038
+Västerås | 29 | 97350 | Hacksta | False | 1995-10-02 | 2021-02-28 | CORE | 59.5538 | 17.0505
+Västerås | 27 | 96460 | Fjärdhundra D | False | 2000-10-01 | 2009-06-01 | CORE | 59.7666 | 16.9166
+Västerås | 26 | 96190 | Eskilstuna A | True | 2008-01-18 | 2026-12-23 | CORE | 59.3825 | 16.4522
+Västerås | 21 | 96300 | Munktorp D | False | 2009-04-01 | 2011-02-28 | CORE | 59.5238 | 16.2093
+== parameter 7: Nederbördsmängd: Välj station (sedan tidsutsnitt) | summa 1 timme, 1 gång/tim | millimeter
+Norrtälje | 9 | 98490 | Svanberga A | True | 1995-08-01 | 2026-12-23 | CORE | 59.8317 | 18.6313
+Stockholm | 2 | 98230 | Stockholm-Observatoriekullen A | True | 1996-10-01 | 2026-12-23 | CORE | 59.3417 | 18.0549
+Stockholm | 29 | 98040 | Berga | True | 2013-01-01 | 2026-12-23 | CORE | 59.068 | 18.115
+Stockholm | 2 | 98210 | Stockholm-Observatoriekullen | False | 2014-04-01 | 2014-04-30 | CORE | 59.3417 | 18.0549
+Södertälje | 19 | 97280 | Adelsö A | True | 1995-12-15 | 2026-12-23 | CORE | 59.3579 | 17.5213
+Södertälje | 16 | 97100 | Tullinge | True | 1995-12-15 | 2026-12-23 | CORE | 59.1776 | 17.9067
+Uppsala | 2 | 97510 | Uppsala Aut | True | 1986-09-01 | 2026-12-23 | CORE | 59.8471 | 17.632
+Uppsala | 5 | 97530 | Uppsala Flygplats | True | 2013-01-01 | 2026-12-23 | CORE | 59.9 | 17.593
+Västerås | 26 | 96190 | Eskilstuna A | True | 2008-01-18 | 2026-12-23 | CORE | 59.3825 | 16.4522
+== parameter 16: Total molnmängd: Välj station (sedan tidsutsnitt) | momentanvärde, 1 gång/tim | procent
+Norrtälje | 1 | 98460 | Norrtälje 2 | False | 1961-01-01 | 1984-03-31 | CORE | 59.7506 | 18.7091
+Norrtälje | 29 | 98290 | Husarö | False | 1969-06-01 | 1979-12-31 | CORE | 59.5052 | 18.8417
+Norrtälje | 10 | 98510 | Norrtälje-Väsby | False | 1989-01-01 | 1994-10-31 | CORE | 59.8524 | 18.7296
+Norrtälje | 9 | 98490 | Svanberga A | True | 1996-04-01 | 2026-12-23 | CORE | 59.8317 | 18.6313
+Stockholm | 7 | 97200 | Stockholm-Bromma Flygplats | False | 1939-01-01 | 2011-02-28 | CORE | 59.3537 | 17.9513
+Stockholm | 14 | 97260 | Barkarby | False | 1939-03-01 | 1973-09-30 | CORE | 59.4166 | 17.8833
+Stockholm | 29 | 98040 | Berga | True | 1952-11-01 | 2026-12-23 | CORE | 59.068 | 18.115
+Stockholm | 2 | 98210 | Stockholm-Observatoriekullen | False | 1961-01-01 | 2019-10-31 | CORE | 59.3417 | 18.0549
+Södertälje | 16 | 97100 | Riksten | False | 1947-07-01 | 1985-06-30 | CORE | 59.1833 | 17.9167
+Södertälje | 26 | 97620 | Vängsö | False | 1949-01-01 | 1960-12-31 | CORE | 59.1166 | 17.2
+Uppsala | 5 | 97530 | Uppsala Flygplats | True | 1944-07-01 | 2026-12-23 | CORE | 59.9 | 17.593
+Uppsala | 23 | 107020 | Viksta | False | 1952-01-01 | 1953-03-31 | CORE | 60.0694 | 17.6181
+Uppsala | 22 | 107040 | Björklinge | False | 1953-04-01 | 1954-12-31 | CORE | 60.0514 | 17.5667
+Uppsala | 28 | 97390 | Arlanda | False | 1961-01-01 | 1997-12-31 | CORE | 59.6557 | 17.9462
+Uppsala | 1 | 97520 | Uppsala | False | 1961-01-01 | 1985-04-30 | CORE | 59.8585 | 17.6219
+Västerås | 5 | 96370 | Västerås-Hässlö | False | 1940-01-01 | 1997-12-31 | CORE | 59.5888 | 16.6299
+Västerås | 1 | 96350 | Västerås | False | 1961-01-01 | 1972-10-31 | CORE | 59.6166 | 16.55
+Västerås | 25 | 96230 | Eskilstuna | False | 1963-01-01 | 1983-12-31 | CORE | 59.385 | 16.4598
+Västerås | 26 | 96190 | Eskilstuna A | True | 1998-05-01 | 2026-12-23 | CORE | 59.3825 | 16.4522

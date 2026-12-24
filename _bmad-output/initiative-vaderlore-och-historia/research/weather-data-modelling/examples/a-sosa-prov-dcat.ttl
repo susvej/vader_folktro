@@ -1,0 +1,98 @@
+# Candidate A (CHOSEN): SOSA 2017 core + PROV-O + DCAT 3, CF standard names, QUDT units.
+# One derived result: Uppsala mean temperature for 2 February (calendar-day mean over 1722–2025).
+#
+# NOTE: the numeric value -4.2 is ILLUSTRATIVE ONLY, not computed. The real value comes from
+#       the FR-DAT-01 pipeline (ticket 5.1).
+# NOTE: the base namespace is a placeholder until ticket 2.2 fixes namespace and file layout.
+# NOTE: only terms from the SSN/SOSA 2017 Recommendation are used, none from the 2023 draft.
+
+@prefix :       <https://example.org/vaderlore/> .
+@prefix dataset:   <https://example.org/vaderlore/dataset/> .
+@prefix script:    <https://example.org/vaderlore/script/> .
+@prefix procedure: <https://example.org/vaderlore/procedure/> .
+@prefix run:       <https://example.org/vaderlore/run/> .
+@prefix result:    <https://example.org/vaderlore/result/> .
+@prefix place:     <https://example.org/vaderlore/place/> .
+@prefix verdict:   <https://example.org/vaderlore/verdict/> .
+@prefix sosa:   <http://www.w3.org/ns/sosa/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix dcat:   <http://www.w3.org/ns/dcat#> .
+@prefix dct:    <http://purl.org/dc/terms/> .
+@prefix time:   <http://www.w3.org/2006/time#> .
+@prefix qudt:   <http://qudt.org/schema/qudt/> .
+@prefix unit:   <http://qudt.org/vocab/unit/> .
+@prefix cf:     <https://vocab.nerc.ac.uk/standard_name/> .
+@prefix schema: <https://schema.org/> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+
+# --- 1. The raw series: a file outside the graph, described with DCAT (A-05 part 1) ---------
+dataset:uppsala-tm-1722-2025
+    a dcat:Dataset ;
+    dct:title "Uppsala daily mean temperature 1722–2025"@en , "Uppsala dygnsmedeltemperatur 1722–2025"@sv ;
+    dct:creator "Hans Bergström; Anders Moberg" ;
+    dct:bibliographicCitation "Bergström, H., Moberg, A.: Daily air temperature and pressure series for Uppsala (1722-1998), Climatic Change 53:213-252." ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;   # confirm per smhi-series research (A-01)
+    dcat:distribution dataset:uppsala-tm-1722-2025-file-2026-01-09 .
+
+dataset:uppsala-tm-1722-2025-file-2026-01-09
+    a dcat:Distribution ;
+    dcat:downloadURL <https://example.org/TODO/uppsala_tm_1722_2025.dat> ;  # real URL from smhi-series research
+    dct:issued "2026-01-09"^^xsd:date ;          # file header date
+    dct:format "text/plain" ;
+    :downloadedOn "2026-12-20"^^xsd:date ;        # local term; DCAT has no "date downloaded"
+    :localPath "data/raw/uppsala_tm_1722_2025.dat" ;
+    :sha256 "TODO" .
+
+# --- 2. The script and the run that produced the result (FR-DAT-01) -----------------------
+script:calendar-day-mean
+    a schema:SoftwareSourceCode , prov:Entity ;
+    schema:codeRepository <https://example.org/TODO/repo> ;
+    schema:version "0.3.0" ;
+    :gitCommit "TODO" .
+
+procedure:calendar-day-mean
+    a sosa:Procedure , prov:Plan ;
+    rdfs:label "Calendar-day mean of daily means"@en ;
+    rdfs:comment "For a calendar day D, take column 4 (observed daily mean, not urban-corrected) for D in every year of the period and average it. CF cell_methods notation: 'time: mean within days time: mean over years'."@en ;
+    prov:wasAttributedTo script:calendar-day-mean .
+
+run:2026-12-21-calendar-day-mean
+    a prov:Activity ;
+    prov:used dataset:uppsala-tm-1722-2025-file-2026-01-09 , script:calendar-day-mean ;
+    prov:qualifiedAssociation [ a prov:Association ; prov:hadPlan procedure:calendar-day-mean ] ;
+    prov:endedAtTime "2026-12-21T10:15:00Z"^^xsd:dateTime .
+
+# --- 3. The derived result itself, inside the graph (A-05 part 2) -------------------------
+result:uppsala-tm-mean-0202-1722-2025
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Uppsala mean temperature, 2 February, 1722–2025"@en ;
+    sosa:hasFeatureOfInterest place:uppsala ;
+    sosa:observedProperty cf:air_temperature ;
+    sosa:usedProcedure procedure:calendar-day-mean ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1722-02-02"^^xsd:date ] ;
+        time:hasEnd       [ a time:Instant ; time:inXSDDate "2025-02-02"^^xsd:date ]
+    ] ;
+    :calendarDay "--02-02"^^xsd:gMonthDay ;       # local term: which day of the year
+    :sampleSize 304 ;                             # years with a value; illustrative
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "-4.2"^^xsd:decimal ;   # ILLUSTRATIVE
+        qudt:unit unit:DEG_C
+    ] ;
+    sosa:resultTime "2026-12-21T10:15:00Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:2026-12-21-calendar-day-mean ;
+    prov:wasDerivedFrom dataset:uppsala-tm-1722-2025 .
+
+place:uppsala
+    a sosa:FeatureOfInterest ;
+    rdfs:label "Uppsala"@sv ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q25286> .
+
+# --- 4. The verdict the result supports ---------------------------------------------------
+verdict:kyndelsmass-example
+    a :Verdict ;                                  # local class, defined by the verdict epic
+    rdfs:label "Example verdict that cites the 2 February mean"@en ;
+    :supportedBy result:uppsala-tm-mean-0202-1722-2025 .

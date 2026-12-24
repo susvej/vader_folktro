@@ -1,0 +1,16 @@
+# Coverage of corrected-archive CSVs, computed 2026-12-23 with stations_filter/cov script; a 'thin' year has <330 daily values
+# source: https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/{2|5}/station/{id}/period/corrected-archive/data.csv
+p2-96350.csv first 1858 last 2026 rows 46816 years>=330d 124 thin/missing years: ['1858-1859', '1866', '1874', '1951-1960', '1972-1998', '2001-2003', '2026']
+p2-97120.csv first 1921 last 2026 rows 38076 years>=330d 102 thin/missing years: ['1921', '1942', '2015', '2026']
+p2-97510.csv first 1985 last 2026 rows 15067 years>=330d 40 thin/missing years: ['1985', '2026']
+p2-98210.csv first 1859 last 2024 rows 60346 years>=330d 165 thin/missing years: ['2024']
+p2-98230.csv first 1996 last 2026 rows 10909 years>=330d 29 thin/missing years: ['1996', '2026']
+p2-98490.csv first 1995 last 2026 rows 11296 years>=330d 29 thin/missing years: ['1995', '2019', '2026']
+p5-96350.csv first 1858 last 2026 rows 45727 years>=330d 123 thin/missing years: ['1858-1859', '1947-1960', '1972-1998', '2002-2003', '2026']
+p5-97120.csv first 1945 last 2026 rows 29758 years>=330d 80 thin/missing years: ['2015', '2026']
+p5-97520.csv first 1836 last 2026 rows 69640 years>=330d 190 thin/missing years: ['2026']
+p5-98210.csv first 1859 last 2024 rows 59991 years>=330d 164 thin/missing years: ['1863', '2024']
+p5-98230.csv first 1996 last 2026 rows 1371 years>=330d 2 thin/missing years: ['1996-2023', '2026']
+p5-98490.csv first 1995 last 2026 rows 11354 years>=330d 30 thin/missing years: ['1995', '2026']
+p5-98500.csv first 1945 last 2026 rows 29524 years>=330d 79 thin/missing years: ['1997-1998', '2026']
+# archive last row 98230 p2: 2026-08-31 00:00:01;2026-09-01 00:00:00;2026-08-31;18.0;Y

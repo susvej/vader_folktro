@@ -1,0 +1,78 @@
+# Candidate B (runner-up): RDF Data Cube (QB) + SDMX-RDF components + PROV-O, CF, QUDT.
+# Same derived result as example A: Uppsala mean temperature for 2 February, 1722–2025.
+#
+# NOTE: the numeric value -4.2 is ILLUSTRATIVE ONLY, not computed.
+# NOTE: the base namespace is a placeholder until ticket 2.2.
+# The raw-series DCAT description and the script/run nodes are the same as in example A and are
+# referenced here, not repeated.
+
+@prefix :              <https://example.org/vaderlore/> .
+@prefix dataset:       <https://example.org/vaderlore/dataset/> .
+@prefix run:           <https://example.org/vaderlore/run/> .
+@prefix place:         <https://example.org/vaderlore/place/> .
+@prefix verdict:       <https://example.org/vaderlore/verdict/> .
+@prefix dim:           <https://example.org/vaderlore/dim/> .
+@prefix measure:       <https://example.org/vaderlore/measure/> .
+@prefix attr:          <https://example.org/vaderlore/attr/> .
+@prefix dsd:           <https://example.org/vaderlore/dsd/> .
+@prefix cube:          <https://example.org/vaderlore/cube/> .
+@prefix period:        <https://example.org/vaderlore/period/> .
+@prefix qb:            <http://purl.org/linked-data/cube#> .
+@prefix sdmx-dimension:<http://purl.org/linked-data/sdmx/2009/dimension#> .
+@prefix sdmx-attribute:<http://purl.org/linked-data/sdmx/2009/attribute#> .
+@prefix prov:          <http://www.w3.org/ns/prov#> .
+@prefix time:          <http://www.w3.org/2006/time#> .
+@prefix unit:          <http://qudt.org/vocab/unit/> .
+@prefix cf:            <https://vocab.nerc.ac.uk/standard_name/> .
+@prefix rdf:           <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:          <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:           <http://www.w3.org/2001/XMLSchema#> .
+
+# --- 1. Structure: written once, shared by every calendar-day-mean dataset ------------------
+dim:place        a rdf:Property , qb:DimensionProperty ; rdfs:label "place"@en .
+dim:calendarDay  a rdf:Property , qb:DimensionProperty ; rdfs:label "calendar day"@en ; rdfs:range xsd:gMonthDay .
+measure:meanAirTemperature
+    a rdf:Property , qb:MeasureProperty ;
+    rdfs:label "mean air temperature"@en ;
+    qb:concept cf:air_temperature ;
+    rdfs:range xsd:decimal .
+attr:sampleSize  a rdf:Property , qb:AttributeProperty ; rdfs:range xsd:integer .
+
+dsd:calendar-day-mean
+    a qb:DataStructureDefinition ;
+    qb:component
+        [ qb:dimension dim:place ; qb:order 1 ] ,
+        [ qb:dimension dim:calendarDay ; qb:order 2 ] ,
+        [ qb:dimension sdmx-dimension:refPeriod ; qb:order 3 ] ,
+        [ qb:measure measure:meanAirTemperature ] ,
+        [ qb:attribute sdmx-attribute:unitMeasure ; qb:componentRequired true ; qb:componentAttachment qb:DataSet ] ,
+        [ qb:attribute attr:sampleSize ; qb:componentRequired false ] .
+
+# --- 2. The dataset: one per (series, period, script run) -----------------------------------
+cube:uppsala-calendar-day-mean-1722-2025
+    a qb:DataSet ;
+    rdfs:label "Uppsala calendar-day mean temperature, 1722–2025"@en ;
+    qb:structure dsd:calendar-day-mean ;
+    sdmx-attribute:unitMeasure unit:DEG_C ;
+    prov:wasDerivedFrom dataset:uppsala-tm-1722-2025 ;
+    prov:wasGeneratedBy run:2026-12-21-calendar-day-mean .
+
+period:1722-2025
+    a time:Interval ;
+    time:hasBeginning [ a time:Instant ; time:inXSDDate "1722-01-01"^^xsd:date ] ;
+    time:hasEnd       [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ] .
+
+# --- 3. The derived result: one qb:Observation ------------------------------------------------
+cube:uppsala-calendar-day-mean-1722-2025-0202
+    a qb:Observation ;
+    qb:dataSet cube:uppsala-calendar-day-mean-1722-2025 ;
+    dim:place place:uppsala ;
+    dim:calendarDay "--02-02"^^xsd:gMonthDay ;
+    sdmx-dimension:refPeriod period:1722-2025 ;
+    measure:meanAirTemperature "-4.2"^^xsd:decimal ;   # ILLUSTRATIVE
+    attr:sampleSize 304 .
+
+# --- 4. The verdict ---------------------------------------------------------------------------
+verdict:kyndelsmass-example
+    a :Verdict ;
+    :supportedBy cube:uppsala-calendar-day-mean-1722-2025-0202 .
