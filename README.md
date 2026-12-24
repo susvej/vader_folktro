@@ -269,3 +269,51 @@ One-time setup (the builder does this; it needs access to DNS and GitHub):
 
 The earlier own-server setup (Caddyfile, nginx notes, rsync deploy script) is in the git
 history at commit `6d1288c`, under `deploy/`.
+
+## Weather data pipeline
+
+The long weather series feed the site and the verdicts through one pipeline (story 5.1).
+Raw series stay files, described in the graph with DCAT; the graph stores only the
+derived results that a verdict or a page uses, each a `sosa:Observation` with PROV-O
+provenance to the run, the script and the dataset (spike 2.1).
+
+| Path | What it holds |
+|---|---|
+| `data/raw/` | The raw series files as downloaded: Uppsala temperature, Stockholm temperature, Uppsala precipitation (station 97520) |
+| `graph/datasets/` | Hand-written DCAT descriptions of the raw series (publisher, licence, landing page, credit line, processing statement, and a distribution with download URL, download date, version, local path and SHA-256), plus the places and publishers |
+| `src/vaderlore/series.py` | Strict parsers for the three file formats |
+| `src/vaderlore/pipeline.py` | The pipeline: checks, computes and writes |
+| `data/derived/` | Generated: one CSV per series with the mean per calendar day of every variable (366 rows) |
+| `graph/results/calendar-day-means.ttl` | Generated: the run, the script, the procedure, DCAT descriptions of the derived CSVs, and one derived result per series |
+
+### Run it
+
+```sh
+uv run vaderlore-pipeline
+uv run vaderlore-check
+```
+
+The pipeline reads each raw file from the `:localPath` of its distribution, checks it
+against the SHA-256 there, parses it strictly and computes calendar-day means (missing
+values left out; 29 February over leap years only; means to 2 decimals). Only if every
+input passes, and the graph with the new results passes the check, does it write the
+derived CSVs and `graph/results/calendar-day-means.ttl`. On any failure it prints
+`FAIL` with the file and line, exits 1 and writes nothing.
+
+The results in the graph are, one per series:
+
+- `result:uppsala-temperature-observed-mean-0202`: Uppsala, 2 February, observed;
+- `result:stockholm-temperature-raw-mean-0202`: Stockholm, 2 February, raw;
+- `result:uppsala-precipitation-97520-mean-0727`: Uppsala, 27 July (Sjusovardagen).
+
+Their IRIs are stable across reruns, so a verdict can point to them with
+`:supportedBy`. Each rerun writes a new run node, `run:calendar-day-means-<UTC time>`,
+recording the distributions used (with version, download date and checksum), the script
+version and git commit, and the time. **Commit the code before you run the pipeline**:
+if `src/vaderlore/` has uncommitted changes, the run records
+`:uncommittedChanges true` and the pipeline prints a warning. A rerun on the same raw
+files gives byte-identical CSVs.
+
+To add a result to the graph, change the series registry (`SERIES` in
+`src/vaderlore/pipeline.py`). To refresh a raw file, follow `data/README.md`, which also
+gives the credit lines for each series.

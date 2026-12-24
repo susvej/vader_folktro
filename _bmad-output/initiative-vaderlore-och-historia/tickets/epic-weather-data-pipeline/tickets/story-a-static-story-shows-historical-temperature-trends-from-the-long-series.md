@@ -45,3 +45,7 @@ Verify: The trend story page is live at a stable URL, shows the long-series tren
 
 - parent — _bmad-output/initiative-vaderlore-och-historia/tickets/epic-weather-data-pipeline/epic-weather-data-pipeline.md, section Requirements
 - brief — _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md, FR-HIS-07, G4
+
+## Notes
+
+- From 5.1: derived datasets in graph/results/ use their own IRI as dcat:landingPage and <base>data/derived/<file> as dcat:accessURL; the site must serve data/derived/*.csv and a page per dataset (with :creditText and :processingNote) for these to resolve.

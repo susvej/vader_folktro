@@ -23,6 +23,7 @@ corrections-email = "susanne+vader@vejdemo.se"
 
 [project.scripts]
 vaderlore-check = "vaderlore.check:main"
+vaderlore-pipeline = "vaderlore.pipeline:main"
 vaderlore-site = "vaderlore.site:main"
 
 [build-system]
