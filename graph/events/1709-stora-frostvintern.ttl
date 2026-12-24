@@ -11,6 +11,13 @@
 # registers via Granrot 2003, reported by Bengtsson [2]. Troop-loss figures are T3 only
 # and are not given.
 #
+# Staleness check (history-seeds.md flags [32] as overdue), 2026-12-24: searched for newer
+# peer-reviewed work on the ranking of winter 1708/09. Nothing newer found that ranks
+# 1708/09 directly; the newest relevant work is Brönnimann et al. 2024 [34]
+# (https://cp.copernicus.org/articles/20/2219/2024/), already cited, which says 1739/40
+# rivals 1708/09 and cites the cold-season reconstruction of Reichen et al. 2022 (not
+# read). The text already gives both, so it is unchanged.
+#
 # Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
 # source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
 

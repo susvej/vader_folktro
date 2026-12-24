@@ -3,7 +3,7 @@ pages (FR-HIS-01..08, NFR-UX-01, INV-1..4)."""
 
 import re
 import pytest
-from rdflib import RDF
+from rdflib import RDF, RDFS
 from rdflib.namespace import DCTERMS
 
 from vaderlore.check import FIRST_INSTRUMENTAL_YEAR, check_graph, event_year
@@ -23,8 +23,16 @@ SEEDS = {
 }
 MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
 # Words that name a climate period in a text; a text may use them only when the event
-# carries a climate context with a cited source (FR-HIS-03).
-CLIMATE_WORDS = re.compile(r"lilla istiden|maunderminimum", re.I)
+# carries a climate context with a cited source (FR-HIS-03). The Swedish labels of every
+# :ClimatePeriod in the graph are added in climate_words().
+CLIMATE_WORDS = [r"lilla\s+istid", r"maunder\W*s?\W*minimum"]
+
+
+def climate_words(loaded) -> re.Pattern:
+    v = vocab(loaded.base)
+    labels = [re.escape(str(l)) for p in loaded.data.subjects(RDF.type, v.ClimatePeriod)
+              for l in loaded.data.objects(p, RDFS.label) if getattr(l, "language", None) == "sv"]
+    return re.compile("|".join(CLIMATE_WORDS + labels), re.I)
 
 
 @pytest.fixture(scope="module")
@@ -72,9 +80,10 @@ def test_nothing_before_1722_is_instrumental(loaded):
 
 def test_climate_period_named_in_a_text_only_with_a_cited_context(loaded):
     v = vocab(loaded.base)
+    words = climate_words(loaded)
     for slug, event in sorted(events(loaded).items()):
         text = str(loaded.data.value(event, v.hasText))
-        if CLIMATE_WORDS.search(text):
+        if words.search(text):
             contexts = list(loaded.data.objects(event, v.hasClimateContext))
             assert contexts, slug
             assert all(list(loaded.data.objects(c, v.citedSource)) for c in contexts), slug

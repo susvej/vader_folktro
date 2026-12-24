@@ -9,6 +9,17 @@
 # [21]) and a modern reanalysis [23], recorded as proxy or reconstruction.
 # Climate context: none.
 #
+# Staleness check (history-seeds.md flags [25] and [23] as overdue), 2026-12-24:
+# - Blacksod, 3 or 4 June [25]: newer accounts are news features and a Met Éireann
+#   tribute citing 3 June (e.g. https://www.irishexaminer.com/news/arid-41292409.html,
+#   https://www.rte.ie/news/connacht/2024/0606/1453311-maureen-sweeney-d-day-landings);
+#   none is peer-reviewed or a primary record, so the disagreement with [25] stands and
+#   the text still gives both dates.
+# - The 2014 reanalysis [23]: Copernicus C3S reconstructed D-Day with ERA5
+#   (https://climate.copernicus.eu/c3s-reconstructs-d-day-weather-using-era5-data, June
+#   2026): stormy, unusually poor weather on 5 June and waves above 1 m off Normandy on
+#   6 June. It agrees with [23] and gives no 5 June wave height, so the text is unchanged.
+#
 # Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
 # source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
 
@@ -28,7 +39,7 @@ event:1944-d-dagen
     a :WeatherRelatedEvent ;
     rdfs:label "Väderprognosen inför D-dagen, 1944"@sv ,
         "The D-Day forecast, 1944"@en ;
-    :hasText "De allierades landstigning i Normandie var planerad till den 5 juni 1944. Chefsmeteorologen James Stagg bedömde vädret den dagen som för dåligt, och Eisenhower sköt upp invasionen. Den 6 juni bedömde Stagg som knapp men tillräcklig. Prognoserna togs fram av tre grupper på olika platser, inte i en duell mellan två meteorologer. I en av grupperna, i Dunstable, arbetade norrmannen Sverre Petterssen. Observationer från Blacksod på Irlands västkust var ett viktigt underlag; källorna är oeniga om de kom den 3 eller den 4 juni. En nutida återanalys från ECMWF visar storm med 2–3 meter höga vågor i Engelska kanalen den 5 juni."@sv ;
+    :hasText "De allierades landstigning i Normandie var planerad till den 5 juni 1944. Chefsmeteorologen James Stagg bedömde vädret den dagen som för dåligt, och Eisenhower sköt upp invasionen. Vädret den 6 juni bedömde Stagg som knappt men tillräckligt. Prognoserna togs fram av tre grupper på olika platser, inte i en duell mellan två meteorologer. I en av grupperna, i Dunstable, arbetade norrmannen Sverre Petterssen. Observationer från Blacksod på Irlands västkust var ett viktigt underlag; källorna är oeniga om de kom den 3 eller den 4 juni. En nutida återanalys från ECMWF visar storm med 2–3 meter höga vågor i Engelska kanalen den 5 juni."@sv ;
     :hasDate "1944-06-06"^^edtf:EDTF ;
     :hasDatePrecision precision:day ;
     :hasCalendar calendar:gregorian ;

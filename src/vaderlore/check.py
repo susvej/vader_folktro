@@ -76,6 +76,11 @@ _EDTF_FORMS = {
     "years": re.compile(r"^([0-9]{4})/([0-9]{4})$"),
     "decade": re.compile(r"^([0-9]{3})X$"),
 }
+# How a form is named in a failure message.
+_FORM_NAMES = {
+    "day": "a day", "month": "a month", "season": "a season", "year": "a year",
+    "years": "a range of years", "decade": "a decade",
+}
 _FORM_TEXT = "YYYY-MM-DD, YYYY-MM, YYYY-21..24 (season), YYYY, YYYY/YYYY (years) or YYYX (decade)"
 
 
@@ -209,7 +214,7 @@ def event_date_problems(data: Graph, base: str | None = None) -> list[Problem]:
         if precision in _EDTF_FORMS and precision != form:
             problems.append(Problem(
                 _name(data, event), "edtf-date",
-                f':hasDate "{value}" has the form of a {form}, but :hasDatePrecision is '
+                f':hasDate "{value}" has the form of {_FORM_NAMES[form]}, but :hasDatePrecision is '
                 f"{precision} (FR-HIS-02)",
             ))
     return problems

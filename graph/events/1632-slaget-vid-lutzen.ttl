@@ -7,6 +7,13 @@
 # thesis has not been read. No instrumental series (before 1722).
 # Climate context: none.
 #
+# Staleness check (history-seeds.md flags [37] and [38] as overdue), 2026-12-24: the
+# Schürger 2015 thesis PDF (https://theses.gla.ac.uk/6508/1/2015schuergerphd.pdf) did not
+# answer within 30 s, so it is still unread. Its record (https://theses.gla.ac.uk/6508/)
+# describes a study of bullet distributions and 17th-century firearms; the search found
+# nothing in it, or in newer peer-reviewed work, about the fog. Nothing newer found that
+# changes the claim; the text is unchanged and stays framed narrowly on [37].
+#
 # Text (:hasText): our own words, Swedish, about 100 words; every claim rests on a
 # source in dct:source, and figures are attributed (FR-HIS-01, INV-1, INV-3, INV-4).
 

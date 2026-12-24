@@ -12,3 +12,6 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-knowledge-graph-foundation/tickets/story-events-dates-with-precision-and-climate-periods-have-a-minimal-model-plan.md`
   summary: Event dates accept only single EDTF dates (day, month, season, year); ranges and uncertain dates (e.g. 1695/1697, 1867/1869) fail the check and must be supported for epic 6 history seeds.
   evidence: `_EDTF_FORMS` in src/vaderlore/check.py; README tells authors to use the start or central year for now.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-weather-that-changed-history/tickets/story-the-verified-seeds-are-short-factual-event-pages-linked-to-sayings-plan.md`
+  summary: Jostedalsbreen at its maximum about 1750 (farms Nigard and Tungøyane) was left out of the 6.2 events because its condition, reading [46] Gjerde, Hoel & Nesje 2023 (The Holocene 33(11), doi:10.1177/09596836231185830) in full first, could not be met; write it once the paper is read. `precision:decade` (EDTF 175X) has no real event until then.
+  evidence: Only the abstract was reachable on 2026-12-24 (SAGE, BORA/NVA and the repository PDF refused automated download); the NVA repository record lists the published PDF as CC BY 4.0, so it can be downloaded in a browser. The omission is also noted in tests/test_events.py.

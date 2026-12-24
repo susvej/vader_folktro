@@ -585,7 +585,7 @@ def test_range_and_decade_pass(date, precision):
     "date, precision, expected",
     [
         ("1869/1867", "years", "not a valid EDTF date"),
-        ("1867/1869", "year", "form of a years"),
+        ("1867/1869", "year", "form of a range of years"),
         ("17X5", "decade", "not a valid EDTF date"),
         ("1750", "decade", "form of a year"),
         ("175X", "year", "form of a decade"),

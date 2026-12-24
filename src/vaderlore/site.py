@@ -223,7 +223,11 @@ class Site:
         return self.label(node)
 
     def title_plain(self, node: Node) -> str:
-        lit = _pick(self.g, node, self.v.hasText, RDFS.label)
+        # A saying's title is its wording; an event's is its name, never its story text.
+        if (node, RDF.type, self.v.Saying) in self.g:
+            lit = _pick(self.g, node, self.v.hasText, RDFS.label)
+        else:
+            lit = _pick(self.g, node, RDFS.label)
         return str(lit) if lit is not None else self.page_path(node)
 
     # layout
