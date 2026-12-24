@@ -53,7 +53,7 @@ PREFIX qudt: <http://qudt.org/schema/qudt/>
 PREFIX schema: <https://schema.org/>
 PREFIX spdx: <http://spdx.org/rdf/terms#>
 PREFIX v: <%(base)s>
-SELECT ?obs ?value ?n ?dataset ?dversion ?downloaded ?sversion ?commit ?ended WHERE {
+SELECT DISTINCT ?obs ?value ?n ?dataset ?dversion ?downloaded ?sversion ?commit ?ended WHERE {
     ?obs a sosa:Observation ;
          sosa:hasResult [ qudt:numericValue ?value ; qudt:unit ?unit ] ;
          v:sampleSize ?n ;
@@ -229,7 +229,7 @@ def test_checksum_mismatch_exits_1_naming_the_file(root, capsys, monkeypatch):
         ("stockholm", replace_line(b"2003-03-01,", b"2003-03-0x,"), "unparseable date"),
         ("stockholm", replace_line(b"2003-03-01,", b"2003-02-29,"), "impossible date"),
         ("stockholm", replace_line(b"2003-03-02,", b"2003-03-01,"), "duplicate date"),
-        ("stockholm", replace_line(b"\n2003-03-02,", b"\n#2003-03-02,"), "unparseable date"),
+        ("stockholm", replace_line(b"\n2003-03-02,-0.5,-1.0,-1.0,3", b"\n2003-03-02,-0.5,-1.0,3"), "expected 5 columns"),
         ("stockholm", replace_line(b"2003-05-01,1.8,1.3,1.3,3\n", b""), "gap"),
         ("stockholm", replace_line(b"2003-05-01,1.8", b"2003-05-01,91.8"), "outside"),
         ("stockholm", replace_line(b",3\n", b",7\n"), "unknown site code"),
@@ -256,6 +256,63 @@ def test_bad_row_exits_1_naming_file_and_line(root, capsys, monkeypatch, series,
     assert Path(RAW[series]).name in out
     assert ", line " in out and reason in out
     assert outputs(root) == before
+
+
+def test_precipitation_file_without_data_header_exits_1_naming_it(root, capsys, monkeypatch):
+    run(root)
+    before = outputs(root)
+    rewrite(root, "precipitation", replace_line("Från Datum Tid (UTC);".encode(), b"From;"))
+    monkeypatch.setattr(pipeline, "script_state", lambda: CLEAN)
+    assert pipeline.main(["--root", str(root), "--shapes", str(SHAPES)]) == 1
+    out = capsys.readouterr().out
+    assert "smhi-p5-97520-corrected-archive.csv" in out and "no data header" in out
+    assert outputs(root) == before
+
+
+def test_broken_old_results_file_is_regenerated(root):
+    results = root / "graph" / "results" / "calendar-day-means.ttl"
+    results.parent.mkdir(parents=True)
+    results.write_text("<<<<<<< not turtle", encoding="utf-8")
+    run(root)
+    assert check_graph(load(root / "graph", SHAPES)) == []
+
+
+def test_non_turtle_file_under_graph_fails_before_writing(root):
+    (root / "graph" / "datasets" / "notes.txt").write_text("stray", encoding="utf-8")
+    with pytest.raises(PipelineError) as error:
+        run(root)
+    assert "notes.txt" in str(error.value)
+    assert outputs(root) == {}
+
+
+def test_failed_replace_leaves_no_temp_files(root, monkeypatch):
+    real_replace = pipeline.os.replace
+    calls = []
+
+    def flaky(src, dst):
+        calls.append(dst)
+        if len(calls) == 2:
+            raise PermissionError("locked")
+        real_replace(src, dst)
+
+    monkeypatch.setattr(pipeline.os, "replace", flaky)
+    with pytest.raises(PermissionError):
+        run(root)
+    assert not list(root.rglob("*.tmp"))
+
+
+@pytest.mark.parametrize(
+    "remote, expected",
+    [
+        ("https://github.com/o/r.git", "https://github.com/o/r"),
+        ("https://user:token@github.com/o/r.git", "https://github.com/o/r"),
+        ("https://token@example.com:8443/o/r", "https://example.com:8443/o/r"),
+        ("git@github.com:o/r.git", None),
+        ("", None),
+    ],
+)
+def test_repository_url_never_carries_credentials(remote, expected):
+    assert pipeline.public_repository_url(remote) == expected
 
 
 def test_gap_between_days():

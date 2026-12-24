@@ -21,7 +21,7 @@ dataset:stockholm-temperature
     dct:creator agent:anders-moberg ;
     dct:bibliographicCitation "Anders Moberg (2020) Stockholm Historical Weather Observations — Daily mean air temperatures since 1756. Dataset version 2. Bolin Centre Database. https://doi.org/10.17043/stockholm-historical-daily-temperature-2"@en ;
     dct:identifier <https://doi.org/10.17043/stockholm-historical-daily-temperature-2> ;
-    dct:license <https://opendatacommons.org/licenses/by/1-0/> ;
+    dct:license <https://opendatacommons.org/licenses/by/1-0/> , <https://creativecommons.org/licenses/by/4.0/> ;
     dcat:landingPage <https://bolin.su.se/data/stockholm-historical-temps-daily> ;
     dct:spatial place:stockholm ;
     :creditText "Källa: Anders Moberg (2020), Stockholm Historical Weather Observations — Daily mean air temperatures since 1756, version 2, Bolin Centre Database, https://doi.org/10.17043/stockholm-historical-daily-temperature-2. Licens ODC-By. Från 2013: SMHI öppna data, station 98230 (Stockholm-Observatoriekullen A), licens CC BY 4.0."@sv ;

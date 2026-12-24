@@ -30,13 +30,14 @@ from datetime import UTC, date, datetime
 from decimal import ROUND_HALF_UP, Decimal
 from importlib import metadata
 from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit
 
 from rdflib import RDF, Graph, Literal, URIRef
 from rdflib.namespace import DCAT, DCTERMS
 
 from vaderlore.check import check_graph
 from vaderlore.graph import (
-    PLACEHOLDER_BASE, REPO_ROOT, SHAPES_SUBDIR, LoadedGraph, _rebase, configured_base, load, vocab,
+    PLACEHOLDER_BASE, REPO_ROOT, SHAPES_SUBDIR, LoadedGraph, _rebase, configured_base, vocab,
 )
 from vaderlore.series import (
     Series, SeriesError, parse_smhi_precipitation, parse_stockholm_temperature,
@@ -296,8 +297,17 @@ def script_state(repo: Path = REPO_ROOT) -> ScriptState:
         remote = _git(repo, "remote", "get-url", "origin")
     except (OSError, subprocess.CalledProcessError):
         remote = ""
-    repository = remote.removesuffix(".git") if remote.startswith("https://") else None
-    return ScriptState(commit=commit, dirty=dirty, repository=repository)
+    return ScriptState(commit=commit, dirty=dirty, repository=public_repository_url(remote))
+
+
+def public_repository_url(remote: str) -> str | None:
+    """An https remote URL without any credentials (``user:token@``) and ``.git``, or
+    ``None`` for other remotes. It is written into a committed file."""
+    parts = urlsplit(remote)
+    if parts.scheme != "https" or not parts.hostname:
+        return None
+    host = parts.hostname + (f":{parts.port}" if parts.port else "")
+    return urlunsplit(("https", host, parts.path.removesuffix(".git"), "", ""))
 
 
 def script_version() -> str:
@@ -478,9 +488,9 @@ def results_turtle(
 
 # --- Running -------------------------------------------------------------------------------
 
-def _graph_without(graph_dir: Path, shapes_dir: Path, skip: list[Path], extra: str, base: str) -> Graph:
-    """The content graph as it will be after the run: every Turtle file except the shapes
-    and the pipeline's own outputs, plus the new results."""
+def _graph_without(graph_dir: Path, shapes_dir: Path, skip: list[Path], extra: str | None, base: str) -> Graph:
+    """Every Turtle file under ``graph_dir`` except the shapes and the pipeline's own
+    outputs (so a broken old results file is regenerated, not fatal), plus ``extra``."""
     data = Graph()
     skip = [p.resolve() for p in skip]
     for path in sorted(graph_dir.rglob("*.ttl")):
@@ -488,8 +498,24 @@ def _graph_without(graph_dir: Path, shapes_dir: Path, skip: list[Path], extra: s
         if shapes_dir in resolved.parents or any(s == resolved or s in resolved.parents for s in skip):
             continue
         data.parse(path, format="turtle")
-    data.parse(data=extra, format="turtle")
+    if extra is not None:
+        data.parse(data=extra, format="turtle")
     return _rebase(data, base)
+
+
+def _shapes(shapes_dir: Path, base: str) -> Graph:
+    shapes = Graph()
+    if shapes_dir.is_dir():
+        for path in sorted(shapes_dir.rglob("*.ttl")):
+            shapes.parse(path, format="turtle")
+    return _rebase(shapes, base)
+
+
+def _unsupported(graph_dir: Path) -> list[Path]:
+    """Files under graph/ that the loader never reads, as ``load()`` lists them."""
+    return sorted(
+        p for p in graph_dir.rglob("*") if p.is_file() and p.suffix.lower() not in (".ttl", ".md")
+    )
 
 
 def _write_all(outputs: dict[Path, bytes]) -> None:
@@ -505,8 +531,13 @@ def _write_all(outputs: dict[Path, bytes]) -> None:
         for temp, _ in temps:
             temp.unlink(missing_ok=True)
         raise
-    for temp, target in temps:
-        os.replace(temp, target)
+    for index, (temp, target) in enumerate(temps):
+        try:
+            os.replace(temp, target)
+        except BaseException:
+            for remaining, _ in temps[index:]:
+                remaining.unlink(missing_ok=True)
+            raise
 
 
 @dataclass
@@ -536,10 +567,14 @@ def run_pipeline(
     results_dir = Path(results_dir or graph_dir / RESULTS_SUBDIR).resolve()
     base = configured_base()
 
-    loaded = load(graph_dir, shapes_dir, base)
+    if not graph_dir.is_dir():
+        raise PipelineError(f"graph directory not found: {graph_dir}")
+    own_outputs = [graph_dir / RESULTS_SUBDIR, results_dir]
+    descriptions = _graph_without(graph_dir, shapes_dir, own_outputs, None, base)
+    shapes = _shapes(shapes_dir, base)
     computed: list[Computed] = []
     for spec in series:
-        raw = raw_input(loaded.data, base, spec.slug)
+        raw = raw_input(descriptions, base, spec.slug)
         path = root / raw.local_path
         if not path.is_file():
             raise SeriesError(raw.local_path, None, "file not found")
@@ -563,10 +598,12 @@ def run_pipeline(
     results_file = results_dir / RESULTS_FILE
 
     try:
-        new_graph = _graph_without(graph_dir, shapes_dir, [graph_dir / RESULTS_SUBDIR, results_dir], turtle, base)
+        new_graph = _graph_without(graph_dir, shapes_dir, own_outputs, turtle, base)
     except Exception as exc:  # pragma: no cover - the generated Turtle is ours
         raise PipelineError(f"the generated results do not parse: {exc}") from None
-    problems = check_graph(LoadedGraph(data=new_graph, shapes=loaded.shapes, base=base))
+    problems = check_graph(LoadedGraph(
+        data=new_graph, shapes=shapes, base=base, unsupported=_unsupported(graph_dir),
+    ))
     if problems:
         raise PipelineError("the graph after this run would fail the check:\n" + "\n".join(map(str, problems)))
 
