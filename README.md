@@ -2,7 +2,7 @@
 
 The site's Swedish name is **Väderfolktro & väderhistoria**: in Swedish, "folktro"
 replaces "lore". Code names (the `vaderlore` package, the `vaderlore-*` commands) and
-IRIs keep "vaderlore". The repository is `susvej/vader_folktro` on GitHub (private).
+IRIs keep "vaderlore". The repository is `susvej/vader_folktro` on GitHub (public).
 
 The content of the site is an RDF knowledge graph kept as **Turtle files in this
 repository**. The files under `graph/` are the only content store: there is no
@@ -23,8 +23,7 @@ generated from these files at build time.
 | `graph/sources/` | One file per source, together with the agent behind the work |
 | `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who spot-checks tiers) |
 | `src/vaderlore/` | The loader (`graph.py`), the build check (`check.py`) and the site builder (`site.py`, `site.css`) |
-| `deploy/` | `deploy.sh` (rsync to the server), `Caddyfile`, and `NGINX.md` for nginx or Apache |
-| `.github/workflows/site.yml` | CI: tests, check, build and deploy |
+| `.github/workflows/site.yml` | CI: tests, check, build and deploy to GitHub Pages |
 | `tests/` | Tests and small fixture graphs |
 
 ## Setup
@@ -226,52 +225,31 @@ To look at the site locally: `uv run python -m http.server -d site 8000` and ope
 
 ## Deploy
 
-The site runs on the builder's own server in the EU (spike 1.5, option A). GitHub
-Actions (`.github/workflows/site.yml`) runs on every push: install, `pytest`,
+The site is served by GitHub Pages at <https://vader.vejdemo.se/> (changed from the
+own server on 2026-12-24; see `research/hosting/summary.md`). GitHub Actions
+(`.github/workflows/site.yml`) runs on every push: install, `pytest`,
 `vaderlore-check`, `vaderlore-site --out site`, and prints a fingerprint of the built
-tree. On `main` (push or manual run) it then deploys with `deploy/deploy.sh`, which
-rsyncs `site/` with `--delete` to the web root over SSH. If any deploy secret is
-missing, the deploy step is skipped and the run still passes.
+tree. On `main` (push or manual run) it uploads `site/` and deploys it to Pages. No
+secrets are needed.
 
-One-time setup (the builder does this; it needs access to the server, DNS and GitHub):
+GitHub Pages sends no custom headers and does no server-side redirects. So the
+Content-Security-Policy and referrer policy are `<meta>` tags in every page, and a moved
+IRI can only get a meta-refresh page. Pages answers `/saying/<id>` with a 301 to
+`/saying/<id>/`, which then serves `index.html`.
 
-1. **DNS.** Add a record for `vader.vejdemo.se` pointing at the server (an `A`/`AAAA`
-   record, or a `CNAME` to the server's host name).
-2. **Web root.** On the server: `sudo mkdir -p /var/www/vader.vejdemo.se` and give it to
-   a deploy user, e.g. `sudo adduser --disabled-password deploy-vader` and
-   `sudo chown deploy-vader: /var/www/vader.vejdemo.se`.
-3. **Web server.** With Caddy, add `deploy/Caddyfile` to the server's Caddyfile and
-   reload; Caddy gets the certificate itself. With nginx or Apache, follow
-   `deploy/NGINX.md` (certbot with its standard automatic renewal).
-4. **Deploy key, restricted to the web root.** Make a key pair with no passphrase:
-   `ssh-keygen -t ed25519 -N "" -C vader-deploy -f vader-deploy`. On the server, add the
-   public key to `~deploy-vader/.ssh/authorized_keys` as one line:
+One-time setup (the builder does this; it needs access to DNS and GitHub):
 
-   ```
-   command="rrsync /var/www/vader.vejdemo.se",restrict ssh-ed25519 AAAA... vader-deploy
-   ```
-
-   `rrsync` ships with rsync 3.2.4 and later as `/usr/bin/rrsync`. On older Debian or
-   Ubuntu it is only in `/usr/share/doc/rsync/scripts/rrsync.gz` and is not on the
-   PATH: install it with
-   `gunzip -c /usr/share/doc/rsync/scripts/rrsync.gz | sudo tee /usr/local/bin/rrsync >/dev/null && sudo chmod 755 /usr/local/bin/rrsync`,
-   or write its full path in `command="/usr/local/bin/rrsync …"`. With it the key can only run rsync inside the web root, and paths are
-   relative to it, so `DEPLOY_PATH` is `.`.
-5. **GitHub secrets** (repository `susvej/vader_folktro`, Settings → Secrets and
-   variables → Actions), or with `gh secret set NAME`:
-
-   | Secret | Value |
-   |---|---|
-   | `DEPLOY_HOST` | the server's host name |
-   | `DEPLOY_USER` | `deploy-vader` |
-   | `DEPLOY_PATH` | `.` (with rrsync), otherwise `/var/www/vader.vejdemo.se` |
-   | `DEPLOY_SSH_KEY` | the private key file `vader-deploy` |
-   | `DEPLOY_KNOWN_HOSTS` | the output of `ssh-keyscan -t ed25519 <host>`, checked against the server's own key |
-   | `DEPLOY_PORT` | optional, if SSH is not on port 22 |
-
-6. **First deploy.** Push to `main`, or run the workflow by hand (Actions → site → Run
+1. **Verify the domain** (GitHub → your settings → Pages → Add a domain). Add the TXT
+   record GitHub shows, `_github-pages-challenge-susvej.vader` in the `vejdemo.se`
+   zone, and keep it there.
+2. **DNS.** `CNAME` record `vader` → `susvej.github.io.`
+3. **Pages source.** Repository → Settings → Pages → Build and deployment → Source:
+   **GitHub Actions**.
+4. **Custom domain.** Same page: enter `vader.vejdemo.se`, save, wait for the DNS
+   check, then tick **Enforce HTTPS** once the certificate is issued.
+5. **First deploy.** Push to `main`, or run the workflow by hand (Actions → site → Run
    workflow). Then open <https://vader.vejdemo.se/saying/himmelen-ar-rod-matt-16> on a
    phone and a desktop.
 
-To deploy from your own machine instead, set the same variables in the shell and run
-`bash deploy/deploy.sh site`.
+The earlier own-server setup (Caddyfile, nginx notes, rsync deploy script) is in the git
+history at commit `6d1288c`, under `deploy/`.

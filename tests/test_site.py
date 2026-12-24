@@ -7,7 +7,7 @@ import shutil
 from pathlib import Path
 
 import pytest
-from rdflib import RDF
+from rdflib import RDF, Literal
 from rdflib.namespace import DCTERMS
 
 from vaderlore.graph import GRAPH_DIR, configured_base, load, vocab
@@ -208,6 +208,15 @@ def test_no_scripts_or_third_party_resources(site):
 
 # --- NFR-LANG-01: Swedish -----------------------------------------------------------------
 
+def test_every_page_carries_its_security_policy(site):
+    # GitHub Pages sends no custom headers, so the policy must be in each page.
+    for page in html_pages(site):
+        content = read(page)
+        assert '<meta http-equiv="Content-Security-Policy"' in content, page
+        assert "default-src 'none'" in content, page
+        assert '<meta name="referrer" content="no-referrer">' in content, page
+
+
 def test_every_page_is_swedish(site):
     for page in html_pages(site):
         content = read(page)
@@ -287,6 +296,8 @@ def test_bad_graph_leaves_an_earlier_build_untouched(tmp_path):
     ("1658-24", "season", "vintern 1657–1658"),
     ("1709-21", "season", "våren 1709"),
     ("1722", "year", "1722"),
+    ("1867/1869", "years", "1867–1869"),
+    ("175X", "decade", "1750-talet"),
 ])
 def test_event_dates_in_swedish(value, precision, expected):
     assert event_date(value, precision) == expected
@@ -305,3 +316,35 @@ def test_swedish_name_uses_folktro_not_lore(site):
         content = read(page)
         assert f'<a class="site-name" href="/">Väderfolktro &amp; väderhistoria</a>' in content, page
         assert re.search(r"<title>.*Väderfolktro &amp; väderhistoria</title>", content), page
+
+
+# --- story 6.2: the event text, and sayings on the same topic (FR-HIS-04) -----------------
+
+def test_event_page_shows_its_text_first_and_the_saying_sharing_a_topic(tmp_path):
+    graph_dir = with_schemes(tmp_path, "valid")
+    (graph_dir / "text.ttl").write_text(
+        """@prefix : <https://example.org/vaderlore/> .
+@prefix event: <https://example.org/vaderlore/event/> .
+event:frost-1658 :hasText "Vintern 1658 var kall & lång."@sv .
+""",
+        encoding="utf-8",
+    )
+    files = render(load(graph_dir, SHAPES), EMAIL)
+    content = files["event/frost-1658/index.html"].decode("utf-8")
+    story = content.index('<p class="story">Vintern 1658 var kall &amp; lång.</p>')
+    assert content.index("<h1>") < story < content.index("<dl>")
+    related = content.split("<h2>Ordspråk på samma ämne</h2>", 1)[1].split("</section>", 1)[0]
+    assert 'href="/saying/red-sv"' in related
+    assert "Inget ordspråk" not in content
+
+
+def test_event_page_says_when_no_saying_shares_a_topic(tmp_path):
+    loaded = load(with_schemes(tmp_path, "valid"), SHAPES)
+    v = vocab(loaded.base)
+    event = next(iter(loaded.data.subjects(RDF.type, v.WeatherRelatedEvent)))
+    loaded.data.remove((event, v.hasTopic, None))
+    loaded.data.add((event, v.hasTopic, Literal("fog", lang="en")))
+    content = render(loaded, EMAIL)["event/frost-1658/index.html"].decode("utf-8")
+    related = content.split("<h2>Ordspråk på samma ämne</h2>", 1)[1].split("</section>", 1)[0]
+    assert "Inget ordspråk på samma ämne finns på sajten ännu." in related
+    assert "<h2>Händelser på samma ämne</h2>" not in content

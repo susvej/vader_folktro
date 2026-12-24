@@ -43,6 +43,9 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
+# No scripts, no third-party resources: the pages need only their own CSS.
+# (frame-ancestors is ignored in a meta tag, so it is left out.)
+CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
 PRECEDENT_SOURCE = "source/smhi-kuriosa-om-vader"
 
@@ -177,6 +180,10 @@ def event_date(value: str, precision: str | None) -> str:
             return f"{SEASONS[part]} {year}"
         if 1 <= int(part) <= 12:
             return f"{MONTHS[int(part) - 1]} {year}"
+    if (m := re.fullmatch(r"(\d{4})/(\d{4})", value)) is not None:
+        return f"{m.group(1)}–{m.group(2)}"  # a range of years, with an en dash
+    if (m := re.fullmatch(r"(\d{3})X", value)) is not None:
+        return f"{m.group(1)}0-talet"  # a decade: 175X is 1750-talet
     return value
 
 
@@ -226,6 +233,9 @@ class Site:
             "<!DOCTYPE html>\n"
             '<html lang="sv">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+            # GitHub Pages sends no custom headers, so the policy rides in the page.
+            f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
+            '<meta name="referrer" content="no-referrer">\n'
             f"<title>{e(title)}</title>\n"
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
             "</head>\n<body>\n"
@@ -325,6 +335,16 @@ class Site:
                  if n in set(self.sayings) | set(self.events)]
         return self.section("Samma ämne", self.ul(items))
 
+    def event_related(self, event: Node) -> str:
+        """The sayings that share a topic with an event, or a line saying that none does
+        yet (FR-HIS-04); then the other events on the same topics."""
+        shared = sorted(sharing_topic(self.g, event, self.base), key=str)
+        sayings = [self.link(n) for n in shared if n in set(self.sayings)]
+        events = [self.link(n) for n in shared if n in set(self.events)]
+        inner = self.ul(sayings) or "<p>Inget ordspråk på samma ämne finns på sajten ännu.</p>\n"
+        return (self.section("Ordspråk på samma ämne", inner)
+                + self.section("Händelser på samma ämne", self.ul(events)))
+
     # saying pages (FR-WEB-03)
 
     def verdict_html(self, verdict: Node) -> str:
@@ -412,7 +432,8 @@ class Site:
         dates = sorted(str(d) for d in g.objects(event, v.hasDate))
         calendar = g.value(event, v.hasCalendar)
         source_date = " ".join(text(x) for x in _swedish(g, event, v.sourceDate))
-        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n" + self.dl([
+        story = "".join(f'<p class="story">{text(t)}</p>\n' for t in _swedish(g, event, v.hasText))
+        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{story}" + self.dl([
             ("Datum", ", ".join(e(event_date(d, precision_local)) + " (gregorianska kalendern)" for d in dates)),
             ("Precision", self.label(precision) if precision is not None else ""),
             ("Datum i källorna", source_date),
@@ -422,7 +443,7 @@ class Site:
         ])
         body += self.section("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
         body += self.climate_contexts(event)
-        body += self.related(event)
+        body += self.event_related(event)
         plain = str(name[0]) if name else self.title_plain(event)
         return self.page(path, f"{plain} – {SITE_NAME}", body)
 
@@ -456,8 +477,10 @@ class Site:
             "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
             "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
             "<p>Sajten är en vanlig webbplats utan inloggning, kakor, skript eller spårning. "
-            "Servern för vanliga serverloggar och står i EU. Innehållet hålls som öppna "
-            "filer i ett git-arkiv och sajten byggs om från dem.</p>\n"
+            "Den ligger på GitHub Pages: GitHub (USA) för vanliga serverloggar med besökarnas "
+            "IP-adresser, som vi själva inte ser. Innehållet hålls som öppna filer i ett "
+            'publikt git-arkiv, <a href="https://github.com/susvej/vader_folktro">'
+            "github.com/susvej/vader_folktro</a>, och sajten byggs om från dem.</p>\n"
             f'<p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{e(self.config.email)}">'
             f"{e(self.config.email)}</a>.</p>\n</section>\n"
             + self.precedent()
