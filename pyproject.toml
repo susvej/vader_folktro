@@ -20,6 +20,7 @@ base-iri = "https://example.org/vaderlore/"
 
 [project.scripts]
 vaderlore-check = "vaderlore.check:main"
+vaderlore-pipeline = "vaderlore.pipeline:main"
 
 [build-system]
 requires = ["hatchling"]

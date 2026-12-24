@@ -34,11 +34,13 @@ from pathlib import Path
 
 from pyshacl import validate
 from rdflib import RDF, XSD, Graph, Literal, Namespace, URIRef
+from rdflib.namespace import DCAT
 from rdflib.term import Node
 
 from vaderlore.graph import GRAPH_DIR, LoadedGraph, load, vocab
 
 SH = Namespace("http://www.w3.org/ns/shacl#")
+SOSA = Namespace("http://www.w3.org/ns/sosa/")  # derived results (story 5.1)
 
 # The datatype of EDTF literals (Library of Congress), used by :hasDate (story 2.4).
 EDTF = URIRef("http://id.loc.gov/datatypes/edtf/EDTF")
@@ -58,6 +60,7 @@ NON_TEXT_DATATYPES = frozenset(
         "unsignedLong", "unsignedInt", "unsignedShort", "unsignedByte",
         "float", "double", "boolean", "anyURI",
         "token",  # the approved type of :hasID (modelling review, 2026-12-24)
+        "hexBinary",  # SHA-256 checksums of data files (story 5.1)
     )
 ) | {EDTF}  # event dates (story 2.4)
 
@@ -261,6 +264,8 @@ def counts(loaded: LoadedGraph) -> dict[str, int]:
         "verdicts": len(set(loaded.data.subjects(RDF.type, v.Verdict))),
         "events": len(set(loaded.data.subjects(RDF.type, v.WeatherRelatedEvent))),
         "climate periods": len(set(loaded.data.subjects(RDF.type, v.ClimatePeriod))),
+        "datasets": len(set(loaded.data.subjects(RDF.type, DCAT.Dataset))),
+        "derived results": len(set(loaded.data.subjects(RDF.type, SOSA.Observation))),
         "triples": len(loaded.data),
     }
 
@@ -293,7 +298,8 @@ def main(argv: list[str] | None = None) -> int:
     print(
         f"OK: {c['sayings']} sayings, {c['attestations']} attestations, "
         f"{c['sources']} sources, {c['verdicts']} verdicts, {c['events']} events, "
-        f"{c['climate periods']} climate periods, {c['triples']} triples ({len(loaded.files)} files)"
+        f"{c['climate periods']} climate periods, {c['datasets']} datasets, "
+        f"{c['derived results']} derived results, {c['triples']} triples ({len(loaded.files)} files)"
     )
     return 0
 

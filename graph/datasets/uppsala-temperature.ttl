@@ -1,0 +1,56 @@
+# Raw dataset: Uppsala daily mean temperature 1722-2025 (SMHI / H. Bergström).
+# Data sheet A, research/smhi-series/smhi-series.md. The file stays a file
+# (data/raw/, spike 2.1, A-05); only its description is in the graph.
+#
+# Licence: SMHI open data, CC BY 4.0. Neither the zip nor its page states a licence;
+# owner decision 2026-12-23: treated as covered by SMHI's CC BY 4.0 (data sheet A).
+#
+# To refresh: download the new zip, put it in data/raw/, update the distribution below
+# (download URL, file date, download date, version, checksum) and run the pipeline
+# (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:uppsala-temperature
+    a dcat:Dataset ;
+    dct:title "Uppsalas temperaturserie: dygnsmedeltemperatur 1722–2025"@sv ,
+        "Uppsala temperature series: daily mean temperature 1722–2025"@en ;
+    dct:description "Dygnsmedeltemperatur i Uppsala från 1722-01-12, observerad (kolumn 4) och korrigerad för stadseffekten (kolumn 5), med datakälla per dag (kolumn 6). Värden före omkring 1860 är mindre säkra."@sv ,
+        "Daily mean air temperature in Uppsala from 1722-01-12, observed (column 4) and corrected for the urban effect (column 5), with the data source per day (column 6). Values before about 1860 are less reliable."@en ;
+    dct:publisher agent:smhi ;
+    dct:creator agent:hans-bergstrom , agent:anders-moberg ;
+    dct:bibliographicCitation "Bergström, H., Moberg, A.: Daily air temperature and pressure series for Uppsala (1722-1998), Climatic Change 53:213-252 (2002)."@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage <https://www.smhi.se/data/temperatur-och-vind/temperatur/uppsalas-temperaturserie> ;
+    dct:spatial place:uppsala ;
+    :creditText "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: medelvärde per kalenderdag över alla år med värde, för observerad och stadskorrigerad temperatur. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: mean per calendar day over every year with a value, for observed and urban-corrected temperature. The raw data are unchanged."@en ;
+    dcat:distribution dataset:uppsala-temperature-2026-01-09 .
+
+dataset:uppsala-temperature-2026-01-09
+    a dcat:Distribution ;
+    dct:title "uppsala_tm_1722_2025.zip (filen daterad 2026-01-09)"@sv ,
+        "uppsala_tm_1722_2025.zip (file dated 2026-01-09)"@en ;
+    dcat:accessURL <https://www.smhi.se/data/temperatur-och-vind/temperatur/uppsalas-temperaturserie> ;
+    # The download URL changes with each yearly reissue; link to the landing page above.
+    dcat:downloadURL <https://www.smhi.se/download/18.78f4b4b41a0f1235dbe61df/1794929147282/uppsala_tm_1722_2025.zip> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+    dct:issued "2026-01-09"^^xsd:date ;
+    # No publisher version number: the file date stands for the version.
+    dcat:version "2026-01-09"^^xsd:token ;
+    :downloadedOn "2026-12-24"^^xsd:date ;
+    :localPath "data/raw/uppsala_tm_1722_2025.zip"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "42471851385d447f78d1709898b0c12787a0267ffd43ecca61d66d12f23fdc07"^^xsd:hexBinary
+    ] .

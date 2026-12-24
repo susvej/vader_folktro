@@ -1,0 +1,53 @@
+# Raw dataset: Uppsala daily precipitation from 1836, SMHI open data, station 97520,
+# parameter 5, corrected archive. Data sheet D, research/smhi-series/smhi-series.md. The
+# file stays a file (data/raw/, spike 2.1, A-05); only its description is in the graph.
+#
+# Quality-controlled but not homogenised; the station moved in December 1997, and
+# Y-flagged values (suspect or aggregated) cluster in 1960-1989.
+#
+# To refresh: download the corrected archive again, update the distribution below
+# (download date, version, checksum) and run the pipeline (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:uppsala-precipitation-97520
+    a dcat:Dataset ;
+    dct:title "SMHI öppna data: nederbörd per dygn, station 97520 Uppsala, från 1836"@sv ,
+        "SMHI open data: daily precipitation, station 97520 Uppsala, from 1836"@en ;
+    dct:description "Nederbördsmängd per dygn (06–06 UTC) i mm med kvalitetskod (G kontrollerad och godkänd, Y misstänkt eller aggregerad), kvalitetskontrollerade historiska data från 1836-01-01. Inte homogeniserad; stationen flyttades i december 1997."@sv ,
+        "Daily precipitation total (06–06 UTC) in mm with a quality code (G checked and approved, Y suspect or aggregated), quality-controlled history from 1836-01-01. Not homogenised; the station moved in December 1997."@en ;
+    dct:publisher agent:smhi ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    # SMHI's general page for downloading observations; there is no human-readable page
+    # for one station (checked 2026-12-24).
+    dcat:landingPage <https://www.smhi.se/data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/> ;
+    dct:spatial place:uppsala ;
+    :creditText "Källa: SMHI öppna data, station 97520 Uppsala, nederbörd. Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: medelvärde per kalenderdag av dygnsnederbörden över alla år med värde, med både G- och Y-märkta värden. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: mean per calendar day of the daily precipitation over every year with a value, with both G- and Y-flagged values. The raw data are unchanged."@en ;
+    dcat:distribution dataset:uppsala-precipitation-97520-2026-12-24 .
+
+dataset:uppsala-precipitation-97520-2026-12-24
+    a dcat:Distribution ;
+    dct:title "Station 97520, parameter 5, corrected-archive (nedladdad 2026-12-24)"@sv ,
+        "Station 97520, parameter 5, corrected-archive (downloaded 2026-12-24)"@en ;
+    dcat:accessURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/97520.json> ;
+    dcat:downloadURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/97520/period/corrected-archive/data.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    # No publisher version: the download date stands for the version.
+    dcat:version "2026-12-24"^^xsd:token ;
+    :downloadedOn "2026-12-24"^^xsd:date ;
+    :localPath "data/raw/smhi-p5-97520-corrected-archive.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "8b84785b2f1fde9cc672eef98e1ace42a26ace74cf3c934f0a1fa0c793c2f606"^^xsd:hexBinary
+    ] .

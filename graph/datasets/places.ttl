@@ -1,0 +1,45 @@
+# Places the weather datasets describe (their features of interest) and the
+# publishers and authors of those datasets (story 5.1, FR-KG-09, FR-KG-11).
+# The datasets themselves are in the other files of graph/datasets/.
+
+@prefix place:  <https://example.org/vaderlore/place/> .
+@prefix agent:  <https://example.org/vaderlore/agent/> .
+@prefix sosa:   <http://www.w3.org/ns/sosa/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+
+# --- Places (features of interest of the derived results) --------------------------------
+
+place:uppsala
+    a sosa:FeatureOfInterest ;
+    rdfs:label "Uppsala"@sv , "Uppsala"@en ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q25286> .
+
+place:stockholm
+    a sosa:FeatureOfInterest ;
+    rdfs:label "Stockholm"@sv , "Stockholm"@en ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q1754> .
+
+# --- Publishers ----------------------------------------------------------------------------
+
+agent:smhi
+    a prov:Agent , prov:Organization ;
+    rdfs:label "SMHI (Sveriges meteorologiska och hydrologiska institut)"@sv ,
+        "SMHI (Swedish Meteorological and Hydrological Institute)"@en ;
+    rdfs:seeAlso <https://www.smhi.se/> .
+
+agent:bolin-centre
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Bolincentret för klimatforskning, Stockholms universitet"@sv ,
+        "Bolin Centre for Climate Research, Stockholm University"@en ;
+    rdfs:seeAlso <https://bolin.su.se/> .
+
+# --- Authors of the long temperature series -------------------------------------------------
+
+agent:hans-bergstrom
+    a prov:Agent , prov:Person ;
+    rdfs:label "Hans Bergström"@sv , "Hans Bergström"@en .
+
+agent:anders-moberg
+    a prov:Agent , prov:Person ;
+    rdfs:label "Anders Moberg"@sv , "Anders Moberg"@en .
