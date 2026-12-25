@@ -5,21 +5,79 @@
 """Spike 6 merge: digests/extract-*.jsonl + digests/events.jsonl ->
 sayings.jsonl (attestations), unique-sayings.jsonl, counts.md, day-coverage.csv.
 
-Run from the run folder:  uv run --no-project --with rapidfuzz python -I scripts/merge.py .
+Run from the run folder:
+    uv run --no-project --with rapidfuzz --with numpy python -I scripts/merge.py . [--fresh]
+
+Append mode (default when sayings.jsonl exists; story 3.4). The graph's saying IDs hash a
+row's unique_id and slug the text of its group's lowest-id row (story 3.1), so stored ids
+must never move:
+
+* every stored row of sayings.jsonl is written back byte for byte, in its place;
+* the stored digests are re-read and must still give exactly the stored rows (count and
+  content); if one does not, the merge stops, names the file and writes nothing;
+* digest files not named in sayings.jsonl are new: their rows get ids after the highest
+  stored id, in sorted file order;
+* the grouping runs over stored + new rows as before; then each new row takes stored ids
+  where its fresh group holds stored rows (the lowest-id stored row's id; so a new row
+  that bridges two stored groups joins the lower one, and the stored groups stay apart),
+  else the next free id. The unique id is decided first, from the fresh unique group;
+  a new row then takes the stored variant of its fresh variant group only when that
+  variant belongs to the same unique saying, otherwise a new variant id; a new row in a
+  stored unique saying takes that saying's motif. So nesting is kept (one unique per
+  variant, one motif per unique).
+
+--fresh re-merges everything from the digests and renumbers (spike 6 behaviour).
+WARNING: --fresh renumbers every row, variant, unique and motif id, so the next
+vaderlore-import renames every saying and attestation IRI in graph/sayings/sv/.
+counts.md is left alone when nothing in it but the generation date would change.
 """
-import json, re, sys, unicodedata, collections, pathlib, datetime
+import json, re, sys, unicodedata, collections, pathlib, datetime, argparse
 from rapidfuzz import fuzz
 from rapidfuzz.process import cdist
 import numpy as np
 
-ROOT = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
+_ap = argparse.ArgumentParser()
+_ap.add_argument("root", nargs="?", default=".")
+_ap.add_argument("--fresh", action="store_true", help="re-merge from the digests and renumber every id; WARNING: the next "
+                 "vaderlore-import then renames every saying and attestation IRI in graph/sayings/sv/")
+ARGS = _ap.parse_args()
+ROOT = pathlib.Path(ARGS.root)
 DIG = ROOT / "digests"
+SAYINGS = ROOT / "sayings.jsonl"
+APPEND = SAYINGS.exists() and not ARGS.fresh
+
+def die(msg):
+    print(f"merge: {msg}; nothing written", file=sys.stderr)
+    sys.exit(2)
 
 # ---------------------------------------------------------------- load
+stored, stored_lines, stored_count = [], [], collections.Counter()
+if APPEND:
+    stored_lines = [l.rstrip("\r\n") for l in SAYINGS.read_text(encoding="utf8").splitlines() if l.strip()]
+    stored = [json.loads(l) for l in stored_lines]
+    file_order = []
+    for n, s in enumerate(stored):
+        if s.get("id") != f"a{n:05d}":
+            die(f"stored row {n + 1} has id {s.get('id')!r}, expected a{n:05d}")
+        f = s.get("digest_file") or ""
+        if not file_order or file_order[-1] != f:
+            if f in file_order:
+                die(f"stored rows of {f} are not contiguous")
+            file_order.append(f)
+        stored_count[f] += 1
+    for f in file_order:
+        if not (DIG / f).exists():
+            die(f"stored digest {f} is missing")
+    new_files = [p.name for p in sorted(DIG.glob("extract-*.jsonl")) if p.name not in stored_count]
+    paths = [DIG / f for f in file_order] + [DIG / f for f in new_files]
+else:
+    paths = sorted(DIG.glob("extract-*.jsonl")) + [DIG / "events.jsonl"]
+
 rows = []
-for p in sorted(DIG.glob("extract-*.jsonl")) + [DIG / "events.jsonl"]:
+for p in paths:
     if not p.exists():
         continue
+    got = 0
     for i, line in enumerate(p.open(encoding="utf8"), 1):
         if line.strip():
             try:
@@ -28,6 +86,10 @@ for p in sorted(DIG.glob("extract-*.jsonl")) + [DIG / "events.jsonl"]:
                 print(f"skip bad json {p.name}:{i}", file=sys.stderr); continue
             r["_file"] = p.name
             rows.append(r)
+            got += 1
+    if APPEND and p.name in stored_count and got != stored_count[p.name]:
+        die(f"stored digest {p.name} has {got} rows, sayings.jsonl holds {stored_count[p.name]} from it")
+N0 = len(stored)
 
 SOURCE_LANG_FIX = {}
 OLD_STYLE_SOURCES = {"bondepraktikan-1662": "Julian (Sweden 1662: +10 days to Gregorian)",
@@ -91,6 +153,22 @@ for n, r in enumerate(rows):
         r["precision"] = "month" if r.get("month") else "none"
     if r.get("precision") in ("month",) and not r.get("month"):
         r["precision"] = "none"
+
+def public(r):
+    r2 = {k: v for k, v in r.items() if not k.startswith("_")}
+    r2["digest_file"] = r["_file"]
+    return r2
+
+GROUP_KEYS = ("variant_id", "unique_id", "motif_id")
+if APPEND:   # the stored digests must still give exactly the stored rows
+    bad = collections.Counter()
+    for n in range(N0):
+        s = {k: v for k, v in stored[n].items() if k not in GROUP_KEYS}
+        if public(rows[n]) != s:
+            bad[stored[n]["digest_file"]] += 1
+    if bad:
+        die("stored rows of sayings.jsonl no longer match what the digests plus merge's derivation give "
+            "(a digest was edited, or the derivation code changed): " + ", ".join(f"{f} ({k} rows differ)" for f, k in sorted(bad.items())))
 
 # ---------------------------------------------------------------- unique sayings (within language)
 parent = list(range(len(rows)))
@@ -206,22 +284,75 @@ for i, v in variant_of.items():
     uid_of[i] = ukey[k]
 motif_by_variant = motif_of
 motif_of = {u: k[0] for k, u in ukey.items()}
+
+# ---------------------------------------------------------------- append: keep stored ids, reconcile new rows
+APPEND_STATS = {}
+if APPEND:
+    s_var = {n: stored[n]["variant_id"] for n in range(N0) if stored[n].get("variant_id")}
+    s_uid = {n: stored[n]["unique_id"] for n in range(N0) if stored[n].get("unique_id")}
+    s_vu, s_um = {}, {}
+    for n in range(N0):
+        if n in s_uid:
+            s_vu.setdefault(s_var[n], s_uid[n])
+            s_um.setdefault(s_uid[n], stored[n]["motif_id"])
+    low_v, low_u, low_m = {}, {}, {}      # fresh group -> its lowest stored row
+    for n in range(N0):
+        if n in variant_of and n in s_var:
+            low_v.setdefault(variant_of[n], n)
+            low_u.setdefault(uid_of[n], n)
+            low_m.setdefault(motif_of[uid_of[n]], n)
+    def nxt(ids):
+        return max((int(x[1:]) for x in ids), default=-1) + 1
+    next_v, next_u, next_m = nxt(s_var.values()), nxt(s_uid.values()), nxt(s_um.values())
+    new_v, new_u, new_m = {}, {}, {}
+    f_var, f_uid, f_motif = variant_of, uid_of, motif_of
+    variant_of, uid_of, motif_of = dict(s_var), dict(s_uid), dict(s_um)
+    joined = set()
+    for i in range(N0, len(rows)):          # in row-id order, so new ids follow the lowest new row
+        if i not in f_var:
+            continue
+        fv, fu = f_var[i], f_uid[i]
+        # unique id first: the lowest stored row of the fresh unique group decides (the lower group wins)
+        if fu in low_u:
+            U = s_uid[low_u[fu]]
+        else:
+            U = new_u.setdefault(fu, f"u{next_u + len(new_u):05d}")
+        # a stored variant only when it lies in that unique saying; else a new variant id
+        if fv in low_v and s_vu[s_var[low_v[fv]]] == U:
+            V = s_var[low_v[fv]]
+        else:
+            V = new_v.setdefault(fv, f"u{next_v + len(new_v):05d}")
+        if U not in motif_of:
+            fm = f_motif[fu]
+            motif_of[U] = stored[low_m[fm]]["motif_id"] if fm in low_m else new_m.setdefault(fm, f"m{next_m + len(new_m):05d}")
+        if U in s_um:
+            joined.add(i)
+        variant_of[i], uid_of[i] = V, U
+    # rows in the order a fresh merge lists them (by variant group, then row), which
+    # fixes the order of each unique saying's attestations in unique-sayings.jsonl
+    vmin = {}
+    for i in sorted(variant_of):
+        vmin.setdefault(variant_of[i], i)
+    uid_of = {i: uid_of[i] for i in sorted(uid_of, key=lambda i: (vmin[variant_of[i]], i))}
+    APPEND_STATS = {"stored": N0, "new": len(rows) - N0, "joined_stored": len(joined),
+                    "new_variants": len(new_v), "new_unique": len(new_u), "new_motifs": len(new_m)}
+
 reps = {}
 for i, u in sorted(uid_of.items()):
     reps.setdefault(u, i)
 ulist = sorted(reps)
 
 # ---------------------------------------------------------------- write attestations
-out_rows = []
-for i, r in enumerate(rows):
-    r2 = {k: v for k, v in r.items() if not k.startswith("_")}
+out_lines = list(stored_lines)              # stored rows byte for byte, never re-serialised
+for i in range(N0, len(rows)):
+    r2 = {k: v for k, v in rows[i].items() if not k.startswith("_")}
     r2["variant_id"] = variant_of.get(i, "")
     r2["unique_id"] = uid_of.get(i, "")
     r2["motif_id"] = motif_of.get(uid_of.get(i, ""), "")
-    r2["digest_file"] = r["_file"]
-    out_rows.append(r2)
-with (ROOT / "sayings.jsonl").open("w", encoding="utf8") as f:
-    for r in out_rows: f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    r2["digest_file"] = rows[i]["_file"]
+    out_lines.append(json.dumps(r2, ensure_ascii=False))
+with SAYINGS.open("w", encoding="utf8") as f:
+    for line in out_lines: f.write(line + "\n")
 
 # unique sayings
 U = []
@@ -350,5 +481,12 @@ with (ROOT / "day-coverage.csv").open("w", encoding="utf8") as f:
         f.write(f"{d:%m-%d},{d.month},{d.day},{len(us)},{sum(1 for u in us if u.get('lang')=='sv')},"
                 f"{'|'.join(sorted({u.get('lang','') for u in us}))},{'|'.join(u['unique_id'] for u in us[:5])}\n")
 
-(ROOT / "counts.md").write_text("\n".join(L), encoding="utf8")
+COUNTS = ROOT / "counts.md"
+text = "\n".join(L)
+def body(t): return t.split("\n", 1)[1] if "\n" in t else ""
+old = COUNTS.read_text(encoding="utf8") if COUNTS.exists() else None
+if old is None or body(old) != body(text):   # keep the old file (and its date) when only the date would change
+    COUNTS.write_text(text, encoding="utf8")
 print(f"rows {len(rows)} sayings {len(S)} weather {len(Sw)} unique {len(Uw)} motifs {len(motifs_w)} days {len(covered)}")
+if APPEND:
+    print("append: " + ", ".join(f"{k} {v}" for k, v in APPEND_STATS.items()))

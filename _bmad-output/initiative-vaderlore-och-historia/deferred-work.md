@@ -25,3 +25,6 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-swedish-sayings-are-in-the-graph-with-attestations-day-names-observable-flag-and-class-plan.md`
   summary: The importer deletes any file in graph/sources/ that carries its generated header and is not in the current run; story 3.2 must not reuse that header for its own sources without per-importer ownership.
   evidence: Story 3.1 review pass 2, triage row 21; `write` keys removal only on the header constant.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-the-unread-pools-are-mined-wander-s-commentary-the-rest-of-f-plan.md`
+  summary: merge.py's append mode refuses a corrected stored digest or a new event in events.jsonl (row counts must match), so the only way to apply one is `--fresh`, which renumbers every id and renames every saying IRI in the graph; add an id-keeping path (e.g. carry ids over by digest file and row position, or by text) before such a fix is needed.
+  evidence: Story 3.4 review pass 1, triage row 2; the old feast/date conflicts listed above are such digest fixes.

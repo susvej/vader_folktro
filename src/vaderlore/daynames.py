@@ -1,11 +1,13 @@
 """Old Swedish day names by modern date (FR-CNT-07), and the names of movable feasts.
 
 ``DAY_NAMES`` holds, for every fixed month and day that occurs in the Swedish rows of
-spike 6 (122 dates), the name in force just before the name-day reform of 1901: its
-märkesdag where it has one, otherwise the saint or name(s) the almanac gave the day in
-1900.
+spike 6 and story 3.4 (131 dates), the name in force just before the name-day reform of
+1901: its märkesdag where it has one, otherwise the saint or name(s) the almanac gave the
+day in 1900.
 
-Source, checked 2026-12-25: Swedish Wikipedia's article for each date
+Source, checked 2026-12-25 (also for the 9 dates story 3.4 added: 16 februari, 1 and 17
+mars, 6 april, 19 maj, 6 juni, 18 juli, 25 augusti, 30 september; some of those articles
+title the section "Dagens namn"): Swedish Wikipedia's article for each date
 (https://sv.wikipedia.org/wiki/<dag>_<månad>, e.g. https://sv.wikipedia.org/wiki/27_juli),
 section "Namnsdagar – I den svenska almanackan", list "Föregående i kronologisk ordning",
 the entry for the period that includes 1900. That entry can join names that followed
@@ -59,8 +61,10 @@ DAY_NAMES: dict[tuple[int, int], str] = {
     (2, 4): 'Ansgarius',
     (2, 6): 'Dorotea',
     (2, 15): 'Sigfrid',
+    (2, 16): 'Juliana',  # replaced by Julia in 1901
     (2, 22): 'Peter Katt',  # märkesdag; almanac before 1901: Petrus Cathedraticus
     (2, 24): 'Mattias',  # almanac before 1901: Mattias och (vart fjärde år) Skottdagen
+    (3, 1): 'Albin',  # replaced Albinus in 1830
     (3, 4): 'Adrian',
     (3, 6): 'Ebba',
     (3, 7): 'Perpetua',  # before 1901: Felicitas had gone; Thomas av Aquino went when Perpetua returned
@@ -68,6 +72,7 @@ DAY_NAMES: dict[tuple[int, int], str] = {
     (3, 9): 'Fyrtio martyrer',
     (3, 11): 'Vindicianus',  # also Vindician; Rosina went in the 1600s
     (3, 12): 'Viktoria',
+    (3, 17): 'Gertrud',
     (3, 19): 'Josef',
     (3, 20): 'Joakim',
     (3, 21): 'Benedictus och Bengt',  # almanac before 1901: Benedictus eller Benediktus och Bengt
@@ -76,6 +81,7 @@ DAY_NAMES: dict[tuple[int, int], str] = {
     (3, 25): 'Vårfrudagen',  # märkesdag; almanac before 1901: Marie bebådelsedag
     (4, 4): 'Ambrosius',
     (4, 5): 'Irenes och Irene',
+    (4, 6): 'Vilhelm',  # replaced Sixtus in 1721
     (4, 12): 'Julius',
     (4, 13): 'Justinus',
     (4, 14): 'Tiburtiusdagen',  # märkesdag; almanac before 1901: Tiburtius
@@ -91,8 +97,10 @@ DAY_NAMES: dict[tuple[int, int], str] = {
     (5, 13): 'Servatius',
     (5, 14): 'Korona',  # also Corona; Kristian (1660s) and Cornelia (1790s) went earlier
     (5, 18): 'Eriksmässa',  # märkesdag; almanac before 1901: Erik
+    (5, 19): 'Potentia',  # almanac before 1901: Potentia eller Potentiana
     (5, 25): 'Urbanus',
     (6, 1): 'Nikodemus',
+    (6, 6): 'Gustav',  # almanac before 1901: Gustav eller Gustaf; the national day (flag day from 1916) is later than 1901
     (6, 8): 'Salomon',
     (6, 10): 'Svante',
     (6, 12): 'Eskil',  # almanac before 1901: Eskil eller Escillus
@@ -108,6 +116,7 @@ DAY_NAMES: dict[tuple[int, int], str] = {
     (7, 7): 'Klas',
     (7, 8): 'Kilian',
     (7, 10): 'Canutus',
+    (7, 18): 'Fredrik',
     (7, 19): 'Sara',
     (7, 20): 'Margareta',
     (7, 22): 'Magdalena',  # Maria Magdalena shortened before 1901
@@ -129,10 +138,12 @@ DAY_NAMES: dict[tuple[int, int], str] = {
     (8, 22): 'Henrietta',
     (8, 23): 'Zakeus',
     (8, 24): 'Bartelsmässa',  # märkesdag; almanac before 1901: Bartolomeus
+    (8, 25): 'Lovisa',  # replaced Ludowicus in 1750
     (9, 1): 'Egidius',  # Gideon (1700s) and Gillis (1790s) went earlier
     (9, 18): 'Metodius',
     (9, 23): 'Tekla',  # Tage (1790s) went earlier
     (9, 29): 'Mickelsmäss',  # märkesdag; almanac before 1901: Mikael
+    (9, 30): 'Hieronymus',  # replaced by Helge in 1901
     (10, 1): 'Remigius',
     (10, 5): 'Placidus',
     (10, 7): 'Birgitta',  # Brita (1790s) went earlier

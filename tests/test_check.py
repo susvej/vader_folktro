@@ -4,6 +4,7 @@ shapes in graph/shapes/."""
 
 from pathlib import Path
 
+import re
 import shutil
 
 import pytest
@@ -124,9 +125,12 @@ def test_incomplete_attestation_fails_naming_the_node(fixture, missing):
 def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
-    assert capsys.readouterr().out.startswith(
-        "OK: 2646 sayings, 3585 attestations, 68 sources, 3 verdicts, 17 events, 2 climate periods"
-    )
+    out = capsys.readouterr().out
+    m = re.match(r"OK: (\d+) sayings, (\d+) attestations, ", out)
+    assert m, out
+    # story 3.1 had 2,646 sayings and 3,585 attestations; story 3.4 and later only add
+    assert int(m[1]) >= 2646 and int(m[2]) >= 3585
+    assert ", 3 verdicts, 17 events, 2 climate periods" in out
 
 
 def test_real_graph_variants_are_symmetric():
@@ -882,7 +886,7 @@ def test_real_imported_sayings_each_have_a_class_flag_and_located_attestation():
     loaded = load()
     g, v = loaded.data, vocab(loaded.base)
     imported = [s for s in g.subjects(RDF.type, v.Saying) if g.value(s, v.extractedBy) is not None]
-    assert len(imported) == 2644
+    assert len(imported) >= 2644  # 2,644 in story 3.1; story 3.4 and later only add
     for saying in imported:
         assert len(list(g.objects(saying, v.hasTestabilityClass))) == 1
         assert len(list(g.objects(saying, v.observable))) == 1

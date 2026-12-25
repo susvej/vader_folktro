@@ -1,5 +1,9 @@
 """Tests for the importer of Swedish sayings (story 3.1): the I/O matrix rows on the real
-spike 6 input, plus resolution rules, determinism and the generated-file guard."""
+spike 6 input, plus resolution rules, determinism and the generated-file guard.
+
+Story 3.4 appended rows to ``sayings.jsonl`` (ids above ``a18410``) and kept every stored
+row. The 3.1 count tests read only the stored rows (``result_31``), so they still test
+story 3.1 unchanged; the 3.4 test checks the full file."""
 
 import json
 from pathlib import Path
@@ -17,11 +21,22 @@ from vaderlore.import_sayings import (
 V = vocab(PLACEHOLDER_BASE)
 SV_DIR = GRAPH_DIR / "sayings" / "sv"
 SJUSOVARE_UID = "u03714"
+LAST_31_ROW = 18410  # the highest row id of story 3.1's input (a18410)
+
+
+def rows_31(rows):
+    return [r for r in rows if int(r["id"][1:]) <= LAST_31_ROW]
 
 
 @pytest.fixture(scope="module")
 def result():
     return resolve(read_rows(DEFAULT_INPUT))
+
+
+@pytest.fixture(scope="module")
+def result_31():
+    """The import of story 3.1's rows only (the stored rows before story 3.4 appended)."""
+    return resolve(rows_31(read_rows(DEFAULT_INPUT)))
 
 
 def by_uid(result, uid):
@@ -39,8 +54,8 @@ def row(**kw):
 
 # --- FR-CNT-05 / FR-CNT-07: the Sjusovare saying --------------------------------------------
 
-def test_sjusovare_is_one_saying_with_81_attestations(result):
-    s = by_uid(result, SJUSOVARE_UID)
+def test_sjusovare_is_one_saying_with_81_attestations(result_31):
+    s = by_uid(result_31, SJUSOVARE_UID)
     assert len(s.attestations) == 81
     assert s.month_day == (7, 27) and s.day_name == "Sjusovaredagen"  # majority: 80 of 81 dated
     assert s.testability == "historical-data"
@@ -55,7 +70,7 @@ def test_sjusovare_file_in_the_graph(result):
     assert g.value(node, V.dayName) == Literal("Sjusovaredagen", lang="sv")
     assert str(g.value(node, V.calendarDay)) == "--07-27"
     atts = list(g.subjects(V.attests, node))
-    assert len(atts) == 81
+    assert len(atts) == len(s.attestations) >= 81  # 81 in story 3.1, more after story 3.4
     for att in atts:
         assert g.value(att, V.hasSource) is not None
         assert g.value(att, V.locator) is not None
@@ -89,24 +104,38 @@ def test_row_from_a_source_not_cleared_is_skipped_and_reported(result):
     assert "a00052 (aasen-1881" in report
 
 
-def test_folke_rows_with_no_year_are_kept_without_a_year_and_reported(result):
+def test_folke_rows_with_no_year_are_kept_without_a_year_and_reported(result_31):
     """Plan change log (owner, 2026-12-25): a saying is never left out for lack of a date."""
-    assert len(result.no_year) == 6
-    assert {r["source"] for r in result.no_year} == {"isof-folke-weather"}
-    kept = {r["id"] for r in result.no_year}
-    atts = [a for s in result.sayings for a in s.attestations if a.row["id"] in kept]
+    assert len(result_31.no_year) == 6
+    assert {r["source"] for r in result_31.no_year} == {"isof-folke-weather"}
+    kept = {r["id"] for r in result_31.no_year}
+    atts = [a for s in result_31.sayings for a in s.attestations if a.row["id"] in kept]
     assert len(atts) == 6 and all(a.year is None for a in atts)
-    saying = next(s for s in result.sayings if any(a.row["id"] in kept for a in s.attestations))
+    saying = next(s for s in result_31.sayings if any(a.row["id"] in kept for a in s.attestations))
     text = saying_turtle(saying)
     assert ":attestedDate" not in text and ":locator" in text
     report = (SV_DIR / "import-report.md").read_text(encoding="utf-8")
     assert "record sls01648" in report
 
 
-def test_counts(result):
-    assert result.rows_taken == 3584
-    assert len(result.sayings) == 2644  # 2,645 unique, less the 1 Aasen singleton
-    assert sum(len(s.attestations) for s in result.sayings) == 3583
+def test_counts(result_31):
+    assert result_31.rows_taken == 3584
+    assert len(result_31.sayings) == 2644  # 2,645 unique, less the 1 Aasen singleton
+    assert sum(len(s.attestations) for s in result_31.sayings) == 3583
+
+
+def test_appended_rows_keep_every_stored_saying_id(result, result_31):
+    """Story 3.4: the full file imports with every 3.1 saying ID unchanged, and more sayings."""
+    old = {s.unique_id: s.id for s in result_31.sayings}
+    new = {s.unique_id: s.id for s in result.sayings}
+    assert all(new.get(u) == sid for u, sid in old.items())
+    assert len(result.sayings) > 2644
+    # attestation IDs of the stored rows are unchanged too
+    old_atts = {a.id for s in result_31.sayings for a in s.attestations}
+    assert old_atts <= {a.id for s in result.sayings for a in s.attestations}
+    # new rows from the Swedish pools of story 3.4 (Folke and Korp) are in the import
+    added = {a.source for s in result.sayings for a in s.attestations if int(a.row["id"][1:]) > LAST_31_ROW}
+    assert {"isof-folke-weather", "korp-fragelistor-weather"} <= added
 
 
 # --- Licences (INV-2, plan change log 2026-12-25) -------------------------------------------
@@ -182,9 +211,10 @@ def test_day_names():
 
 def test_every_fixed_date_in_the_swedish_rows_has_a_day_name():
     rows = read_rows(DEFAULT_INPUT)
-    dates = {(r["month"], r["day"]) for r in rows if r.get("lang") == "sv" and r.get("month") and r.get("day")}
-    assert len(dates) == 122
-    assert dates <= set(DAY_NAMES)
+    def dates(rs):
+        return {(r["month"], r["day"]) for r in rs if r.get("lang") == "sv" and r.get("month") and r.get("day")}
+    assert len(dates(rows_31(rows))) == 122  # story 3.1
+    assert dates(rows) <= set(DAY_NAMES)  # every date, also those story 3.4 added
 
 
 def test_fixed_date_not_in_the_table_stops_the_import(tmp_path):

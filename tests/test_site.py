@@ -368,10 +368,10 @@ def test_kyndelsmass_page_shows_day_name_date_attestation_flag_and_class(site):
     assert "ännu inte granskat av en person" in content
 
 
-def test_sjusovare_page_shows_day_name_date_and_81_attestations(site):
+def test_sjusovare_page_shows_day_name_date_and_its_attestations(site):
     content = read(site / "saying" / SJUSOVARE / "index.html")
     assert "<dt>Dag</dt><dd>Sjusovaredagen, 27 juli</dd>" in content
-    assert content.count("<blockquote>") == 81
+    assert content.count("<blockquote>") >= 81  # 81 in story 3.1, 99 after story 3.4
     assert "visa sidan" in content  # the Hildebrandsson page image
 
 
