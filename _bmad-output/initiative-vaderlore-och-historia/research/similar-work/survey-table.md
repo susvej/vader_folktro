@@ -2,7 +2,7 @@
 title: 'RT-01 survey table: works that collect, explain or test weather sayings'
 ticket: spike-how-far-have-others-already-tested-weather-sayings (id 1)
 accessed: 2026-12-23
-status: tiers proposed, awaiting confirmation
+status: tiers confirmed by the builder 2026-12-23
 ---
 
 # Survey table: prior work on weather sayings
@@ -24,7 +24,7 @@ This table lists every work the survey actually examined. Works seen only in sea
 - We copy **no text and no photos** from any work. Nothing was copied into these research files: every verdict is paraphrased.
 - The last two columns give the specifics, including any licence statement actually seen on the work.
 
-"Confirmed by" is left for the builder (or Kerstin) to fill in.
+"Confirmed by": the builder confirmed all 43 proposed tiers unchanged on 2026-12-23. G4's conditional drop to T2 still stands until the Malberg library copy is read.
 
 ## Swedish
 
@@ -104,6 +104,6 @@ Not read: Freier (1992), Dolan (1988), Forrester (1957/1981), Allaby (2002) and 
 | G7 | Matczak, Graczyk, Choryński, Pińskwar & Takács, "Temperature Forecast Accuracies of Polish Proverbs", *Weather, Climate, and Society* (AMS), 2020 | https://doi.org/10.1175/WCAS-D-19-0086.1 | en (Polish proverbs) | peer-reviewed paper | More than 2,000 proverbs collected; 28 temperature proverbs tested against 20 stations, 1951–2012, with Heidke skill scores. The best are fulfilled in up to 79 % of cases; accuracy falls over time. **Data.** Abstract read; full text paywalled. | **T1**: peer-reviewed primary data analysis. **The method model for E4.** | Susanne, 2026-12-23 | Cite and link. Describe the method in our own words. | Full text, tables, figures (closed access) |
 
 **Counts:** 43 works examined: 6 Swedish, 10 Danish/Norwegian/Finnish, 20 English (8 of them from rounds 3–4), 7 German or peer-reviewed. SV1 bundles SMHI's 7 data articles into one row.
-- Proposed T1: 16. Of these, G4 is provisional, and only SV1, E3, E6, E7 and G7 give their verdicts on a data basis.
-- Proposed T2: 7.
-- Proposed T3: 20.
+- Confirmed T1: 16. Of these, G4 is provisional, and only SV1, E3, E6, E7 and G7 give their verdicts on a data basis.
+- Confirmed T2: 7.
+- Confirmed T3: 20.

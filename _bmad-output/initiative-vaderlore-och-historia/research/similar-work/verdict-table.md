@@ -13,7 +13,8 @@ This table lists every saying that received an external verdict from a work in [
 - **Basis**:
   - **data** = the work shows or reports its own analysis of observations;
   - **citation** = it refers to someone else's study;
-  - **assertion** = it states the verdict, perhaps with a physical explanation, but shows no evidence.
+  - **assertion** = it states the verdict, perhaps with a physical explanation, but shows no evidence;
+  - **none** = the work lists the saying but gives no verdict (kept for completeness).
 - **Read**: ✔ means read on the page itself. *snippet* means seen only in a search summary or secondary report. A snippet row must be re-read before it is used as an external verdict.
 - All rows were accessed on **2026-12-23**. Wording of the sayings is limited to the saying itself; no other text was copied.
 
@@ -113,8 +114,8 @@ Grouped by saying so agreement and disagreement are visible.
 | Saying | Work | Verdict | Basis (evidence) | Read | Accessed |
 |---|---|---|---|---|---|
 | Märkesdag rules as a class (e.g. "Som mörkret är på Sjusovaredagen, blifver det i sju veckor"; 25 March; 25 July) | SV2 SMHI | Stämmer inte as a class (hard to square with science); **no single rule tested** | assertion | ✔ | 2026-12-23 |
-| Weekday sayings as a class | SV5 Hildebrandsson 1894 | Stämmer inte (meaningless) | reasoning | ✔ | 2026-12-23 |
-| "Mycket snö — mycket hö"; "Våt och kall vår — ger ett godt äringsår" | SV5 Hildebrandsson 1894 | Stämmer (plausible from crop needs) | agronomic reasoning | ✔ | 2026-12-23 |
+| Weekday sayings as a class | SV5 Hildebrandsson 1894 | Stämmer inte (meaningless) | assertion: reasoning | ✔ | 2026-12-23 |
+| "Mycket snö — mycket hö"; "Våt och kall vår — ger ett godt äringsår" | SV5 Hildebrandsson 1894 | Stämmer (plausible from crop needs) | assertion: agronomic reasoning | ✔ | 2026-12-23 |
 | Kall vinter ger varm sommar | SV3 SVT | Stämmer inte | assertion (agrees with SV1's data) | ✔ | 2026-12-23 |
 | Fruntimmersveckan | SV3 SVT | Stämmer inte | assertion (agrees with SV1's data) | ✔ | 2026-12-23 |
 | Syvsoverdag (27 June): weather or rain for 7 weeks ("Regner det syvsoverdagen…") | N3 Yr 2010 | Stämmer inte | assertion | ✔ | 2026-12-23 |
@@ -138,28 +139,28 @@ None of these works uses data. They add the 1903 Weather Bureau position, a syst
 | Animal, bird and plant forecasters, including groundhog/Candlemas | E13 Garriott 1903 | Stämmer inte (behaviour reflects present or past weather) | assertion, appeals to "investigation" | ✔ | 2026-12-23 |
 | Saints' days (St Swithin), weekdays, month proverbs | E13 Garriott 1903 | Stämmer inte, except where they just describe normal seasonal weather | assertion | ✔ | 2026-12-23 |
 | Wind-direction sayings (veering and backing) | E13 Garriott 1903 | Stämmer delvis (largely consistent with pressure systems, some only for certain directions) | assertion + physics | ✔ | 2026-12-23 |
-| Cirrus from SW–NW → rain | E13 Garriott 1903 | Stämmer (rain typically 18–36 h later; station observers say 24–48 h) | physics + observers' experience | ✔ | 2026-12-23 |
-| Falling barometer → rain, rising → fair | E13 Garriott 1903 | Stämmer | physical/empirical rule, no statistics | ✔ | 2026-12-23 |
+| Cirrus from SW–NW → rain | E13 Garriott 1903 | Stämmer (rain typically 18–36 h later; station observers say 24–48 h) | assertion: physics + observers' experience | ✔ | 2026-12-23 |
+| Falling barometer → rain, rising → fair | E13 Garriott 1903 | Stämmer | assertion: physical/empirical rule, no statistics | ✔ | 2026-12-23 |
 | Halo round sun or moon → rain | E13 Garriott 1903 | Stämmer delvis (linked to approaching storms; timing claims untested) | assertion + optics | ✔ | 2026-12-23 |
-| Humidity signs (rope, salt, hair) | E13 Garriott 1903 | Stämmer (they show present humidity) | physics | ✔ | 2026-12-23 |
-| 153 weather-phenomena proverbs (aggregate) | E14 Whitman 1948 | 87 Stämmer, 23 Stämmer inte, 17 undecided, 26 Går inte att avgöra (no principle applies) | jury of 3 against 272 physical principles; no observations | ✔ (OCR approx.) | 2026-12-23 |
-| Red sky at night / evening red (several variants) | E14 Whitman 1948 | Mostly Stämmer; one red-morning-means-storm variant judged false | principles jury | ✔ (OCR approx.) | 2026-12-23 |
-| Rainbow to windward → foul weather | E14 Whitman 1948 | Stämmer (3 of 4 rainbow proverbs true; evening/morning rainbow undecided) | principles jury | ✔ (OCR approx.) | 2026-12-23 |
-| Ring round the moon → rain; bigger ring, nearer rain | E14 Whitman 1948 | Stämmer | principles jury | ✔ (OCR approx.) | 2026-12-23 |
-| Mackerel sky, "never long wet, never long dry" | E14 Whitman 1948 | Stämmer | principles jury | ✔ | 2026-12-23 |
-| Pale sunset → rain tomorrow | E14 Whitman 1948 | Stämmer | principles jury | ✔ | 2026-12-23 |
-| Equinox winds set the next three months | E14 Whitman 1948 | Stämmer inte | principles jury | ✔ | 2026-12-23 |
-| Summer fog → fair, winter fog → rain | E14 Whitman 1948 | Stämmer (6 of 7 fog proverbs true; dew 1 of 3) | principles jury | ✔ (OCR approx.) | 2026-12-23 |
+| Humidity signs (rope, salt, hair) | E13 Garriott 1903 | Stämmer (they show present humidity) | assertion: physics | ✔ | 2026-12-23 |
+| 153 weather-phenomena proverbs (aggregate) | E14 Whitman 1948 | 87 Stämmer, 23 Stämmer inte, 17 undecided, 26 Går inte att avgöra (no principle applies) | assertion: jury of 3 against 272 physical principles; no observations | ✔ (OCR approx.) | 2026-12-23 |
+| Red sky at night / evening red (several variants) | E14 Whitman 1948 | Mostly Stämmer; one red-morning-means-storm variant judged false | assertion: principles jury | ✔ (OCR approx.) | 2026-12-23 |
+| Rainbow to windward → foul weather | E14 Whitman 1948 | Stämmer (3 of 4 rainbow proverbs true; evening/morning rainbow undecided) | assertion: principles jury | ✔ (OCR approx.) | 2026-12-23 |
+| Ring round the moon → rain; bigger ring, nearer rain | E14 Whitman 1948 | Stämmer | assertion: principles jury | ✔ (OCR approx.) | 2026-12-23 |
+| Mackerel sky, "never long wet, never long dry" | E14 Whitman 1948 | Stämmer | assertion: principles jury | ✔ | 2026-12-23 |
+| Pale sunset → rain tomorrow | E14 Whitman 1948 | Stämmer | assertion: principles jury | ✔ | 2026-12-23 |
+| Equinox winds set the next three months | E14 Whitman 1948 | Stämmer inte | assertion: principles jury | ✔ | 2026-12-23 |
+| Summer fog → fair, winter fog → rain | E14 Whitman 1948 | Stämmer (6 of 7 fog proverbs true; dew 1 of 3) | assertion: principles jury | ✔ (OCR approx.) | 2026-12-23 |
 | Groundhog Day / Candlemas | E15 Spencer (NWS/NOAA) | Stämmer inte (no basis in fact) | assertion | ✔ | 2026-12-23 |
 | St Swithin's Day | E15 Spencer | Stämmer inte (no basis in fact) | assertion | ✔ | 2026-12-23 |
 | Halo round sun or moon → rain | E15 Spencer | Stämmer ("frequently right") | assertion + physics | ✔ | 2026-12-23 |
-| Wind-direction sayings ("south wind brings rain", etc.) | E15 Spencer | Går inte att avgöra in general: depends on location (they flip across mountains and between coasts) | physics (orography, moisture source) | ✔ | 2026-12-23 |
-| "A year of snow, crops will grow" | E15 Spencer; E10 Almanac | Stämmer (snow insulates and adds soil moisture) | physics | ✔ | 2026-12-23 |
-| Warm February → later frost damage | E15 Spencer | Stämmer as farming advice, not as a forecast | physics | ✔ | 2026-12-23 |
-| Red sky at night / in morning | E16 NOAA GML | Stämmer delvis (**only in the westerlies, about 30–60°**; reverses in the trade winds) | physics, no data | ✔ | 2026-12-23 |
-| same | E17 SciAm / Sienkiewicz | Stämmer delvis (mid-latitudes; fails when systems move south to north) | expert assertion | ✔ | 2026-12-23 |
+| Wind-direction sayings ("south wind brings rain", etc.) | E15 Spencer | Går inte att avgöra in general: depends on location (they flip across mountains and between coasts) | assertion: physics (orography, moisture source) | ✔ | 2026-12-23 |
+| "A year of snow, crops will grow" | E15 Spencer; E10 Almanac | Stämmer (snow insulates and adds soil moisture) | assertion: physics | ✔ | 2026-12-23 |
+| Warm February → later frost damage | E15 Spencer | Stämmer as farming advice, not as a forecast | assertion: physics | ✔ | 2026-12-23 |
+| Red sky at night / in morning | E16 NOAA GML | Stämmer delvis (**only in the westerlies, about 30–60°**; reverses in the trade winds) | assertion: physics, no data | ✔ | 2026-12-23 |
+| same | E17 SciAm / Sienkiewicz | Stämmer delvis (mid-latitudes; fails when systems move south to north) | assertion: expert | ✔ | 2026-12-23 |
 | same | E18 AOPA | Stämmer delvis (assumes west-to-east movement) | assertion | ✔ | 2026-12-23 |
-| same | E19 BoM | not judged (presented as culture only) | — | ✔ | 2026-12-23 |
+| same | E19 BoM | not judged (presented as culture only) | none (no verdict) | ✔ | 2026-12-23 |
 | Halo round sun or moon → rain | E10 Almanac; E18 AOPA | Stämmer delvis / Stämmer | assertion + physics | ✔ | 2026-12-23 |
 | Dew on the grass → no rain | E18 AOPA | Stämmer | assertion | ✔ | 2026-12-23 |
 | "Clear moon, frost soon" | E19 BoM; E18 AOPA | Stämmer (no insulating cloud) | assertion + physics | ✔ | 2026-12-23 |
@@ -174,44 +175,44 @@ Humphreys judges sayings by physical reasoning. Garriott's station entries are o
 
 | Saying | Work | Verdict | Basis (evidence) | Read | Accessed |
 |---|---|---|---|---|---|
-| "A red sun has water in his eye" | E20 Humphreys 1911 | Stämmer (moist, enlarged dust particles mean rain ingredients) | physics (scattering, Aitken nuclei) | ✔ | 2026-12-23 |
-| Red evening sky → fair (Matthew 16; "Evening red and morning gray…") | E20 Humphreys | Stämmer, largely (little condensation aloft, so rain within 24 h unlikely) | physics | ✔ | 2026-12-23 |
-| Red morning sky → rain | E20 Humphreys | Stämmer (moisture aloft blocked night cooling) | physics | ✔ | 2026-12-23 |
-| Grey evening → rain; grey morning → fair | E20 Humphreys | Stämmer (both) | physics | ✔ | 2026-12-23 |
-| Red-sky sayings (Matthew 16 and seamen's rules) | E13 Garriott | no verdict (listed only) | compilation | ✔ | 2026-12-23 |
-| Halo → bad weather | E20 Humphreys | Stämmer (halo cirrus usually runs ahead of storms) | physics, synoptic reasoning | ✔ | 2026-12-23 |
-| "The bigger the ring, the nearer the wet" | E20 Humphreys | Stämmer delvis (for haloes only, because apparent size tracks cloud height; for coronas it is the reverse) | optics | ✔ | 2026-12-23 |
-| Shrinking corona → rain | E20 Humphreys | Stämmer (larger drops) | physics (diffraction) | ✔ | 2026-12-23 |
-| Moon phase or change of moon controls weather | E20 Humphreys | Stämmer inte (influence negligible) | **observation records** (unspecified) | ✔ | 2026-12-23 |
-| "Clear moon, frost soon" | E20 Humphreys | Stämmer (clear nights cool most; the moon itself is not the cause) | physics | ✔ | 2026-12-23 |
-| "When the stars begin to huddle, the earth will soon become a puddle" | E20 Humphreys | Stämmer, generally (mist hides faint stars) | physics | ✔ | 2026-12-23 |
-| Number of stars inside a lunar halo = days to rain | E20 Humphreys | Stämmer delvis, not trustworthy (read as "fewer stars, nearer rain") | reasoning | ✔ | 2026-12-23 |
-| Flickering stars → rain or snow | E20 Humphreys | Stämmer | physics | ✔ | 2026-12-23 |
-| Wind sayings ("When the wind's in the south…") | E20 Humphreys | Stämmer delvis (local value only, unless combined with the barometer) | reasoning | ✔ | 2026-12-23 |
-| "The higher the clouds, the finer the weather" | E20 Humphreys | Stämmer delvis (stratus and ordinary clouds, not cirrus) | physics | ✔ | 2026-12-23 |
-| "Mackerel scales and mares' tails…" | E20 Humphreys | Stämmer | synoptic reasoning | ✔ | 2026-12-23 |
-| "When clouds appear like rocks and towers…" | E20 Humphreys | Stämmer (showers from convective cumulus) | reasoning | ✔ | 2026-12-23 |
-| "When the clouds are upon the hills, they'll come down by the mills" | E20 Humphreys | Stämmer (orographic lifting) | reasoning | ✔ | 2026-12-23 |
-| "Sound traveling far and wide a stormy day will betide"; "The farther the sight, the nearer the rain" | E20 Humphreys | Stämmer (moist air is more homogeneous) | physics + citation (Tyndall) | ✔ | 2026-12-23 |
+| "A red sun has water in his eye" | E20 Humphreys 1911 | Stämmer (moist, enlarged dust particles mean rain ingredients) | assertion: physics (scattering, Aitken nuclei) | ✔ | 2026-12-23 |
+| Red evening sky → fair (Matthew 16; "Evening red and morning gray…") | E20 Humphreys | Stämmer, largely (little condensation aloft, so rain within 24 h unlikely) | assertion: physics | ✔ | 2026-12-23 |
+| Red morning sky → rain | E20 Humphreys | Stämmer (moisture aloft blocked night cooling) | assertion: physics | ✔ | 2026-12-23 |
+| Grey evening → rain; grey morning → fair | E20 Humphreys | Stämmer (both) | assertion: physics | ✔ | 2026-12-23 |
+| Red-sky sayings (Matthew 16 and seamen's rules) | E13 Garriott | no verdict (listed only) | none (no verdict) | ✔ | 2026-12-23 |
+| Halo → bad weather | E20 Humphreys | Stämmer (halo cirrus usually runs ahead of storms) | assertion: physics, synoptic reasoning | ✔ | 2026-12-23 |
+| "The bigger the ring, the nearer the wet" | E20 Humphreys | Stämmer delvis (for haloes only, because apparent size tracks cloud height; for coronas it is the reverse) | assertion: optics | ✔ | 2026-12-23 |
+| Shrinking corona → rain | E20 Humphreys | Stämmer (larger drops) | assertion: physics (diffraction) | ✔ | 2026-12-23 |
+| Moon phase or change of moon controls weather | E20 Humphreys | Stämmer inte (influence negligible) | citation (vague): unnamed observation records | ✔ | 2026-12-23 |
+| "Clear moon, frost soon" | E20 Humphreys | Stämmer (clear nights cool most; the moon itself is not the cause) | assertion: physics | ✔ | 2026-12-23 |
+| "When the stars begin to huddle, the earth will soon become a puddle" | E20 Humphreys | Stämmer, generally (mist hides faint stars) | assertion: physics | ✔ | 2026-12-23 |
+| Number of stars inside a lunar halo = days to rain | E20 Humphreys | Stämmer delvis, not trustworthy (read as "fewer stars, nearer rain") | assertion: reasoning | ✔ | 2026-12-23 |
+| Flickering stars → rain or snow | E20 Humphreys | Stämmer | assertion: physics | ✔ | 2026-12-23 |
+| Wind sayings ("When the wind's in the south…") | E20 Humphreys | Stämmer delvis (local value only, unless combined with the barometer) | assertion: reasoning | ✔ | 2026-12-23 |
+| "The higher the clouds, the finer the weather" | E20 Humphreys | Stämmer delvis (stratus and ordinary clouds, not cirrus) | assertion: physics | ✔ | 2026-12-23 |
+| "Mackerel scales and mares' tails…" | E20 Humphreys | Stämmer | assertion: synoptic reasoning | ✔ | 2026-12-23 |
+| "When clouds appear like rocks and towers…" | E20 Humphreys | Stämmer (showers from convective cumulus) | assertion: reasoning | ✔ | 2026-12-23 |
+| "When the clouds are upon the hills, they'll come down by the mills" | E20 Humphreys | Stämmer (orographic lifting) | assertion: reasoning | ✔ | 2026-12-23 |
+| "Sound traveling far and wide a stormy day will betide"; "The farther the sight, the nearer the rain" | E20 Humphreys | Stämmer (moist air is more homogeneous) | citation: Tyndall, + physics | ✔ | 2026-12-23 |
 | Animal signs | E20 Humphreys | Stämmer inte, mostly (the few true ones are physiological) | assertion | ✔ | 2026-12-23 |
-| Plant signs (pimpernel, dandelion, clover) | E20 Humphreys | Stämmer delvis (real, but too little warning to be useful) | reasoning | ✔ | 2026-12-23 |
+| Plant signs (pimpernel, dandelion, clover) | E20 Humphreys | Stämmer delvis (real, but too little warning to be useful) | assertion: reasoning | ✔ | 2026-12-23 |
 | Aches and pains before rain | E20 Humphreys | Stämmer delvis (real for some people, little forecasting value) | assertion | ✔ | 2026-12-23 |
-| Rising wells, ditch odours, damp stone, tightening cordage, settling smoke | E20 Humphreys | Stämmer (falling pressure or rising humidity) | physics | ✔ | 2026-12-23 |
-| "Frost year, fruit year"; "Year of snow, fruit will grow"; "A late spring never deceives" | E20 Humphreys | Stämmer (snow cover delays blossoming past late frosts) | agronomic reasoning | ✔ | 2026-12-23 |
-| "January warm, the Lord have mercy!"; fair February sayings | E20 Humphreys | Stämmer (early growth risks later freezes) | reasoning | ✔ | 2026-12-23 |
+| Rising wells, ditch odours, damp stone, tightening cordage, settling smoke | E20 Humphreys | Stämmer (falling pressure or rising humidity) | assertion: physics | ✔ | 2026-12-23 |
+| "Frost year, fruit year"; "Year of snow, fruit will grow"; "A late spring never deceives" | E20 Humphreys | Stämmer (snow cover delays blossoming past late frosts) | assertion: agronomic reasoning | ✔ | 2026-12-23 |
+| "January warm, the Lord have mercy!"; fair February sayings | E20 Humphreys | Stämmer (early growth risks later freezes) | assertion: reasoning | ✔ | 2026-12-23 |
 | Other seasonal and long-range sayings | E20 Humphreys | Stämmer inte (fanciful; seasonal forecasting is beyond meteorology) | assertion | ✔ | 2026-12-23 |
 | Groundhog, goose-bone, saints'-day weather, moon's horns | E20 Humphreys | Stämmer inte ("fools' gold") | assertion | ✔ | 2026-12-23 |
-| Station sign: low dark cloud bank in the west at sunset → rain before sunrise | E13 Garriott (Harrisburg) | Stämmer ("nearly always") | observer's experience, no counts | ✔ | 2026-12-23 |
-| Station sign: halo → rain within 12–24 h | E13 Garriott (Boise, Duluth, Harrisburg) | Stämmer delvis (Harrisburg: about 2 times in 5; Duluth: on average 18 h after a lunar halo, 24 h after a solar one) | observer tallies, no case counts | ✔ | 2026-12-23 |
-| Station sign: upper clouds → rain | E13 Garriott (Jacksonville) | Stämmer delvis (48 % spring, 77 % summer, 61 % autumn, 64 % winter) | observer counts, no n | ✔ | 2026-12-23 |
-| Station sign: humidity as a rain sign | E13 Garriott (Cheyenne, Jupiter, Wichita, Tacoma, Macon, Knoxville) | Går inte att avgöra (no value at Cheyenne; about 50 % at Jupiter; useful only with other signs elsewhere) | observer assessments | ✔ | 2026-12-23 |
+| Station sign: low dark cloud bank in the west at sunset → rain before sunrise | E13 Garriott (Harrisburg) | Stämmer ("nearly always") | assertion: observer's experience, no counts | ✔ | 2026-12-23 |
+| Station sign: halo → rain within 12–24 h | E13 Garriott (Boise, Duluth, Harrisburg) | Stämmer delvis (Harrisburg: about 2 times in 5; Duluth: on average 18 h after a lunar halo, 24 h after a solar one) | data (weak): observer tallies, no case counts | ✔ | 2026-12-23 |
+| Station sign: upper clouds → rain | E13 Garriott (Jacksonville) | Stämmer delvis (48 % spring, 77 % summer, 61 % autumn, 64 % winter) | data (weak): observer counts, no n | ✔ | 2026-12-23 |
+| Station sign: humidity as a rain sign | E13 Garriott (Cheyenne, Jupiter, Wichita, Tacoma, Macon, Knoxville) | Går inte att avgöra (no value at Cheyenne; about 50 % at Jupiter; useful only with other signs elsewhere) | assertion: observer assessments | ✔ | 2026-12-23 |
 
 ## What the table shows
 
 - **About 75 distinct sayings have an external verdict**, not counting the 28 Polish proverbs that Matczak scores as a group or the 153 proverbs that Whitman scores in aggregate. Rounds 3–4 added about 25 sayings. None rests on data, apart from some rough Weather Bureau station tallies from 1903 that give no case counts.
   - **About 11 rest on data** (section A), and 7 of those are SMHI's.
   - About 5 more carry a percentage with no visible data (section B).
-  - The rest are verdicts by assertion (sections C and D).
+  - The rest are verdicts by assertion (sections C to F), apart from a few vague citations and the weak-data Garriott station tallies in section F.
 - **Three sayings have data-based verdicts that agree with other sources:** cold winter → warm summer, Fruntimmersveckan and Groundhog Day.
 - **One contradiction within the same publisher:** "Rain before seven, fine by eleven" (Met Office, E1 vs E2). It is a candidate for our own test.
 - **No external data verdict exists for a single Swedish märkesdag rule.** That covers Sjusovardagen, Kyndelsmäss, Mattias, Larsmäss, Bartolomeus and the rest.

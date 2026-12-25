@@ -10,7 +10,7 @@ status: signed-off
 **The short answer: very little of it.** Plenty of sources *explain* weather sayings. Very few *test* them against data, and nobody tests them systematically across a whole collection. The one exception is Malberg's German book, which no one involved here has read yet.
 
 Full details:
-- [survey-table.md](survey-table.md): 43 works, with proposed tiers.
+- [survey-table.md](survey-table.md): 43 works, tiers confirmed by the builder 2026-12-23.
 - [verdict-table.md](verdict-table.md): about 85 sayings with external verdicts.
 - [leads.md](leads.md): leads for the follow-up spikes.
 - [similar-work.md](similar-work.md): the full research report with sources.
@@ -56,7 +56,7 @@ Full details:
 - Store German "%" figures as "DWD states", with basis *citation*, until Malberg is read.
 
 **Sign-off actions for the builder**
-1. Confirm or change each proposed tier in survey-table.md.
+1. Confirm or change each proposed tier in survey-table.md. Done 2026-12-23: all confirmed unchanged.
 2. Search LIBRIS manually for Nyberg's *Vädermärken att lita på*.
 
 ---
