@@ -7,7 +7,7 @@ status: signed-off
 
 # Summary: how far has this work already been done?
 
-**The short answer: very little of it.** Plenty of sources *explain* weather sayings. Very few *test* them against data, and nobody tests them systematically across a whole collection. The one exception is Malberg's German book, which no one involved here has read yet.
+**The short answer: very little of it.** Plenty of sources *explain* weather sayings. Very few *test* them against data, and nobody tests them systematically across a whole collection. The one exception is Malberg's German book, which no one involved here has read (the builder decided on 2026-12-25 not to pursue it).
 
 Full details:
 - [survey-table.md](survey-table.md): 43 works, tiers confirmed by the builder 2026-12-23.
@@ -21,7 +21,7 @@ Full details:
    - **SMHI** has 7. Its "Kuriosa om väder" series has exactly 10 articles; 7 test a belief against named station series, and all 7 verdicts are *stämmer inte*. The beliefs: Anders slaskar, Fruntimmersveckan, cold winter → warm summer, cold spring → warm summer, poor summer → better summer, Trettondagsblida, weekend rain.
    - **NOAA** has 1 (Groundhog Day) and the **Met Office** has 1 (April showers).
    - **Matczak et al. 2020** is the one peer-reviewed study. It scored 28 Polish temperature proverbs on 20 stations over 62 years and found mostly low skill that declines over time.
-2. **Malberg's *Bauernregeln aus meteorologischer Sicht*** (Springer, 3rd ed. 1999 / 4th ed. 2003) claims to compare more than 400 German rules with observations. It is the only systematic corpus test found, and it is probably the hidden source of the German "60–70 %" Siebenschläfer figures. Nobody has read it yet; it needs a library copy.
+2. **Malberg's *Bauernregeln aus meteorologischer Sicht*** (Springer, 3rd ed. 1999 / 4th ed. 2003) claims to compare more than 400 German rules with observations. It is the only systematic corpus test found, and it is probably the hidden source of the German "60–70 %" Siebenschläfer figures. Nobody has read it. Decision 2026-12-25: the builder chose not to pursue it, so no library copy will be sought.
 3. **Expert-assertion verdicts are common.** Met Office, DWD, Yr/NRK (MET Norway meteorologists), SVT and the Norwegian, Danish and Finnish press rate about 45 more sayings. They give a physical explanation but no data.
    - Across languages the sources agree. Short-range sky, sea and animal signs (red sky, halo, "sol i sekk", swallows, pine cones) are rated *stämmer* or *stämmer delvis*.
    - Calendar-day and long-range rules are rejected.
@@ -44,7 +44,7 @@ Full details:
 - Spikes 1.2 and 1.3 do **not** shrink. No ready-made, verdict-bearing corpus exists in Swedish.
 - The collections to use are Hildebrandsson, Bondepraktikan 1662, Inwards, Dunwoody and Hodne. These are primary lore sources, not verdict sources.
 - Take sayings from these primary sources, not from SMHI's or anyone else's pages. This keeps us clear of NFR-LIC-02.
-- Add Malberg and Nyberg to spike 1.2's list, as verdict sources to obtain.
+- Malberg and Nyberg are not pursued (builder's decision, 2026-12-25).
 
 **E4, testing sayings**
 - Prior work settles fewer sayings than the brief hoped.
@@ -53,11 +53,11 @@ Full details:
 - **The calendar-day rules are untouched ground, and our natural first own tests.** Sjusovardagen on 27 July is already the brief's example. The Uppsala and Stockholm series can do this.
 - **Use Matczak 2020 as the method template.** Code each prediction 0/1, score it with Heidke skill or hit rate against climatology, and compare periods. This also directly supports FR-TST-10 ("held better then than now"), because Matczak found accuracy falling over time.
 - Test **"Rain before seven, fine by eleven"**: the Met Office contradicts itself on it. Add **red sky** as an observation-protocol candidate, because no one has data on it.
-- Store German "%" figures as "DWD states", with basis *citation*, until Malberg is read.
+- Store German "%" figures as "DWD states", with basis *citation*. Malberg will not be read (builder's decision, 2026-12-25).
 
 **Sign-off actions for the builder**
 1. Confirm or change each proposed tier in survey-table.md. Done 2026-12-23: all confirmed unchanged.
-2. Search LIBRIS manually for Nyberg's *Vädermärken att lita på*.
+2. ~~Search LIBRIS manually for Nyberg's *Vädermärken att lita på*.~~ Dropped: the builder decided on 2026-12-25 not to pursue Nyberg or Malberg.
 
 ---
 
