@@ -1,0 +1,12 @@
+# extract-swainson-1873-c notes
+
+- Range read in full: pages 209-312 (file lines 7658-11703).
+- Rows: 571 (validator: 0 problems). Figurative: 10. Rows with month set: 21 (16 in the flowers-on-feast-days poem pp. 278-280, plus June bramble p.273, Johannistag glow-worm p.267, and two others); 48 rows have precision != none (incl. season-tied).
+- Content: stars/meteors (209-210), rainbow, mists, dew, clouds, hill-cap rhymes (211-224); frost, snow, rain, thunder/lightning (224-233); wind (234-244); animals, birds, fish, reptiles, insects (244-273); trees and plants (273-278); flowers by feast day (278-280); household/various objects (280-284). 
+- The book has almost no calendar-dated weather sayings in this range: nearly all are undated.
+- 19 rows `PHENOLOGY-CALENDAR` (note field): the Anthologia flower-by-feast-day poem (Candlemas ... Christmas). These are about which flowers bloom on which feast, not weather: lead should probably exclude them from the weather count (they are the only rows with full day precision besides Johannistag).
+- Skipped (not folk sayings or not weather): Shakespeare/Hamlet/Tempest/As You Like It/Henry IV quotations, Gay's Trivia/Pastoral and Butler's Hudibras quotes, Aristophanes bird-omen line, rainbow-name list (p. 210-211), Bohemian belief about walking under rainbow (footnote p. 211), Esthonian thunder charm (231), Robin names (260), St Elmo's fire literary passages, the "General Prognostics" poem (pp. 285-291: Dr Jenner's weather poem and Dryden's Virgil Georg. I. 356-423; both literary restatements of signs already covered), Hedgehog nest verse (Poor Robin 1733), goose "Metamorphosis" quote (255), kingfisher poem borderline (included Wild couplet and Browne), Ruberslaw Forfarshire variant (prose only).
+- Included as borderline: Digges thunder-by-weekday omens (232, one row), Wilsford quotations, Virgil Latin lines (lang la, origin cites book/line), Luke xii. 54-55 sayings, bee-swarm rhyme (May/June/July, not weather; month null).
+- Pages 293-312 (publisher advertisements, library stamp page, blanks): no weather content; there is no index in this range. Skipped.
+- Translations: many Italian dialect lines carry the source's "i.e." translation in `translation`. Where one translation covers two sayings (Venetian thunder 231; Venetian lightning 233) it appears on both rows with a note.
+- Images opened: 0. OCR doubts: p.244 "Wind west / Rains nest" (nest as printed), p.230 "Nacht Regen" (as printed), p.276 "Dise" (probably Oise), p.217 "pizzen come can" meaning unclear.

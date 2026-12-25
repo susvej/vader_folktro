@@ -53,3 +53,7 @@ Verify: The stored schedule covers the agreed days; 2 February and 27 July carry
 ## Notes
 
 - Assumption: The fallback item for an empty day is a saying from the corpus; the builder may choose another rule.
+- Volume decision (spike 6, research/content-volume/summary.md): fill 365 days with sayings; shrink the history strand to its dated events (10 day-dated). Fill order per day: exact-day saying, then the nearest märkesdag within ±3 days, then a month or season saying, then an observable undated sign.
+- Decision (owner, 2026-12-25): A-12 answered: a saying "for this week" or "for this month" is fine on a day without its own.
+- Decision (owner, 2026-12-25): each variant group (story 3.2's `:variantOf` groups) appears at most once in a year's schedule.
+- To consider (owner, 2026-12-25): if the corpus is large enough, plan a 2- or 3-year cycle, with no group repeated within a cycle. Spike 6 counts about 12,100 unique sayings, 3,067 of them tied to a day.

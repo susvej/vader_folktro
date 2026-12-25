@@ -1,0 +1,11 @@
+# extract-leroux-1859-v1 notes
+
+- Source: Le Roux de Lincy, *Le livre des proverbes français*, vol. 1 (Paris 1859), Série III (temps, astres, saisons, jours, heures), printed pp. 89–137.
+- Read: markers 212–260 (all 49 pages, complete). No page was too garbled to use. No images opened.
+- Rows: 223. Figurative: 13. Dated with a fixed day: 59; with a month: 118.
+- `note` holds the source citation Le Roux prints (collection or almanac and century); e.g. "Calendrier des bons Laboureurs, pour 1618", "Almanach perpétuel", "Prov. communs, XVe siècle".
+- Skipped as not weather: proverbs on hours/days/the clock, Lent/Easter/Pentecost feast customs, wine/sowing/shearing/harvest calendar rules with no weather (e.g. Saint Barnabé "la faulx au pré", Saint George "sème ton orge", Saint Clément "ne sème plus froment", Saint Laurent "faucille au froment", Madeleine "noix pleines"), day-length sayings (Saint Antoine, Sainte Luce, Saint Thomas, Saint Matthieu, "A l'an neuf les jours croissent"), bloodletting rules (Valentin, Gertrude), astrological dog-days verse (17 juillet), moon-planting rules, health/fever sayings on autumn heat, etc. About 100 such lines. Say so if the lead wants dated-but-not-weather rows (e.g. the sowing/harvest feast-day rules) added as a separate set.
+- Dates: where Le Roux prints a feast date (e.g. "La Saint-Médard le 8 juin") I used it; for Chandeleur, Noël, Saint Martin the date is conventional. Where he prints a date that differs from the usual (Saint-Michel "16 septembre", Saint-Jacques "1er mai", Saint-Thomas "6 octobre"), I kept his date and noted it. "Lendemain"/"veille" rules carry the day next to / before the feast.
+- Same saying printed twice in this slice = two rows: Saint Nicolas (pp. 225, 249), "Tant vente qu'il pleut" (pp. 238, 260), "Quand le soleil se joint au vent" (pp. 238, 260), "S'il pleut le premier jour de may" (pp. 232, 244).
+- Surprising: Le Roux quotes the "Calendrier des bons Laboureurs" that moves old feast-day rules to later dates after the 1582 reform (Chandeleur → 12 février, Saint-Jean → 4 juillet); these shifted versions are rows with the shifted date.
+- Picard / Burgundian / Franche-Comté dialect rows: `lang` fr, dialect in `origin`.
