@@ -1,0 +1,19 @@
+id: 6890
+url: https://sok.folke.isof.se/records/6890
+Landskap: Bohuslän
+Socken: Myckleby
+Uppteckn. av: Helmer Olsson
+år: 1928
+Berättat av: Ivar[?] Karlsson, Ottestala[?]
+född år: 1888 (i Myckleby socken)
+Uppgiften rör: Väderleksmärken
+note: batch image URL (…/Svenska_sagor_filer/vff01710_029.jpg) returned 404; image fetched from …/uppteckningar/vff_01700-01799/vff01710_0029.jpg. Low-resolution scan (1403 px wide).
+---
+[image vff01710_0029.jpg]
+"Mandas sleg[?] ä hele veggas sveg" fö det vackert väder på måndag, så blir det dåligt resten av veckan.
+"Freda ä en tär[?], han har sitt vär för sej själv."
+"Lörda ä en vrne[?], blir det inte bättre, så blir det värre."
+"Lördas vär varar inte te söndas mässa."
+"Många stjärnor och snö[?], ä det inte sur-na[?], så ska vi få"
+Fredagsväder ä söndagsväder.
+"En ny sunna[?] ä inte bättre än en gammal nola[?]."

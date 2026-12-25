@@ -1,0 +1,13 @@
+id: 6859
+url: https://sok.folke.isof.se/records/6859
+Landskap: Bohuslän
+Socken: Morlanda
+Uppteckn. av: Helmer Olsson
+år: 1928
+Berättat av: Oskar Karlsson, Hals, Långelanda socken
+född år: 1902 (i Morlanda socken)
+Uppgiften rör: Väderleksmärken
+note: batch image URL (…/Svenska_sagor_filer/vff01709_001.jpg) returned 404; image fetched from …/uppteckningar/vff_01700-01799/vff01709_0001.jpg. Low-resolution scan.
+---
+[image vff01709_0001.jpg]
+I fru Karlssons hem i Morlanda har de ett bord som ä så beskaffat, att då det knakar i det, så blir det nordanvind.

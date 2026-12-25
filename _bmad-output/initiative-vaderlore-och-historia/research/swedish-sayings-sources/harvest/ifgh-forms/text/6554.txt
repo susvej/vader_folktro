@@ -1,0 +1,11 @@
+id: 6554
+url: https://sok.folke.isof.se/records/6554
+Landskap: Dalsland
+Socken: Töftedal
+Uppteckn. av: Tryggve Heimer[?]   år: 1928.
+Berättat av: Magnus Nykvist[?]   född år: 1847 (i Töftedal)
+Uppgiften rör: Himlavalvet, väderleken.
+(Image URL in batch file, .../ifgh01321_048.jpg, returned an error; downloaded instead from .../uppteckningar/ifgh_01300-01399/ifgh01321_0048.jpg.)
+---
+[image ifgh01321_0048.jpg]
+När månen hang möcke ble dä neder-börd. Stod den på kant blev dä gott väder om sommarn om vintern blev dä frost å oppehållsväder.

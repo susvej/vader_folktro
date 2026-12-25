@@ -1,0 +1,14 @@
+id: 6555
+url: https://sok.folke.isof.se/records/6555
+Landskap: Dalsland
+Socken: Töftedal
+Uppteckn. av: Tryggve Heimer
+år: 1928
+Berättat av: Magnus Nyqvist
+född år: 1847 (i Töftedal s:n)
+Uppgiften rör: Himlavalvet, väderleken.
+note: batch image URL (…/Svenska_sagor_filer/ifgh01321_049.jpg) returned 404; image fetched from …/uppteckningar/ifgh_01300-01399/ifgh01321_0049.jpg.
+---
+[image ifgh01321_0049.jpg]
+Förr kunne de se på värgata+ huradant åre ō väderleken skulle bli. De hade vär-gata indela så de vesste hurudan årstia ble, vá dä store klumpar skulle dä bli mycke snö, å så kunne de se om dä ble regnsom-mar el. torkår.
++ värgata (vädergata) = vintergatan.
