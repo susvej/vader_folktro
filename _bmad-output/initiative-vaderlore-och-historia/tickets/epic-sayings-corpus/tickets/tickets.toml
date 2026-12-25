@@ -14,6 +14,19 @@ risk = "medium"
 refine = true
 
 [[entry]]
+id = 4
+type = "story"
+title = "The unread pools are mined: Wander's commentary, the rest of Folke and the rejected Korp sentences"
+description = "Spike 6 left three pools unread: the sayings quoted in Wander's commentary paragraphs (and about 150 Sommer/Sonne metaphors), the 297 Folke records found only by the bare word 'väder', and the 9,103 Korp sentences its pre-filter rejected. They are extracted with spike 6's contract (research/content-volume/brief.md), merged with scripts/merge.py, and loaded through story 1's import."
+verify = "sayings.jsonl gains rows from all three pools, validate_rows.py reports 0 problems, counts.md is regenerated, and the graph build after re-import passes."
+covers = ["FR-CNT-01", "FR-CNT-02"]
+invariants = ["INV-1", "INV-2"]
+after = [1]
+hitl = false
+risk = "low"
+refine = true
+
+[[entry]]
 id = 2
 type = "story"
 title = "English and other-language sayings are in the graph, translated and linked as variants"
@@ -21,7 +34,7 @@ description = "English and other-language sayings are recorded in the original w
 verify = "The Candlemas sayings in English, German and French show on the Kyndelsmäss saying page as variants, each with Swedish."
 covers = ["FR-CNT-01", "FR-CNT-02", "FR-CNT-03", "FR-CNT-04", "FR-CNT-05", "NFR-LIC-04", "NFR-LANG-02"]
 invariants = ["INV-2", "INV-3", "INV-4"]
-after = ["1.3", 1]
+after = ["1.3", 1, 4]
 hitl = false
 risk = "medium"
 refine = true

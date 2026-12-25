@@ -8,7 +8,7 @@ related: [RT-02, RT-03, OQ-10, A-02, A-08]
 okrs: []
 invariants: [INV-2, INV-3, INV-4]
 context: [_bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md]
-after: ["1.3", 1]
+after: ["1.3", 1, 4]
 refined: true
 hitl: false
 risk: medium

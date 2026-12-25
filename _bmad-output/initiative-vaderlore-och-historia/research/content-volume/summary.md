@@ -3,7 +3,7 @@ title: 'Spike 6 summary: is there enough content to fill 365 days?'
 ticket: spike-is-there-enough-dated-content-to-fill-365-days (id 6)
 report: content-volume.md
 created: '2026-12-24'
-status: awaiting owner sign-off
+status: signed off 2026-12-25
 consumers: story 7.2 (static year schedule)
 ---
 
@@ -86,4 +86,4 @@ Counts are unique weather sayings, metaphors excluded. Season sayings are counte
 
 ## Owner sign-off
 
-Signed off by: ____________________  Date: ____________  Decision (fill / shrink / other): ____________________
+Signed off by: owner  Date: 2026-12-25  Decision: fill 365 days with sayings; shrink the events strand (A-12 fallback accepted)
