@@ -23,6 +23,7 @@ saying:red-en
     a :Saying ;
     :hasTestabilityClass testability:observation ;
     :hasID "red-en"^^xsd:token ;
+    :observable true ;
     :hasText "Red sky."@en ;
     :hasPrimarySource source:s ;
     prov:wasDerivedFrom attestation:red-en ;

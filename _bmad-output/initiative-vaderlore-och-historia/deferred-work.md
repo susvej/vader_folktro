@@ -16,3 +16,12 @@
   resolved: 2026-12-24, the builder downloaded the PDF; it was read in full and the event was added as event:1743-1748-nigardsbreen (precision years, 1743/1748, as the paper dates the farm's destruction to 1743 and the maximum to 1748). `precision:decade` still has no real event.
   summary: Jostedalsbreen at its maximum about 1750 (farms Nigard and Tungøyane) was left out of the 6.2 events because its condition, reading [46] Gjerde, Hoel & Nesje 2023 (The Holocene 33(11), doi:10.1177/09596836231185830) in full first, could not be met; write it once the paper is read. `precision:decade` (EDTF 175X) has no real event until then.
   evidence: Only the abstract was reachable on 2026-12-24 (SAGE, BORA/NVA and the repository PDF refused automated download); the NVA repository record lists the published PDF as CC BY 4.0, so it can be downloaded in a browser. The omission is also noted in tests/test_events.py.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-swedish-sayings-are-in-the-graph-with-attestations-day-names-observable-flag-and-class-plan.md`
+  summary: Spike 6 rows whose feast name contradicts their date (e.g. "Jul" on 10 May, "Dymmelveckan" on 24 Oct, "Fyrtio martyrer" on 18 Apr) now get the almanac name of the date silently; list and fix them in a review pass.
+  evidence: Story 3.1 review pass 2, triage row 17; the day-name table always wins, so the conflict no longer shows in the graph or the import report.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-swedish-sayings-are-in-the-graph-with-attestations-day-names-observable-flag-and-class-plan.md`
+  summary: `vaderlore-import` and tests/test_import.py read the untracked `corpus/` folder (Folke licences, page images), so a clean checkout cannot regenerate graph/sayings/sv.
+  evidence: Story 3.1 review pass 2, triage row 20; settles when the other session commits `corpus/` or the needed licence/scan data is copied into a tracked file.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-swedish-sayings-are-in-the-graph-with-attestations-day-names-observable-flag-and-class-plan.md`
+  summary: The importer deletes any file in graph/sources/ that carries its generated header and is not in the current run; story 3.2 must not reuse that header for its own sources without per-importer ownership.
+  evidence: Story 3.1 review pass 2, triage row 21; `write` keys removal only on the header constant.

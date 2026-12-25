@@ -35,6 +35,7 @@ saying:red-en
     a :Saying ;
     :hasTestabilityClass testability:observation ;
     :hasID "red-en"^^xsd:token ;
+    :observable true ;
     :hasText "Red sky."@en ;
     :hasPrimarySource source:s ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
@@ -49,6 +50,7 @@ saying:red-sv
     a :Saying ;
     :hasTestabilityClass testability:observation ;
     :hasID "red-sv"^^xsd:token ;
+    :observable true ;
     :hasText "Röd himmel."@sv ;
     :hasPrimarySource source:s ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en , "frost"@en ;

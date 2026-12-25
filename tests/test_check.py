@@ -59,10 +59,27 @@ def test_missing_language_tag_fails_naming_the_node():
 
 # --- FR-KG-09: missing licence -----------------------------------------------------------
 
-def test_missing_licence_fails_naming_the_attestation():
-    problems = run("missing-licence")
-    assert failing_nodes(problems) == {"attestation:red-en"}
+def test_attestation_without_a_licence_passes():
+    """Plan change log of story 3.1 (owner, 2026-12-25): an attestation whose record states
+    no licence carries none; its citation is enough. The fixture's attestation has none."""
+    assert run("missing-licence") == []
+
+
+def test_source_without_a_licence_fails_naming_the_source():
+    loaded = load(FIXTURES / "missing-licence", SHAPES)
+    source = iri(loaded, "source/s")
+    loaded.data.remove((source, DCTERMS.license, None))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"source:s"}
     assert any("dct:license" in p.message for p in problems)
+
+
+def test_saying_without_a_licence_fails_naming_the_saying():
+    loaded = load(FIXTURES / "missing-licence", SHAPES)
+    saying = iri(loaded, "saying/red-en")
+    loaded.data.remove((saying, DCTERMS.license, None))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"saying:red-en"}
 
 
 # --- FR-KG-04: topics (as rewritten at the modelling review) -----------------------------
@@ -82,11 +99,16 @@ def test_saying_with_no_topic_fails_naming_the_saying():
 
 # --- FR-KG-06: incomplete attestation ----------------------------------------------------
 
+def test_attestation_without_a_year_passes():
+    """Since story 3.1 the year is optional: a saying is never left out for lack of a
+    date (plan change log, owner 2026-12-25)."""
+    assert run("attestation-no-date") == []
+
+
 @pytest.mark.parametrize(
     "fixture, missing",
     [
         ("attestation-no-locator", ":locator"),
-        ("attestation-no-date", ":attestedDate"),
         ("attestation-no-original", ":originalText"),
         ("attestation-no-swedish", ":swedishText"),
     ],
@@ -103,7 +125,7 @@ def test_real_graph_passes(capsys):
     assert check() == []
     assert main([]) == 0
     assert capsys.readouterr().out.startswith(
-        "OK: 2 sayings, 2 attestations, 53 sources, 3 verdicts, 17 events, 2 climate periods"
+        "OK: 2646 sayings, 3585 attestations, 68 sources, 3 verdicts, 17 events, 2 climate periods"
     )
 
 
@@ -114,18 +136,18 @@ def test_real_graph_variants_are_symmetric():
     assert variants_of(loaded.data, en) == {sv}
 
 
-def test_verify_case_removing_english_licence_fails_naming_the_attestation():
+def test_verify_case_removing_english_licence_still_passes():
+    """Since story 3.1 an attestation's licence is optional (plan change log, 2026-12-25)."""
     loaded = load()
     english = iri(loaded, "attestation/the-sky-is-red-matt-16-kjv")
     licences = list(loaded.data.triples((english, DCTERMS.license, None)))
     assert len(licences) == 1
     loaded.data.remove(licences[0])
-    problems = check_graph(loaded)
-    assert failing_nodes(problems) == {"attestation:the-sky-is-red-matt-16-kjv"}
+    assert check_graph(loaded) == []
 
 
 def test_cli_exits_1_and_prints_the_failing_node(capsys):
-    assert main([str(FIXTURES / "missing-licence"), "--shapes", str(SHAPES)]) == 1
+    assert main([str(FIXTURES / "attestation-no-locator"), "--shapes", str(SHAPES)]) == 1
     out = capsys.readouterr().out
     assert "FAIL attestation:red-en" in out
 
@@ -808,3 +830,74 @@ def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event():
     context = iri(loaded, "climate-context/1658-crossing-of-the-belts-little-ice-age")
     loaded.data.remove((context, vocab(loaded.base).citedSource, None))
     assert failing_nodes(check_graph(loaded)) == {"event:1658-crossing-of-the-belts"}
+
+
+# --- Story 3.1: observable flag, day name, class (FR-CNT-06, FR-CNT-07, FR-TST-06) ------
+
+def test_saying_without_the_observable_flag_fails_naming_the_saying():
+    problems = run("saying-no-observable")
+    assert failing_nodes(problems) == {"saying:red-sv"}
+    assert any(":observable" in p.message for p in problems)
+
+
+def test_saying_with_two_observable_flags_fails_naming_the_saying():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.add((iri(loaded, "saying/red-sv"), vocab(loaded.base).observable, Literal(False)))
+    assert failing_nodes(check_graph(loaded)) == {"saying:red-sv"}
+
+
+def test_day_dated_saying_without_a_day_name_fails_naming_the_saying():
+    problems = run("saying-day-no-day-name")
+    assert failing_nodes(problems) == {"saying:red-sv"}
+    assert any(":dayName" in p.message for p in problems)
+
+
+def test_day_dated_saying_with_a_swedish_day_name_passes():
+    loaded = load(FIXTURES / "saying-day-no-day-name", SHAPES)
+    loaded.data.add((iri(loaded, "saying/red-sv"), vocab(loaded.base).dayName, Literal("Sjusovaredagen", lang="sv")))
+    assert check_graph(loaded) == []
+
+
+def test_day_name_not_in_swedish_fails_naming_the_saying():
+    loaded = load(FIXTURES / "saying-day-no-day-name", SHAPES)
+    loaded.data.add((iri(loaded, "saying/red-sv"), vocab(loaded.base).dayName, Literal("Seven Sleepers", lang="en")))
+    assert failing_nodes(check_graph(loaded)) == {"saying:red-sv"}
+
+
+def test_reviewed_by_a_software_agent_fails_naming_the_saying():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    claude = iri(loaded, "agent/claude")
+    loaded.data.add((claude, RDF.type, PROV.Agent))
+    loaded.data.add((claude, RDF.type, PROV.SoftwareAgent))
+    loaded.data.add((iri(loaded, "saying/red-sv"), v.extractedBy, claude))
+    assert check_graph(loaded) == []
+    loaded.data.add((iri(loaded, "saying/red-sv"), v.reviewedBy, claude))
+    assert failing_nodes(check_graph(loaded)) == {"saying:red-sv"}
+
+
+def test_real_imported_sayings_each_have_a_class_flag_and_located_attestation():
+    """FR-TST-06, FR-CNT-06, FR-CNT-05, FR-CNT-01 on the real graph: every imported saying has
+    one class, one flag, its text @sv, and attestations with a locator and @sv original."""
+    loaded = load()
+    g, v = loaded.data, vocab(loaded.base)
+    imported = [s for s in g.subjects(RDF.type, v.Saying) if g.value(s, v.extractedBy) is not None]
+    assert len(imported) == 2644
+    for saying in imported:
+        assert len(list(g.objects(saying, v.hasTestabilityClass))) == 1
+        assert len(list(g.objects(saying, v.observable))) == 1
+        assert {t.language for t in g.objects(saying, v.hasText)} == {"sv"}
+        atts = list(g.subjects(v.attests, saying))
+        assert atts
+        for att in atts:
+            assert g.value(att, v.locator) is not None
+            assert g.value(att, v.originalText).language == "sv"
+
+
+def test_attestation_licence_given_as_a_literal_fails_naming_the_attestation():
+    """The licence is optional on an attestation, but when given it must be an IRI (INV-2)."""
+    loaded = load(FIXTURES / "missing-licence", SHAPES)
+    loaded.data.add((iri(loaded, "attestation/red-en"), DCTERMS.license, Literal("CC BY 4.0", lang="en")))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"attestation:red-en"}
+    assert any("dct:license" in p.message for p in problems)

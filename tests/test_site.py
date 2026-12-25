@@ -194,7 +194,7 @@ def test_no_scripts_or_third_party_resources(site):
         assert "<script" not in content.lower(), page
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
-        assert re.search(r"\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers
+        assert re.search(r"<[^>]*\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers (in tags; saying text may hold "Onsdags=")
         assert "style=" not in content, page
         for tag in re.findall(r"<link\b[^>]*>", content):
             href = re.search(r'href="([^"]*)"', tag).group(1)
@@ -272,7 +272,7 @@ def test_refuses_to_replace_a_directory_that_is_not_a_build(tmp_path, capsys):
 
 def test_bad_graph_exits_non_zero_and_writes_nothing(tmp_path, capsys):
     out = tmp_path / "site"
-    assert build(out, FIXTURES / "missing-licence") == 1
+    assert build(out, FIXTURES / "attestation-no-locator") == 1
     assert not out.exists()
     assert list(tmp_path.iterdir()) == []
     printed = capsys.readouterr().out
@@ -284,7 +284,7 @@ def test_bad_graph_leaves_an_earlier_build_untouched(tmp_path):
     out = tmp_path / "site"
     assert build(out) == 0
     before = tree(out)
-    assert build(out, FIXTURES / "missing-licence") == 1
+    assert build(out, FIXTURES / "attestation-no-locator") == 1
     assert tree(out) == before
 
 
@@ -348,3 +348,60 @@ def test_event_page_says_when_no_saying_shares_a_topic(tmp_path):
     related = content.split("<h2>Ordspråk på samma ämne</h2>", 1)[1].split("</section>", 1)[0]
     assert "Inget ordspråk på samma ämne finns på sajten ännu." in related
     assert "<h2>Händelser på samma ämne</h2>" not in content
+
+
+# --- Story 3.1: day name, date, observable flag, class and review marker on saying pages ----
+
+KYNDELSMASS = "kyndelsmess-to-fruset-korn-och-ruttet-e38f36"
+SJUSOVARE = "som-vadret-ar-sjusofvaredagen-blir-det-eb1b41"
+
+
+def test_kyndelsmass_page_shows_day_name_date_attestation_flag_and_class(site):
+    content = read(site / "saying" / KYNDELSMASS / "index.html")
+    assert "<dt>Dag</dt><dd>Kyndelsmäss, 2 februari</dd>" in content
+    assert "<dt>Observerbart</dt><dd>ja" in content
+    assert "<dt>Testbarhet</dt><dd>Testbart på historiska data</dd>" in content
+    # an attestation with its source and edition
+    assert "<h2>Belägg</h2>" in content
+    assert "Samling af bemärkelsedagar" in content and "Antiqvarisk tidskrift för Sverige 7:2" in content
+    assert "<dt>Ställe</dt><dd>s. 36 (bild 142)</dd>" in content
+    assert "ännu inte granskat av en person" in content
+
+
+def test_sjusovare_page_shows_day_name_date_and_81_attestations(site):
+    content = read(site / "saying" / SJUSOVARE / "index.html")
+    assert "<dt>Dag</dt><dd>Sjusovaredagen, 27 juli</dd>" in content
+    assert content.count("<blockquote>") == 81
+    assert "visa sidan" in content  # the Hildebrandsson page image
+
+
+def test_saying_pages_list_at_most_a_few_sayings_on_the_same_topic(site):
+    content = read(site / "saying" / SJUSOVARE / "index.html")
+    section = content.split("<h2>Samma ämne</h2>", 1)[1].split("</section>", 1)[0]
+    assert section.count('href="/saying/') == site_module.RELATED_SAYINGS
+    assert re.search(r"… och \d+ ordspråk till på samma ämne", section)
+
+
+def test_fixed_day_shows_its_name_and_date(tmp_path):
+    graph = tmp_path / "graph"
+    shutil.copytree(FIXTURES / "valid", graph)
+    with (graph / "data.ttl").open("a", encoding="utf-8") as f:
+        f.write('\n<https://example.org/vaderlore/saying/red-sv> '
+                '<https://example.org/vaderlore/calendarDay> "--07-05"^^<http://www.w3.org/2001/XMLSchema#gMonthDay> ; '
+                '<https://example.org/vaderlore/dayName> "Melker"@sv .\n')
+    out = tmp_path / "site"
+    assert build(out, graph) == 0
+    content = read(out / "saying" / "red-sv" / "index.html")
+    assert "<dt>Dag</dt><dd>Melker, 5 juli</dd>" in content
+    assert "<dt>Observerbart</dt><dd>ja, det kan prövas genom att titta ute</dd>" in content
+
+
+def test_movable_feast_shows_its_day_name_alone(tmp_path):
+    graph = tmp_path / "graph"
+    shutil.copytree(FIXTURES / "valid", graph)
+    with (graph / "data.ttl").open("a", encoding="utf-8") as f:
+        f.write('\n<https://example.org/vaderlore/saying/red-sv> '
+                '<https://example.org/vaderlore/dayName> "Påskdagen"@sv .\n')
+    out = tmp_path / "site"
+    assert build(out, graph) == 0
+    assert "<dt>Dag</dt><dd>Påskdagen</dd>" in read(out / "saying" / "red-sv" / "index.html")

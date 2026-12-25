@@ -1,4 +1,4 @@
-# Fixture: attestation:red-en has no dct:license (FR-KG-09)
+# Fixture: attestation:red-en has no dct:license, which passes since story 3.1 (plan change log)
 @prefix :            <https://example.org/vaderlore/> .
 @prefix saying:      <https://example.org/vaderlore/saying/> .
 @prefix attestation: <https://example.org/vaderlore/attestation/> .
@@ -23,6 +23,7 @@ saying:red-en
     a :Saying ;
     :hasTestabilityClass testability:observation ;
     :hasID "red-en"^^xsd:token ;
+    :observable true ;
     :hasText "Red sky."@en ;
     :hasPrimarySource source:s ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;

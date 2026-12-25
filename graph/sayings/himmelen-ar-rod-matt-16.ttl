@@ -17,6 +17,7 @@
 saying:himmelen-ar-rod-matt-16
     a :Saying ;
     :hasID "himmelen-ar-rod-matt-16"^^xsd:token ;
+    :observable true ;
     :hasText "Det bliver klart väder, ty himmelen är röd. … Det bliver oväder i dag, ty himmelen är mulen och röd."@sv ;
     :hasPrimarySource source:bibeln-1917 ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;

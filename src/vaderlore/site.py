@@ -73,6 +73,9 @@ LANGUAGE_NAMES = {
 
 MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti",
           "september", "oktober", "november", "december"]
+# How many sayings on the same topic a page lists before it says how many more there are.
+RELATED_SAYINGS = 12
+
 SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 
 
@@ -200,6 +203,8 @@ class Site:
         self.sayings = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.Saying) if isinstance(s, URIRef))
         self.events = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.WeatherRelatedEvent) if isinstance(s, URIRef))
         self.sources = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.Source) if isinstance(s, URIRef))
+        self.saying_set, self.event_set = set(self.sayings), set(self.events)
+        self.page_set = self.saying_set | self.event_set
         for node in self.sayings + self.events:
             self.page_path(node)  # fail early on an IRI that cannot be a page
 
@@ -313,8 +318,7 @@ class Site:
             found |= set(g.subjects(v.hasTruthVerdict, verdict))
         for ctx in g.subjects(v.citedSource, source):
             found |= set(g.subjects(v.hasClimateContext, ctx))
-        pages = set(self.sayings) | set(self.events)
-        return sorted((n for n in found if n in pages), key=str)
+        return sorted((n for n in found if n in self.page_set), key=str)
 
     def sources_list(self, sources: Iterable[Node]) -> str:
         return self.ul([self.source_html(s) for s in self.sorted_sources(sources)])
@@ -336,18 +340,32 @@ class Site:
                          + self.sources_list(self.g.objects(ctx, self.v.citedSource)))
         return self.section("Klimatsammanhang", self.ul(items))
 
+    def capped_sayings(self, nodes: list[Node]) -> tuple[list[Node], int]:
+        """At most ``RELATED_SAYINGS`` of the sayings in ``nodes`` (in order), and how many
+        more there are. With thousands of sayings on a few topics, listing every one on
+        every page would make each page long and the site huge (story 3.1)."""
+        sayings = [n for n in nodes if n in self.saying_set]
+        return sayings[:RELATED_SAYINGS], max(0, len(sayings) - RELATED_SAYINGS)
+
+    @staticmethod
+    def more(count: int) -> str:
+        return f"<p>… och {count} ordspråk till på samma ämne.</p>\n" if count else ""
+
     def related(self, node: Node) -> str:
-        items = [self.link(n) for n in sorted(sharing_topic(self.g, node, self.base), key=str)
-                 if n in set(self.sayings) | set(self.events)]
-        return self.section("Samma ämne", self.ul(items))
+        shared = sorted(sharing_topic(self.g, node, self.base), key=str)
+        shown, more = self.capped_sayings(shared)
+        keep = set(shown) | self.event_set
+        items = [self.link(n) for n in shared if n in keep]
+        return self.section("Samma ämne", self.ul(items) + (self.more(more) if items else ""))
 
     def event_related(self, event: Node) -> str:
         """The sayings that share a topic with an event, or a line saying that none does
         yet (FR-HIS-04); then the other events on the same topics."""
         shared = sorted(sharing_topic(self.g, event, self.base), key=str)
-        sayings = [self.link(n) for n in shared if n in set(self.sayings)]
-        events = [self.link(n) for n in shared if n in set(self.events)]
-        inner = self.ul(sayings) or "<p>Inget ordspråk på samma ämne finns på sajten ännu.</p>\n"
+        shown, more = self.capped_sayings(shared)
+        sayings = [self.link(n) for n in shown]
+        events = [self.link(n) for n in shared if n in self.event_set]
+        inner = (self.ul(sayings) + self.more(more)) if sayings else "<p>Inget ordspråk på samma ämne finns på sajten ännu.</p>\n"
         return (self.section("Ordspråk på samma ämne", inner)
                 + self.section("Händelser på samma ämne", self.ul(events)))
 
@@ -393,8 +411,42 @@ class Site:
             ("Översatt av", self.agents(att, v.translatedBy)),
             ("Översättningen granskad av", self.agents(att, v.translationCheckedBy)),
             ("Licens", self.licences(att)),
+            ("Sidbild", external_link(scan, "visa sidan") if (scan := g.value(att, v.hasScan)) is not None else ""),
         ]
         return quote_html + self.dl(rows) + "<p>Källa:</p>\n" + self.sources_list(g.objects(att, v.hasSource))
+
+    def calendar_day(self, saying: Node) -> str:
+        """The old Swedish day name and the modern date, such as "Sjusovaredagen, 27 juli"
+        (FR-CNT-07). A movable feast has a day name and no date, and shows the name alone
+        ("Påskdagen")."""
+        day = self.g.value(saying, self.v.calendarDay)
+        if day is None:
+            return e(", ".join(str(n) for n in _swedish(self.g, saying, self.v.dayName)))
+        m = re.fullmatch(r"--(\d{2})-(\d{2})", str(day))
+        date = f"{int(m.group(2))} {MONTHS[int(m.group(1)) - 1]}" if m and 1 <= int(m.group(1)) <= 12 else str(day)
+        names = [str(n) for n in _swedish(self.g, saying, self.v.dayName)]
+        return e(", ".join(names + [date]))
+
+    def observable(self, saying: Node) -> str:
+        """Whether the saying can be checked outdoors by looking (FR-CNT-06)."""
+        value = self.g.value(saying, self.v.observable)
+        if value is None:
+            return ""
+        if value.toPython() is True:
+            return "ja, det kan prövas genom att titta ute"
+        return "nej"
+
+    def review(self, saying: Node) -> str:
+        """The A-08 marker: machine-extracted, and whether a person has reviewed it."""
+        g, v = self.g, self.v
+        extracted = self.agents(saying, v.extractedBy)
+        reviewed = self.agents(saying, v.reviewedBy)
+        if reviewed:
+            return (f"utdraget maskinellt av {extracted}, granskat av {reviewed}" if extracted
+                    else f"granskat av {reviewed}")
+        if extracted:
+            return f"utdraget maskinellt av {extracted}, ännu inte granskat av en person"
+        return ""
 
     def saying_page(self, saying: Node) -> str:
         g, v = self.g, self.v
@@ -405,11 +457,14 @@ class Site:
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n" + self.dl([
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
+            ("Dag", self.calendar_day(saying)),
             ("Ämnen", self.topics(saying)),
+            ("Observerbart", self.observable(saying)),
             ("Testbarhet", testability),
             ("Ordagrant", " ".join(text(x) for x in _swedish(g, saying, v.literalClaim))),
             ("Testbart påstående", " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))),
             ("Licens för texten", self.licences(saying)),
+            ("Granskning", self.review(saying)),
         ])
         body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
         verdicts = sorted(verdicts_of(g, saying, self.base), key=str)
@@ -422,7 +477,7 @@ class Site:
         body += self.section("Belägg", self.ul([self.attestation_html(a) for a in attestations]))
         body += self.climate_contexts(saying)
         variants = sorted(variants_of(g, saying, self.base), key=str)
-        body += self.section("Varianter", self.ul([self.link(x) for x in variants if x in set(self.sayings)]))
+        body += self.section("Varianter", self.ul([self.link(x) for x in variants if x in self.saying_set]))
         body += self.related(saying)
         return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
 
@@ -502,7 +557,7 @@ class Site:
         """The acknowledgement of SMHI's Kuriosa om väder (FR-WEB-08). The citation, link
         and licence come from its source node in the graph; without it, nothing is shown."""
         source = URIRef(self.base + PRECEDENT_SOURCE)
-        if source not in set(self.sources):
+        if source not in self.sources:
             return ""
         return self.section("Förebild", (
             "<p>SMHI:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "

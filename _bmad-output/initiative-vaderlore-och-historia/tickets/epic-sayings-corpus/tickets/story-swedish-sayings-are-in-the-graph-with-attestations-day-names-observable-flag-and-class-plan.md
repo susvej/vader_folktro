@@ -3,15 +3,15 @@ title: 'Swedish sayings are in the graph with attestations, day names, observabl
 type: feature
 ticket: '1'
 created: '2026-12-25'
-status: ready-for-dev
+status: built
 baseline_revision: '8639b0121638e86ef15b046e52338ae1d381eda0'
 route: full
 route_source: auto
 risk: medium
-review: ''
-review_source: ''
-lenses_ran: []
-review_loop_iteration: 0
+review: quick
+review_source: pinned
+lenses_ran: [quick, quick]
+review_loop_iteration: 1
 context:
   - _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md
   - _bmad-output/initiative-vaderlore-och-historia/research/content-volume/brief.md
@@ -71,14 +71,14 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `graph/ontology/vaderlore.ttl` -- add the observable, day-name and review-marker terms and widen `:calendarDay` -- needed for FR-CNT-06 and FR-CNT-07
-- [ ] `graph/shapes/shapes.ttl` -- require observable; require a day name where a date is present -- build-check enforcement
-- [ ] `src/vaderlore/daynames.py` -- table of modern date → old Swedish day name (märkesdagar), plus feast-name aliases from the rows -- FR-CNT-07
-- [ ] `src/vaderlore/import_sayings.py` -- importer that writes `graph/sources/` and `graph/sayings/sv/`, plus an import report -- the main work
-- [ ] `graph/sayings/sv/*.ttl`, `graph/sources/*.ttl` -- generated output, committed
-- [ ] `src/vaderlore/site.py` -- show the day name, date and observable flag on saying pages
-- [ ] `tests/test_import.py`, `tests/test_check.py`, `tests/test_site.py` -- matrix cases above
-- [ ] `pyproject.toml` -- add the `vaderlore-import` script entry
+- [x] `graph/ontology/vaderlore.ttl` -- add the observable, day-name and review-marker terms and widen `:calendarDay` -- needed for FR-CNT-06 and FR-CNT-07
+- [x] `graph/shapes/shapes.ttl` -- require observable; require a day name where a date is present -- build-check enforcement
+- [x] `src/vaderlore/daynames.py` -- table of modern date → old Swedish day name (märkesdagar), plus feast-name aliases from the rows -- FR-CNT-07
+- [x] `src/vaderlore/import_sayings.py` -- importer that writes `graph/sources/` and `graph/sayings/sv/`, plus an import report -- the main work
+- [x] `graph/sayings/sv/*.ttl`, `graph/sources/*.ttl` -- generated output, committed
+- [x] `src/vaderlore/site.py` -- show the day name, date and observable flag on saying pages
+- [x] `tests/test_import.py`, `tests/test_check.py`, `tests/test_site.py` -- matrix cases above
+- [x] `pyproject.toml` -- add the `vaderlore-import` script entry
 
 **Acceptance Criteria:**
 - FR-CNT-01: the system shall tag every imported saying text and original text @sv.
@@ -101,3 +101,47 @@ context:
 
 **Manual checks:**
 - The Kyndelsmäss and Sjusovaredagen pages show the day name, date, attestations, observable flag and class.
+
+## Plan Change Log
+
+- 2026-12-25, owner: an attestation whose source record has no licence (some ISOF Folke records) is imported without a licence. Its citation (source, record, locator) is enough; the project is non-commercial. This relaxes INV-2 for those attestations only: source nodes still carry a licence, and attestations whose record has one still carry it. The attestation shape treats the licence as optional rather than required, and the import report counts the attestations without one.
+- 2026-12-25, owner: a saying is never left out for lack of a year. An attestation with no year of its own, from a source with no publication year to fall back on (6 ISOF Folke records reprinted from printed collections), is imported without `:attestedDate` and listed in the import report. The attestation shape treats `:attestedDate` as optional (at most one), relaxing the story 2.2 rule; the "each with source, locator and year" check on the Sjusovare group still holds, since its rows all have a year or a book year to fall back on.
+- 2026-12-25, owner, after review pass 1 (triage rows 1–4, intent gap on day names): (a) `src/vaderlore/daynames.py` holds the old Swedish almanac name for **every** fixed date that occurs in the Swedish rows (all 122), taken from a cited source on the historical Swedish almanac (saints' and name days, plus the märkesdagar), with the source named in the module. The table always wins over the rows' feast strings; the date-as-name placeholder and the unvetted feast fallback are removed, so the FR-CNT-07 build rule stays strict. (b) A saying whose majority precision is `movable` gets `:dayName` set to its feast, normalised through a table of movable feasts (Påsk, Pingst, Advent, Fastlagen, Långfredag, …), with no `:calendarDay`; an unrecognised feast falls back to the majority feast string and is listed in the import report. The page shows "Dag: <feast>". KEEP: everything else from implementation pass 1 (importer structure, determinism, licences per the earlier change-log entries, year optional, site rows, related-sayings cap, tests). Known-bad state avoided: graph holding dates or periods as day names.
+- 2026-12-25, after review pass 2: refines (b). A weekday (Måndag … Söndag) is a recognised movable day name; a movable saying tied only to a weekday is classed as undated (observation or not-testable), since a weekday is not a feast. A feast the table does not recognise, or a string naming several feasts, gets **no** `:dayName` (none is required without a `:calendarDay`) and is listed in the import report, so periods, lists and OCR strings stay out of the graph. A movable-precision saying whose rows carry a fixed month and day (e.g. Christmas falling on a weekday, 25 Dec) is treated as fixed-day: `:calendarDay` plus the table name. The table holds the name in force just before 1901, not every name the date ever carried. Also recorded: `:observable true` was added to the two Matt. 16 sayings, the golden examples, because the new required flag would otherwise fail them; nothing else in them changed.
+
+## Review Triage Log
+
+Review pass 1 (lens: quick), 2026-12-25.
+
+| # | Location | Finding | Verdict | Route | Evidence |
+|---|---|---|---|---|---|
+| 1 | src/vaderlore/daynames.py `day_name`; import_sayings.py `saying_turtle` | A date with no known name gets its Swedish date as `:dayName`, so 21 sayings pass the FR-CNT-07 rule with a placeholder | medium | intent_gap (group A) | Confirmed: 19 dates, 21 sayings (e.g. --03-22 "22 mars"); site hides them. Intent requires a day name but does not say what to do when none is known. |
+| 2 | daynames.py `feast_alias` | Source feast strings become day names unvetted: periods (Flickveckan, Järnnätterna, Rötmånad), misplaced feasts ("Jul" on --05-10, "Dymmelveckan" on --10-24, "Fyrtio martyrer" on --04-18), OCR spellings | medium | intent_gap (group A) | Confirmed: 66 sayings named this way; most are real saints' days, about a dozen are wrong or not one day's name. |
+| 3 | daynames.py comment above `_NOT_A_NAME` | Comment says glossed feasts like "Jul (day 9)" are unusable; code strips the gloss and accepts "Jul" | low | intent_gap (group A) | Confirmed; same root cause as 1–2 (fallback naming policy). |
+| 4 | import_sayings.py movable-feast sayings | 203 movable-feast sayings record no feast name, so pages show no day | maybe-false | intent_gap (group A) | Intent says pages show "the day name, the date"; matrix covers only fixed days. Needs the owner's reading. |
+| 5 | import_sayings.py `lit(s.day_name or "")` | Could write an empty `:dayName ""@sv` that satisfies the shape | low | patch | `day_name` never returns None today; trivial fix: fail instead of writing "". |
+| 6 | import_sayings.py `folke_licences`, `scan_url` | Output depends on untracked `corpus/`; a missing Folke licence file silently drops every Folke licence | medium | patch | Confirmed: returns `{}` with no warning. Fix: fail when Folke rows are imported and the licence file is missing. |
+| 7 | import_sayings.py `write` | Overwrite guard covers sources but not `graph/sayings/sv/` files | low | patch | Confirmed; direct fix: the same `_is_generated` check. |
+| 8 | import_sayings.py `saying_id` | Saying and attestation IRIs follow the majority wording, so adding rows to a group (stories 3.2, 3.4) can rename them | medium | patch | Confirmed: `sid` slugs the majority `text_norm`. Fix: slug the lowest-row-id text, which new rows do not displace. |
+| 9 | import_sayings.py saying licence; graph/sources/isof-*.ttl | rightsstatements.org CNE used as `dct:license` | low | reject | Owner decided citations suffice for licence-less records; CNE states that honestly, and replacing it needs a shape change. |
+| 10 | tests/test_check.py | No test that an attestation licence, when present, must be an IRI | low | patch | Confirmed; direct fix: one test. |
+| 11 | tests/test_site.py:197 | Inline-handler regex narrowed to inside tags | false | reject | Saying text is escaped by `e()`; handlers only act inside tags, which the regex still covers. |
+| 12 | import_sayings.py `scan_url` | Page number used as image index for line-numbered sources (Rhodin) | low | patch | No such images exist today; direct fix: look up scans only for `unit == "bild"` sources. |
+
+Review pass 2 (lens: quick), 2026-12-25.
+
+| # | Location | Finding | Verdict | Route | Evidence |
+|---|---|---|---|---|---|
+| 13 | import_sayings.py movable branch | Movable-precision rows with a fixed month/day (Jul (weekday) 12-25, S. Mårtens Dagh 11-11) lose the date and the table name | medium | patch | Confirmed: branch never reads month/day; 53 such rows. |
+| 14 | import_sayings.py unrecognised-feast fallback | Weekdays, lists, periods and OCR strings written as `:dayName` | medium | patch | Confirmed: 55 sayings; contradicts the change log's known-bad state. Plan (b) refined in the change log. |
+| 15 | daynames.py `MOVABLE_FEASTS` | Multi-feast strings truncated to the first feast | low | patch | Confirmed ("långfredagen; pingst" → Långfredagen); direct fix: treat as unrecognised. Period names (Advent, Fastan) kept: the owner chose feast names such as Advent. |
+| 16 | site.py `calendar_day`; tests/test_site.py | Date-as-name placeholder still filtered and tested | low | patch | Confirmed; direct deletion. |
+| 17 | importer, day branch | Rows whose feast contradicts their date (Jul on --05-10, Dymmelveckan on --10-24) get the table name, conflict unreported | medium | defer | Extraction errors in spike 6 rows, not caused by this change; listed in deferred work for a review pass. |
+| 18 | daynames.py `DAY_NAMES` | Some entries join names that succeeded each other before 1901 ("Philippus och Iacobus och Filippus", "Petri och Pauli dag och Petrus", "Maria Magdalena och Magdalena") | medium | patch | Confirmed against the downloaded articles: the "Före 1901" line lists every earlier name. Vårfrudag on --08-15 and Tjugondedag jul on --01-13 are correct per the source. |
+| 19 | import_sayings.py `classify` | Weekday-only sayings classed historical-data | medium | patch | Confirmed; intent names movable feasts, not weekdays. |
+| 20 | import_sayings.py `folke_licences`, `scan_url`; tests | Importer and tests need the untracked `corpus/` | medium | defer | Real, but `corpus/` belongs to another session; pass 1 made a missing file fail loudly. Settles when `corpus/` is committed. |
+| 21 | import_sayings.py `write` stale removal in `graph/sources/` | A future importer reusing the header could have its sources deleted | low | defer | Hypothetical until story 3.2; noted in deferred work. |
+| 22 | graph/sayings/*matt-16.ttl | Golden file edited without a plan record | low | reject | Edit is required by the new shape; now recorded in the change log. |
+| 23 | graph/ontology/vaderlore.ttl | `:dayName` comment says it is always shown next to a date; header comment not updated | low | patch | Confirmed; direct comment fix. |
+| 24 | shapes.ttl | `:extractedBy` not enforced; 2,644 vs 2,645 | false | reject | Hand-written sayings rightly lack the marker; the one missing saying is the Aasen row the matrix skips. |
+| 25 | import_sayings.py `report` | Rules section omits the movable rules | low | patch | Direct text fix alongside 13–15. |

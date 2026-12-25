@@ -28,8 +28,8 @@
 <https://example.org/vaderlore/ontology>
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
-    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4)."@en ;
-    owl:versionInfo "0.4.0 (story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1)."@en ;
+    owl:versionInfo "0.5.0 (story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -134,6 +134,37 @@
     rdfs:range rdf:langString ;
     rdfs:label "testbart"@sv , "testable claim"@en ;
     rdfs:comment "Testbart: the testable claim we actually check, written in Swedish (@sv) (FR-TST-05)."@en .
+
+# Saying properties added in epic 3 story 1 (FR-CNT-06, FR-CNT-07, A-08). The modern date of
+# a calendar-day saying is :calendarDay (widened to sayings, see below).
+
+:observable
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "observerbart"@sv , "observable"@en ;
+    rdfs:comment "Whether the saying predicts from something you can watch outdoors, such as the sky, animals or the weather on a given day (true), or is a bare statement or advice (false). Exactly one per saying (FR-CNT-06). Used by the observable filter for scouts (FR-WEB-07)."@en .
+
+:dayName
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "dagens gamla namn"@sv , "old day name"@en ;
+    rdfs:comment "The old Swedish name of the day the saying is tied to, such as \"Kyndelsmäss\"@sv or \"Sjusovaredagen\"@sv, shown next to the modern date in :calendarDay (FR-CNT-07). A saying tied to a movable feast or a weekday, such as \"Påskdagen\"@sv, has a :dayName without a :calendarDay. Tagged @sv. Required on a saying that has a :calendarDay."@en .
+
+:extractedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Agent ;
+    rdfs:label "maskinellt utdraget av"@sv , "extracted by"@en ;
+    rdfs:comment "The software agent, often an LLM (agent:claude), that extracted the saying and its attestations from the sources by machine. Together with the absence of :reviewedBy it marks a saying that no person has reviewed yet (A-08)."@en .
+
+:reviewedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Person ;
+    rdfs:label "granskat av"@sv , "reviewed by"@en ;
+    rdfs:comment "The person who reviewed a machine-extracted saying against its sources. Absent until a person has reviewed it; a prov:Person, never a software agent (A-08)."@en .
 
 # ---------------------------------------------------------------------------------------
 # Source properties: bibliographic data (FR-KG-02)
@@ -251,10 +282,10 @@
 
 :calendarDay
     a owl:DatatypeProperty ;
-    rdfs:domain sosa:Observation ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( sosa:Observation :Saying ) ] ;
     rdfs:range xsd:gMonthDay ;
     rdfs:label "kalenderdag"@sv , "calendar day"@en ;
-    rdfs:comment "The day of the year a derived result is for, such as --02-02."@en .
+    rdfs:comment "The day of the year a derived result is for, such as --02-02. On a :Saying, the modern (Gregorian) date of the calendar day the saying is tied to, at most one; a saying with a :calendarDay also carries its old Swedish :dayName (FR-CNT-07). The domain was widened to sayings in epic 3 story 1."@en .
 
 :sampleSize
     a owl:DatatypeProperty ;

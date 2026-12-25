@@ -11,6 +11,10 @@
 # Scheme values are checked with sh:in against the concept IRIs in
 # graph/schemes/verdicts.ttl and graph/schemes/events.ttl, so a fixture graph needs no copy of the schemes.
 #
+# Story 3.1 adds FR-CNT-06 (exactly one :observable per saying), FR-CNT-07 (a saying with
+# a :calendarDay has a :dayName @sv), the A-08 extraction and review markers, and makes an
+# attestation's licence optional (plan change log, 2026-12-25).
+#
 # Story 2.4 adds FR-HIS-02 (an event's date with exactly one precision and a calendar),
 # FR-HIS-06 (one or more evidence types from the scheme), FR-KG-10 / INV-1 (an event names
 # its sources; a climate period is linked only through a climate context with a cited
@@ -108,7 +112,42 @@ shape:SayingShape
         sh:path :hasPossibleTestMethod ;
         sh:class :TestMethod ;
         sh:message "A :hasPossibleTestMethod value must be a :TestMethod (FR-TST-08)."@en
+    ] , [
+        sh:path :observable ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:boolean ;
+        sh:message "A saying needs exactly one :observable, true or false (FR-CNT-06)."@en
+    ] , [
+        sh:path :calendarDay ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:gMonthDay ;
+        sh:message ":calendarDay on a saying is at most one modern date, typed xsd:gMonthDay such as --02-02 (FR-CNT-07)."@en
+    ] , [
+        sh:path :dayName ;
+        sh:maxCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message ":dayName is at most one old Swedish day name tagged @sv (FR-CNT-07)."@en
+    ] , [
+        sh:path :extractedBy ;
+        sh:class prov:Agent ;
+        sh:message ":extractedBy must point to a prov:Agent (A-08)."@en
+    ] , [
+        sh:path :reviewedBy ;
+        sh:class prov:Person ;
+        sh:message ":reviewedBy must point to a prov:Person: a person reviews a saying, never a software agent (A-08)."@en
     ] .
+
+# A saying tied to a calendar day shows the old Swedish day name next to the modern date
+# (FR-CNT-07, story 3.1).
+shape:SayingDayNameShape
+    a sh:NodeShape ;
+    sh:targetClass :Saying ;
+    sh:or (
+        [ sh:path :calendarDay ; sh:maxCount 0 ]
+        [ sh:path :dayName ; sh:minCount 1 ]
+    ) ;
+    sh:message "A saying with a :calendarDay needs its old Swedish :dayName @sv (FR-CNT-07)."@en .
 
 # ---------------------------------------------------------------------------------------
 # Source
@@ -167,10 +206,12 @@ shape:AttestationShape
         sh:datatype rdf:langString ;
         sh:message "An attestation needs a :locator (page or verse) with a language tag (FR-KG-06)."@en
     ] , [
+        # Optional since story 3.1 (plan change log, owner 2026-12-25): a date is recorded
+        # when the source gives one, and a saying is never left out for lack of one.
         sh:path :attestedDate ;
-        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:maxCount 1 ;
         sh:datatype xsd:gYear ;
-        sh:message "An attestation needs exactly one :attestedDate, typed xsd:gYear (FR-KG-06)."@en
+        sh:message "An attestation has at most one :attestedDate, typed xsd:gYear (FR-KG-06)."@en
     ] , [
         sh:path :originalText ;
         sh:minCount 1 ; sh:maxCount 1 ;
@@ -189,10 +230,12 @@ shape:AttestationShape
         sh:class prov:Agent ;
         sh:message ":translationCheckedBy must point to a prov:Agent."@en
     ] , [
+        # Optional since story 3.1 (plan change log, owner 2026-12-25): an attestation whose
+        # source record states no licence, such as some ISOF Folke records, carries none; its
+        # citation (source, record, locator) is enough. Its source still needs a licence.
         sh:path dct:license ;
-        sh:minCount 1 ;
         sh:nodeKind sh:IRI ;
-        sh:message "An attestation needs a licence: dct:license <IRI> (FR-KG-09, INV-2)."@en
+        sh:message "An attestation's licence, when given, is dct:license <IRI> (FR-KG-09, INV-2)."@en
     ] , [
         sh:path prov:wasDerivedFrom ;
         sh:minCount 1 ;

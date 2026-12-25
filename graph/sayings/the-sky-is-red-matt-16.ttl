@@ -19,6 +19,7 @@
 saying:the-sky-is-red-matt-16
     a :Saying ;
     :hasID "the-sky-is-red-matt-16"^^xsd:token ;
+    :observable true ;
     :hasText "It will be fair weather: for the sky is red. … It will be foul weather to day: for the sky is red and lowering."@en ;
     :hasPrimarySource source:king-james-bible ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
