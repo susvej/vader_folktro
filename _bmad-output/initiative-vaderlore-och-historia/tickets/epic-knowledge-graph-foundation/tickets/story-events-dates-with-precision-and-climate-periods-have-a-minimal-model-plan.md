@@ -3,7 +3,7 @@ title: 'Events, dates with precision and climate periods have a minimal model'
 type: feature
 ticket: '4'
 created: '2026-12-24'
-status: built
+status: done
 baseline_revision: 'eb8dc5c3b03f026911dd4feefb6c4cbc0a888723'
 route: full
 route_source: auto

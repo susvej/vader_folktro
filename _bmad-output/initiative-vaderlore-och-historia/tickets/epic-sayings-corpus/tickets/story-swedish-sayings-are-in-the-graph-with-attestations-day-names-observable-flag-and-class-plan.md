@@ -3,7 +3,7 @@ title: 'Swedish sayings are in the graph with attestations, day names, observabl
 type: feature
 ticket: '1'
 created: '2026-12-25'
-status: built
+status: done
 baseline_revision: '8639b0121638e86ef15b046e52338ae1d381eda0'
 route: full
 route_source: auto

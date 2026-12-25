@@ -3,7 +3,7 @@ title: 'The verified seeds are short factual event pages linked to sayings'
 type: feature
 ticket: '2'
 created: '2026-12-24'
-status: built
+status: done
 baseline_revision: '8f7f5a70804486ed2816eb263d82cde3e4e641cf'
 route: full
 route_source: auto

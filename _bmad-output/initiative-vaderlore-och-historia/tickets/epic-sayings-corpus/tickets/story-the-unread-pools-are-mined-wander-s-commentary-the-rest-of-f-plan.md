@@ -3,7 +3,7 @@ title: "The unread pools are mined: Wander's commentary, the rest of Folke and t
 type: feature
 ticket: '4'
 created: '2026-12-25'
-status: built
+status: done
 baseline_revision: 'f9c53120e82119f0783b4aa765e773d0a84a3c6b'
 route: full
 route_source: auto

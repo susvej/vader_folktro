@@ -3,7 +3,7 @@ title: 'Verdicts, external verdicts and test descriptions have a model'
 type: feature
 ticket: '3'
 created: '2026-12-24'
-status: built
+status: done
 baseline_revision: '4ca530a0b9317d380c26e398ec8f50f2dcf7b5a0'
 route: full
 route_source: auto

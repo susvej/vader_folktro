@@ -3,7 +3,7 @@ title: 'Sayings, sources, attestations and topics live as Turtle in git and pass
 type: feature
 ticket: '2'
 created: '2026-12-24'
-status: built
+status: done
 baseline_revision: '78373271566cc4174f4c66edae67d608d49a811b'
 route: full
 route_source: auto
