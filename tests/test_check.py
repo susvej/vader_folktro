@@ -206,6 +206,9 @@ def test_motif_kind_and_contradiction_are_checked():
                 [("hasMotifKind", "motif-kind/rule")]):
         assert any(":hasMotifKind" in m for m in problems(*bad))
     assert any(":contradictsMotif" in m for m in problems(("hasMotifKind", "motif-kind/prediction"), ("contradictsMotif", "motif/nowhere")))
+    # story 3.8: a parent link points only to a declared motif
+    assert problems(("hasMotifKind", "motif-kind/prediction"), ("broaderMotif", "motif/b")) == []
+    assert any(":broaderMotif" in m for m in problems(("hasMotifKind", "motif-kind/prediction"), ("broaderMotif", "motif/nowhere")))
 
 
 def test_real_non_swedish_sayings_carry_one_swedish_translation_by_claude(real_graph):

@@ -20,7 +20,7 @@ from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, load, vocab
 from vaderlore.import_sayings import (
     HAND_WRITTEN,
     CNE, DEFAULT_INPUT, DIGESTS_DIR, GENERATED, GENERATED_32, MOTIF_KINDS, OTHER_REPORT, SOURCES, VariantGroup,
-    build_motifs, motifs_turtle, read_input, read_undated_grouping, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
+    build_motifs, motifs_turtle, read_input, read_parent_motifs, read_undated_grouping, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
     repair_mojibake, saying_turtle, taken, write,
 )
 
@@ -809,3 +809,98 @@ def test_red_sky_sayings_find_each_other_across_languages():
     against |= {label[str(s)] for s, o in g.subject_objects(V.contradictsMotif) if str(o) == evening}
     assert {"Aftonrodnad bådar regn eller oväder", "Röd solnedgång förebådar storm eller vind"} <= against
     assert any(len([m for m in members if s in members[m]]) > 1 for s in members[evening])
+
+
+# --- Story 3.8: parent motifs ----------------------------------------------------------------
+
+PARENT = {"parent": "fam-rod-himmel", "label": "Röd himmel: något", "kind": "image", "by": "gemini",
+          "motifs": ["odat-kvall", "odat-morgon"], "unique_ids": ["u6"]}
+
+
+def _parented(tmp_path, lines):
+    (tmp_path / "parent-motifs-x.jsonl").write_text("".join(json.dumps(e) + "\n" for e in lines), encoding="utf-8")
+    (tmp_path / "undated-motifs-x.jsonl").write_text("".join(json.dumps(e) + "\n" for e in GROUPED), encoding="utf-8")
+    rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}") for i in range(1, 7)]
+    return build_motifs(resolve(rows, tmp_path).sayings, DATED, {f"u{i}" for i in range(1, 7)},
+                        read_undated_grouping(tmp_path, DATED), read_parent_motifs(tmp_path))
+
+
+def test_a_parent_gathers_child_motifs_and_lone_sayings(tmp_path):
+    """FR-CNT-04 matrix row, rain in sunshine: children point up, lone sayings link to the parent."""
+    m = _parented(tmp_path, [PARENT])
+    (tmp_path / "plain").mkdir()
+    before = _grouped(tmp_path / "plain", GROUPED)  # the same digests without a parent
+    parent = next(x for x in m.motifs if x.id == "fam-rod-himmel")
+    assert (parent.origin, parent.kind, parent.by, len(parent.members)) == ("parent", "image", "gemini", 1)
+    assert m.broader == [("odat-kvall", "fam-rod-himmel"), ("odat-morgon", "fam-rod-himmel")]
+    assert {x.id: x.members for x in m.motifs if x.origin != "parent"} == {x.id: x.members for x in before.motifs}
+    assert m.parents == 1 and m.under_parents == (2, 5)
+    assert m.per_language == {"en": (1, 0), "sv": (6, 1)}  # u6 joins the family; the Swedish Matthew saying stays alone
+    g = Graph().parse(data=motifs_turtle(m), format="turtle")
+    fam = URIRef(PLACEHOLDER_BASE + "motif/fam-rod-himmel")
+    assert set(g.subjects(URIRef(PLACEHOLDER_BASE + "broaderMotif"), fam)) == {
+        URIRef(PLACEHOLDER_BASE + "motif/odat-kvall"), URIRef(PLACEHOLDER_BASE + "motif/odat-morgon")}
+    assert (fam, URIRef("http://www.w3.org/ns/prov#wasAttributedTo"), URIRef(PLACEHOLDER_BASE + "agent/gemini")) in g
+
+
+def test_without_parents_the_motif_file_has_no_family_text(tmp_path):
+    text = motifs_turtle(_grouped(tmp_path, GROUPED))
+    assert "broaderMotif" not in text and "Story 3.8" not in text
+
+
+@pytest.mark.parametrize("lines, message", [
+    ([{**PARENT, "motifs": ["odat-kvall", "odat-nej"]}], "x.jsonl:1: parent motif 'fam-rod-himmel': child 'odat-nej' is not a motif in the graph"),
+    ([{**PARENT, "unique_ids": ["u99"]}], "x.jsonl:1: parent motif 'fam-rod-himmel' names unique_id(s) not in the input"),
+    ([{**PARENT, "label": " "}], "x.jsonl:1: parent motif 'fam-rod-himmel' has no Swedish label"),
+    ([{**PARENT, "kind": "tro"}], "x.jsonl:1: parent motif 'fam-rod-himmel' has no known kind"),
+    ([{**PARENT, "by": "x"}], "'by' must be one of"),
+    ([{**PARENT, "parent": "jul-x"}], "x.jsonl:1: bad parent motif id 'jul-x'"),
+    ([PARENT, PARENT], "x.jsonl:2: parent motif id 'fam-rod-himmel' also used at"),
+    ([PARENT, {**PARENT, "parent": "fam-y", "motifs": ["fam-rod-himmel", "jul-y"], "unique_ids": []}],
+     "x.jsonl:2: parent motif 'fam-y': child 'fam-rod-himmel' is a parent itself"),
+    ([{**PARENT, "motifs": ["odat-kvall"], "unique_ids": []}], "x.jsonl:1: parent motif 'fam-rod-himmel' has fewer than two members"),
+    ([{**PARENT, "unique_ids": ["u3"]}], "x.jsonl:1: parent motif 'fam-rod-himmel': saying(s) already in one of its child motifs"),
+])
+def test_a_parent_that_breaks_a_rule_stops_the_import(tmp_path, lines, message):
+    """FR-CNT-04 matrix rows with a non-zero exit."""
+    with pytest.raises(ValueError) as error:
+        _parented(tmp_path, lines)
+    assert message in str(error.value)
+
+
+def test_the_sailor_saying_is_in_the_shipped_rain_in_sunshine_family():
+    """FR-CNT-04 matrix row, rain in sunshine, on the shipped motif file: the seven sun-shower
+    motifs point to the parent, and the sailor saying (u04261) links to it directly."""
+    text = (GRAPH_DIR / "variants" / "motifs.ttl").read_text(encoding="utf-8")
+    fam = "fam-regn-i-solsken-nagot-ovanligt-hander"
+    children = set(re.findall(rf"^motif:(\S+) :broaderMotif motif:{fam} \.$", text, re.M))
+    assert {c for c in children if c.startswith("odat-regn-i-solsken-")} == {
+        "odat-regn-i-solsken-djavulen-slar-sin-hustru", "odat-regn-i-solsken-djavulen-slar-sin-mormor",
+        "odat-regn-i-solsken-en-skraddare-kommer-till-himlen", "odat-regn-i-solsken-haxan-karnar-smor",
+        "odat-regn-i-solsken-haxorna-bakar-pannkakor", "odat-regn-i-solsken-herden-glader-sig",
+        "odat-regn-i-solsken-marknad-i-helvetet"}
+    sailor = next(p.stem for p in (GRAPH_DIR / "sayings" / "sv").glob("*.ttl")
+                  if "unique_id u04261" in p.read_text(encoding="utf-8"))
+    assert f"saying:{sailor} :hasMotif motif:{fam} ." in text
+    assert not re.search(rf"^motif:{fam} :broaderMotif ", text, re.M)  # one level
+
+
+def test_only_parents_have_ids_starting_with_fam(tmp_path):
+    """The site tells parents by their fam- id, so no other motif may use it (story 3.8)."""
+    (tmp_path / "variants-x.jsonl").write_text(json.dumps({"motif": "fam-x", "label": "x", "unique_ids": ["u1"]}) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="bad motif id 'fam-x'"):
+        read_variant_groups(tmp_path)
+    with pytest.raises(ValueError, match="bad motif id 'fam-z'"):
+        (tmp_path / "g").mkdir()
+        _grouped(tmp_path / "g",
+                 GROUPED + [{"motif": "fam-z", "label": "z", "kind": "image", "unique_ids": ["u3", "u4"]}])
+
+
+def test_a_parent_whose_saying_is_not_imported_is_too_small(tmp_path):
+    """FR-CNT-04 matrix row, too small: counted on the members that reach the graph."""
+    (tmp_path / "parent-motifs-x.jsonl").write_text(json.dumps({**PARENT, "motifs": ["odat-kvall"], "unique_ids": ["u7"]}) + "\n", encoding="utf-8")
+    (tmp_path / "undated-motifs-x.jsonl").write_text("".join(json.dumps(e) + "\n" for e in GROUPED), encoding="utf-8")
+    rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}") for i in range(1, 7)]
+    with pytest.raises(ValueError, match="fewer than two members in the graph"):
+        build_motifs(resolve(rows, tmp_path).sayings, DATED, {f"u{i}" for i in range(1, 8)},
+                     read_undated_grouping(tmp_path, DATED), read_parent_motifs(tmp_path))
