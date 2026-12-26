@@ -49,3 +49,4 @@ Verify: One widespread saying page shows a route line, the oldest attestation pe
 ## Notes
 
 - Unknown: The length of the time box; the builder sets it.
+- Decision (2026-12-26): To save Claude usage, everything that can be counted is done by deterministic scripts over the graph, not by Claude reading sayings: which motifs span the most languages, each motif's earliest attested date per language, and source dependencies already recorded. The local Ollama embedding model `bge-m3` (free) may be used to find near-identical wordings across sources, a hint of copying between books; it only proposes, never decides. The historical reasoning and the Swedish text stay with Claude, within the time box. Before the build, the options and their quality risks are shown to the owner (see `CLAUDE.md`).

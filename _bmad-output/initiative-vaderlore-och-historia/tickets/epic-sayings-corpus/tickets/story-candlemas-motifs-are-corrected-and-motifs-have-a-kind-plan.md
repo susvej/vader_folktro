@@ -3,7 +3,7 @@ title: 'Candlemas motifs are corrected, and motifs have a kind'
 type: feature
 ticket: '6'
 created: '2026-12-26'
-status: built
+status: done
 baseline_revision: '8b524bc827e88954b53653a8efc57f95cde07224'
 route: full
 route_source: auto

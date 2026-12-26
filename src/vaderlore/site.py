@@ -222,7 +222,7 @@ class Site:
         # Sayings with at least one verdict, and by motif, for the "a variant has been
         # assessed" line on the other sayings of the motif (story 4.1). Sayings that share
         # only an image or advice may predict something else, so those motifs do not count
-        # (story 3.6); a motif with no kind yet does.
+        # (story 3.6).
         not_predictions = {URIRef(self.base + f"motif-kind/{k}") for k in ("image", "advice")}
         self.assessed = {s for s in self.sayings if verdicts_of(self.g, s, self.base)}
         self.assessed_by_motif: dict[Node, set[Node]] = {}

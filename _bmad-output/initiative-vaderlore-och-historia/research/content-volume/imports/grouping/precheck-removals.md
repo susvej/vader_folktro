@@ -1,0 +1,673 @@
+# Pre-check: sayings Gemini would remove (2026-12-26)
+
+Nothing here is removed yet. Answer per group (remove all, keep all), or list the ids to keep. **[pilot]** = you saw it in the pilot and did not mark it.
+
+| Group | Sayings |
+|---|---|
+| Belief, magic, charms and legends | 121 |
+| Bible, poems and literary quotations | 43 |
+| Fragments and unclear wordings | 21 |
+| Modern or factual statements, local notes | 48 |
+| Set phrases, jokes and comparisons | 127 |
+| Obvious statements | 88 |
+| Life wisdom and poetic remarks on the seasons | 94 |
+| Other | 83 |
+
+## Belief, magic, charms and legends (121)
+
+- **u00019** [no] Nordanregn och kärringsägen får aldrig något slut. *(Northern rain and old wives' tales never end.)* — Ordspråk/talesätt som jämför väder med mänskligt beteende (kärringsägen). **[pilot]**
+- **u00565** [pl] Regnbåge, regnbåge, drick inte vattnet, för då gör du människorna skada. *(Rainbow, don't drink the water or you'll harm people (rainbow charm).)* — Besvärjelse/ramsa riktad till regnbågen utan väderkunskap.
+- **u01929** [en] Västregnet kommer från vattnens värld för att fukta She Wis hem. (Zuñiindianer.) *(West Rain: The west rain comes from the world of waters to moisten the home of…)* — Mytologisk/kulturell utsaga utan egentlig väderförutsägelse.
+- **u02103** [en] Med den första åskan öppnar regngudarna sina kronblad. (Zuñi.) *(First Thunder: With the first thunder the gods of rain open their petals. (Zuñi.))* — Mytologisk föreställning utan praktisk väderregel.
+- **u02244** [en] Ett päronår / ett dyrt år. *(Pear—Dear: A pear year A dear year.)* — Rim och skrock om päronår utan väderinnehåll.
+- **u02590** [en] Man trodde att häxor framkallade dåligt väder genom att röra om i vatten med fläderkvistar. *(Witches made bad weather by stirring water with elder branches.)* — Skrock och sägen om häxeri.
+- **u03034** [nl] Brittenkruid [?] jagar ut åskan genom dörren. (Se BRIT.) *(Brittenkruid (a herb) chases thunder out of the door.)* — Skrock om att en ört jagar bort åska.
+- **u03821** [sv] Ingen skall någon säd så tredje dag påsk, ty det växer intet korn efter. *(Sow no seed on the third day of Easter, or no grain grows.)* — Tabu/vidskepelse kring helgdag utan väderanknytning.
+- **u03916** [sv] Tordönen slår efter troll och svarta kattor, ty de äro af samma art. *(Thunder strikes trolls and black cats, being of one kind.)* — Mytologisk sägen/folktro utan väderkunskap.
+- **u03917** [sv] Tordönstenar eller Torsviggar (gamla flint- och stenyxor) äro bra att hafva, ty de skydda mot åskan. *(Thunderstones protect against lightning.)* — Magisk vidskepelse om stenyxor som åskskydd.
+- **u04237** [sv] Att under ett fälttåg stilla oväder: Hypericum, som är samlad före solens uppgång på första nytändningsdag efter midsommar, upphänges en fredag innan soluppgången på fyra ekestolpar i lägret. *(Charm to still storms on campaign: St John's wort gathered before sunrise on first new moon after midsummer, hung on four oak posts.)* — Magisk ritual/besvärjelse, inte en empirisk väderregel.
+- **u04238** [sv] Oväder att stadna: På en tallrick ritas denna figur: uti hvars kors en knif stickes, vänd mot vädret. Eller: Tvänne hjertan uppritas sålunda och och bokstäfverna inskrifvas så, att de ej vidröra linierna. *(Charm to stop a storm: a figure drawn on a plate with a knife stuck in its cross, turned toward the storm.)* — Magisk formel/trolldom för att stoppa storm.
+- **u04239** [sv] 'Jungfru Maria hon satt på slätta, Hon borsta och hon flätta, Hon bad till Gud allena Att regnet måtte lena Först på folk och sen på fä Och så på Jungfru Mariæ lilla hvita knä.' *(Rhyme to ward off rain: Virgin Mary prayed that rain fall gently, first on people, then cattle, then on her knee.)* — Regnbesvärjelse/bön, ingen väderobservation.
+- **u04240** [sv] Den, som under lifstiden mycket knotar öfver väderleken, får ondt väder då han står lik. *(Whoever grumbles much about the weather gets bad weather when he lies in state.)* — Folktro eller moralisk sägen om straff efter döden, ingen väderkunskap.
+- **u04241** [sv] Stryker man trollsmör på bakstammen af fartyget, när man vill segla, så får man hvad väder som åstundas. *(Smearing troll butter on the sternpost gives the weather one wishes.)* — Sjömansskrock och trolleri.
+- **u04242** [sv] Vid motvind skall man fästa en stulen träsked i fören på skutan, så får man god vind. *(Against a head wind, fasten a stolen wooden spoon in the bow for a fair wind.)* — Magisk ritual (stjäla en träsked) för att få vind.
+- **u04243** [sv] En stulen svart katt ombord medför god vind och lycklig segling. *(A stolen black cat on board brings fair wind and happy sailing.)* — Ren skrock/vidskepelse utan koppling till verkliga naturtecken.
+- **u04247** [sv] När det under åskväder skräller högt i skogen, så är det ock hon, som klappar sin tvätt. *(Loud crashing in the forest in a thunderstorm: she beating her laundry.)* — Mytologisk förklaring/folktro utan väderregel.
+- **u04248** [sv] I alla 'horrevindar' (hvirfvelvindar) skall man spotta eller kasta stål, ty de äro utsända af hexor och medföra sjukdom eller annan olycka. *(Spit or throw steel at whirlwinds, sent by witches and bringing sickness or misfortune.)* — Folktro om häxor och ont väsen snarare än en väderregel. **[pilot]**
+- **u04252** [sv] När N. N.-käringen kommer, så blir det oväder. *(When the 'N. N. hag' comes, bad weather.)* — Lokal sägen eller skällsord om en specifik person.
+- **u04262** [sv] Om åskan icke vore, så hade man ingen fred för småtroll. *(If it were not for thunder, there'd be no peace from little trolls.)* — Folktro om småtroll utan väderkunskap.
+- **u04345** [sv] Det är således Thor, som gifver sommarregnet, hvilket derföre i Wärend får namn af Gofar-regn, Gobonda-regn eller Asa-regn. *(Summer rain is Thor's gift, called Gofar-rain.)* — Mytologisk förklaring och namnskick, ingen väderregel.
+- **u04346** [sv] Ask-dundret uppkommer, när Thor på sin kärra färdas fram i molnen. Det får derföre efter honom namn af Thor-dön. *(Thunder arises when Thor drives his cart in the clouds.)* — Mytologisk förklaring om Tor, saknar praktisk väderregel.
+- **u04354** [sv] Haf-frun är mest ute och färdas på senhösten. Hon far då emellan öster- och vester-hafven, och hvar gång hon färdas fram blir det en blåst, så att det kan taga omkull husen. *(Late-autumn gales are the Sea Lady travelling between the seas.)* — Folksägen om havsfrun utan väderregel.
+- **u04355** [sv] När höst- och vinterstormarne gå öfver land, heter det derföre, att »nu flyttar Haf-frun»; »Haf-frun är ute och förer ondt väder med sig»; »Haf-frun är ute och far ifrån den ene sjön till den andre». *(Autumn and winter storms: 'now the Sea Lady moves'.)* — Folktro och sägner om havsfrun vid stormar.
+- **u04367** [sv] Såsom katten hålles för ett troll, och trollen ha makt med väderleken, så heter det om pigan, när hon är god emot katten, att hon kan vänta sig vackert väder på sin bröllops-dag. *(A maid kind to the cat can expect fine weather on her wedding day.)* — Skrock/folktro om bröllop utan verklig väderkunskap.
+- **u04402** [en] Ett koår ett sorgset år; ett tjurår, ett glatt år. *(Cow year sad, bull year glad)* — Skrock om boskapsfödslar utan väderkoppling.
+- **u04404** [en] Skottår var aldrig något gott fårår. *(Leap year never a good sheep year)* — Skrock om kalenderår och djur, inte väderrelaterat.
+- **u04548** [en] S:t Mattias, hela året går förbi. *(St Matthy all the year goes by)* — Ramsa om årets gång utan väderbetydelse.
+- **u04592** [en] I mars, och under alla årstider då domarna är ute på tingsresa och det finns brottslingar att hänga, råder stormar. *(Storms when judges on circuit)* — Skrock/vidskepelse utan koppling till verkliga naturtecken.
+- **u04689** [en] De som badar i maj läggs snart i jorden; de som badar i juni sjunger en glad sång; de som badar i juli dansar som en fluga. *(Bathe in May laid in clay)* — Hälsoråd/ramsa om bad, inte väder.
+- **u05027** [en] Sjömän tror att visslande framkallar vind, en mjuk vissling för en bris, en hög för en storm; också att det har en liknande verkan att skrapa på masten eller kasta en halvpenny överbord. Hönsägg anses av somliga framkalla motvind, och somliga sjömän kastar äggen överbord. *(Whistling raises wind.)* — Skrock och vidskepelse bland sjömän.
+- **u05325** [en] Hängande cumuli jämförs i de vediska hymnerna med juvren på Indras kor. *(Vedic hymns: pendulous cumuli as Indra's cows' udders.)* — Litterär/mytologisk liknelse ur vediska hymner.
+- **u05500** [en] När Gud vill regnar det med vilken vind som helst. *(God sends rain with any wind.)* — Religiöst talesätt som förnekar fasta väderregler.
+- **u05550** [en] När det regnar säger man på Amorgos: ”Gud tömmer sin skål”, och den gängse föreställningen är att Gud, liksom forntidens Zeus, har en skål eller ett kärl fullt av vatten, som han skakar, och då kommer moln ut; dessa faller på jorden som regn eller snö. *(Amorgos: rain is God emptying His bowl.)* — Mytologisk förklaring/sägen om regn.
+- **u05560** [en] De gamla nordborna kallade regnbågen ”gudarnas bro”. *(Norse name for rainbow: bridge of the gods.)* — Mytologiskt namn på regnbågen.
+- **u05635** [en] Det är ett irländskt talesätt att om man sätter katten under grytan blir det dåligt väder, och detta görs ibland på skämt för att hindra en gäst från att ge sig av. *(Putting the cat under the pot brings bad weather.)* — Skämtsam vidskepelse om att ställa en katt under grytan.
+- **u05676** [en] Grisar kan se vinden. *(Pigs can see the wind.)* — Vidskepelse eller talesätt utan egentlig väderprognos.
+- **u05761** [en] För att få frost, döda en kråka och stryk ut dess fett på saltvattnet. *(Kill a crow and spread its fat on salt water to bring frost.)* — Magisk ritual/skrock utan väderkunskap.
+- **u05980** [en] Förr trodde man att om man brände ormbunkar drog man ner regnet. *(Burning fern was thought to draw down rain.)* — Magi/skrock om att framkalla regn.
+- **u06010** [en] Ett lik ombord på ett skepp eller en båt anses orsaka motvind. Ägg tillskrivs samma kraft. Likaså visslande. – FOLK-LORE JOURNAL. *(A corpse, eggs or whistling aboard cause contrary winds.)* — Skrock och vidskepelse till sjöss utan grund i väderobservationer.
+- **u06671** [sv] Fick man på sig en nyckelpiga kunde man spå kommande dagens väderlek. Man lade henne i handen och lät henne krypa uppåt fingrarna under det man läste: "Flyg, flyg, lilla höna, i morgon blir det solsken och vackert väder." Flög hon då blev det vackert nästa dag. *(Ladybird crawling up the fingers: if it flies, fair weather next day (divination))* — Spådomslek/ramsa för barn utan reell väderobservation.
+- **u06672** [sv] Så länge han ligger där, får vi nog ont väder *(While a wicked person lies on the bier, bad weather ('we will get bad weather'))* — Folktro och vidskepelse kring lik och ont väder.
+- **u06688** [sv] Ville man ha gott väder så sa di förr, så skulle man vränga en underkjol eller ngt annat plagg. *(To get good weather, one turned an underskirt inside out (charm))* — Skrock/trolldomsrit för att få gott väder.
+- **u07081** [sv] När man fiskade skulle man inte vissla, - det var att kalla på "den styggé"; - då blev det storm. *(Do not whistle when fishing: it calls the Evil One; storm follows)* — Folktro och tabu om övernaturliga väsen, inte väderobservation.
+- **u07154** [sv] När jag var i Svinnegarns by så var ägaren där så förargad om man bar en riva med tinnarna opp på väg till ängen, då skulle man riva ner regn. *(Carrying a rake with tines up on the road would rake down rain.)* — Skrock och tabu om att bära en riva, inte ett vädertecken.
+- **u07171** [sv] När det regnade 1, maj skulle man gå ut barhuvad för att få bra hårväxt. *(If it rains on 1 May, go bareheaded for good hair growth.)* — Skrock om hårväxt, saknar väderkunskap.
+- **u07578** [fr] Vintern ger kyla, våren grönska, / sommaren skörd, hösten frambringar vin. / Varifrån kan detta goda som alltid varar komma, / om inte från Guds vishet, som styr allt? *(Winter gives cold, spring green, summer harvest, autumn wine.)* — Religiös och allmän dikt om årstidernas växlingar, inte ett väderordspråk.
+- **u07772** [fi] Vid jul föddes Gud, den bäste gossen i kölden. *(At Christmas God was born, the best boy in the frost.)* — Religiöst rim utan väderkunskap.
+- **u08016** [da] Dit upp och hit ner, och sommaren kommer till pingstdagen. Gr. 1083. *(Up there and down here, summer comes by Whitsunday.)* — Svårtydd ramsa eller allmänt talesätt om pingst.
+- **u08029** [da] Vore inte åskan, så lade trollen världen öde. Moth. *(Were it not for thunder, trolls would lay the world waste.)* — Folktro och sägen om troll utan praktisk väderregel.
+- **u08030** [da] Vore inte åska och hårda slag, så lade trollen världen öde. 1, 62 och 417. *(Without thunder and hard blows trolls would lay the world waste.)* — Mytologisk förklaring om troll.
+- **u08031** [da] Vore inte åskan, så förstörde trollen världen. Gr. 2723. *(Were it not for thunder, trolls would destroy the world.)* — Mytologisk sägen om troll och åska.
+- **u08032** [da] Vore inte åskan, så vore det troll. M. M. *(Were it not for thunder there would be trolls.)* — Folktro om åska och troll.
+- **u08033** [da] Densamme som regnar, han torkar också (d.v.s. Gud ger både regn och torka). jylländskt. *(The same who rains also dries (God gives rain and drought).)* — Religiös betraktelse om Guds försyn, inte en väderregel.
+- **u08118** [de] Ser Sankt Kassian (29 februari) på boskapen, så fäller han boskapen; ser han på träden, så fäller han träden. *(If St Kassian (29 Feb) looks at cattle or trees, he fells them.)* — Myttro om skottdagen/helgonets onda öga snarare än en väderregel.
+- **u08833** [de] Lördag är det vackert väder *(Saturday is good weather.)* — Trosföreställning/självklarhet utan väderregel.
+- **u08834** [de] åtminstone en halv dag – så att den fattige mannen kan torka sin skjorta *(At least half the day, so the poor man can dry his shirt (Saturday sun).)* — Fragmentariskt utdrag ur en folklig sägen/talesätt om lördagssolen.
+- **u08881** [de] På S:t Gilles (1 september) går kejsar Karl i vinterkvarter, på Kristi himmelsfärd kommer han fram igen. *(Charlemagne enters winter quarters on St Giles, returns at Ascension.)* — Historisk/mytisk sägen om Karl den store, saknar praktisk väderregel.
+- **u09115** [de] Vinden är Guds andedräkt *(The wind is God's breath.)* — Religiös liknelse utan praktisk väderkunskap.
+- **u09427** [de] Om Gud vill, regnar det i alla vindar *(If God wills, it rains in all winds)* — Religiöst talesätt utan meteorologisk regel.
+- **u09531** [de] Regn och välsignelse kommer från Herren *(Rain and blessing come from the Lord)* — Religiöst talesätt utan empirisk väderkunskap.
+- **u09703** [de] Februari, den korte, som i hemlighet dödade sin bror. *(Short February who secretly killed his brother)* — Personifierande mytologisk/allegorisk sentens om februari.
+- **u10355** [sv] Om ej åskan wore, finge man ingen frid för småtroll. it. om ingen kam wore, blefwe man ej qwitt ohyran. *(If there were no thunder we'd get no peace from small trolls.)* — Folktrosägen om troll utan väderregel.
+- **u10392** [sv] Rött skägg bådar storm. *(A red beard bodes storm.)* — Vidskepelse eller skämt om människors utseende.
+- **u10480** [en] På torsdag vinter och sommar blåsiga: en regnig skörd: därför ska vi få översvämningar: mycket frukt: gott om honung: men kött ska bli dyrt: boskapen i allmänhet ska dö: stor oro, krig osv.; med ett lättsinnigt leverne hos det kvinnliga könet. *(New Year's Day on Thursday: windy winter and summer, rainy harvest.)* — Skrock/astrologisk spådom kopplad till veckodag och samhällshändelser.
+- **u10682** [fr] Den röda månen är avgrundernas måne.—Drôme. *(The red moon is the moon of the abyss.)* — Poetiskt/mytologiskt uttryck utan konkret väderkunskap.
+- **u11126** [it] När Gud vill regnar det i alla väder. *(When God wills it rains in all weathers.)* — Religiöst talesätt om Guds vilja.
+- **u11271** [en] Sillfiskarna på Man vågar inte gå till sjöss utan att ha med sig en sådan fågel som tagits död, av fruktan för stormar. *(Dead wren carried aboard guards against storms.)* — Skrock/amulettbruk till sjöss utan vädermärke.
+- **u11289** [de] Lilla skalbagge, lilla skalbagge, lilla skalbagge, flyg till Mariabrunn och hämta en vacker sol åt oss. *(Ladybird, fly to Mariabrunn and bring us fine sun.)* — Barnramsa/bön utan väderförutsägelse.
+- **u11503** [de] Den som vill ringa bort åskvädret blir träffad av det. *(Whoever wants to ring the storm away is struck by it.)* — Folktro och varning om klockringning vid åska.
+- **u11743** [de] Maria heter jag, vädret driver jag bort. *(I am called Maria, I drive the weather away (bell inscription).)* — Klockinskrift och apotropéisk vidskepelse utan naturkunskap.
+- **u11957** [de] Man ska inte be om regn, även om torkan blev så stor att huden på huvudet sprack. *(One should not pray for rain even if the drought split one's scalp.)* — Moraliskt eller religiöst råd om att inte be om regn.
+- **u12039** [de] Det regnar där Gud vill. *(It rains where God wills.)* — Religiöst påstående utan väderkunskap.
+- **u12046** [de] Låt det regna stora droppar, så att bondens hatt-tofsar gungar. *(Let it rain big drops so the farmer's hat-tassels sway.)* — Skämtsam ramsa om regn utan väderregel.
+- **u12177** [de] Det snöar, det snöar, så att bonden faller, så att tiggarfolket gräver, så att herden äter. *(It snows so that the farmer falls, the beggar digs, the herdsman eats.)* — Barnramsa/skildring utan väderregel.
+- **u12178** [de] Det snöar, det snöar, så att bonden faller; det yr, det yr, så att herden hoppar. *(It snows so that the farmer falls; it flurries so that the herdsman jumps.)* — Barnramsa eller rim om snöväder utan egentlig väderkunskap.
+- **u12192** [de] När man har svalor i huset, slår blixten inte ner. *(With swallows in the house lightning does not strike.)* — Skrock och folktro om åska.
+- **u12256** [de] Sol och regn kommer från Gud. *(Sun and rain come by God's will.)* — Religiöst talesätt utan praktisk väderkunskap.
+- **u13140** [sv] Aldrig brukade kvinnor förr att gå med ytterkjorteln uppslagen öfver hufvudet i sådant väder, ty då kunde lätt ett troll gömma sig deri, och då träffades kvinnan af tordönsstenen, som var ämnad åt trollet. *(In thunderstorms women must not wear skirt over head: a troll may hide and she is struck.)* — Sägen/folktro om troll och åska, inte en väderregel.
+- **u13158** [sv] Stundom händer det, att fiskar kunna liksom regna från himmelen ned på torra landet; detta vållar regnbågen, ty han står, som ju hvar och en kan se, med sin ena ända i haf, åar eller strömmar, och då händer det ibland, att han drar upp fisk på landet. *(Fish rain from the sky because the rainbow stands in the sea and draws fish up.)* — Folklig sägen och vantro om regnbågen och fiskregn.
+- **u13174** [sv] "När det regn myck om sommarn, så brukt gubban kast opp tälgknivan i lufta å liksom klyv skyan." När de gjorde så trodde de att molnen skulle skingra sig så att det skulle bli klart väder. *(In rainy summers old men threw a knife in the air to split the clouds and bring clear weather.)* — Magi/folktro om att skingra moln med kniv, inte vädermärke.
+- **u13186** [sv] Gullhöna, gullhöna flyg i lova gott väder i morrn, annars mister du den högre vingen. *(Ladybird charm: fly and promise good weather tomorrow, or lose your right wing.)* — Barnramsa/besvärjelse riktad till en nyckelpiga.
+- **u13193** [sv] Gullhöna, gullhöna, lova gott väder, så får du nya kläder, annars mister du din ena vinge. *(Ladybird charm: promise good weather and get new clothes, or lose a wing.)* — Barnramsa till nyckelpiga.
+- **u13196** [sv] Gullhöna, gullhöna, lova gott väder så skall du få - - - -- - *(Ladybird charm: promise good weather and you shall get (anything).)* — Barnramsa eller bön till en nyckelpiga, ingen verklig väderobservation.
+- **u13201** [sv] När man äter upp alla potäterna i fatet, så skall det bli gott väder. *(Eating up all the potatoes in the dish brings good weather.)* — Måltidssed/skrock för barn, inte verklig väderkunskap.
+- **u13219** [sv] Gullhöna, gullhöna flyg, i morgon blir det vackert väder. *(Ladybird, fly: tomorrow will be fine weather.)* — Barnramsa/skrock riktad till en nyckelpiga.
+- **u13234** [sv] Gullhöna, Gullhöna, flyg flyg så få vi vackert väder, ej nån väta i våra kläder *(Ladybird, fly, so we get fine weather and no wet in our clothes.)* — Barnramsa/besvärjelse, inte ett vädermärke.
+- **u13266** [sv] Gullhöna, gullhöna, lova vackert väder imorgon, annars mister du dina vingar. *(Ladybird charm: promise fine weather tomorrow or lose your wings.)* — Besvärjelse/ramsa för barn till nyckelpigan.
+- **u13297** [sv] Åkerhöna, åkerhöna, flyg, flyg så blir det gott väder i morn. *(Ladybird charm: fly, fly, then good weather tomorrow.)* — Barnramsa/besvärjelse riktad till nyckelpiga.
+- **u13300** [sv] Om de kastade ett mynt över gaffelnocken, så skulle det bli bra vind. Likaså om de kastade knappnålar i sjön. *(Throwing a coin over the gaff end, or pins into the sea, brings a good wind.)* — Magi och skrock för att locka fram vind.
+- **u13315** [sv] Om man ej teg, så blev det säkert storm sedan. *(If you spoke of seeing the phantom boat with white sails, a storm surely followed.)* — Sägen och folktro om spökskepp snarare än naturbaserat vädermärke.
+- **u13361** [sv] De trodde att finnarna kunde skaffa vind också. *(Forest Finns were believed able to raise wind.)* — Folktro och sägen om finnars trolldom, ingen väderregel.
+- **u13400** [sv] Ät opp maktebiten, så bler dä grannt väder i mor’n = (i måra)! *(Eat up the last bit of bread (maktebiten) and there will be fine weather tomorrow.)* — Skämtsamt talesätt och skrock kring matrester.
+- **u13429** [sv] Tvillingarna betydde storm och oväder. *(The Gemini sign (in the almanac) meant storm and bad weather.)* — Ren astrologi ur almanackan utan meteorologisk observation.
+- **u13430** [sv] Kräftan och vågen ansågs betyda gott väder. *(The Cancer and Libra signs meant good weather.)* — Ren astrologi utan förankring i natur- eller väderobservationer.
+- **u13449** [sv] Å va de fiskar, tre par fiskar i sam vicku, då va vi säker på te få 010 regn. *(Three pairs of Fish (Pisces sign) in the almanac in one week meant certain rain.)* — Astrologisk almanacksspådom (stjärntecknet Fiskarna), inte naturtecken.
+- **u13460** [sv] Den heligaste delen i fastan var den sjunde veckan som kallades: " dimmelveko eller blåveko " (stilla veckan), då sade man att det var en så helig tid att ej eller vinden blåste. *(Holy Week is so holy that not even the wind blows.)* — Religiös sägen/fromhetsföreställning snarare än väderobservation.
+- **u13495** [sv] Av märkernali gamla _ almenackan bådedå fiskarna snö eller2regn. *(Of the old almanac signs, the Fishes meant snow or rain.)* — Astrologisk almanacksspådom.
+- **u13597** [sv] Man talar om " Thors3vagnar " och " Thorwoxar ", då åskan går. *(When it thunders, people speak of Thor's wagons and Thor's oxen.)* — Folklig benämning/mytologi om åskan, inte en väderregel.
+- **u13602** [sv] Ja hörde talas om förr i tiden att de gamla tecken som fans i almanackorna före 1901 spådde väderlek te.e.s. fiskarna och vattumannen skulle betyda nederbörd, regn eller snö. *(The almanac signs Pisces and Aquarius meant precipitation, rain or snow.)* — Berättelse om astrologiska tecken i almanackor.
+- **u13609** [sv] jungfrun= solsken. *(The Virgo sign means sunshine.)* — Astrologisk spådom.
+- **u13625** [sv] Det var merendelsvackert, väder enligt:en gammal ramsa, som sade: " Sara, rara får komma och fara, hålla sig torrer och 010 skvättaden lite _ bara. " *(Dear Sara may come and go, stay dry and only sprinkle a little.)* — Barnramsa/lekramsa utan egentlig väderkunskap.
+- **u13635** [sv] Då bad de alltid till tork för det regnade säkert defite hela veckan så någon dag. *(They prayed for dry weather then, for it surely rained some day all that week.)* — Lokal minnesanteckning/anekdot om bön snarare än ett ordspråk.
+- **u13726** [sv] Åskan troddes vara Tor som åkte i vagn dragen av två bockar. *(Thunder was believed to be Thor riding in a cart drawn by two goats.)* — Mytologisk förklaring/folktro utan praktisk väderregel.
+- **u13757** [sv] Man sammanband även oxtömmar och drog över åkern så att dimman skulle försvinna. *(Ox reins tied together were dragged over the field to make the fog vanish.)* — Magi/skrock för att få bort dimma, ingen väderförutsägelse.
+- **u13765** [sv] Det egendomliga var, att allmogen här på orten hade den vantron, att skogen skyddade för frost, vadan man hade skog invid, ja nästen runt de föga vidlyftiga åkrarna, vilken tro hängde i enda in på 1860-talet. *(Folk belief that surrounding forest protected fields from frost.)* — Skildring av en lokal vantro snarare än ett väderordspråk.
+- **u13887** [sv] man tröskade på Blasius skulle "la - taka blåsa å" (ladutaken blåsa utav). *(If one threshed on St Blasius' day, the barn roofs would blow off.)* — Tabu/skrock om att arbeta på helgondag.
+- **u13968** [sv] Min far förklarade t. ex. att vinden var något som steg upp ur havet 1 för se det hade prosten sagt när han gick o. läste *(Belief: the wind rises up out of the sea (as the dean taught).)* — Sägen eller teologisk uppfattning om vindens ursprung.
+- **u13982** [sv] De 41a visste ju att berätta från bibeln i Guds löfte När regnbågen vi sade sej var det ett tecken på att ingen syndaflod någon mer gång. *(The old folk said from the Bible: when the rainbow appeared it was a sign there would be no more deluge.)* — Religiös myt/bibelberättelse om regnbågen, ingen praktisk väderkunskap.
+- **u13994** [sv] Alla väder är Herrens väder *(All weather is the Lord's weather.)* — Religiöst talesätt om vädret.
+- **u14004** [sv] Till och från ängen skulle härven bäras med pinnarna ner eljest rev han heller hon regn *(Carry the rake to and from the meadow with its teeth down, or the carrier will 'rake up' rain.)* — Magiskt skrock/tabu kring räfsan.
+- **u14006** [sv] Så om det kom och kastade hökuvarna åt luften, så hötappar sade hon, " Dä ä Herodes dotter, som dansar i te straff, att fara osynlig i vädret all ti; " Gudsmannen Johannes Döparen dö ". *(A whirlwind tossing hay-cocks into the air is Herod's daughter, dancing invisibly as punishment.)* — Folktro/sägen om virvelvindar utan väderregel.
+- **u14016** [sv] En slåttare fick ej sätta sig på en gärdesgård och vila, för då blev det regn. *(A mower must not rest sitting on a fence, or it will rain.)* — Folktro/skrock om slåtterkarlar på gärdesgårdar.
+- **u14017** [sv] En räfsa fick ej ställas upp emot höstacken för då blev det regn. *(A rake must not be leaned against the haystack, or it will rain.)* — Skrock och tabu utan verklig väderkunskap.
+- **u14267** [de] När det regnar, så blir träden våta; när det blåser, så svajar träden; och när rådjursbocken flyr, så lyser hans ända. *(When it rains the trees get wet; when it blows they sway; when the roebuck flees its rump shows.)* — Skämtsam ramsa och självklarheter utan väderregel.
+- **u14339** [de] Där de bygger bo blir det ingen ofrid, slår blixten inte ned, är huset välsignat. *(Where swallows nest lightning does not strike.)* — Folktro om svalbon och skydd mot blixten.
+- **u14455** [de] Så snart man dödar honom eller försöker förstöra hans bo, far enligt folktron blixten ut ur molnet för att låta ogärningsmannens hus gå upp i lågor. *(If one kills a stork or wrecks its nest, lightning strikes the offender's house.)* — Folktro och tabu om att skada djur, ingen väderregel.
+- **u14456** [de] Om man däremot lägger ett vagnshjul, bilden av solhjulet, på taket åt den heliga fågeln, så kan inget åskväder skada bostaden *(A cartwheel laid on the roof for the stork keeps thunderstorms from harming the house.)* — Magi/vidskepelse för att skydda huset mot åska, inte väderförutsägelse.
+- **u14504** [de] Böhmisk vind, böhmisk vind, snälla, snälla, låt mitt vete på berget stå. *(Bohemian wind, please leave my wheat standing on the hill.)* — Bön eller ramsa snarare än väderregel.
+- **u14845** [de] Säger man regnbåge, så säger djävulen: jag vill väga mig med dig; men säger man himmelsring, så säger Maria: du är mitt barn. *(Say 'rainbow' and the devil claims you; say 'heaven's ring' and Mary calls you her child.)* — Religiös ramsa/tro om vad man får kalla regnbågen.
+
+## Bible, poems and literary quotations (43)
+
+- **u01791** [en] I natt hade månen en gyllene ring, men i kväll ser jag ingen måne. *(Moon-ring: Last night the moon had a golden ring, But to-night no moon I see.)* — Diktcitat (Longfellow) utan väderregel.
+- **u02087** [en] Solen röjer himlens hemligheter, / och vem vågar beskylla ljusets källa för lögn? *(Yellow Sunset: The sun reveals the secrets of the sky, And who dares give the source…)* — Poetiskt citat utan konkret väderinnehåll.
+- **u02151** [en] Och se, sju tunna ax, förtorkade av östanvinden, kom upp. (1 Mosebok 41:6.) *(East Wind: And, behold, seven thin ears and blasted with the east wind came up. (Genesis,…)* — Bibelcitat om Faraos dröm, inte en väderregel. **[pilot]**
+- **u02153** [en] Gud lät komma en häftig östanvind. (Jona 4:8.) *(East Wind: God prepared a vehement east wind. (Jonah, chap. iv, 8.))* — Bibelcitat utan vädermärke eller praktisk väderregel. **[pilot]**
+- **u02154** [en] Östanvinden har krossat dig mitt ute på haven. (Hesekiel 17:26.) *(East Wind: The east wind hath broken thee in the midst of the seas. (Eziekel, chap.…)* — Bibelcitat utan väderregel. **[pilot]**
+- **u02217** [en] Den viskande lunden röjer elementens tilltagande strid. *(Unsteady Winds: The whispering grove betrays the gathering elemental strife.)* — Poetiskt litterärt utdrag.
+- **u04414** [en] En engelsk sommar: två varma dagar och ett åskväder. *(English summer two hot days)* — Skämtsamt citat om engelsk sommar.
+- **u04732** [en] Låt inte sådana vulgära historier förnedra ditt sinne, varken Paulus eller Swithun styr molnen och vinden. *(Poet denies that Paul or Swithin rule weather.)* — Poetiskt citat som avfärdar folkliga vädermärken.
+- **u04803** [en] Smutsiga dagar har september, april, juni och november; från januari fram till maj regnar regnet varenda dag. Alla de andra har trettioen, utan en välsignad solglimt; och om någon av dem hade trettiotvå, vore de lika våta och dubbelt så smutsiga. *(Satire: all months wet.)* — Satirisk dikt/skämt om vädret.
+- **u04810** [en] Liksom fredagen, sant att säga, nu skiner och nu regnar häftigt, så kan den ombytliga Venus fördunkla sitt folks hjärtan; liksom hennes dag är ombytlig, så byter hon skrud; sällan är fredagen lik resten av veckan. *(Friday weather is changeable.)* — Litterärt citat från Chaucer om Venus nyckfullhet.
+- **u05075** [en] Så med sträng nödvändighet slår och piskar nordanstormen det vida, öde havet, så att det kan piska landet. *(King Alfred: northern blast lashes sea onto land.)* — Poetiskt litterärt citat utan väderregel.
+- **u05088** [en] Och kyla från norr. *(Job: cold from the north.)* — Bibelcitat utan egentlig väderregel.
+- **u05089** [en] Att löpa på nordens skarpa vind, att uträtta mina ärenden i jordens ådror när den är frusen av frost. *(Shakespeare Tempest: sharp north wind backed by frost.)* — Litterärt citat från Shakespeares Stormen.
+- **u05091** [en] En virvelvind kom från norr. *(Ezekiel: whirlwind from north.)* — Bibelcitat utan vädermärke.
+- **u05124** [en] Gud lät komma en våldsam östanvind. *(Jonah: vehement east wind.)* — Bibelcitat utan väderregel. **[pilot]**
+- **u05125** [en] Du krossar Tarsis skepp med östanvind. *(Psalm: east wind breaks ships.)* — Bibliskt citat utan väderkunskap. **[pilot]**
+- **u05128** [en] Det kom emot den en stormvind, som kallas Euroklydon. *(Acts: tempestuous Euroclydon (ENE) wind.)* — Bibelcitat ur Apostlagärningarna, inget väderordspråk.
+- **u05129** [en] En stormvind, som kallas Euroklydon (eller ostnordost). *(Sharpe translation of Acts: Euroclydon is ENE.)* — Namnförklaring av ett bibliskt vindnamn.
+- **u05137** [en] Såsom virvelvindar i söder. *(Isaiah: south whirlwinds.)* — Bibliskt bildspråk utan väderregel.
+- **u05138** [en] Och skall fara fram med virvelvindar från söder. *(Zechariah: whirlwinds of the south.)* — Bibelcitat utan empirisk väderkunskap.
+- **u05140** [en] Som dimmig sunnan, blåsande med vind och regn. *(Shakespeare: foggy south wind with rain.)* — Litterärt citat och bildspråk från Shakespeare.
+- **u05142** [en] När ett oväders tumult likt sunnanvinden, buret av svart dimma, börjar smälta och droppa på våra bara, obeväpnade huvuden. *(Shakespeare Henry IV: south wind's black vapour melts to rain.)* — Litterärt citat (Shakespeare) utan vädermärke.
+- **u05149** [en] Som när sunnanvinden över bergens toppar breder ut en tjock slöja av dimma, herdens förbannelse, men tjuven vänligare än nattens skuggor. *(Homer: south wind spreads mist on mountains.)* — Litterärt citat och liknelse från Homeros.
+- **u05158** [en] Och tävlar i tårar med de sydliga molnen. *(Shakespeare Henry VI: southern clouds weep.)* — Litterärt poetiskt citat från Shakespeare.
+- **u05190** [en] Kan någon förstå hur molnen breder ut sig? *(Job: spreadings of clouds.)* — Bibliskt citat utan väderregel.
+- **u05191** [en] Vet du hur molnen svävar i jämvikt? *(Job: balancing of clouds.)* — Bibliskt citat/fråga utan praktisk väderregel.
+- **u05201** [en] Likt ombytliga moln som, slitna av vindarnas färd, växer. *(Edward III play: clouds increase driven by winds.)* — Litterärt/poetiskt citat utan väderregel.
+- **u05204** [en] Moln som drivs av en storm, åt vilka mörkrets dunkel är förvarat för evigt. *(2 Peter: clouds carried with tempest.)* — Bibelcitat och teologisk liknelse.
+- **u05228** [en] Han låter dimmorna stiga upp från jordens ändar; han gör blixtar till regnet; han för fram vinden ur sina förrådskammare. *(Psalm 135: vapours, lightning, rain.)* — Bibelcitat av teologisk natur.
+- **u05248** [en] Att rida på de lockiga molnen. *(Shakespeare Tempest: riding curled clouds.)* — Litterärt citat (Shakespeare) utan väderkunskap.
+- **u05347** [en] Med vatten tröttar han ut det tjocka molnet. *(Job: thick cloud wearied by watering.)* — Bibelcitat utan empirisk väderkunskap.
+- **u05439** [en] Människor bedömer av himlens hy dagens tillstånd och lynne. *(Shakespeare Richard II: sky complexion shows the day.)* — Litterärt citat och allmän observation om vädertydning.
+- **u05461** [en] Det hörs ett brus av myckenhet av regn. *(Elijah: sound of abundance of rain.)* — Bibelcitat utan generell väderkunskap.
+- **u05532** [en] De är våta av bergens regnskurar. *(Job: wet by mountain showers.)* — Bibliskt citat från Job utan prognos.
+- **u05580** [en] Dessa färger [i regnbågen] är nästan de enda som målarna inte kan återge. De försöker få fram några genom olika blandningar; men det röda, det gröna och det violetta kan inte bli resultatet av en blandning. Och det är dessa färger vi ser i en regnbåge. *(Aristotle on rainbow colours.)* — Filosofiskt och vetenskapligt citat från Aristoteles om färger.
+- **u05615** [en] Han ger snö som ull. *(Psalm: snow like wool.)* — Bibliskt citat/metafor utan praktisk väderregel.
+- **u09153** [sv] Nordanvinden är kall, den komme från hvad håll som helst, sa’ gumman. *(The north wind is cold, whatever quarter it comes from.)* — Skämtsamt käringcitat utan väderinnehåll.
+- **u09240** [de] På sommaren och på vintern regnar det när Gud vill *(Rain falls summer and winter when God wills)* — Allmän teologisk självklarhet om vädret.
+- **u09244** [de] Rikligt har Gud utrustat sommaren med flugor och vintern med frost *(God endowed summer with flies, winter with frosts)* — Självklarhet eller allmän teologisk betraktelse. **[pilot]**
+- **u09737** [de] Äntligen är du slut, o januari månad, du som hotade mig att döda min hjord genom snön; nu fruktar jag inte längre dig, utan februari! *(Shepherds: January over, now I fear February)* — Dramatiskt herdecitat snarare än ett väderordspråk.
+- **u11922** [de] Regnet är inte klokt, sa bonden, jag behöver det på fältet men inte på kläderna. *('The rain is not wise,' said the farmer, 'I need it on the field, not on my coat.')* — Ett skämtsamt citat eller fabel utan väderkunskap.
+- **u13496** [sv] Krävtan sträng köld *(The Cancer sign (in the almanac) meant hard cold.)* — Fragmentariskt citat om almanackstecken utan sammanhang.
+- **u14652** [de] Vinden ställde sig på bakbenen, snurrade runt sig själv och tjöt som en flock av hundra prärievargar. *(The wind reared up, spun round and howled like a hundred prairie wolves (a whirlwind).)* — Litterär/beskrivande bild av en virvelvind, ingen regel.
+
+## Fragments and unclear wordings (21)
+
+- **u00520** [pl] Ett utdraget [?] år är lustigt för bergsbon, och på slätterna ger det både foder och havre. *(A 'przewłoczny' year is good for highlanders, and brings fodder and grain on plains.)* — Oklart och svårtolkat talesätt utan tydlig väderregel.
+- **u03031** [nl] Vackert väder och mässdag. *(Fine weather and misday.)* — Fragmentariskt uttryck utan tydlig innebörd om vädret.
+- **u03269** [nl] Östanvinden, ett kungabarn. (Se KIND.) *(The east wind, a king's child.)* — Dunkelt talesätt utan konkret väderinnehåll. **[pilot]**
+- **u03651** [sv] Nu åtminstone slutar vintern. *(Winter at least ends now.)* — Kort lösryckt yttrande utan allmängiltig väderregel.
+- **u03778** [sv] Andersmessovinter. *(Andersmässa winter.)* — Bara ett begrepp/fras, ingen utsaga.
+- **u04628** [en] Mjölk i april och maj. *(Milk of April and May)* — Ofullständigt fragment utan tydlig innebörd.
+- **u05515** [en] När det regnar nätter och söndagar. *(Fragment: rain nights and Sundays (heavenly weather).)* — Ofullständigt textfragment utan sammanhang.
+- **u07717** [fi] Det regnar i rätt tid, när höet *(Rain comes at the right time, when the hay (is in the barn); fragment)* — Ofullständig text eller fragment.
+- **u07745** [fi] Snö under sångsvanens vinge, *(Snow under the whooper swan's wing.)* — Ofullständigt textfragment.
+- **u07754** [fi] Till drivan frost – frost till drivan. *(Frost into the snowdrift (variants).)* — Ofullständigt fragment.
+- **u07775** [fi] Vårens usla väder, *(Spring's wretched weather.)* — Ofullständig fras utan prognos eller regel.
+- **u09188** [de] Fyller källare, kistor, ger mycket hö *(Variant ending: fills cellar, chest, much hay)* — Ofullständigt textfragment utan sammanhang.
+- **u09438** [de] de fattigas fader *((Southwind called) father of the poor)* — Enbart ett epitet utan sammanhang eller väderregel. **[pilot]**
+- **u09638** [de] Första dagen i januari, första dagen av sommaren, *(First day of January, first day of summer)* — Fragmentariskt eller obegripligt påstående om januari och sommar.
+- **u09722** [de] Februari, förrädare, *(February, traitor)* — Ofullständigt fragment.
+- **u10096** [de] Margareta, väderkvinnan, *(Margaret the weather woman.)* — Ofullständigt fragment utan väderinnehåll.
+- **u11643** [de] Kylan kommer med smuts och allt. *(Cold comes with mud and everything.)* — Oklart bildligt uttryck utan praktisk väderregel.
+- **u13121** [et] En spik i höet, en sten i brunnen. *(A nail in the hay, a stone in the well.)* — Fragmentariskt eller bildligt uttryck utan begripligt vädersammanhang.
+- **u13594** [sv] Vånligen var det vackert och mycketthett under dessaLdagar. *(Usually these days were fine and very hot.)* — Fragmentariskt minne eller vädernotering utan generell regel.
+- **u13600** [sv] Detc vari.vanligen ruskigt väder den _ veckan. *(That week usually had nasty weather.)* — Ofullständig fragmenttext utan sammanhang.
+- **u13966** [sv] Någon har sagt att det inte finns något dåligt väder, det gäller *(Someone has said there is no bad weather (fragment of the clothes saying).)* — Modernt talesätt och fragment om kläder efter väder.
+
+## Modern or factual statements, local notes (48)
+
+- **u00694** [pl] Februari — snoret fryser fast vid näsan på dig. *(February: the snot freezes at your nose.)* — Skämtsam kommentar om kyla utan prognos.
+- **u01042** [sv] Den andra Tid är Sommaren, som är het och torr, *(Summer is hot and dry (season definition in the four-seasons passage).)* — Allmän säsongsdefinition, inte ett väderordspråk.
+- **u01930** [en] Gift regnet med vinden, så får du stiltje. *(Wind and Rain: Marry the rain to the wind and you have a calm.)* — Paradoxalt talesätt utan meteorologisk verklighet.
+- **u02778** [en] Månen och vädret kan skifta tillsammans; men månens skifte skiftar inte vädret. Om vi inte hade någon måne alls, och det kan verka underligt, skulle vi ändå ha väder som är föremål för skiften. *(Moon phase change does not change weather)* — Ett modernt/didaktiskt påpekande mot vädertro snarare än ett väderordspråk.
+- **u02881** [en] regnen kallas paradoxalt nog av invånarna ”torra regn”. Husmödrarna tar inte in sin tvätt från strecken på grund av ett regnväder, eftersom de av erfarenhet vet hur snabbt avdunstningen går även medan nederbörden faller. *(Local 'dry rains': housewives leave washing out because rain evaporates before wetting.)* — Lokal etnografisk beskrivning/anekdot, inte ett ordspråk.
+- **u03033** [nl] Om stormen håller i sig så här är vi i himlen redan före midnatt, sa bonden; Gud bevare oss för det, svarade prästen. *('If this storm keeps up we'll be in heaven before midnight,' said the farmer; 'God forbid,' said the minister.)* — Anekdot och skämt om en storm.
+- **u03914** [sv] I Östra Göinge härad kalla gammalt folk åskan för 'Gudmor'. *(Old folk call thunder 'Godmother'.)* — Folkminnesuppgift om ett noanamn för åska, inte en väderregel.
+- **u04319** [sv] gamla märken stå inte *(Old signs don't hold (they fail sometimes).)* — Metakommentar om att vädermärken slår fel, ingen egen regel.
+- **u04378** [en] Nå, Duncombe, hur blir vädret? Sir, det ser alldeles mulet ut; *(Village rhyme of weather-prophets disagreeing)* — Byrim/anekdot om väderspåmän som är oense, ingen regel.
+- **u04383** [en] Det finns fler vackra dagar än mulna under året. *(More fine days than cloudy)* — Allmän statistisk kommentar utan konkret väderkunskap.
+- **u04442** [en] Ingen klagar på hundra vackra dagar om vintern. *(Nobody complains of fine winter days)* — Allmän kommentar om människors inställning.
+- **u04700** [en] Kring denna dag är det alltid kallt. Detta tillskrivs av professor Erman i Berlin den svärm av meteorer som jorden passerar kring denna tid, liksom den 10 augusti, den 13 november, från den 5 till den 11 februari och från den 10 till den 13 maj, vilket sänker temperaturen vid dessa tider. *(About 13 May always cold, Erman meteors)* — Modern/pseudovetenskaplig förklaring, inte ett traditionellt ordspråk.
+- **u05009** [en] Professor Erman i Berlin tillskriver den köldknäpp som vanligen känns kring den 10 maj, och även kring den 10 augusti, den 13 november och mellan den 5 och 11 februari, de meteorströmmar som jordbanan korsar vid dessa tider. *(Cold spells around 10 May, 10 Aug, 13 Nov, 5-11 Feb.)* — Vetenskaplig teori och modern förklaring, inte ett ordspråk.
+- **u05010** [en] Meteorströmmarna den 10 augusti och den 13 november sägs orsaka en sänkning av temperaturen vid dessa datum över hela jordytan, och somliga tror att orkaner är sannolikare kring dessa perioder. *(Meteor streams on 10 Aug and 13 Nov lower temperature.)* — Ett modernt/pseudovetenskapligt meteorologiskt påstående.
+- **u05081** [en] Närhelst vinden är i öster, använd minst dubbla antalet sekunder. Och lutar östan åt norr, ta inte ut den stackars modellen. Kommer elektriskt moln eller hagelmoln, misslyckas säkert varje bild. Men med lätta västanfläktar fastnar den på knappt fem sekunder; och lutar västan åt söder har du på tre ögon, näsa och mun. *(Photographer's rhyme on light by wind direction.)* — Modern instruktionsvers för fotografer, inte traditionellt vädermärke.
+- **u05214** [en] Ett molns skenbara beständighet och stillastående utseende är ofta ett synbedrägeri, som beror på att ånga löses upp på ena sidan av en viss punkt medan den fälls ut på den andra. *(Daniels: stationary cloud is optical illusion.)* — Modern vetenskaplig förklaring, inget traditionellt väderordspråk.
+- **u05262** [en] Cirrusmolnen är de snabbaste av alla och rör sig med en medelhastighet av sjuttioåtta miles i timmen. *(Clayton: cirrus speed.)* — Ett modernt meteorologiskt mätresultat om molnhastighet.
+- **u05289** [en] Den molnform som i folkmun kallas ”Noaks ark” kallas också ”magnetisk cirrus” och sägs bestå av fina iskristaller och åtföljas av magnetiska störningar. *(Noah's ark cloud is magnetic cirrus.)* — Beskrivande naturvetenskaplig/meteorologisk notis.
+- **u05303** [en] Cirrocumulusmolnens medelhastighet är sjuttioen miles i timmen. *(Clayton: cirro-cumulus speed.)* — Modern meteorologisk sifferuppgift.
+- **u05498** [en] Regn kommer från en massa ånga som kyls. *(Aristotle: rain from cooled vapour.)* — Aristoteles fysikaliska förklaring av regnbildning.
+- **u05499** [en] Bergen kyler den upplyfta ångan och förvandlar den åter till vatten. *(Aristotle: mountains cool vapour to water.)* — Antik filosofisk förklaring/teori snarare än folkligt vädermärke.
+- **u05558** [en] Vi har hört om män i Bombay som slog vad om regnet på ett sätt som var mycket spännande men olagligt. *(Bombay rain betting.)* — Anekdot om vadhållning, saknar väderkunskap.
+- **u05768** [en] Vårstormar kring dagjämningen har kallats ”gökstormar”, eftersom de följer göken. *(Spring gales around the equinox are 'gowk storms'.)* — Namnförklaring/etymologi snarare än en väderprognos eller väderregel.
+- **u06784** [sv] Rötmånaden börjar den 23 juli och sträcker sig fyra veckor framåt till 21 augusti. *(The 'rot month' runs 23 July to 21 August.)* — Ren kalenderdefinition, inget egentligt väderordspråk.
+- **u09532** [de] Regnar det inte här, så regnar det någon annanstans *(If it doesn't rain here it rains elsewhere)* — Trivial självklarhet utan praktiskt meteorologiskt värde.
+- **u09738** [de] Låna mig två dagar, som jag ger dig tillbaka när du någon gång kommer tidigare än jag, *(January asks February to lend two days (why February is short))* — Fabelartad förklaring till varför februari är kort.
+- **u10151** [de] I augusti har solen knappt gått ner förrän det är mörkt. *(In August the sun is hardly down before it is dark.)* — Faktiskt och självklart konstaterande om mörkrets infallande.
+- **u10515** [en] På denna dag (S:t Timoteus fest i den grekiska kyrkans kalender) har halva vintern gått. *(Half of winter has passed on St Timothy's day.)* — Rent kalendariskt faktum utan väderprognos.
+- **u10553** [en] I Belgien kallas de få vackra dagar som inträffar vid denna årstid ”L'été de Saint Jean”. *(Few fine February days are called St John's summer.)* — Ren definition/namngivning av en period, inget ordspråk.
+- **u10607** [fr] Vad mars ruvar på vet man alltid efter hans trettioförsta dag.—Manche. *(What March hatches is known after its 31st day.)* — Självklarhet om månadens slut utan meteorologisk regel.
+- **u10733** [en] Från den tolfte maj till den tolfte juli är allt dag. *(From 12 May to 12 July it is all day.)* — Astronomiskt faktum om ljusa sommarnätter på nordliga breddgrader.
+- **u11154** [fr] Kom ihåg varifrån vinden kom. *(Remember the direction the wind arrived from.)* — Allmän minnesregel utan konkret väderinnehåll.
+- **u11262** [en] De är märkliga väderprofeter och farmaren förlitar sig mycket på dem som sådana. *(Swans at Wick are relied on as weather prophets.)* — Kommentar om fåglars förmåga utan själva väderregeln eller tecknet.
+- **u11490** [de] Det är ett elakt oväder som bara blixtrar och inte regnar. *(It's a bad storm that only flashes and doesn't rain.)* — Allmän kommentar om oväder utan förutsägelsevärde.
+- **u12180** [de] Snöar det i smutsen, så går man över den. *(If it snows into the mud, one walks over it.)* — Allmän betraktelse utan meteorologisk prognos eller väderkunskap.
+- **u12370** [de] Vädret blir sällan som det står skrivet i almanackan. *(Weather seldom comes as written in the almanac.)* — Kommentar om almanackans tillförlitlighet.
+- **u12475** [de] Vinden som blåser från norr är inte samum. *(The wind blowing from the north is not the simoom.)* — Rent geografiskt eller meteorologiskt faktum/självklarhet utan väderkunskap. **[pilot]**
+- **u12933** [de] Regnar det in den första maj, kunde vädret nog vara bättre. *(Rain on 1 May: the weather could be better.)* — Självklarhet och skämtsam kommentar.
+- **u13598** [sv] En så kallad räppvamen vi553 tid av sommarhalvåret, då samma stadiga väderlek rådde4 mestadels kännetecknad awihållande torka. *(A 'räppvamen' is a summer period of steady weather, mostly lasting drought.)* — Ren ordförklaring/definition, inget ordspråk.
+- **u13619** [sv] Begreppet är därför för 010 mig ännu litet oklart, men faktum är emellertid att man väntar att det kan bli ganska kallt under de nätterna. *(It can be quite cold during those nights (iron nights).)* — Insamlaranteckning/metakommentar snarare än ordspråk.
+- **u13760** [sv] En man sade en gång efter en kall natt, då grödan frusit i andra hammerdalsbyarna men Sj i Ede: "Hare int frösse no ' i Ejde, då frys ' e aldrig." *(If it hasn't frozen in Ede, it never freezes.)* — Lokal anekdot snarare än ett väderordspråk.
+- **u13948** [sv] Det finns inget dåligt väder, bara fel kläder. *(There is no bad weather, only wrong clothes.)* — Modernt ordspråk/talesätt om klädsel snarare än väderregel.
+- **u13964** [sv] det finns inget dåligt väder, bara olika sorters väder *(There is no bad weather, only different kinds of weather.)* — Modernt talesätt/livsinställning utan väderkunskap.
+- **u13965** [sv] så finns inget dåligt väder för mig - endast olämpliga kläder *(There is no bad weather, only unsuitable clothes.)* — Modernt ordspråk om inställning till kläder och väder.
+- **u13967** [sv] Det finns inget dåligt väder, *(There is no bad weather (opening of the clothes saying).)* — Känt modernt ordspråk/talesätt om kläder.
+- **u13976** [sv] egentligen finns det inte något dåligt väder (åtminstone inte i det här landet), bara dåliga kläder. *(There is really no bad weather (at least in this country), only bad clothes.)* — Allmänt modernt talesätt om kläder efter väder.
+- **u13979** [sv] Och frågan är väl om inte månfaserna har en viss inverkan på väderleken. *(The moon's phases may have some influence on the weather.)* — Ett modernt resonerande uttalande snarare än ett väderordspråk.
+- **u14491** [de] Vädret vore riktigt gott, sade mannen till sin hustru, men de förargliga nattfrosterna! *(The weather would be fine, but those wretched night frosts.)* — Anekdot eller skämt utan egentlig väderkunskap.
+
+## Set phrases, jokes and comparisons (127)
+
+- **u00062** [no] Väder och vind är starka; tre man i en sexåring är också starka. *(Weather and wind are strong; three men in a six-oared boat are too.)* — Talesätt om mänsklig styrka ställd mot naturen.
+- **u00063** [no] Vädret vill ha sin vilja. *(The weather will have its way.)* — Allmänt talesätt att man inte råder över vädret.
+- **u00155** [pl] Kärringen om knäna, bonden om bröstet, adelsmannen om öronen och juden om hälarna blir det aldrig kallt. *(Never cold: old woman at knees, peasant at chest, noble at ears, Jew at heels.)* — Skämtsamt talesätt om vem som fryser var.
+- **u00207** [pl] Regn som ur en tunna. *(Rain as from a barrel.)* — Liknelse för kraftigt regn.
+- **u00208** [pl] Regn som ur ett så. *(Rain as from a tub.)* — Fast liknelse för ösregn.
+- **u00209** [pl] Regn som ur ett rör. *(Rain as from a spool/tap.)* — Rent bildligt uttryck för kraftigt regn (idiom).
+- **u00210** [pl] Regn som ur en kanna. *(Rain as from a watering can.)* — Liknelse för kraftigt regn.
+- **u00261** [pl] December — kylaren. *(December - the cooler (rhyme).)* — Rent ordleksrim på månadens namn utan väderregel.
+- **u00457** [pl] Må stackaren blåsa i händerna, som glömde Matteus. *(Let the wretch blow on his hands who forgot (to prepare for) Matthew.)* — Allmänt talesätt om att vara förberedd inför kylan.
+- **u00508** [pl] Det blir vackert väder, om inte vatten öser ned från himlen. *(There will be fair weather, if water doesn't pour from the sky (tautological joke).)* — Skämtsam tautologi utan väderkunskap.
+- **u00514** [pl] Det duggade som när prästen stänker med vigvattenkvasten. *(It drizzled like a priest with an aspergillum (sprinkled).)* — Liknelse för lätt regn utan prognosvärde.
+- **u00517** [pl] Nu är det S:ta Priska, göm trynena, flickor. *(It's St Prisca; maidens hide your faces (from the sun's tan).)* — Skämtsam uppmaning till flickor om solbränna.
+- **u00639** [pl] Så kallt i stugan att vargar kunde yla där. *(So cold in the room that wolves could howl there.)* — Hyperbolisk liknelse om kyla inomhus.
+- **u00640** [pl] Kallt, så man kunde jaga hundar. *(Cold enough to chase dogs out.)* — Rent idiomatiskt uttryck för stark kyla.
+- **u00641** [pl] Kallt som i en hundgård. *(Cold as in a kennel.)* — En ren liknelse för kyla ('kallt som i en hundgård').
+- **u00642** [pl] Kallt, så att hunden kunde slita sig. *(So cold that a dog would break loose.)* — Bara ett talesätt/liknelse för att det är kallt.
+- **u00656** [pl] Regnet faller som en hund. *(Rain falls like a dog (pours).)* — Bara ett idiomatiskt uttryck för att det ösregnar.
+- **u00681** [pl] Det öser, som ur rör. *(It pours as from spouts.)* — Idiomatiskt uttryck och liknelse för att det spöregnar.
+- **u00682** [pl] Det öser, som ur en takränna. *(It pours as from a gutter.)* — Liknelse för kraftigt regn.
+- **u02267** [en] Sommaren kommer med ett skutt; vintern kommer gäspande. (Finland.) *(Summer: Summer comes with a bound; winter comes yawning. (Finland.))* — Poetisk liknelse om årstidernas ankomst. **[pilot]**
+- **u03015** [nl] En ruskig dag gör ännu ingen höst. *(One raw day doesn't make autumn.)* — Allmänt bildligt talesätt om att inte dra förhastade slutsatser.
+- **u03054** [nl] Härnäst maj, sa suggan, då slog haglet henne i baken. *('After this, May,' said the sow, when hail struck her rear.)* — Skämtsamt ordstäv (apolog).
+- **u03106** [nl] Det blåser en bramseglsbris där. (Se BRAM.) *(A topgallant-sail breeze blows there.)* — Sjömansuttryck/idiomatiskt uttryck för vindstyrka, ingen regel.
+- **u03244** [nl] Det är inget väder att jaga ut katt eller hund i. (Se HOND.) *(It is no weather to drive out cat or dog.)* — Idiomatiskt uttryck för ruskväder ('hundväder'), ingen väderregel.
+- **u03278** [nl] Nordanvind ger inget, men tar heller inget. (Se NOORDEN.) *(North wind gives nothing but takes nothing.)* — Allmän livsvisdom/talesätt utan egentlig väderkunskap. **[pilot]**
+- **u03476** [sv] 'Lördag är en narr, Änten blir han bättre eller varr.' *(Saturday is a fool: it turns either better or worse.)* — Tautologi/skämtsamhet ('antingen bättre eller sämre').
+- **u04206** [sv] 'Vintern fryser hornen af sig'. (Då det efter tö blir hastigt kallt.) *('Winter freezes its horns off' (sudden cold after thaw).)* — Metaforiskt uttryck för plötslig kyla efter töväder, utan väderregel.
+- **u04371** [en] Är vädret vackert, ta på dig kappan; är det vått, gör som du vill. *(If fine, put on cloak)* — Paradoxalt råd och skämt om klädsel snarare än praktisk regel.
+- **u04475** [en] Januari och februari äter mer än Madrid och Toledo. *(January and February eat more than Madrid)* — Talesätt om matkonsumtion/hushållning under vintern.
+- **u04496** [en] Galne februari tar ut sin far i solskenet och slår honom. *(Mad February beats father in sunshine)* — Metaforiskt uttryck utan tydlig praktisk väderregel.
+- **u04581** [en] När mars skyndar på känner alla vätskor av det. *(Mars hasteneth humours)* — Humoralpatologisk lära om kroppsvätskor.
+- **u05534** [en] Det regnar planetvis. *(Rain comes by planets (uncertain).)* — Allmänt uttryck om regnets oberäknelighet.
+- **u05557** [en] Det regnar som om himlen brast. *(Raining heavens hard.)* — Idiomatiskt uttryck för att regna kraftigt.
+- **u06559** [sv] Bättre å ge katten sex styver och krypa in i ommen. *(Better give the cat six pennies and creep into the oven (advice for raw weather))* — Skämtsamt talesätt om att hålla sig inne.
+- **u06785** [sv] "När de e riktitt uschelt vär säjer gubbana att skam e ute å solar mor si." *(In really foul weather the old men say shame is out sunning itself.)* — Skämtsamt talesätt om dåligt väder.
+- **u07704** [fr] Det är ett fröken-väder: varken regn, vind eller sol. *(It's a young lady's weather: no rain, no wind, no sun.)* — Stilistiskt uttryck om behagligt väder utan prognosvärde.
+- **u07737** [fi] Vädret läggs inte i säcken, utan tas som det kommer. *(Weather cannot be put in a sack, only taken as it comes.)* — Filosofiskt talesätt om att acceptera vädret.
+- **u07828** [fi] Gott höstväder *(Good autumn weather.)* — Bara ett kort utrop/fras, ingen väderregel.
+- **u07891** [da] Det fryser så att sju inte kan hålla den åttonde på jorden. K. 1677. *(It freezes so hard that seven cannot hold the eighth on the ground.)* — Överdrift och talesätt om stark kyla.
+- **u07892** [da] Det fryser utan nåd (dvs. mycket hårt). *(It freezes without mercy (very hard).)* — Rent språkligt talesätt om att det är mycket kallt.
+- **u07893** [da] Det fryser så att den ena dynghögen kan bära den andra. *(It freezes so hard that one dung-heap can bear another.)* — Stående uttryck för stark kyla.
+- **u07987** [da] Det regnar eller öser ner skomakarpojkar. *(It rains or pours shoemaker's boys down (heavy rain).)* — Bara ett talesätt/liknelse för kraftigt regn.
+- **u07988** [da] Det regnar ner skomakarpojkar och krukskärvor. K. 1678. *(It rains shoemaker's boys and potsherds (heavy rain).)* — Rent bildligt idiom för ösregn utan väderregel.
+- **u08035** [da] Torkan gör ingen öken. R. 742. *(Drought makes no desert.)* — Allmänt talesätt/ordlek utan väderobservation.
+- **u08048** [da] Det är gott väder att vara hemma i. F. F. *(It is good weather to be at home in.)* — Allmänt vardagsuttryck om dåligt väder.
+- **u08049** [da] Det är gott väder ute att vara inne i. *(It is good weather outdoors to be inside in.)* — Vitsigt talesätt om vädret.
+- **u08835** [it] Ingen lördag utan sol, ingen kvinna utan kärlek, *(No Saturday without sun, no woman without love.)* — Kombinerat med skämtsam livsvisdom om kvinnor.
+- **u09119** [de] Om inte vinden fanns och inte kvinnornas plåga, så fanns det inget dåligt väder och ingen svår dag. *(Without wind and women's nagging there'd be no bad weather and no bad day.)* — Skämtsamt ordspråk om kvinnor, inte väderkunskap.
+- **u09241** [de] Regnet gör åter gott det som det fördärvat *(Rain repairs what it spoiled)* — Allmän livsvisdom eller paradox utan specifik väderkunskap.
+- **u09278** [de] Varken värme eller kyla blir kvar på himlen *(Neither warmth nor cold stays in the sky)* — Abstrakt allmänt talesätt om att vädret växlar.
+- **u09279** [de] Inverno, inferno (vinter – helvete) *(Winter, hell)* — Ordspråksliknelse/klagan utan väderförutsägelse.
+- **u09293** [de] På vintern är alla trasor bra *(In winter all rags are good)* — Allmänt talesätt om klädsel/trasor i kyla.
+- **u09327** [de] Tandigt solsken, eller: tandigt varmt *(Toothy sunshine (cold sun))* — Bara ett språkligt uttryck/idiom utan regel eller prognos.
+- **u09502** [de] Regnet är jordens make *(Rain is the husband of the earth)* — Poetisk liknelse om regn och jord.
+- **u09655** [de] Går det upp, går det inte upp, men vattenvigningen är förbi, *(Whether it rises or not, the Blessing of Waters is past (cold lessens))* — Allmänt talesätt/tidsmarkör utan specifik väderprognos.
+- **u10341** [sv] Det är sådant wäder, at man ej will köra ut sin hund. *(Weather so foul one wouldn't drive out one's dog.)* — Stående talesätt för att beskriva uselt väder, ingen väderförutsägelse.
+- **u10404** [sv] Det är så varmt att gamla gubbar börja växa. *(It is so warm that old men begin to grow.)* — Skämtsamt talesätt om stark hetta.
+- **u10678** [fr] Den röda månen är elak som de människor som har dess färg.—Nièvre. *(The red moon is as malign as red-haired people.)* — Liknelse/fördom om rödhåriga människor.
+- **u11361** [de] Augusti är vinterns början. *(August is the beginning of winter.)* — Allmänt och vagt talesätt om årstidernas växling.
+- **u11868** [de] Dimman och regnet möts i trappan. *(Fog and rain meet on the stairs.)* — Gåta eller ordlek utan konkret väderregel.
+- **u12025** [de] Det regnar inte för det, även om prästerna ber. *(It will not rain just because the priests pray.)* — Skeptiskt talesätt om böner och regn utan väderkunskap.
+- **u12040** [de] Det regnar som om det hälldes med baljor. *(It rains as if poured with tubs.)* — Fast liknelse för kraftigt regn.
+- **u12083** [de] Blir det i maj mycket åska, har juni trettio dagar. *(Many thunderclaps in May: June has thirty days (jocular pseudo-rule by Munich artists, 1871).)* — Skämtsam pseudoregel från 1870-talet.
+- **u12087** [de] När det regnar blir suggorna rena och människorna smutsiga. *(When it rains the sows get clean and the people dirty.)* — Skämtsam självklarhet utan väderkunskap.
+- **u12134** [de] Snön är en spårhund som spårar och förråder många små dörrar. *(Snow is a bloodhound that betrays many doors.)* — Liknelse om att spår syns i snö, ingen väderkunskap.
+- **u12151** [de] Snö och frost ger (dålig) kost. *(Snow and frost bring (poor) fare.)* — Allmänt talesätt om vinterbrist.
+- **u12246** [de] En sol smälter mycket snö. *(One sun melts much snow.)* — Självklarhet eller bildligt talesätt om att solen smälter snö.
+- **u12273** [de] När solen skiner, ta med kappan; när det regnar, gör som du vill. *(When the sun shines take the cloak along; when it rains, do as you please.)* — Allmän livsvisdom eller skämtsamt råd.
+- **u12339** [de] Kring Valborg (1 maj) stiger saven i björkarna och djävulen i kvinnorna. *(Around Walpurgis (1 May) the sap rises in the birches and the devil into the women.)* — Skämtsamt/folkligt ordspråk om kvinnor, saknar väderkunskap.
+- **u12463** [de] Vinden slår ner säden, men inte snön. *(The wind flattens the corn but not the snow.)* — Retorisk iakttagelse/självklarhet utan egentlig väderregel.
+- **u12544** [de] Där det är mycket vind, där är det sällan damm. *(Where there is much wind there is seldom dust.)* — Fysisk självklarhet/liknelse utan väderförutsägelse.
+- **u12546** [de] Vinden är nord, kommer från Kerspelle. *(The wind is 'north', comes from Kerspelle (i.e. west-south-west).)* — Lokal ordlek eller geografisk anmärkning om vind.
+- **u12563** [de] Den engelska vintern upphör den trettionde juni och börjar igen den första juli. *(The English winter stops on 30 June and starts again on 1 July.)* — Skämtsamt påstående om det engelska klimatet.
+- **u12591** [de] Det är en sådan vind därute i dag, som om djävulen hade bröllop. *(There's such a wind outside today as if the devil were holding his wedding.)* — Idiomatiskt uttryck för att det blåser kraftigt.
+- **u12599** [de] Man kommer en gång att kunna binda ihop vintrarna med en kosvans. *(One day winters can be tied together with a cow's tail (of an unusually long winter).)* — Skämtsamt talesätt/hyperbol om en lång vinter.
+- **u12719** [de] April är en skälm. *(April is a rogue.)* — Allmän liknelse/personifiering utan konkret väderkunskap.
+- **u12864** [de] I mars får det åska och blixtra, ingen kanin blir sittande för det. *(In March let it thunder and flash; no rabbit stays put because of it.)* — Skämtsamt eller absurt påstående utan verklig väderkunskap.
+- **u12878** [de] Om hösten har molnen inga herdar. *(In autumn the clouds have no shepherds.)* — Poetiskt uttryck utan prognostiskt innehåll.
+- **u12902** [de] Tittar musen ut ur hålet i oktober, så har hon ätit eller är ännu hungrig. *(If the mouse peeps from its hole in October, it has eaten or is still hungry.)* — Skämtsam självklarhet utan väderkunskap.
+- **u12927** [de] Är det där regnvatten, det regnar Seigersnören [?]. *(Is that rain: it's raining Seiger-cords (heavy).)* — Vardagligt utrop om kraftigt regn.
+- **u12928** [de] Det kan regna och kan snöa, men det kan också vara vackert väder. *(It may rain and snow, but it may also be fine.)* — En självklarhet och skämtsam plattityd utan förutsägelse eller väderkunskap.
+- **u12970** [de] Molnen svävar som fåglarna flyger. *(Clouds float as birds fly.)* — Poetisk liknelse utan praktisk väderregel.
+- **u13263** [sv] Det är friskt väder i shweden sa tysken när han frös näsan å säk (av sig) midsommardagen. *(Wellerism said on a cold day: 'Fresh weather in Sweden,' said the German, freezing his nose off on Midsummer Day.)* — Wellerism och skämt om vädret i Sverige.
+- **u13264** [sv] Vidare säger tysken i shweden är 8 mån. vinter å 4 mån. kallt! *(Joke: in Sweden there are 8 months of winter and 4 months of cold.)* — Skämt om Sveriges klimat.
+- **u13764** [sv] förnumstiga ord: den nordliga vinden är kall från vilket håll (han kommer). *(The north wind is cold whichever way it comes from (jocular 'wise words').)* — Skämtsamt påstående utan väderkunskap.
+- **u13993** [sv] Snö ena daln, åska andra da ' n. *(Snow one day, thunder the next (on changeable weather).)* — Beskrivning av ostadigt väder i form av ett talesätt, inte en regel.
+- **u14002** [sv] Vädret gynsamt under slåtten sade man att det var gott höväder var det dåligt väder sade man att det var slipväder ty slipstenen behövde vått i alla fall. *(Good weather at haymaking was 'hay weather'; bad weather was 'grindstone weather', since the grindstone needs wet anyway.)* — Folklig ordlek/skämtsam jargong om arbetsväder.
+- **u14036** [de] Det är en torka som av breslauerpsalmboken. *(It is a drought like that of the Breslau hymnbook.)* — Rent talesätt/liknelse för torka, ingen väderkunskap.
+- **u14053** [de] Det fryser så att naglarna spricker. *(It freezes so hard that the nails burst.)* — Rent idiomatiskt uttryck för stark kyla.
+- **u14110** [de] Himlen börjar svettas en smula. *(The sky is beginning to sweat a little: of light rain, jokingly of heavy rain.)* — Bara ett skämtsamt bildligt uttryck för regn.
+- **u14134** [de] I sådan kyla jagar man inte ut någon hund. *(In such cold one wouldn't chase a dog outside.)* — Allmänt stående uttryck om stark kyla.
+- **u14161** [de] Maj står framför sommaren som gärdesgården framför grödan. *(May stands before summer like the fence before the crop.)* — Rent poetisk liknelse om maj och sommaren utan praktiskt väderinnehåll.
+- **u14204** [de] Dimman är så tjock att man kunde skära igenom den med kniv. *(The fog is so thick you could cut it with a knife.)* — Stående talesätt och överdrift om tjock dimma.
+- **u14227** [de] I regn är för vandraren en famn lika lång som en verst i solsken. *(In rain a fathom is as long to the walker as a verst in sunshine.)* — Liknelse om hur tråkigt det är att gå i regn.
+- **u14245** [de] Regnet har spärrat vägen för honom ute på fältet. *(The rain has barred his way to the field (no field work).)* — Idiomatiskt uttryck för att regnet hindrar arbete.
+- **u14260** [de] Må det regna eller inte regna, Orihuela har säd. *(Rain or no rain, Orihuela has grain.)* — Lokal stolthet/talesätt om en bördig ort.
+- **u14271** [de] Det regnar som om det hälldes med tråg. *(It rains as if poured from troughs.)* — Bara ett bildligt uttryck för att det regnar mycket.
+- **u14272** [de] Det regnar som om man hällde ned det med såar. *(It rains as if poured from buckets.)* — Idiotypiskt uttryck för att det ösregnar.
+- **u14273** [de] Det regnar som om det hälldes ur kannor (med krus). *(It rains as if poured from cans (jugs).)* — Konventionell liknelse för hällregn.
+- **u14274** [de] Som om det hälldes med kar och baljor. *(As if poured from tubs and buckets.)* — Enbart en liknelse för ösregn ('som ur baljor').
+- **u14275** [de] Som om man hällde ned det med ämbar. *(As if poured down from pails.)* — Liknelse för kraftigt regn utan väderregel.
+- **u14276** [de] Det regnar så att det tröskar. *(It rains so that it thrashes.)* — Bara ett talesätt för ösregn.
+- **u14280** [de] Det regnar dukater. *(It rains ducats (a blessed spring rain).)* — Bildligt talesätt för vårregn utan väderregel.
+- **u14281** [de] Det regnar som på marknaden i Schöningen. *(It rains like at the Schöningen fair.)* — Fast talesätt om regnväder på en specifik marknad.
+- **u14282** [de] Det regnar som med kannor. *(It rains as from cans.)* — Bara ett idiomatiskt uttryck för ösregn.
+- **u14283** [de] Det regnar som om det hälldes med såar. *(It rains as if tipped from buckets.)* — Idiomatiskt uttryck för att det öser ner.
+- **u14284** [de] Det regnar som med ämbar (eller: ämbare). *(It rains as from pails.)* — Bara ett idiomatiskt uttryck för kraftigt regn.
+- **u14285** [de] Det regnar i dag (i dag) så att det smattrar, det är tur att jag inte är gjord av toppsocker. *(It rains so hard today, good that I'm not made of sugar.)* — Skämtsamt vardagsuttryck om regn.
+- **u14286** [de] Det regnar som om det fick betalt för det. *(It rains as if paid for it.)* — Rent bildligt uttryck för att det regnar mycket.
+- **u14287** [de] Det regnar som om det hälldes med skovlar. *(It rains as if poured with shovels.)* — Stående liknelse för ösregn utan prognosvärde.
+- **u14290** [de] Det regnar en mjölnare i magen. *(It rains into the miller's belly (heavy rain enriches the miller).)* — Talesätt/idiom om regn utan prognos.
+- **u14292** [de] Det regnade så att det tröskade. *(It rained so it thrashed.)* — Bara en liknelse för kraftigt regn.
+- **u14323** [de] Det har kommit en snö så att bönderna får skita ut genom hålen. *(So much snow the doors are snowed in (crude hyperbole).)* — Grov överdrift om mycket snö, ingen väderregel.
+- **u14420** [de] Med solen (allena) kan man inte bruka gård. *(One cannot farm with sunshine alone.)* — Allmänt talesätt om jordbruk, ingen väderförutsägelse.
+- **u14437** [de] När solen skiner på dig, ta på dig kappan. *(When the sun shines on you, put on your cloak.)* — Allmänt råd eller liknelse om försiktighet.
+- **u14440** [de] Om du vill att solen ska skina, så låt den brände gå ut på gatan. *(If you want the sun to shine, let the burnt one go out on the street.)* — Skämtsamt eller gåtlikt talesätt utan naturkunskap.
+- **u14448** [de] Synd att solsken skulle skada det. *(Pity that sunshine would harm it (ironic, said of rainy weather).)* — Ironiskt talesätt utan väderkunskap.
+- **u14484** [de] Det är ett väder då man inte borde ha en batzen i skuld; det gör en varm. *(Such weather one should owe nobody a penny; it makes one warm.)* — Skämt om skulder och värme, saknar väderkunskap.
+- **u14493** [de] Det är ett väder, sade forkarlen vid skyfallet, när en har skabb, och lössen biter honom, och han pissar i byxorna, det svider. *(What weather, said the carter in a cloudburst, (crude humorous wellerism).)* — Vits och skämtsam wellerism.
+- **u14523** [de] Vindarna är världens kvast. *(The winds are the world's broom.)* — Ren poetisk liknelse utan konkret väderregel.
+- **u14622** [de] Att vara ute i vind och väder. *(To be outside in wind and weather.)* — Allmänt talesätt om att vara ute i ruskväder.
+- **u14817** [de] För februari gruvar sig zigenaren mest. *(The gypsy dreads February most (cold).)* — Folkligt talesätt om kyla utan väderregel.
+- **u14819** [de] Det fryser Bumskeulen [?]. *(It is freezing hard (idiom).)* — Bara ett fast idiomatiskt uttryck för stark kyla.
+- **u14835** [de] Då kommer våren att brumma ordentligt. *(Then the spring will hum nicely (said of great heat).)* — Idiomatiskt uttryck för hetta utan prognos eller regel.
+- **u14850** [de] Det regnar som segelgarn. *(It's raining like string (heavy rain).)* — Bara ett liknelseuttryck för kraftigt regn.
+- **u14862** [de] Det är väder att hänga upp hundar i – ingen kommer och ser på. *(Weather to hang dogs in - nobody comes to watch (foul weather).)* — Idiomatiskt uttryck för dåligt väder.
+- **u14869** [de] Vinter, du är en usel gesäll, du jagar de gamla käringarna bakom spisen. – Ja, sommar, du är inte heller att lita på, du gör gärna kvinnornas mjölk sur. – Men, min herre, vintern är fin. *(Winter drives old women behind the stove; summer sours the milk; but winter is fine.)* — Skämtsam dialog/visa om årstiderna utan konkret väderregel.
+
+## Obvious statements (88)
+
+- **u00191** [pl] Utan oväder blir det inget regn. *(No rain without a storm.)* — Allmänt påstående/självklarhet.
+- **u00285** [pl] S:t Egidius, biet ser inte fältet. *(St Giles: the bee no longer sees the field.)* — Fenologiskt eller biodlingsmässigt konstaterande utan väderbetydelse.
+- **u00685** [pl] I november är det tomt i fruktträdgården. *(In November the orchard is bare.)* — Trivial observation om att träden är kala i november.
+- **u02273** [en] En tidig vinter är säkert vinter. *(Winter: An early winter is surely winter.)* — Tautologi och självklarhet.
+- **u03021** [nl] Det är rötmånad. *(It is dog days.)* — Bara ett konstaterande av vilken period det är.
+- **u03065** [nl] Varken hetta eller frost har någonsin stannat kvar i luften. *(Neither heat nor frost ever stayed in the air.)* — Filosofisk självklarhet om vädret.
+- **u03081** [nl] När det fryser hårt spelar man kolf på isen. *(When it freezes hard, one plays kolf on the ice.)* — Självklarhet om fritidsaktivitet på isen.
+- **u03247** [nl] Vädret följer tiden. (Se TIJD.) *(The weather follows the season.)* — Allmän självklarhet om vädret och tiden.
+- **u03251** [nl] Vädret är ombytligt. *(The weather is changeable.)* — Trivial självklarhet om att vädret är ombytligt.
+- **u03265** [nl] När det blåser hårt, så akta dig för vinden. *(When it blows hard, mind the wind.)* — Trivial uppmaning/självklarhet.
+- **u04374** [en] Det blir många slags väder på fem dagar, och fler på en månad. *(Many weathers in five days)* — Allmän självklarhet om väderomslag.
+- **u04379** [en] Ett gott år är alltid välkommet. *(A good year is welcome)* — Allmän självklarhet utan väderkunskap.
+- **u04407** [en] Våren är inte alltid grön. *(Spring not always green)* — Allmän livsvisdom eller självklarhet i naturskrud.
+- **u05229** [en] Moln ovan – vatten nedan. *(Clouds above, water below.)* — Självklarhet utan väderregel.
+- **u06761** [sv] Om 1 maj räknade en allt, att sommaren var här. *(They reckoned summer arrived on 1 May.)* — Bara ett kalendariskt konstaterande utan väderregel.
+- **u06969** [sv] Mars, april har knopp i håret, maj och juni blommar mest. *(March, April have buds in their hair; May and June bloom most.)* — Ren naturlyrisk beskrivning/självklarhet om våren.
+- **u07566** [fr] Ju mer det fryser, desto hårdare binder det. *(The more it freezes the tighter it binds.)* — Fysikalisk självklarhet om frost.
+- **u07567** [fr] När det fryser binder det hårt. *(When it freezes it binds hard.)* — Självklarhet om vad frost gör.
+- **u07701** [fr] Det är vackert väder när solen skiner, / och vackrare när ingenting skadar. *(It is fine weather when the sun shines, finer still when nothing harms.)* — Allmän livsvisdom/självklarhet.
+- **u07728** [fi] Sommarens löv tål inte höstens stora väder, *(A summer leaf does not withstand the great weathers of autumn.)* — Poetisk självklart konstaterande eller allmän livsvisdom om lövfällning på hösten. **[pilot]**
+- **u07729** [fi] Sommaren går inte utan regn, och vintern inte utan kyla. *(Summer does not pass without rain, nor winter without frost.)* — Självklarhet om årstidernas normala förlopp. **[pilot]**
+- **u07739** [fi] Vinterns snö försvinner inte upp i himlen. *(Winter snow does not vanish into the sky.)* — Självklarhet om att snö smälter på marken.
+- **u07750** [fi] Frost kyler det grunda havet, *(Frost chills the shallow sea.)* — Självklarhet i naturen utan väderregel.
+- **u07780** [fi] om vintern kallt, om sommaren hetta, *(Cold in winter, heat in summer.)* — Trivial självklarhet om årstiderna. **[pilot]**
+- **u07801** [fi] Kalla är även vinterns varma dagar, varma även sommarens svala. *(Even winter's warm spells are cold, summer's cool spells warm.)* — Allmän och självklar jämförelse mellan årstider. **[pilot]**
+- **u07809** [fi] Många vindar ska blåsa, många regn ska komma *(Many winds to blow, many rains to come.)* — Allmänt poetiskt konstaterande utan specifik väderregel.
+- **u07838** [fi] Pälsen är bättre i blåst, *(A fur coat is better in wind.)* — Allmänt råd och självklarhet om päls i blåst.
+- **u07841** [fi] Vinden kyler stugan, kölden den dåliga ladugården. *(Wind chills the cottage, frost the bad cowshed.)* — Självklarhet om dåliga byggnaders isolering.
+- **u07854** [da] Året ger säd, inte åkern. (Det beror mest på vädret). *(The year, not the field, gives the grain; it depends mostly on the weather.)* — Allmänt konstaterande om att skörden styrs av vädret.
+- **u08014** [da] Det finns ingen som klagar över kyla en sommardag. Moth. *(Nobody complains of cold on a summer day.)* — Självklarhet utan väderregel.
+- **u08018** [da] Almanackan spår regn. Moth. *(The almanac predicts rain.)* — Konstaterande om almanackan.
+- **u09133** [sv] Alla moln gifva inte regn. *(Not all clouds give rain.)* — Självklarhet eller allmänt visdomsord.
+- **u09134** [sv] Blidt väder lockar barnen ut. *(Mild weather lures the children out.)* — Självklarhet om mänskligt beteende i milt väder.
+- **u09246** [de] Vårens fullbordan är på sommaren *(Spring is completed in summer)* — Filosofisk eller självklar betraktelse om årstider.
+- **u09328** [de] När det regnar är hagel och snö fördärvade *(When it rains hail and snow are spoiled)* — Trivialitet/självklarhet om nederbördsformer.
+- **u09329** [de] Snön lämnar aldrig is efter sig *(Snow never leaves ice behind)* — Fysikalisk självklarhet/påstående utan väderprognos.
+- **u09454** [de] När vinden går, kan man inte kalla vädret gott *(When wind blows weather can't be called good)* — Allmän åsikt/självklarhet om blåst.
+- **u09503** [de] När det regnar, regnar det, när det snöar, snöar det; när det regnar och samtidigt blåser, så är det dåligt väder *(If it rains it rains, snows it snows; rain and wind is bad weather)* — Självklarhet och nonsensrim.
+- **u09509** [de] När det regnar och blåser, stäng huset och stanna inne *(Rain and wind: shut the house and stay in)* — Trivialt praktiskt råd om att hålla sig inne vid oväder.
+- **u10286** [de] Vare sig det är Katarinadagen eller midsommar, om det fryser, så elda bara, *(Be it St Catherine's or St John's, if it freezes, heat the stove.)* — Självklarhet om att elda i spisen om det är kallt.
+- **u10380** [sv] Av vinter blir snö, av snö blir vatten. *(From winter comes snow, from snow comes water.)* — Trivial fysikalisk självklarhet.
+- **u11124** [it] När det regnar och blåser, stäng huset och håll dig inne. *(Rain and wind: shut the door, stay in.)* — Självklart råd att stanna inne när det regnar och blåser.
+- **u11383** [de] Den som ser blixten blir inte träffad av den. *(Whoever sees the lightning is not hit by it.)* — Fysisk/folklig självklarhet om blixten utan väderkunskap.
+- **u11463** [de] Frosten driver en till spisen. *(Frost drives one to the grate.)* — Allmänt ordspråk/självklarhet om att kyla driver folk inomhus.
+- **u11477** [de] När våren kommer avsätter den vintern. *(When spring comes it deposes winter.)* — Självklarhet om årstidernas växling.
+- **u11530** [de] Från klar himmel blixtrar det inte. *(It doesn't lightning from a clear sky.)* — Allmän självklarhet/metafor.
+- **u11544** [de] Om himlen inte lät vatten regna skulle det inte finnas något vin. *(If heaven did not rain water there would be no wine.)* — Självklarhet om naturens gång.
+- **u11563** [de] Den lille Horn och maj är inga grannar. *(Little Horn and May are not neighbours.)* — Kalendarisk självklarhet (februari och maj gränsar inte till varandra).
+- **u11867** [de] Dimman stannar på marken tills solen drar upp den. *(Fog stays on the ground until the sun draws it up.)* — Fysikalisk självklarhet.
+- **u11923** [de] Regnet kommer inte alltid (eller: kommer ofta mycket) lägligt. *(Rain does not always (often does not) come at a good time.)* — Självklarhet och allmän betraktelse över att regn ibland är olägligt.
+- **u11934** [de] Ett regn kommer väl till pass när det är torrt. *(Rain surely comes when it is dry.)* — Allmän självklarhet.
+- **u11946** [de] I dag regn, i morgon vind, allt förändras fort. *(Rain today, wind tomorrow, everything changes fast.)* — Självklarhet och allmän livsvisdom om förändring.
+- **u11948** [de] I regn är det illa att bärga hö. *(Hay-making in rain is bad.)* — Självklarhet att höbärgning i regn är dåligt.
+- **u11997** [de] Om inget regn föll på bergen skulle Donau snart inte bära några kölar. *(If no rain fell on the mountains the Danube would soon carry no keels.)* — Geografisk och hydrologisk självklarhet.
+- **u12042** [de] Nu regnar det och snöar och vinden blåser, men snart kommer vackert väder igen. *(Now it rains and snows and the wind blows, but soon good weather returns.)* — Självklar tröstestrof om att vädret växlar.
+- **u12111** [de] När det regnar mycket, så svämmar vattnen över. *(When it rains much, the waters overflow.)* — Ren självklarhet (när det regnar svämmar det över).
+- **u12140** [de] Faller också bara en liten snö, så ser man inte spåret mer. *(Even a small snowfall hides the track.)* — Allmänt konstaterande om snö och spår.
+- **u12182** [de] Hur länge (eller hur tätt) det än snöar, ingen snö varar över sommaren. *(However long or thick it snows, no snow lasts over the summer.)* — Självklarhet: snö smälter bort under sommaren.
+- **u12219** [de] I solen öppnar sig rosen. *(In the sun the rose opens.)* — Botanisk självklarhet utan väderregel.
+- **u12232** [de] Solen drar molnen upp i höjden, och de står sedan för solens ljus. *(The sun draws the clouds up high, and they then stand in the sun's light.)* — Fysikalisk iakttagelse/självklarhet utan vädermärke.
+- **u12242** [de] Solen smälter snön och gör rimfrosten ont. *(The sun melts the snow and hurts the hoar-frost.)* — Fysikalisk självklarhet om solen och snön.
+- **u12277** [de] När solen går ner, svalnar luften. *(When the sun goes down the air cools.)* — Självklarhet att det blir svalare när solen går ner.
+- **u12289** [de] Utan solsken kommer växten inte i blom. *(Without sunshine the plant does not come to blossom.)* — Allmän biologisk självklarhet.
+- **u12356** [de] I stormigt väder är det illa att segla. *(In stormy weather sailing is bad.)* — Självklarhet om sjöfart i storm.
+- **u12398** [de] Ju sämre vädret, desto sämre vägen. *(The worse the weather, the worse the road.)* — Självklarhet om dåligt väder och väglag.
+- **u12403** [de] Milt väder lockar ut människor och djur ur deras hus. *(Mild weather lures people and animals out of the house.)* — Självklarhet om hur milt väder påverkar folk och djur.
+- **u12439** [de] I motvind är det illa att segla. *(In a contrary wind sailing is bad.)* — Självklarhet om segling i motvind.
+- **u12503** [de] Ju större vindens raseri, desto fastare måste man hålla i hatten. *(The greater the wind's fury, the firmer you hold your hat.)* — Självklarhet om att hålla i hatten i blåst.
+- **u12505** [de] Ju starkare vinden, desto större vågorna. *(The stronger the wind, the bigger the waves.)* — Självklarhet om fysik/vågor, saknar väderbörd eller prognosvärde.
+- **u12553** [de] På vintern följer våren. *(After winter comes spring.)* — Ren självklarhet om årstidernas följd.
+- **u12594** [de] Om vintern får man inte be om regn, om sommaren är det gärna sett. *(In winter don't ask for rain; in summer it's welcome.)* — Allmänt tyckande och självklarhet om årstiderna. **[pilot]**
+- **u12633** [de] Genom mörka moln tränger inte månskenet. *(Moonshine does not penetrate dark clouds.)* — Självklarhet om ljus och mörka moln.
+- **u12655** [de] Utan moln inget regn. *(Without clouds no rain.)* — Självklarhet utan praktiskt vädermärke.
+- **u12657** [de] När de tjocka molnen har dragit förbi, så blir vädret annorlunda igen. *(When the thick clouds have passed, the weather turns different.)* — Självklarhet om att vädret ändras när molnen dragit förbi.
+- **u12664** [de] Vita moln för vinden också med sig. *(The wind drives white clouds too.)* — Trivial observation utan förutsägelse.
+- **u12767** [de] Först med blixten följer åskan. *(Only with the lightning does the thunder follow.)* — Fysikalisk självklarhet (blixt före dunder).
+- **u12804** [de] I januari månad är vädret kallt och ofta. *(In January the weather is cold and frequent.)* — Trivialt rim eller självklarhet.
+- **u12967** [de] Gott väder är bondens räddare. *(Good weather is the farmer's saviour.)* — Självklarhet utan egentlig väderkunskap.
+- **u13921** [sv] som de sade: det kan vara sämre att de bränner ihop inne än om det regnar på det ute, det blir väl "törrevär igen". *(Better rain on it outside than it heating indoors; dry weather will come again.)* — Allmän tröst och praktiskt konstaterande om hö.
+- **u14266** [de] När det regnar, så blir träden våta. *(When it rains, the trees get wet.)* — Självklarhet att träd blir blöta när det regnar.
+- **u14269** [de] När det regnar mycket, så svämmar vattnen över. *(When it rains a lot, the waters overflow.)* — Trivial självklarhet att mycket regn ger översvämning.
+- **u14395** [de] Solen gör varmt. *(The sun makes warm.)* — Ren självklarhet.
+- **u14425** [de] Det som står i solen mognar eller förtorkar. *(What stands in the sun either ripens or withers.)* — Allmän visdom eller självklarhet om solens verkan.
+- **u14489** [de] Vädret är ombytligt. *(The weather is changeable.)* — Ren självklarhet utan praktisk väderkunskap.
+- **u14554** [de] Av vinden blåses röken bort. *(Smoke is blown away by the wind.)* — Självklarhet eller allmänt bildspråk.
+- **u14731** [de] Vintern bringar två slags ting på en gång: vita dagar och svarta nätter. *(Winter brings two things at once: white days and black nights.)* — Självklarhet och allmän beskrivning utan praktisk väderregel.
+- **u14760** [de] Vare det vinter eller sommar i landet, måste kappan alltid vara till hands. *(Winter or summer, keep your coat at hand.)* — Allmänt klädråd och självklarhet. **[pilot]**
+- **u14827** [de] Hettan börjar inte när dagen gryr. *(The heat does not begin at daybreak.)* — Självklarhet om dygnsrytmen.
+
+## Life wisdom and poetic remarks on the seasons (94)
+
+- **u00044** [no] Om sommaren finns det hus i alla skogsdungar. *(In summer there is a house in every thicket.)* — Allmänt ordspråk om sommarlivet utan väderkunskap.
+- **u00045** [no] Sommarens stunder går alltid fort. *(Summer time always goes quickly.)* — Allmän livsvisdom om att tiden går fort.
+- **u00054** [no] Ovädret väntar inte tills mannen har kommit hem. *(Bad weather does not wait until the man is home.)* — Allmän livsvisdom om att vädret inte tar hänsyn till människan.
+- **u00059** [no] Väder och vind kan ingen vända. *(No one can turn weather and wind.)* — Allmän livsvisdom om att människan inte rår på vädret.
+- **u00060** [no] Gott väder går inte att få för pengar. *(Good weather can't be bought.)* — Allmän livsvisdom om att pengar inte kan styra vädret.
+- **u00064** [no] Man har inte vädret i vanttummen. *(One doesn't hold the weather in one's mitten thumb.)* — Allmän livsvisdom om att människan inte rår på vädret.
+- **u00065** [no] Vädret är aldrig så ont att inte den döde måste ut. *(Weather is never so bad that the dead need not go out.)* — Livsvisdom/ordspråk om plikt, inte väderkunskap.
+- **u00071** [no] Vind och vatten vill ha sin gång. *(Wind and water will have their course.)* — Allmänt ordspråk om sakernas gång.
+- **u00076** [no] Vinden är inte lätt att binda. *(The wind is not easy to bind.)* — Allmän livsvisdom om att man inte kan styra naturen.
+- **u00444** [pl] Efter en ostadig mars gläder sig världen åt maj. *(After unsettled March the world rejoices in May.)* — Allmän poetisk betraktelse om månaderna utan konkret väderkunskap.
+- **u00497** [pl] Oktober går runt i landet och driver fåglarna ur lunden. *(October walks the land driving the birds from the grove.)* — Allmän poetisk beskrivning av oktober och flyttfåglar.
+- **u00591** [pl] När vinden blåser från norr, så gungar det höga huset; och om huset är svagt, så rycks det gärna ned till marken. *(When the north wind blows a tall house shakes; a frail one falls to the ground.)* — Byggnadsvisdom om att dåliga hus rasar i storm.
+- **u00714** [pl] Våren en jungfru, sommaren en mor, hösten en änka, vintern en styvmor. *(Spring a maiden, summer a mother, autumn a widow, winter a stepmother.)* — Allmän och poetisk personifiering av årstiderna. **[pilot]**
+- **u01041** [sv] Nu skal man plöja och Rågen så, Med nytt Vin man Faten fylla må, Nu månd Kölden til oss skrida, En varm Kakelugn kan jag väl lida. *(October month-verse: now the cold creeps toward us; a warm tiled stove is welcome.)* — Bondepraktikvers av allmän kalendär art.
+- **u02269** [en] Smäda inte året förrän det är förbi. (Spanien.) *(The Year: Do not abuse the year till it has passed. (Spain.))* — Allmän livsvisdom.
+- **u02494** [en] En dålig dag har en god natt. *(Days: A bad day has a good night.)* — Allmän livsvisdom i väderdräkt.
+- **u03839** [sv] 'Hvad märcken man vill ta, af sol ell' månans dagar, Det kan en välja ut, alt som man bäst behagar. Dock om man märke tar utaf dem båda två, Kan man en bättre grund i väderleken få.' *(Take signs from sun or moon days as you like; both together give better grounds.)* — Allmänt resonemang om att tyda vädermärken, ingen konkret regel.
+- **u04370** [en] Fast vädret är vackert, ta med paraplyet. *(Take umbrella though fine)* — Allmän levnadsregel eller försiktighetsråd.
+- **u04403** [en] Säd och horn går hand i hand. *(Corn and horn go together)* — Ekonomiskt eller allmänt ordspråk utan väderinnehåll.
+- **u04406** [en] Våren är både far och mor för oss. *(Spring father and mother)* — Allmän poetisk hyllning till våren.
+- **u04470** [en] Kung Bore i januari nyper det nyfödda årets näsa. *(Jack Frost nips nose of year)* — Personifierande rim utan specifik väderförutsägelse.
+- **u04471** [en] Om januari kunde skulle han vara en sommarmånad. *(January would be summer month)* — Personifierande önsketänkande utan väderkunskap.
+- **u04745** [en] Ingen bör i augusti fara över land, i december ingen över havet. *(Advice about travel in August and December.)* — Allmänt reseråd snarare än väderregel.
+- **u05156** [en] Sunnanvinden är de fattigas fader. *(South wind is the father of the poor.)* — Allmänt bildspråk utan konkret väderkunskap. **[pilot]**
+- **u05187** [en] Moln som solen bygger upp förmörkar honom. *(Sun-built clouds darken the sun.)* — Allmän/metaforisk betraktelse om moln och solen.
+- **u05501** [en] Mer regn, mer vila; vackert väder är inte det bästa. *(More rain, more rest.)* — Arbetslivsvisdom om att regn ger vila från fältarbetet.
+- **u05502** [en] Lite regn, lite vila; vackert väder är inte alltid bäst. *(Some rain, some rest.)* — Allmän livsvisdom om vila vid regn.
+- **u07610** [fr] Mars hamrar, / april skär. *(March hammers, April cuts.)* — Ren poetisk personifiering utan tydlig praktisk väderregel.
+- **u07719** [fi] ofta är hjältarna i snön, de stackars karlarna i dåligt väder. *(Often brave men are out in snow, poor fellows in bad weather.)* — Allmänt ordspråk om människors vedermödor i oväder.
+- **u07732** [fi] Köldväder kan inte göras bättre. *(Frost weather cannot be improved.)* — Allmän fatalistisk livsvisdom om att kyla inte kan ändras.
+- **u07738** [fi] Vädret läggs inte i säcken. *(Weather cannot be put in a sack.)* — Allmän livsvisdom klädd i väderord.
+- **u07800** [fi] Sommaren torkar nog det som sommaren väter. *(Summer dries what summer wets.)* — Allmänt ordspråk utan egentligt vädermärke eller praktisk förutsägelse.
+- **u07811** [fi] Kölden har dåliga seder: *(Frost is ill-mannered.)* — Personifiering av kylan utan väderregel.
+- **u07829** [fi] Vädret hindrar till och med krig. *(Weather even hinders wars.)* — Allmän livsvisdom om krig och väderförhållanden.
+- **u07830** [fi] Efter vädret går skidan, *(Ski running goes by the weather.)* — Allmänt ordspråk/metafor om anpassning.
+- **u08044** [da] Lita inte på vädret, hur det än smickrar dig! 1, 468. *(Don't trust the weather however it flatters you.)* — Allmän visdom om vädrets opålitlighet.
+- **u08091** [de] Året bringar säden, inte åkern, *(The year, not the field, brings the grain.)* — Allmän livsvisdom om årsmån framför jordmån.
+- **u09016** [de] Månen är bondens almanacka *(The moon is the farmer's calendar.)* — Allmänt påstående om tideräkning/månen utan konkret regel.
+- **u09024** [de] Nymånen gör vädret, *(The new moon makes the weather.)* — Allmänt och intetsägande påstående utan specifik väderregel.
+- **u09043** [de] På morgonen känner man dagen, *(The morning shows what the day will be.)* — Allmänt ordspråk om morgonen som bild för början, saknar egentlig väderkunskap.
+- **u09071** [de] Ju mörkare natt, desto vackrare dag. *(The darker the night, the fairer the day.)* — Allmän livsvisdom i bildspråk.
+- **u09107** [de] Många små regn gör ett störtregn, *(Many small rains make a downpour.)* — Allmän ordspråksform ('många bäckar små').
+- **u09109** [de] Inget åskväder vanärar sommaren. *(No thunderstorm disgraces the summer.)* — Allmänt yttrande utan konkret förutsägelse.
+- **u09211** [de] Svalka på sommaren, plåga på vintern *(Cool summer, winter torment)* — Allmänt ordspråk om livets motgångar/bekvämlighet, saknar väderkunskap. **[pilot]**
+- **u09242** [de] Regnig sommar är värre än höst *(Rainy summer is worse than autumn)* — Allmänt tyckande om regnig sommar utan specifik väderkunskap. **[pilot]**
+- **u09245** [de] Sommar och vinter grälar alltid *(Summer and winter always quarrel)* — Allmän personifiering av årstiderna. **[pilot]**
+- **u09247** [de] Sommaren får en att glömma vintern *(Summer makes you forget winter)* — Allmän psykologisk levnadsvisdom klädd i årstidsord. **[pilot]**
+- **u09255** [de] Sommaren föder, vintern förtär. *(Summer nourishes, winter squanders)* — Allmänt ordspråk om årstidernas förrådsekonomi. **[pilot]**
+- **u09276** [de] Sommaren kommer med snabbt språng, men vintern kommer gäspande *(Summer comes with a leap, winter with yawning)* — Allmän poetisk betraktelse över årstidernas förlopp. **[pilot]**
+- **u09282** [de] Vintern är hård, även när livets förnödenheter finns *(Winter is hard even with provisions)* — Livsvisdom om vinterns stränghet.
+- **u09297** [de] En god eld är bättre än en läcker måltid *(A good fire beats a fine meal)* — Allmän levnadsvisdom om värme och mat.
+- **u09501** [de] Regnar det inte, så droppar det ändå; det regnar gärna där det redan är vått *(If it doesn't rain it drips; rain likes wet places)* — Allmänt ordspråk om att olyckor/tillgångar hopar sig.
+- **u09504** [de] Många droppar gör en skur *(Many drops make a shower)* — Allmänt ordspråk om att många bäckar små gör en stor å.
+- **u09505** [de] Även när det regnar fint, faller det nog (vatten) av detta fina regn *(Even fine rain yields enough water)* — Allmänt påstående om att fint regn ger vatten.
+- **u09507** [de] Ger Gud regn, ger han också säd *(If God gives rain he gives grain)* — Allmän from livsvisdom och förtröstan på Gud snarare än en väderregel.
+- **u09508** [de] Av kylan och vinden kommer sjukdomarna; av solen och regnet blir frukterna *(Cold and wind bring disease; sun and rain bring fruit)* — Allmän naturfilosofisk betraktelse.
+- **u09702** [de] Den korta februari med sina 28 dagar, den som vill räkna dem noga kan räkna 30, *(Short February with 28 days feels like 30)* — Allmän reflektion över månadens längd.
+- **u10709** [fr] I maj, juni och juli, munnen badad och sval. *(In May, June and July the mouth is bathed and fresh.)* — Allmänt hälsoråd om mat och dryck.
+- **u11461** [de] Frost gör folk raska. *(Frost makes sturdy people.)* — Allmänt ordstäv om hälsa och kyla, saknar väderkunskap.
+- **u11536** [de] En mild himmel gör själ och kropp friska. *(A mild sky refreshes soul and body.)* — Allmänt hälsopåstående om milt klimat.
+- **u11560** [de] Februari måste stöta av sig hornen. *(February must shed its horns.)* — Allmänt bildspråk utan konkret väderinnehåll.
+- **u11638** [de] Juni har de bästa dagarna. *(June has the best days.)* — Allmänt omdöme utan specifik väderkunskap eller regel.
+- **u11641** [de] Den första kylan gör mest ont. *(The first cold hurts most.)* — Allmängiltig iakttagelse om mänsklig upplevelse av kyla.
+- **u11642** [de] Den första kylan tar hårt. *(The first cold is harsh.)* — Allmän observation om kroppslig upplevelse, inte väderlära.
+- **u11781** [de] Mars griper vintern om hjärtat. *(March grips winter by the heart.)* — Allmänt bildspråk om vårens ankomst utan konkret regel.
+- **u11869** [de] En liten dimma fördärvar en vacker dag. *(A little fog spoils a fine day.)* — Allmänt ordspråk/metafor om hur något litet fördärvar det goda.
+- **u12237** [de] Solen har ännu inte skinit någon bonde ut från hans gård, men vattnet har spolat ut mången. *(The sun has never shone a farmer out of his farm, but the water has washed many out.)* — Livsvisdom om översvämning gentemot solsken.
+- **u12292** [de] Solsken och regn ger människan välsignelse. *(Sunshine and rain bring man blessing.)* — Allmänt visdomsord om att solen och regnet är nyttiga.
+- **u12357** [de] I klart väder är det gott att fånga fåglar, i mulet gott att fiska och i fredstider att frukta fienden. *(In bright weather good for fowling, in dull weather for fishing.)* — Allmän levnadsregel och jakt/fisketips kombinerat med politik.
+- **u12361** [de] Vädret följer årstiden. *(The weather follows the season.)* — Tautologi och allmänt påstående om att vädret skiftar med tid.
+- **u12404** [de] Efter vädret byter man rock (päls). *(One changes the coat (fur) according to the weather.)* — Allmänt råd eller bildspråk om anpasslighet.
+- **u12422** [de] Vackert väder ger vinst, lägg det på minnet. *(Fine weather brings profit, mark that well.)* — Allmän livsvisdom i rimform utan konkret väderregel.
+- **u12486** [de] En svag vind hjälper elden, en stark blåser ut den. *(A weak wind helps a fire, a strong one blows it out.)* — Allmän visdom om eld och vind.
+- **u12627** [de] Molnen ger nog regn, men välsignelsen kommer bara från gödseln. *(Clouds give rain, but blessing comes only from manure.)* — Jordbruksvisdom om gödsel framför väder.
+- **u12653** [de] Inte ur varje moln faller åskviggar. *(Thunderbolts don't fall from every cloud.)* — Metaforisk livsvisdom om att hot inte alltid förverkligas.
+- **u12669** [de] När det störtregnar ur himlens moln, kan man också se Guds åska. *(When it pours from the clouds one can also see God's thunder.)* — Tautologi och allmänt påstående om regn och åska.
+- **u12671** [de] Den som ger akt på varje moln förstår sig väl på vädret. *(Whoever heeds every cloud knows the weather well.)* — Allmän levnadsvisdom om att vara uppmärksam, utan konkret väderregel.
+- **u12985** [et] Torkans barn skrattar, regnets barn gråter, *(Children of drought laugh, children of rain weep.)* — Allmän livsvisdom/ordspråk klätt i väderord.
+- **u13818** [sv] man ansåg också att det kunde vara att narra sig själv om inte "Vår Herre" lät de regna när de var sådda då dog de som börjat gro = "komma sig". *(Soaked peas and beans die after sprouting if no rain comes once they are sown.)* — Allmänt resonemang och bondepraktisk observation utan regelbunden form.
+- **u13922** [sv] efter regn "låter gud solen skina igen" *(After rain God lets the sun shine again.)* — Allmän trösterik livsvisdom.
+- **u14062** [de] Våren begär, sommaren när, hösten värjer, vintern förtär. *(Spring desires, summer feeds, autumn arms, winter consumes.)* — Allmängiltig beskrivning av årstidernas gång utan egentlig väderkunskap. **[pilot]**
+- **u14063** [de] Våren förnyar, sommaren fröjdar, hösten berikar, vintern smyger. *(Spring renews, summer delights, autumn enriches, winter creeps.)* — Allmän och poetisk årstidsbeskrivning. **[pilot]**
+- **u14107** [de] Man kan se på himlen hur vädret är, men inte hur det kommer att bli. *(The sky shows what the weather is, not what it will be.)* — Allmän skeptisk sentens om väderprognoser.
+- **u14130** [de] Mot kyla hjälper en hårig päls, mot värme inte ens den släta huden. *(A hairy fur helps against cold; against heat not even smooth skin helps.)* — Allmän levnadsvisdom om kläder och temperatur.
+- **u14222** [de] Regnet är av guld, det kan inte betalas med några pengar. *(Rain is golden, no money can pay for it.)* — Allmän hyllning till regnet.
+- **u14347** [de] Sommaren är en närare (värvare), vintern är en förtärare (fördärvare). *(Summer is a provider, winter a consumer.)* — Allmän betraktelse över sommar och vinter. **[pilot]**
+- **u14356** [de] En sommar är mer värd än tio vintrar. *(One summer is worth more than ten winters.)* — Allmän värdering, ingen konkret väderregel. **[pilot]**
+- **u14359** [de] Om sommaren förkyler man sig lättare än om vintern. *(One catches cold more easily in summer than in winter.)* — Ett vardagligt och allmänt påstående om förkylning, inte ett genuint väderordspråk. **[pilot]**
+- **u14397** [de] Solen skiner aldrig vackrare än när hon har gråtit ut. *(The sun never shines more beautifully than after it has cried itself out (after rain).)* — Poetisk och allmän betraktelse snarare än väderprognos.
+- **u14402** [de] Solen skiner sällan rätt. *(The sun seldom shines right.)* — Allmänt gnäll/levnadsregel utan naturkunskap.
+- **u14403** [de] Solen skiner väl en ifrån ett hus, men ingen ut ur landet. *(Sunshine may cost a house but drives nobody off the land.)* — Allmänt ordspråk om ekonomi/egendom, ingen väderregel.
+- **u14435** [de] När solen skiner, skördar den kloke. *(When the sun shines, the wise man harvests.)* — Allmän livsvisdom om att ta tillvara tillfället (klädd i skördeterm).
+- **u14486** [de] Vädret har sitt spel, man välje vad man vill. *(The weather plays its own game, choose what you will.)* — Allmän fatalism om vädret.
+- **u14741** [de] Om vintern vid kakelugnen, om sommaren på fältet och vid leken. *(In winter by the stove, in summer in the field and at play.)* — Allmän levnadsvana under årstiderna, inte väderkunskap. **[pilot]**
+
+## Other (83)
+
+- **u00046** [no] Sommarnatt är ingen natt. — Midsommarnatt är bara kväll och morgon. *(A summer night is no night; midsummer night is just evening and morning.)* — Ren beskrivning av de ljusa nordiska sommarnätterna.
+- **u00119** [no] Vid allhelgonamäss skall man skaffa sig mat till vintern. *(At All Saints one must prepare food for winter.)* — Hushållsråd inför vintern utan väderinnehåll.
+- **u00161** [pl] När det är brittsommar, rid inte mellan träden på en hästkrake. *(In Indian summer don't ride among trees on a nag.)* — Praktiskt råd om spindelnät under brittsommaren, inte väderlära.
+- **u00241** [pl] Till Kyndelsmäss varginnans spår. *(Until Candlemas, the she-wolf's track.)* — Jakt- eller djurregel utan egentlig väderförutsägelse. **[pilot]**
+- **u00328** [pl] När rönnen blommar, mata bina flitigt. *(When rowan blooms, feed the bees diligently.)* — Biodlarråd utifrån blomning, inte väder.
+- **u00335** [pl] S:t Göran: den ene kall, den andre hungrig. *(St George: one cold, the other hungry.)* — Rim om fattigdom/hunger utan tydlig väderkunskap.
+- **u00523** [pl] På morgonen dagg, vid middag hetta, på kvällen biter myggen. *(Morning dew, noon heat, evening biting midges (lazy man's excuse).)* — Ursäkt för latmasken, inte en regel om väder.
+- **u00713** [pl] När det slaskar ute, så är det dryckesdags [?] inne. *(When it's slush outside, it's drinking time indoors.)* — Tal om dryckenskap vid dåligt väder, saknar väderkunskap.
+- **u00720** [pl] Gå ut till Zawodzie, om det drar ihop sig till vackert väder. *(Go out to Zawodzie [to see] whether the weather is turning fair.)* — Lokal uppmaning att titta på vädret, ingen regel.
+- **u03029** [nl] Vois, vois [?], lilla Bram! det är sommardag, det torkar nog. *(Shoo, Brammetje! It's a summer day, it'll dry.)* — Vardagligt yttrande utan väderregel.
+- **u03088** [nl] Det finns ingen is som inte kostar människokött. *(There is no ice that doesn't cost human flesh.)* — Varning för svag is, ingen väderkunskap.
+- **u03107** [nl] Han seglade dit med en bramseglsbris. (Se BRAM.) *(He sailed there in a topgallant-sail breeze.)* — Sjömansterm/idiom utan väderregel.
+- **u03157** [nl] Nordanvind, Aachens barn, Liège-blod: aldrig gjorde sådant gott. (Se AKEN.) *(North wind, child of Aachen, blood of Liège: never did good.)* — Hänsyftar på människor/blod och lokala fördomar.
+- **u03291** [nl] Rosmalen är ett eländigt land: om vintern i vattnet och om sommaren i sanden. (Se LAND.) *(Rosmalen is a miserable land: in water in winter, in sand in summer.)* — Lokal satir och geografiskt hån utan väderprognos.
+- **u03329** [de] Även om körsbärsskörden fryser bort, akta det ringa, så länge det blir en liten dryck. *(Even if the cherry harvest is frozen, no matter, as long as the wine turns out.)* — Trösteord om dryckenskap snarare än väderregel.
+- **u03660** [sv] Vid denna tid inträffar islossningen. *(Ice break-up occurs about now.)* — Faktapåstående ur en text, inte ett ordspråk.
+- **u03716** [sv] Sankt Olofs klockor = slagorna. *(St Olaf's bells = the thunderclaps.)* — Bara en metaforisk benämning för åska.
+- **u04347** [sv] Eljest säger man äfven: »Gofar körer», »Gobonden körer», »Askan körer». *(Thunder phrases: 'Gofar drives', 'the Gobonde drives'.)* — Folkliga omskrivningar och benämningar på åska.
+- **u04400** [en] Rädisår, hälsoår. *(Radish year, health year)* — Handlar om kost/hälsa och rotfrukter, inte väder.
+- **u04421** [en] Efter svält i stallet kommer svält i salen. *(Famine in stall, then in hall)* — Ekonomiskt/jordbruksmässigt orsakssamband utan specifikt väderinnehåll. **[pilot]**
+- **u04433** [en] Korta skördar ger korta förtjänster. *(Short harvests short addlings)* — Handlar om ekonomi/inkomst, inte väderlära.
+- **u05285** [en] Cirrostratusmoln är enligt Mr. John Aitkens iakttagelser alltid i ett avtagande eller minskande tillstånd. *(Aitken: cirro-stratus always decaying.)* — Vetenskaplig observation, inte ett folkligt väderordspråk.
+- **u05291** [en] Detta kallas i Yorkshiredalarna ”Noaship”, och de gamla danskarna kallade det ”Nolskeppet”. *(Noah's ark cloud called Noaship in Yorkshire, Nolskeppet by Danes.)* — Endast ett namn/dialektord på ett moln utan regel.
+- **u05317** [en] Tyskarna kallar de vita, ulliga cirrocumulusmolnen ”himmelens lamm”. *(German name heaven's lambs for cirro-cumulus.)* — Endast ett språkligt namn/etymologisk notis för moln, ingen väderregel.
+- **u05324** [en] Cumulusmoln kallas regnbollar i Lancashire. *(Lancashire name rainballs for cumulus.)* — Dialektalt namn på molntyp, ingen väderförutsägelse.
+- **u05438** [en] Dimma uppstår när en isbjörn dricker för mycket vatten och spricker. Under dimma kommer björnarna fram. *(Labrador belief: fog from a bursting white bear.)* — Mytskröna om dimmans ursprung snarare än vädermärke.
+- **u05517** [en] I Burma har invånarna en sed att dra i ett rep för att framkalla regn. Ett regnlag och ett torklag drar mot varandra, och regnlaget får vinna, vilket enligt folktron i allmänhet följs av regn. *(Burmese rope-pulling rain custom.)* — Etnografisk ritualbeskrivning, inte ett väderordspråk.
+- **u05582** [en] Aristoteles kände till att de två regnbågarna har färgerna i omvänd ordning, eftersom han talar om att det röda ligger ytterst i den inre bågen och innerst i den yttre. Han säger också att det aldrig finns mer än två bågar. *(Aristotle on double rainbows.)* — Lärd historisk/vetenskaplig notis, inget ordspråk.
+- **u05596** [en] När det är ett moln som fryser blir det snö; när det bara är en ånga ger det bara rimfrost. *(Aristotle: frozen cloud snow, vapour hoar-frost.)* — Antik fysikalisk teori/lärobokstext från Aristoteles.
+- **u05612** [en] Hagel bildas i molnen och aldrig i de lägre dimmorna. *(Aristotle: hail forms in clouds.)* — Vetenskaplig/filosofisk hypotes (Aristoteles), inte traditionellt vädermärke.
+- **u05614** [en] Anordningar för att avvärja hagelskurar görs av metallspetsar och halmrep, sammanbundna med hamp- eller linnetrådar. *(Paragrêles hail-averting devices.)* — Historisk/teknisk beskrivning av åskledare/hagelskydd, inte ett väderordspråk.
+- **u05729** [en] Svanar kläcks i åskväder. *(Swans are hatched in thunderstorms.)* — Skröna om svanar utan väderregel.
+- **u06739** [sv] "Sju veckor fasta och sju veckor vår blir det så länge världen står." *(Seven weeks of Lent and seven weeks of spring for as long as the world stands.)* — Kalendarisk ramsregel utan väderinnehåll.
+- **u07200** [sv] När nu tvärpinnen vrider sig genom strängens uppsnoende i fuktig väderlek, kommer mannen fram genom sin öppning på det lilla huset, och giver regn tillkänna; men i motsatt händelse kommer fruntimret ut genom andra öppningen och bebådar vackert väder. *(Weather-house figure: the man comes out in damp air announcing rain; the woman fair weather.)* — Beskrivning av hur en mekanisk väderstuga fungerar.
+- **u08057** [da] Ryggvind är en varm tröja. *(A tail wind is a warm jacket.)* — Metafor om bekvämligheten att segla eller gå i medvind.
+- **u08105** [de] Ett gott vinår gör fem dåliga goda. *(One good wine year makes up for five bad ones.)* — Ekonomisk/skördemässig observation snarare än väderregel.
+- **u08144** [de] Vart sjunde år ett loppår, vart sjunde år ett larvår, vart sjunde år ett skalbaggsår. *(Every seven years a flea, caterpillar, beetle year.)* — Sjuårscykler för insekter, inte om väder.
+- **u08198** [de] Pauli omvändelse, lammens gåva. *(Paul's Conversion, lambs' gift.)* — Handlar om lamning snarare än väder.
+- **u08330** [de] Marsgrisar, marsföl vill alla bönder ha. *(March piglets, March foals every farmer wants.)* — Gäller djurhållning/avel, inte en väderregel.
+- **u08331** [de] Blir säden dyr i mars, så går priset ner i maj, *(If grain gets dear in March, it falls in May.)* — Handlar om spannmålspriser på marknaden.
+- **u08417** [de] Christian börjar så. *(Christian begins sowing.)* — Namnsdagsnotering för sådd utan väderinnehåll.
+- **u08786** [nds] Katarina håller vintern i skrinet. *(Catherine keeps the winter in the chest.)* — Kort kalenderfras utan väderinnehåll.
+- **u09425** [de] Vinden är en stor löpare, och floder och berg är ingenting för honom *(Wind is a great runner; rivers and mountains are nothing)* — Metafor om vinden, saknar väderkunskap.
+- **u09533** [de] När det borde regna, regnar det inte, och i maj (dvs. i otid) då snöar det *(It doesn't rain when it should, and snows in May)* — Klagan över otur och livets motgångar snarare än en väderregel.
+- **u09596** [de] Varken regn, eller vind, eller sol *(Neither rain, nor wind, nor sun (young-ladies' weather))* — Idiom eller beskrivning av ljumt damväder.
+- **u09658** [de] Vintern står på takets gavel: brödet till hälften, kreatursfodret till hälften; *(Winter stands on the roof gable: half the bread and fodder left)* — Gårdshushållningsregel om förråd, inte väder.
+- **u09731** [de] Frost i februari, ge den en spark och gå till ditt arbete. *(Frost in February: kick it and go to work)* — Uppmaning till flit snarare än väderregel.
+- **u10024** [de] I maj, den som inte har annat, för honom må sayon räcka. (port.) *(In May, whoever has nothing else, the sayo suffices)* — Klädesråd utan väderförutsägelse.
+- **u10111** [de] I juli i den stora hettan, drick väl och slå hårt (dvs. vid tröskningen) *(In July's great heat drink well and thresh hard.)* — Arbetsråd om dryck och arbete vid tröskning.
+- **u10179** [de] September, om han alltid vore! *(September, would it were always!)* — Önskning eller känsloyttring, ingen väderregel.
+- **u10302** [de] I december ved, och (sedan) sov. *(In December wood, and then sleep.)* — Praktiskt råd om vintern utan väderinnehåll.
+- **u10866** [en] Fredagen före den 1 oktober kallas i Belgien ”Koude Vrydag”, kall fredag. *(Friday before 1 October is 'cold Friday' in Belgium.)* — Kalendernamn på en viss dag utan väderregel.
+- **u11376** [de] Blixten träffar bara tornens spetsar. *(Lightning hits only the tops of towers.)* — Fysiskt påstående om blixtar, inte ett väderordspråk.
+- **u11835** [de] Mikael tänder ljuset och Josef släcker det. *(Michael lights the candle and Joseph puts it out (long evenings from Michaelmas).)* — Regel om dagsljusets längd/tändande av ljus, inte väder.
+- **u11903** [de] Mellan pingst och påsk kommer alltid den hårdaste vintern. *(Between Whitsun and Easter always comes the hardest winter.)* — Orimligt/absurt påstående (tidsrymden omfattar sommaren).
+- **u12135** [de] Snön förråder mången hare till halsen. *(Snow betrays many a hare's neck (tracks).)* — Handlar om jakt och spårning i snö snarare än väderkunskap.
+- **u12502** [de] Ylande vindar, stönande granar. *(Howling winds, groaning firs.)* — Stämningsfull naturlyrisk beskrivning, saknar regel eller spådom.
+- **u12590** [de] I dag går vinden ut ur bakugnen. *(Today the wind comes out of the baking oven (very hot).)* — Bara en beskrivning av att det är hett idag.
+- **u12697** [de] Andreas gör vällingen söt. *(Andrew makes the pap sweet.)* — Handlar om mathållning/helgdag snarare än väder.
+- **u12748** [de] Augusti går medan bonden slår. *(August passes while the farmer mows.)* — Beskrivning av jordbrukets rytm snarare än vädermärke.
+- **u12819** [de] Före midsommar gör man gräs in i betet, efter midsommar ut. *(Before St John's grass goes into the pasture, after it out.)* — Jordbruksregel om betesskötsel utan väderkoppling.
+- **u12899** [de] Att köra gödsel i november ska skydda fältet mot möss. *(Carting manure in November protects the field from mice.)* — Jordbruksråd mot skadedjur, inte väderlära.
+- **u12954** [de] Så snart solen går upp håller grodorna käften. *(As soon as the sun rises the frogs hold their mouths.)* — Biologiskt påstående om grodor vid soluppgång, ingen väderspådom.
+- **u13160** [sv] Dymmel- eller dimmelveckan har sitt namn deraf, att der, då Kristus under denna vecka led, låg från onsdagen till lördagen en tjock dimma öfver hela verlden. *(Holy Week named after the thick fog that lay over the world Wed–Sat while Christ suffered.)* — Folketymologisk legend om namnet dymmelveckan.
+- **u13356** [sv] Vi har inte haft en riktig midsommar eller ett riktigt midsommarväder, sedan dan har flyttat. *(We haven't had proper midsummer weather since the day was moved.)* — Nostalgiskt klagomål på kalenderreformen.
+- **u13371** [sv] Våroxen kallades ångan, som uppsteg på gärdena, när tjälen i jorden smälte. Den kunde ibland vid vinddrag forma sig till underliga figurer, som rörde sig över marken. Då sade man att våroxen drog över gärdena. *(The 'spring ox' is the vapour rising from fields as the frost leaves the ground.)* — Beskrivning av en folklig term för markdimma, inte ett ordspråk eller väderregel.
+- **u13615** [sv] Ty var det omöjligtJatt slå i glaset utan att mycket rann vid sidan om, så skulle det bli ett vått år; men gick allt i glaset, utan att man spillde något så blev det ett torrt år. *(If pouring into the glass spills much, the year will be wet; if nothing spills, dry.)* — Spådom genom spillning i glas, inte grundat på naturobservationer.
+- **u13758** [sv] Ett gammalt gott skånskt ordstäv lyder: "Har vår Herre givit oss skörd, så ordnar Han säkert med, att vi få den bärgad, utan att vi sjelva av rädsla för väder förstöra den." *(If the Lord gave us a harvest, He will let us get it in; don't ruin it for fear of weather.)* — Moraliskt ordstäv om förtröstan på Gud.
+- **u13853** [sv] Dagen efter den 29 sept; eller som de gamla sade "Dan ätter Meckelsmässe; om dä int ä häligt å vädret ä vöet; börja vi mä pääna". *(The day after Michaelmas, unless a holy day, potato lifting began if the weather allowed.)* — Arbetsrutin för potatisplockning, ingen väderförutsägelse.
+- **u14069** [de] När våren kommer, står Hunger-Hans i alla hörn. *(When spring comes, Hunger stands in every corner.)* — Ordspråk om vårens knappa matförråd, inte väderlära.
+- **u14076** [de] På S:t Gallus går kejsar Karl till vinterkvarteret, vid Kristi himmelsfärd kommer han ut igen. *(On St Gallus Emperor Charles goes to winter quarters and comes out again at Ascension.)* — Legend/tidsmarkör för vintern utan konkret väderregel.
+- **u14133** [de] En bitande kyla. *(A biting cold.)* — Bara en fras/idiom för kyla.
+- **u14277** [de] Dessutom regnade det också så att det tröskade, och som om det hälldes med kannor. *(And it rained so it thrashed, as if poured from cans.)* — Beskrivning av ett enskilt regnväder, ingen väderregel.
+- **u14360** [de] Om sommaren har tupparna röda kammar. *(In summer the cocks have red combs.)* — Naturiakttagelse om tuppar utan väderprognos eller vädereffekt.
+- **u14436** [de] När solen skiner över landet, hälsa henne med flitig hand. *(When the sun shines on the land, greet it with busy hands.)* — Moraliskt råd om flitighet klätt i solsken.
+- **u14470** [de] Den som inte stryker av daggen ska inte äta något bröd. *(Who does not brush the dew (rise early to work) will eat no bread.)* — Moraliskt ordspråk om flit och morgonpigghet.
+- **u14471** [de] Det är i dag ett riktigt oväder. *(Today is real foul weather.)* — Vardagligt påstående om dagens väder.
+- **u14483** [de] Hellre inget väder alls än sådant väder. *(Better no weather at all than weather like this.)* — Vardagligt klagomål på dåligt väder.
+- **u14505** [de] Vinden är ost, vinden är väst, mitt lilla hus står allra bäst. *(Wind east, wind west, my little house stands best (miller's saying).)* — Mjölnarordspråk om husets placering, inte väderlära.
+- **u14727** [de] Om vintern suger björnen på klorna. *(In winter the bear sucks its claws.)* — Folklig föreställning om björnens vintersömn.
+- **u14747** [de] Om vintern har bonden alltid blå måndag. *(In winter the farmer always has a day off.)* — Handlar om bondens sysslolöshet under vintern, inte om själva vädret.
+- **u14779** [de] Vintern står för dörren. *(Winter is at the door.)* — Konventionellt idiom utan väderregel.
+- **u14832** [de] Kylan gör kvicka (flinka) människor. *(Cold makes people quick.)* — Påstående om människans beteende i kyla.
+
+## Unsure: your call (7)
+
+- **u01028** [sv] Hvar En af them hafver två Månar i sig, På thessa Sex Dagar tro tu mig Then Förste Dag för middag hör mig nu, Märker Thorsmånad kom ihog, Efter Middag, han Göijemånad hafva vil, *(The six 'Märke-Dagar' after the twelve each hold two months: forenoon of the first = Jan, afternoon = Feb, and so on.)* — Fragmentariskt citat om märkesdagar vars innebörd är oklar här.
+- **u06281** [sv] Äfter jul. Julebon dä torre Torre Täje gir röte höi *(Dialect rhyme on dry Christmas giving 'red hay' (unclear))* — Svårtolkad och oklar dialektal ramsa.
+- **u06527** [sv] Beträffande dessa märken gäller, att "Gregorius bryter av." *('Gregorius breaks off' (these signs end at Gregory))* — Lösryckt fragment ur en längre text om märken, oklart vad som avses.
+- **u06556** [sv] Men Severin bryter av Gallus. *(Severin breaks off Gallus)* — Svårtolkat fragment om väderbrytning mellan helgondagar utan tydlig kontext.
+- **u07753** [fi] Till ljuvt väder för lövet, till frost för drivan. *(Pleasant (weather) to the leaf, frost to the drift.)* — Kontextlöst finskt ordstäv; oklart om det handlar om en väderregel eller en diktrad.
+- **u07848** [fi] På den femte, på den sjätte en höstnatt, på den sjunde en sommardag. *(On the fifth an autumn night, on the seventh a summer day.)* — Oklart vad siffrorna syftar på (veckodagar, måndagar eller månadens dagar) och om det rör sig om en faktisk väderregel.
+- **u08787** [de] Katarinavinter, plackvinter [?]. *(Catherine winter, 'Plack' winter.)* — Betydelsen av 'Plackwinter' är oklar och saknar tillräcklig kontext.

@@ -79,3 +79,16 @@ hitl = false
 risk = "low"
 refine = true
 unknown = "How long is the time box for 'how did it travel?'"
+
+[[entry]]
+id = 7
+type = "story"
+title = "The sayings are frozen as a static data source"
+description = "When the sayings are settled, graph/ becomes the original: the import and grouping scripts can no longer overwrite it, identifiers are locked by a test, and every saying with its metadata is exported to one tab-separated CSV file."
+verify = "A translation corrected directly in its saying file shows on the page after a site build, and no command puts the old text back."
+covers = ["NFR-DUR-01"]
+invariants = ["INV-4", "INV-6"]
+after = [3, 5, "4.5"]
+hitl = true
+risk = "medium"
+refine = true

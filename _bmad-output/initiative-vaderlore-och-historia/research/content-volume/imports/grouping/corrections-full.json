@@ -1,0 +1,29 @@
+{
+ "by": "owner, 2026-12-26",
+ "merge": [
+  [
+   "odat-aftonrodnad-badar-regn-eller-ovader",
+   "odat-rod-solnedgang-forebadar-regn"
+  ],
+  [
+   "odat-ulliga-moln-badar-regn",
+   "odat-lamm-moln-pa-himlen-ger-vatten-i-baljor"
+  ]
+ ],
+ "add_contradictions": [
+  [
+   "odat-aftonrodnad-ger-vackert-vader",
+   "odat-rod-solnedgang-forebadar-storm-eller-vind"
+  ]
+ ],
+ "drop_contradictions": [
+  [
+   "odat-gal-goken-pa-bar-kvist-blir-det-ett-torrt-ar",
+   "var-varen-gok-bar-kvist-daligt-ar"
+  ],
+  [
+   "odat-moln-fran-bergen-ger-inget-regn",
+   "odat-molnhatt-pa-berg-badar-regn"
+  ]
+ ]
+}

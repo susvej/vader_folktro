@@ -133,7 +133,7 @@
     rdfs:domain :Motif ;
     rdfs:range skos:Concept ;
     rdfs:label "har motivtyp"@sv , "has motif kind"@en ;
-    rdfs:comment "What the sayings of the motif share: one of the three concepts in the motif-kind scheme (graph/schemes/motifs.ttl), a prediction, an image or advice. At most one per motif (FR-CNT-04). Added in epic 3 story 6."@en .
+    rdfs:comment "What the sayings of the motif share: one of the three concepts in the motif-kind scheme (graph/schemes/motifs.ttl), a prediction, an image or advice. Exactly one per motif (FR-CNT-04). Added in epic 3 story 6; required since epic 3 story 5."@en .
 
 :contradictsMotif
     a owl:ObjectProperty , owl:SymmetricProperty ;

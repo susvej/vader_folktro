@@ -19,7 +19,7 @@ saying:le-mouron-est-le-baromaatre-du-ed93db
     a :Saying ;
     :hasID "le-mouron-est-le-baromaatre-du-ed93db"^^xsd:token ;
     :hasText "Le mouron est le baromêtre du pauvre."@fr ;
-    :swedishText "Rödarven är den fattiges barometer."@sv ;
+    :swedishText "Våtarven är den fattiges barometer."@sv ;
     :translatedBy agent:claude ;
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "plants"@en ;

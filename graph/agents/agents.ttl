@@ -10,6 +10,11 @@ agent:claude
     a prov:Agent , prov:SoftwareAgent ;
     rdfs:label "Claude (AI-assistent från Anthropic)"@sv , "Claude (AI assistant by Anthropic)"@en .
 
+# Grouped the undated sayings into motifs (story 3.5).
+agent:gemini
+    a prov:Agent , prov:SoftwareAgent ;
+    rdfs:label "Gemini (AI-modell från Google, gemini-3.8-flash)"@sv , "Gemini (AI model by Google, gemini-3.8-flash)"@en .
+
 # The site itself: "our" verdicts are attributed to it (story 2.3, builder's decision
 # 2026-12-24). The site's name is Väderfolktro & väderhistoria (OQ-09, decided
 # 2026-12-24; in Swedish "folktro" replaces "lore"), so the Swedish label is Väderfolktro.

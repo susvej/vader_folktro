@@ -50,6 +50,9 @@ The builder finds every collected saying in the graph, in its original language 
 | 1 | Swedish sayings with attestations and day names | FR-CNT-01, FR-CNT-02, FR-CNT-05, FR-CNT-06, FR-CNT-07, FR-TST-06, NFR-LIC-04, NFR-LANG-02, NFR-UX-01 | INV-1, INV-2, INV-3 | — |
 | 2 | English and other-language sayings, translations and variants | FR-CNT-01, FR-CNT-02, FR-CNT-03, FR-CNT-04, FR-CNT-05, NFR-LIC-04, NFR-LANG-02 | INV-2, INV-3, INV-4 | — |
 | 3 | How did it travel? (time-boxed) | FR-CNT-09 | INV-1 | — |
+| 7 | Sayings frozen as a static data source | NFR-DUR-01 | INV-4, INV-6 | — |
+| 8 | Parent motifs gather sayings that share an idea, such as rain in sunshine | FR-CNT-04 | INV-4, INV-6 | — |
+| 9 | Sayings that are hard to understand carry a short explanation | NFR-UX-01 | INV-1, INV-4, INV-6 | — |
 
 ## Done when
 

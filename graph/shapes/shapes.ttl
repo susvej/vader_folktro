@@ -19,7 +19,7 @@
 # whose :hasText is not Swedish needs exactly one :swedishText @sv and :translatedBy; an
 # attestation no longer needs one (an existing attestation translation stays valid). Variant
 # groups are motifs: every :hasMotif points to a declared :Motif, and every :Motif has a
-# Swedish label. Story 3.6: a motif has at most one :hasMotifKind, from the scheme in
+# Swedish label. Story 3.6: a motif has exactly one :hasMotifKind (story 3.5), from the scheme in
 # graph/schemes/motifs.ttl, and :contradictsMotif points only to a declared :Motif.
 #
 # Story 2.4 adds FR-HIS-02 (an event's date with exactly one precision and a calendar),
@@ -179,9 +179,9 @@ shape:MotifShape
         sh:message "A :Motif needs a Swedish rdfs:label @sv naming what its sayings share (FR-CNT-04)."@en
     ] , [
         sh:path :hasMotifKind ;
-        sh:maxCount 1 ;
+        sh:minCount 1 ; sh:maxCount 1 ;
         sh:in ( motif-kind:prediction motif-kind:image motif-kind:advice ) ;
-        sh:message "A :Motif has at most one :hasMotifKind, from the three motif kinds (FR-CNT-04)."@en
+        sh:message "A :Motif has exactly one :hasMotifKind, from the three motif kinds (FR-CNT-04)."@en
     ] , [
         sh:path :contradictsMotif ;
         sh:class :Motif ;

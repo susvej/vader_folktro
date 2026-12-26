@@ -6,6 +6,7 @@ row. The 3.1 count tests read only the stored rows (``result_31``), so they stil
 story 3.1 unchanged; the 3.4 test checks the full file."""
 
 import json
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -17,8 +18,9 @@ from vaderlore.check import check_graph
 from vaderlore.daynames import DAY_NAMES, day_name, movable_feast
 from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, load, vocab
 from vaderlore.import_sayings import (
+    HAND_WRITTEN,
     CNE, DEFAULT_INPUT, DIGESTS_DIR, GENERATED, GENERATED_32, MOTIF_KINDS, OTHER_REPORT, SOURCES, VariantGroup,
-    build_motifs, motifs_turtle, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
+    build_motifs, motifs_turtle, read_input, read_undated_grouping, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
     repair_mojibake, saying_turtle, taken, write,
 )
 
@@ -34,7 +36,7 @@ def rows_31(rows):
 
 @pytest.fixture(scope="module")
 def result():
-    return resolve(read_rows(DEFAULT_INPUT))
+    return resolve(read_input(DEFAULT_INPUT, DIGESTS_DIR))
 
 
 @pytest.fixture(scope="module")
@@ -129,13 +131,16 @@ def test_counts(result_31):
 
 
 def test_appended_rows_keep_every_stored_saying_id(result, result_31):
-    """Story 3.4: the full file imports with every 3.1 saying ID unchanged, and more sayings."""
-    old = {s.unique_id: s.id for s in result_31.sayings}
+    """Story 3.4: the full file imports with every 3.1 saying ID unchanged, and more sayings.
+    Only sayings the owner has removed (2026-12-26) are gone."""
+    removed = {e["unique_id"] for p in DIGESTS_DIR.glob("removed-*.jsonl") for e in read_rows(p)}
+    stored = [s for s in result_31.sayings if s.unique_id not in removed]
+    old = {s.unique_id: s.id for s in stored}
     new = {s.unique_id: s.id for s in result.sayings}
     assert all(new.get(u) == sid for u, sid in old.items())
     assert len(result.sayings) > 2644
     # attestation IDs of the stored rows are unchanged too
-    old_atts = {a.id for s in result_31.sayings for a in s.attestations}
+    old_atts = {a.id for s in stored for a in s.attestations}
     assert old_atts <= {a.id for s in result.sayings for a in s.attestations}
     # new rows from the Swedish pools of story 3.4 (Folke and Korp) are in the import
     added = {a.source for s in result.sayings for a in s.attestations if int(a.row["id"][1:]) > LAST_31_ROW}
@@ -402,13 +407,13 @@ def test_committed_files_match_the_importer(result, tmp_path):
 
 @pytest.fixture(scope="module")
 def other():
-    return resolve_other(read_rows(DEFAULT_INPUT), read_translations(DIGESTS_DIR))
+    return resolve_other(read_input(DEFAULT_INPUT, DIGESTS_DIR), read_translations(DIGESTS_DIR))
 
 
 def test_every_taken_saying_of_every_language_is_imported_whatever_its_date(other):
     """Widened (plan change log 2026-12-25): no date scope is left; every non-Swedish
     saying from a cleared source is written, dated or not, each with a Swedish translation."""
-    rows = read_rows(DEFAULT_INPUT)
+    rows = read_input(DEFAULT_INPUT, DIGESTS_DIR)
     expected = {r["unique_id"] for r in rows if r.get("lang") != "sv" and taken(r)
                 and SOURCES.get(r["source"]) is not None and SOURCES[r["source"]].cleared(r["lang"])}
     assert {s.unique_id for s in other.sayings} == expected
@@ -417,7 +422,7 @@ def test_every_taken_saying_of_every_language_is_imported_whatever_its_date(othe
     assert all(s.swedish and s.lang != "sv" for s in other.sayings)
     assert {s.precision for s in other.sayings} == {"day", "movable", "month", "season", "none"}
     candlemas = [s for s in other.sayings if s.month_day == (2, 2)]
-    assert len(candlemas) == 188 and all(s.day_name == "Kyndelsmäss" for s in candlemas)
+    assert len(candlemas) == 187 and all(s.day_name == "Kyndelsmäss" for s in candlemas)
 
 
 def test_every_fixed_date_of_every_language_has_a_day_name(other):
@@ -490,51 +495,35 @@ def test_row_from_a_source_not_on_the_sheets_is_skipped_and_reported(tmp_path):
 
 def test_each_group_is_one_motif_with_one_link_per_saying(tmp_path):
     """FR-CNT-04 (owner, 2026-12-25): a variant group becomes one :Motif with its Swedish
-    label and one :hasMotif per member; a saying may be in two motifs; undated sayings of
-    one spike 6 motif share a motif too, which needs a Swedish label."""
+    label and one :hasMotif per member; a saying may be in two motifs."""
     rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}", precision="day", month=2, day=2)
             for i in range(1, 4)]
-    rows += [row(id="a8", unique_id="u8", text="Odaterad", text_norm="Odaterad", motif_id="m1"),
-             row(id="a9", unique_id="u9", text="Också odaterad", text_norm="Också odaterad", motif_id="m1")]
     sayings = resolve(rows, tmp_path).sayings
     groups = [VariantGroup("f", "kyndelsmass-x", "--02-02", "Kyndelsmäss: x", ("u1", "u2", "u3", "u1")),
               VariantGroup("f", "kyndelsmass-y", "--02-02", "Kyndelsmäss: y", ("u2", "u3"))]
-    known = {f"u{i}" for i in (1, 2, 3, 8, 9)}
-    with pytest.raises(ValueError, match="m1"):
-        build_motifs(sayings, groups, known)
-    m = build_motifs(sayings, groups, known, {"m1": "Odaterat motiv"})
-    assert [(x.id, len(x.members)) for x in m.motifs] == [("kyndelsmass-x", 3), ("kyndelsmass-y", 2), ("spike6-m1", 2)]
-    assert m.links == 7 and m.largest == 3
+    m = build_motifs(sayings, groups, {"u1", "u2", "u3"})
+    assert [(x.id, len(x.members)) for x in m.motifs] == [("kyndelsmass-x", 3), ("kyndelsmass-y", 2)]
+    assert m.links == 5 and m.largest == 3
     g = Graph().parse(data=motifs_turtle(m), format="turtle")
     motif = URIRef(PLACEHOLDER_BASE + "motif/kyndelsmass-x")
     assert g.value(motif, URIRef("http://www.w3.org/2000/01/rdf-schema#label")) == Literal("Kyndelsmäss: x", lang="sv")
-    assert len(list(g.subject_objects(V.hasMotif))) == 7 and not list(g.subject_objects(V.variantOf))
+    assert len(list(g.subject_objects(V.hasMotif))) == 5 and not list(g.subject_objects(V.variantOf))
     with pytest.raises(ValueError, match="u7"):
         build_motifs(sayings, [VariantGroup("f", "z", "--02-02", "z", ("u1", "u7"))], {"u1"})
 
 
-def test_weekday_sayings_are_grouped_and_a_grouped_saying_gets_no_spike6_motif(tmp_path):
-    """Review 2026-12-25: weekday sayings are on the variant-grouping work list (``groupable``,
-    which the prep script uses), and a saying already in a group motif gets no spike 6 motif."""
-    rows = [row(id="a1", unique_id="u1", text="Fredag A", text_norm="Fredag A", precision="movable",
-                feast="Fredagen", motif_id="m1"),
-            row(id="a2", unique_id="u2", text="Fredag B", text_norm="Fredag B", precision="movable",
-                feast="fredag", motif_id="m1"),
-            row(id="a3", unique_id="u3", text="Odaterad", text_norm="Odaterad", motif_id="m1")]
-    sayings = resolve(rows, tmp_path).sayings
-    groupable = {s.unique_id: (s.dated, s.groupable) for s in sayings}
-    assert groupable == {"u1": (False, True), "u2": (False, True), "u3": (False, False)}
-    groups = [VariantGroup("f", "rorlig-fredag-x", "", "Fredag: x", ("u1", "u2"))]
-    m = build_motifs(sayings, groups, {"u1", "u2", "u3"}, {"m1": "Odaterat motiv"})
-    assert [(x.id, len(x.members)) for x in m.motifs] == [("rorlig-fredag-x", 2)]  # spike6-m1 has one left
+def test_weekday_sayings_are_on_the_grouping_work_list(tmp_path):
+    """Review 2026-12-25: weekday sayings are ``groupable``, which the prep script uses."""
+    rows = [row(id="a1", unique_id="u1", text="Fredag A", text_norm="Fredag A", precision="movable", feast="Fredagen"),
+            row(id="a3", unique_id="u3", text="Odaterad", text_norm="Odaterad")]
+    assert {s.unique_id: (s.dated, s.groupable) for s in resolve(rows, tmp_path).sayings} == {"u1": (False, True), "u3": (False, False)}
 
 
 def test_every_saying_of_a_shipped_group_motif_is_on_the_grouping_work_list(result, other):
     """The shipped group motifs are reproducible: each member is ``groupable``."""
-    groupable = {s.id: s.groupable for s in result.sayings + other.sayings}
-    _, _, members = _motif_members()
-    group_members = {s for m, ids in members.items() if "/motif/spike6-" not in m for s in ids}
-    assert group_members and all(groupable[s] for s in group_members)
+    groupable = {s.unique_id: s.groupable for s in result.sayings + other.sayings}
+    members = {u for g in read_variant_groups(DIGESTS_DIR) for u in g.unique_ids if u in groupable}
+    assert members and all(groupable[u] for u in members)
 
 
 def test_hellmann_introduction_quotes_get_the_facsimile_year_not_1508(other):
@@ -564,7 +553,7 @@ def test_variant_groups_need_a_motif_id_and_a_label(tmp_path):
 
 def _motif_members():
     g = Graph().parse(GRAPH_DIR / "variants" / "motifs.ttl", format="turtle")
-    lang_of = {p.stem: p.parent.name for p in (GRAPH_DIR / "sayings").glob("*/*.ttl")}
+    lang_of = {p.stem: p.parent.name for p in (GRAPH_DIR / "sayings").glob("*/*.ttl")} | HAND_WRITTEN
     members: dict[str, set[str]] = {}
     for s, _, m in g.triples((None, V.hasMotif, None)):
         members.setdefault(str(m), set()).add(str(s).rsplit("/", 1)[-1])
@@ -664,7 +653,8 @@ def candlemas(result, other):
     motifs_of = {}
     uid = {s.id: s.unique_id for s in result.sayings + other.sayings}
     for s, m in g.subject_objects(V.hasMotif):
-        motifs_of.setdefault(uid[local(s)], set()).add(local(m).removeprefix("kyndelsmass-"))
+        motifs_of.setdefault(uid.get(local(s), local(s)), set())  # the hand-written Matthew sayings have no unique_id
+        motifs_of[uid.get(local(s), local(s))].add(local(m).removeprefix("kyndelsmass-"))
     return g, motifs_of
 
 
@@ -694,7 +684,8 @@ def test_candlemas_sayings_are_in_their_corrected_motifs(candlemas, uid, inside,
 
 def test_the_shipped_contradictions_are_the_two_the_owner_named(candlemas):
     g, _ = candlemas
-    pairs = {frozenset(str(x).rsplit("/kyndelsmass-", 1)[-1] for x in pair) for pair in g.subject_objects(V.contradictsMotif)}
+    pairs = {frozenset(str(x).rsplit("/kyndelsmass-", 1)[-1] for x in pair) for pair in g.subject_objects(V.contradictsMotif)
+             if all("/motif/kyndelsmass-" in str(x) for x in pair)}
     assert pairs == {frozenset({"sol-ger-gott-lin", "sol-ger-daligt-lin"}),
                      frozenset({"storm-ger-tidig-var", "ovader-ger-mer-vinter"})}
 
@@ -707,3 +698,114 @@ def test_the_farmhand_saying_is_retranslated_and_still_unchecked(other):
     assert list(g.objects(node, V.swedishText)) == [
         Literal("Är Kyndelsmäss ljus, får bonden ta tjänst som dräng.", lang="sv")]
     assert g.value(node, V.translatedBy) is not None and g.value(node, V.translationCheckedBy) is None
+
+
+# --- Sayings the owner has removed (2026-12-26) ---------------------------------------------
+
+def test_a_removed_saying_is_not_imported_and_the_input_file_is_unchanged(tmp_path):
+    source = tmp_path / "sayings.jsonl"
+    source.write_text("".join(json.dumps(row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}")) + "\n"
+                              for i in (1, 2)), encoding="utf-8")
+    before = source.read_bytes()
+    removed = tmp_path / "removed-x.jsonl"
+    removed.write_text('{"unique_id": "u1", "reason": "not weather"}\n', encoding="utf-8")
+    assert [s.unique_id for s in resolve(read_input(source, tmp_path), tmp_path).sayings] == ["u2"]
+    assert source.read_bytes() == before
+    for bad in ('{"unique_id": "u9", "reason": "x"}', '{"unique_id": "u1", "reason": " "}'):
+        removed.write_text(bad + "\n", encoding="utf-8")
+        with pytest.raises(ValueError, match="removed-x.jsonl:1"):
+            read_input(source, tmp_path)
+
+
+def test_no_removed_saying_is_in_the_graph():
+    removed = {e["unique_id"] for p in DIGESTS_DIR.glob("removed-*.jsonl") for e in read_rows(p)}
+    assert len(removed) >= 631
+    heads = {p.name: re.search(r"unique_id (\w+)", p.read_text(encoding="utf-8")) for p in (GRAPH_DIR / "sayings").glob("*/*.ttl")}
+    assert len(heads) > 12000 and all(heads.values())
+    assert not [name for name, m in heads.items() if m[1] in removed]
+
+
+# --- Story 3.5: the sayings in no variant group, grouped by Gemini ----------------------------
+
+DATED = [VariantGroup("f", "jul-x", "--12-25", "Jul: x", ("u1", "u2")),
+         VariantGroup("f", "jul-y", "--12-25", "Jul: y", ("u1", "u2"), "image")]
+GROUPED = [{"motif_kind": "jul-x", "kind": "prediction"},
+           {"motif": "odat-kvall", "label": "Röd kväll ger sol", "kind": "prediction", "unique_ids": ["u3", "u4", "the-sky-is-red-matt-16"]},
+           {"motif": "odat-morgon", "label": "Röd kväll ger regn", "kind": "prediction", "unique_ids": ["u4", "u5"]},
+           {"join": "jul-x", "unique_ids": ["u5"]}, {"alone": "u6"}, {"alone": "himmelen-ar-rod-matt-16"},
+           {"contradicts": ["odat-morgon", "odat-kvall"]}]
+
+
+def _grouped(tmp_path, lines):
+    (tmp_path / "undated-motifs-x.jsonl").write_text("".join(json.dumps(e) + "\n" for e in lines), encoding="utf-8")
+    rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}") for i in range(1, 7)]
+    return build_motifs(resolve(rows, tmp_path).sayings, DATED, {f"u{i}" for i in range(1, 7)}, read_undated_grouping(tmp_path, DATED))
+
+
+def test_grouped_sayings_get_new_motifs_or_join_dated_ones(tmp_path):
+    """FR-CNT-04 matrix rows: several motifs, opposites, join a dated motif, lone saying."""
+    m = _grouped(tmp_path, GROUPED)
+    sizes = {x.id: (len(x.members), x.kind, x.origin) for x in m.motifs}
+    assert sizes == {"jul-x": (3, "prediction", "group"), "jul-y": (2, "image", "group"),
+                     "odat-kvall": (3, "prediction", "gemini"), "odat-morgon": (2, "prediction", "gemini")}
+    assert m.contradictions == [("odat-kvall", "odat-morgon")] and m.joined == 1
+    assert m.per_language == {"en": (1, 0), "sv": (5, 2)}  # u6 and the Swedish Matthew saying are alone
+    g = Graph().parse(data=motifs_turtle(m), format="turtle")
+    by = set(g.subjects(URIRef("http://www.w3.org/ns/prov#wasAttributedTo"), URIRef(PLACEHOLDER_BASE + "agent/gemini")))
+    assert by == {URIRef(PLACEHOLDER_BASE + "motif/odat-kvall"), URIRef(PLACEHOLDER_BASE + "motif/odat-morgon")}
+
+
+@pytest.mark.parametrize("change, message", [
+    (lambda e: e + [{"alone": "u3"}], "both alone and in a motif: u3"),
+    (lambda e: e + [{"alone": "u1"}], "both alone and in a motif: u1"),  # in a dated motif
+    (lambda e: e[1:], "no kind: jul-x"),
+    (lambda e: [{**e[0], "kind": "bild"}] + e[1:], "undated-motifs-x.jsonl:1: motif 'jul-x' has no known kind"),
+    (lambda e: e + [{"motif": "odat-z", "label": "z", "unique_ids": ["u3", "u4"]}], "motif 'odat-z' has no known kind"),
+    (lambda e: e + [{"motif_kind": "jul-y", "kind": "advice"}], "motif 'jul-y' already has a kind"),
+    (lambda e: e + [{"motif": "odat-z", "label": "z", "kind": "image", "unique_ids": ["u3", "u3"]}], ":8: motif 'odat-z' has fewer than two"),
+    (lambda e: e[:4] + e[5:], "not in the grouping: u6"),
+    (lambda e: e + [{"alone": "u99"}], "not in the input: u99"),
+    (lambda e: e + [{"join": "odat-kvall", "unique_ids": ["u6"]}], ":8: join target 'odat-kvall'"),
+    (lambda e: e + [{"motif": "odat-z", "label": " ", "kind": "image", "unique_ids": ["u3", "u4"]}], ":8: motif 'odat-z' has no Swedish label"),
+    (lambda e: e + [{"motif": "jul-x", "label": "z", "kind": "image", "unique_ids": ["u3", "u4"]}], ":8: motif id 'jul-x' is already used"),
+    (lambda e: e + [{"contradicts": ["odat-kvall", "jul-y"]}], ":8: contradiction"),
+    (lambda e: e + [{"note": "x"}], ":8: unknown kind of line"),
+])
+def test_a_grouping_that_breaks_a_rule_stops_the_import(tmp_path, change, message):
+    """FR-CNT-04 matrix rows with a non-zero exit."""
+    with pytest.raises(ValueError) as error:
+        _grouped(tmp_path, change(GROUPED))
+    assert message in str(error.value)
+
+
+def test_a_missing_grouping_stops_the_import(tmp_path):
+    """Without the grouping digest the import would silently drop every new motif."""
+    path = tmp_path / "in.jsonl"
+    path.write_text(json.dumps(row(unique_id="u1")) + "\n", encoding="utf-8")
+    digests = tmp_path / "digests"
+    digests.mkdir()
+    (digests / "variants-x.jsonl").write_text(json.dumps({"motif": "jul-x", "day": "--12-25", "label": "Jul: x", "unique_ids": ["u1"]}) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="no undated-motifs"):
+        run(path, tmp_path / "graph", corpus=tmp_path, digests=digests)
+    assert not (tmp_path / "graph").exists()
+
+
+def test_a_saying_removed_later_does_not_stop_the_import(tmp_path):
+    """The owner can remove a grouped saying; a motif left with one saying is not written."""
+    (tmp_path / "undated-motifs-x.jsonl").write_text("".join(json.dumps(e) + "\n" for e in GROUPED), encoding="utf-8")
+    rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}") for i in (1, 2, 3, 4, 6)]
+    m = build_motifs(resolve(rows, tmp_path).sayings, DATED, {f"u{i}" for i in range(1, 7)}, read_undated_grouping(tmp_path, DATED))
+    assert "odat-morgon" not in {x.id for x in m.motifs} and m.contradictions == []
+
+
+def test_red_sky_sayings_find_each_other_across_languages():
+    """FR-CNT-04 matrix rows on the shipped data: evening red is one motif in Swedish, English
+    and German, the opposite outcome is another, and a double rhyme is in more than one."""
+    g, lang_of, members = _motif_members()
+    label = {str(m): str(o) for m, o in g.subject_objects(RDFS.label)}
+    evening = next(m for m in members if label[m] == "Aftonrodnad ger vackert väder")
+    assert {"sv", "en", "de"} <= {lang_of[s] for s in members[evening]}
+    against = {label[str(o)] for s, o in g.subject_objects(V.contradictsMotif) if str(s) == evening}
+    against |= {label[str(s)] for s, o in g.subject_objects(V.contradictsMotif) if str(o) == evening}
+    assert {"Aftonrodnad bådar regn eller oväder", "Röd solnedgång förebådar storm eller vind"} <= against
+    assert any(len([m for m in members if s in members[m]]) > 1 for s in members[evening])

@@ -28,3 +28,6 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-the-unread-pools-are-mined-wander-s-commentary-the-rest-of-f-plan.md`
   summary: merge.py's append mode refuses a corrected stored digest or a new event in events.jsonl (row counts must match), so the only way to apply one is `--fresh`, which renumbers every id and renames every saying IRI in the graph; add an id-keeping path (e.g. carry ids over by digest file and row position, or by text) before such a fix is needed.
   evidence: Story 3.4 review pass 1, triage row 2; the old feast/date conflicts listed above are such digest fixes.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-undated-sayings-are-grouped-into-motifs-across-languages-plan.md`
+  summary: A story about comments on sayings (none exists yet): explain old words and context, starting with trängeny (u06189), the root ends of the sheaves (u13910) and mouron (u11296). Also a verdict proposal for u11296 and eight sayings whose wording needs context.
+  evidence: Owner's notes on the 3.5 pilot, 2026-12-26, kept in research/content-volume/owner-notes-2026-12-26.md.
