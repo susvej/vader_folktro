@@ -385,3 +385,24 @@ def test_importer_output_matches_the_graph(tmp_path):
     for rel, content in plan.files.items():
         assert (GRAPH_DIR / rel).read_text(encoding="utf-8") == content.rstrip("\n") + "\n", rel
     assert len([f for f in plan.files if f.startswith("verdicts/")]) == 78
+
+
+@pytest.mark.parametrize("through_child", [True, False])
+def test_a_verdict_does_not_carry_over_a_parent_motif(small_graph, through_child):
+    """Story 3.8: a family shares an idea, not a claim, so a verdict stays in its own motif,
+    also in a parent with no child motifs (20 shipped parents hold only lone sayings)."""
+    from vaderlore import site as site_module
+    loaded = load(small_graph, small_graph / "shapes")
+    v = vocab(loaded.base)
+    parent, other = iri(loaded, "motif/fam-test"), iri(loaded, f"saying/{SJUSOVARE}")
+    loaded.data.add((parent, v.hasMotifKind, iri(loaded, "motif-kind/prediction")))
+    for n, saying in enumerate((iri(loaded, f"saying/{RED_SKY}"), other)):
+        if through_child:
+            child = iri(loaded, f"motif/test-{n}")
+            loaded.data.add((child, v.hasMotifKind, iri(loaded, "motif-kind/prediction")))
+            loaded.data.add((child, v.broaderMotif, parent))
+            loaded.data.add((saying, v.hasMotif, child))
+        else:
+            loaded.data.add((saying, v.hasMotif, parent))
+    s = site_module.Site(loaded, site_module.Config(loaded.base, "x@example.org"))
+    assert f"/saying/{RED_SKY}" not in s.assessed_variants(other)

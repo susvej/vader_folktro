@@ -1,0 +1,21 @@
+{
+ "approved_by": "owner, 2026-12-26",
+ "approve": "all",
+ "merge": [
+  [
+   "b7-f2",
+   "b22-f1"
+  ],
+  [
+   "b28-f1",
+   "b3-f1"
+  ]
+ ],
+ "add": {
+  "b19-f1": [
+   "s:u07635",
+   "m:odat-regn-i-solsken-herden-glader-sig"
+  ]
+ },
+ "note": "herden-glader-sig added after the build: the approved plan names all seven sun-shower motifs"
+}

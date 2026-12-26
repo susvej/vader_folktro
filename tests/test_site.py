@@ -549,3 +549,49 @@ def test_rename_succeeds_after_a_brief_permission_error(tmp_path, small_graph, m
     monkeypatch.setattr(site_module, "RENAME_DELAY", 0)
     assert build(out, small_graph) == 0
     assert refused and (out / MARKER).is_file()
+
+
+def test_a_saying_page_shows_its_parent_family(small_graph):
+    """Story 3.8 matrix rows, rain in sunshine and child's page: the family is listed by motif,
+    then the sayings linked to the parent directly, and the saying's own motif is not repeated."""
+    from rdflib import URIRef
+    loaded = load(small_graph, small_graph / "shapes")
+    v = vocab(loaded.base)
+    m = lambda local: URIRef(loaded.base + local)  # noqa: E731
+    parent, own, sibling = m("motif/fam-test"), m("motif/test-own"), m("motif/test-sibling")
+    lone, child_saying, sibling_saying = (m(f"saying/{x}") for x in (SJUSOVARE, WOLF, KYNDELSMASS))
+    for motif, label in ((parent, "Regn i solsken: något ovanligt händer"), (own, "Eget motiv"), (sibling, "Syskonmotiv")):
+        loaded.data.add((motif, RDF.type, v.Motif))
+        loaded.data.add((motif, v.hasMotifKind, m("motif-kind/image")))
+        loaded.data.add((motif, URIRef("http://www.w3.org/2000/01/rdf-schema#label"), Literal(label, lang="sv")))
+    loaded.data.add((own, v.broaderMotif, parent))
+    loaded.data.add((sibling, v.broaderMotif, parent))
+    loaded.data.add((child_saying, v.hasMotif, own))
+    loaded.data.add((sibling_saying, v.hasMotif, sibling))
+    loaded.data.add((lone, v.hasMotif, parent))
+    s = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL))
+    for saying, expect in ((lone, [sibling_saying, child_saying]), (child_saying, [sibling_saying, lone])):
+        section = s.variants(saying)
+        family = section.split('<p class="family">Samma idé: Regn i solsken: något ovanligt händer', 1)[1]
+        for x in expect:
+            assert f'href="/saying/{str(x).rsplit("/", 1)[-1]}"' in family
+    child_family = s.variants(child_saying).split('<p class="family">', 1)[1]
+    assert "Motiv: Syskonmotiv" in child_family and "Motiv: Eget motiv" not in child_family
+    assert "Fler ordspråk med samma idé" in child_family
+
+
+def test_a_parent_without_child_motifs_is_shown_as_a_family(small_graph):
+    """Story 3.8: 20 shipped parents hold only lone sayings; their members see the family block."""
+    from rdflib import URIRef
+    loaded = load(small_graph, small_graph / "shapes")
+    v = vocab(loaded.base)
+    parent = URIRef(loaded.base + "motif/fam-only-lone")
+    loaded.data.add((parent, RDF.type, v.Motif))
+    loaded.data.add((parent, v.hasMotifKind, URIRef(loaded.base + "motif-kind/prediction")))
+    loaded.data.add((parent, URIRef("http://www.w3.org/2000/01/rdf-schema#label"), Literal("Kroppen: krämpor bådar väderomslag", lang="sv")))
+    a, b = (URIRef(loaded.base + f"saying/{x}") for x in (SJUSOVARE, WOLF))
+    loaded.data.add((a, v.hasMotif, parent))
+    loaded.data.add((b, v.hasMotif, parent))
+    section = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL)).variants(a)
+    assert '<p class="family">Samma idé: Kroppen: krämpor bådar väderomslag' in section
+    assert "Motiv: Kroppen" not in section and f'href="/saying/{WOLF}"' in section

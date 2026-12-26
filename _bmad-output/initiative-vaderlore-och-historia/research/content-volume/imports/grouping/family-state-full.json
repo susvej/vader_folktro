@@ -1,0 +1,900 @@
+{
+ "batches": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41
+ ],
+ "families": {
+  "b0-f1": {
+   "label": "Maj: spara ved och foder till maj",
+   "kind": "advice",
+   "units": [
+    "m:maj-fodra-hastarna-sitt-vid-ugnen",
+    "m:maj-ho-at-boskapen-maj-ut",
+    "m:maj-spara-ved-till-maj"
+   ]
+  },
+  "b0-f2": {
+   "label": "Maj: trots våren dröjer vinterns kyla kvar",
+   "kind": "image",
+   "units": [
+    "m:maj-dig-rosorna-mig-palsen",
+    "m:maj-maj-tigger-eld",
+    "s:u12845"
+   ]
+  },
+  "b1-f1": {
+   "label": "Körsbärsblomningen: förebådar rågens blomning",
+   "kind": "prediction",
+   "units": [
+    "m:odat-god-korsbarsblomning-badar-god-ragblomning",
+    "m:odat-samma-vader-nar-ragen-blommar-som-nar-korsbaren-bl"
+   ]
+  },
+  "b1-f2": {
+   "label": "Sensommaren: avstå från att bada",
+   "kind": "advice",
+   "units": [
+    "s:u10152",
+    "s:u13399"
+   ]
+  },
+  "b2-f1": {
+   "label": "Tolv dagar: förutsäger vädret för årets tolv månader",
+   "kind": "prediction",
+   "units": [
+    "c:dec-jul-tolv-dagar-visar-tolv-manader",
+    "c:jan-januari-forsta-dagarna-visar-manaderna",
+    "m:aug-petri-fangelse-tolv-dagar-tolv-manader",
+    "m:dec-lucia-tolv-dagar-fore-jul-raknas",
+    "s:u02498",
+    "s:u03436"
+   ]
+  },
+  "b3-f1": {
+   "label": "Växter: sluter eller sänker sig vid fukt och öppnar eller reser sig vid torka",
+   "kind": "prediction",
+   "units": [
+    "m:odat-upphangd-kardvadd-sluter-sig-infor-regn-och-oppnar",
+    "m:odat-upphangda-kottar-sluter-sig-vid-fuktigt-vader-och",
+    "s:u05944"
+   ]
+  },
+  "b3-f2": {
+   "label": "Vattenfåglar: bygger boet högre inför översvämning och högvatten",
+   "kind": "prediction",
+   "units": [
+    "s:u01462",
+    "s:u05730"
+   ]
+  },
+  "b4-f1": {
+   "label": "Regn på helgondag: helgonet tvättar eller badar",
+   "kind": "image",
+   "units": [
+    "s:u10743",
+    "s:u10752"
+   ]
+  },
+  "b4-f2": {
+   "label": "Åskväder på hösten: åskan går hem eller gömmer sig",
+   "kind": "image",
+   "units": [
+    "s:u10233",
+    "s:u12759"
+   ]
+  },
+  "b4-f3": {
+   "label": "Snö eller frost på våren: helgonet rider på en häst",
+   "kind": "image",
+   "units": [
+    "s:u08447",
+    "s:u14098"
+   ]
+  },
+  "b5-f1": {
+   "label": "Vårsäd: kan fågel eller djur gömma sig i säden blir skörden god",
+   "kind": "prediction",
+   "units": [
+    "c:apr-georg-krakan-gommer-sig-i-saden",
+    "m:apr-markus-krakan-i-rag-varg-i-maj",
+    "s:u12741"
+   ]
+  },
+  "b5-f2": {
+   "label": "Dagjämning: dag och natt är lika när växten når ett visst stadium",
+   "kind": "image",
+   "units": [
+    "m:odat-nar-persikan-blommar-eller-mognar-ar-dag-och-natt",
+    "s:u09218",
+    "s:u09221"
+   ]
+  },
+  "b5-f3": {
+   "label": "Vårväxt: sen grönska eller knoppning bådar god skörd",
+   "kind": "prediction",
+   "units": [
+    "m:apr-georg-inget-blommar-gladjas",
+    "m:maj-filippus-sen-gronska-gott-tecken",
+    "s:u08486"
+   ]
+  },
+  "b5-f4": {
+   "label": "Vinterförråd: vid midvinter ska hälften av foder och proviant finnas kvar",
+   "kind": "advice",
+   "units": [
+    "s:u09657",
+    "s:u09662"
+   ]
+  },
+  "b6-f1": {
+   "label": "Vårvinter: gestalten lockar ut eller skrämmer in barnen med sitt skägg",
+   "kind": "image",
+   "units": [
+    "c:mar-mars-med-skagget-lockar-barnen",
+    "m:feb-mattias-skagg-lockar-barnen",
+    "m:odat-torre-med-sitt-skagg-lockar-barnen-ut-skinnet-fose"
+   ]
+  },
+  "b7-f1": {
+   "label": "Märkesdagar före jul: is då ger tö vid jul och tvärtom",
+   "kind": "prediction",
+   "units": [
+    "c:nov-marten-gas-pa-is-dy-vid-jul",
+    "m:dec-lucia-smuts-pa-lucia-is-pa-jul",
+    "s:u00162",
+    "s:u00353"
+   ]
+  },
+  "b7-f2": {
+   "label": "Vinterhelgon: bryter isen eller bygger den",
+   "kind": "image",
+   "units": [
+    "c:feb-mattias-bryter-isen",
+    "c:jan-antonius-gor-eller-bryter-is",
+    "m:dec-jul-julen-bryter-bron",
+    "m:jan-krysostomus-julianus-bryter-isen",
+    "m:jan-trettondag-bygger-eller-bryter-is",
+    "m:odat-petrus-22-feb-lagger-eller-bryter-isbron"
+   ]
+  },
+  "b7-f3": {
+   "label": "Våren: jorden värms underifrån",
+   "kind": "image",
+   "units": [
+    "m:mar-gertrud-toet-borjar",
+    "m:mar-varfru-to",
+    "s:u08910"
+   ]
+  },
+  "b8-f1": {
+   "label": "Vintervindar: blåst vid jul eller advent ger rik fruktskörd",
+   "kind": "prediction",
+   "units": [
+    "c:dec-jul-blast-ger-mycket-frukt",
+    "m:vinter-tolv-natter-vind-frukt",
+    "s:u12533"
+   ]
+  },
+  "b9-f1": {
+   "label": "Vind på märkestag: riktningen råder under ett kvartal",
+   "kind": "prediction",
+   "units": [
+    "m:odat-vadret-och-vinden-vid-dagjamningen-varar-i-tre-man",
+    "m:rorlig-langfredagen-vinden-till-pask-kvartal",
+    "m:rorlig-tamperdagarna-vinden-hela-kvartalet",
+    "s:u02557"
+   ]
+  },
+  "b9-f2": {
+   "label": "Märkestag: vackert väder varar i fyrtio dagar",
+   "kind": "prediction",
+   "units": [
+    "m:sep-augusta-vackert-fyrtio-dagar",
+    "s:u04729"
+   ]
+  },
+  "b11-f1": {
+   "label": "Vintern: har tänder som biter",
+   "kind": "image",
+   "units": [
+    "m:jan-januari-langa-tander",
+    "m:nov-klemens-vintern-faller-en-tand",
+    "s:u10509",
+    "s:u10917"
+   ]
+  },
+  "b11-f2": {
+   "label": "Snön: jordens täcke och klädnad",
+   "kind": "image",
+   "units": [
+    "s:u09315",
+    "s:u12131"
+   ]
+  },
+  "b11-f3": {
+   "label": "Flyttfåglar: bär med sig snö och frost",
+   "kind": "image",
+   "units": [
+    "m:odat-svanen-bar-sno-pa-nabben",
+    "s:u00325",
+    "s:u07743",
+    "s:u07744",
+    "s:u07745"
+   ]
+  },
+  "b12-f1": {
+   "label": "Åska: sen åska förebådar mild vinter",
+   "kind": "prediction",
+   "units": [
+    "m:host-sen-aska-mild-vinter",
+    "m:vinter-sen-aska-mild-vinter"
+   ]
+  },
+  "b13-f1": {
+   "label": "Oktober: helgonens lilla sommar i mitten av månaden",
+   "kind": "image",
+   "units": [
+    "m:okt-hedvig-teresas-sommar",
+    "s:u02817",
+    "s:u03755"
+   ]
+  },
+  "b14-f1": {
+   "label": "Berg: fri topp bådar vackert väder",
+   "kind": "prediction",
+   "units": [
+    "m:odat-fri-bergstopp-med-dimma-vid-foten-eller-sidorna-ba",
+    "s:u00752",
+    "s:u05371",
+    "s:u05376"
+   ]
+  },
+  "b14-f2": {
+   "label": "Berg: moln eller dimma på toppen bådar regn eller oväder",
+   "kind": "prediction",
+   "units": [
+    "c:odat-dimma-pa-bergstoppar-badar-regn",
+    "s:u05368",
+    "s:u11871"
+   ]
+  },
+  "b15-f1": {
+   "label": "Nordanvind: fördriver regn och ger vackert väder",
+   "kind": "prediction",
+   "units": [
+    "m:odat-nordanvind-ger-vackert-vader",
+    "m:odat-nordanvinden-driver-bort-regn",
+    "s:u03159"
+   ]
+  },
+  "b15-f2": {
+   "label": "Vind: blåst följs av regn",
+   "kind": "prediction",
+   "units": [
+    "c:odat-efter-vind-kommer-regn",
+    "c:odat-stor-vind-lagger-sig-sallan-utan-regn",
+    "m:odat-mycket-vind-ger-regn",
+    "s:u00072"
+   ]
+  },
+  "b16-f1": {
+   "label": "Skadligt vårregn: borde krafsas upp ur jorden igen",
+   "kind": "image",
+   "units": [
+    "m:rorlig-langfredagen-regn-skrapas-ur-jorden",
+    "s:u11952"
+   ]
+  },
+  "b17-f1": {
+   "label": "Fåglar: hög flykt bådar vackert väder",
+   "kind": "prediction",
+   "units": [
+    "c:odat-glador-flyger-hogt-ger-vackert-vader",
+    "c:odat-svalor-som-flyger-hogt-badar-vackert-vader",
+    "m:odat-larkor-flyger-hogt-och-sjunger-ger-vackert-vader",
+    "m:odat-tranor-som-svavar-hogt-och-stilla-badar-vackert-va",
+    "s:u01355",
+    "s:u13972"
+   ]
+  },
+  "b17-f2": {
+   "label": "Fåglar och insekter: flykt långt bort bådar vackert väder",
+   "kind": "prediction",
+   "units": [
+    "m:odat-nar-bina-flyger-langt-bort-blir-det-vackert-vader",
+    "m:odat-rakor-som-flyger-langt-bort-badar-vackert-vader",
+    "m:odat-sjofaglar-som-flyger-langt-ut-till-havs-badar-vack"
+   ]
+  },
+  "b17-f3": {
+   "label": "Morgon: grå eller dimmig morgon bådar vackert väder",
+   "kind": "prediction",
+   "units": [
+    "c:odat-dimmig-morgon-badar-vackert-vader",
+    "c:odat-mulen-morgon-badar-vackert-vader",
+    "m:odat-gra-morgon-badar-vackert-vader"
+   ]
+  },
+  "b18-f1": {
+   "label": "Märkesdagsregn: regn på dagen varar i fyrtio dagar",
+   "kind": "prediction",
+   "units": [
+    "c:jul-swithun-regn-ger-fyrtio-dagars-regn",
+    "m:jun-gervasius-regn-fyrtio-dagar",
+    "m:mar-fyrtio-martyrer-regn-ger-40-dagars-regn",
+    "m:rorlig-himmelsfard-regn-fyrtio-dagar",
+    "m:rorlig-lekamens-dag-regn-fyrtio-dagar",
+    "s:u02531",
+    "s:u02544",
+    "s:u10186",
+    "s:u10800"
+   ]
+  },
+  "b18-f2": {
+   "label": "Söndagsregn: regn på en söndag upprepas följande söndagar",
+   "kind": "prediction",
+   "units": [
+    "c:rorlig-trefaldighet-regn-varje-sondag",
+    "m:odat-forsta-sondagen-i-manaden-ovader-eller-regn-upprep",
+    "m:rorlig-paskdagen-regn-varje-sondag-till-pingst",
+    "m:rorlig-pingst-regn-sju-sondagar",
+    "s:u08841"
+   ]
+  },
+  "b19-f1": {
+   "label": "Regn i solsken: något ovanligt händer",
+   "kind": "image",
+   "units": [
+    "c:odat-regn-i-solsken-marknad-i-helvetet",
+    "m:odat-regn-i-solsken-djavulen-slar-sin-hustru",
+    "m:odat-regn-i-solsken-djavulen-slar-sin-mormor",
+    "m:odat-regn-i-solsken-en-skraddare-kommer-till-himlen",
+    "m:odat-regn-i-solsken-haxan-karnar-smor",
+    "m:odat-regn-i-solsken-haxorna-bakar-pannkakor",
+    "s:u03302",
+    "s:u04260",
+    "s:u04261",
+    "s:u06298",
+    "s:u06579",
+    "s:u07963",
+    "s:u09521",
+    "s:u12079",
+    "s:u12260"
+   ]
+  },
+  "b20-f1": {
+   "label": "Juldagen: mörk jul ger god skörd, ljus jul ger dålig skörd",
+   "kind": "prediction",
+   "units": [
+    "c:dec-jul-ljus-jul-morka-lador",
+    "s:u10938"
+   ]
+  },
+  "b20-f2": {
+   "label": "Vintern: anländer vid allhelgona eller Mårten",
+   "kind": "image",
+   "units": [
+    "c:nov-allhelgona-vintern-kommer",
+    "m:nov-marten-vintern-senast-vid-helgondag"
+   ]
+  },
+  "b21-f1": {
+   "label": "Vintern: när dagarna längas tilltar kylan",
+   "kind": "prediction",
+   "units": [
+    "c:ovrigt-vintern-dagarna-langas-kylan-tilltar",
+    "c:vinter-dagarna-langas-kolden-skarps",
+    "m:jan-januari-dagen-vaxer-kolden-vaxer"
+   ]
+  },
+  "b21-f2": {
+   "label": "Tidig vinter: följs av tidig vår",
+   "kind": "prediction",
+   "units": [
+    "c:vinter-tidig-vinter-slutar-tidigt",
+    "s:u00340"
+   ]
+  },
+  "b22-f1": {
+   "label": "Isbroar: en vintermånad bygger dem, nästa river dem",
+   "kind": "image",
+   "units": [
+    "m:feb-bygger-broar-av-is",
+    "m:jan-januari-bygger-isbro-februari-bryter"
+   ]
+  },
+  "b22-f2": {
+   "label": "Vårkyla: en köldknäpp efter den tidiga vårvärmen",
+   "kind": "prediction",
+   "units": [
+    "m:mar-krakvintern-kommer",
+    "m:mar-slantornsvintern"
+   ]
+  },
+  "b23-f1": {
+   "label": "Vårmånader: ingen är så god att den inte ger en snöhatt",
+   "kind": "image",
+   "units": [
+    "c:maj-sno-pa-herdens-hatt",
+    "m:mar-ingen-mars-utan-sno"
+   ]
+  },
+  "b23-f2": {
+   "label": "Sol och torka: orsakar ingen hungersnöd",
+   "kind": "prediction",
+   "units": [
+    "c:ovrigt-aret-torrt-ar-svalter-aldrig",
+    "m:odat-solsken-och-varm-sol-ger-ingen-hungersnod-eller-fa"
+   ]
+  },
+  "b24-f1": {
+   "label": "Lövfall: kvardröjande löv om hösten bådar sträng vinter",
+   "kind": "prediction",
+   "units": [
+    "c:host-sent-lovfall-svar-vinter",
+    "c:nov-marten-lov-kvar-strang-vinter",
+    "c:okt-lovet-sitter-kvar-kall-vinter",
+    "c:vinter-lov-sitter-kvar-strang-vinter",
+    "m:odat-sitter-lovet-kvar-i-november-blir-vintern-hard-och"
+   ]
+  },
+  "b24-f2": {
+   "label": "Hösten: feta djur bådar sträng vinter",
+   "kind": "prediction",
+   "units": [
+    "m:odat-feta-djur-pa-hosten-badar-kall-och-hard-vinter",
+    "m:okt-feta-djur-kall-vinter"
+   ]
+  },
+  "b24-f3": {
+   "label": "Hösten: rikligt med bär och nötter bådar sträng vinter",
+   "kind": "prediction",
+   "units": [
+    "c:ovrigt-hosten-mycket-bar-ollon-hard-vinter",
+    "c:vinter-rik-fruktsattning-ger-strang-vinter",
+    "m:okt-mycket-ollon-strang-vinter",
+    "s:u08673"
+   ]
+  },
+  "b24-f4": {
+   "label": "Djur: djur som gräver djupt om hösten bådar sträng vinter",
+   "kind": "prediction",
+   "units": [
+    "c:vinter-djur-graver-djupt",
+    "m:odat-djur-som-graver-djupt-eller-kastar-upp-hogt-om-hos"
+   ]
+  },
+  "b24-f5": {
+   "label": "Fåglar: flockning förebådar kyla",
+   "kind": "prediction",
+   "units": [
+    "s:u01353",
+    "s:u01415",
+    "s:u07571"
+   ]
+  },
+  "b24-f6": {
+   "label": "Kometer: förebådar torka och missväxt",
+   "kind": "prediction",
+   "units": [
+    "s:u01975",
+    "s:u05006"
+   ]
+  },
+  "b25-f1": {
+   "label": "Morgon- och kvällstecken: morgon varnar, kväll gläder",
+   "kind": "prediction",
+   "units": [
+    "c:odat-regnbage-om-morgonen-badar-regn-regnbage-om-kvalle",
+    "c:odat-regnbage-om-morgonen-herdens-varning-om-kvallen-he",
+    "m:odat-bisol-om-morgonen-varnar-sjomannen-om-kvallen-glad",
+    "m:odat-regnbage-om-morgonen-fyller-kvarnen-om-kvallen-kla",
+    "m:odat-regnbage-om-morgonen-regn-utan-slut-om-kvallen-far"
+   ]
+  },
+  "b25-f2": {
+   "label": "Märkesdagsnatt: vinden vid midnatt blir årets härskande vind",
+   "kind": "prediction",
+   "units": [
+    "s:u10519",
+    "s:u10966"
+   ]
+  },
+  "b26-f1": {
+   "label": "Djur: gräsätande bådar regn",
+   "kind": "prediction",
+   "units": [
+    "c:odat-hunden-ater-gras-badar-regn",
+    "c:odat-katten-ater-gras-badar-regn",
+    "m:odat-hons-som-ater-gras-badar-regn"
+   ]
+  },
+  "b26-f2": {
+   "label": "Fåglar: när de söker sig fram till husen bådar det töväder",
+   "kind": "prediction",
+   "units": [
+    "s:u04089",
+    "s:u06721",
+    "s:u07117",
+    "s:u13351"
+   ]
+  },
+  "b26-f3": {
+   "label": "Vind: följer husdjurens dygnsrytm",
+   "kind": "image",
+   "units": [
+    "s:u12446",
+    "s:u12447"
+   ]
+  },
+  "b27-f1": {
+   "label": "Blek måne: bådar nederbörd",
+   "kind": "prediction",
+   "units": [
+    "c:odat-blek-mane-badar-regn",
+    "m:odat-blek-nymane-badar-sno",
+    "s:u01154"
+   ]
+  },
+  "b27-f2": {
+   "label": "Liggande måne: bådar regn eller oväder",
+   "kind": "prediction",
+   "units": [
+    "c:odat-liggande-nymane-badar-regn",
+    "m:odat-liggande-nymane-ger-sjomannen-ovader-staende-ger-v",
+    "s:u01809",
+    "s:u02794"
+   ]
+  },
+  "b28-f1": {
+   "label": "Blommor: sluter sig före regn",
+   "kind": "prediction",
+   "units": [
+    "c:odat-maskrosen-sluter-sina-blommor-fore-regn",
+    "c:odat-rodarven-sluter-sina-blommor-fore-regn",
+    "m:odat-blomkronan-sluter-sig-badar-regn",
+    "m:odat-haverroten-sluter-sina-blommor-vid-regn",
+    "m:odat-tulpanen-sluter-sina-blommor-fore-regn",
+    "m:odat-vatarven-sluter-sig-fore-regn",
+    "m:odat-vindan-sluter-sina-blommor-fore-regn",
+    "s:u05973",
+    "s:u05996",
+    "s:u05998",
+    "s:u06000"
+   ]
+  },
+  "b28-f2": {
+   "label": "Föremål: drar åt sig fukt före regn",
+   "kind": "prediction",
+   "units": [
+    "c:odat-fuktigt-salt-och-flask-badar-regn",
+    "m:odat-salt-blir-fuktigt-och-tyngre-fore-regn",
+    "m:odat-tang-blir-fuktig-fore-regn",
+    "s:u02597",
+    "s:u02736"
+   ]
+  },
+  "b28-f3": {
+   "label": "Havsdjur: tynger ner eller förankrar sig före storm",
+   "kind": "prediction",
+   "units": [
+    "m:odat-sjoborren-graver-ner-eller-faster-sig-pa-botten-fo",
+    "m:odat-skaldjur-faster-grus-pa-skalen-fore-ovader"
+   ]
+  },
+  "b29-f1": {
+   "label": "Avlägsna ljud hörs: förebådar töväder",
+   "kind": "prediction",
+   "units": [
+    "m:odat-trollhattefallen-hors-forebadar-tovader",
+    "s:u06408"
+   ]
+  },
+  "b29-f2": {
+   "label": "Begravning: dåligt väder visar att den döde varit elak",
+   "kind": "image",
+   "units": [
+    "s:u02987",
+    "s:u13363"
+   ]
+  },
+  "b29-f3": {
+   "label": "Övernaturliga varsel: förebådar samma väder som när olyckan skedde",
+   "kind": "prediction",
+   "units": [
+    "s:u06493",
+    "s:u06898",
+    "s:u13217",
+    "s:u13229",
+    "s:u13313",
+    "s:u13331"
+   ]
+  },
+  "b30-f1": {
+   "label": "Glödande sot: bådar oväder eller nederbörd",
+   "kind": "prediction",
+   "units": [
+    "m:odat-glodande-sot-pa-grytbottnen-badar-blast-och-storm",
+    "m:odat-gnistor-som-tands-och-slacks-pa-eldstadens-sidor-b",
+    "s:u02634",
+    "s:u02635",
+    "s:u06617",
+    "s:u07215",
+    "s:u13258"
+   ]
+  },
+  "b30-f2": {
+   "label": "Kroppen: krämpor och förnimmelser bådar väderomslag",
+   "kind": "prediction",
+   "units": [
+    "s:u02604",
+    "s:u03994",
+    "s:u03996",
+    "s:u05160",
+    "s:u06858"
+   ]
+  },
+  "b30-f3": {
+   "label": "Lukt: tilltagande eller stark lukt förebådar regn",
+   "kind": "prediction",
+   "units": [
+    "c:odat-illaluktande-avlopp-och-diken-badar-regn",
+    "c:odat-stark-blomdoft-eller-vaxtdoft-badar-regn",
+    "m:odat-brunnar-och-kallor-luktar-illa-fore-regn",
+    "m:odat-lukt-av-tobaksrok-som-drojer-sig-kvar-badar-regn-e",
+    "s:u04193",
+    "s:u04194"
+   ]
+  },
+  "b32-f1": {
+   "label": "Djur slåss om födan: storm i antågande",
+   "kind": "prediction",
+   "units": [
+    "s:u05668",
+    "s:u05683",
+    "s:u05721"
+   ]
+  },
+  "b32-f2": {
+   "label": "Trä i hus eller möbler knakar: regn eller väderomslag",
+   "kind": "prediction",
+   "units": [
+    "m:odat-husen-slar-sig-knakar-eller-smaller-badar-vaderoms",
+    "m:odat-mobler-som-knakar-badar-regn"
+   ]
+  },
+  "b32-f3": {
+   "label": "Vattendjur rör sig mot vinden: visar varifrån den ska blåsa",
+   "kind": "prediction",
+   "units": [
+    "m:odat-fiskar-hoppar-at-det-hall-vinden-eller-stormen-kom",
+    "m:odat-tumlare-simmar-at-det-hall-vinden-kommer-ifran"
+   ]
+  },
+  "b33-f1": {
+   "label": "Efter regn: ånga eller rök bådar mer nederbörd",
+   "kind": "prediction",
+   "units": [
+    "m:odat-halmtak-som-angar-efter-regn-badar-mer-regn",
+    "s:u06482"
+   ]
+  },
+  "b34-f1": {
+   "label": "Moln i högre luftlager: visar den kommande vindens riktning",
+   "kind": "prediction",
+   "units": [
+    "s:u01483",
+    "s:u05216",
+    "s:u05219"
+   ]
+  },
+  "b35-f2": {
+   "label": "Regnbåge: i vackert väder bådar oväder, i oväder vackert väder",
+   "kind": "prediction",
+   "units": [
+    "m:odat-regnbage-efter-lang-torka-badar-regn-efter-regnigt",
+    "s:u05565"
+   ]
+  },
+  "b35-f3": {
+   "label": "Morgonregn: regn tidigt på morgonen upphör under dagen",
+   "kind": "prediction",
+   "units": [
+    "c:odat-regn-fore-klockan-sju-upphor-eller-klarnar-fore-kl",
+    "c:odat-regn-som-borjar-tidigt-pa-morgonen-upphor-vid-midd",
+    "m:odat-regn-fore-soluppgangen-badar-vackert-vader-pa-efte",
+    "m:odat-regn-som-borjar-fore-gryningen-upphor-fore-klockan"
+   ]
+  },
+  "b36-f1": {
+   "label": "Jul och vår: mild jul ger vinter vid fastan eller påsken",
+   "kind": "prediction",
+   "units": [
+    "s:u07908",
+    "s:u13443"
+   ]
+  },
+  "b36-f2": {
+   "label": "Jul och midsommar: snö vid jul motsvarar regn vid midsommar",
+   "kind": "prediction",
+   "units": [
+    "s:u07397",
+    "s:u13457"
+   ]
+  },
+  "b37-f1": {
+   "label": "Fågelbröstben: spår vinterns väder",
+   "kind": "prediction",
+   "units": [
+    "c:nov-marten-gasbenet-brunt-sno-vitt-kold",
+    "m:nov-marten-gasbenet-spar-vintern",
+    "m:odat-ankbrostben-rott-ben-badar-lang-eller-kall-vinter",
+    "m:vinter-gassbenet-visar-snon",
+    "s:u00418",
+    "s:u08777"
+   ]
+  },
+  "b37-f2": {
+   "label": "Vårfrost: utebliven frost tas ut under sommaren",
+   "kind": "prediction",
+   "units": [
+    "m:apr-tiburtius-jarnnatter-frost-bra",
+    "s:u06471",
+    "s:u07381"
+   ]
+  },
+  "b38-f1": {
+   "label": "Tidsperiod: börjar den milt slutar den strängt (eller tvärtom)",
+   "kind": "prediction",
+   "units": [
+    "c:mar-in-som-lejon-ut-som-lamm",
+    "m:odat-april-kommer-in-som-ett-lamm-och-gar-ut-som-ett-le",
+    "s:u02243",
+    "s:u02304",
+    "s:u10679"
+   ]
+  },
+  "b38-f2": {
+   "label": "Månaderna: vad en månad ratar tar nästa",
+   "kind": "image",
+   "units": [
+    "c:mar-vad-mars-inte-gor-gor-april",
+    "m:apr-april-tar-vad-mars-inte-vill",
+    "s:u11357",
+    "s:u11580"
+   ]
+  },
+  "b39-f1": {
+   "label": "Månadernas köld: hade jag din makt skulle kalven frysa i kon",
+   "kind": "image",
+   "units": [
+    "c:feb-januaris-makt-kalven-i-kon",
+    "m:mar-mars-till-februari"
+   ]
+  },
+  "b40-f1": {
+   "label": "Hösthelgon: flugorna dör",
+   "kind": "image",
+   "units": [
+    "s:u00181",
+    "s:u07663",
+    "s:u10234"
+   ]
+  },
+  "b41-f1": {
+   "label": "Vårfrost: upphör när vissa växter slår ut eller blommar",
+   "kind": "prediction",
+   "units": [
+    "m:odat-nar-mullbarstradet-slar-ut-blir-det-ingen-mer-fros",
+    "s:u01854",
+    "s:u01859"
+   ]
+  },
+  "b41-f2": {
+   "label": "Helgdag: solen visar sig alltid en stund",
+   "kind": "prediction",
+   "units": [
+    "c:rorlig-lordag-alltid-lite-sol",
+    "s:u08838"
+   ]
+  }
+ },
+ "responses": [
+  "family-000-b6b2005e6b07bc2f.json",
+  "family-001-4c3601946b742990.json",
+  "family-002-b264aba759805dec.json",
+  "family-003-3f3d57e66e591c02.json",
+  "family-004-86b340cdb4a9e075.json",
+  "family-005-b518cff7942d2106.json",
+  "family-006-3e4e54c83ed71c4b.json",
+  "family-007-451b3bb33aa571cf.json",
+  "family-008-2f1716aed7b3a087.json",
+  "family-009-935c2d09c9b8a67f.json",
+  "family-010-7f85e0698957d004.json",
+  "family-011-67d795ba0d11d7cf.json",
+  "family-012-3a07e147657e2bb3.json",
+  "family-013-0b606919fa7b6950.json",
+  "family-014-753aefbb825c5e5c.json",
+  "family-015-a12db6976cb4d252.json",
+  "family-016-c1206f1ac5222b72.json",
+  "family-017-6c2ce306bb8a187e.json",
+  "family-018-8404aa404226f371.json",
+  "family-019-dbee882355b6455d.json",
+  "family-020-6034ee0755502415.json",
+  "family-021-2d9009e0a853c241.json",
+  "family-022-70ce8ba1cf8d5650.json",
+  "family-023-3ace29e2c7ec30cd.json",
+  "family-024-58432788ac1df5ad.json",
+  "family-025-bebd62820b7cc12a.json",
+  "family-026-7a16346c1ecbdb39.json",
+  "family-027-ec768c318de72b2e.json",
+  "family-028-75e371d2846429ec.json",
+  "family-029-d120db0363b3dcaf.json",
+  "family-030-bde954ee5effa502.json",
+  "family-031-46930a63a7ffdc1f.json",
+  "family-032-b52787bc24239200.json",
+  "family-033-fe926f0521f42664.json",
+  "family-034-aeafb779b6351f65.json",
+  "family-035-79ed0ad8e4e168b0.json",
+  "family-036-e4f00f4f29c9f80b.json",
+  "family-037-5a24e063d940a1af.json",
+  "family-038-882fd55ecdfd9b4f.json",
+  "family-039-012e2e587a71eb1c.json",
+  "family-040-474fcf65689bf0e6.json",
+  "family-041-0a5c8397f52a9b64.json",
+  "family-merge-086d4d054be3482b.json",
+  "family-merge-2ec8266356525efe.json",
+  "family-merge-413de3e53466e23f.json",
+  "family-merge-41675c68bcb9bad0.json",
+  "family-merge-452814d93330d6df.json",
+  "family-merge-613f59624dc22a8c.json",
+  "family-merge-767453b9d7d71e70.json",
+  "family-merge-797c73fc84fe3e03.json",
+  "family-merge-83c6f4119f1822cf.json",
+  "family-merge-8a9c7df87c75cb40.json",
+  "family-merge-8b8cd8346e78ab81.json",
+  "family-merge-9bcdd8dba17545ea.json",
+  "family-merge-adc29d3ea26165de.json",
+  "family-merge-e0e21d4a8fd778a1.json"
+ ]
+}

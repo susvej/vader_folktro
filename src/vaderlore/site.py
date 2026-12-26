@@ -35,7 +35,8 @@ from rdflib.namespace import DCTERMS, PROV, SKOS
 from rdflib.term import Node
 
 from vaderlore.check import check_graph
-from vaderlore.graph import GRAPH_DIR, REPO_ROOT, LoadedGraph, contradicting_motifs, load, sharing_topic, variants_of, verdicts_of, vocab
+from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
+                             sharing_topic, variants_of, verdicts_of, vocab)
 
 # The Swedish name: "folktro" replaces "lore" in Swedish (builder, 2026-12-24).
 SITE_NAME = "Väderfolktro & väderhistoria"
@@ -222,13 +223,13 @@ class Site:
         # Sayings with at least one verdict, and by motif, for the "a variant has been
         # assessed" line on the other sayings of the motif (story 4.1). Sayings that share
         # only an image or advice may predict something else, so those motifs do not count
-        # (story 3.6).
+        # (story 3.6); nor do parent motifs, whose families share an idea, not a claim (story 3.8).
         not_predictions = {URIRef(self.base + f"motif-kind/{k}") for k in ("image", "advice")}
         self.assessed = {s for s in self.sayings if verdicts_of(self.g, s, self.base)}
         self.assessed_by_motif: dict[Node, set[Node]] = {}
         for s in self.assessed:
             for m in self.g.objects(s, self.v.hasMotif):
-                if self.g.value(m, self.v.hasMotifKind) in not_predictions:
+                if self.g.value(m, self.v.hasMotifKind) in not_predictions or is_parent_motif(m):
                     continue
                 self.assessed_by_motif.setdefault(m, set()).add(s)
         self.page_set = self.saying_set | self.event_set
@@ -615,22 +616,46 @@ class Site:
         """The saying's variants (FR-CNT-04): for each of its motifs, the motif's Swedish
         label and kind, the other sayings of that motif (story 3.2) and the sayings of any
         motif that contradicts it (story 3.6); then any sayings linked by :variantOf that no
-        motif already shows."""
+        motif already shows. Last, for each parent motif the saying belongs to, directly or
+        through one of its motifs, the family: the parent's other motifs and sayings (story 3.8)."""
         g, v = self.g, self.v
         blocks, shown = [], {saying}
         motifs = sorted(g.objects(saying, v.hasMotif), key=lambda m: (self.label(m), str(m)))
+        families: set[Node] = set()
         for motif in motifs:
+            if is_parent_motif(motif):
+                families.add(motif)
+                continue
+            families |= parent_motifs(g, motif, self.base)
             others = self.motif_sayings(motif, saying)
             opposed = self.contradictions(motif, saying)
             if others or opposed:
                 shown |= set(others)
                 blocks.append(f'<p class="motif">Motiv: {self.motif_html(motif)}</p>\n'
                               + self.ul([self.variant_html(x) for x in others]) + opposed)
+        for parent in sorted(families, key=lambda m: (self.label(m), str(m))):
+            blocks.append(self.family(parent, saying, set(motifs), shown))
         plain = sorted((x for x in variants_of(g, saying, self.base) if x in self.saying_set and x not in shown),
                        key=self._variant_key)
         if plain:
             blocks.append(self.ul([self.variant_html(x) for x in plain]))
         return self.section("Varianter", "".join(blocks))
+
+    def family(self, parent: Node, saying: Node, own: set[Node], shown: set[Node]) -> str:
+        """A parent motif's family (story 3.8): its label and kind, then each child motif other
+        than the saying's own with its sayings, then the sayings linked to the parent directly.
+        Leaves out sayings already in ``shown`` and adds the ones it lists."""
+        out = f'<p class="family">Samma idé: {self.motif_html(parent)}</p>\n'
+        for child in sorted(child_motifs(self.g, parent, self.base) - own, key=lambda m: (self.label(m), str(m))):
+            sayings = [x for x in self.motif_sayings(child, saying) if x not in shown]
+            if sayings:
+                shown |= set(sayings)
+                out += f'<p class="motif">Motiv: {self.motif_html(child)}</p>\n' + self.ul([self.variant_html(x) for x in sayings])
+        direct = [x for x in self.motif_sayings(parent, saying) if x not in shown]
+        if direct:
+            shown |= set(direct)
+            out += '<p class="motif">Fler ordspråk med samma idé</p>\n' + self.ul([self.variant_html(x) for x in direct])
+        return out
 
     def motif_sayings(self, motif: Node, saying: Node) -> list[Node]:
         """The motif's sayings other than ``saying``, Swedish first."""

@@ -1,0 +1,74 @@
+{
+ "batches": [
+  19,
+  33,
+  7
+ ],
+ "families": {
+  "b19-f1": {
+   "label": "Regn i solsken: något ovanligt händer",
+   "kind": "image",
+   "units": [
+    "c:odat-regn-i-solsken-marknad-i-helvetet",
+    "m:odat-regn-i-solsken-djavulen-slar-sin-hustru",
+    "m:odat-regn-i-solsken-djavulen-slar-sin-mormor",
+    "m:odat-regn-i-solsken-en-skraddare-kommer-till-himlen",
+    "m:odat-regn-i-solsken-haxan-karnar-smor",
+    "m:odat-regn-i-solsken-haxorna-bakar-pannkakor",
+    "s:u03302",
+    "s:u04260",
+    "s:u04261",
+    "s:u06298",
+    "s:u06579",
+    "s:u07963",
+    "s:u09521",
+    "s:u12079",
+    "s:u12260"
+   ]
+  },
+  "b33-f1": {
+   "label": "Efter regn: ånga eller rök bådar mer nederbörd",
+   "kind": "prediction",
+   "units": [
+    "m:odat-halmtak-som-angar-efter-regn-badar-mer-regn",
+    "s:u06482"
+   ]
+  },
+  "b7-f1": {
+   "label": "Märkesdagar före jul: is då ger tö vid jul och tvärtom",
+   "kind": "prediction",
+   "units": [
+    "c:nov-marten-gas-pa-is-dy-vid-jul",
+    "m:dec-lucia-smuts-pa-lucia-is-pa-jul",
+    "s:u00162",
+    "s:u00353"
+   ]
+  },
+  "b7-f2": {
+   "label": "Vinterhelgon: bryter isen eller bygger den",
+   "kind": "image",
+   "units": [
+    "c:feb-mattias-bryter-isen",
+    "c:jan-antonius-gor-eller-bryter-is",
+    "m:dec-jul-julen-bryter-bron",
+    "m:jan-krysostomus-julianus-bryter-isen",
+    "m:jan-trettondag-bygger-eller-bryter-is",
+    "m:odat-petrus-22-feb-lagger-eller-bryter-isbron"
+   ]
+  },
+  "b7-f3": {
+   "label": "Våren: jorden värms underifrån",
+   "kind": "image",
+   "units": [
+    "m:mar-gertrud-toet-borjar",
+    "m:mar-varfru-to",
+    "s:u08910"
+   ]
+  }
+ },
+ "responses": [
+  "family-007-451b3bb33aa571cf.json",
+  "family-019-dbee882355b6455d.json",
+  "family-033-fe926f0521f42664.json"
+ ]
+}
