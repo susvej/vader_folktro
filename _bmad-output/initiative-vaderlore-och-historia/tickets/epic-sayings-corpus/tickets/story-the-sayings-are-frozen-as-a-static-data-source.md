@@ -7,7 +7,7 @@ covers: [NFR-DUR-01]
 okrs: []
 invariants: [INV-4, INV-6]
 context: [_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-undated-sayings-are-grouped-into-motifs-across-languages-plan.md]
-after: [3, 5, "4.5"]
+after: [3, 5, "4.5", 8]
 refined: true
 hitl: true
 risk: medium
