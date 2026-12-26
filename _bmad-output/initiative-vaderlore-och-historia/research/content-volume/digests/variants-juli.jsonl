@@ -1,0 +1,59 @@
+{"motif": "jul-aron-regn-ger-langt-regn", "anchor": "--07-01", "label": "S:t Calais: regn denna dag ger regn i flera veckor", "unique_ids": ["u00111", "u02444", "u10791"]}
+{"motif": "jul-mariebesok-regn-ger-langt-regn", "anchor": "--07-02", "label": "Marie besökelse: regn denna dag ger långvarigt regn, ofta fyrtio dagar", "unique_ids": ["u00110", "u00475", "u00476", "u00477", "u00478", "u00479", "u00924", "u02436", "u03395", "u03696", "u07463", "u08599", "u08600", "u10116", "u10117", "u10792", "u10793", "u10795", "u10796", "u11749", "u11752", "u14166"]}
+{"motif": "jul-mariebesok-vadret-varar-till-olsmass", "anchor": "--07-02", "label": "Marie besökelse: vädret denna dag håller i sig en månad och återkommer", "unique_ids": ["u00109", "u07338", "u07913", "u10115"]}
+{"motif": "jul-mariebesok-regn-skadar-skorden", "anchor": "--07-02", "label": "Marie besökelse: regn denna dag skadar skörden", "unique_ids": ["u04731", "u07500", "u10794", "u10797"]}
+{"motif": "jul-mariebesok-regn-ger-fa-notter", "anchor": "--07-02", "label": "Marie besökelse: regn denna dag ger få nötter", "unique_ids": ["u07675", "u08601"]}
+{"motif": "jul-anatolius-hundagarna-slutar-som-de-borjar", "anchor": "--07-03", "label": "Rötmånaden: som rötmånaden börjar så slutar den", "unique_ids": ["u02264", "u02812"]}
+{"motif": "jul-anatolius-klar-rotmanad-ger-gott-ar", "anchor": "--07-03", "label": "Rötmånaden: klar och ljus rötmånad ger ett gott år", "unique_ids": ["u02440", "u08589"]}
+{"motif": "jul-esaias-regn-fruktas", "anchor": "--07-06", "label": "S:t Godelieve: regn denna dag är fruktat", "unique_ids": ["u08604", "u10799"]}
+{"motif": "jul-kilian-torka-skadar-saden", "anchor": "--07-08", "label": "Kanutus: torka och hetta kring denna dag skadar säden", "unique_ids": ["u07249", "u07914"]}
+{"motif": "jul-canutus-driver-ut-bonden-med-lien", "anchor": "--07-10", "label": "Canutus: Knut driver ut bonden med lien (skörden börjar)", "unique_ids": ["u03698", "u08606"]}
+{"motif": "jul-canutus-vadret-varar-sju-veckor", "anchor": "--07-10", "label": "Sju bröders dag: vädret, särskilt regn, denna dag varar i sju veckor", "unique_ids": ["u02262", "u08608"]}
+{"motif": "jul-swithun-regn-ger-fyrtio-dagars-regn", "anchor": "--07-15", "label": "S:t Swithun: regn på S:t Swithuns dag varar i fyrtio dagar", "unique_ids": ["u02553", "u02813", "u04735", "u10123"]}
+{"motif": "jul-margareta-regn-forstor-notterna", "anchor": "--07-20", "label": "Margareta: regn denna dag förstör nötterna", "unique_ids": ["u00925", "u02549", "u03701", "u04739", "u06581", "u07237", "u07248", "u07277", "u07335", "u07362", "u07415", "u07915", "u07916", "u08610", "u08611", "u10118", "u10119", "u10120", "u10121", "u11725", "u11727", "u11729", "u11734", "u11735", "u11736", "u11737", "u12048", "u14162"]}
+{"motif": "jul-margareta-regn-ger-langt-regn", "anchor": "--07-20", "label": "Margareta: regn denna dag ger regn i veckor", "unique_ids": ["u03218", "u03702", "u10121", "u11733", "u12856", "u12917"]}
+{"motif": "jul-margareta-regn-ger-daligt-skordevader", "anchor": "--07-20", "label": "Margareta: regn denna dag ger dåligt skörde- och höväder", "unique_ids": ["u03701", "u03702", "u06827", "u11726", "u12917", "u12920"]}
+{"motif": "jul-margareta-torr-dag-ger-god-host", "anchor": "--07-20", "label": "Margareta: torr dag ger en vacker höst", "unique_ids": ["u10122", "u10801"]}
+{"motif": "jul-johanna-dagen-bebadar-vackert-vader", "anchor": "--07-21", "label": "Daniel: dagen förebådar vackert väder", "unique_ids": ["u10124", "u10804"]}
+{"motif": "jul-magdalena-ater-notterna-ensam", "anchor": "--07-22", "label": "Magdalena: äter nötterna ensam, regn förstör nötskörden", "unique_ids": ["u08614", "u08615", "u10130", "u10131", "u11695", "u11732", "u12086"]}
+{"motif": "jul-magdalena-grater-det-regnar", "anchor": "--07-22", "label": "Magdalena: Magdalena gråter, det brukar regna denna dag", "unique_ids": ["u02814", "u03703", "u08612", "u10131", "u11696"]}
+{"motif": "jul-kristina-regn-ger-fortsatt-regn", "anchor": "--07-24", "label": "Kristina: regn denna dag ger fortsatt regn", "unique_ids": ["u06540", "u14014"]}
+{"motif": "jul-jakob-sol-ger-kall-vinter", "anchor": "--07-25", "label": "Jakobsmässa: sol och värme ger köld och kall vinter, regn ger varm och fuktig tid", "unique_ids": ["u00294", "u00298", "u00793", "u00863", "u00940", "u00941", "u03409", "u03707", "u03708", "u08626", "u08627", "u08628", "u10808", "u11587", "u12252", "u12271", "u12798"]}
+{"motif": "jul-jakob-klara-dagar-fore-ger-god-sad", "anchor": "--07-25", "label": "Jakobsmässa: klart väder dagarna eller söndagarna före ger god säd, väta ger sämre", "unique_ids": ["u00293", "u00296", "u00865", "u00937", "u00938", "u02443", "u03407", "u08623", "u10806"]}
+{"motif": "jul-jakob-regn-ger-inga-ekollon", "anchor": "--07-25", "label": "Jakobsmässa: regn denna dag gör att ekollonen slår fel", "unique_ids": ["u00292", "u00302", "u03346", "u08625", "u10132", "u11591", "u11970"]}
+{"motif": "jul-jakob-formiddag-och-eftermiddag-visar-vintern", "anchor": "--07-25", "label": "Jakobsmässa: förmiddagen visar vintern före jul, eftermiddagen vintern efter jul", "unique_ids": ["u00295", "u00794", "u00866", "u00939", "u03408", "u10807"]}
+{"motif": "jul-jakob-regn-skadar-saden", "anchor": "--07-25", "label": "Jakobsmässa: regn denna dag skadar säden", "unique_ids": ["u00665", "u00666", "u07917", "u11588", "u11971"]}
+{"motif": "jul-jakob-sol-och-regn-ger-god-skord", "anchor": "--07-25", "label": "Jakobsmässa: växlande sol och regn ger god skörd", "unique_ids": ["u00864", "u10133", "u11587", "u11984"]}
+{"motif": "jul-jakob-askan-gar-kring-jakob", "anchor": "--07-25", "label": "Jakobsmässa: kring Jakob (och Margareta) går de starkaste åskvädren", "unique_ids": ["u01056", "u03709", "u11728", "u11730"]}
+{"motif": "jul-jakob-moln-ger-mycket-sno", "anchor": "--07-25", "label": "Jakobsmässa: moln denna dag ger mycket snö i vinter", "unique_ids": ["u00300", "u00301", "u08629"]}
+{"motif": "jul-jakob-vackert-ger-mycket-frukt", "anchor": "--07-25", "label": "Jakobsmässa: vackert väder denna dag ger mycket frukt", "unique_ids": ["u02442", "u08622", "u12799"]}
+{"motif": "jul-jakob-ger-mjol-och-brod", "anchor": "--07-25", "label": "Jakobsmässa: Jakob för in skörden och ger mjöl och bröd", "unique_ids": ["u08617", "u08618", "u11585"]}
+{"motif": "jul-jakob-klart-fore-soluppgang-ger-goda-tider", "anchor": "--07-25", "label": "Jakobsmässa: klart före soluppgången ger goda tider och fulla lador", "unique_ids": ["u00291", "u01057"]}
+{"motif": "jul-jakob-regn-skadar-humlen", "anchor": "--07-25", "label": "Jakobsmässa: regn denna dag skadar humlen", "unique_ids": ["u03710", "u07157"]}
+{"motif": "jul-anna-svala-morgnar", "anchor": "--07-26", "label": "Anna: från S:ta Anna är morgnarna svala", "unique_ids": ["u00151", "u00297", "u08630", "u10128"]}
+{"motif": "jul-anna-regn-ar-nyttigt", "anchor": "--07-26", "label": "Anna: regn på S:ta Annas dag är hennes hemgift och en välsignelse", "unique_ids": ["u10134", "u10809", "u12909"]}
+{"motif": "jul-anna-regn-ger-langt-regn", "anchor": "--07-26", "label": "Martha: regn denna dag ger långvarigt regn, en månad och en vecka", "unique_ids": ["u03712", "u10135", "u10810"]}
+{"motif": "jul-anna-myrstackar-ger-hard-vinter", "anchor": "--07-26", "label": "Anna: myror som bygger stackar på S:ta Annas dag förebådar hård vinter", "unique_ids": ["u00150", "u08631"]}
+{"motif": "jul-sjusovare-regn-ger-sju-veckors-regn", "anchor": "--07-27", "label": "Sjusovaredagen: regn ger sju veckors regn, vädret denna dag varar länge", "unique_ids": ["u03714", "u06842", "u07356", "u07364", "u07423", "u07484", "u13494", "u13669"]}
+{"motif": "jul-botvid-regn-ger-ingen-bot", "anchor": "--07-28", "label": "Botwid: regn denna dag går det ingen bot för", "unique_ids": ["u06984", "u13573"]}
+{"motif": "jul-olof-jarnnatter-ar-farliga", "anchor": "--07-29", "label": "Olofsmässa: järnnätterna kring Olsmäss är farliga för säden", "unique_ids": ["u03715", "u03719", "u03722", "u07260"]}
+{"motif": "jul-olof-fullmane-ger-hard-vinter", "anchor": "--07-29", "label": "Olofsmässa: fullmåne denna dag ger hård vinter", "unique_ids": ["u00798", "u03720", "u08083"]}
+{"motif": "jul-fruntimmersveckan-ar-regnig", "anchor": "juli", "label": "Juli: fruntimmersveckan (kring Fredrik, Sara och Margareta) brukar bli regnig", "unique_ids": ["u03457", "u03700", "u04294", "u07128", "u07320", "u13410", "u13437", "u13453", "u13469", "u13509", "u13531", "u13549", "u13667", "u13668", "u13692", "u13713"]}
+{"motif": "jul-juli-och-augusti-kokar-inte-september", "anchor": "juli", "label": "Juli: vad juli och augusti inte kokar kan september inte steka", "unique_ids": ["u02439", "u02441", "u03574", "u08593", "u08594", "u11628", "u11631", "u12824"]}
+{"motif": "jul-juli-som-januari", "anchor": "juli", "label": "Juli: som juli är blir januari", "unique_ids": ["u02437", "u03572", "u08587", "u10112"]}
+{"motif": "jul-rotmanad-vat-borjan-torrt-slut", "anchor": "juli", "label": "Juli: börjar rötmånaden våt slutar den torr, och tvärtom", "unique_ids": ["u06241", "u06678", "u07258", "u13659"]}
+{"motif": "jul-aska-i-juli-ger-god-sad-boskapen-dor", "anchor": "juli", "label": "Juli: åska i juli ger gott sädesår men boskapsdöd", "unique_ids": ["u01013", "u03910", "u10789"]}
+{"motif": "jul-skar-rag-i-juli", "anchor": "juli", "label": "Juli: i juli skär man rågen", "unique_ids": ["u04724", "u04726", "u08597"]}
+{"motif": "jul-het-torr-juli-ger-gott-vin", "anchor": "juli", "label": "Juli: het och torr juli ger gott vin", "unique_ids": ["u08591", "u08592"]}
+{"motif": "jul-torr-juli-ar-bra-for-skorden", "anchor": "juli", "label": "Juli: torr juli fyller lada och tunna", "unique_ids": ["u08590", "u14126"]}
+{"motif": "jul-julisolen-arbetar-for-tva", "anchor": "juli", "label": "Juli: julisolen arbetar för två", "unique_ids": ["u08588", "u10109"]}
+{"motif": "jul-klad-av-i-juli-pa-i-december", "anchor": "juli", "label": "Juli: i juli klär man av sig, i december tar man på det varmaste", "unique_ids": ["u10110", "u10788"]}
+{"motif": "jul-torr-juli-ger-torr-hostmonsun", "anchor": "juli", "label": "Juli: torr juli ger torr sensommar (indiskt)", "unique_ids": ["u10113", "u10790"]}
+{"motif": "jul-be-om-lugn-och-vacker-juli", "anchor": "juli", "label": "Juli: be om en lugn och vacker juli för en god skörd", "unique_ids": ["u02438", "u02829"]}
+{"motif": "jul-inget-ovader-i-juli-for-sadens-skull", "anchor": "juli", "label": "Juli: inget oväder i juli, annars far säden illa", "unique_ids": ["u04721", "u04722"]}
+{"motif": "jul-aska-i-juli-skadar-saden", "anchor": "juli", "label": "Juli: mycket åska i juli skadar vete, råg och korn", "unique_ids": ["u02107", "u09040"]}
+{"motif": "jul-myror-i-juli-ger-tidig-kall-vinter", "anchor": "juli", "label": "Juli: myror som bygger mycket i juli förebådar tidig och hård vinter", "unique_ids": ["u01695", "u08857"]}
+{"motif": "jul-mjoldagg-skadar-i-juli", "anchor": "juli", "label": "Juli: mjöldagg gör mest skada i juli", "unique_ids": ["u11627", "u11629"]}
+{"motif": "jul-solen-i-lejonet-visar-vintern", "anchor": "juli", "label": "Juli: vädret när solen går in i Lejonet visar vintermånaderna", "unique_ids": ["u00796", "u00797"]}
+{"motif": "jul-frost-i-juli", "anchor": "juli", "label": "Juli: då blir det frost i juli", "unique_ids": ["u07759", "u07760"]}
+{"motif": "jul-regn-i-juli-ar-nyttigt", "anchor": "juli", "label": "Juli: regn i juli är nyttigt för säden", "unique_ids": ["u04725", "u12828"]}

@@ -21,6 +21,9 @@ saying:the-sky-is-red-matt-16
     :hasID "the-sky-is-red-matt-16"^^xsd:token ;
     :observable true ;
     :hasText "It will be fair weather: for the sky is red. … It will be foul weather to day: for the sky is red and lowering."@en ;
+    # Story 3.2: the saying's own Swedish translation, by Claude, not yet checked by a person.
+    :swedishText "Det blir vackert väder, för himlen är röd. … Det blir oväder i dag, för himlen är röd och mulen."@sv ;
+    :translatedBy agent:claude ;
     :hasPrimarySource source:king-james-bible ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
     prov:wasDerivedFrom attestation:the-sky-is-red-matt-16-kjv ;

@@ -15,6 +15,12 @@
 # a :calendarDay has a :dayName @sv), the A-08 extraction and review markers, and makes an
 # attestation's licence optional (plan change log, 2026-12-25).
 #
+# Story 3.2 moves the translation rule from attestations to sayings (FR-CNT-03): a saying
+# whose :hasText is not Swedish needs exactly one :swedishText @sv and :translatedBy; an
+# attestation no longer needs one (an existing attestation translation stays valid). Variant
+# groups are motifs: every :hasMotif points to a declared :Motif, and every :Motif has a
+# Swedish label.
+#
 # Story 2.4 adds FR-HIS-02 (an event's date with exactly one precision and a calendar),
 # FR-HIS-06 (one or more evidence types from the scheme), FR-KG-10 / INV-1 (an event names
 # its sources; a climate period is linked only through a climate context with a cited
@@ -136,7 +142,43 @@ shape:SayingShape
         sh:path :reviewedBy ;
         sh:class prov:Person ;
         sh:message ":reviewedBy must point to a prov:Person: a person reviews a saying, never a software agent (A-08)."@en
+    ] , [
+        sh:path :swedishText ;
+        sh:maxCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A saying has at most one :swedishText, its Swedish translation tagged @sv (FR-CNT-03, NFR-LANG-02)."@en
+    ] , [
+        sh:path :translatedBy ;
+        sh:class prov:Agent ;
+        sh:message ":translatedBy must point to a prov:Agent."@en
+    ] , [
+        sh:path :hasMotif ;
+        sh:class :Motif ;
+        sh:message "A :hasMotif value must be a declared :Motif (FR-CNT-04)."@en
     ] .
+
+# A motif names the prediction its sayings share, in Swedish (FR-CNT-04, story 3.2).
+shape:MotifShape
+    a sh:NodeShape ;
+    sh:targetClass :Motif ;
+    sh:property [
+        sh:path rdfs:label ;
+        sh:qualifiedValueShape [ sh:datatype rdf:langString ; sh:languageIn ( "sv" ) ] ;
+        sh:qualifiedMinCount 1 ;
+        sh:message "A :Motif needs a Swedish rdfs:label @sv naming what its sayings predict (FR-CNT-04)."@en
+    ] .
+
+# A saying whose wording is not Swedish carries its Swedish translation as a literal of its
+# own (FR-CNT-03, NFR-LANG-02, story 3.2).
+shape:SayingTranslationShape
+    a sh:NodeShape ;
+    sh:targetClass :Saying ;
+    sh:or (
+        [ sh:path :hasText ; sh:languageIn ( "sv" ) ]
+        [ sh:path :swedishText ; sh:minCount 1 ]
+    ) ;
+    sh:message "A saying whose :hasText is not Swedish needs a :swedishText @sv, its translation as a separate literal (FR-CNT-03, NFR-LANG-02)."@en .
 
 # A saying tied to a calendar day shows the old Swedish day name next to the modern date
 # (FR-CNT-07, story 3.1).
@@ -243,15 +285,8 @@ shape:AttestationShape
         sh:message "An attestation needs PROV-O provenance: prov:wasDerivedFrom its source (FR-KG-09)."@en
     ] .
 
-# Swedish text is required only when the original is not Swedish (FR-CNT-03, FR-KG-06).
-shape:AttestationTranslationShape
-    a sh:NodeShape ;
-    sh:targetClass :Attestation ;
-    sh:or (
-        [ sh:path :originalText ; sh:languageIn ( "sv" ) ]
-        [ sh:path :swedishText ; sh:minCount 1 ]
-    ) ;
-    sh:message "An attestation whose original is not Swedish needs a :swedishText @sv (FR-KG-06)."@en .
+# Story 3.2 removed shape:AttestationTranslationShape: an attestation keeps its verbatim
+# original and needs no translation; the translation rule is on the saying (above).
 
 # Whoever translated is recorded with every Swedish translation.
 shape:TranslatorShape
@@ -260,7 +295,7 @@ shape:TranslatorShape
     sh:property [
         sh:path :translatedBy ;
         sh:minCount 1 ;
-        sh:message "An attestation with a :swedishText needs :translatedBy, naming who translated it."@en
+        sh:message "A saying or attestation with a :swedishText needs :translatedBy, naming who translated it."@en
     ] .
 
 # ---------------------------------------------------------------------------------------

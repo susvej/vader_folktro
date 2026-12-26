@@ -1,6 +1,13 @@
 """Tests for the static site builder (story 2.5): one per I/O matrix row, plus
-determinism and the output-directory guard. The real graph is built once; the fixture
-graphs are validated with the real shapes in graph/shapes/."""
+determinism and the output-directory guard. The fixture graphs are validated with the
+real shapes in graph/shapes/.
+
+Most tests read a site built from a *small real graph* (``small_graph``): every file of
+the real graph except the imported sayings, plus a selection of real sayings that holds
+what the tests look at (the Kyndelsmäss and Sjusovare pages, a Kyndelsmäss motif with its
+English, German and French variants, enough sayings on Sjusovare's topic, the Matt. 16
+pair). Building the whole real graph takes minutes since story 3.2; exactly one test
+(``test_every_saying_and_event_has_a_page``) still builds it in full."""
 
 import re
 import shutil
@@ -22,14 +29,20 @@ EMAIL = "susanne+vader@vejdemo.se"
 BASE = "https://vader.vejdemo.se/"
 
 
-def build(out: Path, graph_dir: Path = GRAPH_DIR, shapes: Path = SHAPES) -> int:
+def build(out: Path, graph_dir: Path = GRAPH_DIR, shapes: Path | None = None) -> int:
+    """Build ``graph_dir`` with its own shapes/ (a copy of the real graph) or the real shapes."""
+    if shapes is None:
+        shapes = graph_dir / "shapes" if (graph_dir / "shapes").is_dir() else SHAPES
     return main([str(graph_dir), "--shapes", str(shapes), "--out", str(out)])
 
 
+from conftest import KYNDELSMASS, KYNDELSMASS_WINTER, SJUSOVARE  # noqa: E402  (the small graph holds them)
+
+
 @pytest.fixture(scope="module")
-def site(tmp_path_factory) -> Path:
+def site(tmp_path_factory, small_graph) -> Path:
     out = tmp_path_factory.mktemp("site") / "site"
-    assert build(out) == 0
+    assert build(out, small_graph) == 0
     return out
 
 
@@ -69,12 +82,28 @@ def test_event_page_at_the_path_of_its_iri(site):
     assert "Lilla istiden" in content and "Osäkerhet" in content
 
 
-def test_every_saying_and_event_has_a_page(site):
-    loaded = load()
+def test_every_saying_and_event_has_a_page(tmp_path, real_graph):
+    """The one test that builds the site from the full real graph."""
+    full = tmp_path / "site"
+    assert build(full) == 0
+    loaded = real_graph
     vb = vocab(loaded.base)
     nodes = set(loaded.data.subjects(RDF.type, vb.Saying)) | set(loaded.data.subjects(RDF.type, vb.WeatherRelatedEvent))
+    assert len(nodes) > 13000
     for node in nodes:
-        assert (site / str(node)[len(BASE):] / "index.html").is_file(), node
+        assert (full / str(node)[len(BASE):] / "index.html").is_file(), node
+
+
+def test_small_graph_holds_what_the_site_tests_need(small_graph):
+    """The selection behind ``site``: every real source, the pages the tests read, and
+    sayings in English, German and French sharing a motif with the Kyndelsmäss saying."""
+    loaded = load(small_graph, small_graph / "shapes")
+    vb = vocab(loaded.base)
+    full_sources = {p.name for p in (GRAPH_DIR / "sources").glob("*.ttl")}
+    assert {p.name for p in (small_graph / "sources").glob("*.ttl")} == full_sources
+    sayings = {str(n).rsplit("/", 1)[1] for n in loaded.data.subjects(RDF.type, vb.Saying)}
+    assert {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, "himmelen-ar-rod-matt-16", "the-sky-is-red-matt-16"} <= sayings
+    assert {p.parent.name for p in (small_graph / "sayings").glob("*/*.ttl")} >= {"sv", "en", "de", "fr"}
 
 
 # --- NFR-LIC-01: credit shown ----------------------------------------------------------
@@ -163,9 +192,9 @@ agent:new a prov:Agent ; rdfs:label "Ny upphovsperson"@sv .
     assert "Fixture source" in about
 
 
-def test_about_page_lists_every_real_source_and_smhi(site):
+def test_about_page_lists_every_real_source_and_smhi(site, small_graph):
     about = read(site / "om-sajten" / "index.html")
-    loaded = load()
+    loaded = load(small_graph, small_graph / "shapes")  # holds every real source file (test_small_graph_holds_what_the_site_tests_need)
     vb = vocab(loaded.base)
     sources = set(loaded.data.subjects(RDF.type, vb.Source))
     for source in sources:
@@ -237,33 +266,33 @@ def tree(root: Path) -> dict[str, bytes]:
     return {p.relative_to(root).as_posix(): p.read_bytes() for p in sorted(root.rglob("*")) if p.is_file()}
 
 
-def test_two_builds_are_byte_identical(tmp_path, site):
+def test_two_builds_are_byte_identical(tmp_path, site, small_graph):
     # The second build reads a copy of the graph from another directory, as a fresh
     # clone would.
     graph_copy = tmp_path / "clone" / "graph"
-    shutil.copytree(GRAPH_DIR, graph_copy)
+    shutil.copytree(small_graph, graph_copy)
     out = tmp_path / "second"
     assert build(out, graph_copy, graph_copy / "shapes") == 0
     assert tree(out) == tree(site)
 
 
-def test_rebuild_replaces_an_earlier_build(tmp_path):
+def test_rebuild_replaces_an_earlier_build(tmp_path, small_graph):
     out = tmp_path / "site"
-    assert build(out) == 0
+    assert build(out, small_graph) == 0
     stale = out / "saying" / "gone" / "index.html"
     stale.parent.mkdir(parents=True)
     stale.write_text("stale", encoding="utf-8")
-    assert build(out) == 0
+    assert build(out, small_graph) == 0
     assert not stale.exists()
     assert (out / MARKER).is_file()
 
 
-def test_refuses_to_replace_a_directory_that_is_not_a_build(tmp_path, capsys):
+def test_refuses_to_replace_a_directory_that_is_not_a_build(tmp_path, capsys, small_graph):
     out = tmp_path / "mine"
     out.mkdir()
     keep = out / "keep.txt"
     keep.write_text("mine", encoding="utf-8")
-    assert build(out) == 2
+    assert build(out, small_graph) == 2
     assert keep.read_text(encoding="utf-8") == "mine"
     assert "refusing" in capsys.readouterr().out
 
@@ -280,9 +309,9 @@ def test_bad_graph_exits_non_zero_and_writes_nothing(tmp_path, capsys):
     assert "no site was built" in printed
 
 
-def test_bad_graph_leaves_an_earlier_build_untouched(tmp_path):
+def test_bad_graph_leaves_an_earlier_build_untouched(tmp_path, small_graph):
     out = tmp_path / "site"
-    assert build(out) == 0
+    assert build(out, small_graph) == 0
     before = tree(out)
     assert build(out, FIXTURES / "attestation-no-locator") == 1
     assert tree(out) == before
@@ -303,11 +332,11 @@ def test_event_dates_in_swedish(value, precision, expected):
     assert event_date(value, precision) == expected
 
 
-def test_swedish_name_uses_folktro_not_lore(site):
+def test_swedish_name_uses_folktro_not_lore(site, small_graph):
     """Builder's decision (2026-12-24): in Swedish, "folktro" replaces "lore". Checks the
     interface text only (site name, header, title suffix, fixed strings), not graph content."""
     assert SITE_NAME == "Väderfolktro & väderhistoria"
-    loaded = load()
+    loaded = load(small_graph, small_graph / "shapes")
     s = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL))
     shell = s.page("x", f"T – {SITE_NAME}", "")
     fixed = shell + s.home_page().split("<section>")[0] + s.not_found_page()
@@ -351,10 +380,6 @@ def test_event_page_says_when_no_saying_shares_a_topic(tmp_path):
 
 
 # --- Story 3.1: day name, date, observable flag, class and review marker on saying pages ----
-
-KYNDELSMASS = "kyndelsmess-to-fruset-korn-och-ruttet-e38f36"
-SJUSOVARE = "som-vadret-ar-sjusofvaredagen-blir-det-eb1b41"
-
 
 def test_kyndelsmass_page_shows_day_name_date_attestation_flag_and_class(site):
     content = read(site / "saying" / KYNDELSMASS / "index.html")
@@ -405,3 +430,100 @@ def test_movable_feast_shows_its_day_name_alone(tmp_path):
     out = tmp_path / "site"
     assert build(out, graph) == 0
     assert "<dt>Dag</dt><dd>Påskdagen</dd>" in read(out / "saying" / "red-sv" / "index.html")
+
+
+# --- Story 3.2: translations, Candlemas variants and attestations in date order -------------
+
+def test_kyndelsmass_page_lists_english_german_and_french_variants_with_swedish(site):
+    """FR-CNT-04 acceptance and matrix row: a Kyndelsmäss page lists English, German and
+    French Candlemas variants, each with its original (tagged) and its Swedish translation."""
+    content = read(site / "saying" / KYNDELSMASS_WINTER / "index.html")
+    assert "<dt>Dag</dt><dd>Kyndelsmäss, 2 februari</dd>" in content
+    section = content.split("<h2>Varianter</h2>", 1)[1].split("</section>", 1)[0]
+    assert '<p class="motif">Motiv: Kyndelsmäss: ' in section  # the shared motif's Swedish label
+    items = section.split("<li>")[1:]
+    for lang, name in (("en", "engelska"), ("de", "tyska"), ("fr", "franska")):
+        item = next(i for i in items if f'<span lang="{lang}">' in i)
+        assert f'<span class="meta">({name})</span>' in item
+        assert '<span class="translation">' in item
+    # and each variant's page lists this saying back (they share the motif)
+    first = re.search(r'href="/(saying/[^"]+)"', items[0]).group(1)
+    assert f'href="/saying/{KYNDELSMASS_WINTER}"' in read(site / first / "index.html")
+
+
+def test_german_page_shows_original_and_swedish_translation(site):
+    """FR-CNT-03 matrix row on the real site: the German original, then the Swedish
+    translation, marked as Claude's and not yet checked by a person."""
+    pages = [p for p in (site / "saying").glob("*/index.html") if 'lang="de"' in read(p).split("<h1>", 1)[1][:200]]
+    assert pages
+    content = read(pages[0])
+    assert re.search(r'<h1><span lang="de">.+</span></h1>\n<p class="translation">.+</p>', content)
+    assert "<dt>Översättning</dt><dd>översatt till svenska av Claude" in content
+    assert "ännu inte granskad av en person" in content
+
+
+def test_attestations_are_listed_in_date_order(tmp_path):
+    """FR-CNT-05 matrix row: a saying with three attestations lists them oldest first."""
+    graph = tmp_path / "graph"
+    shutil.copytree(FIXTURES / "valid", graph)
+    ttl = []
+    for name, year in (("b-1890", 1890), ("c-1650", 1650), ("a-1777", 1777)):
+        ttl.append(f'''
+<https://example.org/vaderlore/attestation/{name}> a <https://example.org/vaderlore/Attestation> ;
+    <https://example.org/vaderlore/attests> <https://example.org/vaderlore/saying/red-sv> ;
+    <https://example.org/vaderlore/hasSource> <https://example.org/vaderlore/source/s> ;
+    <http://www.w3.org/ns/prov#wasDerivedFrom> <https://example.org/vaderlore/source/s> ;
+    <https://example.org/vaderlore/locator> "s. {year}"@sv ;
+    <https://example.org/vaderlore/attestedDate> "{year}"^^<http://www.w3.org/2001/XMLSchema#gYear> ;
+    <https://example.org/vaderlore/originalText> "Belägg från {year}."@sv .
+''')
+    with (graph / "data.ttl").open("a", encoding="utf-8") as f:
+        f.write("".join(ttl))
+    out = tmp_path / "site"
+    assert build(out, graph) == 0
+    content = read(out / "saying" / "red-sv" / "index.html")
+    section = content.split("<h2>Belägg</h2>", 1)[1].split("</section>", 1)[0]
+    years = [int(y) for y in re.findall(r"<dt>År</dt><dd>(\d{4})</dd>", section)]
+    assert len(years) >= 3 and years == sorted(years)
+
+
+# --- a failed final rename keeps the earlier build (Windows, plan change log) ---------------
+
+def test_failed_rename_keeps_the_earlier_site_and_exits_non_zero(tmp_path, capsys, small_graph, monkeypatch):
+    out = tmp_path / "site"
+    assert build(out, small_graph) == 0
+    before = tree(out)
+    real_rename = Path.rename
+    attempts = []
+
+    def refuse_new_site(self, target):
+        if Path(self).name.startswith(".site-") and "-old-" not in Path(self).name:
+            attempts.append(self)
+            raise PermissionError(13, "Access is denied", str(self))
+        return real_rename(self, target)
+
+    monkeypatch.setattr(Path, "rename", refuse_new_site)
+    monkeypatch.setattr(site_module, "RENAME_DELAY", 0)
+    assert build(out, small_graph) == 2
+    assert len(attempts) == site_module.RENAME_ATTEMPTS  # retried briefly
+    assert tree(out) == before  # the earlier build is back, unchanged
+    assert [p.name for p in tmp_path.iterdir()] == ["site"]  # no temporary directory left behind
+    printed = capsys.readouterr().out
+    assert "FAIL could not rename the new site into place" in printed and "the earlier build was kept" in printed
+
+
+def test_rename_succeeds_after_a_brief_permission_error(tmp_path, small_graph, monkeypatch):
+    out = tmp_path / "site"
+    real_rename = Path.rename
+    refused = []
+
+    def refuse_once(self, target):
+        if Path(self).name.startswith(".site-") and not refused:
+            refused.append(self)
+            raise PermissionError(13, "Access is denied", str(self))
+        return real_rename(self, target)
+
+    monkeypatch.setattr(Path, "rename", refuse_once)
+    monkeypatch.setattr(site_module, "RENAME_DELAY", 0)
+    assert build(out, small_graph) == 0
+    assert refused and (out / MARKER).is_file()

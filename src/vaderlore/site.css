@@ -65,6 +65,9 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--
 .kind { margin: 1.5rem 0 0; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.85rem; }
 .story { font-size: 1.15rem; max-width: 38em; }
 .meta { color: var(--muted); }
+.translation { font-style: italic; }
+p.translation { font-size: 1.15rem; margin: -0.5rem 0 1rem; }
+.motif { font-weight: 600; margin: 1rem 0 0.25rem; }
 
 dl { display: grid; grid-template-columns: minmax(7rem, max-content) 1fr; gap: 0.35rem 1rem; margin: 0.75rem 0; }
 dt { font-weight: 600; }

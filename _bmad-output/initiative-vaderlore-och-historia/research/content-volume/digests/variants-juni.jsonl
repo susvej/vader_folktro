@@ -1,0 +1,73 @@
+{"motif": "jun-nikodemus-vackert-valsignat-ar", "anchor": "--06-01", "label": "Fortunatus: vackert väder ger ett välsignat år", "unique_ids": ["u10095", "u10751", "u12421"]}
+{"motif": "jun-medardus-regn-varar-veckor", "anchor": "--06-08", "label": "Salomon: regn på Medardus varar i veckor", "unique_ids": ["u00462", "u00464", "u00466", "u03336", "u03684", "u04713", "u07336", "u07681", "u07683", "u08545", "u08546", "u10070", "u10071", "u10072", "u10073", "u10754", "u10758", "u10759", "u11973"]}
+{"motif": "jun-medardus-vackert-gott-ar-regn-skadar", "anchor": "--06-08", "label": "Salomon: vackert väder ger gott år, regn minskar skörden", "unique_ids": ["u00467", "u03336", "u07386", "u07682", "u07683", "u10753", "u10754", "u10755", "u10756", "u11827"]}
+{"motif": "jun-medardus-vadret-varar-veckor", "anchor": "--06-08", "label": "Medardus: vädret på Medardus består i fyra till sex veckor", "unique_ids": ["u00465", "u00468", "u00788", "u08544", "u10068", "u10069", "u10760", "u11833"]}
+{"motif": "jun-medardus-vadret-ger-skordevader", "anchor": "--06-08", "label": "Medardus: vädret på Medardus visar vädret vid skörden", "unique_ids": ["u00463", "u01069", "u02435", "u03176", "u08543"]}
+{"motif": "jun-medardus-regn-skadar-vinet", "anchor": "--06-08", "label": "Medardus: regn på Medardus skadar vinet", "unique_ids": ["u11829", "u11830", "u11831"]}
+{"motif": "jun-medardus-regn-skadar-boskapen", "anchor": "--06-08", "label": "Medardus: regn på Medardus skadar boskapen", "unique_ids": ["u10757", "u12063"]}
+{"motif": "jun-barnabas-lien-i-graset", "anchor": "--06-11", "label": "Barnabas: dags att slå gräset med lien", "unique_ids": ["u04714", "u08551", "u08552", "u12758"]}
+{"motif": "jun-barnabas-langsta-dagen", "anchor": "--06-11", "label": "Barnabas: den längsta dagen, solen vänder", "unique_ids": ["u04715", "u08551", "u10078", "u11363"]}
+{"motif": "jun-barnabas-regn-ger-druvor", "anchor": "--06-11", "label": "Barnabas: regn ger god druvskörd", "unique_ids": ["u02429", "u08553", "u11364"]}
+{"motif": "jun-barnabas-morgonregn-vita-druvor", "anchor": "--06-11", "label": "Barnabas: morgonregn fördärvar de vita druvorna", "unique_ids": ["u10075", "u10763"]}
+{"motif": "jun-barnabas-druvan-kommer", "anchor": "--06-11", "label": "Barnabas: druvan kommer och mognar", "unique_ids": ["u10076", "u14807"]}
+{"motif": "jun-eskil-regn-skadligt", "anchor": "--06-12", "label": "Eskil: regn på Eskilsdagen skadar grödan", "unique_ids": ["u03686", "u13436"]}
+{"motif": "jun-eskil-jarnnatterna-borjar", "anchor": "--06-12", "label": "Eskil: järnnätterna med frost börjar", "unique_ids": ["u03687", "u06712"]}
+{"motif": "jun-vitus-regn-skadar-saden", "anchor": "--06-15", "label": "Vitus: regn skadar kornet, havren och rågen", "unique_ids": ["u00600", "u02426", "u08562", "u10084", "u10085", "u12336", "u12918", "u14479"]}
+{"motif": "jun-vitus-tiden-skiftar", "anchor": "--06-15", "label": "Vitus: tiden skiftar och lövet ställer sig", "unique_ids": ["u08555", "u10086", "u10087", "u12333", "u12335", "u14861"]}
+{"motif": "jun-vitus-naktergalen-tystnar", "anchor": "--06-15", "label": "Vitus: näktergalen och fåglarna tystnar", "unique_ids": ["u00601", "u00604", "u00605", "u10088", "u10768"]}
+{"motif": "jun-vitus-regn-fruktbart-ar", "anchor": "--06-15", "label": "Vitus: regn ger ett fruktbart år", "unique_ids": ["u03688", "u08561", "u10083", "u12338"]}
+{"motif": "jun-vitus-vackert-gott-ar", "anchor": "--06-15", "label": "Vitus: vackert väder ger gott år", "unique_ids": ["u00606", "u00607", "u01139", "u14478"]}
+{"motif": "jun-vitus-regn-skadar-druvorna", "anchor": "--06-15", "label": "Vitus: regn fördärvar druvorna", "unique_ids": ["u10081", "u10082", "u10720", "u10767"]}
+{"motif": "jun-vitus-medfor-regn", "anchor": "--06-15", "label": "Vitus: Vitusdagen för med sig regn", "unique_ids": ["u03689", "u07348", "u13702"]}
+{"motif": "jun-vitus-regn-trettio-dagar", "anchor": "--06-15", "label": "Vitus: regn på Vitus varar i trettio dagar", "unique_ids": ["u02432", "u10766", "u12065"]}
+{"motif": "jun-vitus-flugorna-kommer", "anchor": "--06-15", "label": "Vitus: flugorna kommer", "unique_ids": ["u08556", "u12337"]}
+{"motif": "jun-justina-faglarna-tystnar", "anchor": "--06-16", "label": "Tychon: fåglarna tystnar", "unique_ids": ["u10089", "u10770"]}
+{"motif": "jun-botolf-regn-ger-skord", "anchor": "--06-17", "label": "Botolf: regn på Botolfsdagen ger god skörd", "unique_ids": ["u03690", "u07968", "u07969"]}
+{"motif": "jun-gervasius-regn-fyrtio-dagar", "anchor": "--06-19", "label": "Gervasius: regn varar i fyrtio dagar", "unique_ids": ["u07671", "u10091"]}
+{"motif": "jun-solstandet-vadret-till-mikael", "anchor": "--06-21", "label": "Sommarsolståndet: vädret kring solståndet råder till Mikaelsdagen", "unique_ids": ["u03571", "u07236", "u10098"]}
+{"motif": "jun-midsommarafton-regnar-varje-ar", "anchor": "--06-23", "label": "Midsommarafton: det regnar varje år", "unique_ids": ["u10101", "u10771"]}
+{"motif": "jun-midsommar-regn-skadar-skorden", "anchor": "--06-24", "label": "Midsommardagen: regn skadar skörden", "unique_ids": ["u00303", "u00309", "u00321", "u00562", "u00670", "u00861", "u02265", "u04424", "u04718", "u10099", "u10102", "u10103", "u10775", "u10776", "u10777", "u14123"]}
+{"motif": "jun-midsommar-regn-skadar-notterna", "anchor": "--06-24", "label": "Midsommardagen: regn fördärvar hasselnötterna", "unique_ids": ["u00324", "u00922", "u02422", "u03347", "u03693", "u04717", "u04718", "u07674", "u08568", "u08569", "u10097", "u10774", "u12818", "u12913", "u14122"]}
+{"motif": "jun-midsommar-regn-varar-lange", "anchor": "--06-24", "label": "Midsommardagen: regn varar i veckor", "unique_ids": ["u00311", "u00312", "u00313", "u01054", "u03569", "u03693", "u10099", "u10772", "u10774", "u12822"]}
+{"motif": "jun-midsommar-be-om-regn-fore", "anchor": "--06-24", "label": "Midsommardagen: be om regn före, efteråt kommer det ändå", "unique_ids": ["u00318", "u00319", "u02547", "u03447", "u08563", "u08564", "u08565", "u11618"]}
+{"motif": "jun-midsommar-goken-efter-dyr-tid", "anchor": "--06-24", "label": "Midsommardagen: gal göken efter midsommar blir det dyr tid", "unique_ids": ["u00306", "u01378", "u05766", "u08576", "u11617"]}
+{"motif": "jun-midsommar-dagarna-kortas", "anchor": "--06-24", "label": "Midsommardagen: dagarna börjar bli kortare", "unique_ids": ["u00320", "u03025", "u10080", "u11613", "u11616"]}
+{"motif": "jun-midsommar-beromma-inte-saden", "anchor": "--06-24", "label": "Midsommardagen: beröm inte säden före midsommar", "unique_ids": ["u02423", "u02546", "u07897", "u08566", "u08567"]}
+{"motif": "jun-midsommar-regn-vat-skordetid", "anchor": "--06-24", "label": "Midsommardagen: regn ger våt skördetid", "unique_ids": ["u00304", "u00307", "u00310", "u03693", "u11621"]}
+{"motif": "jun-midsommar-regn-gott-skordear", "anchor": "--06-24", "label": "Midsommardagen: regn ger gott skördeår, torka dåligt", "unique_ids": ["u03694", "u06653", "u07130", "u11972"]}
+{"motif": "jun-midsommar-regn-fore-ar-gott", "anchor": "--06-24", "label": "Midsommardagen: regn före midsommar är bra för bonden", "unique_ids": ["u00316", "u03491", "u12820"]}
+{"motif": "jun-midsommar-frost-ingen-groda", "anchor": "--06-24", "label": "Midsommardagen: frost vid midsommar ger ingen gröda", "unique_ids": ["u07159", "u07160"]}
+{"motif": "jun-midsommar-vadret-fyra-veckor", "anchor": "--06-24", "label": "Midsommardagen: vädret kring midsommar råder i fyra veckor", "unique_ids": ["u00314", "u07389"]}
+{"motif": "jun-midsommar-goken-dagar-efter-mikael", "anchor": "--06-24", "label": "Midsommardagen: gökens dagar efter midsommar ger milda dagar efter Mikael", "unique_ids": ["u10104", "u10778"]}
+{"motif": "jun-midsommar-rhen-lagt-dalig-vin", "anchor": "--06-24", "label": "Midsommardagen: lågt vatten i Rhen ger surt eller dyrt vin", "unique_ids": ["u08574", "u14121"]}
+{"motif": "jun-midsommar-regn-ger-moss", "anchor": "--06-24", "label": "Midsommardagen: regn ger möss", "unique_ids": ["u11614", "u11623"]}
+{"motif": "jun-midsommar-skogen-haller-regnet", "anchor": "--06-24", "label": "Midsommardagen: före midsommar håller skog och buske regnet borta", "unique_ids": ["u11612", "u11622"]}
+{"motif": "jun-midsommar-wisla-oversvammas", "anchor": "--06-24", "label": "Midsommardagen: floden Wisła svämmar över", "unique_ids": ["u00561", "u00669"]}
+{"motif": "jun-sjusovare-regn-sju-veckor", "anchor": "--06-27", "label": "Sjusovaredagen: regn på sjusovaredagen varar i sju veckor", "unique_ids": ["u02261", "u07964", "u08577", "u12197"]}
+{"motif": "jun-sjusovare-vadret-sju-veckor", "anchor": "--06-27", "label": "Sjusovaredagen: vädret på sjusovaredagen råder i sju veckor", "unique_ids": ["u00789", "u08578"]}
+{"motif": "jun-petrusafton-regn-minskar-vinet", "anchor": "--06-28", "label": "Petrusafton: regn kvällen före Petrus minskar vinet till en tredjedel", "unique_ids": ["u07691", "u10105"]}
+{"motif": "jun-petrus-regn-varar-lange", "anchor": "--06-29", "label": "Petrus: regn på Petrus varar länge", "unique_ids": ["u00506", "u07031", "u07689", "u08579", "u10106", "u12100"]}
+{"motif": "jun-petrus-vackert-gott-ar", "anchor": "--06-29", "label": "Petrus: vackert väder ger gott år", "unique_ids": ["u00505", "u08584", "u08585", "u10787"]}
+{"motif": "jun-petrus-regn-ar-valgorande", "anchor": "--06-29", "label": "Petrus: regn vid Persmäss är mycket värt", "unique_ids": ["u03695", "u13645"]}
+{"motif": "jun-petrus-roten-ruttnar", "anchor": "--06-29", "label": "Petrus: sädens rot ruttnar", "unique_ids": ["u02425", "u08582"]}
+{"motif": "jun-petrus-graater-alltid", "anchor": "--06-29", "label": "Petrus: det regnar nästan alltid på Petrus", "unique_ids": ["u10783", "u10784"]}
+{"motif": "jun-juni-som-december", "anchor": "juni", "label": "Juni: som vädret är i juni blir det i december", "unique_ids": ["u00203", "u03568", "u08124", "u08542", "u10057", "u13552", "u13691"]}
+{"motif": "jun-juni-nordanvind-ger-sad", "anchor": "juni", "label": "Juni: nordanvind i juni ger god säd", "unique_ids": ["u02430", "u03567", "u03570", "u04709", "u08538", "u10058", "u11640"]}
+{"motif": "jun-juni-aska-ger-skord", "anchor": "juni", "label": "Juni: åska i juni ger god skörd", "unique_ids": ["u00204", "u01012", "u03566", "u03909", "u08536", "u08537", "u10749"]}
+{"motif": "jun-juni-jarnnatter-frost", "anchor": "juni", "label": "Juni: järnnätter med frost infaller i juni", "unique_ids": ["u07318", "u13471", "u13472", "u13780", "u13823"]}
+{"motif": "jun-juni-regnig-ger-god-skord", "anchor": "juni", "label": "Juni: regnig juni ger god skörd", "unique_ids": ["u02434", "u04708", "u10064", "u10746", "u12770"]}
+{"motif": "jun-juni-fuktig-varm-bra", "anchor": "juni", "label": "Juni: fuktig och varm juni gör inte bonden fattig", "unique_ids": ["u02428", "u04707", "u08531", "u11636", "u11637"]}
+{"motif": "jun-juni-regn-ibland-valsignelse", "anchor": "juni", "label": "Juni: regn då och då ger rik välsignelse", "unique_ids": ["u08533", "u10059", "u11386", "u12768", "u12769"]}
+{"motif": "jun-juni-kall-vat-forstor-aret", "anchor": "juni", "label": "Juni: kall och våt juni fördärvar året", "unique_ids": ["u02427", "u08530", "u08535", "u10061", "u12831"]}
+{"motif": "jun-juni-skaran-i-naven", "anchor": "juni", "label": "Juni: dags att ta skäran i hand", "unique_ids": ["u08541", "u10065", "u10066", "u10067"]}
+{"motif": "jun-juni-aska-skada-sjukdom", "anchor": "juni", "label": "Juni: åska i juni bådar skada och sjukdom", "unique_ids": ["u01012", "u03909", "u10750"]}
+{"motif": "jun-juni-for-vat-tommer-ladan", "anchor": "juni", "label": "Juni: för våt juni tömmer lada och fat", "unique_ids": ["u08533", "u10059", "u11384"]}
+{"motif": "jun-juni-torr-ofruktbart-ar", "anchor": "juni", "label": "Juni: torr juni ger ett ofruktbart år", "unique_ids": ["u08532", "u10059", "u11639"]}
+{"motif": "jun-juni-vat-maj-vat-juni", "anchor": "juni", "label": "Juni: på våt maj följer våt juni och sommar", "unique_ids": ["u00202", "u03565"]}
+{"motif": "jun-juni-aska-regnig-sommar", "anchor": "juni", "label": "Juni: åska i juni ger regnig eller mulen sommar", "unique_ids": ["u03566", "u11635"]}
+{"motif": "jun-juni-het-kall-februari", "anchor": "juni", "label": "Juni: hetta i juni ger köld i februari", "unique_ids": ["u02431", "u04711"]}
+{"motif": "jun-juni-torr-ger-gott-vin", "anchor": "juni", "label": "Juni: torr och het juni ger gott vin", "unique_ids": ["u08529", "u12830"]}
+{"motif": "jun-juni-lagom-ger-overflod", "anchor": "juni", "label": "Juni: växlande väder i juni ger överflöd", "unique_ids": ["u08534", "u10060"]}
+{"motif": "jun-juni-vat-torr-september", "anchor": "juni", "label": "Juni: våt juni ger torr september", "unique_ids": ["u04712", "u08492"]}
+{"motif": "jun-juni-gor-hoet", "anchor": "juni", "label": "Juni: juni gör höet", "unique_ids": ["u08540", "u10745"]}
+{"motif": "jun-juni-vinet-blommar-fullmane", "anchor": "juni", "label": "Juni: blommar vinet vid fullmåne blir bären stora", "unique_ids": ["u08539", "u11633"]}

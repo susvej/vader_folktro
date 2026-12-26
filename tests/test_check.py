@@ -9,7 +9,7 @@ import shutil
 
 import pytest
 from rdflib import RDF, Graph, Literal, Namespace, URIRef
-from rdflib.namespace import DCTERMS, PROV, SKOS
+from rdflib.namespace import DCTERMS, PROV, RDFS, SKOS
 
 from vaderlore.check import EDTF, check, check_graph, edtf_form, main
 from vaderlore.graph import (
@@ -111,7 +111,6 @@ def test_attestation_without_a_year_passes():
     [
         ("attestation-no-locator", ":locator"),
         ("attestation-no-original", ":originalText"),
-        ("attestation-no-swedish", ":swedishText"),
     ],
 )
 def test_incomplete_attestation_fails_naming_the_node(fixture, missing):
@@ -120,11 +119,93 @@ def test_incomplete_attestation_fails_naming_the_node(fixture, missing):
     assert any(missing in p.message for p in problems)
 
 
+# --- Story 3.2: translations on sayings, variant links -----------------------------------
+
+def test_attestation_with_an_english_original_and_no_translation_passes():
+    """Story 3.2 moved the translation rule to the saying: the attestation keeps only its
+    verbatim original (its saying carries the translation)."""
+    assert run("attestation-no-swedish") == []
+
+
+def test_translation_inside_the_original_literal_fails_naming_the_saying():
+    """NFR-LANG-02 matrix row: a German saying whose :hasText holds both the original and
+    the Swedish, with no separate :swedishText @sv, fails the check, naming the saying."""
+    problems = run("saying-translation-in-original")
+    assert failing_nodes(problems) == {"saying:lichtmess-de"}
+    assert any(":swedishText" in p.message for p in problems)
+    assert main([str(FIXTURES / "saying-translation-in-original"), "--shapes", str(SHAPES)]) == 1
+
+
+def test_non_swedish_saying_needs_its_translator_and_one_translation():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    en = iri(loaded, "saying/red-en")
+    loaded.data.remove((en, v.translatedBy, None))
+    assert failing_nodes(check_graph(loaded)) == {"saying:red-en"}
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.add((en, v.swedishText, Literal("Himlen är röd.", lang="sv")))
+    assert failing_nodes(check_graph(loaded)) == {"saying:red-en"}
+    loaded = load(FIXTURES / "valid", SHAPES)
+    loaded.data.set((en, v.swedishText, Literal("Red sky.", lang="en")))
+    assert failing_nodes(check_graph(loaded)) == {"saying:red-en"}
+
+
+def test_sayings_sharing_a_labelled_motif_pass():
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    motif = iri(loaded, "motif/rod-himmel")
+    loaded.data.add((motif, RDF.type, v.Motif))
+    loaded.data.add((motif, RDFS.label, Literal("Röd himmel: väderomslag", lang="sv")))
+    for s in ("saying/red-en", "saying/red-sv"):
+        loaded.data.add((iri(loaded, s), v.hasMotif, motif))
+    assert check_graph(loaded) == []
+
+
+def test_saying_linked_to_an_undeclared_motif_fails_naming_the_saying():
+    """FR-CNT-04 matrix row: :hasMotif to a node that is not a declared :Motif fails."""
+    loaded = load(FIXTURES / "valid", SHAPES)
+    v = vocab(loaded.base)
+    loaded.data.add((iri(loaded, "saying/red-sv"), v.hasMotif, iri(loaded, "motif/nowhere")))
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"saying:red-sv"}
+    assert any(":hasMotif" in p.message for p in problems)
+
+
+def test_motif_without_a_swedish_label_fails_naming_the_motif():
+    """FR-CNT-04 matrix row: a :Motif with no label, or only a non-Swedish one, fails."""
+    for labels in ([], [Literal("Red sky", lang="en")]):
+        loaded = load(FIXTURES / "valid", SHAPES)
+        v = vocab(loaded.base)
+        motif = iri(loaded, "motif/rod-himmel")
+        loaded.data.add((motif, RDF.type, v.Motif))
+        for lab in labels:
+            loaded.data.add((motif, RDFS.label, lab))
+        loaded.data.add((iri(loaded, "saying/red-sv"), v.hasMotif, motif))
+        problems = check_graph(loaded)
+        assert failing_nodes(problems) == {f"<{motif}>"}, problems
+        assert any("Swedish rdfs:label" in p.message for p in problems)
+
+
+def test_real_non_swedish_sayings_carry_one_swedish_translation_by_claude(real_graph):
+    """FR-CNT-03 on the real graph: every saying whose text is not Swedish has exactly one
+    :swedishText @sv and :translatedBy; imported ones are by Claude and not yet checked."""
+    loaded = real_graph
+    g, v = loaded.data, vocab(loaded.base)
+    claude = URIRef(loaded.base + "agent/claude")
+    other = [s for s in g.subjects(RDF.type, v.Saying)
+             if {t.language for t in g.objects(s, v.hasText)} != {"sv"}]
+    assert len(other) > 100  # the Candlemas tracer alone brings 188
+    for saying in other:
+        sv = list(g.objects(saying, v.swedishText))
+        assert len(sv) == 1 and sv[0].language == "sv", saying
+        assert g.value(saying, v.translatedBy) == claude, saying
+        assert g.value(saying, v.translationCheckedBy) is None
+
+
 # --- The real graph and the verify case --------------------------------------------------
 
 def test_real_graph_passes(capsys):
-    assert check() == []
-    assert main([]) == 0
+    assert main([]) == 0  # exit 0 only when the real graph has no problem (check() == [])
     out = capsys.readouterr().out
     m = re.match(r"OK: (\d+) sayings, (\d+) attestations, ", out)
     assert m, out
@@ -133,16 +214,18 @@ def test_real_graph_passes(capsys):
     assert ", 3 verdicts, 17 events, 2 climate periods" in out
 
 
-def test_real_graph_variants_are_symmetric():
-    loaded = load()
+def test_real_graph_variants_are_symmetric(real_graph):
+    loaded = real_graph
     en = iri(loaded, "saying/the-sky-is-red-matt-16")
     sv = iri(loaded, "saying/himmelen-ar-rod-matt-16")
     assert variants_of(loaded.data, en) == {sv}
 
 
-def test_verify_case_removing_english_licence_still_passes():
-    """Since story 3.1 an attestation's licence is optional (plan change log, 2026-12-25)."""
-    loaded = load()
+def test_verify_case_removing_english_licence_still_passes(small_graph):
+    """Since story 3.1 an attestation's licence is optional (plan change log, 2026-12-25).
+    On the small copy of the real graph (it holds the verify case), as checking a changed
+    full graph takes most of a minute."""
+    loaded = load(small_graph)
     english = iri(loaded, "attestation/the-sky-is-red-matt-16-kjv")
     licences = list(loaded.data.triples((english, DCTERMS.license, None)))
     assert len(licences) == 1
@@ -158,8 +241,8 @@ def test_cli_exits_1_and_prints_the_failing_node(capsys):
 
 # --- One place for the IRI base ----------------------------------------------------------
 
-def test_base_can_be_swapped_at_load():
-    loaded = load(base="https://vaderlore.example.se/")
+def test_base_can_be_swapped_at_load(small_graph):
+    loaded = load(small_graph, base="https://vaderlore.example.se/")
     en = URIRef("https://vaderlore.example.se/saying/the-sky-is-red-matt-16")
     sv = URIRef("https://vaderlore.example.se/saying/himmelen-ar-rod-matt-16")
     assert en in set(loaded.data.subjects())
@@ -193,9 +276,9 @@ def test_non_turtle_file_under_graph_fails_naming_the_file(tmp_path):
     assert [(p.node, p.rule) for p in problems] == [(str(stray.resolve()), "turtle-only")]
 
 
-def test_shapes_are_not_loaded_as_content_with_a_relative_path(monkeypatch):
-    monkeypatch.chdir(GRAPH_DIR.parent)
-    loaded = load("graph", SHAPES)
+def test_shapes_are_not_loaded_as_content_with_a_relative_path(monkeypatch, small_graph):
+    monkeypatch.chdir(small_graph.parent)  # the small graph: a copy of the real graph's layout
+    loaded = load("graph", small_graph / "shapes")  # relative graph, absolute shapes inside it
     assert len(loaded.shapes) > 0
     sh_node_shape = URIRef("http://www.w3.org/ns/shacl#NodeShape")
     assert not set(loaded.data.subjects(None, sh_node_shape))
@@ -413,8 +496,8 @@ def _sh_in_values(loaded, path_local):
     raise AssertionError(f"no sh:in for :{path_local}")
 
 
-def test_verdict_scale_has_exactly_the_four_values():
-    loaded = load()
+def test_verdict_scale_has_exactly_the_four_values(real_graph):
+    loaded = real_graph
     values = _scheme_members(loaded, "scheme/verdict-values")
     labels = {str(label) for c in values for label in loaded.data.objects(c, SKOS.prefLabel)
               if label.language == "sv"}
@@ -433,8 +516,8 @@ def test_verdict_scale_has_exactly_the_four_values():
         ("scheme/calendars", "hasCalendar", 3),
     ],
 )
-def test_shapes_allow_exactly_the_scheme_concepts(scheme, path, size):
-    loaded = load()
+def test_shapes_allow_exactly_the_scheme_concepts(scheme, path, size, real_graph):
+    loaded = real_graph
     members = _scheme_members(loaded, scheme)
     assert len(members) == size
     assert _sh_in_values(loaded, path) == members
@@ -445,8 +528,8 @@ def test_shapes_allow_exactly_the_scheme_concepts(scheme, path, size):
 
 # --- The verify case (story 2.3) -----------------------------------------------------------
 
-def test_verify_case_red_sky_sayings_carry_their_verdicts():
-    loaded = load()
+def test_verify_case_red_sky_sayings_carry_their_verdicts(real_graph, small_graph):
+    loaded = real_graph
     conditions = {"vid västliga vindar", "på mellanbreddgrader"}
     en = iri(loaded, "saying/the-sky-is-red-matt-16")
     sv = iri(loaded, "saying/himmelen-ar-rod-matt-16")
@@ -478,25 +561,27 @@ def test_verify_case_red_sky_sayings_carry_their_verdicts():
     for verdict in (verdicts_of(loaded.data, en) - {external_iri}) | {sv_verdict}:
         assert loaded.data.value(verdict, PROV.wasDerivedFrom) == external_iri
         assert loaded.data.value(verdict, v.hasTier) is None
-    assert check_graph(loaded) == []
+    # The full real graph passing is test_real_graph_passes; the small graph holds the
+    # Matt. 16 sayings and verdicts.
+    assert check_graph(load(small_graph, small_graph / "shapes")) == []
 
 
-def test_real_sayings_carry_no_ordagrant_or_testbart_until_tested():
-    loaded = load()
+def test_real_sayings_carry_no_ordagrant_or_testbart_until_tested(real_graph):
+    loaded = real_graph
     v = vocab(loaded.base)
     assert not set(loaded.data.subject_objects(v.literalClaim))
     assert not set(loaded.data.subject_objects(v.testableClaim))
 
 
-def test_verify_case_removing_only_the_tier_confirmation_passes():
-    loaded = load()
+def test_verify_case_removing_only_the_tier_confirmation_passes(small_graph):
+    loaded = load(small_graph)
     external = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
     loaded.data.remove((external, vocab(loaded.base).tierConfirmedBy, None))
     assert check_graph(loaded) == []
 
 
-def test_verify_case_removing_tier_proposer_and_confirmation_fails_naming_the_verdict():
-    loaded = load()
+def test_verify_case_removing_tier_proposer_and_confirmation_fails_naming_the_verdict(small_graph):
+    loaded = load(small_graph)
     v = vocab(loaded.base)
     external = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
     loaded.data.remove((external, v.tierConfirmedBy, None))
@@ -802,8 +887,8 @@ def test_attestation_of_a_source_fails_naming_the_attestation():
 
 # --- The verify case (story 2.4) -------------------------------------------------------------
 
-def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_evidence(capsys):
-    loaded = load()
+def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_evidence(capsys, real_graph, small_graph):
+    loaded = real_graph
     v = vocab(loaded.base)
     event = iri(loaded, "event/1658-crossing-of-the-belts")
     assert event_summary(loaded, event) == {
@@ -824,13 +909,15 @@ def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_eviden
     assert local(loaded, loaded.data.value(context, v.citedSource)) == "source/bengtsson-2017-vatten"
     assert loaded.data.value(context, v.uncertainty).language == "sv"
 
-    assert check_graph(loaded) == []
-    assert main([]) == 0
+    # The full real graph passing is test_real_graph_passes; the small graph holds every
+    # event file of the real graph, so the check and its event count are run on it.
+    assert check_graph(load(small_graph)) == []
+    assert main([str(small_graph), "--shapes", str(small_graph / "shapes")]) == 0
     assert "17 events" in capsys.readouterr().out
 
 
-def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event():
-    loaded = load()
+def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event(small_graph):
+    loaded = load(small_graph)
     context = iri(loaded, "climate-context/1658-crossing-of-the-belts-little-ice-age")
     loaded.data.remove((context, vocab(loaded.base).citedSource, None))
     assert failing_nodes(check_graph(loaded)) == {"event:1658-crossing-of-the-belts"}
@@ -880,22 +967,29 @@ def test_reviewed_by_a_software_agent_fails_naming_the_saying():
     assert failing_nodes(check_graph(loaded)) == {"saying:red-sv"}
 
 
-def test_real_imported_sayings_each_have_a_class_flag_and_located_attestation():
+def test_real_imported_sayings_each_have_a_class_flag_and_located_attestation(real_graph):
     """FR-TST-06, FR-CNT-06, FR-CNT-05, FR-CNT-01 on the real graph: every imported saying has
     one class, one flag, its text @sv, and attestations with a locator and @sv original."""
-    loaded = load()
+    loaded = real_graph
     g, v = loaded.data, vocab(loaded.base)
     imported = [s for s in g.subjects(RDF.type, v.Saying) if g.value(s, v.extractedBy) is not None]
-    assert len(imported) >= 2644  # 2,644 in story 3.1; story 3.4 and later only add
+    swedish = [s for s in imported if {t.language for t in g.objects(s, v.hasText)} == {"sv"}]
+    assert len(swedish) >= 2644  # 2,644 in story 3.1; story 3.4 and later only add
     for saying in imported:
         assert len(list(g.objects(saying, v.hasTestabilityClass))) == 1
         assert len(list(g.objects(saying, v.observable))) == 1
-        assert {t.language for t in g.objects(saying, v.hasText)} == {"sv"}
+        (lang,) = {t.language for t in g.objects(saying, v.hasText)}  # FR-CNT-01: one tagged text
         atts = list(g.subjects(v.attests, saying))
         assert atts
+        originals = set()
         for att in atts:
             assert g.value(att, v.locator) is not None
-            assert g.value(att, v.originalText).language == "sv"
+            originals.add(g.value(att, v.originalText).language)
+        assert None not in originals
+        if lang == "sv":  # story 3.1: Swedish sayings have only Swedish originals
+            assert originals == {"sv"}
+        else:  # story 3.2: the text's language is that of its main attestation
+            assert lang in originals
 
 
 def test_attestation_licence_given_as_a_literal_fails_naming_the_attestation():

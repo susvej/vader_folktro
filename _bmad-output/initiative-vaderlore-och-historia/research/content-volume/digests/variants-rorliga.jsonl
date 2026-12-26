@@ -1,0 +1,101 @@
+{"motif": "rorlig-fastlagen-klar-gott-sadesar", "anchor": "Fastlagen", "label": "Fastlagen: klar och solig fastlag ger god säd och skörd", "unique_ids": ["u02542", "u03516", "u09775", "u09777", "u09784", "u11436"]}
+{"motif": "rorlig-fastlagen-sol-som-hela-fastan", "anchor": "Fastlagen", "label": "Fastlagen: så mycket solen skiner då, så skiner den hela fastan", "unique_ids": ["u00853", "u00910", "u04790", "u09779", "u12280"]}
+{"motif": "rorlig-fastlagen-tidig-sol-tidig-sadd", "anchor": "Fastlagen", "label": "Fastlagen: går solen upp tidigt lyckas den tidiga sådden", "unique_ids": ["u00911", "u03384", "u03517", "u09773", "u09774"]}
+{"motif": "rorlig-fastlagen-langa-istappar-langt-lin", "anchor": "Fastlagen", "label": "Fastlagen: långa istappar ger långt lin", "unique_ids": ["u03520", "u07239", "u09780"]}
+{"motif": "rorlig-fastlagen-vadret-rader-fastan-ut", "anchor": "Fastlagen", "label": "Fastlagen: vädret den dagen råder fastan ut", "unique_ids": ["u10608", "u13648"]}
+{"motif": "rorlig-fastlagen-aska-vind-och-overflod", "anchor": "Fastlagen", "label": "Fastlagen: åska på fettisdagen ger vind och överflöd", "unique_ids": ["u04791", "u09778"]}
+{"motif": "rorlig-fastan-sen-fasta-lang-kyla", "anchor": "Fastan", "label": "Fastan: sen fasta ger lång kyla och vinter", "unique_ids": ["u04793", "u07539", "u10614"]}
+{"motif": "rorlig-fastan-torr-fasta-gott-ar", "anchor": "Fastan", "label": "Fastan: torr fasta ger gott år", "unique_ids": ["u02537", "u09781"]}
+{"motif": "rorlig-forsta-fastesondagen-vinden-hela-aret", "anchor": "Första söndagen i fastan", "label": "Första söndagen i fastan: den starkaste vinden då råder hela året", "unique_ids": ["u07715", "u10615"]}
+{"motif": "rorlig-askonsdagen-vadret-hela-fastan", "anchor": "Askonsdagen", "label": "Askonsdagen: som vädret är då blir det hela fastan", "unique_ids": ["u00776", "u02485", "u03815", "u04792", "u09783"]}
+{"motif": "rorlig-palmsondagen-klar-gott-ar", "anchor": "Palmsöndagen", "label": "Palmsöndagen: klart väder ger god växt och gott år", "unique_ids": ["u00916", "u02541", "u03388", "u03814", "u07911", "u08967", "u08968", "u13447", "u13658"]}
+{"motif": "rorlig-palmsondagen-regn-palmer-eller-pask", "anchor": "Palmsöndagen", "label": "Palmsöndagen: regnar det inte på palmerna så regnar det på påskäggen", "unique_ids": ["u08975", "u09963", "u09964", "u09965", "u12936"]}
+{"motif": "rorlig-palmsondagen-vinden-rader-sommaren", "anchor": "Palmsöndagen", "label": "Palmsöndagen: vinden den dagen råder hela sommaren", "unique_ids": ["u07293", "u10619", "u10620"]}
+{"motif": "rorlig-palmsondagen-vader-ater-vid-skorden", "anchor": "Palmsöndagen", "label": "Palmsöndagen: som vädret på palmerna, så vid skörden", "unique_ids": ["u08970", "u08971", "u10617"]}
+{"motif": "rorlig-palmsondagen-klar-torr-fin-sommar", "anchor": "Palmsöndagen", "label": "Palmsöndagen: klart och soligt ger fin och torr sommar", "unique_ids": ["u03813", "u07245"]}
+{"motif": "rorlig-palmsondagen-svalan-kommer", "anchor": "Palmsöndagen", "label": "Palmsöndagen: svalan kommer och flyger vid korsmässan", "unique_ids": ["u08905", "u08976"]}
+{"motif": "rorlig-dymmelveckan-vata-dagar-manga-grater", "anchor": "Dymmelveckan", "label": "Dymmelveckan: våta dymmeldagar får många att gråta", "unique_ids": ["u13137", "u13291"]}
+{"motif": "rorlig-paskveckan-alltid-ruskigt", "anchor": "Påskveckan", "label": "Påskveckan: det blir alltid ruskigt väder kring påsk", "unique_ids": ["u10624", "u13327", "u13345", "u13665"]}
+{"motif": "rorlig-langfredagen-regn-torr-sommar", "anchor": "Långfredagen", "label": "Långfredagen: regn ger torr sommar och törstigt år", "unique_ids": ["u00593", "u06740", "u08978", "u08979", "u08980", "u08987", "u10627", "u10629", "u12070", "u13550"]}
+{"motif": "rorlig-langfredagen-regn-svart-ar", "anchor": "Långfredagen", "label": "Långfredagen: regn ger dåligt år och nöd", "unique_ids": ["u06137", "u06219", "u06237", "u06673", "u06926", "u08981", "u13303", "u13527"]}
+{"motif": "rorlig-langfredagen-regn-fruktbart-ar", "anchor": "Långfredagen", "label": "Långfredagen: regn ger fruktbart år", "unique_ids": ["u00595", "u00596", "u02507", "u02535", "u08980", "u11388", "u13634"]}
+{"motif": "rorlig-langfredagen-klar-gott-ar", "anchor": "Långfredagen", "label": "Långfredagen: vackert väder ger gott år", "unique_ids": ["u03818", "u07359", "u08982"]}
+{"motif": "rorlig-langfredagen-regn-skrapas-ur-jorden", "anchor": "Långfredagen", "label": "Långfredagen: regnet måste krafsas upp droppe för droppe", "unique_ids": ["u10626", "u11969"]}
+{"motif": "rorlig-langfredagen-nordan-godsel-onyttig", "anchor": "Långfredagen", "label": "Långfredagen: nordanvind gör gödseln onyttig", "unique_ids": ["u03818", "u07073"]}
+{"motif": "rorlig-langfredagen-vadret-till-pingst", "anchor": "Långfredagen", "label": "Långfredagen: vädret håller i sig till pingst", "unique_ids": ["u07071", "u13316"]}
+{"motif": "rorlig-langfredagen-dagg-mycket-hirs", "anchor": "Långfredagen", "label": "Långfredagen: dagg ger rik hirsskörd", "unique_ids": ["u00592", "u00594"]}
+{"motif": "rorlig-langfredagen-vinden-till-pask-kvartal", "anchor": "Långfredagen", "label": "Långfredagen: vinden mellan långfredag och påsk står ett kvartal", "unique_ids": ["u08984", "u12440"]}
+{"motif": "rorlig-paskafton-regn-regnig-var-till-pingst", "anchor": "Påskafton", "label": "Påskafton: regn ger mycket regn mellan påsk och pingst", "unique_ids": ["u08988", "u09967"]}
+{"motif": "rorlig-paskdagen-regn-lite-foder-sol-smor", "anchor": "Påskdagen", "label": "Påskdagen: regn ger lite foder, klart ger gott bete och mycket smör", "unique_ids": ["u00917", "u00918", "u01005", "u02532", "u03819", "u07314", "u08995", "u11889", "u13423"]}
+{"motif": "rorlig-paskdagen-solen-dansar", "anchor": "Påskdagen", "label": "Påskdagen: solen dansar när hon går upp", "unique_ids": ["u04362", "u04796", "u04797", "u06741", "u08011", "u13129", "u13159", "u13326", "u13348"]}
+{"motif": "rorlig-paskdagen-regn-gott-ar", "anchor": "Påskdagen", "label": "Påskdagen: regn ger gott år och mycket vete", "unique_ids": ["u03820", "u04795", "u07633", "u07957", "u10635", "u11891"]}
+{"motif": "rorlig-paskdagen-regn-daligt-ar", "anchor": "Påskdagen", "label": "Påskdagen: regn ger dåligt år och liten skörd", "unique_ids": ["u02977", "u03335", "u07129", "u07384", "u08996"]}
+{"motif": "rorlig-paskdagen-kommer-med-lov", "anchor": "Påskdagen", "label": "Påskdagen: tidig eller sen kommer påsken med löv och grönska", "unique_ids": ["u07632", "u08989", "u08990", "u09968", "u09969"]}
+{"motif": "rorlig-paskdagen-vinden-haller-i-veckor", "anchor": "Påskdagen", "label": "Påskdagen: vinden då håller i sig sju veckor, till pingst", "unique_ids": ["u02156", "u07156", "u08985", "u12526"]}
+{"motif": "rorlig-paskdagen-sol-god-groda", "anchor": "Påskdagen", "label": "Påskdagen: sol ger god gröda och överflöd", "unique_ids": ["u10634", "u13528"]}
+{"motif": "rorlig-paskdagen-regn-gras-men-lite-ho", "anchor": "Påskdagen", "label": "Påskdagen: regn ger gott om gräs men lite hö", "unique_ids": ["u02510", "u04798"]}
+{"motif": "rorlig-paskdagen-regn-varje-sondag-till-pingst", "anchor": "Påskdagen", "label": "Påskdagen: regn ger regn varje söndag fram till pingst", "unique_ids": ["u02540", "u08994"]}
+{"motif": "rorlig-paskdagen-ostanvind-onskas", "anchor": "Påskdagen", "label": "Påskdagen: ostlig eller nordostlig vind är önskad", "unique_ids": ["u08986", "u09966"]}
+{"motif": "rorlig-pask-vadret-till-pingst", "anchor": "Påsk", "label": "Påsk: vädret i påsk står sig till pingst", "unique_ids": ["u02047", "u03822", "u06284", "u06421", "u06631", "u06693", "u06790", "u07208", "u07223", "u07254", "u07452", "u13535"]}
+{"motif": "rorlig-pask-paskdagarna-visar-slatter-och-skord", "anchor": "Påsk", "label": "Påsk: påskdagarnas väder visar vädret vid slåtter och skörd", "unique_ids": ["u04799", "u06817", "u06818", "u07492", "u13227", "u13287"]}
+{"motif": "rorlig-pask-vackert-till-pingst-billigt-smor", "anchor": "Påsk", "label": "Påsk: vackert från påsk till pingst ger billigt smör", "unique_ids": ["u02533", "u08999"]}
+{"motif": "rorlig-sondagarna-efter-pask-var-sommar-host", "anchor": "Söndagarna efter påsk", "label": "Söndagarna efter påsk: varje söndag visar vädret för en årstid eller ett arbete", "unique_ids": ["u03824", "u06588", "u06801", "u07070", "u07125"]}
+{"motif": "rorlig-forsta-sondagen-efter-pask-sommaren", "anchor": "Söndagarna efter påsk", "label": "Söndagarna efter påsk: första söndagen avgör sommarens väder", "unique_ids": ["u03823", "u04801", "u06518"]}
+{"motif": "rorlig-bonsondagen-regn-hang-upp-harven", "anchor": "Bönsöndagen", "label": "Bönsöndagen: regn då får bonden hänga upp harven, det blir vått i veckor", "unique_ids": ["u06513", "u06592", "u06774", "u06915"]}
+{"motif": "rorlig-bonsondagen-regn-gott-ar", "anchor": "Bönsöndagen", "label": "Bönsöndagen: regn ger gott år och god gröda", "unique_ids": ["u06144", "u06813", "u06878", "u07312"]}
+{"motif": "rorlig-bonsondagen-regn-skadligt", "anchor": "Bönsöndagen", "label": "Bönsöndagen: regn är skadligt och ger dålig skörd", "unique_ids": ["u03825", "u07234", "u07259"]}
+{"motif": "rorlig-himmelsfard-regn-fordarvar-grodan", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: regn fördärvar säd och gröda", "unique_ids": ["u10038", "u10039", "u10040", "u10640", "u10641", "u10642", "u12066", "u12939"]}
+{"motif": "rorlig-himmelsfard-regn-lite-ho-och-foder", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: regn ger dålig höskörd och lite foder", "unique_ids": ["u00608", "u07235", "u10044", "u10637", "u10638", "u12059"]}
+{"motif": "rorlig-himmelsfard-behall-palsen", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: lägg inte av pälsen före den dagen", "unique_ids": ["u09000", "u10041", "u10042", "u11551", "u11552"]}
+{"motif": "rorlig-himmelsfard-sommaren-borjar", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: först då kommer sommaren och den sista kylan går", "unique_ids": ["u06777", "u10644", "u12212", "u12383"]}
+{"motif": "rorlig-himmelsfard-regn-ser-bra-ut-men", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: regn gör att allt ser vackert ut men inget är bra", "unique_ids": ["u10037", "u10639"]}
+{"motif": "rorlig-himmelsfard-regn-fyrtio-dagar", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: regn ger regn i fyrtio dagar", "unique_ids": ["u10036", "u10643"]}
+{"motif": "rorlig-himmelsfard-vadret-hela-hosten", "anchor": "Kristi himmelsfärdsdag", "label": "Kristi himmelsfärdsdag: som vädret är då blir hela hösten", "unique_ids": ["u02556", "u08956"]}
+{"motif": "rorlig-pingst-regn-gor-sallan-gott", "anchor": "Pingstdagen", "label": "Pingstdagen: pingstregn gör sällan gott och bådar plågor", "unique_ids": ["u00857", "u00920", "u02539", "u02559", "u03392", "u03450", "u03826", "u09002", "u09004", "u10647", "u10648", "u11998", "u12064"]}
+{"motif": "rorlig-pingst-regn-skorden-forloras", "anchor": "Pingstdagen", "label": "Pingstdagen: regn gör att skörden inte blir välsignad", "unique_ids": ["u00226", "u09003", "u10045", "u10649", "u11902", "u12923"]}
+{"motif": "rorlig-pingst-vat-pingst-fet-jul", "anchor": "Pingstdagen", "label": "Pingstdagen: våt pingst ger fet jul", "unique_ids": ["u02564", "u03451", "u09007", "u11901"]}
+{"motif": "rorlig-pingst-behall-palsen", "anchor": "Pingstdagen", "label": "Pingstdagen: lägg inte av pälsen före pingst", "unique_ids": ["u00225", "u09001", "u10043"]}
+{"motif": "rorlig-pingst-regn-torka-vid-midsommar", "anchor": "Pingstdagen", "label": "Pingstdagen: så djupt pingstregnet går, så djupt går torkan vid midsommar", "unique_ids": ["u03827", "u06277", "u07272"]}
+{"motif": "rorlig-pingst-regn-bra-for-vinet", "anchor": "Pingstdagen", "label": "Pingstdagen: pingstregn är välsignelse för vinet", "unique_ids": ["u02560", "u09006"]}
+{"motif": "rorlig-pingst-regn-fordarvar-baren", "anchor": "Pingstdagen", "label": "Pingstdagen: regn fördärvar bär och körsbär", "unique_ids": ["u09008", "u10046"]}
+{"motif": "rorlig-pingst-smultron-gott-vinar", "anchor": "Pingstdagen", "label": "Pingstdagen: mogna smultron då ger gott vinår", "unique_ids": ["u02562", "u09009"]}
+{"motif": "rorlig-pingst-regn-sju-sondagar", "anchor": "Pingstdagen", "label": "Pingstdagen: regn ger regn sju söndagar i rad", "unique_ids": ["u09010", "u12060"]}
+{"motif": "rorlig-pingst-regn-mjoldagg", "anchor": "Pingstdagen", "label": "Pingstdagen: regn ger mjöldagg på vetet", "unique_ids": ["u02561", "u10646"]}
+{"motif": "rorlig-pingst-klar-fruktbart-ar", "anchor": "Pingstdagen", "label": "Pingstdagen: klar och solig pingst ger fruktbart år", "unique_ids": ["u02563", "u09005"]}
+{"motif": "rorlig-trefaldighet-regn-varje-sondag", "anchor": "Trefaldighetssöndagen", "label": "Trefaldighetssöndagen: regn ger regn varje söndag i sommar", "unique_ids": ["u06514", "u09011", "u09012", "u10092", "u10652", "u13649"]}
+{"motif": "rorlig-trefaldighet-regn-gott-ar", "anchor": "Trefaldighetssöndagen", "label": "Trefaldighetssöndagen: regn ger gott år och god gröda", "unique_ids": ["u03829", "u06138", "u06924"]}
+{"motif": "rorlig-trefaldighet-regn-sad-tynar", "anchor": "Trefaldighetssöndagen", "label": "Trefaldighetssöndagen: regn får säden att tyna", "unique_ids": ["u10654", "u10655", "u12061"]}
+{"motif": "rorlig-trefaldighet-vadret-hela-sommaren", "anchor": "Trefaldighetssöndagen", "label": "Trefaldighetssöndagen: vädret då visar sommarens väder", "unique_ids": ["u07126", "u07402", "u13431"]}
+{"motif": "rorlig-trefaldighet-regn-sju-veckor", "anchor": "Trefaldighetssöndagen", "label": "Trefaldighetssöndagen: regn ger regn i sex eller sju veckor", "unique_ids": ["u03830", "u10653"]}
+{"motif": "rorlig-trefaldighet-torrt-torkar", "anchor": "Trefaldighetssöndagen", "label": "Trefaldighetssöndagen: torrt väder ger torkår", "unique_ids": ["u06925", "u06928"]}
+{"motif": "rorlig-lekamens-dag-klar-gott-ar", "anchor": "Kristi lekamens dag", "label": "Kristi lekamens dag: klart väder ger gott år", "unique_ids": ["u00183", "u00185", "u00923", "u02529", "u03394", "u03831", "u09013", "u10656", "u10657"]}
+{"motif": "rorlig-lekamens-dag-regn-fyrtio-dagar", "anchor": "Kristi lekamens dag", "label": "Kristi lekamens dag: regn ger regn i fyrtio dagar", "unique_ids": ["u09014", "u10093"]}
+{"motif": "rorlig-lekamens-dag-som-dagen-manga-dagar", "anchor": "Kristi lekamens dag", "label": "Kristi lekamens dag: som den dagen, så många dagar efteråt", "unique_ids": ["u00184", "u10094"]}
+{"motif": "rorlig-lekamens-dag-blommor-vissnar-hoet", "anchor": "Kristi lekamens dag", "label": "Kristi lekamens dag: vissnar blommorna då vissnar höet i juli", "unique_ids": ["u09015", "u11457"]}
+{"motif": "rorlig-advent-rimfrost-pa-traden-gott-ar", "anchor": "Advent", "label": "Advent: rimfrost eller snö på träden ger gott och fruktbart år", "unique_ids": ["u00126", "u03788", "u06749", "u07434", "u12121", "u12688", "u13574", "u13663"]}
+{"motif": "rorlig-advent-ruskig-vat-gott-ar", "anchor": "Advent", "label": "Advent: ruskig och våt advent ger gott hö och god skörd", "unique_ids": ["u06231", "u06899", "u06900", "u13627"]}
+{"motif": "rorlig-advent-rimfrost-dimma-regn-fore-midsommar", "anchor": "Advent", "label": "Advent: rimfrost och dimma ger regn före midsommar", "unique_ids": ["u07148", "u13241", "u13655"]}
+{"motif": "rorlig-advent-soldagar-ger-yrvader", "anchor": "Advent", "label": "Advent: så många soldagar, så många yrvädersdagar senare i vintern", "unique_ids": ["u03787", "u06770", "u13575"]}
+{"motif": "rorlig-advent-sno-snorik-vinter", "anchor": "Advent", "label": "Advent: snö och vit skog ger snörik vinter", "unique_ids": ["u06128", "u06362"]}
+{"motif": "rorlig-advent-kyla-varar-lange", "anchor": "Advent", "label": "Advent: kyla första adventsveckan varar i många veckor", "unique_ids": ["u11646", "u12833"]}
+{"motif": "rorlig-roda-manen-frosten-hotar", "anchor": "Röda månen", "label": "Röda månen: grödan är i fara för frost tills den gått förbi", "unique_ids": ["u07600", "u10677", "u10681"]}
+{"motif": "rorlig-kraknedan-regn-ger-ogras", "anchor": "Kråknedan", "label": "Kråknedan: regn ger ogräs", "unique_ids": ["u01008", "u01138"]}
+{"motif": "rorlig-nyarsnyet-vadret-foljande-nyar", "anchor": "Nyårsnyet", "label": "Nyårsnyet: vädret då återkommer i de följande nyna", "unique_ids": ["u07170", "u07227"]}
+{"motif": "rorlig-tamperdagarna-vinden-hela-kvartalet", "anchor": "Tamperdagarna", "label": "Tamperdagarna: vinden då står hela kvartalet", "unique_ids": ["u12550", "u12551"]}
+{"motif": "rorlig-mandag-efter-ny-regn-hela-manaden", "anchor": "Måndag", "label": "Måndag: regn första måndagen efter nyet ger regn hela månaden", "unique_ids": ["u00946", "u03411"]}
+{"motif": "rorlig-mandag-vadret-motsatt-veckan", "anchor": "Måndag", "label": "Måndag: måndagens väder blir motsatt resten av veckan", "unique_ids": ["u07147", "u13383"]}
+{"motif": "rorlig-tisdag-efter-ny-visar-manaden", "anchor": "Tisdag", "label": "Tisdag: första tisdagen efter nyet visar månadens väder", "unique_ids": ["u03342", "u07710"]}
+{"motif": "rorlig-onsdag-ny-ger-ovader", "anchor": "Onsdag", "label": "Onsdag: nymåne på onsdag ger svårt väder", "unique_ids": ["u03866", "u04959", "u09038", "u13481", "u13484", "u14193", "u14194"]}
+{"motif": "rorlig-onsdag-klarnar-klart-veckan-ut", "anchor": "Onsdag", "label": "Onsdag: klarnar det på onsdag blir det klart veckan ut", "unique_ids": ["u02501", "u02502"]}
+{"motif": "rorlig-torsdag-kvall-gor-fredagens-vader", "anchor": "Torsdag", "label": "Torsdag: torsdagskvällen gör fredagens väder", "unique_ids": ["u00122", "u01077", "u04807"]}
+{"motif": "rorlig-fredag-som-fredag-sa-sondag", "anchor": "Fredag", "label": "Fredag: fredagsväder är söndagsväder", "unique_ids": ["u01079", "u02506", "u02511", "u03258", "u04809", "u07067", "u07446", "u08050", "u10972", "u10973"]}
+{"motif": "rorlig-fredag-vackrast-eller-fulast", "anchor": "Fredag", "label": "Fredag: fredagen är veckans vackraste eller fulaste dag", "unique_ids": ["u00123", "u02508", "u04808"]}
+{"motif": "rorlig-fredag-vadret-blir-veckans", "anchor": "Fredag", "label": "Fredag: fredagens väder blir hela följande veckas", "unique_ids": ["u00219", "u09404", "u13136"]}
+{"motif": "rorlig-fredag-eget-vader", "anchor": "Fredag", "label": "Fredag: fredagen har sitt eget väder", "unique_ids": ["u01077", "u08052"]}
+{"motif": "rorlig-lordag-alltid-lite-sol", "anchor": "Lördag", "label": "Lördag: ingen lördag utan sol", "unique_ids": ["u01078", "u02512", "u07696", "u08050", "u08051", "u09407", "u09408", "u09409", "u13132"]}
+{"motif": "rorlig-lordag-ny-ger-daligt-vader", "anchor": "Lördag", "label": "Lördag: nymåne på lördag ger regn och dåligt väder", "unique_ids": ["u01081", "u01819", "u03866", "u04962"]}
+{"motif": "rorlig-lordag-regn-varar-ej-till-hogmassan", "anchor": "Lördag", "label": "Lördag: lördagsregn varar inte till söndagsmässan", "unique_ids": ["u00124", "u01078"]}
+{"motif": "rorlig-lordag-eget-vader", "anchor": "Lördag", "label": "Lördag: lördagen har sitt eget väder", "unique_ids": ["u08050", "u13384"]}
+{"motif": "rorlig-sondag-regn-i-oppen-bok-hela-veckan", "anchor": "Söndag", "label": "Söndag: regn under gudstjänsten (i öppen bok) ger regn hela veckan", "unique_ids": ["u01075", "u03186", "u07150", "u07256", "u07424", "u09410", "u09411", "u12049", "u12054", "u12074", "u12082", "u12097"]}
+{"motif": "rorlig-sondag-ny-ger-daligt-vader", "anchor": "Söndag", "label": "Söndag: nymåne på söndag ger dåligt väder", "unique_ids": ["u01081", "u13481", "u13484", "u13611"]}
+{"motif": "rorlig-sondag-mulen-solnedgang-regn-fore-onsdag", "anchor": "Söndag", "label": "Söndag: mulen solnedgång ger regn före onsdag", "unique_ids": ["u01540", "u02517"]}

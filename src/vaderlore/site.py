@@ -22,6 +22,7 @@ import re
 import shutil
 import sys
 import tempfile
+import time
 import tomllib
 from collections.abc import Iterable
 from dataclasses import dataclass
@@ -63,12 +64,16 @@ LICENCE_LABELS = {
     "www.nationalarchives.gov.uk/doc/open-government-licence/version/3": "Open Government Licence 3.0 (brittisk, Crown Copyright)",
     "rightsstatements.org/vocab/CNE/1.0": "Upphovsrätten ej utredd – vi länkar och citerar kort",
     "rightsstatements.org/vocab/InC/1.0": "Upphovsrättsskyddad – vi länkar och citerar kort",
+    "rightsstatements.org/vocab/NoC-NC/1.0": "Ej upphovsrättsskyddad – endast icke-kommersiell användning (NoC-NC 1.0)",
 }
 
 LANGUAGE_NAMES = {
     "sv": "svenska", "en": "engelska", "da": "danska", "no": "norska", "nb": "norska",
     "nn": "nynorska", "fi": "finska", "de": "tyska", "fr": "franska", "la": "latin",
     "is": "isländska", "nl": "nederländska", "et": "estniska", "se": "nordsamiska",
+    "pl": "polska", "it": "italienska", "es": "spanska", "eu": "baskiska", "oc": "occitanska",
+    "nds": "lågtyska", "ksh": "kölniska", "lmo": "lombardiska", "vec": "venetianska", "sc": "sardiska",
+    "csb": "kasjubiska", "grc": "forngrekiska", "hi": "hindi", "zun": "zuni",
 }
 
 MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti",
@@ -448,6 +453,58 @@ class Site:
             return f"utdraget maskinellt av {extracted}, ännu inte granskat av en person"
         return ""
 
+    def translation_note(self, saying: Node) -> str:
+        """Who translated the saying's wording into Swedish, and whether a person has
+        checked it (story 3.2)."""
+        g, v = self.g, self.v
+        if not _swedish(g, saying, v.swedishText):
+            return ""
+        by = self.agents(saying, v.translatedBy)
+        checked = self.agents(saying, v.translationCheckedBy)
+        note = f"översatt till svenska av {by}" if by else "översatt till svenska"
+        return note + (f", granskad av {checked}" if checked else ", ännu inte granskad av en person")
+
+    def attestations_by_date(self, saying: Node) -> list[Node]:
+        """The saying's attestations, oldest first; those without a year last (FR-CNT-05)."""
+        def key(att: Node) -> tuple:
+            years = sorted(str(y) for y in self.g.objects(att, self.v.attestedDate))
+            return (0, years[0], str(att)) if years else (1, "", str(att))
+        return sorted(set(self.g.subjects(self.v.attests, saying)), key=key)
+
+    def _variant_key(self, node: Node) -> tuple:
+        """Swedish first, then by language name and wording."""
+        lit = _pick(self.g, node, self.v.hasText)
+        lang = (lit.language or "") if lit is not None else ""
+        return (lang != "sv", language_name(lang), str(lit or ""), str(node))
+
+    def variants(self, saying: Node) -> str:
+        """The saying's variants (FR-CNT-04): for each of its motifs, the motif's Swedish
+        label and the other sayings of that motif (story 3.2); then any sayings linked by
+        :variantOf that no motif already shows."""
+        g, v = self.g, self.v
+        blocks, shown = [], {saying}
+        motifs = sorted(g.objects(saying, v.hasMotif), key=lambda m: (self.label(m), str(m)))
+        for motif in motifs:
+            others = sorted((x for x in g.subjects(v.hasMotif, motif) if x in self.saying_set and x != saying),
+                            key=self._variant_key)
+            if others:
+                shown |= set(others)
+                blocks.append(f'<p class="motif">Motiv: {self.label(motif)}</p>\n'
+                              + self.ul([self.variant_html(x) for x in others]))
+        plain = sorted((x for x in variants_of(g, saying, self.base) if x in self.saying_set and x not in shown),
+                       key=self._variant_key)
+        if plain:
+            blocks.append(self.ul([self.variant_html(x) for x in plain]))
+        return self.section("Varianter", "".join(blocks))
+
+    def variant_html(self, node: Node) -> str:
+        """A variant: its original wording (linked), its language and its Swedish translation."""
+        g, v = self.g, self.v
+        langs = sorted({t.language for t in g.objects(node, v.hasText) if isinstance(t, Literal) and t.language})
+        meta = f' <span class="meta">({e(", ".join(language_name(x) for x in langs))})</span>' if langs else ""
+        sv = "".join(f'<br>\n<span class="translation">{text(t)}</span>' for t in _swedish(g, node, v.swedishText))
+        return self.link(node) + meta + sv
+
     def saying_page(self, saying: Node) -> str:
         g, v = self.g, self.v
         path = self.page_path(saying)
@@ -455,8 +512,10 @@ class Site:
         langs = sorted({t.language for t in texts if t.language})
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n" + self.dl([
+        translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}" + self.dl([
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
+            ("Översättning", self.translation_note(saying)),
             ("Dag", self.calendar_day(saying)),
             ("Ämnen", self.topics(saying)),
             ("Observerbart", self.observable(saying)),
@@ -473,11 +532,9 @@ class Site:
         for m in _sorted_nodes(g.objects(saying, v.hasPossibleTestMethod)):
             methods.extend(text(d) for d in _swedish(g, m, v.hasDescription))
         body += self.section("Hur det kan testas", self.ul(methods))
-        attestations = _sorted_nodes(g.subjects(v.attests, saying))
-        body += self.section("Belägg", self.ul([self.attestation_html(a) for a in attestations]))
+        body += self.section("Belägg", self.ul([self.attestation_html(a) for a in self.attestations_by_date(saying)]))
         body += self.climate_contexts(saying)
-        variants = sorted(variants_of(g, saying, self.base), key=str)
-        body += self.section("Varianter", self.ul([self.link(x) for x in variants if x in self.saying_set]))
+        body += self.variants(saying)
         body += self.related(saying)
         return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
 
@@ -599,8 +656,31 @@ def render(loaded: LoadedGraph, email: str | None = None) -> dict[str, bytes]:
     return Site(loaded, Config(loaded.base, email or corrections_email())).pages()
 
 
+# Windows can refuse a rename for a moment while another program (a virus scanner, the
+# search indexer) still holds a file in a freshly written tree: retry briefly.
+RENAME_ATTEMPTS = 10
+RENAME_DELAY = 0.5  # seconds between attempts
+
+
+def _rename(src: Path, dst: Path) -> None:
+    """``src.rename(dst)``, retried briefly on a permission error."""
+    for attempt in range(RENAME_ATTEMPTS):
+        try:
+            src.rename(dst)
+            return
+        except PermissionError:
+            if attempt == RENAME_ATTEMPTS - 1:
+                raise
+            time.sleep(RENAME_DELAY)
+
+
 def write(files: dict[str, bytes], out: Path) -> None:
-    """Replace ``out`` with ``files``. ``out`` must be absent, empty or an earlier build."""
+    """Replace ``out`` with ``files``. ``out`` must be absent, empty or an earlier build.
+
+    The new site is written to a temporary directory next to ``out``; the earlier build is
+    moved aside, the new one renamed into place, and only then is the earlier one deleted.
+    If the new one cannot be renamed into place (after brief retries), the earlier build
+    is put back and ``SiteError`` is raised: ``out`` is never left missing."""
     out = out.resolve()
     if out.exists():
         if not out.is_dir():
@@ -614,12 +694,39 @@ def write(files: dict[str, bytes], out: Path) -> None:
             path = tmp / rel
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(content)
-        if out.exists():
-            shutil.rmtree(out)
-        tmp.rename(out)
     except BaseException:
         shutil.rmtree(tmp, ignore_errors=True)
         raise
+    old = None
+    if out.exists():
+        old = Path(tempfile.mkdtemp(prefix=f".{out.name}-old-", dir=out.parent))
+        old.rmdir()
+        try:
+            _rename(out, old)
+        except OSError as exc:
+            shutil.rmtree(tmp, ignore_errors=True)
+            raise SiteError(f"could not move the earlier build {out} aside ({exc}); it was kept as it was, "
+                            "and no new site was written") from exc
+    try:
+        _rename(tmp, out)
+    except OSError as exc:
+        restored = False
+        if old is not None:
+            try:
+                _rename(old, out)
+                restored = True
+            except OSError:
+                pass
+        shutil.rmtree(tmp, ignore_errors=True)
+        if old is None:
+            raise SiteError(f"could not rename the new site into place at {out} ({exc}); no site was written") from exc
+        if restored:
+            raise SiteError(f"could not rename the new site into place at {out} ({exc}); "
+                            "the earlier build was kept") from exc
+        raise SiteError(f"could not rename the new site into place at {out} ({exc}), and could not put the "
+                        f"earlier build back: it is in {old}") from exc
+    if old is not None:
+        shutil.rmtree(old, ignore_errors=True)
 
 
 def main(argv: list[str] | None = None) -> int:

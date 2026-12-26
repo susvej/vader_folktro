@@ -1,0 +1,89 @@
+{"motif": "maj-filippus-regn-ger-fruktbart-ar", "anchor": "--05-01", "label": "Filippus: regn ger ett fruktbart år och god skörd", "unique_ids": ["u00394", "u02419", "u08495", "u10030", "u11905", "u12916"]}
+{"motif": "maj-filippus-regn-ger-missvaxt", "anchor": "--05-01", "label": "Filippus: regn ger ofruktbart år och missväxt", "unique_ids": ["u00400", "u00403", "u08496", "u12055"]}
+{"motif": "maj-filippus-rimfrost-ger-god-skord", "anchor": "--05-01", "label": "Filippus: rimfrost på första maj ger god skörd", "unique_ids": ["u02403", "u08498", "u11719"]}
+{"motif": "maj-filippus-gronska-fore-ger-tidig-skord", "anchor": "--05-01", "label": "Filippus: så många dagar som det grönskar före första maj, så tidigare kommer skörden", "unique_ids": ["u08499", "u08500", "u11720"]}
+{"motif": "maj-filippus-sen-gronska-gott-tecken", "anchor": "--05-01", "label": "Filippus: är ängar och träd ännu inte gröna blir det mycket gräs och vete", "unique_ids": ["u08487", "u08488", "u08489"]}
+{"motif": "maj-filippus-saden-gommer-en-krake", "anchor": "--05-01", "label": "Filippus: säden ska kunna gömma en kråka, då blir sommaren välsignad", "unique_ids": ["u08494", "u10031", "u14480"]}
+{"motif": "maj-filippus-aska-gott-ar-mannadod", "anchor": "--05-01", "label": "Filippus: åska ger gott och fruktbart år men stor mannadöd", "unique_ids": ["u01137", "u03667"]}
+{"motif": "maj-filippus-regn-forstor-kvitten", "anchor": "--05-01", "label": "Filippus: regn förstör kvittenblomningen", "unique_ids": ["u07607", "u10029"]}
+{"motif": "maj-filippus-regn-ger-lite-ollon", "anchor": "--05-01", "label": "Filippus: regn ger lite ollon", "unique_ids": ["u07668", "u07673"]}
+{"motif": "maj-filippus-lappar-saden", "anchor": "--05-01", "label": "Filippus: lappar säden", "unique_ids": ["u11904", "u14219"]}
+{"motif": "maj-korsmassa-alltid-ovader", "anchor": "--05-03", "label": "Korsmässa: korsmässoveckan har alltid fult och ostadigt väder", "unique_ids": ["u03669", "u06870", "u06874", "u07068", "u07072", "u07087", "u13213"]}
+{"motif": "maj-korsmassa-alltid-kallt", "anchor": "--05-03", "label": "Korsmässa: det är alltid kallt, en köldknäpp", "unique_ids": ["u06626", "u06737", "u07019"]}
+{"motif": "maj-korsmassa-inget-gott-vader-fore", "anchor": "--05-03", "label": "Korsmässa: inget gott väder förrän korsmässoveckan är slut", "unique_ids": ["u06410", "u06951"]}
+{"motif": "maj-korsmassa-regn-tomma-notter", "anchor": "--05-03", "label": "Korsmässa: regn ger tomma nötter", "unique_ids": ["u10034", "u10035"]}
+{"motif": "maj-korsmassa-frost-ny-fullmane-dodar-frukt", "anchor": "--05-03", "label": "Korsmässa: frost dagen efter vid ny- eller fullmåne dödar frukten", "unique_ids": ["u07665", "u10718"]}
+{"motif": "maj-korsmassa-dagarna-avgor-vinet", "anchor": "--05-03", "label": "Korsmässa: dagarna kring korsmässa avgör vinets och brödets pris", "unique_ids": ["u10047", "u10717"]}
+{"motif": "maj-sigismund-regn-skadar-till-midsommar", "anchor": "--05-06", "label": "Lilla Johannesdagen: regn på lilla Johannesdagen skadar grödan fram till midsommar", "unique_ids": ["u10724", "u10725"]}
+{"motif": "maj-mamertus-isdagarna-ger-kold", "anchor": "--05-11", "label": "Mamertus: isdagarna Mamertus, Pankratius och Servatius för med sig köld och frost", "unique_ids": ["u04698", "u08503", "u08504", "u10051", "u10726", "u11895"]}
+{"motif": "maj-mamertus-mokius-vat-ger-vat-sommar", "anchor": "--05-11", "label": "Mokius: är Mokius dag våt blir sommaren våt", "unique_ids": ["u10050", "u10728"]}
+{"motif": "maj-charlotta-pankratius-torr-ger-gott-vin", "anchor": "--05-12", "label": "Pankratius: torr och vacker Pankratius ger gott vin", "unique_ids": ["u08505", "u08506", "u08507", "u08508", "u10054", "u11894", "u11896"]}
+{"motif": "maj-charlotta-pan-serboni-branner-traden", "anchor": "--05-12", "label": "Pankratius, Servatius och Bonifatius: Pan Serboni (isdagarna) bränner träden med frost", "unique_ids": ["u10052", "u10731", "u14211"]}
+{"motif": "maj-charlotta-kylan-atervander", "anchor": "--05-12", "label": "Pankratius: i mitten av maj kommer en andra vinter", "unique_ids": ["u03454", "u10729", "u10730"]}
+{"motif": "maj-charlotta-pankratius-regn-forstor-frukt", "anchor": "--05-12", "label": "Pankratius: regn på Pankratius förstör frukt och vin", "unique_ids": ["u08509", "u11897"]}
+{"motif": "maj-servatius-ingen-frost-efter", "anchor": "--05-13", "label": "Servatius: efter Servatius kommer varken snö eller frost", "unique_ids": ["u03674", "u07346", "u08510", "u08511", "u08512", "u08513", "u08514", "u10732", "u11892", "u12195", "u12196"]}
+{"motif": "maj-servatius-klipp-inte-faren-fore", "anchor": "--05-13", "label": "Servatius: den som klipper fåren före Servatius älskar ullen mer än fåren", "unique_ids": ["u04699", "u08515"]}
+{"motif": "maj-korona-isidor-nordanvinden-slut", "anchor": "--05-14", "label": "Isidor: när Isidor är förbi är nordanvindarna över", "unique_ids": ["u10053", "u10734", "u14157"]}
+{"motif": "maj-sofia-linet-vaxer", "anchor": "--05-15", "label": "Sofia: vid Sofia sås och växer linet", "unique_ids": ["u12295", "u12296", "u12958"]}
+{"motif": "maj-eriksmassa-erik-ger-ax-olof-kaka", "anchor": "--05-18", "label": "Eriksmässa: när Erik ger ax ger Olof (eller Lars) kaka", "unique_ids": ["u03676", "u06565", "u07100", "u07196"]}
+{"motif": "maj-eriksmassa-regn-ger-god-vaxt", "anchor": "--05-18", "label": "Eriksmässa: regn ger god gräs- och rågväxt", "unique_ids": ["u03677", "u07176"]}
+{"motif": "maj-urbanus-sol-ger-gott-vin", "anchor": "--05-25", "label": "Urbanus: solsken ger mycket och gott vin, regn skadar vinet", "unique_ids": ["u00568", "u00569", "u00919", "u03391", "u03682", "u08518", "u08520", "u08521", "u08522", "u10055", "u10738", "u12328", "u12329", "u12332", "u12966", "u14475", "u14476", "u14477"]}
+{"motif": "maj-urbanus-vadret-bestammer-sommaren", "anchor": "--05-25", "label": "Urbanus: som vädret är på Urban blir det hela sommaren", "unique_ids": ["u00570", "u03452", "u07141", "u07280", "u07300", "u08527", "u08528"]}
+{"motif": "maj-urbanus-sommaren-borjar", "anchor": "--05-25", "label": "Urbanus: Urban för med sig sommaren", "unique_ids": ["u00980", "u03679", "u06713", "u07181", "u12206", "u12330"]}
+{"motif": "maj-urbanus-ingen-frost-efter", "anchor": "--05-25", "label": "Urbanus: efter Urban fryser det inte längre", "unique_ids": ["u10735", "u10736", "u14212"]}
+{"motif": "maj-urbanus-gott-vader-gott-ar", "anchor": "--05-25", "label": "Urbanus: gott väder ger ett fruktbart år", "unique_ids": ["u00572", "u03678"]}
+{"motif": "maj-urbanus-vackert-och-regn-pa-vitus", "anchor": "--05-25", "label": "Urbanus: vackert på Urban och regn på Vitus ger god skörd", "unique_ids": ["u00571", "u08525"]}
+{"motif": "maj-urbanus-regn-varje-ax-forlorar-korn", "anchor": "--05-25", "label": "Urbanus: regnar det förlorar varje ax ett korn", "unique_ids": ["u08526", "u10740"]}
+{"motif": "maj-urbanus-saden-varken-lyckad-eller-fordarvad", "anchor": "--05-25", "label": "Urbanus: på Urban är säden varken lyckad eller fördärvad", "unique_ids": ["u08523", "u14473"]}
+{"motif": "maj-urbanus-jagar-modern-fran-ugnen", "anchor": "--05-25", "label": "Urbanus: Urban jagar sin mor från ugnen", "unique_ids": ["u08516", "u10737"]}
+{"motif": "maj-vilhelmina-regn-fattig-klarar-sig", "anchor": "--05-26", "label": "Filippus: regn på Filips dag och den fattige behöver inte den rike", "unique_ids": ["u10742", "u12938"]}
+{"motif": "maj-sval-maj-fyller-ladorna", "anchor": "maj", "label": "Maj: sval maj fyller bondens lador", "unique_ids": ["u00104", "u00105", "u00392", "u00398", "u02412", "u02414", "u02420", "u02421", "u02994", "u02995", "u03155", "u03555", "u03561", "u04269", "u04664", "u04671", "u07919", "u08460", "u08461", "u08462", "u08463", "u08464", "u08465", "u08466", "u08468", "u08469", "u09197", "u10000", "u10001", "u10003", "u10004", "u10006", "u10007", "u10691", "u10692", "u10697", "u11701", "u11702", "u11703", "u11707", "u11713", "u12846"]}
+{"motif": "maj-regn-i-maj-ger-brod", "anchor": "maj", "label": "Maj: regn i maj ger bröd för hela året", "unique_ids": ["u00399", "u00696", "u02408", "u04662", "u04663", "u04668", "u04669", "u07602", "u07956", "u10009", "u10010", "u10699", "u10700", "u11708", "u11723"]}
+{"motif": "maj-behall-rocken-maj-ut", "anchor": "maj", "label": "Maj: lägg inte av vinterkläderna förrän maj är slut", "unique_ids": ["u02416", "u04672", "u10022", "u10023", "u10025", "u10026", "u10694", "u10695", "u14145", "u14153"]}
+{"motif": "maj-aska-ger-gott-ar", "anchor": "maj", "label": "Maj: åska i maj gläder bonden och ger god skörd", "unique_ids": ["u00393", "u00396", "u02400", "u08478", "u08479", "u10017", "u10705", "u11492"]}
+{"motif": "maj-tradgardsmastare-mycket-halm-lite-sad", "anchor": "maj", "label": "Maj: frodig trädgårdsmästarmaj ger mycket halm och lite säd", "unique_ids": ["u02405", "u04682", "u07608", "u08472", "u08484", "u10014", "u10015", "u10702"]}
+{"motif": "maj-aska-ger-hart-ar", "anchor": "maj", "label": "Maj: åska i maj ger hårt år och hunger", "unique_ids": ["u01010", "u03560", "u03908", "u08482", "u10016", "u10704"]}
+{"motif": "maj-sno-pa-herdens-hatt", "anchor": "maj", "label": "Maj: ingen maj så god att den inte snöar på herdens hatt", "unique_ids": ["u08917", "u11697", "u11698", "u11705", "u12844"]}
+{"motif": "maj-varm-maj-goder-kyrkogarden", "anchor": "maj", "label": "Maj: varm maj göder kyrkogården", "unique_ids": ["u02409", "u03562", "u04657", "u10020", "u11700"]}
+{"motif": "maj-blasig-maj-gott-ar", "anchor": "maj", "label": "Maj: blåsig maj ger ett gott år", "unique_ids": ["u02407", "u04670", "u08474", "u08477", "u12852"]}
+{"motif": "maj-ekar-knoppas-sist-i-maj-ger-ollon", "anchor": "maj", "label": "Maj: knoppas och blommar ekarna väl sist i maj blir det mycket ollon", "unique_ids": ["u00859", "u00921", "u01009", "u03393"]}
+{"motif": "maj-sval-maj-vat-juni-gott", "anchor": "maj", "label": "Maj: kall maj och våt juni ger fulla hus", "unique_ids": ["u00697", "u03557", "u12849", "u13706"]}
+{"motif": "maj-regn-i-maj-lite-i-september", "anchor": "maj", "label": "Maj: mycket regn i maj, lite i september och tvärtom", "unique_ids": ["u03558", "u04695", "u08668", "u13551"]}
+{"motif": "maj-vat-maj-ger-mycket-ho", "anchor": "maj", "label": "Maj: våt maj ger mycket hö", "unique_ids": ["u04665", "u04666", "u04667", "u11718"]}
+{"motif": "maj-frost-skadar-blom", "anchor": "maj", "label": "Maj: frost i maj skadar blom, frukt och säd", "unique_ids": ["u07099", "u08475", "u08476", "u10018"]}
+{"motif": "maj-sno-ar-som-godsel", "anchor": "maj", "label": "Maj: snö i maj är värd ett lass hö, god som gödsel", "unique_ids": ["u03554", "u04679", "u13599"]}
+{"motif": "maj-kvallsdagg-ger-vin-och-ho", "anchor": "maj", "label": "Maj: kvällsdagg och sval maj ger vin, hö och gott foderår", "unique_ids": ["u02402", "u03559", "u08467"]}
+{"motif": "maj-kall-maj-gor-ingen-rik", "anchor": "maj", "label": "Maj: kall maj gör ingen rik", "unique_ids": ["u02410", "u07603", "u10002"]}
+{"motif": "maj-bisvarm-vard-ett-lass-ho", "anchor": "maj", "label": "Maj: en bisvärm i maj är värd ett lass hö", "unique_ids": ["u02418", "u03563", "u12854"]}
+{"motif": "maj-torr-maj-ger-inget", "anchor": "maj", "label": "Maj: torr maj ger ingenting", "unique_ids": ["u02399", "u08471", "u12915"]}
+{"motif": "maj-vat-maj-aldrig-god", "anchor": "maj", "label": "Maj: våt maj har aldrig varit god", "unique_ids": ["u04659", "u10701", "u11704"]}
+{"motif": "maj-lera-i-maj-ax-i-augusti", "anchor": "maj", "label": "Maj: lera i maj, ax i augusti", "unique_ids": ["u04694", "u07606", "u10011"]}
+{"motif": "maj-maj-tigger-eld", "anchor": "maj", "label": "Maj: maj söker eld i byte mot bröd", "unique_ids": ["u04677", "u10008", "u14144"]}
+{"motif": "maj-saden-i-maj-bedrovad-juni-glad", "anchor": "maj", "label": "Maj: ser du på säden i maj blir du bedrövad, i juni glad", "unique_ids": ["u02406", "u04688", "u11724"]}
+{"motif": "maj-darrgraset-kommer", "anchor": "maj", "label": "Maj: tidigt eller sent kommer darrgräset i maj", "unique_ids": ["u02417", "u04673", "u04674"]}
+{"motif": "maj-arets-vackraste-manad", "anchor": "maj", "label": "Maj: årets vackraste månad", "unique_ids": ["u04654", "u09996", "u09997"]}
+{"motif": "maj-vinterns-svans-mitt-i-maj", "anchor": "maj", "label": "Maj: i mitten av maj kommer vinterns svans, en kall period", "unique_ids": ["u04675", "u08890", "u13434"]}
+{"motif": "maj-ho-at-boskapen-maj-ut", "anchor": "maj", "label": "Maj: man behöver hö åt boskapen ända till slutet av maj", "unique_ids": ["u00106", "u00404", "u04681"]}
+{"motif": "maj-ekar-blad-i-maj-fruktbar-sommar", "anchor": "maj", "label": "Maj: har ekarna blad i maj blir sommaren vacker och fruktbar", "unique_ids": ["u04066", "u08938"]}
+{"motif": "maj-aska-lossar-jorden", "anchor": "maj", "label": "Maj: åska i maj lossar jorden och gräsroten", "unique_ids": ["u08480", "u13581"]}
+{"motif": "maj-aska-mindre-i-aug-sep", "anchor": "maj", "label": "Maj: mycket åska i maj, lite i augusti och september", "unique_ids": ["u02110", "u04680"]}
+{"motif": "maj-sval-maj-varm-juni-brod-och-vin", "anchor": "maj", "label": "Maj: sval maj och varm juni ger bröd och vin", "unique_ids": ["u07601", "u10005"]}
+{"motif": "maj-sval-maj-varmt-hus-glad-husmor", "anchor": "maj", "label": "Maj: sval maj och varmt hus håller husfolket glatt och friskt", "unique_ids": ["u10021", "u14839"]}
+{"motif": "maj-varm-maj-men-hungrig", "anchor": "maj", "label": "Maj: varm men hungrig", "unique_ids": ["u09998", "u14142"]}
+{"motif": "maj-varm-maj-gor-aret-gott", "anchor": "maj", "label": "Maj: värme i maj gör årets värde", "unique_ids": ["u07605", "u11715"]}
+{"motif": "maj-vat-maj-torr-juni", "anchor": "maj", "label": "Maj: på våt maj följer torr juni", "unique_ids": ["u03564", "u08491"]}
+{"motif": "maj-varm-maj-vat-juni", "anchor": "maj", "label": "Maj: varm maj ger våt och kall juni", "unique_ids": ["u02398", "u08490"]}
+{"motif": "maj-torr-maj-vat-juni", "anchor": "maj", "label": "Maj: torr maj följs av våt juni", "unique_ids": ["u02396", "u12855"]}
+{"motif": "maj-torr-maj-droppande-juni-gott", "anchor": "maj", "label": "Maj: torr maj och droppande juni ger gott år", "unique_ids": ["u02413", "u04693"]}
+{"motif": "maj-dimmig-maj-het-juni-tidig-skord", "anchor": "maj", "label": "Maj: dimmig maj och het juni ger tidig skörd", "unique_ids": ["u02415", "u04690"]}
+{"motif": "maj-vat-maj-torr-juli", "anchor": "maj", "label": "Maj: våt maj, torr juli", "unique_ids": ["u02388", "u02828"]}
+{"motif": "maj-torr-maj-sad-at-alla", "anchor": "maj", "label": "Maj: torr maj ger säd överallt", "unique_ids": ["u10013", "u10698"]}
+{"motif": "maj-majflod-aldrig-gott", "anchor": "maj", "label": "Maj: en majflod har aldrig gjort gott", "unique_ids": ["u02411", "u10019"]}
+{"motif": "maj-majflod-gor-fisken-god", "anchor": "maj", "label": "Maj: majfloden gör fisken god", "unique_ids": ["u04660", "u04661"]}
+{"motif": "maj-dig-rosorna-mig-palsen", "anchor": "maj", "label": "Maj: dig rosorna, mig pälsen", "unique_ids": ["u10028", "u10696"]}
+{"motif": "maj-spara-ved-till-maj", "anchor": "maj", "label": "Maj: spara ved till maj", "unique_ids": ["u10027", "u14155"]}
+{"motif": "maj-fodra-hastarna-sitt-vid-ugnen", "anchor": "maj", "label": "Maj: fodra hästarna och håll dig vid ugnen", "unique_ids": ["u12851", "u14152"]}
+{"motif": "maj-sad-och-vin-fods", "anchor": "maj", "label": "Maj: i maj föds säd och vin", "unique_ids": ["u09999", "u10707"]}
+{"motif": "maj-nidregn-ar-som-gift", "anchor": "maj", "label": "Maj: regn i nedan är som gift för jorden", "unique_ids": ["u03556", "u13740"]}
+{"motif": "maj-som-forgangna-november", "anchor": "maj", "label": "Maj: maj är som den förgångna november", "unique_ids": ["u11699", "u14146"]}
+{"motif": "maj-regn-i-borjan-skadar-vinet", "anchor": "maj", "label": "Maj: regn i början av maj skadar vinet", "unique_ids": ["u02401", "u11979"]}

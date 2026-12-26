@@ -34,8 +34,16 @@ def climate_words(loaded) -> re.Pattern:
 
 
 @pytest.fixture(scope="module")
-def loaded():
-    return load()
+def loaded(real_graph):
+    return real_graph
+
+
+@pytest.fixture(scope="module")
+def event_site(tmp_path_factory, small_graph):
+    """The site built once from the small graph, which holds every event of the real graph."""
+    out = tmp_path_factory.mktemp("events") / "site"
+    assert site_main([str(small_graph), "--shapes", str(small_graph / "shapes"), "--out", str(out)]) == 0
+    return out
 
 
 def events(loaded):
@@ -43,9 +51,13 @@ def events(loaded):
     return {str(e)[len(loaded.base) + len("event/"):]: e for e in loaded.data.subjects(RDF.type, v.WeatherRelatedEvent)}
 
 
-def test_one_event_per_seed_and_the_graph_passes(loaded):
+def test_one_event_per_seed_and_the_graph_passes(loaded, small_graph):
     assert set(events(loaded)) == SEEDS
-    assert check_graph(loaded) == []
+    # The full real graph is checked by test_check.test_real_graph_passes; the small graph
+    # holds every event file, so this checks the events against the shapes.
+    small = load(small_graph, small_graph / "shapes")
+    assert set(events(small)) == SEEDS
+    assert check_graph(small) == []
 
 
 def test_every_event_has_one_swedish_text_of_at_most_110_words(loaded):
@@ -99,9 +111,8 @@ def test_ranges_are_used_where_the_seed_sheet_says_years(loaded):
 
 # --- The verify case: the 1658 Belts page -------------------------------------------------
 
-def test_verify_case_1658_belts_page(tmp_path):
-    out = tmp_path / "site"
-    assert site_main([str(GRAPH_DIR), "--out", str(out)]) == 0
+def test_verify_case_1658_belts_page(event_site):
+    out = event_site
     page = (out / "event" / "1658-crossing-of-the-belts" / "index.html").read_text(encoding="utf-8")
     story = re.search(r'<p class="story">(.*?)</p>', page, re.S).group(1)
     assert len(story.split()) < 100
@@ -115,9 +126,8 @@ def test_verify_case_1658_belts_page(tmp_path):
     assert 'href="/saying/' in related or "Inget ordspråk på samma ämne finns på sajten ännu." in related
 
 
-def test_range_dates_are_shown_on_the_pages(tmp_path):
-    out = tmp_path / "site"
-    assert site_main([str(GRAPH_DIR), "--out", str(out)]) == 0
+def test_range_dates_are_shown_on_the_pages(event_site):
+    out = event_site
     page = (out / "event" / "1867-1869-nodaren" / "index.html").read_text(encoding="utf-8")
     assert "<dt>Datum</dt><dd>1867–1869 (gregorianska kalendern)</dd>" in page
     assert "<dt>Precision</dt><dd>Årsintervall</dd>" in page

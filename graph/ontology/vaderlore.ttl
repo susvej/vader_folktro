@@ -28,8 +28,8 @@
 <https://example.org/vaderlore/ontology>
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
-    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1)."@en ;
-    owl:versionInfo "0.5.0 (story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2)."@en ;
+    owl:versionInfo "0.6.0 (story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -113,6 +113,19 @@
     rdfs:range :Saying ;
     rdfs:label "variant av"@sv , "variant of"@en ;
     rdfs:comment "Two sayings are variants of each other, across or within a language. Symmetric, so neither saying nor language is asserted as the older one or the origin (FR-KG-03). Asserting one direction is enough; the loader computes the other, with no reasoner."@en .
+
+:Motif
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Motiv"@sv , "Motif"@en ;
+    rdfs:comment "One prediction or rule that several sayings state, in one or more languages, such as \"Kyndelsmäss: klart väder ger mer vinter\"@sv: one motif per prediction, not per day. Named by a Swedish rdfs:label. The sayings of a motif are variants of each other (FR-CNT-04, FR-KG-03): linking each saying once to a shared motif names the group and keeps the links linear in the number of sayings, where pairwise :variantOf would grow with the square of the group size. Added in epic 3 story 2."@en .
+
+:hasMotif
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range :Motif ;
+    rdfs:label "har motiv"@sv , "has motif"@en ;
+    rdfs:comment "The motif the saying states. A saying usually has one; it has more when it predicts two things. Its variants are the other sayings of its motif(s), with no direction between them (FR-CNT-04). Added in epic 3 story 2."@en .
 
 :hasTestabilityClass
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -243,17 +256,17 @@
 
 :swedishText
     a owl:DatatypeProperty ;
-    rdfs:domain :Attestation ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Attestation :Saying ) ] ;
     rdfs:range rdf:langString ;
     rdfs:label "svensk text"@sv , "Swedish text"@en ;
-    rdfs:comment "A Swedish translation of :originalText, tagged @sv. Required when the original is not Swedish (FR-CNT-03, FR-KG-06)."@en .
+    rdfs:comment "A Swedish translation, tagged @sv, kept as a literal of its own next to the original (NFR-LANG-02). On a :Saying, the translation of its :hasText, exactly one when the saying is not Swedish (FR-CNT-03). On an :Attestation, an optional translation of its :originalText. The domain was widened to sayings in epic 3 story 2, which also moved the requirement from attestations to sayings."@en .
 
 :translatedBy
     a owl:ObjectProperty ;
-    rdfs:domain :Attestation ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Attestation :Saying ) ] ;
     rdfs:range prov:Agent ;
     rdfs:label "översatt av"@sv , "translated by"@en ;
-    rdfs:comment "Who made the :swedishText translation."@en .
+    rdfs:comment "Who made the :swedishText translation, on the attestation or saying that carries it. The domain was widened to sayings in epic 3 story 2."@en .
 
 :translationCheckedBy
     a owl:ObjectProperty ;

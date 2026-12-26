@@ -37,6 +37,8 @@ saying:red-en
     :hasID "red-en"^^xsd:token ;
     :observable true ;
     :hasText "Red sky."@en ;
+    :swedishText "Röd himmel."@sv ;
+    :translatedBy agent:a ;
     :hasPrimarySource source:s ;
     :hasTopic "red sky at evening"@en , "red sky at morning"@en ;
     prov:wasDerivedFrom attestation:red-en ;

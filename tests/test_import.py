@@ -15,7 +15,9 @@ from vaderlore.check import check_graph
 from vaderlore.daynames import DAY_NAMES, day_name, movable_feast
 from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, load, vocab
 from vaderlore.import_sayings import (
-    CNE, DEFAULT_INPUT, GENERATED, read_rows, resolve, run, saying_id, saying_turtle, write,
+    CNE, DEFAULT_INPUT, DIGESTS_DIR, GENERATED, GENERATED_32, OTHER_REPORT, SOURCES, VariantGroup,
+    build_motifs, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
+    repair_mojibake, saying_turtle, taken, write,
 )
 
 V = vocab(PLACEHOLDER_BASE)
@@ -205,7 +207,7 @@ def test_day_names():
     assert day_name(2, 2) == "Kyndelsmäss"
     assert day_name(3, 22) == "Viktor"  # no märkesdag: the almanac's name of the day
     with pytest.raises(KeyError):
-        day_name(5, 30)  # not in the table
+        day_name(1, 16)  # not in the table
     assert all(name and name[0].isupper() for name in DAY_NAMES.values())
 
 
@@ -218,8 +220,8 @@ def test_every_fixed_date_in_the_swedish_rows_has_a_day_name():
 
 
 def test_fixed_date_not_in_the_table_stops_the_import(tmp_path):
-    with pytest.raises(KeyError, match="30 maj"):
-        resolve([row(precision="day", month=5, day=30, feast="Something")], tmp_path)
+    with pytest.raises(KeyError, match="16 januari"):
+        resolve([row(precision="day", month=1, day=16, feast="Something")], tmp_path)
 
 
 def test_movable_feasts():
@@ -231,6 +233,15 @@ def test_movable_feasts():
     assert movable_feast("Fredagen") == "Fredag"
     assert movable_feast("SÖNDAG") == "Söndag"
     assert movable_feast("Kråkenedan") is None
+    # other languages (story 3.2)
+    assert movable_feast("Ostern") == movable_feast("Easter") == movable_feast("Pâques") == "Påskdagen"
+    assert movable_feast("Pfingsten") == movable_feast("Whitsunday") == "Pingstdagen"
+    assert movable_feast("Charfreitag") == movable_feast("Good Friday") == "Långfredagen"
+    assert movable_feast("Christi Himmelfahrt") == "Kristi himmelsfärdsdag"
+    assert movable_feast("Holy Thursday") == "Kristi himmelsfärdsdag"  # older English: Ascension Day
+    assert movable_feast("Grüner Donnerstag") == movable_feast("Gründonnerstag") == movable_feast("jeudi saint") == "Skärtorsdagen"
+    assert movable_feast("Freitag") == movable_feast("vendredi") == "Fredag"
+    assert movable_feast("Palmsonntag / Ostern") is None
     for several in ("långfredagen; pingst", "Pingst/Pärsmäss", "Himmelsfärd, Larsmässa, Thome", "Påsk och pingst"):
         assert movable_feast(several) is None, several
 
@@ -313,12 +324,12 @@ def test_line_numbered_source_gets_no_scan(tmp_path):
 # --- Determinism and the guard -------------------------------------------------------------
 
 def test_two_runs_give_identical_files(tmp_path):
-    rows = read_rows(DEFAULT_INPUT)[:3000]
+    rows = [r for r in read_rows(DEFAULT_INPUT)[:3000] if r["lang"] == "sv"]  # pinned to Swedish rows
     path = tmp_path / "in.jsonl"
     path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     a, b = tmp_path / "a", tmp_path / "b"
-    run(path, a)
-    run(path, b)
+    run(path, a, digests=tmp_path / "no-digests")
+    run(path, b, digests=tmp_path / "no-digests")
     files_a = {p.relative_to(a): p.read_bytes() for p in a.rglob("*") if p.is_file()}
     files_b = {p.relative_to(b): p.read_bytes() for p in b.rglob("*") if p.is_file()}
     assert files_a == files_b and files_a
@@ -359,14 +370,15 @@ def test_generated_graph_passes_the_check(tmp_path):
     path = tmp_path / "in.jsonl"
     path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in sjusovare), encoding="utf-8")
     graph = tmp_path / "graph"
-    run(path, graph)
+    run(path, graph, digests=tmp_path / "no-digests")
     (graph / "agents").mkdir()
     (graph / "agents" / "agents.ttl").write_bytes((GRAPH_DIR / "agents" / "agents.ttl").read_bytes())
     assert check_graph(load(graph, GRAPH_DIR / "shapes")) == []
 
 
 def test_committed_files_match_the_importer(result, tmp_path):
-    """No hand edits: re-running the importer gives exactly the files in graph/."""
+    """No hand edits: re-running the importer gives exactly the files in graph/: the Swedish
+    sayings of stories 3.1 and 3.4 byte for byte, and the story 3.2 files."""
     run(DEFAULT_INPUT, tmp_path / "graph")
     fresh = tmp_path / "graph" / "sayings" / "sv"
     assert sorted(p.name for p in fresh.iterdir()) == sorted(p.name for p in SV_DIR.iterdir())
@@ -374,3 +386,207 @@ def test_committed_files_match_the_importer(result, tmp_path):
         assert p.read_bytes() == (SV_DIR / p.name).read_bytes(), p.name
     for p in (tmp_path / "graph" / "sources").iterdir():
         assert p.read_bytes() == (GRAPH_DIR / "sources" / p.name).read_bytes(), p.name
+    langs = sorted(d.name for d in (tmp_path / "graph" / "sayings").iterdir() if d.is_dir())
+    assert langs == sorted(d.name for d in (GRAPH_DIR / "sayings").iterdir() if d.is_dir())
+    for lang in langs:
+        for p in (tmp_path / "graph" / "sayings" / lang).iterdir():
+            assert p.read_bytes() == (GRAPH_DIR / "sayings" / lang / p.name).read_bytes(), p
+        assert len(list((GRAPH_DIR / "sayings" / lang).iterdir())) == len(list((tmp_path / "graph" / "sayings" / lang).iterdir()))
+    for rel in (f"sayings/{OTHER_REPORT}", "variants/motifs.ttl"):
+        assert (tmp_path / "graph" / rel).read_bytes() == (GRAPH_DIR / rel).read_bytes(), rel
+
+
+# --- Story 3.2: other languages, translations, motifs ---------------------------------------
+
+@pytest.fixture(scope="module")
+def other():
+    return resolve_other(read_rows(DEFAULT_INPUT), read_translations(DIGESTS_DIR))
+
+
+def test_every_taken_saying_of_every_language_is_imported_whatever_its_date(other):
+    """Widened (plan change log 2026-12-25): no date scope is left; every non-Swedish
+    saying from a cleared source is written, dated or not, each with a Swedish translation."""
+    rows = read_rows(DEFAULT_INPUT)
+    expected = {r["unique_id"] for r in rows if r.get("lang") != "sv" and taken(r)
+                and SOURCES.get(r["source"]) is not None and SOURCES[r["source"]].cleared(r["lang"])}
+    assert {s.unique_id for s in other.sayings} == expected
+    assert len(other.sayings) > 9000
+    assert {s.lang for s in other.sayings} >= {"en", "de", "fr", "pl", "da", "nl", "it", "is", "fi", "no", "la"}
+    assert all(s.swedish and s.lang != "sv" for s in other.sayings)
+    assert {s.precision for s in other.sayings} == {"day", "movable", "month", "season", "none"}
+    candlemas = [s for s in other.sayings if s.month_day == (2, 2)]
+    assert len(candlemas) == 188 and all(s.day_name == "Kyndelsmäss" for s in candlemas)
+
+
+def test_every_fixed_date_of_every_language_has_a_day_name(other):
+    assert all(s.day_name for s in other.sayings if s.month_day is not None)
+
+
+def test_movable_feasts_in_other_languages_get_a_swedish_day_name(other):
+    names = {s.day_name for s in other.sayings if s.precision == "movable" and s.month_day is None}
+    assert {"Påskdagen", "Pingstdagen", "Kristi himmelsfärdsdag", "Långfredagen", "Palmsöndagen"} <= names
+
+
+def test_files_of_story_3_2_carry_the_new_header_and_swedish_files_keep_theirs(other, result):
+    de = next(s for s in other.sayings if s.lang == "de")
+    sv = result.sayings[0]
+    assert saying_turtle(de).splitlines()[0] == GENERATED_32
+    assert saying_turtle(sv).splitlines()[0] == GENERATED
+
+
+def test_mojibake_in_spike_6_text_is_shown_repaired():
+    assert repair_mojibake("Macht dem SchÃ¤fer Sorgen") == "Macht dem Schäfer Sorgen"
+    assert repair_mojibake("Il en tombe jusqu'Ã la chemise") == "Il en tombe jusqu'à la chemise"
+    for clean in ("Räkna med åska — ja", "Grüß Gott, Phœbus", "Ölands"):
+        assert repair_mojibake(clean) == clean
+
+
+def test_german_saying_keeps_its_original_and_gets_a_swedish_translation(other):
+    """FR-CNT-03 matrix row: a Wander or Reinsberg saying shows the German original and the
+    Swedish translation, as separate literals (FR-CNT-01, NFR-LANG-02)."""
+    german = [s for s in other.sayings if s.lang == "de" and s.source in ("wander-1873-v3", "reinsberg-1864")]
+    assert german
+    s = german[0]
+    g = Graph().parse(data=saying_turtle(s), format="turtle")
+    node = URIRef(PLACEHOLDER_BASE + f"saying/{s.id}")
+    assert g.value(node, V.hasText) == Literal(s.text, lang="de")
+    assert g.value(node, V.swedishText) == Literal(s.swedish, lang="sv")
+    assert g.value(node, V.translatedBy) == URIRef(PLACEHOLDER_BASE + "agent/claude")
+    assert g.value(node, V.translationCheckedBy) is None
+    for att in g.subjects(V.attests, node):
+        assert g.value(att, V.originalText).language in ("de", "nds")
+        assert g.value(att, V.swedishText) is None  # attestations keep only the original
+
+
+def test_saying_with_no_translation_of_its_main_text_stops_the_import(tmp_path):
+    rows = [row(id="a1", unique_id="u1", lang="de", source="reinsberg-1864", text="Lichtmess hell.",
+                text_norm="Lichtmess hell.", precision="day", month=2, day=2)]
+    with pytest.raises(ValueError, match="u1"):
+        resolve_other(rows, {}, tmp_path)
+    # a translation of an older main text is stale: the import stops too
+    with pytest.raises(ValueError, match="Lichtmess hell"):
+        resolve_other(rows, {("u1", "Lichtmess dunkel."): "Kyndelsmäss mörk."}, tmp_path)
+    (s,) = resolve_other(rows, {("u1", "Lichtmess hell."): "Kyndelsmäss ljus."}, tmp_path).sayings
+    assert s.swedish == "Kyndelsmäss ljus." and s.lang == "de" and s.day_name == "Kyndelsmäss"
+
+
+def test_row_from_a_source_not_on_the_sheets_is_skipped_and_reported(tmp_path):
+    """NFR-LIC-04 matrix row (fixture): a row from a source on neither the 1.2 nor the 1.3
+    sheet is skipped and listed in the report; Wiedemann is cleared for Estonian only."""
+    rows = [row(id="a1", unique_id="u1", lang="de", source="nowhere-1900", text="Lichtmess hell."),
+            row(id="a2", unique_id="u2", lang="de", source="wiedemann-1876", text="Deutsch."),
+            row(id="a3", unique_id="u3", lang="et", source="wiedemann-1876", text="Küünlapäev.", text_norm="Küünlapäev."),
+            row(id="a4", unique_id="u4", lang="sv", source="aasen-1881", text="Svensk rad.")]
+    res = resolve_other(rows, {("u3", "Küünlapäev."): "Kyndelsmäss."}, tmp_path)
+    assert [s.unique_id for s in res.sayings] == ["u3"]
+    assert [r["id"] for r in res.skipped_source] == ["a1", "a2"]
+    text = report_other(res)
+    assert "a1 (nowhere-1900, de" in text and "a2 (wiedemann-1876, de" in text
+    # a stray Swedish row from a non-Swedish source stays out of the Swedish import (story 3.1)
+    assert [r["id"] for r in resolve(rows, tmp_path).skipped_source] == ["a4"]
+
+
+def test_each_group_is_one_motif_with_one_link_per_saying(tmp_path):
+    """FR-CNT-04 (owner, 2026-12-25): a variant group becomes one :Motif with its Swedish
+    label and one :hasMotif per member; a saying may be in two motifs; undated sayings of
+    one spike 6 motif share a motif too, which needs a Swedish label."""
+    rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}", precision="day", month=2, day=2)
+            for i in range(1, 4)]
+    rows += [row(id="a8", unique_id="u8", text="Odaterad", text_norm="Odaterad", motif_id="m1"),
+             row(id="a9", unique_id="u9", text="Också odaterad", text_norm="Också odaterad", motif_id="m1")]
+    sayings = resolve(rows, tmp_path).sayings
+    groups = [VariantGroup("f", "kyndelsmass-x", "--02-02", "Kyndelsmäss: x", ("u1", "u2", "u3", "u1")),
+              VariantGroup("f", "kyndelsmass-y", "--02-02", "Kyndelsmäss: y", ("u2", "u3"))]
+    known = {f"u{i}" for i in (1, 2, 3, 8, 9)}
+    with pytest.raises(ValueError, match="m1"):
+        build_motifs(sayings, groups, known)
+    m = build_motifs(sayings, groups, known, {"m1": "Odaterat motiv"})
+    assert [(x.id, len(x.members)) for x in m.motifs] == [("kyndelsmass-x", 3), ("kyndelsmass-y", 2), ("spike6-m1", 2)]
+    assert m.links == 7 and m.largest == 3
+    from vaderlore.import_sayings import motifs_turtle
+    g = Graph().parse(data=motifs_turtle(m), format="turtle")
+    motif = URIRef(PLACEHOLDER_BASE + "motif/kyndelsmass-x")
+    assert g.value(motif, URIRef("http://www.w3.org/2000/01/rdf-schema#label")) == Literal("Kyndelsmäss: x", lang="sv")
+    assert len(list(g.subject_objects(V.hasMotif))) == 7 and not list(g.subject_objects(V.variantOf))
+    with pytest.raises(ValueError, match="u7"):
+        build_motifs(sayings, [VariantGroup("f", "z", "--02-02", "z", ("u1", "u7"))], {"u1"})
+
+
+def test_weekday_sayings_are_grouped_and_a_grouped_saying_gets_no_spike6_motif(tmp_path):
+    """Review 2026-12-25: weekday sayings are on the variant-grouping work list (``groupable``,
+    which the prep script uses), and a saying already in a group motif gets no spike 6 motif."""
+    rows = [row(id="a1", unique_id="u1", text="Fredag A", text_norm="Fredag A", precision="movable",
+                feast="Fredagen", motif_id="m1"),
+            row(id="a2", unique_id="u2", text="Fredag B", text_norm="Fredag B", precision="movable",
+                feast="fredag", motif_id="m1"),
+            row(id="a3", unique_id="u3", text="Odaterad", text_norm="Odaterad", motif_id="m1")]
+    sayings = resolve(rows, tmp_path).sayings
+    groupable = {s.unique_id: (s.dated, s.groupable) for s in sayings}
+    assert groupable == {"u1": (False, True), "u2": (False, True), "u3": (False, False)}
+    groups = [VariantGroup("f", "rorlig-fredag-x", "", "Fredag: x", ("u1", "u2"))]
+    m = build_motifs(sayings, groups, {"u1", "u2", "u3"}, {"m1": "Odaterat motiv"})
+    assert [(x.id, len(x.members)) for x in m.motifs] == [("rorlig-fredag-x", 2)]  # spike6-m1 has one left
+
+
+def test_every_saying_of_a_shipped_group_motif_is_on_the_grouping_work_list(result, other):
+    """The shipped group motifs are reproducible: each member is ``groupable``."""
+    groupable = {s.id: s.groupable for s in result.sayings + other.sayings}
+    _, _, members = _motif_members()
+    group_members = {s for m, ids in members.items() if "/motif/spike6-" not in m for s in ids}
+    assert group_members and all(groupable[s] for s in group_members)
+
+
+def test_hellmann_introduction_quotes_get_the_facsimile_year_not_1508(other):
+    """Review 2026-12-25: rows from the 1508 text get 1508; the later or other texts Hellmann
+    quotes in his introduction (spike 6 note "not the 1508 print") get 1896."""
+    years = {}
+    for s in other.sayings:
+        for a in s.attestations:
+            if a.source == "hellmann-bauernpraktik-1508":
+                years[a.row["id"]] = (a.year, "not the 1508 print" in (a.row.get("note") or ""))
+    assert {y for y, intro in years.values() if intro} == {1896}
+    assert {y for y, intro in years.values() if not intro} == {1508}
+    assert sum(intro for _, intro in years.values()) == 33
+
+
+def test_variant_groups_need_a_motif_id_and_a_label(tmp_path):
+    (tmp_path / "variants-x.jsonl").write_text(
+        '{"motif": "kyndelsmass-a", "anchor": "--02-02", "label": "Kyndelsmäss: a", "unique_ids": ["u1", "u2"]}\n'
+        '{"motif": "kyndelsmass-a", "anchor": "--02-02", "label": "Kyndelsmäss: b", "unique_ids": ["u3", "u4"]}\n',
+        encoding="utf-8")
+    with pytest.raises(ValueError, match="also used"):
+        read_variant_groups(tmp_path)
+    (tmp_path / "variants-x.jsonl").write_text('{"motif": "kyndelsmass-a", "unique_ids": ["u1"]}\n', encoding="utf-8")
+    with pytest.raises(ValueError, match="no Swedish label"):
+        read_variant_groups(tmp_path)
+
+
+def _motif_members():
+    g = Graph().parse(GRAPH_DIR / "variants" / "motifs.ttl", format="turtle")
+    lang_of = {p.stem: p.parent.name for p in (GRAPH_DIR / "sayings").glob("*/*.ttl")}
+    members: dict[str, set[str]] = {}
+    for s, _, m in g.triples((None, V.hasMotif, None)):
+        members.setdefault(str(m), set()).add(str(s).rsplit("/", 1)[-1])
+    return g, lang_of, members
+
+
+def test_candlemas_motif_links_swedish_english_german_and_french():
+    """FR-CNT-04 matrix row: a motif holds Swedish, English, German and French Candlemas
+    sayings; every motif has a Swedish label; no pairwise :variantOf is generated."""
+    g, lang_of, members = _motif_members()
+    assert not list(g.subject_objects(V.variantOf))
+    for m in members:
+        assert any(l.language == "sv" for l in g.objects(URIRef(m), URIRef("http://www.w3.org/2000/01/rdf-schema#label")))
+    candlemas = {p.stem for p in (GRAPH_DIR / "sayings").glob("*/*.ttl")
+                 if ':calendarDay "--02-02"' in p.read_text(encoding="utf-8")}
+    assert any({"sv", "en", "de", "fr"} <= {lang_of[s] for s in ids} and ids & candlemas
+               for ids in members.values())
+
+
+def test_every_swedish_candlemas_saying_was_compared_with_the_others(result):
+    """Owner, 2026-12-25: grouping includes the Swedish sayings. Most Swedish Candlemas
+    sayings share a motif with sayings in other languages."""
+    _, lang_of, members = _motif_members()
+    swedish = [s.id for s in result.sayings if s.month_day == (2, 2)]
+    mixed = {s for ids in members.values() if {lang_of[x] for x in ids} - {"sv"} for s in ids}
+    assert sum(1 for s in swedish if s in mixed) >= len(swedish) // 2

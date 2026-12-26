@@ -25,6 +25,8 @@ saying:red-en
     :hasID "red-en"^^xsd:token ;
     :observable true ;
     :hasText "Red sky."@en ;
+    :swedishText "Röd himmel."@sv ;
+    :translatedBy agent:a ;
     :hasPrimarySource source:s ;
     prov:wasDerivedFrom attestation:red-en ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

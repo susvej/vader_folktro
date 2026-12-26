@@ -1,0 +1,79 @@
+{"motif": "dec-beata-bibiana-regn-fyrtio-dagar", "anchor": "--12-02", "label": "Bibiana: regnar det på Bibianas dag regnar det i fyrtio dagar", "unique_ids": ["u10303", "u10304", "u10922", "u12937"]}
+{"motif": "dec-barbara-bygger-isbroar", "anchor": "--12-04", "label": "Barbara: bygger broar av is, Nikolaus slår i spikarna", "unique_ids": ["u10307", "u10308", "u10923"]}
+{"motif": "dec-barbara-frost-ger-snofri-vinter", "anchor": "--12-04", "label": "Barbara: frost på Barbara ger en vinter utan snö", "unique_ids": ["u00163", "u00165", "u00166"]}
+{"motif": "dec-barbara-ta-fram-kalken", "anchor": "--12-04", "label": "Barbara: ta fram släden, snön kommer", "unique_ids": ["u00169", "u10306"]}
+{"motif": "dec-nikolaus-vadret-visar-december", "anchor": "--12-06", "label": "Nikolaus: vädret på Nikolaus visar hela decembers väder", "unique_ids": ["u01071", "u03782", "u07323", "u13427"]}
+{"motif": "dec-nikolaus-skoljer-stranderna", "anchor": "--12-06", "label": "Nikolaus: sköljer stränderna, för med sig tö", "unique_ids": ["u10310", "u10311", "u10924"]}
+{"motif": "dec-lucia-kortaste-dagen", "anchor": "--12-13", "label": "Lucia: årets kortaste dag och längsta natt", "unique_ids": ["u03440", "u08808", "u10312", "u10313", "u10314", "u14837"]}
+{"motif": "dec-lucia-dagen-okar-ett-tuppsteg", "anchor": "--12-13", "label": "Lucia: från Lucia växer dagen ett tuppsteg", "unique_ids": ["u03024", "u03217", "u08807", "u14838"]}
+{"motif": "dec-lucia-kylan-biter", "anchor": "--12-13", "label": "Lucia: på Lucia biter kylan", "unique_ids": ["u10317", "u10927", "u12843"]}
+{"motif": "dec-lucia-tolv-dagar-fore-jul-raknas", "anchor": "--12-13", "label": "Lucia: de tolv dagarna före jul är märkesdagar för året", "unique_ids": ["u00121", "u03435", "u10928"]}
+{"motif": "dec-lucia-ljus-lucia-snorik-jul", "anchor": "--12-13", "label": "Lucia: ljus Lucia ger snöig jul, snö på Lucia ger klar jul", "unique_ids": ["u10316", "u10926"]}
+{"motif": "dec-lucia-smuts-pa-lucia-is-pa-jul", "anchor": "--12-13", "label": "Lucia: går bocken i smuts på Lucia går den på is i jul", "unique_ids": ["u06792", "u08809"]}
+{"motif": "dec-tomas-frost-sanker-sadespriset", "anchor": "--12-21", "label": "Tomasmäss: frost på kortaste dagen sänker sädespriset", "unique_ids": ["u10318", "u10929"]}
+{"motif": "dec-julnatt-klar-och-stilla-ger-gott-ar", "anchor": "--12-24", "label": "Julafton: klar och stilla julnatt ger gott år med vin och frukt, ruskig ger knapphet", "unique_ids": ["u00886", "u01031", "u03351", "u03420", "u03421", "u03423", "u03795", "u06251", "u08811", "u10939", "u10940"]}
+{"motif": "dec-julnatt-storm-stormaen-dor", "anchor": "--12-24", "label": "Julafton: storm på julnatten betyder att stormän dör", "unique_ids": ["u00838", "u00967", "u03376", "u03797", "u06633", "u13293"]}
+{"motif": "dec-julnatt-nordanvind-gott-ar", "anchor": "--12-24", "label": "Julafton: nordanvind på julnatten ger gott år", "unique_ids": ["u00889", "u03354", "u07411"]}
+{"motif": "dec-julnatt-ostanvind-boskap-dor", "anchor": "--12-24", "label": "Julafton: östanvind på julnatten ger död bland boskapen", "unique_ids": ["u00887", "u03352", "u10941"]}
+{"motif": "dec-julnatt-vastanvind-kungar-dor", "anchor": "--12-24", "label": "Julafton: västanvind på julnatten ger död bland kungar och herrar", "unique_ids": ["u00888", "u03353", "u10942"]}
+{"motif": "dec-julnatt-sunnanvind-sjukdom", "anchor": "--12-24", "label": "Julafton: sunnanvind på julnatten ger sjukdom", "unique_ids": ["u00890", "u03355"]}
+{"motif": "dec-jul-tolv-dagar-visar-tolv-manader", "anchor": "--12-25", "label": "Juldagen: vädret de tolv dagarna efter jul visar årets tolv månader", "unique_ids": ["u00815", "u00822", "u00823", "u00885", "u00898", "u00899", "u00901", "u01027", "u01062", "u01136", "u02500", "u03363", "u03433", "u03791", "u04290", "u07005", "u07007", "u07295", "u08120", "u08818", "u10339", "u10948"]}
+{"motif": "dec-jul-gron-jul-vit-pask", "anchor": "--12-25", "label": "Juldagen: grön jul ger vit påsk", "unique_ids": ["u00186", "u00778", "u00881", "u02257", "u02534", "u07630", "u07906", "u07907", "u08812", "u10951", "u11389"]}
+{"motif": "dec-jul-sol-pa-juldagen-fruktbart-ar", "anchor": "--12-25", "label": "Juldagen: solsken på juldagen ger ett fruktbart år", "unique_ids": ["u00821", "u00824", "u00904", "u00958", "u02519", "u03378", "u03811", "u10949", "u12250"]}
+{"motif": "dec-jul-i-vaxande-mane-gott-ar", "anchor": "--12-25", "label": "Juldagen: jul i växande måne ger gott år, ju närmare nymånen desto bättre", "unique_ids": ["u00187", "u00836", "u00837", "u00935", "u01074", "u03406", "u08816", "u10933"]}
+{"motif": "dec-jul-juldag-sondag-god-vinter-torr-sommar", "anchor": "--12-25", "label": "Juldagen: juldag på söndag ger god varm vinter, blåsig vår och torr sommar", "unique_ids": ["u00891", "u01022", "u02657", "u03356", "u03425", "u03429", "u03794"]}
+{"motif": "dec-jul-vat-jul-tomma-fat", "anchor": "--12-25", "label": "Juldagen: våt jul ger tomma visthus, kall jul fulla fat", "unique_ids": ["u00238", "u02489", "u03792", "u10325", "u10931", "u12340", "u13546"]}
+{"motif": "dec-jul-blast-ger-mycket-frukt", "anchor": "--12-25", "label": "Juldagen: blåst i jul ger mycket frukt och gott år", "unique_ids": ["u00902", "u00903", "u02486", "u03377", "u03795", "u12346"]}
+{"motif": "dec-jul-ljus-jul-morka-lador", "anchor": "--12-25", "label": "Juldagen: ljus julnatt ger mörka lador, mörk julnatt ljusa lador", "unique_ids": ["u00237", "u07910", "u08813", "u10326", "u10328", "u10934"]}
+{"motif": "dec-jul-gron-jul-fet-kyrkogard", "anchor": "--12-25", "label": "Juldagen: grön jul ger fet kyrkogård", "unique_ids": ["u02025", "u02524", "u02822", "u07905", "u12343"]}
+{"motif": "dec-jul-juldag-onsdag-hard-vinter-god-sommar", "anchor": "--12-25", "label": "Juldagen: juldag på onsdag ger hård vinter och god sommar", "unique_ids": ["u00894", "u01025", "u02660", "u03359", "u10958"]}
+{"motif": "dec-jul-mild-jul-kold-in-pa-varen", "anchor": "--12-25", "label": "Juldagen: mild jul gör att kölden varar långt in på våren", "unique_ids": ["u01073", "u03793", "u06234", "u08814", "u12347"]}
+{"motif": "dec-jul-sno-julnatt-god-skord", "anchor": "--12-25", "label": "Juldagen: snö på julnatten ger god skörd", "unique_ids": ["u00190", "u00240", "u01998", "u10334", "u13391"]}
+{"motif": "dec-jul-juldag-sondag-salj-och-kop-sad", "anchor": "--12-25", "label": "Juldagen: juldag på söndag, sälj det du har och köp säd", "unique_ids": ["u10336", "u10337", "u10338", "u10953"]}
+{"motif": "dec-jul-juldag-mandag-blandad-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på måndag ger blandad vinter, god vår och stormig sommar", "unique_ids": ["u00892", "u01023", "u03357"]}
+{"motif": "dec-jul-juldag-tisdag-kall-snorik-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på tisdag ger kall snörik vinter och våt sommar", "unique_ids": ["u00893", "u01024", "u03358"]}
+{"motif": "dec-jul-juldag-torsdag-blasig-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på torsdag ger blåsig vinter och god torr sommar", "unique_ids": ["u02523", "u02661", "u10959"]}
+{"motif": "dec-jul-juldag-torsdag-regnig-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på torsdag ger god vinter med regn, blåsig vår och god sommar", "unique_ids": ["u00895", "u01026", "u03360"]}
+{"motif": "dec-jul-klar-jul-god-vartid", "anchor": "--12-25", "label": "Juldagen: klart väder i jul ger fint väder under vårbruket", "unique_ids": ["u06250", "u06725", "u13392"]}
+{"motif": "dec-jul-kold-i-jul-varre-vid-trettondagen", "anchor": "--12-25", "label": "Juldagen: i jul gör kölden ont, vid trettondagen är den dödande", "unique_ids": ["u10320", "u10321", "u10950"]}
+{"motif": "dec-jul-mork-jul-mjolk-ljus-jul-agg", "anchor": "--12-25", "label": "Juldagen: mörk jul ger mjölkrika kor, ljus jul värpande hönor", "unique_ids": ["u10330", "u10331", "u10936"]}
+{"motif": "dec-jul-sno-julnatt-god-humle", "anchor": "--12-25", "label": "Juldagen: snö på julnatten ger god humleskörd", "unique_ids": ["u02488", "u08815", "u12945"]}
+{"motif": "dec-jul-tolv-lokar-med-salt", "anchor": "--12-25", "label": "Juldagen: tolv lökar med salt visar vilka månader blir våta", "unique_ids": ["u03441", "u04782", "u10947"]}
+{"motif": "dec-jul-dimmig-jul-klar-karneval", "anchor": "--12-25", "label": "Juldagen: dimmig jul ger klar fastlag", "unique_ids": ["u10335", "u12892"]}
+{"motif": "dec-jul-januari-som-juldagen", "anchor": "--12-25", "label": "Juldagen: januari får samma väder som juldagen", "unique_ids": ["u06927", "u07006"]}
+{"motif": "dec-jul-juldag-fredag-hard-borjan", "anchor": "--12-25", "label": "Juldagen: juldag på fredag ger hård vinterbörjan men gott slut och god sommar", "unique_ids": ["u02662", "u10960"]}
+{"motif": "dec-jul-juldag-fredag-stadig-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på fredag ger stadig vinter, god vår och ostadig sommar", "unique_ids": ["u00896", "u03361"]}
+{"motif": "dec-jul-juldag-lordag-kall-dimmig-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på lördag ger kall dimmig snörik vinter och dålig blåsig vår", "unique_ids": ["u00897", "u03362"]}
+{"motif": "dec-jul-juldag-lordag-stormig-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på lördag ger fruktansvärd stormig vinter och våt sommar", "unique_ids": ["u02663", "u10961"]}
+{"motif": "dec-jul-juldag-mandag-blasig-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på måndag ger stor blåsig vinter och stormig sommar", "unique_ids": ["u02658", "u10956"]}
+{"motif": "dec-jul-juldag-sondag-orolig-vat-vinter", "anchor": "--12-25", "label": "Juldagen: juldag på söndag ger orolig vinter med mycket vatten", "unique_ids": ["u02664", "u03424"]}
+{"motif": "dec-jul-juldag-tisdag-kvinnor-dor", "anchor": "--12-25", "label": "Juldagen: juldag på tisdag ger död bland kvinnor och fara för skepp", "unique_ids": ["u02659", "u10957"]}
+{"motif": "dec-jul-julen-bryter-bron", "anchor": "--12-25", "label": "Juldagen: finner julen en bro bryter han den, finner han ingen bygger han en", "unique_ids": ["u02484", "u08817"]}
+{"motif": "dec-jul-ljus-jul-mork-goransdag", "anchor": "--12-25", "label": "Juldagen: Gud bevare oss för ljus jul och mörk Görans dag", "unique_ids": ["u10329", "u10935"]}
+{"motif": "dec-jul-ljus-jul-tunga-karvar", "anchor": "--12-25", "label": "Juldagen: ljus jul ger tunga kärvar", "unique_ids": ["u02518", "u10327"]}
+{"motif": "dec-jul-sunnanvind-varre-an-pest", "anchor": "--12-25", "label": "Juldagen: hellre pest än sunnanvind i jul", "unique_ids": ["u10324", "u10930"]}
+{"motif": "dec-jul-utan-mane-faren-dor", "anchor": "--12-25", "label": "Juldagen: jul utan måne, fåren går förlorade", "unique_ids": ["u10937", "u10954"]}
+{"motif": "dec-jul-vintern-kommer-efter-jul", "anchor": "--12-25", "label": "Juldagen: före jul ingen köld, efter jul ligger hela vintern", "unique_ids": ["u07832", "u10952"]}
+{"motif": "dec-staffan-blast-daligt-vin", "anchor": "--12-26", "label": "Annandag jul: blåst på Staffansdagen ger dåligt vin nästa år", "unique_ids": ["u02487", "u02552", "u04784", "u08820", "u10962", "u12521"]}
+{"motif": "dec-annandag-sol-guldet-svinner", "anchor": "--12-26", "label": "Annandag jul: solsken på andra juldagen, guldet svinner och säden blir dyr", "unique_ids": ["u00959", "u03365"]}
+{"motif": "dec-annandag-storm-andra-natten-lite-vin", "anchor": "--12-26", "label": "Annandag jul: storm andra julnatten ger lite vin", "unique_ids": ["u00968", "u03798"]}
+{"motif": "dec-johannes-sol-prelater-kivas", "anchor": "--12-27", "label": "Tredje dag jul: solsken på tredje juldagen ger kiv bland prelaterna", "unique_ids": ["u00826", "u00960", "u03366", "u03809"]}
+{"motif": "dec-johannes-storm-tredje-natten-kungar-dor", "anchor": "--12-27", "label": "Tredje dag jul: storm tredje julnatten, många kungar dör", "unique_ids": ["u00840", "u00969"]}
+{"motif": "dec-menlosa-sol-unga-lider", "anchor": "--12-28", "label": "Menlösa barns dag: solsken på fjärde juldagen, unga blir sjukliga", "unique_ids": ["u00827", "u01032", "u03367", "u03809"]}
+{"motif": "dec-menlosa-storm-fjarde-natten-hunger", "anchor": "--12-28", "label": "Fjärde dag jul: storm fjärde julnatten ger hunger och hårda tider", "unique_ids": ["u00818", "u00841", "u00970", "u03800"]}
+{"motif": "dec-tomas-biskop-sol-vintersaden-trivs", "anchor": "--12-29", "label": "Femte dag jul: solsken på femte juldagen, vintersäd och trädgårdar trivs", "unique_ids": ["u00828", "u01033", "u03368", "u03809"]}
+{"motif": "dec-tomas-biskop-storm-femte-natten-larda-dor", "anchor": "--12-29", "label": "Femte dag jul: storm femte julnatten, många lärda och präster dör", "unique_ids": ["u00842", "u00971", "u03801"]}
+{"motif": "dec-david-sol-mycket-frukt", "anchor": "--12-30", "label": "Sjätte dag jul: solsken på sjätte juldagen ger mycket frukt", "unique_ids": ["u00829", "u01034", "u03369", "u03809"]}
+{"motif": "dec-david-storm-sjatte-natten-gott-ar", "anchor": "--12-30", "label": "Sjätte dag jul: storm sjätte julnatten ger gott år", "unique_ids": ["u00843", "u00972"]}
+{"motif": "dec-david-storm-sjunde-natten-medelar", "anchor": "--12-30", "label": "Sjunde dag jul: storm sjunde julnatten ger ett medelmåttigt år", "unique_ids": ["u00844", "u00973"]}
+{"motif": "dec-nyarsafton-blast-daligt-ar", "anchor": "--12-31", "label": "Nyårsafton: blåst på nyårsafton förstör säd och vin, stilla ger gott år", "unique_ids": ["u00817", "u06894", "u08821", "u10965"]}
+{"motif": "dec-nyarsafton-sol-hunger-dyr-sad", "anchor": "--12-31", "label": "Sjunde dag jul: solsken på sjunde juldagen ger hunger och dyr säd men gott fiske", "unique_ids": ["u00830", "u01035", "u03370", "u03809"]}
+{"motif": "dec-december-kall-snorik-gott-ar", "anchor": "december", "label": "December: kall december med mycket snö ger ett gott år", "unique_ids": ["u00264", "u02491", "u02832", "u03449", "u08798", "u08799", "u08800", "u10297", "u12773", "u12774", "u13556"]}
+{"motif": "dec-december-rimfrost-fore-jul-regn-midsommar", "anchor": "december", "label": "December: så mycket rimfrost före jul, så mycket regn före midsommar", "unique_ids": ["u06771", "u07097", "u07275", "u07435"]}
+{"motif": "dec-december-fryser-framtill-skadar-baktill", "anchor": "december", "label": "December: fryser dig framtill och skadar dig baktill", "unique_ids": ["u10300", "u10301", "u10913"]}
+{"motif": "dec-december-fryser-jorden-kyler-kamrarna", "anchor": "december", "label": "December: fryser jorden och kyler kamrarna", "unique_ids": ["u00262", "u00263", "u00664"]}
+{"motif": "dec-december-aska-blasigt-nasta-ar", "anchor": "december", "label": "December: åska i december ger mycket blåst nästa år", "unique_ids": ["u08806", "u11396"]}
+{"motif": "dec-december-aska-gott-ar-och-frid", "anchor": "december", "label": "December: åska i december ger god skörd och frid", "unique_ids": ["u03913", "u10915"]}
+{"motif": "dec-december-decembersno-ligger-kvar", "anchor": "december", "label": "December: decembersnön ligger kvar och kommer tillbaka", "unique_ids": ["u10298", "u10299"]}
+{"motif": "dec-december-mild-ger-mild-vinter", "anchor": "december", "label": "December: växlande och mild december ger mild vinter", "unique_ids": ["u02297", "u08804"]}
+{"motif": "dec-december-torr-ger-torr-var-och-sommar", "anchor": "december", "label": "December: torr december ger torr vår och torr sommar", "unique_ids": ["u00265", "u11390"]}

@@ -1,0 +1,78 @@
+"""Shared fixtures: the real graph loaded once, and a small copy of the real graph.
+
+Since story 3.2 the real graph holds over 13,000 sayings: loading it takes many seconds,
+checking it with SHACL most of a minute, and building the site from it minutes. Tests
+that only read the real graph share one load (``real_graph``; never change it). Tests that
+change a graph and check it, and most site tests, use ``small_graph``: every file of the
+real graph except the imported sayings, plus a selection of real imported sayings."""
+
+import re
+import shutil
+from pathlib import Path
+
+import pytest
+
+from vaderlore.graph import GRAPH_DIR, LoadedGraph, load
+
+KYNDELSMASS = "kyndelsmess-to-fruset-korn-och-ruttet-e38f36"
+SJUSOVARE = "som-vadret-ar-sjusofvaredagen-blir-det-eb1b41"
+KYNDELSMASS_WINTER = "kyndelsmassodagen-sages-alltid-vara-ett-vinterma-3695d1"
+SAME_TOPIC_EXTRA = 20  # Swedish sayings on Sjusovare's topic, more than RELATED_SAYINGS
+
+
+def make_small_graph(dest: Path) -> Path:
+    """A copy of the real graph with only a selection of the imported sayings, and
+    ``variants/motifs.ttl`` cut down to the selected sayings' links and motifs."""
+    sayings_dir = GRAPH_DIR / "sayings"
+    imported = {p.stem: p for p in sayings_dir.glob("*/*.ttl")}
+    motifs_file = GRAPH_DIR / "variants" / "motifs.ttl"
+    text = motifs_file.read_text(encoding="utf-8")
+    links = re.findall(r"^saying:(\S+) :hasMotif motif:(\S+) \.$", text, re.M)
+    motifs_of: dict[str, set[str]] = {}
+    members: dict[str, set[str]] = {}
+    for saying, motif in links:
+        motifs_of.setdefault(saying, set()).add(motif)
+        members.setdefault(motif, set()).add(saying)
+    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER}
+    for anchor in (KYNDELSMASS, KYNDELSMASS_WINTER):
+        for motif in motifs_of.get(anchor, ()):
+            chosen |= members[motif]
+    topic = re.search(r':hasTopic ("[^"]*"@en)', imported[SJUSOVARE].read_text(encoding="utf-8")).group(1)
+    same = [stem for stem, path in sorted(imported.items())
+            if path.parent.name == "sv" and f":hasTopic {topic}" in path.read_text(encoding="utf-8")]
+    chosen |= set(same[:SAME_TOPIC_EXTRA])
+    shutil.copytree(GRAPH_DIR, dest, ignore=lambda d, names: [
+        n for n in names
+        if (Path(d) == sayings_dir and (sayings_dir / n).is_dir()) or (Path(d) == motifs_file.parent and n == motifs_file.name)
+    ])
+    for stem in sorted(chosen):
+        src = imported[stem]
+        (dest / "sayings" / src.parent.name).mkdir(parents=True, exist_ok=True)
+        shutil.copy2(src, dest / "sayings" / src.parent.name / src.name)
+    kept_motifs = {m for s in chosen for m in motifs_of.get(s, ())}
+    head, _, body = text.partition("\nmotif:")
+    blocks = ("motif:" + body).split("\n\n")
+    out = [head.rstrip("\n") + "\n"]
+    for block in blocks:
+        block = block.strip("\n")
+        if block.startswith("motif:"):
+            if block.split()[0][len("motif:"):] in kept_motifs:
+                out.append(block + "\n")
+        else:
+            out.append("\n".join(line for line in block.splitlines()
+                                 if line.split(" ", 1)[0][len("saying:"):] in chosen) + "\n")
+    (dest / "variants").mkdir(exist_ok=True)
+    (dest / "variants" / "motifs.ttl").write_text("\n".join(out), encoding="utf-8")
+    return dest
+
+
+@pytest.fixture(scope="session")
+def small_graph(tmp_path_factory) -> Path:
+    return make_small_graph(tmp_path_factory.mktemp("small") / "graph")
+
+
+
+@pytest.fixture(scope="session")
+def real_graph() -> LoadedGraph:
+    """The real graph, loaded once for the whole run. Read it; never change it."""
+    return load()

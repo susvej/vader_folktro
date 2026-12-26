@@ -1,0 +1,39 @@
+{"motif": "sommar-torr-sommar-bra-for-bonden", "anchor": "sommaren", "label": "Sommaren: torr sommar skadar aldrig bonden, våt sommar är värre", "unique_ids": ["u03242", "u04415", "u04416", "u04417", "u04420", "u08926", "u10444", "u12209", "u12973"]}
+{"motif": "sommar-kornblixt-mognar-saden", "anchor": "sommaren", "label": "Sommaren: kornblixten får säden att mogna", "unique_ids": ["u06834", "u13832", "u13840", "u13850", "u13874", "u13895"]}
+{"motif": "sommar-vat-sommar-strang-vinter", "anchor": "sommaren", "label": "Sommaren: regnig sommar ger sträng vinter", "unique_ids": ["u02225", "u02835", "u04425", "u10445", "u10446", "u13512"]}
+{"motif": "sommar-dimma-vackert-vader", "anchor": "sommaren", "label": "Sommaren: sommardimma bådar vackert väder", "unique_ids": ["u01654", "u04427", "u04874", "u08931", "u09495"]}
+{"motif": "sommar-kornblixt-avlagset-askvader", "anchor": "sommaren", "label": "Sommaren: kornblixten är ett avlägset åskväder", "unique_ids": ["u13848", "u13881", "u13882", "u13903", "u13905"]}
+{"motif": "sommar-skata-bygger-hogt-torr-lagt-regnig", "anchor": "sommaren", "label": "Sommaren: fåglarna bygger högt ger torr sommar, lågt ger regnig", "unique_ids": ["u01342", "u01457", "u06261", "u06718", "u11246"]}
+{"motif": "sommar-svalan-kommer-sommar", "anchor": "sommaren", "label": "Sommaren: när svalan kommer är det sommar", "unique_ids": ["u01455", "u01700", "u08015", "u12183", "u13358"]}
+{"motif": "sommar-varm-sommar-kall-vinter", "anchor": "sommaren", "label": "Sommaren: varm sommar ger kall vinter", "unique_ids": ["u04418", "u06450", "u08132", "u08133", "u13512"]}
+{"motif": "sommar-ingen-dagg-regn", "anchor": "sommaren", "label": "Sommaren: ingen dagg på morgonen ger regn, riklig dagg vackert väder", "unique_ids": ["u03337", "u05429", "u05433", "u07648"]}
+{"motif": "sommar-kornblixt-inte-aska", "anchor": "sommaren", "label": "Sommaren: kornblixten är inte åska", "unique_ids": ["u13839", "u13841", "u13850", "u13874"]}
+{"motif": "sommar-mullox-ljus-torka-mork-regn", "anchor": "sommaren", "label": "Sommaren: ljus färg på mulloxen eller masken ger torka, mörk ger regn", "unique_ids": ["u06312", "u06555", "u06922", "u13456"]}
+{"motif": "sommar-skata-bygger-hogt-vat-lagt-torr", "anchor": "sommaren", "label": "Sommaren: skatan bygger högt ger våt sommar, lågt ger torr", "unique_ids": ["u02981", "u04027", "u05896", "u13296"]}
+{"motif": "sommar-djur-kryper-fram-regn", "anchor": "sommaren", "label": "Sommaren: när mask, sniglar, grodor och ormar kryper fram blir det regn", "unique_ids": ["u04131", "u06906", "u06907"]}
+{"motif": "sommar-ek-fore-ask", "anchor": "sommaren", "label": "Sommaren: eken före asken ger torr sommar, asken före eken våt", "unique_ids": ["u05935", "u05937", "u05939"]}
+{"motif": "sommar-jarnnatter-frost-rag", "anchor": "sommaren", "label": "Sommaren: järnnätterna ger frost när rågen går i ax", "unique_ids": ["u13770", "u13788", "u13790"]}
+{"motif": "sommar-kall-sommar-full-lada", "anchor": "sommaren", "label": "Sommaren: kall sommar ger varm och full lada", "unique_ids": ["u03495", "u07918", "u10376"]}
+{"motif": "sommar-morgonmoln-aska-eftermiddag", "anchor": "sommaren", "label": "Sommaren: stackmoln tidigt på morgonen ger åska på eftermiddagen", "unique_ids": ["u02862", "u02867", "u02893"]}
+{"motif": "sommar-stackmoln-regn", "anchor": "sommaren", "label": "Sommaren: små tunga stackmoln förebådar regn", "unique_ids": ["u02850", "u02863", "u02891"]}
+{"motif": "sommar-stjarnfall-aska", "anchor": "sommaren", "label": "Sommaren: många stjärnfall en klar kväll ger åska", "unique_ids": ["u01976", "u01977", "u05066"]}
+{"motif": "sommar-stormig-sommar-mild-vinter", "anchor": "sommaren", "label": "Sommaren: stormig sommar ger mild och regnig vinter", "unique_ids": ["u10447", "u12215", "u14369"]}
+{"motif": "sommar-torr-forst-vat-sedan", "anchor": "sommaren", "label": "Sommaren: torr första halva ger våt andra halva", "unique_ids": ["u00112", "u07108", "u13664"]}
+{"motif": "sommar-tuppen-dricker-regn", "anchor": "sommaren", "label": "Sommaren: när tuppen dricker kommer regn", "unique_ids": ["u05710", "u07548", "u11236"]}
+{"motif": "sommar-dimma-soder-varmt-norr-regn", "anchor": "sommaren", "label": "Sommaren: dimma från söder ger värme, från norr regn", "unique_ids": ["u01655", "u04426"]}
+{"motif": "sommar-ekapplen-torra-torr-sommar", "anchor": "sommaren", "label": "Sommaren: torra ekäpplen ger torr sommar", "unique_ids": ["u04049", "u08937"]}
+{"motif": "sommar-hetta-ragblomning-mjoldryga", "anchor": "sommaren", "label": "Sommaren: hetta vid rågens blomning ger mjöldryga", "unique_ids": ["u13768", "u13786"]}
+{"motif": "sommar-kvav-hetta-aska", "anchor": "sommaren", "label": "Sommaren: kvav luft och brännande sol ger åska", "unique_ids": ["u02731", "u02936"]}
+{"motif": "sommar-mulet-solnedgang-regn", "anchor": "sommaren", "label": "Sommaren: mulet vid solnedgången ger regn nästa dag", "unique_ids": ["u06934", "u06935"]}
+{"motif": "sommar-mycket-blommor-regnsommar", "anchor": "sommaren", "label": "Sommaren: mycket blommor och ängsull i vallen ger regnsommar", "unique_ids": ["u06265", "u13671"]}
+{"motif": "sommar-ostanvind-ihallande-regn", "anchor": "sommaren", "label": "Sommaren: ihållande ostlig vind ger regn", "unique_ids": ["u02159", "u02681"]}
+{"motif": "sommar-ovader-ragblomning-skadar", "anchor": "sommaren", "label": "Sommaren: dåligt väder när rågen blommar skadar axen", "unique_ids": ["u13786", "u13806"]}
+{"motif": "sommar-regn-i-skordetid-skadligt", "anchor": "sommaren", "label": "Sommaren: regn i skördetid är skadligt", "unique_ids": ["u00212", "u00213"]}
+{"motif": "sommar-solrok-stravinter", "anchor": "sommaren", "label": "Sommaren: solrök om sommaren bådar sträng vinter", "unique_ids": ["u04167", "u08930"]}
+{"motif": "sommar-sommaren-ar-en-herre", "anchor": "sommaren", "label": "Sommaren: sommaren är en herre", "unique_ids": ["u03076", "u08013"]}
+{"motif": "sommar-sommaren-foder-vintern-tar", "anchor": "sommaren", "label": "Sommaren: sommaren ger, vintern förtär", "unique_ids": ["u08844", "u09166"]}
+{"motif": "sommar-sommaren-har-kalla-dagar", "anchor": "sommaren", "label": "Sommaren: sommaren har också kalla dagar, klä dig varmt", "unique_ids": ["u12208", "u14355"]}
+{"motif": "sommar-sommarregn-lyckliga-falt", "anchor": "sommaren", "label": "Sommaren: lyckliga de fält som får sommarregn", "unique_ids": ["u02266", "u09237"]}
+{"motif": "sommar-sval-sommar-dalig-skord", "anchor": "sommaren", "label": "Sommaren: sval sommar ger dålig skörd", "unique_ids": ["u04428", "u12974"]}
+{"motif": "sommar-tidig-sommar-dalig-skord", "anchor": "sommaren", "label": "Sommaren: tidig sommar ger dålig skörd", "unique_ids": ["u03049", "u08928"]}
+{"motif": "sommar-tva-molnstrommar-aska", "anchor": "sommaren", "label": "Sommaren: två molnströmmar som möts ger regn och åska", "unique_ids": ["u01554", "u02967"]}

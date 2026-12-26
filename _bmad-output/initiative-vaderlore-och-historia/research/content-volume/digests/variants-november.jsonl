@@ -1,0 +1,69 @@
+{"motif": "nov-allhelgona-vintern-kommer", "anchor": "--11-01", "label": "Allhelgonadagen: vintern kommer, är den inte här kommer den till Mårten", "unique_ids": ["u00118", "u00622", "u00623", "u08764", "u08765", "u08884", "u10255", "u12690"]}
+{"motif": "nov-allhelgona-allhelgonasommar", "anchor": "--11-01", "label": "Allhelgonadagen: allhelgonasommar med lugnt och milt väder", "unique_ids": ["u04769", "u04770", "u08760", "u08761", "u08762", "u08763", "u10254", "u10889"]}
+{"motif": "nov-allhelgona-torr-bokspan-varm-vinter", "anchor": "--11-01", "label": "Allhelgonadagen: torr bokspån ger varm vinter, fuktig ger kall", "unique_ids": ["u00932", "u03403", "u07322", "u08860", "u08861"]}
+{"motif": "nov-allhelgona-sno-pa-marken", "anchor": "--11-01", "label": "Allhelgonadagen: snö på marken och hatt på stubbarna", "unique_ids": ["u00627", "u00718", "u03781", "u10256", "u10890"]}
+{"motif": "nov-allhelgona-torr-bok-hard-vinter", "anchor": "--11-01", "label": "Allhelgonadagen: torr bok eller bokollon utan sav ger hård vinter", "unique_ids": ["u00621", "u02290", "u02819", "u10261"]}
+{"motif": "nov-allhelgona-vinter-anderston-julsommar", "anchor": "--11-01", "label": "Allhelgonadagen: vinter vid helgonmäss ger töväder vid Anders, sommar vid jul och snö vid påsk", "unique_ids": ["u07282", "u07440", "u07445"]}
+{"motif": "nov-allhelgona-motsatt-vader-pa-marten", "anchor": "--11-01", "label": "Allhelgonadagen: Mårtensdagen får motsatt väder mot allhelgona", "unique_ids": ["u02554", "u06845", "u08766"]}
+{"motif": "nov-allhelgona-bestammer-vintern", "anchor": "--11-01", "label": "Allhelgonadagen: dagen bestämmer vinterns väder", "unique_ids": ["u03759", "u13614"]}
+{"motif": "nov-allhelgona-vackert-ger-god-vinter", "anchor": "--11-01", "label": "Allhelgonadagen: vackert väder ger mild och god vinter", "unique_ids": ["u00811", "u04771"]}
+{"motif": "nov-allhelgona-vinter-skridande-anders-ridande", "anchor": "--11-01", "label": "Allhelgonadagen: kommer vintern skridande nu, kommer den ridande vid Andersmäss", "unique_ids": ["u03760", "u06715"]}
+{"motif": "nov-allhelgona-muff-och-handskar", "anchor": "--11-01", "label": "Allhelgonadagen: dags för muff och handskar", "unique_ids": ["u10260", "u10891"]}
+{"motif": "nov-allhelgona-helgonen-vander-vadret", "anchor": "--11-01", "label": "Allhelgonadagen: helgonen rättar dåligt väder och fördärvar gott", "unique_ids": ["u10258", "u10892"]}
+{"motif": "nov-allhelgona-regn-och-blast-till-jul", "anchor": "--11-01", "label": "Allhelgonadagen: mellan allhelgona och jul regnar och blåser det mycket", "unique_ids": ["u07711", "u08767"]}
+{"motif": "nov-allhelgona-ankor-pa-is-simmar-vid-jul", "anchor": "--11-01", "label": "Allhelgonadagen: går ankorna på is vid allhelgona simmar de vid jul, och tvärtom", "unique_ids": ["u02536", "u04772"]}
+{"motif": "nov-allhelgona-som-allhelgona-sa-jul", "anchor": "--11-01", "label": "Allhelgonadagen: som allhelgona, så jul", "unique_ids": ["u10893", "u12692"]}
+{"motif": "nov-alla-sjalar-regn-de-doda-grater", "anchor": "--11-02", "label": "Alla själars dag: regnar det på alla själars dag gråter de döda", "unique_ids": ["u10262", "u10894"]}
+{"motif": "nov-mikael-binder-nikolaus-loser", "anchor": "--11-08", "label": "Mikael: det Mikael binder med is löser Nikolaus", "unique_ids": ["u10895", "u14189"]}
+{"motif": "nov-marten-klar-strang-mulen-ostadig-vinter", "anchor": "--11-11", "label": "Mårten biskop: klar dag ger sträng vinter, mulen dag ger ostadig vinter", "unique_ids": ["u00414", "u00422", "u00813", "u03766", "u03768", "u03769", "u07241", "u08771", "u08772", "u08775", "u10275", "u10277", "u11759", "u11768", "u11771", "u12617"]}
+{"motif": "nov-marten-gas-pa-is-dy-vid-jul", "anchor": "--11-11", "label": "Mårten biskop: går gässen på is vid Mårten går de i smuts vid jul, och tvärtom", "unique_ids": ["u00411", "u00420", "u00700", "u02292", "u03761", "u03765", "u03767", "u06404", "u08780", "u08781", "u10272", "u11769", "u12862"]}
+{"motif": "nov-marten-vintern-kommer", "anchor": "--11-11", "label": "Mårten biskop: vid Mårten kommer vintern med frost och is", "unique_ids": ["u00415", "u00417", "u04774", "u07679", "u10265", "u10266", "u10270", "u11765", "u14170", "u14171", "u14174"]}
+{"motif": "nov-marten-kommer-med-sno", "anchor": "--11-11", "label": "Mårten biskop: Mårten kommer ridande på vit häst med snö", "unique_ids": ["u00419", "u00423", "u00698", "u08770", "u10263", "u10902", "u11767"]}
+{"motif": "nov-marten-elda-i-spisen", "anchor": "--11-11", "label": "Mårten biskop: dags att lägga ved i spisen och sitta vid brasan", "unique_ids": ["u08769", "u10264", "u10268", "u11763", "u11764", "u14169", "u14172"]}
+{"motif": "nov-marten-vinden-blir-kvar", "anchor": "--11-11", "label": "Mårten biskop: vinden på Mårten blåser kvar vintern eller året ut", "unique_ids": ["u02538", "u04775", "u10276", "u10900", "u11770"]}
+{"motif": "nov-marten-gasbenet-brunt-sno-vitt-kold", "anchor": "--11-11", "label": "Mårten biskop: brunt bröstben i Mårtensgåsen ger mer snö, vitt ger mer köld", "unique_ids": ["u04062", "u07342", "u07349", "u10274", "u13156"]}
+{"motif": "nov-marten-alla-klar-sig-varmt", "anchor": "--11-11", "label": "Mårten biskop: vid Mårten klär sig stora och små varmt", "unique_ids": ["u10269", "u10280", "u10901", "u14173"]}
+{"motif": "nov-marten-mortenssommar", "anchor": "--11-11", "label": "Mårten biskop: Mårtenssommaren varar tre dagar och lite till", "unique_ids": ["u02820", "u10225", "u10267", "u10896"]}
+{"motif": "nov-marten-gasbenet-spar-vintern", "anchor": "--11-11", "label": "Mårten biskop: Mårtensgåsens ben spår vintern", "unique_ids": ["u00413", "u00416", "u01392"]}
+{"motif": "nov-marten-vadret-visar-vintern", "anchor": "--11-11", "label": "Mårten biskop: vädret på Mårtensnätterna visar vinterns väder", "unique_ids": ["u04776", "u06572", "u11761"]}
+{"motif": "nov-marten-solnedgang-moln-mild-klar-hard", "anchor": "--11-11", "label": "Mårten biskop: solnedgång bakom moln ger mild vinter, klar solnedgång ger hård", "unique_ids": ["u10897", "u10898", "u14177"]}
+{"motif": "nov-marten-lov-kvar-strang-vinter", "anchor": "--11-11", "label": "Mårten biskop: sitter lövet kvar på träden blir vintern sträng", "unique_ids": ["u02293", "u10273", "u11766"]}
+{"motif": "nov-marten-regn-skadar-saden", "anchor": "--11-11", "label": "Mårten biskop: regn på Mårten skadar säden", "unique_ids": ["u08773", "u10278", "u11760"]}
+{"motif": "nov-marten-fredag-fodret-forslar-litet", "anchor": "--11-11", "label": "Mårten biskop: infaller Mårtensdagen på fredag blir det foderbrist", "unique_ids": ["u00934", "u03763", "u03771"]}
+{"motif": "nov-marten-torr-kall-kold-varar-inte", "anchor": "--11-11", "label": "Mårten biskop: torr och kall Mårtensdag ger kyla som inte varar", "unique_ids": ["u02291", "u08778"]}
+{"motif": "nov-marten-frost-fore-marten-mild-vinter", "anchor": "--11-11", "label": "Mårten biskop: frost eller snö före Mårten ger mild vinter", "unique_ids": ["u08779", "u08878"]}
+{"motif": "nov-marten-fryser-katarina-regnar", "anchor": "--11-11", "label": "Mårten biskop: fryser det vid Mårten regnar det vid Katarina", "unique_ids": ["u11762", "u13090"]}
+{"motif": "nov-marten-vintern-senast-vid-helgondag", "anchor": "--11-11", "label": "Mårten biskop: vintern kommer vid Mårten eller senast vid en senare helgondag", "unique_ids": ["u07580", "u08088"]}
+{"motif": "nov-marten-fattiga-svart-till-jul", "anchor": "--11-11", "label": "Mårten biskop: från Mårten till jul har de fattiga det svårt", "unique_ids": ["u10271", "u14175"]}
+{"motif": "nov-offerdag-som-dagen-sa-vintern", "anchor": "--11-21", "label": "Marie offerdag: som vädret på Marie offerdag, så blir vintern", "unique_ids": ["u02294", "u03773"]}
+{"motif": "nov-offerdag-bin-flyger-honungsar", "anchor": "--11-21", "label": "Marie offerdag: flyger bina på Marie offerdag blir nästa år ett honungsår", "unique_ids": ["u08782", "u11751"]}
+{"motif": "nov-klemens-vintern-borjar", "anchor": "--11-23", "label": "Klemens: vintern börjar på Klemens och Petrus avslutar den", "unique_ids": ["u00982", "u03774", "u08843", "u10420"]}
+{"motif": "nov-klemens-vintern-faller-en-tand", "anchor": "--11-23", "label": "Klemens: vintern fäller en tand och börjar bita", "unique_ids": ["u10281", "u10903"]}
+{"motif": "nov-klemens-katarina-sno-och-kold", "anchor": "--11-23", "label": "Klemens: kring Klemens och Katarina kommer snö och kyla", "unique_ids": ["u07339", "u13433"]}
+{"motif": "nov-katarina-kommer-vitkladd", "anchor": "--11-25", "label": "Katarina: Katarina kommer vitklädd med snö", "unique_ids": ["u07661", "u08790", "u10288", "u10289", "u10290", "u10291", "u10906", "u10908"]}
+{"motif": "nov-katarina-kolden-skarps-varm-dig", "anchor": "--11-25", "label": "Katarina: kölden skärps, dags att värma sig vid elden", "unique_ids": ["u10282", "u10283", "u10284", "u10285", "u10287", "u10907"]}
+{"motif": "nov-katarina-sol-slutar-hostregnen", "anchor": "--11-25", "label": "Katarina: solsken på Katarina gör slut på höstregnen", "unique_ids": ["u08788", "u08789", "u10904", "u10905"]}
+{"motif": "nov-katarina-vintern-varar-inte", "anchor": "--11-25", "label": "Katarina: Katarinavintern blir inte långvarig", "unique_ids": ["u03775", "u07464"]}
+{"motif": "nov-katarina-som-katarina-sa-februari", "anchor": "--11-25", "label": "Katarina: som vädret vid Katarina, så blir februari", "unique_ids": ["u02477", "u08784"]}
+{"motif": "nov-anders-vattenglas-vatt-eller-torrt-ar", "anchor": "--11-30", "label": "Andersmässa: rinner vattenglaset över på Andersafton blir året vått, sjunker vattnet blir det torrt", "unique_ids": ["u00933", "u01017", "u03404", "u04244", "u10296", "u10912"]}
+{"motif": "nov-anders-julen-far-motsatt-vader", "anchor": "--11-30", "label": "Andersmässa: julen får motsatt väder mot Anders", "unique_ids": ["u03453", "u07109", "u07351", "u07374", "u07477", "u13502"]}
+{"motif": "nov-anders-vintern-ar-saker", "anchor": "--11-30", "label": "Andersmässa: vid Anders är vintern säker", "unique_ids": ["u08794", "u10292", "u10293", "u12699"]}
+{"motif": "nov-anders-stubben-bar-hatt-snon-ligger", "anchor": "--11-30", "label": "Andersmässa: bär stubben hatt Andersnatten ligger snön kvar länge", "unique_ids": ["u06264", "u06921", "u07104"]}
+{"motif": "nov-anders-for-med-frost", "anchor": "--11-30", "label": "Andersmässa: Anders för med sig kall frost", "unique_ids": ["u03026", "u08793", "u08885"]}
+{"motif": "nov-anders-vadret-visar-framtiden", "anchor": "--11-30", "label": "Andersmässa: vädret på Anders visar det kommande vädret", "unique_ids": ["u07373", "u13465"]}
+{"motif": "nov-anders-sno-skadar-saden", "anchor": "--11-30", "label": "Andersmässa: snö på Anders skadar säden", "unique_ids": ["u03780", "u08796"]}
+{"motif": "nov-anders-for-med-sno", "anchor": "--11-30", "label": "Andersmässa: Anders för med sig snö", "unique_ids": ["u10295", "u12696"]}
+{"motif": "nov-anders-kolden-kanns-i-sangen", "anchor": "--11-30", "label": "Andersmässa: kölden känns ända in i sängen", "unique_ids": ["u10294", "u10910"]}
+{"motif": "nov-anders-klar-torr-gott-ar", "anchor": "--11-30", "label": "Andersmässa: klar och torr Andersdag ger gott år", "unique_ids": ["u08795", "u12698"]}
+{"motif": "nov-november-aska-fruktbart-ar", "anchor": "november", "label": "November: åska i november ger fruktbart år", "unique_ids": ["u01018", "u02479", "u03583", "u03912", "u08752", "u10249", "u10887", "u11884", "u12898"]}
+{"motif": "nov-november-stigande-vatten-hela-vintern", "anchor": "november", "label": "November: stiger vattnen i november står de höga hela vintern", "unique_ids": ["u02295", "u08754", "u10253"]}
+{"motif": "nov-november-aska-strang-vinter", "anchor": "november", "label": "November: åska i november betyder sträng vinter", "unique_ids": ["u03583", "u07342"]}
+{"motif": "nov-november-aska-fullmane-berg-slatt", "anchor": "november", "label": "November: åska vid fullmåne ger god säd i bergen men dålig på slätten", "unique_ids": ["u08753", "u14209"]}
+{"motif": "nov-november-aska-sjoarna-oppna", "anchor": "november", "label": "November: åska i november håller sjöarna öppna till december", "unique_ids": ["u02121", "u04768"]}
+{"motif": "nov-november-som-november-sa-mars", "anchor": "november", "label": "November: som november, så mars", "unique_ids": ["u02478", "u08128"]}
+{"motif": "nov-november-is-som-bar-anka-ger-dy", "anchor": "november", "label": "November: is som bär en anka i november ger slask och lera sedan", "unique_ids": ["u02482", "u04767"]}
+{"motif": "nov-november-vata-ger-gras", "anchor": "november", "label": "November: mycket väta i november ger mycket gräs på ängarna", "unique_ids": ["u08749", "u08750"]}
+{"motif": "nov-november-boken-saftig-vat-vinter", "anchor": "november", "label": "November: har boken ännu sav i november blir vintern våt", "unique_ids": ["u08758", "u12900"]}
+{"motif": "nov-november-sno-gor-faltet-fruktbart", "anchor": "november", "label": "November: snö i november skadar inte sådden utan gör fältet fruktbart", "unique_ids": ["u08748", "u10250"]}
+{"motif": "nov-november-regn-och-frost-skadar-sadden", "anchor": "november", "label": "November: regn följt av frost i november skadar sådden", "unique_ids": ["u08751", "u10251"]}
+{"motif": "nov-november-kall-ger-vat-januari", "anchor": "november", "label": "November: kall och torr november ger blött och milt i januari", "unique_ids": ["u08747", "u12897"]}

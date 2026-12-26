@@ -1,0 +1,61 @@
+{"motif": "aug-petri-fangelse-regn-varar-lange", "anchor": "--08-01", "label": "Petri fängelse: regn denna dag ger regn i flera veckor", "unique_ids": ["u03723", "u03724", "u06920", "u07069", "u07965", "u13646", "u13653"]}
+{"motif": "aug-petri-fangelse-regn-skadar-skorden", "anchor": "--08-01", "label": "Petri fängelse: regn denna dag skadar säden och skörden", "unique_ids": ["u03724", "u10818", "u13295"]}
+{"motif": "aug-petri-fangelse-regn-gott-tecken", "anchor": "--08-01", "label": "Petri fängelse: regn denna dag är ett gott tecken för årsväxten", "unique_ids": ["u07366", "u07416"]}
+{"motif": "aug-petri-fangelse-tolv-dagar-tolv-manader", "anchor": "--08-01", "label": "1 augusti: augustis tolv första dagar visar vädret för årets tolv månader", "unique_ids": ["u03439", "u10819"]}
+{"motif": "aug-aristarchus-hetta-ger-stranng-vinter", "anchor": "--08-04", "label": "Dominicus: hetta på Dominicus ger sträng vinter", "unique_ids": ["u08642", "u08873"]}
+{"motif": "aug-dominicus-regn-ger-dyr-sad", "anchor": "--08-05", "label": "Osvald: regn på Oswald ger lite och dyr säd", "unique_ids": ["u08643", "u08644"]}
+{"motif": "aug-sixtus-hall-vantarna-redo", "anchor": "--08-06", "label": "Kristi förklaring: Kristi förklaring kommer, gör vantarna redo", "unique_ids": ["u08880", "u10821"]}
+{"motif": "aug-larsmass-vacker-ger-vacker-host", "anchor": "--08-10", "label": "Larsmäss: vackert väder på Larsmäss (och Bartelsmäss) ger vacker höst", "unique_ids": ["u02548", "u03727", "u06161", "u07127", "u08648", "u08657", "u08658", "u10165", "u11655", "u12842", "u14136"]}
+{"motif": "aug-larsmass-regn-annu-i-tid", "anchor": "--08-10", "label": "Larsmäss: regn på Larsmäss kommer ännu i tid, på Bartelsmäss för sent", "unique_ids": ["u10158", "u10160", "u10825", "u10827", "u10828", "u10829"]}
+{"motif": "aug-larsmass-hetta", "anchor": "--08-10", "label": "Larsmäss: årets stora hetta", "unique_ids": ["u06682", "u07677", "u10156", "u11653", "u11691"]}
+{"motif": "aug-larsmass-hetta-eller-regn", "anchor": "--08-10", "label": "Larsmäss: ger antingen hetta eller regn", "unique_ids": ["u08646", "u10157", "u11654"]}
+{"motif": "aug-larsmass-regn-varar-lange", "anchor": "--08-10", "label": "Larsmäss: regn och väder denna dag håller i sig länge", "unique_ids": ["u06528", "u06767", "u10162"]}
+{"motif": "aug-larsmass-och-varfrudag-god-vinskord", "anchor": "--08-10", "label": "Larsmäss: vackert på Larsmäss och Vårfrudag ger god vinskörd", "unique_ids": ["u10163", "u10826", "u14115"]}
+{"motif": "aug-larsmass-klar-ger-stranng-vinter", "anchor": "--08-10", "label": "Larsmäss: klar himmel ger sträng vinter, mulen ger våt vinter", "unique_ids": ["u00799", "u08082"]}
+{"motif": "aug-larsmass-vintergatan-visar-vintern", "anchor": "--08-10", "label": "Larsmäss: Vintergatan visar vinterns och årets väder", "unique_ids": ["u06607", "u07120"]}
+{"motif": "aug-larsmass-forsta-hostdagen", "anchor": "--08-10", "label": "Larsmäss: första höstdagen", "unique_ids": ["u08645", "u08947"]}
+{"motif": "aug-larsmass-vadret-slar-om", "anchor": "--08-10", "label": "Larsmäss: vädret slår om", "unique_ids": ["u11692", "u11693"]}
+{"motif": "aug-larsmass-gott-lynne-vackert-vader", "anchor": "--08-10", "label": "Larsmäss: är Lars vid gott lynne blir det vackert väder", "unique_ids": ["u03216", "u11694"]}
+{"motif": "aug-larsmass-vacker-ger-gott-vin", "anchor": "--08-10", "label": "Larsmäss: vacker och het Larsmäss ger gott vin", "unique_ids": ["u12835", "u12841"]}
+{"motif": "aug-larsmass-regn-fordarvar-bar-och-foder", "anchor": "--08-10", "label": "Larsmäss: regn fördärvar bär och foder", "unique_ids": ["u07461", "u08649"]}
+{"motif": "aug-larsmass-torken-fran-norr", "anchor": "--08-10", "label": "Larsmäss: efter Larsmäss kommer torken från norr", "unique_ids": ["u06917", "u07460"]}
+{"motif": "aug-varfrudag-sol-ger-gott-vin", "anchor": "--08-15", "label": "Vårfrudag: solsken på Marie himmelsfärd ger gott vin", "unique_ids": ["u00609", "u00610", "u00611", "u00926", "u02452", "u03396", "u08651", "u10830", "u10831", "u12419"]}
+{"motif": "aug-varfrudag-klart-ger-gott-ar", "anchor": "--08-15", "label": "Vårfrudag: klart väder ger gott år och god skörd", "unique_ids": ["u00715", "u03734", "u10833", "u13647"]}
+{"motif": "aug-varfrudag-regn-ger-vat-vecka", "anchor": "--08-15", "label": "Vårfrudag: regn denna dag ger regn en vecka eller två", "unique_ids": ["u01055", "u03732", "u03733"]}
+{"motif": "aug-varfrudag-klart-ger-vackert-vader-efter", "anchor": "--08-15", "label": "Vårfrudag: klart väder ger vackert väder efteråt", "unique_ids": ["u00800", "u03731", "u14168"]}
+{"motif": "aug-varfrudag-regn-annu-bra-rochus-for-sent", "anchor": "--08-15", "label": "Vårfrudag: regn är ännu bra, på Rochus för sent", "unique_ids": ["u10159", "u10832"]}
+{"motif": "aug-henrietta-hosten-borjar", "anchor": "--08-22", "label": "Symforianus: hösten börjar på Symforianus och slutar på Clemens", "unique_ids": ["u00981", "u08653"]}
+{"motif": "aug-bartelsmassa-som-dagen-sa-hosten", "anchor": "--08-24", "label": "Bartelsmässa: som vädret är på Bartelsmäss, så blir hösten", "unique_ids": ["u00171", "u00172", "u00174", "u00801", "u01058", "u01141", "u02449", "u02457", "u10166", "u10837"]}
+{"motif": "aug-bartelsmassa-storm-slar-ned-saden", "anchor": "--08-24", "label": "Bartelsmässa: storm och blåst som slår ned säden", "unique_ids": ["u07201", "u08025", "u08655", "u12763", "u13932", "u13945"]}
+{"motif": "aug-bartelsmassa-som-dagen-sa-september", "anchor": "--08-24", "label": "Bartelsmässa: som vädret är på Bartelsmäss, så blir september", "unique_ids": ["u00170", "u00175", "u08656"]}
+{"motif": "aug-bartelsmassa-aska-efter-skadar", "anchor": "--08-24", "label": "Bartelsmässa: åska efter Bartelsmäss är våldsam och skadlig", "unique_ids": ["u02445", "u08660", "u11494"]}
+{"motif": "aug-bartelsmassa-regn-ger-rovor-och-potatis", "anchor": "--08-24", "label": "Bartelsmässa: regn på Bartelsmäss ger gott om rovor, potatis och linser", "unique_ids": ["u10836", "u12764", "u12765"]}
+{"motif": "aug-bartelsmassa-kyla-och-rimfrost", "anchor": "--08-24", "label": "Bartelsmässa: för med sig kyla, rimfrost och snö", "unique_ids": ["u02545", "u10170", "u12760"]}
+{"motif": "aug-bartelsmassa-dags-att-elda", "anchor": "--08-24", "label": "Bartelsmässa: dags att börja elda", "unique_ids": ["u00178", "u00179", "u11652"]}
+{"motif": "aug-bartelsmassa-slut-pa-sommarklader", "anchor": "--08-24", "label": "Bartelsmässa: slut på sommarkläder, smör och ost", "unique_ids": ["u08654", "u10168", "u10169"]}
+{"motif": "aug-bartelsmassa-regn-skadar-skorden", "anchor": "--08-24", "label": "Bartelsmässa: regn på Bartelsmäss förstör skörden", "unique_ids": ["u08659", "u13693"]}
+{"motif": "aug-lovisa-kall-natt", "anchor": "--08-25", "label": "Lovisa: kall och farlig natt", "unique_ids": ["u13411", "u13864"]}
+{"motif": "aug-zephyrinus-lissander-ger-regn", "anchor": "--08-26", "label": "Alexander: Sankt Alexander är vattnaren och ger regn", "unique_ids": ["u10172", "u10838"]}
+{"motif": "aug-augusti-regn-ger-honung-och-vin", "anchor": "augusti", "label": "Augusti: regn i augusti ger honung och vin", "unique_ids": ["u02456", "u04742", "u07517", "u10146", "u10812", "u10813", "u12753"]}
+{"motif": "aug-augusti-vintergatan-visar-vintern", "anchor": "augusti", "label": "Augusti: Vintergatan i augusti visar vinterns väder", "unique_ids": ["u06464", "u06479", "u06480", "u06591", "u06961", "u06962"]}
+{"motif": "aug-augusti-sol-ger-gott-vin", "anchor": "augusti", "label": "Augusti: solsken och lite regn i augusti ger gott vin", "unique_ids": ["u00526", "u02453", "u04741", "u08637", "u12751"]}
+{"motif": "aug-augusti-som-augusti-sa-februari", "anchor": "augusti", "label": "Augusti: som augusti, så februari", "unique_ids": ["u02448", "u08632", "u12746", "u12757"]}
+{"motif": "aug-augusti-september-steker-inte", "anchor": "augusti", "label": "Augusti: det augusti inte kokar steker inte september", "unique_ids": ["u00525", "u08636", "u10141", "u10142"]}
+{"motif": "aug-augusti-aska-i-borjan-hela-manaden", "anchor": "augusti", "label": "Augusti: åska i början av augusti ger åska hela månaden", "unique_ids": ["u02447", "u04743", "u08634", "u12755"]}
+{"motif": "aug-augusti-sol-bedrar", "anchor": "augusti", "label": "Augusti: augustisolen bedrar och är inte att lita på", "unique_ids": ["u10139", "u10140", "u10811", "u12230"]}
+{"motif": "aug-augusti-torr-och-het-bonden-glad", "anchor": "augusti", "label": "Augusti: torr och het augusti gör bonden glad", "unique_ids": ["u02458", "u12752", "u12754"]}
+{"motif": "aug-augusti-mognar-september-skordar", "anchor": "augusti", "label": "Augusti: augusti mognar, september skördar", "unique_ids": ["u04744", "u10148", "u10149"]}
+{"motif": "aug-augusti-aska-ger-sjukdom", "anchor": "augusti", "label": "Augusti: åska i augusti ger mycket sjukdom", "unique_ids": ["u01014", "u10816"]}
+{"motif": "aug-augusti-nordanvind-stadigt-vader", "anchor": "augusti", "label": "Augusti: nordanvind i augusti ger stadigt väder", "unique_ids": ["u03576", "u08635"]}
+{"motif": "aug-augusti-jarnnatterna-ger-frost", "anchor": "augusti", "label": "Augusti: järnnätterna i augusti ger frost", "unique_ids": ["u13742", "u13775"]}
+{"motif": "aug-augusti-dimmor-lika-manga-pa-vintern", "anchor": "augusti", "label": "Augusti: så många dimmor i augusti, så många på vintern", "unique_ids": ["u01624", "u03387"]}
+{"motif": "aug-augusti-dimma-ger-stranng-vinter", "anchor": "augusti", "label": "Augusti: dimma i augusti ger sträng och frostig vinter", "unique_ids": ["u00528", "u01626"]}
+{"motif": "aug-augusti-dagg-ger-vackert-vader", "anchor": "augusti", "label": "Augusti: kraftig dagg i augusti ger vackert väder", "unique_ids": ["u02446", "u08640"]}
+{"motif": "aug-augusti-varm-forsta-vecka-lang-vinter", "anchor": "augusti", "label": "Augusti: varm första vecka ger lång vit vinter", "unique_ids": ["u02450", "u08633"]}
+{"motif": "aug-augusti-vat-ger-ingen-dyrtid", "anchor": "augusti", "label": "Augusti: våt augusti ger ingen dyrtid", "unique_ids": ["u02455", "u11362"]}
+{"motif": "aug-augusti-forsta-regnet-svalkar", "anchor": "augusti", "label": "Augusti: första regnet i augusti tar bort hettan", "unique_ids": ["u10143", "u12914"]}
+{"motif": "aug-augusti-forsta-regnet-tar-loppor-och-mygg", "anchor": "augusti", "label": "Augusti: första regnet i augusti tar bort loppor och mygg", "unique_ids": ["u10145", "u10814"]}
+{"motif": "aug-augusti-regn-svalkar-skogen", "anchor": "augusti", "label": "Augusti: regn i augusti vederkvicker skogen", "unique_ids": ["u10144", "u12912"]}
+{"motif": "aug-augusti-varmare-an-mars", "anchor": "augusti", "label": "Augusti: augusti är varmare än mars som Asien är bättre än Afrika", "unique_ids": ["u10136", "u10817"]}
+{"motif": "aug-augusti-askans-manad", "anchor": "augusti", "label": "Augusti: åskans månad med åska och regn", "unique_ids": ["u03575", "u13683"]}
+{"motif": "aug-augusti-natterna-mognar-saden", "anchor": "augusti", "label": "Augusti: ljusa sensommarnätter mognar säden", "unique_ids": ["u07197", "u13904"]}

@@ -454,16 +454,18 @@ def test_invalid_graph_after_run_writes_nothing(root):
 
 # --- The real data (acceptance criteria) -----------------------------------------------------
 
-def test_real_raw_files_match_their_descriptions():
-    loaded = load()
+def test_real_raw_files_match_their_descriptions(real_graph):
+    loaded = real_graph
     for spec in SERIES:
         raw = pipeline.raw_input(loaded.data, loaded.base, spec.slug)
         assert pipeline.sha256_of(REPO_ROOT / raw.local_path) == raw.sha256
 
 
-def test_real_data_uppsala_2_february(tmp_path):
+def test_real_data_uppsala_2_february(tmp_path, small_graph):
+    # The small graph holds every dataset and raw-input description of the real graph; the
+    # raw and derived files are the committed ones under REPO_ROOT.
     report = run_pipeline(
-        REPO_ROOT, derived_dir=tmp_path / "derived", results_dir=tmp_path / "results",
+        REPO_ROOT, graph_dir=small_graph, derived_dir=tmp_path / "derived", results_dir=tmp_path / "results",
         state=CLEAN, now=FIXED_NOW,
     )
     by_id = {c.spec.result_id: c.means[c.spec.result_variable][c.spec.result_day] for c in report.computed}
@@ -482,9 +484,11 @@ def test_real_data_uppsala_2_february(tmp_path):
         assert committed.read_bytes() == (tmp_path / "derived" / c.spec.derived_file).read_bytes()
 
 
-def test_real_graph_has_full_provenance_on_every_observation():
-    loaded = load()
-    assert check_graph(loaded) == []
+def test_real_graph_has_full_provenance_on_every_observation(real_graph, small_graph):
+    loaded = real_graph
+    # The SHACL check of the full real graph is test_check.test_real_graph_passes; the small
+    # graph holds every dataset, raw input and result file, so check those here.
+    assert check_graph(load(small_graph, small_graph / "shapes")) == []
     assert list(loaded.data.query(DATASETS_WITHOUT_LICENCE)) == []
     rows = list(loaded.data.query(OBSERVATIONS_WITH_PROVENANCE % {"base": loaded.base}))
     observations = {str(r.obs) for r in rows}
