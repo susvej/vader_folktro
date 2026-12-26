@@ -3,7 +3,7 @@ title: 'Undated sayings are grouped into motifs across languages'
 type: feature
 ticket: '5'
 created: '2026-12-26'
-status: draft
+status: ready-for-dev
 baseline_revision: ''
 route: full
 route_source: auto
