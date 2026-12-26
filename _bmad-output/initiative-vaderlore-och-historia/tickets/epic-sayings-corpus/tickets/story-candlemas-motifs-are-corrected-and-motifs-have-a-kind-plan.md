@@ -69,7 +69,7 @@ context:
 - [x] `src/vaderlore/site.py` -- the kind beside each motif label; "Andra sade tvärtom" with the contradicting motif and links to its sayings
 - [x] `tests/` -- matrix rows; `conftest.py`
 - [x] re-import, check, site
-- [ ] owner reads all Candlemas motifs
+- [x] owner reads all Candlemas motifs (approved 2026-12-26)
 
 **Acceptance Criteria:**
 - FR-CNT-04: WHEN the import runs, every `kyndelsmass-*` motif shall have exactly one kind.
