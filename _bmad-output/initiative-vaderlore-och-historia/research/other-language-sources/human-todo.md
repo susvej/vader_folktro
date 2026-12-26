@@ -29,7 +29,7 @@ None. The owner can't get to kb.dk, LIBRIS or printed copies (2026-12-24), so th
 - ~~Tõllasepp on DIGAR~~ (row ET-3): dropped by the owner because the DIGAR viewer is too broken to use. *Eesti vanasõnad* (ET-2) covers Estonian calendar sayings.
 - ~~Danish bondepraktika on kb.dk~~ (row DA-2): owner can't search it. Mau 1879 (DA-1) covers Danish.
 - ~~Nyberg in LIBRIS~~ (spike 1.2, row S10): owner can't check it or get a copy. Its details stay unverified and its verdicts on which signs can be trusted are not available to the testing work.
-- ~~Hodne, *Folkelige værvarsler*~~ (row NO-2): no printed copy. Norwegian rests on Aasen 1881 (NO-1), whose OCR is poor.
+- ~~Hodne, *Folkelige værvarsler*~~ (row NO-2): no printed copy. Norwegian rests on Aasen 1881 (NO-1); its poor OCR was replaced by a new Gemini transcription of its weather pages on 2026-12-24 (corpus/aasen-1881/).
 - ~~Árni Björnsson, *Saga daganna*~~ (row IS-2): no printed copy. Replaced by Jón Árnason (IS-3), see below.
 - ~~Svensson (ed.), *Den gamla svenska bondepraktikan*~~ (spike 1.2, row S5): no printed copy. The 1892 Bondepraktikan (S4b) covers it.
 
