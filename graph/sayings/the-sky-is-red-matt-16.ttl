@@ -29,6 +29,9 @@ saying:the-sky-is-red-matt-16
     prov:wasDerivedFrom attestation:the-sky-is-red-matt-16-kjv ;
     :hasTestabilityClass testability:observation ;
     :hasTruthVerdict verdict:the-sky-is-red-matt-16-vaderlore , verdict:the-sky-is-red-matt-16-loc ;
+    # Story 4.1: Ordagrant and Testbart (FR-TST-05), drafted by Claude, not yet reviewed by a person.
+    :literalClaim "Röd kvällshimmel betyder vackert väder, och röd och mulen morgonhimmel betyder oväder samma dag."@sv ;
+    :testableClaim "Efter kvällar med röd himmel kommer nederbörd nästa dag mer sällan, och efter morgnar med röd och mulen himmel oftare samma dag, än efter dagar utan röd himmel."@sv ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
 
 attestation:the-sky-is-red-matt-16-kjv
@@ -47,10 +50,15 @@ attestation:the-sky-is-red-matt-16-kjv
 # Our verdict (story 2.3), resting on the Library of Congress verdict below.
 verdict:the-sky-is-red-matt-16-vaderlore
     a :Verdict ;
+    # Story 4.1: uncertainty (NFR-RIG-01), our analysis (FR-TST-12) and agreement with the Library
+    # of Congress verdict, drafted by Claude; no :reviewedBy until a person has reviewed them.
+    :uncertainty "Bedömningen vilar på förklaringar utan data: Library of Congress och flera vädertjänster förklarar fysiken men har inte räknat träffar. Regeln förutsätter att vädret rör sig västerifrån och gäller inte i passadvindsbältet."@sv ;
+    :hasTruthComment "Röd kvällshimmel uppstår när solen lyser genom klar luft i väster, varifrån vädret ofta kommer på våra breddgrader; röd morgonhimmel kan betyda att moln från ett lågtryck i väster lyses upp av solen i öster. Library of Congress bedömer därför regeln som sann inom gränser, och flera vädertjänster säger detsamma. Ingen har prövat den mot observationer, så vi stannar vid stämmer delvis."@sv ;
+    :agreesWith verdict:the-sky-is-red-matt-16-loc ;
     :hasVerdictValue value:stammer-delvis ;
     :hasBasis basis:external-source ;
     :hasCondition "vid västliga vindar"@sv , "på mellanbreddgrader"@sv ;
-    prov:wasAttributedTo agent:vaderlore ;
+    prov:wasAttributedTo agent:vaderlore , agent:claude ;
     dct:date "2026-12-24"^^xsd:date ;
     # Rests on the Library of Congress verdict, which holds the source and its tier.
     prov:wasDerivedFrom verdict:the-sky-is-red-matt-16-loc .

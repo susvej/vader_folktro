@@ -28,8 +28,8 @@
 <https://example.org/vaderlore/ontology>
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
-    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2)."@en ;
-    owl:versionInfo "0.6.0 (story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2); uncertainty, a comment, a review marker and agreement with external verdicts on verdicts (story 4.1)."@en ;
+    owl:versionInfo "0.7.0 (story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -95,10 +95,10 @@
 
 :hasTruthComment
     a owl:DatatypeProperty ;
-    rdfs:domain :Saying ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Saying :Verdict ) ] ;
     rdfs:range rdf:langString ;
     rdfs:label "har sanningskommentar"@sv , "has truth comment"@en ;
-    rdfs:comment "A short free-text comment on whether the saying holds. Story 2.3 may refine it."@en .
+    rdfs:comment "A short free-text comment on whether the saying holds, in Swedish (@sv). On a :Verdict, the verdict's own reasoning: for an external verdict, what the source concluded and on what basis, paraphrased in our own words and never copied (NFR-LIC-02); for our verdict, our analysis (FR-TST-12). The domain was widened to verdicts in epic 4 story 1."@en .
 
 :hasPossibleTestMethod
     a owl:ObjectProperty ;
@@ -174,10 +174,10 @@
 
 :reviewedBy
     a owl:ObjectProperty ;
-    rdfs:domain :Saying ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Saying :Verdict ) ] ;
     rdfs:range prov:Person ;
     rdfs:label "granskat av"@sv , "reviewed by"@en ;
-    rdfs:comment "The person who reviewed a machine-extracted saying against its sources. Absent until a person has reviewed it; a prov:Person, never a software agent (A-08)."@en .
+    rdfs:comment "The person who reviewed a machine-extracted saying against its sources, or a machine-drafted verdict (with the saying's Ordagrant and Testbart) against the external verdicts it rests on. Absent until a person has reviewed it; a prov:Person, never a software agent (A-08). The domain was widened to verdicts in epic 4 story 1: our verdicts drafted by Claude are prov:wasAttributedTo agent:claude as well as agent:vaderlore, and carry no :reviewedBy until a person has reviewed them."@en .
 
 # ---------------------------------------------------------------------------------------
 # Source properties: bibliographic data (FR-KG-02)
@@ -327,7 +327,7 @@
     a owl:Class ;
     rdfs:subClassOf prov:Entity ;
     rdfs:label "Bedömning"@sv , "Verdict"@en ;
-    rdfs:comment "A verdict on whether a saying holds, as its own node: its value, basis, zero or more conditions, attribution and date (FR-KG-05). A verdict whose basis is an external source also records the source, its credibility tier with a reason and who proposed it (and, when a person has spot-checked it, who confirmed it), the date accessed and whether it cites data (FR-TST-01, FR-TST-02), unless it is prov:wasDerivedFrom an external verdict that records them, as our verdict resting on another's does."@en .
+    rdfs:comment "A verdict on whether a saying holds, as its own node: its value, basis, zero or more conditions, attribution and date (FR-KG-05). A verdict whose basis is an external source also records the source, its credibility tier with a reason and who proposed it (and, when a person has spot-checked it, who confirmed it), the date accessed and whether it cites data (FR-TST-01, FR-TST-02), unless it is prov:wasDerivedFrom an external verdict that records them, as our verdict resting on another's does. Our verdict (prov:wasAttributedTo agent:vaderlore) also states its uncertainty, its reasoning and whether it agrees with each external verdict it is compared with, and its saying carries Ordagrant and Testbart (epic 4 story 1)."@en .
 
 :hasVerdictValue
     a owl:ObjectProperty , owl:FunctionalProperty ;
@@ -377,14 +377,14 @@
     rdfs:domain :Verdict ;
     rdfs:range prov:Agent ;
     rdfs:label "nivå föreslagen av"@sv , "tier proposed by"@en ;
-    rdfs:comment "The agent who proposed the tier, often an LLM (agent:claude). A tier names its proposer, its confirmer, or both (builder's decision, 2026-12-24: tiers are spot-checked, not all confirmed) (FR-TST-02)."@en .
+    rdfs:comment "The agent who proposed the tier, often an LLM (agent:claude). Since epic 4 story 1 a person must also confirm every tier (:tierConfirmedBy); the earlier rule that a proposer alone was enough (2026-12-24) no longer holds (FR-TST-02)."@en .
 
 :tierConfirmedBy
     a owl:ObjectProperty ;
     rdfs:domain :Verdict ;
     rdfs:range prov:Person ;
     rdfs:label "nivå bekräftad av"@sv , "tier confirmed by"@en ;
-    rdfs:comment "The person (the builder or Kerstin) who spot-checked and confirmed the tier. Optional: set only when a person has checked it. A prov:Person: an LLM may propose a tier but never confirm it (FR-TST-02)."@en .
+    rdfs:comment "The person (the builder or Kerstin) who confirmed the tier. Required on every tier since epic 4 story 1 (FR-TST-02): a tier only proposed by an LLM is not enough. A prov:Person: an LLM may propose a tier but never confirm it (FR-TST-02)."@en .
 
 :citesData
     a owl:DatatypeProperty , owl:FunctionalProperty ;
@@ -392,6 +392,31 @@
     rdfs:range xsd:boolean ;
     rdfs:label "hänvisar till data"@sv , "cites data"@en ;
     rdfs:comment "Whether the external source cites data for its verdict (true) or only asserts it (false) (FR-TST-01)."@en .
+
+# Agreement between our verdict and an external verdict on the same saying (epic 4 story 1,
+# FR-TST-12): on our verdict, pointing to the external verdict. Exactly one of the three per
+# external verdict our verdict is compared with.
+
+:agreesWith
+    a owl:ObjectProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range :Verdict ;
+    rdfs:label "håller med"@sv , "agrees with"@en ;
+    rdfs:comment "Our verdict agrees with this external verdict: the same value and compatible conditions (FR-TST-12). Added in epic 4 story 1."@en .
+
+:partlyAgreesWith
+    a owl:ObjectProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range :Verdict ;
+    rdfs:label "håller delvis med"@sv , "partly agrees with"@en ;
+    rdfs:comment "Our verdict partly agrees with this external verdict: one says Stämmer delvis where the other says Stämmer or Stämmer inte, or the conditions differ materially (FR-TST-12). Added in epic 4 story 1."@en .
+
+:disagreesWith
+    a owl:ObjectProperty ;
+    rdfs:domain :Verdict ;
+    rdfs:range :Verdict ;
+    rdfs:label "håller inte med"@sv , "disagrees with"@en ;
+    rdfs:comment "Our verdict disagrees with this external verdict: Stämmer against Stämmer inte, or the reverse (FR-TST-12). Added in epic 4 story 1."@en .
 
 # ---------------------------------------------------------------------------------------
 # Test descriptions (story 2.3, minimal; recipes and protocols come in epic 4)
@@ -502,10 +527,10 @@
 
 :uncertainty
     a owl:DatatypeProperty ;
-    rdfs:domain :ClimateContext ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :ClimateContext :Verdict ) ] ;
     rdfs:range rdf:langString ;
     rdfs:label "osäkerhet"@sv , "uncertainty"@en ;
-    rdfs:comment "How uncertain the climate link is and why, as Swedish text (@sv) (FR-HIS-03)."@en .
+    rdfs:comment "How uncertain the climate link (FR-HIS-03) or the verdict (NFR-RIG-01) is and why, as Swedish text (@sv). Required on our verdict. The domain was widened to verdicts in epic 4 story 1."@en .
 
 
 # ---------------------------------------------------------------------------------------

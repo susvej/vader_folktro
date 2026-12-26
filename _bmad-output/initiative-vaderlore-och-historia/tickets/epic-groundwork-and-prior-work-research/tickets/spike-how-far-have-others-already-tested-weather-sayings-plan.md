@@ -3,7 +3,7 @@ title: 'How far have others already tested weather sayings?'
 type: chore
 ticket: '1'
 created: '2026-12-25'
-status: built
+status: done
 baseline_revision: '32a926c64c2e53718c6a4cefd7adfe59de53b96b'
 route: oneshot
 route_source: auto

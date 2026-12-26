@@ -31,6 +31,12 @@
 # graph, every string literal carrying a language tag (NFR-LANG-02), an event's EDTF date
 # being valid and fitting its precision, and no instrumental evidence before 1722.
 #
+# Story 4.1 requires a person to confirm every tier (FR-TST-02: :tierConfirmedBy, not only
+# :tierProposedBy); requires our verdict (prov:wasAttributedTo agent:vaderlore) to state its
+# :uncertainty (NFR-RIG-01) and its saying to carry Ordagrant and Testbart (FR-TST-05); and
+# checks the agreement links from our verdict to external verdicts, the verdict comment, the
+# verdict's uncertainty and the review marker on verdicts.
+#
 # The shapes graph is validator configuration, not content: sh:languageIn takes plain
 # strings ("sv"), so the scripted language-tag rule skips this file.
 
@@ -50,6 +56,7 @@
 @prefix evidence: <https://example.org/vaderlore/evidence-type/> .
 @prefix calendar: <https://example.org/vaderlore/calendar/> .
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix agent:  <https://example.org/vaderlore/agent/> .
 
 # ---------------------------------------------------------------------------------------
 # Saying
@@ -373,7 +380,55 @@ shape:VerdictShape
         sh:path :supportedBy ;
         sh:class <http://www.w3.org/ns/sosa/Observation> ;
         sh:message ":supportedBy must point to a sosa:Observation (FR-KG-11)."@en
+    ] , [
+        sh:path :uncertainty ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A verdict's :uncertainty is Swedish text tagged @sv (NFR-RIG-01)."@en
+    ] , [
+        sh:path :hasTruthComment ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A verdict's :hasTruthComment is Swedish text tagged @sv, in our own words (NFR-LIC-02)."@en
+    ] , [
+        sh:path :reviewedBy ;
+        sh:class prov:Person ;
+        sh:message ":reviewedBy on a verdict must point to a prov:Person: a person reviews a verdict, never a software agent (A-08)."@en
+    ] , [
+        sh:path [ sh:alternativePath ( :agreesWith :partlyAgreesWith :disagreesWith ) ] ;
+        sh:node shape:ExternalVerdictTarget ;
+        sh:message ":agreesWith, :partlyAgreesWith and :disagreesWith must point to a :Verdict whose basis is an external source and that has a :verdictSource (FR-TST-12)."@en
     ] .
+
+# The target of an agreement link: an external verdict with its own source.
+shape:ExternalVerdictTarget
+    a sh:NodeShape ;
+    sh:class :Verdict ;
+    sh:property [ sh:path :hasBasis ; sh:hasValue basis:external-source ] ,
+        [ sh:path :verdictSource ; sh:minCount 1 ] .
+
+# Our verdict: the one attributed to the site, agent:vaderlore (story 2.3). It states how
+# uncertain it is (NFR-RIG-01, story 4.1); its basis is required of every verdict above.
+shape:OurVerdict
+    a sh:NodeShape ;
+    sh:property [ sh:path prov:wasAttributedTo ; sh:hasValue agent:vaderlore ] .
+
+shape:OurVerdictUncertaintyShape
+    a sh:NodeShape ;
+    sh:targetClass :Verdict ;
+    sh:or ( [ sh:not shape:OurVerdict ] [ sh:path :uncertainty ; sh:minCount 1 ] ) ;
+    sh:message "Our verdict (prov:wasAttributedTo agent:vaderlore) needs :uncertainty, how sure it is and why, as Swedish text @sv (NFR-RIG-01)."@en .
+
+# A saying with our verdict shows Ordagrant and Testbart, since sayings are not tested word
+# for word (FR-TST-05, story 4.1).
+shape:SayingWithOurVerdictClaimsShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasTruthVerdict ;
+    sh:or (
+        [ sh:not [ sh:path :hasTruthVerdict ; sh:qualifiedValueShape shape:OurVerdict ; sh:qualifiedMinCount 1 ] ]
+        [ sh:and ( [ sh:path :literalClaim ; sh:minCount 1 ] [ sh:path :testableClaim ; sh:minCount 1 ] ) ]
+    ) ;
+    sh:message "A saying with our verdict needs :literalClaim (Ordagrant) and :testableClaim (Testbart), each Swedish text @sv (FR-TST-05)."@en .
 
 # A tier names who proposed it (:tierProposedBy), the person who spot-checked and
 # confirmed it (:tierConfirmedBy), or both. It is never inferred from the URL (FR-TST-02).
@@ -381,11 +436,15 @@ shape:TierProposedOrConfirmed
     a sh:NodeShape ;
     sh:or ( [ sh:path :tierProposedBy ; sh:minCount 1 ] [ sh:path :tierConfirmedBy ; sh:minCount 1 ] ) .
 
+# Since story 4.1 a person confirms every tier: a tier proposed by Claude alone fails (FR-TST-02).
 shape:TierConfirmationShape
     a sh:NodeShape ;
     sh:targetSubjectsOf :hasTier ;
-    sh:node shape:TierProposedOrConfirmed ;
-    sh:message "A verdict with a :hasTier needs :tierProposedBy (who proposed the tier) or :tierConfirmedBy (the person who confirmed it) (FR-TST-02)."@en .
+    sh:property [
+        sh:path :tierConfirmedBy ;
+        sh:minCount 1 ;
+        sh:message "A verdict with a :hasTier needs :tierConfirmedBy, the person who confirmed the tier; a tier with only :tierProposedBy (proposed, by Claude or anyone) is not enough (FR-TST-02)."@en
+    ] .
 
 # ---------------------------------------------------------------------------------------
 # External verdict (FR-TST-01, FR-TST-02, INV-1, INV-2)
@@ -413,7 +472,8 @@ shape:CompleteExternalVerdict
         [ sh:path :hasTier ; sh:minCount 1 ] ,
         [ sh:path :tierReason ; sh:minCount 1 ] ,
         [ sh:path :accessedOn ; sh:minCount 1 ] ,
-        [ sh:path :citesData ; sh:minCount 1 ] ;
+        [ sh:path :citesData ; sh:minCount 1 ] ,
+        [ sh:path :tierConfirmedBy ; sh:minCount 1 ] ;
     sh:node shape:TierProposedOrConfirmed .
 
 shape:DerivedFromExternalVerdict

@@ -3,7 +3,7 @@ title: 'English and other-language sayings are in the graph, translated and link
 type: feature
 ticket: '2'
 created: '2026-12-25'
-status: built
+status: done
 baseline_revision: '6eac6b6e091f23a267335bc1c0f03a5d89b37cb4'
 route: full
 route_source: auto

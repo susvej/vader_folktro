@@ -83,6 +83,14 @@ RELATED_SAYINGS = 12
 
 SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 
+# Whether our verdict agrees with an external verdict (story 4.1, FR-TST-12), by the local
+# name of the agreement property on our verdict.
+AGREEMENT_LABELS = {"agreesWith": "vi håller med", "partlyAgreesWith": "vi håller delvis med",
+                    "disagreesWith": "vi håller inte med"}
+# Shown with Ordagrant and Testbart on every tested saying (FR-TST-05).
+NOT_WORD_FOR_WORD = ("Ordspråk prövas inte ord för ord. Vi skiljer på vad ordspråket säger ordagrant "
+                     "och det testbara påstående som bedömningen gäller.")
+
 
 @dataclass(frozen=True)
 class Config:
@@ -209,6 +217,15 @@ class Site:
         self.events = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.WeatherRelatedEvent) if isinstance(s, URIRef))
         self.sources = _sorted_nodes(s for s in self.g.subjects(RDF.type, self.v.Source) if isinstance(s, URIRef))
         self.saying_set, self.event_set = set(self.sayings), set(self.events)
+        self.ours_agent = URIRef(self.base + "agent/vaderlore")
+        self.claude = URIRef(self.base + "agent/claude")
+        # Sayings with at least one verdict, and by motif, for the "a variant has been
+        # assessed" line on the other sayings of the motif (story 4.1).
+        self.assessed = {s for s in self.sayings if verdicts_of(self.g, s, self.base)}
+        self.assessed_by_motif: dict[Node, set[Node]] = {}
+        for s in self.assessed:
+            for m in self.g.objects(s, self.v.hasMotif):
+                self.assessed_by_motif.setdefault(m, set()).add(s)
         self.page_set = self.saying_set | self.event_set
         for node in self.sayings + self.events:
             self.page_path(node)  # fail early on an IRI that cannot be a page
@@ -376,34 +393,146 @@ class Site:
 
     # saying pages (FR-WEB-03)
 
+    def is_ours(self, verdict: Node) -> bool:
+        """Our verdict: the one attributed to the site (story 2.3)."""
+        return (verdict, PROV.wasAttributedTo, self.ours_agent) in self.g
+
+    def _verdict_order(self, verdict: Node) -> tuple:
+        """Ours first, then external verdicts by tier (T1 first) and source, then others."""
+        g, v = self.g, self.v
+        if self.is_ours(verdict):
+            return (0, "", str(verdict))
+        tier = g.value(verdict, v.hasTier)
+        if tier is not None:
+            source = g.value(verdict, v.verdictSource)
+            return (1, str(tier), self._source_sort(source) if source is not None else "", str(verdict))
+        return (2, "", str(verdict))
+
+    def agreement(self, external: Node) -> str:
+        """Whether our verdict on the same saying agrees with ``external`` (FR-TST-12), or ""."""
+        g, v = self.g, self.v
+        same = {o for s in g.subjects(v.hasTruthVerdict, external) for o in g.objects(s, v.hasTruthVerdict)}
+        for local, words in AGREEMENT_LABELS.items():
+            for ours in g.subjects(v[local], external):
+                if ours in same and self.is_ours(ours):
+                    return words
+        return ""
+
+    def review_status(self, verdict: Node) -> str:
+        """Who reviewed our verdict, or that no person has yet (A-08, story 4.1)."""
+        reviewed = self.agents(verdict, self.v.reviewedBy)
+        drafted = (verdict, PROV.wasAttributedTo, self.claude) in self.g
+        if reviewed:
+            return (f"utkast av {self.label(self.claude)}, granskat av {reviewed}" if drafted
+                    else f"granskat av {reviewed}")
+        if drafted:
+            return f"utkast av {self.label(self.claude)}, ännu inte granskat av en person"
+        return "ännu inte granskat av en person"
+
+    def _dates(self, verdict: Node) -> list[tuple[str, str]]:
+        """The verdict's date and, for an external verdict, when its source was read. An
+        undated page carries the date it was read as its date, so only "Läst" is shown."""
+        g, v = self.g, self.v
+        dates = [str(d) for d in _sorted_nodes(g.objects(verdict, DCTERMS.date))]
+        accessed = [str(d) for d in _sorted_nodes(g.objects(verdict, v.accessedOn))]
+        shown = [d for d in dates if d not in accessed]
+        return [("Datum", ", ".join(e(swedish_date(d)) for d in shown)),
+                ("Läst", ", ".join(e(swedish_date(d)) for d in accessed))]
+
     def verdict_html(self, verdict: Node) -> str:
         g, v = self.g, self.v
         value = g.value(verdict, v.hasVerdictValue)
-        heading = f"<p><strong>{self.label(value) if value is not None else 'Bedömning'}</strong></p>\n"
-        rows = [
-            ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
-            ("Grund", ", ".join(self.label(b) for b in _sorted_nodes(g.objects(verdict, v.hasBasis)))),
-            ("Bedömd av", self.agents(verdict, PROV.wasAttributedTo)),
-            ("Datum", ", ".join(e(swedish_date(str(d))) for d in _sorted_nodes(g.objects(verdict, DCTERMS.date)))),
-            ("Kommentar", " ".join(text(c) for c in _swedish(g, verdict, v.hasTruthComment))),
-            ("Källa", "".join(self.source_html(s) for s in _sorted_nodes(g.objects(verdict, v.verdictSource)))),
-        ]
+        value_html = self.label(value) if value is not None else "Bedömning"
+        conditions = ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)]))
+        basis = ("Grund", ", ".join(self.label(b) for b in _sorted_nodes(g.objects(verdict, v.hasBasis))))
+        comment = " ".join(text(c) for c in _swedish(g, verdict, v.hasTruthComment))
+        if self.is_ours(verdict):
+            heading = f"<p><strong>Vår bedömning: {value_html}</strong></p>\n"
+            rows = [
+                conditions,
+                ("Vår analys", comment),
+                ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
+                basis,
+                ("Bygger på", self.derived_from(verdict)),
+                ("Bedömd av", self.label(self.ours_agent)),
+                ("Datum", ", ".join(e(swedish_date(str(d))) for d in _sorted_nodes(g.objects(verdict, DCTERMS.date)))),
+                ("Granskning", self.review_status(verdict)),
+            ]
+            return heading + self.dl(rows)
+        sources = _sorted_nodes(g.objects(verdict, v.verdictSource))
+        by = self.agents(verdict, PROV.wasAttributedTo)
+        heading = f"<p><strong>{value_html}</strong>" + (f" – källa: {by}" if sources and by else "") + "</p>\n"
+        rows = [conditions]
+        if sources:
+            rows.append(("Vad källan kom fram till", comment))
+        else:
+            rows.append(("Kommentar", comment))
+        rows.append(basis)
+        rows.append(("Bedömd av", by))
+        rows += self._dates(verdict)
+        rows.append(("Källa", "".join(self.source_html(s) for s in sources)))
         tier = g.value(verdict, v.hasTier)
         if tier is not None:
             reason = _pick(g, verdict, v.tierReason)
-            rows.append(("Källans trovärdighet", self.label(tier) + (f" – {text(reason)}" if reason is not None else "")))
+            who = []
+            if proposed := self.agents(verdict, v.tierProposedBy):
+                who.append(f"föreslagen av {proposed}")
+            if confirmed := self.agents(verdict, v.tierConfirmedBy):
+                who.append(f"bekräftad av {confirmed}")
+            rows.append(("Källans trovärdighet", self.label(tier) + (f" – {text(reason)}" if reason is not None else "")
+                         + (f" ({', '.join(who)})" if who else "")))
         cites = g.value(verdict, v.citesData)
         if cites is not None:
             rows.append(("Hänvisar till data", "ja" if cites.toPython() is True else "nej"))
-        derived = [d for d in _sorted_nodes(g.objects(verdict, PROV.wasDerivedFrom)) if (d, RDF.type, v.Verdict) in g]
-        if derived:
-            based = []
-            for d in derived:
-                dv = g.value(d, v.hasVerdictValue)
-                based.append(f"bedömningen av {self.agents(d, PROV.wasAttributedTo)}"
-                             + (f" ({self.label(dv)})" if dv is not None else ""))
-            rows.append(("Bygger på", ", ".join(based)))
+        if agree := self.agreement(verdict):
+            rows.append(("Vår syn", agree))
+        if not sources and (derived := self.derived_from(verdict)):
+            rows.append(("Bygger på", derived))
         return heading + self.dl(rows)
+
+    def derived_from(self, verdict: Node) -> str:
+        g, v = self.g, self.v
+        based = []
+        for d in sorted((d for d in g.objects(verdict, PROV.wasDerivedFrom) if (d, RDF.type, v.Verdict) in g),
+                        key=self._verdict_order):
+            dv = g.value(d, v.hasVerdictValue)
+            based.append(f"bedömningen av {self.agents(d, PROV.wasAttributedTo)}"
+                         + (f" ({self.label(dv)})" if dv is not None else ""))
+        return ", ".join(based)
+
+    def claims(self, saying: Node) -> str:
+        """Ordagrant and Testbart with the statement that sayings are not tested word for
+        word (FR-TST-05)."""
+        g, v = self.g, self.v
+        literal = " ".join(text(x) for x in _swedish(g, saying, v.literalClaim))
+        testable = " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))
+        if not literal and not testable:
+            return ""
+        return (f'<p class="not-literal">{e(NOT_WORD_FOR_WORD)}</p>\n'
+                + self.dl([("Ordagrant", literal), ("Testbart", testable)]))
+
+    def assessed_variants(self, saying: Node) -> str:
+        """A line linking to the variants (same motif, or :variantOf) that have been
+        assessed, since each finding sits on its best-matching saying only (story 4.1)."""
+        found: set[Node] = set()
+        for m in self.g.objects(saying, self.v.hasMotif):
+            found |= self.assessed_by_motif.get(m, set())
+        found |= variants_of(self.g, saying, self.base) & self.assessed
+        found.discard(saying)
+        if not found:
+            return ""
+        links = ", ".join(self.link(x) for x in sorted(found, key=self._variant_key))
+        one = len(found) == 1
+        return (f'<p class="assessed-variant">{"En variant" if one else "Varianter"} av det här ordspråket '
+                f'har bedömts: {links}.</p>\n')
+
+    def verdicts_section(self, saying: Node) -> str:
+        """Our analysis first, then each external verdict cited and linked with whether we
+        agree (FR-TST-11, FR-TST-12), Ordagrant and Testbart (FR-TST-05), and a line on
+        assessed variants."""
+        verdicts = sorted(verdicts_of(self.g, saying, self.base), key=self._verdict_order)
+        inner = self.claims(saying) + self.ul([self.verdict_html(x) for x in verdicts]) + self.assessed_variants(saying)
+        return self.section("Bedömningar", inner)
 
     def attestation_html(self, att: Node) -> str:
         g, v = self.g, self.v
@@ -520,14 +649,11 @@ class Site:
             ("Ämnen", self.topics(saying)),
             ("Observerbart", self.observable(saying)),
             ("Testbarhet", testability),
-            ("Ordagrant", " ".join(text(x) for x in _swedish(g, saying, v.literalClaim))),
-            ("Testbart påstående", " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))),
             ("Licens för texten", self.licences(saying)),
             ("Granskning", self.review(saying)),
         ])
         body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
-        verdicts = sorted(verdicts_of(g, saying, self.base), key=str)
-        body += self.section("Bedömningar", self.ul([self.verdict_html(x) for x in verdicts]))
+        body += self.verdicts_section(saying)
         methods = []
         for m in _sorted_nodes(g.objects(saying, v.hasPossibleTestMethod)):
             methods.extend(text(d) for d in _swedish(g, m, v.hasDescription))

@@ -8,7 +8,7 @@ related: [FR-CNT-02, FR-CNT-04]
 okrs: []
 invariants: [INV-1]
 context: [_bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md]
-after: ["3.2", 1]
+after: ["3.2", "3.5", 1]
 refined: true
 hitl: false
 risk: low

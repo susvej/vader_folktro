@@ -41,6 +41,19 @@ refine = true
 unknown = "OQ-10: who translates non-Swedish sayings, and how is a translation's source recorded?"
 
 [[entry]]
+id = 5
+type = "story"
+title = "Undated sayings are grouped into motifs across languages"
+description = "The 8,071 sayings in no motif after story 2 are grouped by the rule they state, not by date; they may join existing motifs, and the 48 spike 6 motifs are regrouped with them."
+verify = "The English 'Red sky at night' saying page lists the Swedish and German sayings with the same rule as variants."
+covers = ["FR-CNT-04"]
+invariants = ["INV-4", "INV-6"]
+after = [2]
+hitl = true
+risk = "medium"
+refine = true
+
+[[entry]]
 id = 3
 type = "story"
 title = "Widespread sayings show how they likely travelled, within a time box"
@@ -48,7 +61,7 @@ description = "Within a fixed time box, a few widespread sayings get a likely ro
 verify = "At least one widespread saying shows a route line marked as hypothesis, with oldest attestation per language."
 covers = ["FR-CNT-09"]
 invariants = ["INV-1"]
-after = [2]
+after = [2, 5]
 hitl = false
 risk = "low"
 refine = true

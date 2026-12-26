@@ -211,7 +211,8 @@ def test_real_graph_passes(capsys):
     assert m, out
     # story 3.1 had 2,646 sayings and 3,585 attestations; story 3.4 and later only add
     assert int(m[1]) >= 2646 and int(m[2]) >= 3585
-    assert ", 3 verdicts, 17 events, 2 climate periods" in out
+    # 3 hand-written verdicts (Matt. 16) plus story 4.1: 135 external verdicts and 78 of ours
+    assert ", 216 verdicts, 17 events, 2 climate periods" in out
 
 
 def test_real_graph_variants_are_symmetric(real_graph):
@@ -350,14 +351,33 @@ def test_tier_with_neither_proposer_nor_confirmer_fails_naming_the_verdict():
     assert any(":tierProposedBy" in p.message for p in problems)
 
 
-def test_tier_with_only_a_proposer_passes():
-    # Tiers are spot-checked, not all confirmed (builder's decision, 2026-12-24).
+def test_tier_with_only_a_proposer_fails_naming_the_verdict():
+    # Story 4.1 (FR-TST-02): a person confirms every tier; a tier only proposed is not enough.
+    # This reverses story 2.3's "proposer alone passes" (builder's decision, 2026-12-24).
     loaded = load(FIXTURES / "valid", SHAPES)
     v = vocab(loaded.base)
     verdict = iri(loaded, "verdict/red-en-ext")
     loaded.data.remove((verdict, v.tierConfirmedBy, None))
     loaded.data.add((verdict, v.tierProposedBy, iri(loaded, "agent/a")))
-    assert check_graph(loaded) == []
+    problems = check_graph(loaded)
+    assert failing_nodes(problems) == {"verdict:red-en-ext"}
+    assert any(":tierConfirmedBy" in p.message for p in problems)
+
+
+def test_tier_proposed_by_claude_only_fails_the_build_check_naming_the_verdict(tmp_path, capsys):
+    """I/O matrix FR-TST-02 (story 4.1): a fixture whose tier Claude proposed and no person
+    confirmed makes vaderlore-check exit non-zero, naming the verdict."""
+    graph_dir = tmp_path / "graph"
+    shutil.copytree(FIXTURES / "valid", graph_dir)
+    data = graph_dir / "data.ttl"
+    text = data.read_text(encoding="utf-8")
+    assert text.count("    :tierConfirmedBy agent:person ;\n") == 1
+    text = text.replace("    :tierConfirmedBy agent:person ;\n", "    :tierProposedBy agent:claude ;\n")
+    text += '\nagent:claude a prov:Agent , prov:SoftwareAgent ; rdfs:label "Claude"@sv .\n'
+    data.write_text(text, encoding="utf-8")
+    assert main([str(graph_dir), "--shapes", str(SHAPES)]) == 1
+    out = capsys.readouterr().out
+    assert "FAIL verdict:red-en-ext" in out and ":tierConfirmedBy" in out
 
 
 # --- FR-TST-02: incomplete external verdict ------------------------------------------------
@@ -534,8 +554,17 @@ def test_verify_case_red_sky_sayings_carry_their_verdicts(real_graph, small_grap
     en = iri(loaded, "saying/the-sky-is-red-matt-16")
     sv = iri(loaded, "saying/himmelen-ar-rod-matt-16")
 
-    en_verdicts = {verdict_summary(loaded, x)["attributed_to"]: verdict_summary(loaded, x)
-                   for x in verdicts_of(loaded.data, en)}
+    site_agent, claude = iri(loaded, "agent/vaderlore"), iri(loaded, "agent/claude")
+
+    def attributed(x):
+        # Our verdicts are attributed to the site and, since story 4.1, to Claude, who drafted them.
+        agents = set(loaded.data.objects(x, PROV.wasAttributedTo))
+        if site_agent in agents:
+            assert agents == {site_agent, claude}
+            return "agent/vaderlore"
+        return verdict_summary(loaded, x)["attributed_to"]
+
+    en_verdicts = {attributed(x): verdict_summary(loaded, x) for x in verdicts_of(loaded.data, en)}
     assert set(en_verdicts) == {"agent/vaderlore", "agent/loc-science-reference-section"}
     external = en_verdicts["agent/loc-science-reference-section"]
     assert external["tier"] == "tier/t2"
@@ -547,7 +576,7 @@ def test_verify_case_red_sky_sayings_carry_their_verdicts(real_graph, small_grap
 
     (sv_verdict,) = verdicts_of(loaded.data, sv)
     sv_ours = verdict_summary(loaded, sv_verdict)
-    assert sv_ours["attributed_to"] == "agent/vaderlore"
+    assert attributed(sv_verdict) == "agent/vaderlore"
     assert sv_ours["basis"] == "basis/external-source"
     assert sv_ours["conditions"] == conditions
 
@@ -566,18 +595,31 @@ def test_verify_case_red_sky_sayings_carry_their_verdicts(real_graph, small_grap
     assert check_graph(load(small_graph, small_graph / "shapes")) == []
 
 
-def test_real_sayings_carry_no_ordagrant_or_testbart_until_tested(real_graph):
+def test_only_sayings_with_our_verdict_carry_ordagrant_and_testbart(real_graph):
+    """Story 4.1 (FR-TST-05): a saying carries Ordagrant and Testbart exactly when it has
+    our verdict, and then one of each."""
     loaded = real_graph
-    v = vocab(loaded.base)
-    assert not set(loaded.data.subject_objects(v.literalClaim))
-    assert not set(loaded.data.subject_objects(v.testableClaim))
+    g, v = loaded.data, vocab(loaded.base)
+    ours_agent = iri(loaded, "agent/vaderlore")
+    with_ours = {s for s, vd in g.subject_objects(v.hasTruthVerdict) if (vd, PROV.wasAttributedTo, ours_agent) in g}
+    assert len(with_ours) == 80  # 78 from story 4.1 and the Matt. 16 pair
+    assert set(g.subjects(v.literalClaim)) == with_ours
+    assert set(g.subjects(v.testableClaim)) == with_ours
+    for s in with_ours:
+        assert len(list(g.objects(s, v.literalClaim))) == 1 and len(list(g.objects(s, v.testableClaim))) == 1
 
 
-def test_verify_case_removing_only_the_tier_confirmation_passes(small_graph):
+def test_verify_case_removing_only_the_tier_confirmation_fails_naming_the_verdict(small_graph):
+    # Story 4.1 (FR-TST-02) reverses story 2.3: the proposer alone is no longer enough.
     loaded = load(small_graph)
     external = iri(loaded, "verdict/the-sky-is-red-matt-16-loc")
     loaded.data.remove((external, vocab(loaded.base).tierConfirmedBy, None))
-    assert check_graph(loaded) == []
+    # Our verdicts rest on it, so they fail too: the external verdict is no longer complete.
+    assert failing_nodes(check_graph(loaded)) == {
+        "verdict:the-sky-is-red-matt-16-loc",
+        "verdict:the-sky-is-red-matt-16-vaderlore",
+        "verdict:himmelen-ar-rod-matt-16-vaderlore",
+    }
 
 
 def test_verify_case_removing_tier_proposer_and_confirmation_fails_naming_the_verdict(small_graph):
