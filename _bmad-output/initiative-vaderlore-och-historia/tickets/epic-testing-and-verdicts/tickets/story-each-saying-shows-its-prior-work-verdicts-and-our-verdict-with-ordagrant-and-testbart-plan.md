@@ -3,7 +3,7 @@ title: 'Each saying shows its prior-work verdicts and our verdict, with Ordagran
 type: feature
 ticket: '1'
 created: '2026-12-25'
-status: built
+status: done
 baseline_revision: 'd745c731b2317cffa312a39209252ea720b2ddd3'
 route: full
 route_source: auto
