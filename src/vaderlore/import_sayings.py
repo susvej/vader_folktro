@@ -9,7 +9,7 @@ Reads ``sayings.jsonl`` (spike 6, one row per attestation; read only) and writes
   read from ``digests/translations-*.jsonl`` in the spike 6 run folder;
 * ``graph/variants/motifs.ttl``: the motifs (story 3.2): one ``:Motif`` with a Swedish
   label per variant group in ``digests/variants-*.jsonl`` (dated sayings, grouped by the
-  prediction, image or advice they share) and per spike 6 motif of undated sayings, and one
+  prediction, image or advice they share) and per motif Gemini made of the other sayings, and one
   ``:hasMotif`` per member saying. Variants of a saying are the other sayings of its
   motif(s). A group may state its motif's kind and the motifs that contradict it (story 3.6);
 * ``graph/sources/<source>.ttl``: one file per source the sayings come from;
@@ -436,6 +436,25 @@ def read_rows(path: Path) -> list[dict]:
         return [json.loads(line) for line in f if line.strip()]
 
 
+def read_input(path: Path, digests: Path) -> list[dict]:
+    """The rows, with those of the sayings the owner has removed (``digests/removed-*.jsonl``:
+    ``unique_id``, ``reason``) marked as excluded; ``sayings.jsonl`` itself never changes.
+    Raises on a removed saying that is not in the input or has no reason."""
+    rows = read_rows(path)
+    known = {r.get("unique_id") for r in rows}
+    removed = {}
+    for file in sorted(digests.glob("removed-*.jsonl")):
+        for n, entry in enumerate(read_rows(file), 1):
+            uid, reason = entry.get("unique_id"), (entry.get("reason") or "").strip()
+            if uid not in known or not reason:
+                raise ValueError(f"{file.name}:{n}: {uid!r} is not in the input, or has no reason")
+            removed[uid] = reason
+    for r in rows:
+        if r.get("unique_id") in removed:
+            r["excluded"] = f"removed by the owner: {removed[r['unique_id']]}"
+    return rows
+
+
 def taken(row: dict) -> bool:
     """A weather saying in any language: not excluded, strand ``saying``, not figurative."""
     return not row.get("excluded") and row.get("strand") == "saying" and not row.get("figurative")
@@ -483,6 +502,17 @@ class VariantGroup:
     contradicts: tuple[str, ...] = ()
 
 
+def _contradiction_problem(motif: str, target: str, kinds: dict[str, str | None]) -> str | None:
+    """Why ``motif`` cannot contradict ``target``, or None (story 3.6)."""
+    if target not in kinds:
+        return "which is not a motif in the digests"
+    if target == motif:
+        return "which is itself"
+    if not kinds.get(motif) == kinds[target] == PREDICTION:
+        return f"but both must have the kind {PREDICTION!r} (they have {kinds.get(motif)!r} and {kinds[target]!r})"
+    return None
+
+
 def read_variant_groups(digests: Path) -> list[VariantGroup]:
     """The variant groups. Raises on a missing or malformed motif id, a motif id used
     twice, a missing label, an unknown kind, or a contradiction that is not between two
@@ -509,26 +539,92 @@ def read_variant_groups(digests: Path) -> list[VariantGroup]:
     kinds = {g.motif: g.kind for g in groups}
     for n, g in zip(lines, groups):
         for target in g.contradicts:
-            if target not in kinds:
-                problem = "which is not a motif in the digests"
-            elif target == g.motif:
-                problem = "which is itself"
-            elif not g.kind == kinds[target] == PREDICTION:
-                problem = f"but both must have the kind {PREDICTION!r} (they have {g.kind!r} and {kinds[target]!r})"
-            else:
-                continue
-            raise ValueError(f"{g.file}:{n}: motif {g.motif!r} contradicts {target!r}, {problem}")
+            problem = _contradiction_problem(g.motif, target, kinds)
+            if problem:
+                raise ValueError(f"{g.file}:{n}: motif {g.motif!r} contradicts {target!r}, {problem}")
     return groups
 
 
-def read_motif_labels(digests: Path) -> dict[str, str]:
-    """Swedish labels for spike 6 motifs of undated sayings (``digests/motif-labels-*.jsonl``:
-    ``motif_id``, ``label``)."""
-    out = {}
-    for path in sorted(digests.glob("motif-labels-*.jsonl")):
-        for entry in read_rows(path):
-            out[entry["motif_id"]] = entry["label"].strip()
+# The two sayings written by hand (story 2.2), which are not in the input: id and language.
+# The grouping names them by :hasID, since they have no unique_id.
+HAND_WRITTEN = {"himmelen-ar-rod-matt-16": "sv", "the-sky-is-red-matt-16": "en"}
+
+
+@dataclass
+class Grouping:
+    """The sayings in no variant group, grouped by Gemini (story 3.5; ``digests/undated-motifs-*.jsonl``)."""
+    motifs: list[VariantGroup] = field(default_factory=list)
+    joins: dict[str, set[str]] = field(default_factory=dict)  # variant group motif -> unique ids that join it
+    alone: set[str] = field(default_factory=set)
+    kinds: dict[str, str] = field(default_factory=dict)  # kinds of variant group motifs that had none
+    contradictions: list[tuple[str, str]] = field(default_factory=list)
+
+    @property
+    def placed(self) -> set[str]:
+        return {u for g in self.motifs for u in g.unique_ids}.union(*self.joins.values())
+
+
+def read_undated_grouping(digests: Path, groups: list[VariantGroup]) -> Grouping | None:
+    """The grouping, or None when there is no digest. One line is a new motif (``motif``,
+    ``label``, ``kind``, ``unique_ids``), sayings that join a variant group (``join``,
+    ``unique_ids``), a saying in no motif (``alone``), the kind of a variant group
+    (``motif_kind``, ``kind``) or a contradiction (``contradicts``: two motif ids).
+    Raises, naming the line, on anything that breaks the rules of FR-CNT-04."""
+    paths = sorted(digests.glob("undated-motifs-*.jsonl"))
+    if not paths:
+        return None
+    dated = {g.motif: g.kind for g in groups}
+    out, pairs, where = Grouping(), [], {}
+    for path in paths:
+        for n, e in enumerate(read_rows(path), 1):
+            at = f"{path.name}:{n}"
+            kind, uids = e.get("kind"), tuple(e.get("unique_ids") or ())
+            if ("motif" in e or "motif_kind" in e) and kind not in MOTIF_KINDS:
+                raise ValueError(f"{at}: motif {e.get('motif') or e.get('motif_kind')!r} has no known kind ({kind!r}); known: {', '.join(MOTIF_KINDS)}")
+            if "motif" in e:
+                motif, label = e["motif"] or "", (e.get("label") or "").strip()
+                if not _MOTIF_ID.fullmatch(motif) or motif.startswith("spike6-"):
+                    raise ValueError(f"{at}: bad motif id {motif!r}")
+                if motif in dated or motif in where:
+                    raise ValueError(f"{at}: motif id {motif!r} is already used")
+                if not label:
+                    raise ValueError(f"{at}: motif {motif!r} has no Swedish label")
+                if len(set(uids)) < 2:
+                    raise ValueError(f"{at}: motif {motif!r} has fewer than two different sayings")
+                where[motif] = at
+                out.motifs.append(VariantGroup(path.name, motif, "", label, uids, kind))
+            elif "join" in e:
+                if e["join"] not in dated:
+                    raise ValueError(f"{at}: join target {e['join']!r} is not a variant group motif")
+                out.joins.setdefault(e["join"], set()).update(uids)
+            elif "alone" in e:
+                out.alone.add(e["alone"])
+            elif "motif_kind" in e:
+                motif = e["motif_kind"]
+                if motif not in dated:
+                    raise ValueError(f"{at}: {motif!r} is not a variant group motif")
+                if dated[motif] or motif in out.kinds:
+                    raise ValueError(f"{at}: motif {motif!r} already has a kind")
+                out.kinds[motif] = kind
+            elif "contradicts" in e:
+                pairs.append((at, e["contradicts"]))
+            else:
+                raise ValueError(f"{at}: unknown kind of line: {sorted(e)}")
+    kinds = {**dated, **out.kinds, **{g.motif: g.kind for g in out.motifs}}
+    no_kind = sorted(m for m, k in kinds.items() if not k)
+    if no_kind:
+        raise ValueError(f"{len(no_kind)} motif(s) have no kind: {', '.join(no_kind[:20])}")
+    for at, pair in pairs:
+        problem = "a contradiction needs two motif ids" if len(pair) != 2 else (
+            _contradiction_problem(pair[1], pair[0], kinds) or _contradiction_problem(pair[0], pair[1], kinds))
+        if problem:
+            raise ValueError(f"{at}: contradiction {pair}: {problem}")
+        out.contradictions.append((min(pair), max(pair)))
+    both = sorted(out.alone & out.placed.union(*(g.unique_ids for g in groups)))
+    if both:
+        raise ValueError(f"saying(s) both alone and in a motif: {', '.join(both)}")
     return out
+
 
 def folke_licences(corpus: Path) -> dict[str, str]:
     """The licence of each Folke record (``""`` when it states none). Raises when the
@@ -633,7 +729,6 @@ class Saying:
     feast: str | None = None  # the rows' most common feast string, when it gave no day name
     lang: str = "sv"  # the language of :hasText (the main row's)
     swedish: str | None = None  # the Swedish translation of :hasText (story 3.2)
-    motifs: tuple[str, ...] = ()  # the spike 6 motif ids of its rows
 
     @property
     def dated(self) -> bool:
@@ -790,7 +885,6 @@ def _resolve(rows: list[dict], taken_rows: list[dict], figurative: int, corpus: 
             observable=observable, precision=precision, month_day=month_day,
             day_name=name, day_name_from=name_from, testability=classify(precision, observable, name),
             attestations=attestations, feast=feast, lang=main.get("lang") or "sv",
-            motifs=tuple(sorted({r["motif_id"] for r in rows_ if r.get("motif_id")})),
         ))
     ids = Counter(s.id for s in sayings)
     clash = [i for i, n in ids.items() if n > 1]
@@ -926,7 +1020,7 @@ def source_turtle(info: SourceInfo) -> str:
 class Motif:
     id: str  # local name of motif:<id>
     label: str  # Swedish
-    origin: str  # "group" (digests/variants-*.jsonl) or "spike6" (a spike 6 motif of undated sayings)
+    origin: str  # "group" (digests/variants-*.jsonl) or "gemini" (digests/undated-motifs-*.jsonl)
     members: list[str]  # saying IDs, sorted
     kind: str | None = None  # one of MOTIF_KINDS
 
@@ -937,6 +1031,8 @@ class Motifs:
     groups_read: int
     not_imported: int  # group members that are not imported sayings (figurative or from a source not cleared)
     contradictions: list[tuple[str, str]] = field(default_factory=list)  # motif id pairs, each once, sorted
+    per_language: dict[str, tuple[int, int]] = field(default_factory=dict)  # sayings in a motif, and in none
+    joined: int = 0  # links from the grouping to variant group motifs
 
     @property
     def links(self) -> int:
@@ -948,43 +1044,49 @@ class Motifs:
 
 
 def build_motifs(sayings: list[Saying], groups: list[VariantGroup], known_uids: set[str],
-                 spike6_labels: dict[str, str] | None = None) -> Motifs:
-    """One motif per variant group with at least two imported sayings, and one per spike 6
-    motif shared by at least two imported undated sayings that are in no group motif. Raises on a group member unknown
-    to the input, and on a spike 6 motif that needs a Swedish label and has none."""
-    spike6_labels = spike6_labels or {}
-    by_uid: dict[str, list[Saying]] = defaultdict(list)
+                 grouping: Grouping | None = None) -> Motifs:
+    """One motif per variant group and, with a ``grouping`` (story 3.5), per new motif, each
+    with at least two imported sayings. Raises on a member unknown to the input and, with a
+    grouping, on a saying in no variant group that the grouping does not mention."""
+    by_uid: dict[str, list[str]] = defaultdict(list)
+    lang_of = {s.id: s.lang for s in sayings}
     for s in sayings:
-        by_uid[s.unique_id].append(s)
-    motifs, not_imported = [], 0
-    for g in groups:
-        unknown = [u for u in g.unique_ids if u not in known_uids]
+        by_uid[s.unique_id].append(s.id)
+    known = set(known_uids)
+    if grouping:
+        lang_of |= HAND_WRITTEN
+        known |= set(HAND_WRITTEN)
+        for sid in HAND_WRITTEN:
+            by_uid[sid].append(sid)
+        in_group = {u for g in groups for u in g.unique_ids}
+        left_out = sorted(set(by_uid) - in_group - grouping.placed - grouping.alone)
+        if left_out:
+            raise ValueError(f"{len(left_out)} saying(s) are in no variant group and not in the grouping: {', '.join(left_out[:20])}")
+        unknown = sorted((grouping.placed | grouping.alone) - known)
         if unknown:
-            raise ValueError(f"{g.file}: motif {g.motif!r} names unique_id(s) not in the input: {unknown}")
-        members = sorted({s.id for u in g.unique_ids for s in by_uid.get(u, [])})
-        not_imported += sum(1 for u in set(g.unique_ids) if u not in by_uid)
-        if len(members) > 1:
-            motifs.append(Motif(g.motif, g.label, "group", members, g.kind))
+            raise ValueError(f"the grouping names unique_id(s) not in the input: {', '.join(unknown[:20])}")
+    motifs, not_imported, joined = [], 0, 0
+    for origin, some in (("group", groups), ("gemini", grouping.motifs if grouping else [])):
+        for g in some:
+            unknown = [u for u in g.unique_ids if u not in known]
+            if unknown:
+                raise ValueError(f"{g.file}: motif {g.motif!r} names unique_id(s) not in the input: {unknown}")
+            members = {sid for u in g.unique_ids for sid in by_uid.get(u, [])}
+            not_imported += sum(1 for u in set(g.unique_ids) if u not in by_uid)
+            if grouping and origin == "group":
+                extra = {sid for u in grouping.joins.get(g.motif, ()) for sid in by_uid.get(u, [])} - members
+                joined += len(extra)
+                members |= extra
+            if len(members) > 1:
+                kind = g.kind or (grouping.kinds.get(g.motif) if grouping else None)
+                motifs.append(Motif(g.motif, g.label, origin, sorted(members), kind))
     written = {m.id for m in motifs}
-    contradictions = sorted({(min(g.motif, t), max(g.motif, t)) for g in groups for t in g.contradicts
-                             if g.motif in written and t in written})
-    in_group = {sid for m in motifs for sid in m.members}
-    by_spike6: dict[str, set[str]] = defaultdict(set)
-    for s in sayings:
-        if not s.dated and s.id not in in_group:  # a weekday saying in a group gets no spike 6 motif
-            for m in s.motifs:
-                by_spike6[m].add(s.id)
-    unlabelled = []
-    for m in sorted(by_spike6):
-        if len(by_spike6[m]) > 1:
-            if not spike6_labels.get(m):
-                unlabelled.append(m)
-                continue
-            motifs.append(Motif(f"spike6-{m}", spike6_labels[m], "spike6", sorted(by_spike6[m])))
-    if unlabelled:
-        raise ValueError(f"{len(unlabelled)} spike 6 motif(s) of undated sayings need a Swedish label in "
-                         f"digests/motif-labels-*.jsonl: {unlabelled}")
-    return Motifs(sorted(motifs, key=lambda m: m.id), len(groups), not_imported, contradictions)
+    pairs = [(g.motif, t) for g in groups for t in g.contradicts] + (grouping.contradictions if grouping else [])
+    contradictions = sorted({(min(p), max(p)) for p in pairs if written.issuperset(p)})
+    in_motif = {sid for m in motifs for sid in m.members}
+    inside, total = Counter(lang_of[s] for s in in_motif), Counter(lang_of.values())
+    return Motifs(sorted(motifs, key=lambda m: m.id), len(groups), not_imported, contradictions,
+                  {lang: (inside[lang], total[lang] - inside[lang]) for lang in sorted(total)}, joined)
 
 
 def motifs_turtle(v: Motifs) -> str:
@@ -998,15 +1100,18 @@ def motifs_turtle(v: Motifs) -> str:
             "# wrote each group's Swedish label (research/content-volume/digests/variants-*.jsonl).\n"
             "# Story 3.6: the Candlemas motifs (kyndelsmass-*) are corrected after the owner's notes and\n"
             "# have a :hasMotifKind; :contradictsMotif is symmetric and written once per pair. The\n"
-            "# other motifs have no kind yet and are not reviewed by a person.\n"
-            "# Undated sayings in no group keep their spike 6 motif (motif_id in\n"
-            f"# {INPUT_LABEL}). {len(v.motifs)} motifs ({groups} from groups,\n"
-            f"# {len(v.motifs) - groups} from spike 6), {v.links} :hasMotif links.\n\n")
+            "# other motifs are not reviewed by a person.\n"
+            "# Story 3.5: Gemini (gemini-3.8-flash) grouped the sayings that were in no group, dated or\n"
+            "# not, into the motifs that say prov:wasAttributedTo agent:gemini, wrote their labels and\n"
+            f"# kinds, joined some sayings to Claude's motifs ({v.joined} links) and gave those motifs the\n"
+            "# kinds they lacked (research/content-volume/digests/undated-motifs-*.jsonl).\n"
+            f"# {len(v.motifs)} motifs ({groups} from groups, {len(v.motifs) - groups} by Gemini), {v.links} :hasMotif links.\n\n")
     out = head + PREFIXES + ("@prefix motif:       <https://example.org/vaderlore/motif/> .\n"
                              "@prefix motif-kind:  <https://example.org/vaderlore/motif-kind/> .\n")
     for m in v.motifs:
         kind = f" ;\n    :hasMotifKind motif-kind:{m.kind}" if m.kind else ""
-        out += f"\nmotif:{m.id}\n    a :Motif ;\n    rdfs:label {lit(m.label)}{kind} .\n"
+        by = " ;\n    prov:wasAttributedTo agent:gemini" if m.origin == "gemini" else ""
+        out += f"\nmotif:{m.id}\n    a :Motif ;\n    rdfs:label {lit(m.label)}{kind}{by} .\n"
     if v.contradictions:
         out += "\n" + "".join(f"motif:{a} :contradictsMotif motif:{b} .\n" for a, b in v.contradictions)
     links = sorted((sid, m.id) for m in v.motifs for sid in m.members)
@@ -1138,11 +1243,13 @@ def report_other(result: Result, motifs: Motifs | None = None) -> str:
         groups = sum(1 for m in motifs.motifs if m.origin == "group")
         lines += [
             f"- Motifs (`graph/variants/motifs.ttl`, all languages): **{len(motifs.motifs)}** ({groups} of "
-            f"{motifs.groups_read} variant groups, {len(motifs.motifs) - groups} spike 6 motifs of undated "
-            f"sayings); {motifs.links} `:hasMotif` links; largest motif {motifs.largest} sayings; "
+            f"{motifs.groups_read} variant groups, {len(motifs.motifs) - groups} motifs by Gemini, "
+            f"story 3.5); {motifs.links} `:hasMotif` links, {motifs.joined} of them joined to variant groups by Gemini; largest motif {motifs.largest} sayings; "
             f"{motifs.not_imported} group members not imported",
             f"- Motifs with a kind (story 3.6): {sum(1 for m in motifs.motifs if m.kind)}; pairs of contradicting "
             f"motifs: {len(motifs.contradictions)}",
+            "- Sayings in a motif / in none, per language, Swedish included: "
+            + ", ".join(f"{k} {a}/{b}" for k, (a, b) in motifs.per_language.items()),
         ]
     lines += ["", "| source | attestations | sayings (as primary source) |", "|---|---|---|"]
     for src in sorted(per_source):
@@ -1183,8 +1290,8 @@ def report_other(result: Result, motifs: Motifs | None = None) -> str:
         "- Year: the source's publication year; the Bauern-Praktik facsimile (1896) gives its text's year, 1508, "
         "except for the later or other texts Hellmann quotes in his introduction (spike 6 note \"not the 1508 "
         "print\"), which get the facsimile's year, 1896.",
-        "- Variants: one `:Motif` (Swedish label) per variant group of `digests/variants-*.jsonl` and per spike 6 "
-        "motif shared by undated sayings; one `:hasMotif` per member saying. No pairwise `:variantOf`. A motif is a "
+        "- Variants: one `:Motif` (Swedish label) per variant group of `digests/variants-*.jsonl` and per "
+        "motif of `digests/undated-motifs-*.jsonl`; one `:hasMotif` per member saying. No pairwise `:variantOf`. A motif is a "
         "shared prediction, image or piece of advice; a saying may have several.",
         "",
     ]
@@ -1253,11 +1360,15 @@ def write(result: Result, graph_dir: Path, other: Result | None = None,
 
 def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: Path = CORPUS_DIR,
         digests: Path = DIGESTS_DIR) -> Result:
-    rows = read_rows(input_path)
+    rows = read_input(input_path, digests)
     result = resolve(rows, corpus)
     other = resolve_other(rows, read_translations(digests), corpus)
-    motifs = build_motifs(result.sayings + other.sayings, read_variant_groups(digests),
-                          {r["unique_id"] for r in rows if r.get("unique_id")}, read_motif_labels(digests))
+    groups = read_variant_groups(digests)
+    grouping = read_undated_grouping(digests, groups)
+    if groups and grouping is None:
+        raise ValueError(f"{digests} has variant groups but no undated-motifs-*.jsonl: the other sayings would lose their motifs")
+    motifs = build_motifs(result.sayings + other.sayings, groups,
+                          {r["unique_id"] for r in rows if r.get("unique_id")}, grouping)
     stats = write(result, graph_dir, other, motifs)
     for label, res in (("Swedish", result), ("other languages", other)):
         atts = sum(len(s.attestations) for s in res.sayings)
@@ -1268,6 +1379,7 @@ def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: P
         print(f"  skipped: {len(res.skipped_source)} row(s) from sources not cleared, "
               f"{len(res.no_year)} row(s) kept without a year")
     print(f"Motifs: {len(motifs.motifs)}, {motifs.links} :hasMotif links, largest {motifs.largest} sayings")
+    print("Sayings in a motif / in none: " + ", ".join(f"{k} {a}/{b}" for k, (a, b) in motifs.per_language.items()))
     print(f"OK: {stats['written']} files written, {stats['unchanged']} unchanged, {stats['removed']} removed. "
           f"Reports: {graph_dir / 'sayings' / 'sv' / 'import-report.md'}, {graph_dir / 'sayings' / OTHER_REPORT}")
     return result
@@ -1280,7 +1392,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--input", default=str(DEFAULT_INPUT), help="spike 6 sayings.jsonl")
     parser.add_argument("--graph", default=str(GRAPH_DIR), help="graph directory (default: graph/)")
     parser.add_argument("--corpus", default=str(CORPUS_DIR), help="corpus directory, for page images")
-    parser.add_argument("--digests", default=str(DIGESTS_DIR), help="folder with translations-*.jsonl, variants-*.jsonl and motif-labels-*.jsonl")
+    parser.add_argument("--digests", default=str(DIGESTS_DIR), help="folder with removed-*.jsonl, translations-*.jsonl, variants-*.jsonl and undated-motifs-*.jsonl")
     args = parser.parse_args(argv)
     run(Path(args.input), Path(args.graph), Path(args.corpus), Path(args.digests))
     return 0

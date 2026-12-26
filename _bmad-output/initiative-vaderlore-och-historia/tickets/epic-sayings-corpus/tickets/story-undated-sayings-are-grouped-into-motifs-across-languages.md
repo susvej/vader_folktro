@@ -39,10 +39,10 @@ After story 2, 8,071 of the 13,143 sayings belong to no motif, most of them unda
 ## Invariants & Boundaries
 
 - Binding invariants: `INV-4` (Swedish), `INV-6` (git is master)
-- Must not change: the saying files in `graph/sayings/` stay byte-identical; motifs live only in the motif file.
+- Must not change: the saying files in `graph/sayings/` stay byte-identical, except those of sayings the owner removes and u11296, whose translation the owner corrected (2026-12-26); motifs live only in the motif file.
 - Must not change: `sayings.jsonl` ids and existing digests stay as story 6 leaves them; new grouping goes into new digest files.
 - Must not change: `:Motif` and `:hasMotif` stay the way sayings are grouped, extended with the terms from story 6 (`:hasMotifKind`, `:contradictsMotif`); no pairwise `:variantOf` links return.
-- Must not change: no saying is removed or filtered, on date or on truth (FR-CNT-02).
+- Must not change: no saying is removed or filtered, on date or on truth (FR-CNT-02). The owner removed 631 that are not weather sayings (2026-12-26).
 
 ## Verification
 
@@ -59,7 +59,7 @@ After story 2, 8,071 of the 13,143 sayings belong to no motif, most of them unda
 | Lone sayings | A saying that shares nothing with another | No `:hasMotif` link; page shows no variants | Automated query |
 | Swedish label | Any new motif | Label is tagged @sv | Build check (SHACL) |
 | Report | A full import | Counts in and out of motifs, per language | CLI output |
-| Must not change | A full import | 0 files changed under `graph/sayings/`; a second import writes 0 files | CLI output and git diff |
+| Must not change | A full import | 0 files changed under `graph/sayings/`, except for the owner's removals and u11296; a second import writes 0 files | CLI output and git diff |
 
 Verify: Open the English "Red sky at night" saying page: it lists the Swedish and German sayings with the same rule as variants, each with its Swedish text.
 

@@ -9,3 +9,7 @@ tests/fixtures/pipeline/** -text
 *.sh text eol=lf
 *.yml text eol=lf
 deploy/Caddyfile text eol=lf
+
+# The importer writes the graph and compares it byte for byte, so a checkout must keep LF.
+graph/** text eol=lf
+_bmad-output/initiative-vaderlore-och-historia/research/content-volume/digests/** text eol=lf

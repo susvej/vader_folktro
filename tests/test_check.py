@@ -156,6 +156,7 @@ def test_sayings_sharing_a_labelled_motif_pass():
     motif = iri(loaded, "motif/rod-himmel")
     loaded.data.add((motif, RDF.type, v.Motif))
     loaded.data.add((motif, RDFS.label, Literal("Röd himmel: väderomslag", lang="sv")))
+    loaded.data.add((motif, v.hasMotifKind, iri(loaded, "motif-kind/prediction")))
     for s in ("saying/red-en", "saying/red-sv"):
         loaded.data.add((iri(loaded, s), v.hasMotif, motif))
     assert check_graph(loaded) == []
@@ -178,6 +179,7 @@ def test_motif_without_a_swedish_label_fails_naming_the_motif():
         v = vocab(loaded.base)
         motif = iri(loaded, "motif/rod-himmel")
         loaded.data.add((motif, RDF.type, v.Motif))
+        loaded.data.add((motif, v.hasMotifKind, iri(loaded, "motif-kind/prediction")))
         for lab in labels:
             loaded.data.add((motif, RDFS.label, lab))
         loaded.data.add((iri(loaded, "saying/red-sv"), v.hasMotif, motif))
@@ -187,22 +189,23 @@ def test_motif_without_a_swedish_label_fails_naming_the_motif():
 
 
 def test_motif_kind_and_contradiction_are_checked():
-    """FR-CNT-04 (story 3.6): at most one kind, from the scheme; a contradiction points only
-    to a declared motif. A motif without a kind passes."""
+    """FR-CNT-04 (stories 3.6 and 3.5): exactly one kind, from the scheme; a contradiction
+    points only to a declared motif."""
     def problems(*triples):
         loaded = load(FIXTURES / "valid", SHAPES)
         v = vocab(loaded.base)
         for name in ("a", "b"):
             loaded.data.add((iri(loaded, f"motif/{name}"), RDF.type, v.Motif))
             loaded.data.add((iri(loaded, f"motif/{name}"), RDFS.label, Literal(name, lang="sv")))
+        loaded.data.add((iri(loaded, "motif/b"), v.hasMotifKind, iri(loaded, "motif-kind/prediction")))
         for pred, target in triples:
             loaded.data.add((iri(loaded, "motif/a"), v[pred], iri(loaded, target)))
         return [p.message for p in check_graph(loaded)]
     assert problems(("hasMotifKind", "motif-kind/prediction"), ("contradictsMotif", "motif/b")) == []
-    for bad in ([("hasMotifKind", "motif-kind/prediction"), ("hasMotifKind", "motif-kind/image")],
+    for bad in ([], [("hasMotifKind", "motif-kind/prediction"), ("hasMotifKind", "motif-kind/image")],
                 [("hasMotifKind", "motif-kind/rule")]):
         assert any(":hasMotifKind" in m for m in problems(*bad))
-    assert any(":contradictsMotif" in m for m in problems(("contradictsMotif", "motif/nowhere")))
+    assert any(":contradictsMotif" in m for m in problems(("hasMotifKind", "motif-kind/prediction"), ("contradictsMotif", "motif/nowhere")))
 
 
 def test_real_non_swedish_sayings_carry_one_swedish_translation_by_claude(real_graph):

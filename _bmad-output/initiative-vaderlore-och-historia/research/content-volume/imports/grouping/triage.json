@@ -1,0 +1,6736 @@
+{
+ "verdicts": {
+  "u00000": [
+   "keep",
+   ""
+  ],
+  "u00009": [
+   "keep",
+   ""
+  ],
+  "u00010": [
+   "keep",
+   ""
+  ],
+  "u00019": [
+   "remove",
+   "Ordspråk/talesätt som jämför väder med mänskligt beteende (kärringsägen)."
+  ],
+  "u00044": [
+   "remove",
+   "Allmänt ordspråk om sommarlivet utan väderkunskap."
+  ],
+  "u00045": [
+   "remove",
+   "Allmän livsvisdom om att tiden går fort."
+  ],
+  "u00046": [
+   "remove",
+   "Ren beskrivning av de ljusa nordiska sommarnätterna."
+  ],
+  "u00047": [
+   "keep",
+   ""
+  ],
+  "u00054": [
+   "remove",
+   "Allmän livsvisdom om att vädret inte tar hänsyn till människan."
+  ],
+  "u00059": [
+   "remove",
+   "Allmän livsvisdom om att människan inte rår på vädret."
+  ],
+  "u00060": [
+   "remove",
+   "Allmän livsvisdom om att pengar inte kan styra vädret."
+  ],
+  "u00061": [
+   "keep",
+   ""
+  ],
+  "u00062": [
+   "remove",
+   "Talesätt om mänsklig styrka ställd mot naturen."
+  ],
+  "u00063": [
+   "remove",
+   "Allmänt talesätt att man inte råder över vädret."
+  ],
+  "u00064": [
+   "remove",
+   "Allmän livsvisdom om att människan inte rår på vädret."
+  ],
+  "u00065": [
+   "remove",
+   "Livsvisdom/ordspråk om plikt, inte väderkunskap."
+  ],
+  "u00071": [
+   "remove",
+   "Allmänt ordspråk om sakernas gång."
+  ],
+  "u00072": [
+   "keep",
+   ""
+  ],
+  "u00076": [
+   "remove",
+   "Allmän livsvisdom om att man inte kan styra naturen."
+  ],
+  "u00084": [
+   "keep",
+   ""
+  ],
+  "u00088": [
+   "keep",
+   ""
+  ],
+  "u00093": [
+   "keep",
+   ""
+  ],
+  "u00101": [
+   "keep",
+   ""
+  ],
+  "u00107": [
+   "keep",
+   ""
+  ],
+  "u00108": [
+   "keep",
+   ""
+  ],
+  "u00119": [
+   "remove",
+   "Hushållsråd inför vintern utan väderinnehåll."
+  ],
+  "u00120": [
+   "keep",
+   ""
+  ],
+  "u00138": [
+   "keep",
+   ""
+  ],
+  "u00147": [
+   "keep",
+   ""
+  ],
+  "u00149": [
+   "keep",
+   ""
+  ],
+  "u00153": [
+   "keep",
+   ""
+  ],
+  "u00154": [
+   "keep",
+   ""
+  ],
+  "u00155": [
+   "remove",
+   "Skämtsamt talesätt om vem som fryser var."
+  ],
+  "u00159": [
+   "keep",
+   ""
+  ],
+  "u00161": [
+   "remove",
+   "Praktiskt råd om spindelnät under brittsommaren, inte väderlära."
+  ],
+  "u00167": [
+   "keep",
+   ""
+  ],
+  "u00181": [
+   "keep",
+   ""
+  ],
+  "u00191": [
+   "remove",
+   "Allmänt påstående/självklarhet."
+  ],
+  "u00205": [
+   "keep",
+   ""
+  ],
+  "u00206": [
+   "keep",
+   ""
+  ],
+  "u00207": [
+   "remove",
+   "Liknelse för kraftigt regn."
+  ],
+  "u00208": [
+   "remove",
+   "Fast liknelse för ösregn."
+  ],
+  "u00209": [
+   "remove",
+   "Rent bildligt uttryck för kraftigt regn (idiom)."
+  ],
+  "u00210": [
+   "remove",
+   "Liknelse för kraftigt regn."
+  ],
+  "u00220": [
+   "keep",
+   ""
+  ],
+  "u00224": [
+   "keep",
+   ""
+  ],
+  "u00228": [
+   "keep",
+   ""
+  ],
+  "u00241": [
+   "remove",
+   "Jakt- eller djurregel utan egentlig väderförutsägelse."
+  ],
+  "u00261": [
+   "remove",
+   "Rent ordleksrim på månadens namn utan väderregel."
+  ],
+  "u00268": [
+   "keep",
+   ""
+  ],
+  "u00285": [
+   "remove",
+   "Fenologiskt eller biodlingsmässigt konstaterande utan väderbetydelse."
+  ],
+  "u00288": [
+   "keep",
+   ""
+  ],
+  "u00315": [
+   "keep",
+   ""
+  ],
+  "u00317": [
+   "keep",
+   ""
+  ],
+  "u00322": [
+   "keep",
+   ""
+  ],
+  "u00328": [
+   "remove",
+   "Biodlarråd utifrån blomning, inte väder."
+  ],
+  "u00330": [
+   "keep",
+   ""
+  ],
+  "u00335": [
+   "remove",
+   "Rim om fattigdom/hunger utan tydlig väderkunskap."
+  ],
+  "u00337": [
+   "keep",
+   ""
+  ],
+  "u00349": [
+   "keep",
+   ""
+  ],
+  "u00352": [
+   "keep",
+   ""
+  ],
+  "u00360": [
+   "keep",
+   ""
+  ],
+  "u00361": [
+   "keep",
+   ""
+  ],
+  "u00365": [
+   "keep",
+   ""
+  ],
+  "u00370": [
+   "keep",
+   ""
+  ],
+  "u00371": [
+   "keep",
+   ""
+  ],
+  "u00379": [
+   "keep",
+   ""
+  ],
+  "u00384": [
+   "keep",
+   ""
+  ],
+  "u00387": [
+   "keep",
+   ""
+  ],
+  "u00388": [
+   "keep",
+   ""
+  ],
+  "u00391": [
+   "keep",
+   ""
+  ],
+  "u00406": [
+   "keep",
+   ""
+  ],
+  "u00407": [
+   "keep",
+   ""
+  ],
+  "u00408": [
+   "keep",
+   ""
+  ],
+  "u00412": [
+   "keep",
+   ""
+  ],
+  "u00427": [
+   "keep",
+   ""
+  ],
+  "u00430": [
+   "keep",
+   ""
+  ],
+  "u00432": [
+   "keep",
+   ""
+  ],
+  "u00439": [
+   "keep",
+   ""
+  ],
+  "u00443": [
+   "keep",
+   ""
+  ],
+  "u00444": [
+   "remove",
+   "Allmän poetisk betraktelse om månaderna utan konkret väderkunskap."
+  ],
+  "u00451": [
+   "keep",
+   ""
+  ],
+  "u00457": [
+   "remove",
+   "Allmänt talesätt om att vara förberedd inför kylan."
+  ],
+  "u00473": [
+   "keep",
+   ""
+  ],
+  "u00483": [
+   "keep",
+   ""
+  ],
+  "u00486": [
+   "keep",
+   ""
+  ],
+  "u00494": [
+   "keep",
+   ""
+  ],
+  "u00497": [
+   "remove",
+   "Allmän poetisk beskrivning av oktober och flyttfåglar."
+  ],
+  "u00508": [
+   "remove",
+   "Skämtsam tautologi utan väderkunskap."
+  ],
+  "u00514": [
+   "remove",
+   "Liknelse för lätt regn utan prognosvärde."
+  ],
+  "u00517": [
+   "remove",
+   "Skämtsam uppmaning till flickor om solbränna."
+  ],
+  "u00519": [
+   "keep",
+   ""
+  ],
+  "u00520": [
+   "remove",
+   "Oklart och svårtolkat talesätt utan tydlig väderregel."
+  ],
+  "u00521": [
+   "keep",
+   ""
+  ],
+  "u00522": [
+   "keep",
+   ""
+  ],
+  "u00523": [
+   "remove",
+   "Ursäkt för latmasken, inte en regel om väder."
+  ],
+  "u00544": [
+   "keep",
+   ""
+  ],
+  "u00546": [
+   "keep",
+   ""
+  ],
+  "u00547": [
+   "keep",
+   ""
+  ],
+  "u00560": [
+   "keep",
+   ""
+  ],
+  "u00563": [
+   "keep",
+   ""
+  ],
+  "u00564": [
+   "keep",
+   ""
+  ],
+  "u00565": [
+   "remove",
+   "Besvärjelse/ramsa riktad till regnbågen utan väderkunskap."
+  ],
+  "u00576": [
+   "keep",
+   ""
+  ],
+  "u00591": [
+   "remove",
+   "Byggnadsvisdom om att dåliga hus rasar i storm."
+  ],
+  "u00599": [
+   "keep",
+   ""
+  ],
+  "u00602": [
+   "keep",
+   ""
+  ],
+  "u00603": [
+   "keep",
+   ""
+  ],
+  "u00618": [
+   "keep",
+   ""
+  ],
+  "u00625": [
+   "keep",
+   ""
+  ],
+  "u00626": [
+   "keep",
+   ""
+  ],
+  "u00638": [
+   "keep",
+   ""
+  ],
+  "u00639": [
+   "remove",
+   "Hyperbolisk liknelse om kyla inomhus."
+  ],
+  "u00640": [
+   "remove",
+   "Rent idiomatiskt uttryck för stark kyla."
+  ],
+  "u00641": [
+   "remove",
+   "En ren liknelse för kyla ('kallt som i en hundgård')."
+  ],
+  "u00642": [
+   "remove",
+   "Bara ett talesätt/liknelse för att det är kallt."
+  ],
+  "u00646": [
+   "keep",
+   ""
+  ],
+  "u00656": [
+   "remove",
+   "Bara ett idiomatiskt uttryck för att det ösregnar."
+  ],
+  "u00662": [
+   "keep",
+   ""
+  ],
+  "u00663": [
+   "keep",
+   ""
+  ],
+  "u00667": [
+   "keep",
+   ""
+  ],
+  "u00671": [
+   "keep",
+   ""
+  ],
+  "u00675": [
+   "keep",
+   ""
+  ],
+  "u00681": [
+   "remove",
+   "Idiomatiskt uttryck och liknelse för att det spöregnar."
+  ],
+  "u00682": [
+   "remove",
+   "Liknelse för kraftigt regn."
+  ],
+  "u00684": [
+   "keep",
+   ""
+  ],
+  "u00685": [
+   "remove",
+   "Trivial observation om att träden är kala i november."
+  ],
+  "u00694": [
+   "remove",
+   "Skämtsam kommentar om kyla utan prognos."
+  ],
+  "u00703": [
+   "keep",
+   ""
+  ],
+  "u00709": [
+   "keep",
+   ""
+  ],
+  "u00713": [
+   "remove",
+   "Tal om dryckenskap vid dåligt väder, saknar väderkunskap."
+  ],
+  "u00714": [
+   "remove",
+   "Allmän och poetisk personifiering av årstiderna."
+  ],
+  "u00720": [
+   "remove",
+   "Lokal uppmaning att titta på vädret, ingen regel."
+  ],
+  "u00725": [
+   "keep",
+   ""
+  ],
+  "u00739": [
+   "keep",
+   ""
+  ],
+  "u00740": [
+   "keep",
+   ""
+  ],
+  "u00750": [
+   "keep",
+   ""
+  ],
+  "u00759": [
+   "keep",
+   ""
+  ],
+  "u00760": [
+   "keep",
+   ""
+  ],
+  "u00762": [
+   "keep",
+   ""
+  ],
+  "u00785": [
+   "keep",
+   ""
+  ],
+  "u00983": [
+   "keep",
+   ""
+  ],
+  "u01028": [
+   "unsure",
+   "Fragmentariskt citat om märkesdagar vars innebörd är oklar här."
+  ],
+  "u01041": [
+   "remove",
+   "Bondepraktikvers av allmän kalendär art."
+  ],
+  "u01042": [
+   "remove",
+   "Allmän säsongsdefinition, inte ett väderordspråk."
+  ],
+  "u01043": [
+   "keep",
+   ""
+  ],
+  "u01063": [
+   "keep",
+   ""
+  ],
+  "u01064": [
+   "keep",
+   ""
+  ],
+  "u01112": [
+   "keep",
+   ""
+  ],
+  "u01124": [
+   "keep",
+   ""
+  ],
+  "u01194": [
+   "keep",
+   ""
+  ],
+  "u01246": [
+   "keep",
+   ""
+  ],
+  "u01250": [
+   "keep",
+   ""
+  ],
+  "u01293": [
+   "keep",
+   ""
+  ],
+  "u01311": [
+   "keep",
+   ""
+  ],
+  "u01350": [
+   "keep",
+   ""
+  ],
+  "u01441": [
+   "keep",
+   ""
+  ],
+  "u01578": [
+   "keep",
+   ""
+  ],
+  "u01586": [
+   "keep",
+   ""
+  ],
+  "u01603": [
+   "keep",
+   ""
+  ],
+  "u01610": [
+   "keep",
+   ""
+  ],
+  "u01612": [
+   "keep",
+   ""
+  ],
+  "u01617": [
+   "keep",
+   ""
+  ],
+  "u01660": [
+   "keep",
+   ""
+  ],
+  "u01683": [
+   "keep",
+   ""
+  ],
+  "u01780": [
+   "keep",
+   ""
+  ],
+  "u01783": [
+   "keep",
+   ""
+  ],
+  "u01791": [
+   "remove",
+   "Diktcitat (Longfellow) utan väderregel."
+  ],
+  "u01836": [
+   "keep",
+   ""
+  ],
+  "u01846": [
+   "keep",
+   ""
+  ],
+  "u01859": [
+   "keep",
+   ""
+  ],
+  "u01882": [
+   "keep",
+   ""
+  ],
+  "u01900": [
+   "keep",
+   ""
+  ],
+  "u01909": [
+   "keep",
+   ""
+  ],
+  "u01913": [
+   "keep",
+   ""
+  ],
+  "u01929": [
+   "remove",
+   "Mytologisk/kulturell utsaga utan egentlig väderförutsägelse."
+  ],
+  "u01930": [
+   "remove",
+   "Paradoxalt talesätt utan meteorologisk verklighet."
+  ],
+  "u01932": [
+   "keep",
+   ""
+  ],
+  "u01964": [
+   "keep",
+   ""
+  ],
+  "u01993": [
+   "keep",
+   ""
+  ],
+  "u02021": [
+   "keep",
+   ""
+  ],
+  "u02022": [
+   "keep",
+   ""
+  ],
+  "u02027": [
+   "keep",
+   ""
+  ],
+  "u02041": [
+   "keep",
+   ""
+  ],
+  "u02048": [
+   "keep",
+   ""
+  ],
+  "u02080": [
+   "keep",
+   ""
+  ],
+  "u02087": [
+   "remove",
+   "Poetiskt citat utan konkret väderinnehåll."
+  ],
+  "u02101": [
+   "keep",
+   ""
+  ],
+  "u02103": [
+   "remove",
+   "Mytologisk föreställning utan praktisk väderregel."
+  ],
+  "u02104": [
+   "keep",
+   ""
+  ],
+  "u02105": [
+   "keep",
+   ""
+  ],
+  "u02120": [
+   "keep",
+   ""
+  ],
+  "u02142": [
+   "keep",
+   ""
+  ],
+  "u02148": [
+   "keep",
+   ""
+  ],
+  "u02151": [
+   "remove",
+   "Bibelcitat om Faraos dröm, inte en väderregel."
+  ],
+  "u02152": [
+   "remove",
+   "Bibelcitat om en historisk händelse (Egyptens plågor), inte en allmän väderregel."
+  ],
+  "u02153": [
+   "remove",
+   "Bibelcitat utan vädermärke eller praktisk väderregel."
+  ],
+  "u02154": [
+   "remove",
+   "Bibelcitat utan väderregel."
+  ],
+  "u02161": [
+   "keep",
+   ""
+  ],
+  "u02175": [
+   "keep",
+   ""
+  ],
+  "u02178": [
+   "keep",
+   ""
+  ],
+  "u02212": [
+   "keep",
+   ""
+  ],
+  "u02213": [
+   "keep",
+   ""
+  ],
+  "u02217": [
+   "remove",
+   "Poetiskt litterärt utdrag."
+  ],
+  "u02218": [
+   "keep",
+   ""
+  ],
+  "u02221": [
+   "keep",
+   ""
+  ],
+  "u02226": [
+   "keep",
+   ""
+  ],
+  "u02227": [
+   "keep",
+   ""
+  ],
+  "u02233": [
+   "keep",
+   ""
+  ],
+  "u02238": [
+   "keep",
+   ""
+  ],
+  "u02241": [
+   "keep",
+   ""
+  ],
+  "u02244": [
+   "remove",
+   "Rim och skrock om päronår utan väderinnehåll."
+  ],
+  "u02246": [
+   "keep",
+   ""
+  ],
+  "u02249": [
+   "keep",
+   ""
+  ],
+  "u02267": [
+   "remove",
+   "Poetisk liknelse om årstidernas ankomst."
+  ],
+  "u02269": [
+   "remove",
+   "Allmän livsvisdom."
+  ],
+  "u02271": [
+   "keep",
+   ""
+  ],
+  "u02273": [
+   "remove",
+   "Tautologi och självklarhet."
+  ],
+  "u02274": [
+   "keep",
+   ""
+  ],
+  "u02298": [
+   "keep",
+   ""
+  ],
+  "u02300": [
+   "keep",
+   ""
+  ],
+  "u02302": [
+   "keep",
+   ""
+  ],
+  "u02307": [
+   "keep",
+   ""
+  ],
+  "u02322": [
+   "keep",
+   ""
+  ],
+  "u02327": [
+   "keep",
+   ""
+  ],
+  "u02340": [
+   "keep",
+   ""
+  ],
+  "u02346": [
+   "keep",
+   ""
+  ],
+  "u02347": [
+   "keep",
+   ""
+  ],
+  "u02375": [
+   "keep",
+   ""
+  ],
+  "u02476": [
+   "keep",
+   ""
+  ],
+  "u02481": [
+   "keep",
+   ""
+  ],
+  "u02494": [
+   "remove",
+   "Allmän livsvisdom i väderdräkt."
+  ],
+  "u02503": [
+   "keep",
+   ""
+  ],
+  "u02514": [
+   "keep",
+   ""
+  ],
+  "u02573": [
+   "keep",
+   ""
+  ],
+  "u02590": [
+   "remove",
+   "Skrock och sägen om häxeri."
+  ],
+  "u02594": [
+   "keep",
+   ""
+  ],
+  "u02645": [
+   "keep",
+   ""
+  ],
+  "u02653": [
+   "keep",
+   ""
+  ],
+  "u02654": [
+   "keep",
+   ""
+  ],
+  "u02673": [
+   "keep",
+   ""
+  ],
+  "u02721": [
+   "keep",
+   ""
+  ],
+  "u02729": [
+   "keep",
+   ""
+  ],
+  "u02778": [
+   "remove",
+   "Ett modernt/didaktiskt påpekande mot vädertro snarare än ett väderordspråk."
+  ],
+  "u02821": [
+   "keep",
+   ""
+  ],
+  "u02830": [
+   "keep",
+   ""
+  ],
+  "u02837": [
+   "keep",
+   ""
+  ],
+  "u02851": [
+   "keep",
+   ""
+  ],
+  "u02881": [
+   "remove",
+   "Lokal etnografisk beskrivning/anekdot, inte ett ordspråk."
+  ],
+  "u02990": [
+   "keep",
+   ""
+  ],
+  "u03007": [
+   "keep",
+   ""
+  ],
+  "u03014": [
+   "keep",
+   ""
+  ],
+  "u03015": [
+   "remove",
+   "Allmänt bildligt talesätt om att inte dra förhastade slutsatser."
+  ],
+  "u03021": [
+   "remove",
+   "Bara ett konstaterande av vilken period det är."
+  ],
+  "u03029": [
+   "remove",
+   "Vardagligt yttrande utan väderregel."
+  ],
+  "u03031": [
+   "remove",
+   "Fragmentariskt uttryck utan tydlig innebörd om vädret."
+  ],
+  "u03033": [
+   "remove",
+   "Anekdot och skämt om en storm."
+  ],
+  "u03034": [
+   "remove",
+   "Skrock om att en ört jagar bort åska."
+  ],
+  "u03045": [
+   "keep",
+   ""
+  ],
+  "u03046": [
+   "keep",
+   ""
+  ],
+  "u03054": [
+   "remove",
+   "Skämtsamt ordstäv (apolog)."
+  ],
+  "u03065": [
+   "remove",
+   "Filosofisk självklarhet om vädret."
+  ],
+  "u03073": [
+   "keep",
+   ""
+  ],
+  "u03081": [
+   "remove",
+   "Självklarhet om fritidsaktivitet på isen."
+  ],
+  "u03083": [
+   "keep",
+   ""
+  ],
+  "u03088": [
+   "remove",
+   "Varning för svag is, ingen väderkunskap."
+  ],
+  "u03106": [
+   "remove",
+   "Sjömansuttryck/idiomatiskt uttryck för vindstyrka, ingen regel."
+  ],
+  "u03107": [
+   "remove",
+   "Sjömansterm/idiom utan väderregel."
+  ],
+  "u03108": [
+   "keep",
+   ""
+  ],
+  "u03109": [
+   "keep",
+   ""
+  ],
+  "u03110": [
+   "keep",
+   ""
+  ],
+  "u03157": [
+   "remove",
+   "Hänsyftar på människor/blod och lokala fördomar."
+  ],
+  "u03158": [
+   "keep",
+   ""
+  ],
+  "u03177": [
+   "keep",
+   ""
+  ],
+  "u03222": [
+   "keep",
+   ""
+  ],
+  "u03229": [
+   "keep",
+   ""
+  ],
+  "u03232": [
+   "keep",
+   ""
+  ],
+  "u03239": [
+   "keep",
+   ""
+  ],
+  "u03244": [
+   "remove",
+   "Idiomatiskt uttryck för ruskväder ('hundväder'), ingen väderregel."
+  ],
+  "u03247": [
+   "remove",
+   "Allmän självklarhet om vädret och tiden."
+  ],
+  "u03251": [
+   "remove",
+   "Trivial självklarhet om att vädret är ombytligt."
+  ],
+  "u03265": [
+   "remove",
+   "Trivial uppmaning/självklarhet."
+  ],
+  "u03269": [
+   "remove",
+   "Dunkelt talesätt utan konkret väderinnehåll."
+  ],
+  "u03278": [
+   "remove",
+   "Allmän livsvisdom/talesätt utan egentlig väderkunskap."
+  ],
+  "u03279": [
+   "keep",
+   ""
+  ],
+  "u03291": [
+   "remove",
+   "Lokal satir och geografiskt hån utan väderprognos."
+  ],
+  "u03312": [
+   "keep",
+   ""
+  ],
+  "u03329": [
+   "remove",
+   "Trösteord om dryckenskap snarare än väderregel."
+  ],
+  "u03405": [
+   "keep",
+   ""
+  ],
+  "u03436": [
+   "keep",
+   ""
+  ],
+  "u03437": [
+   "keep",
+   ""
+  ],
+  "u03456": [
+   "keep",
+   ""
+  ],
+  "u03458": [
+   "keep",
+   ""
+  ],
+  "u03473": [
+   "keep",
+   ""
+  ],
+  "u03475": [
+   "keep",
+   ""
+  ],
+  "u03476": [
+   "remove",
+   "Tautologi/skämtsamhet ('antingen bättre eller sämre')."
+  ],
+  "u03477": [
+   "keep",
+   ""
+  ],
+  "u03488": [
+   "keep",
+   ""
+  ],
+  "u03492": [
+   "keep",
+   ""
+  ],
+  "u03494": [
+   "keep",
+   ""
+  ],
+  "u03632": [
+   "keep",
+   ""
+  ],
+  "u03633": [
+   "keep",
+   ""
+  ],
+  "u03651": [
+   "remove",
+   "Kort lösryckt yttrande utan allmängiltig väderregel."
+  ],
+  "u03652": [
+   "keep",
+   ""
+  ],
+  "u03654": [
+   "keep",
+   ""
+  ],
+  "u03656": [
+   "keep",
+   ""
+  ],
+  "u03660": [
+   "remove",
+   "Faktapåstående ur en text, inte ett ordspråk."
+  ],
+  "u03662": [
+   "keep",
+   ""
+  ],
+  "u03673": [
+   "keep",
+   ""
+  ],
+  "u03683": [
+   "keep",
+   ""
+  ],
+  "u03692": [
+   "keep",
+   ""
+  ],
+  "u03716": [
+   "remove",
+   "Bara en metaforisk benämning för åska."
+  ],
+  "u03717": [
+   "keep",
+   ""
+  ],
+  "u03725": [
+   "keep",
+   ""
+  ],
+  "u03726": [
+   "keep",
+   ""
+  ],
+  "u03730": [
+   "keep",
+   ""
+  ],
+  "u03735": [
+   "keep",
+   ""
+  ],
+  "u03736": [
+   "keep",
+   ""
+  ],
+  "u03740": [
+   "keep",
+   ""
+  ],
+  "u03751": [
+   "keep",
+   ""
+  ],
+  "u03778": [
+   "remove",
+   "Bara ett begrepp/fras, ingen utsaga."
+  ],
+  "u03784": [
+   "keep",
+   ""
+  ],
+  "u03821": [
+   "remove",
+   "Tabu/vidskepelse kring helgdag utan väderanknytning."
+  ],
+  "u03828": [
+   "keep",
+   ""
+  ],
+  "u03839": [
+   "remove",
+   "Allmänt resonemang om att tyda vädermärken, ingen konkret regel."
+  ],
+  "u03893": [
+   "keep",
+   ""
+  ],
+  "u03914": [
+   "remove",
+   "Folkminnesuppgift om ett noanamn för åska, inte en väderregel."
+  ],
+  "u03916": [
+   "remove",
+   "Mytologisk sägen/folktro utan väderkunskap."
+  ],
+  "u03917": [
+   "remove",
+   "Magisk vidskepelse om stenyxor som åskskydd."
+  ],
+  "u04002": [
+   "keep",
+   ""
+  ],
+  "u04157": [
+   "keep",
+   ""
+  ],
+  "u04206": [
+   "remove",
+   "Metaforiskt uttryck för plötslig kyla efter töväder, utan väderregel."
+  ],
+  "u04215": [
+   "keep",
+   ""
+  ],
+  "u04218": [
+   "keep",
+   ""
+  ],
+  "u04219": [
+   "keep",
+   ""
+  ],
+  "u04237": [
+   "remove",
+   "Magisk ritual/besvärjelse, inte en empirisk väderregel."
+  ],
+  "u04238": [
+   "remove",
+   "Magisk formel/trolldom för att stoppa storm."
+  ],
+  "u04239": [
+   "remove",
+   "Regnbesvärjelse/bön, ingen väderobservation."
+  ],
+  "u04240": [
+   "remove",
+   "Folktro eller moralisk sägen om straff efter döden, ingen väderkunskap."
+  ],
+  "u04241": [
+   "remove",
+   "Sjömansskrock och trolleri."
+  ],
+  "u04242": [
+   "remove",
+   "Magisk ritual (stjäla en träsked) för att få vind."
+  ],
+  "u04243": [
+   "remove",
+   "Ren skrock/vidskepelse utan koppling till verkliga naturtecken."
+  ],
+  "u04247": [
+   "remove",
+   "Mytologisk förklaring/folktro utan väderregel."
+  ],
+  "u04248": [
+   "remove",
+   "Folktro om häxor och ont väsen snarare än en väderregel."
+  ],
+  "u04252": [
+   "remove",
+   "Lokal sägen eller skällsord om en specifik person."
+  ],
+  "u04262": [
+   "remove",
+   "Folktro om småtroll utan väderkunskap."
+  ],
+  "u04292": [
+   "keep",
+   ""
+  ],
+  "u04293": [
+   "keep",
+   ""
+  ],
+  "u04319": [
+   "remove",
+   "Metakommentar om att vädermärken slår fel, ingen egen regel."
+  ],
+  "u04320": [
+   "keep",
+   ""
+  ],
+  "u04345": [
+   "remove",
+   "Mytologisk förklaring och namnskick, ingen väderregel."
+  ],
+  "u04346": [
+   "remove",
+   "Mytologisk förklaring om Tor, saknar praktisk väderregel."
+  ],
+  "u04347": [
+   "remove",
+   "Folkliga omskrivningar och benämningar på åska."
+  ],
+  "u04354": [
+   "remove",
+   "Folksägen om havsfrun utan väderregel."
+  ],
+  "u04355": [
+   "remove",
+   "Folktro och sägner om havsfrun vid stormar."
+  ],
+  "u04367": [
+   "remove",
+   "Skrock/folktro om bröllop utan verklig väderkunskap."
+  ],
+  "u04370": [
+   "remove",
+   "Allmän levnadsregel eller försiktighetsråd."
+  ],
+  "u04371": [
+   "remove",
+   "Paradoxalt råd och skämt om klädsel snarare än praktisk regel."
+  ],
+  "u04373": [
+   "keep",
+   ""
+  ],
+  "u04374": [
+   "remove",
+   "Allmän självklarhet om väderomslag."
+  ],
+  "u04375": [
+   "keep",
+   ""
+  ],
+  "u04377": [
+   "keep",
+   ""
+  ],
+  "u04378": [
+   "remove",
+   "Byrim/anekdot om väderspåmän som är oense, ingen regel."
+  ],
+  "u04379": [
+   "remove",
+   "Allmän självklarhet utan väderkunskap."
+  ],
+  "u04380": [
+   "keep",
+   ""
+  ],
+  "u04382": [
+   "keep",
+   ""
+  ],
+  "u04383": [
+   "remove",
+   "Allmän statistisk kommentar utan konkret väderkunskap."
+  ],
+  "u04384": [
+   "keep",
+   ""
+  ],
+  "u04390": [
+   "keep",
+   ""
+  ],
+  "u04391": [
+   "keep",
+   ""
+  ],
+  "u04392": [
+   "keep",
+   ""
+  ],
+  "u04393": [
+   "keep",
+   ""
+  ],
+  "u04394": [
+   "keep",
+   ""
+  ],
+  "u04395": [
+   "keep",
+   ""
+  ],
+  "u04398": [
+   "keep",
+   ""
+  ],
+  "u04399": [
+   "keep",
+   ""
+  ],
+  "u04400": [
+   "remove",
+   "Handlar om kost/hälsa och rotfrukter, inte väder."
+  ],
+  "u04401": [
+   "keep",
+   ""
+  ],
+  "u04402": [
+   "remove",
+   "Skrock om boskapsfödslar utan väderkoppling."
+  ],
+  "u04403": [
+   "remove",
+   "Ekonomiskt eller allmänt ordspråk utan väderinnehåll."
+  ],
+  "u04404": [
+   "remove",
+   "Skrock om kalenderår och djur, inte väderrelaterat."
+  ],
+  "u04406": [
+   "remove",
+   "Allmän poetisk hyllning till våren."
+  ],
+  "u04407": [
+   "remove",
+   "Allmän livsvisdom eller självklarhet i naturskrud."
+  ],
+  "u04408": [
+   "keep",
+   ""
+  ],
+  "u04409": [
+   "keep",
+   ""
+  ],
+  "u04410": [
+   "keep",
+   ""
+  ],
+  "u04412": [
+   "keep",
+   ""
+  ],
+  "u04413": [
+   "keep",
+   ""
+  ],
+  "u04414": [
+   "remove",
+   "Skämtsamt citat om engelsk sommar."
+  ],
+  "u04419": [
+   "keep",
+   ""
+  ],
+  "u04421": [
+   "remove",
+   "Ekonomiskt/jordbruksmässigt orsakssamband utan specifikt väderinnehåll."
+  ],
+  "u04422": [
+   "keep",
+   ""
+  ],
+  "u04429": [
+   "keep",
+   ""
+  ],
+  "u04430": [
+   "keep",
+   ""
+  ],
+  "u04431": [
+   "keep",
+   ""
+  ],
+  "u04433": [
+   "remove",
+   "Handlar om ekonomi/inkomst, inte väderlära."
+  ],
+  "u04442": [
+   "remove",
+   "Allmän kommentar om människors inställning."
+  ],
+  "u04446": [
+   "keep",
+   ""
+  ],
+  "u04453": [
+   "keep",
+   ""
+  ],
+  "u04459": [
+   "keep",
+   ""
+  ],
+  "u04470": [
+   "remove",
+   "Personifierande rim utan specifik väderförutsägelse."
+  ],
+  "u04471": [
+   "remove",
+   "Personifierande önsketänkande utan väderkunskap."
+  ],
+  "u04472": [
+   "keep",
+   ""
+  ],
+  "u04473": [
+   "keep",
+   ""
+  ],
+  "u04475": [
+   "remove",
+   "Talesätt om matkonsumtion/hushållning under vintern."
+  ],
+  "u04479": [
+   "keep",
+   ""
+  ],
+  "u04480": [
+   "keep",
+   ""
+  ],
+  "u04485": [
+   "keep",
+   ""
+  ],
+  "u04488": [
+   "keep",
+   ""
+  ],
+  "u04489": [
+   "keep",
+   ""
+  ],
+  "u04494": [
+   "keep",
+   ""
+  ],
+  "u04496": [
+   "remove",
+   "Metaforiskt uttryck utan tydlig praktisk väderregel."
+  ],
+  "u04510": [
+   "keep",
+   ""
+  ],
+  "u04548": [
+   "remove",
+   "Ramsa om årets gång utan väderbetydelse."
+  ],
+  "u04550": [
+   "keep",
+   ""
+  ],
+  "u04552": [
+   "keep",
+   ""
+  ],
+  "u04554": [
+   "keep",
+   ""
+  ],
+  "u04557": [
+   "keep",
+   ""
+  ],
+  "u04573": [
+   "keep",
+   ""
+  ],
+  "u04574": [
+   "keep",
+   ""
+  ],
+  "u04578": [
+   "keep",
+   ""
+  ],
+  "u04579": [
+   "keep",
+   ""
+  ],
+  "u04581": [
+   "remove",
+   "Humoralpatologisk lära om kroppsvätskor."
+  ],
+  "u04591": [
+   "keep",
+   ""
+  ],
+  "u04592": [
+   "remove",
+   "Skrock/vidskepelse utan koppling till verkliga naturtecken."
+  ],
+  "u04593": [
+   "keep",
+   ""
+  ],
+  "u04596": [
+   "keep",
+   ""
+  ],
+  "u04614": [
+   "keep",
+   ""
+  ],
+  "u04616": [
+   "keep",
+   ""
+  ],
+  "u04623": [
+   "keep",
+   ""
+  ],
+  "u04624": [
+   "keep",
+   ""
+  ],
+  "u04627": [
+   "keep",
+   ""
+  ],
+  "u04628": [
+   "remove",
+   "Ofullständigt fragment utan tydlig innebörd."
+  ],
+  "u04633": [
+   "keep",
+   ""
+  ],
+  "u04635": [
+   "keep",
+   ""
+  ],
+  "u04636": [
+   "keep",
+   ""
+  ],
+  "u04641": [
+   "keep",
+   ""
+  ],
+  "u04645": [
+   "keep",
+   ""
+  ],
+  "u04652": [
+   "keep",
+   ""
+  ],
+  "u04655": [
+   "keep",
+   ""
+  ],
+  "u04656": [
+   "keep",
+   ""
+  ],
+  "u04658": [
+   "keep",
+   ""
+  ],
+  "u04676": [
+   "keep",
+   ""
+  ],
+  "u04678": [
+   "keep",
+   ""
+  ],
+  "u04685": [
+   "keep",
+   ""
+  ],
+  "u04686": [
+   "keep",
+   ""
+  ],
+  "u04687": [
+   "keep",
+   ""
+  ],
+  "u04689": [
+   "remove",
+   "Hälsoråd/ramsa om bad, inte väder."
+  ],
+  "u04691": [
+   "keep",
+   ""
+  ],
+  "u04692": [
+   "keep",
+   ""
+  ],
+  "u04696": [
+   "keep",
+   ""
+  ],
+  "u04700": [
+   "remove",
+   "Modern/pseudovetenskaplig förklaring, inte ett traditionellt ordspråk."
+  ],
+  "u04704": [
+   "keep",
+   ""
+  ],
+  "u04706": [
+   "keep",
+   ""
+  ],
+  "u04716": [
+   "keep",
+   ""
+  ],
+  "u04719": [
+   "keep",
+   ""
+  ],
+  "u04720": [
+   "keep",
+   ""
+  ],
+  "u04723": [
+   "keep",
+   ""
+  ],
+  "u04727": [
+   "keep",
+   ""
+  ],
+  "u04730": [
+   "keep",
+   ""
+  ],
+  "u04732": [
+   "remove",
+   "Poetiskt citat som avfärdar folkliga vädermärken."
+  ],
+  "u04740": [
+   "keep",
+   ""
+  ],
+  "u04745": [
+   "remove",
+   "Allmänt reseråd snarare än väderregel."
+  ],
+  "u04746": [
+   "keep",
+   ""
+  ],
+  "u04750": [
+   "keep",
+   ""
+  ],
+  "u04757": [
+   "keep",
+   ""
+  ],
+  "u04777": [
+   "keep",
+   ""
+  ],
+  "u04779": [
+   "keep",
+   ""
+  ],
+  "u04794": [
+   "keep",
+   ""
+  ],
+  "u04800": [
+   "keep",
+   ""
+  ],
+  "u04803": [
+   "remove",
+   "Satirisk dikt/skämt om vädret."
+  ],
+  "u04804": [
+   "keep",
+   ""
+  ],
+  "u04805": [
+   "keep",
+   ""
+  ],
+  "u04810": [
+   "remove",
+   "Litterärt citat från Chaucer om Venus nyckfullhet."
+  ],
+  "u04825": [
+   "keep",
+   ""
+  ],
+  "u04833": [
+   "keep",
+   ""
+  ],
+  "u04881": [
+   "keep",
+   ""
+  ],
+  "u04885": [
+   "keep",
+   ""
+  ],
+  "u04886": [
+   "keep",
+   ""
+  ],
+  "u05004": [
+   "keep",
+   ""
+  ],
+  "u05009": [
+   "remove",
+   "Vetenskaplig teori och modern förklaring, inte ett ordspråk."
+  ],
+  "u05010": [
+   "remove",
+   "Ett modernt/pseudovetenskapligt meteorologiskt påstående."
+  ],
+  "u05018": [
+   "keep",
+   ""
+  ],
+  "u05023": [
+   "keep",
+   ""
+  ],
+  "u05027": [
+   "remove",
+   "Skrock och vidskepelse bland sjömän."
+  ],
+  "u05030": [
+   "keep",
+   ""
+  ],
+  "u05050": [
+   "keep",
+   ""
+  ],
+  "u05059": [
+   "keep",
+   ""
+  ],
+  "u05068": [
+   "keep",
+   ""
+  ],
+  "u05069": [
+   "keep",
+   ""
+  ],
+  "u05071": [
+   "keep",
+   ""
+  ],
+  "u05072": [
+   "keep",
+   ""
+  ],
+  "u05073": [
+   "keep",
+   ""
+  ],
+  "u05074": [
+   "keep",
+   ""
+  ],
+  "u05075": [
+   "remove",
+   "Poetiskt litterärt citat utan väderregel."
+  ],
+  "u05078": [
+   "keep",
+   ""
+  ],
+  "u05079": [
+   "keep",
+   ""
+  ],
+  "u05080": [
+   "keep",
+   ""
+  ],
+  "u05081": [
+   "remove",
+   "Modern instruktionsvers för fotografer, inte traditionellt vädermärke."
+  ],
+  "u05083": [
+   "keep",
+   ""
+  ],
+  "u05085": [
+   "keep",
+   ""
+  ],
+  "u05086": [
+   "keep",
+   ""
+  ],
+  "u05087": [
+   "keep",
+   ""
+  ],
+  "u05088": [
+   "remove",
+   "Bibelcitat utan egentlig väderregel."
+  ],
+  "u05089": [
+   "remove",
+   "Litterärt citat från Shakespeares Stormen."
+  ],
+  "u05090": [
+   "keep",
+   ""
+  ],
+  "u05091": [
+   "remove",
+   "Bibelcitat utan vädermärke."
+  ],
+  "u05094": [
+   "keep",
+   ""
+  ],
+  "u05095": [
+   "keep",
+   ""
+  ],
+  "u05096": [
+   "keep",
+   ""
+  ],
+  "u05098": [
+   "keep",
+   ""
+  ],
+  "u05101": [
+   "keep",
+   ""
+  ],
+  "u05104": [
+   "keep",
+   ""
+  ],
+  "u05106": [
+   "keep",
+   ""
+  ],
+  "u05107": [
+   "keep",
+   ""
+  ],
+  "u05108": [
+   "keep",
+   ""
+  ],
+  "u05110": [
+   "keep",
+   ""
+  ],
+  "u05112": [
+   "keep",
+   ""
+  ],
+  "u05113": [
+   "keep",
+   ""
+  ],
+  "u05115": [
+   "keep",
+   ""
+  ],
+  "u05116": [
+   "keep",
+   ""
+  ],
+  "u05117": [
+   "keep",
+   ""
+  ],
+  "u05121": [
+   "keep",
+   ""
+  ],
+  "u05124": [
+   "remove",
+   "Bibelcitat utan väderregel."
+  ],
+  "u05125": [
+   "remove",
+   "Bibliskt citat utan väderkunskap."
+  ],
+  "u05126": [
+   "keep",
+   ""
+  ],
+  "u05127": [
+   "keep",
+   ""
+  ],
+  "u05128": [
+   "remove",
+   "Bibelcitat ur Apostlagärningarna, inget väderordspråk."
+  ],
+  "u05129": [
+   "remove",
+   "Namnförklaring av ett bibliskt vindnamn."
+  ],
+  "u05132": [
+   "keep",
+   ""
+  ],
+  "u05134": [
+   "keep",
+   ""
+  ],
+  "u05135": [
+   "keep",
+   ""
+  ],
+  "u05136": [
+   "keep",
+   ""
+  ],
+  "u05137": [
+   "remove",
+   "Bibliskt bildspråk utan väderregel."
+  ],
+  "u05138": [
+   "remove",
+   "Bibelcitat utan empirisk väderkunskap."
+  ],
+  "u05139": [
+   "keep",
+   ""
+  ],
+  "u05140": [
+   "remove",
+   "Litterärt citat och bildspråk från Shakespeare."
+  ],
+  "u05142": [
+   "remove",
+   "Litterärt citat (Shakespeare) utan vädermärke."
+  ],
+  "u05144": [
+   "keep",
+   ""
+  ],
+  "u05145": [
+   "keep",
+   ""
+  ],
+  "u05149": [
+   "remove",
+   "Litterärt citat och liknelse från Homeros."
+  ],
+  "u05151": [
+   "keep",
+   ""
+  ],
+  "u05155": [
+   "keep",
+   ""
+  ],
+  "u05156": [
+   "remove",
+   "Allmänt bildspråk utan konkret väderkunskap."
+  ],
+  "u05158": [
+   "remove",
+   "Litterärt poetiskt citat från Shakespeare."
+  ],
+  "u05162": [
+   "keep",
+   ""
+  ],
+  "u05167": [
+   "keep",
+   ""
+  ],
+  "u05169": [
+   "remove",
+   "Litterär förbannelse (Shakespeare) utan regel."
+  ],
+  "u05172": [
+   "keep",
+   ""
+  ],
+  "u05173": [
+   "keep",
+   ""
+  ],
+  "u05175": [
+   "keep",
+   ""
+  ],
+  "u05178": [
+   "keep",
+   ""
+  ],
+  "u05179": [
+   "keep",
+   ""
+  ],
+  "u05187": [
+   "remove",
+   "Allmän/metaforisk betraktelse om moln och solen."
+  ],
+  "u05189": [
+   "keep",
+   ""
+  ],
+  "u05190": [
+   "remove",
+   "Bibliskt citat utan väderregel."
+  ],
+  "u05191": [
+   "remove",
+   "Bibliskt citat/fråga utan praktisk väderregel."
+  ],
+  "u05201": [
+   "remove",
+   "Litterärt/poetiskt citat utan väderregel."
+  ],
+  "u05204": [
+   "remove",
+   "Bibelcitat och teologisk liknelse."
+  ],
+  "u05214": [
+   "remove",
+   "Modern vetenskaplig förklaring, inget traditionellt väderordspråk."
+  ],
+  "u05228": [
+   "remove",
+   "Bibelcitat av teologisk natur."
+  ],
+  "u05229": [
+   "remove",
+   "Självklarhet utan väderregel."
+  ],
+  "u05248": [
+   "remove",
+   "Litterärt citat (Shakespeare) utan väderkunskap."
+  ],
+  "u05262": [
+   "remove",
+   "Ett modernt meteorologiskt mätresultat om molnhastighet."
+  ],
+  "u05285": [
+   "remove",
+   "Vetenskaplig observation, inte ett folkligt väderordspråk."
+  ],
+  "u05289": [
+   "remove",
+   "Beskrivande naturvetenskaplig/meteorologisk notis."
+  ],
+  "u05291": [
+   "remove",
+   "Endast ett namn/dialektord på ett moln utan regel."
+  ],
+  "u05303": [
+   "remove",
+   "Modern meteorologisk sifferuppgift."
+  ],
+  "u05317": [
+   "remove",
+   "Endast ett språkligt namn/etymologisk notis för moln, ingen väderregel."
+  ],
+  "u05324": [
+   "remove",
+   "Dialektalt namn på molntyp, ingen väderförutsägelse."
+  ],
+  "u05325": [
+   "remove",
+   "Litterär/mytologisk liknelse ur vediska hymner."
+  ],
+  "u05347": [
+   "remove",
+   "Bibelcitat utan empirisk väderkunskap."
+  ],
+  "u05426": [
+   "keep",
+   ""
+  ],
+  "u05431": [
+   "keep",
+   ""
+  ],
+  "u05438": [
+   "remove",
+   "Mytskröna om dimmans ursprung snarare än vädermärke."
+  ],
+  "u05439": [
+   "remove",
+   "Litterärt citat och allmän observation om vädertydning."
+  ],
+  "u05461": [
+   "remove",
+   "Bibelcitat utan generell väderkunskap."
+  ],
+  "u05491": [
+   "keep",
+   ""
+  ],
+  "u05498": [
+   "remove",
+   "Aristoteles fysikaliska förklaring av regnbildning."
+  ],
+  "u05499": [
+   "remove",
+   "Antik filosofisk förklaring/teori snarare än folkligt vädermärke."
+  ],
+  "u05500": [
+   "remove",
+   "Religiöst talesätt som förnekar fasta väderregler."
+  ],
+  "u05501": [
+   "remove",
+   "Arbetslivsvisdom om att regn ger vila från fältarbetet."
+  ],
+  "u05502": [
+   "remove",
+   "Allmän livsvisdom om vila vid regn."
+  ],
+  "u05504": [
+   "keep",
+   ""
+  ],
+  "u05515": [
+   "remove",
+   "Ofullständigt textfragment utan sammanhang."
+  ],
+  "u05517": [
+   "remove",
+   "Etnografisk ritualbeskrivning, inte ett väderordspråk."
+  ],
+  "u05521": [
+   "keep",
+   ""
+  ],
+  "u05526": [
+   "keep",
+   ""
+  ],
+  "u05532": [
+   "remove",
+   "Bibliskt citat från Job utan prognos."
+  ],
+  "u05534": [
+   "remove",
+   "Allmänt uttryck om regnets oberäknelighet."
+  ],
+  "u05545": [
+   "keep",
+   ""
+  ],
+  "u05549": [
+   "keep",
+   ""
+  ],
+  "u05550": [
+   "remove",
+   "Mytologisk förklaring/sägen om regn."
+  ],
+  "u05553": [
+   "keep",
+   ""
+  ],
+  "u05555": [
+   "keep",
+   ""
+  ],
+  "u05557": [
+   "remove",
+   "Idiomatiskt uttryck för att regna kraftigt."
+  ],
+  "u05558": [
+   "remove",
+   "Anekdot om vadhållning, saknar väderkunskap."
+  ],
+  "u05560": [
+   "remove",
+   "Mytologiskt namn på regnbågen."
+  ],
+  "u05580": [
+   "remove",
+   "Filosofiskt och vetenskapligt citat från Aristoteles om färger."
+  ],
+  "u05582": [
+   "remove",
+   "Lärd historisk/vetenskaplig notis, inget ordspråk."
+  ],
+  "u05587": [
+   "keep",
+   ""
+  ],
+  "u05589": [
+   "keep",
+   ""
+  ],
+  "u05595": [
+   "keep",
+   ""
+  ],
+  "u05596": [
+   "remove",
+   "Antik fysikalisk teori/lärobokstext från Aristoteles."
+  ],
+  "u05601": [
+   "keep",
+   ""
+  ],
+  "u05608": [
+   "keep",
+   ""
+  ],
+  "u05611": [
+   "keep",
+   ""
+  ],
+  "u05612": [
+   "remove",
+   "Vetenskaplig/filosofisk hypotes (Aristoteles), inte traditionellt vädermärke."
+  ],
+  "u05614": [
+   "remove",
+   "Historisk/teknisk beskrivning av åskledare/hagelskydd, inte ett väderordspråk."
+  ],
+  "u05615": [
+   "remove",
+   "Bibliskt citat/metafor utan praktisk väderregel."
+  ],
+  "u05616": [
+   "keep",
+   ""
+  ],
+  "u05617": [
+   "keep",
+   ""
+  ],
+  "u05618": [
+   "keep",
+   ""
+  ],
+  "u05620": [
+   "keep",
+   ""
+  ],
+  "u05635": [
+   "remove",
+   "Skämtsam vidskepelse om att ställa en katt under grytan."
+  ],
+  "u05676": [
+   "remove",
+   "Vidskepelse eller talesätt utan egentlig väderprognos."
+  ],
+  "u05714": [
+   "keep",
+   ""
+  ],
+  "u05720": [
+   "keep",
+   ""
+  ],
+  "u05723": [
+   "keep",
+   ""
+  ],
+  "u05729": [
+   "remove",
+   "Skröna om svanar utan väderregel."
+  ],
+  "u05743": [
+   "keep",
+   ""
+  ],
+  "u05761": [
+   "remove",
+   "Magisk ritual/skrock utan väderkunskap."
+  ],
+  "u05768": [
+   "remove",
+   "Namnförklaring/etymologi snarare än en väderprognos eller väderregel."
+  ],
+  "u05769": [
+   "keep",
+   ""
+  ],
+  "u05770": [
+   "keep",
+   ""
+  ],
+  "u05957": [
+   "keep",
+   ""
+  ],
+  "u05958": [
+   "keep",
+   ""
+  ],
+  "u05959": [
+   "keep",
+   ""
+  ],
+  "u05960": [
+   "keep",
+   ""
+  ],
+  "u05980": [
+   "remove",
+   "Magi/skrock om att framkalla regn."
+  ],
+  "u05987": [
+   "keep",
+   ""
+  ],
+  "u05988": [
+   "keep",
+   ""
+  ],
+  "u06010": [
+   "remove",
+   "Skrock och vidskepelse till sjöss utan grund i väderobservationer."
+  ],
+  "u06116": [
+   "remove",
+   "Saknar det väsentliga vädermärket på grund av censur/luckor."
+  ],
+  "u06158": [
+   "keep",
+   ""
+  ],
+  "u06189": [
+   "keep",
+   ""
+  ],
+  "u06245": [
+   "keep",
+   ""
+  ],
+  "u06248": [
+   "keep",
+   ""
+  ],
+  "u06281": [
+   "unsure",
+   "Svårtolkad och oklar dialektal ramsa."
+  ],
+  "u06517": [
+   "keep",
+   ""
+  ],
+  "u06523": [
+   "keep",
+   ""
+  ],
+  "u06527": [
+   "unsure",
+   "Lösryckt fragment ur en längre text om märken, oklart vad som avses."
+  ],
+  "u06556": [
+   "unsure",
+   "Svårtolkat fragment om väderbrytning mellan helgondagar utan tydlig kontext."
+  ],
+  "u06559": [
+   "remove",
+   "Skämtsamt talesätt om att hålla sig inne."
+  ],
+  "u06671": [
+   "remove",
+   "Spådomslek/ramsa för barn utan reell väderobservation."
+  ],
+  "u06672": [
+   "remove",
+   "Folktro och vidskepelse kring lik och ont väder."
+  ],
+  "u06685": [
+   "keep",
+   ""
+  ],
+  "u06688": [
+   "remove",
+   "Skrock/trolldomsrit för att få gott väder."
+  ],
+  "u06739": [
+   "remove",
+   "Kalendarisk ramsregel utan väderinnehåll."
+  ],
+  "u06761": [
+   "remove",
+   "Bara ett kalendariskt konstaterande utan väderregel."
+  ],
+  "u06775": [
+   "keep",
+   ""
+  ],
+  "u06784": [
+   "remove",
+   "Ren kalenderdefinition, inget egentligt väderordspråk."
+  ],
+  "u06785": [
+   "remove",
+   "Skämtsamt talesätt om dåligt väder."
+  ],
+  "u06969": [
+   "remove",
+   "Ren naturlyrisk beskrivning/självklarhet om våren."
+  ],
+  "u07081": [
+   "remove",
+   "Folktro och tabu om övernaturliga väsen, inte väderobservation."
+  ],
+  "u07123": [
+   "keep",
+   ""
+  ],
+  "u07154": [
+   "remove",
+   "Skrock och tabu om att bära en riva, inte ett vädertecken."
+  ],
+  "u07171": [
+   "remove",
+   "Skrock om hårväxt, saknar väderkunskap."
+  ],
+  "u07175": [
+   "keep",
+   ""
+  ],
+  "u07200": [
+   "remove",
+   "Beskrivning av hur en mekanisk väderstuga fungerar."
+  ],
+  "u07247": [
+   "keep",
+   ""
+  ],
+  "u07264": [
+   "keep",
+   ""
+  ],
+  "u07285": [
+   "keep",
+   ""
+  ],
+  "u07289": [
+   "keep",
+   ""
+  ],
+  "u07345": [
+   "keep",
+   ""
+  ],
+  "u07365": [
+   "keep",
+   ""
+  ],
+  "u07449": [
+   "keep",
+   ""
+  ],
+  "u07482": [
+   "keep",
+   ""
+  ],
+  "u07512": [
+   "keep",
+   ""
+  ],
+  "u07514": [
+   "keep",
+   ""
+  ],
+  "u07516": [
+   "keep",
+   ""
+  ],
+  "u07536": [
+   "keep",
+   ""
+  ],
+  "u07549": [
+   "keep",
+   ""
+  ],
+  "u07566": [
+   "remove",
+   "Fysikalisk självklarhet om frost."
+  ],
+  "u07567": [
+   "remove",
+   "Självklarhet om vad frost gör."
+  ],
+  "u07569": [
+   "keep",
+   ""
+  ],
+  "u07570": [
+   "keep",
+   ""
+  ],
+  "u07573": [
+   "keep",
+   ""
+  ],
+  "u07576": [
+   "keep",
+   ""
+  ],
+  "u07578": [
+   "remove",
+   "Religiös och allmän dikt om årstidernas växlingar, inte ett väderordspråk."
+  ],
+  "u07588": [
+   "keep",
+   ""
+  ],
+  "u07604": [
+   "keep",
+   ""
+  ],
+  "u07610": [
+   "remove",
+   "Ren poetisk personifiering utan tydlig praktisk väderregel."
+  ],
+  "u07627": [
+   "keep",
+   ""
+  ],
+  "u07628": [
+   "keep",
+   ""
+  ],
+  "u07656": [
+   "keep",
+   ""
+  ],
+  "u07663": [
+   "keep",
+   ""
+  ],
+  "u07701": [
+   "remove",
+   "Allmän livsvisdom/självklarhet."
+  ],
+  "u07702": [
+   "keep",
+   ""
+  ],
+  "u07704": [
+   "remove",
+   "Stilistiskt uttryck om behagligt väder utan prognosvärde."
+  ],
+  "u07713": [
+   "keep",
+   ""
+  ],
+  "u07714": [
+   "keep",
+   ""
+  ],
+  "u07717": [
+   "remove",
+   "Ofullständig text eller fragment."
+  ],
+  "u07719": [
+   "remove",
+   "Allmänt ordspråk om människors vedermödor i oväder."
+  ],
+  "u07725": [
+   "keep",
+   ""
+  ],
+  "u07728": [
+   "remove",
+   "Poetisk självklart konstaterande eller allmän livsvisdom om lövfällning på hösten."
+  ],
+  "u07729": [
+   "remove",
+   "Självklarhet om årstidernas normala förlopp."
+  ],
+  "u07730": [
+   "keep",
+   ""
+  ],
+  "u07732": [
+   "remove",
+   "Allmän fatalistisk livsvisdom om att kyla inte kan ändras."
+  ],
+  "u07737": [
+   "remove",
+   "Filosofiskt talesätt om att acceptera vädret."
+  ],
+  "u07738": [
+   "remove",
+   "Allmän livsvisdom klädd i väderord."
+  ],
+  "u07739": [
+   "remove",
+   "Självklarhet om att snö smälter på marken."
+  ],
+  "u07744": [
+   "keep",
+   ""
+  ],
+  "u07745": [
+   "remove",
+   "Ofullständigt textfragment."
+  ],
+  "u07747": [
+   "keep",
+   ""
+  ],
+  "u07750": [
+   "remove",
+   "Självklarhet i naturen utan väderregel."
+  ],
+  "u07753": [
+   "unsure",
+   "Kontextlöst finskt ordstäv; oklart om det handlar om en väderregel eller en diktrad."
+  ],
+  "u07754": [
+   "remove",
+   "Ofullständigt fragment."
+  ],
+  "u07761": [
+   "keep",
+   ""
+  ],
+  "u07762": [
+   "keep",
+   ""
+  ],
+  "u07763": [
+   "keep",
+   ""
+  ],
+  "u07764": [
+   "keep",
+   ""
+  ],
+  "u07765": [
+   "keep",
+   ""
+  ],
+  "u07766": [
+   "keep",
+   ""
+  ],
+  "u07768": [
+   "keep",
+   ""
+  ],
+  "u07769": [
+   "keep",
+   ""
+  ],
+  "u07772": [
+   "remove",
+   "Religiöst rim utan väderkunskap."
+  ],
+  "u07774": [
+   "keep",
+   ""
+  ],
+  "u07775": [
+   "remove",
+   "Ofullständig fras utan prognos eller regel."
+  ],
+  "u07777": [
+   "keep",
+   ""
+  ],
+  "u07778": [
+   "keep",
+   ""
+  ],
+  "u07780": [
+   "remove",
+   "Trivial självklarhet om årstiderna."
+  ],
+  "u07781": [
+   "keep",
+   ""
+  ],
+  "u07799": [
+   "keep",
+   ""
+  ],
+  "u07800": [
+   "remove",
+   "Allmänt ordspråk utan egentligt vädermärke eller praktisk förutsägelse."
+  ],
+  "u07801": [
+   "remove",
+   "Allmän och självklar jämförelse mellan årstider."
+  ],
+  "u07806": [
+   "keep",
+   ""
+  ],
+  "u07807": [
+   "keep",
+   ""
+  ],
+  "u07809": [
+   "remove",
+   "Allmänt poetiskt konstaterande utan specifik väderregel."
+  ],
+  "u07811": [
+   "remove",
+   "Personifiering av kylan utan väderregel."
+  ],
+  "u07812": [
+   "remove",
+   "Mytologiskt diktfragment utan praktisk väderregel."
+  ],
+  "u07818": [
+   "keep",
+   ""
+  ],
+  "u07819": [
+   "keep",
+   ""
+  ],
+  "u07820": [
+   "keep",
+   ""
+  ],
+  "u07822": [
+   "keep",
+   ""
+  ],
+  "u07823": [
+   "keep",
+   ""
+  ],
+  "u07824": [
+   "keep",
+   ""
+  ],
+  "u07825": [
+   "keep",
+   ""
+  ],
+  "u07827": [
+   "keep",
+   ""
+  ],
+  "u07828": [
+   "remove",
+   "Bara ett kort utrop/fras, ingen väderregel."
+  ],
+  "u07829": [
+   "remove",
+   "Allmän livsvisdom om krig och väderförhållanden."
+  ],
+  "u07830": [
+   "remove",
+   "Allmänt ordspråk/metafor om anpassning."
+  ],
+  "u07836": [
+   "keep",
+   ""
+  ],
+  "u07837": [
+   "keep",
+   ""
+  ],
+  "u07838": [
+   "remove",
+   "Allmänt råd och självklarhet om päls i blåst."
+  ],
+  "u07841": [
+   "remove",
+   "Självklarhet om dåliga byggnaders isolering."
+  ],
+  "u07847": [
+   "keep",
+   ""
+  ],
+  "u07848": [
+   "unsure",
+   "Oklart vad siffrorna syftar på (veckodagar, måndagar eller månadens dagar) och om det rör sig om en faktisk väderregel."
+  ],
+  "u07849": [
+   "keep",
+   ""
+  ],
+  "u07850": [
+   "keep",
+   ""
+  ],
+  "u07851": [
+   "keep",
+   ""
+  ],
+  "u07853": [
+   "keep",
+   ""
+  ],
+  "u07854": [
+   "remove",
+   "Allmänt konstaterande om att skörden styrs av vädret."
+  ],
+  "u07870": [
+   "keep",
+   ""
+  ],
+  "u07871": [
+   "keep",
+   ""
+  ],
+  "u07877": [
+   "keep",
+   ""
+  ],
+  "u07891": [
+   "remove",
+   "Överdrift och talesätt om stark kyla."
+  ],
+  "u07892": [
+   "remove",
+   "Rent språkligt talesätt om att det är mycket kallt."
+  ],
+  "u07893": [
+   "remove",
+   "Stående uttryck för stark kyla."
+  ],
+  "u07935": [
+   "keep",
+   ""
+  ],
+  "u07951": [
+   "keep",
+   ""
+  ],
+  "u07960": [
+   "keep",
+   ""
+  ],
+  "u07987": [
+   "remove",
+   "Bara ett talesätt/liknelse för kraftigt regn."
+  ],
+  "u07988": [
+   "remove",
+   "Rent bildligt idiom för ösregn utan väderregel."
+  ],
+  "u08005": [
+   "keep",
+   ""
+  ],
+  "u08014": [
+   "remove",
+   "Självklarhet utan väderregel."
+  ],
+  "u08016": [
+   "remove",
+   "Svårtydd ramsa eller allmänt talesätt om pingst."
+  ],
+  "u08018": [
+   "remove",
+   "Konstaterande om almanackan."
+  ],
+  "u08029": [
+   "remove",
+   "Folktro och sägen om troll utan praktisk väderregel."
+  ],
+  "u08030": [
+   "remove",
+   "Mytologisk förklaring om troll."
+  ],
+  "u08031": [
+   "remove",
+   "Mytologisk sägen om troll och åska."
+  ],
+  "u08032": [
+   "remove",
+   "Folktro om åska och troll."
+  ],
+  "u08033": [
+   "remove",
+   "Religiös betraktelse om Guds försyn, inte en väderregel."
+  ],
+  "u08034": [
+   "keep",
+   ""
+  ],
+  "u08035": [
+   "remove",
+   "Allmänt talesätt/ordlek utan väderobservation."
+  ],
+  "u08044": [
+   "remove",
+   "Allmän visdom om vädrets opålitlighet."
+  ],
+  "u08048": [
+   "remove",
+   "Allmänt vardagsuttryck om dåligt väder."
+  ],
+  "u08049": [
+   "remove",
+   "Vitsigt talesätt om vädret."
+  ],
+  "u08057": [
+   "remove",
+   "Metafor om bekvämligheten att segla eller gå i medvind."
+  ],
+  "u08071": [
+   "keep",
+   ""
+  ],
+  "u08091": [
+   "remove",
+   "Allmän livsvisdom om årsmån framför jordmån."
+  ],
+  "u08092": [
+   "keep",
+   ""
+  ],
+  "u08093": [
+   "keep",
+   ""
+  ],
+  "u08094": [
+   "keep",
+   ""
+  ],
+  "u08095": [
+   "keep",
+   ""
+  ],
+  "u08096": [
+   "keep",
+   ""
+  ],
+  "u08097": [
+   "keep",
+   ""
+  ],
+  "u08098": [
+   "keep",
+   ""
+  ],
+  "u08099": [
+   "keep",
+   ""
+  ],
+  "u08100": [
+   "keep",
+   ""
+  ],
+  "u08101": [
+   "keep",
+   ""
+  ],
+  "u08102": [
+   "keep",
+   ""
+  ],
+  "u08103": [
+   "keep",
+   ""
+  ],
+  "u08104": [
+   "keep",
+   ""
+  ],
+  "u08105": [
+   "remove",
+   "Ekonomisk/skördemässig observation snarare än väderregel."
+  ],
+  "u08106": [
+   "keep",
+   ""
+  ],
+  "u08107": [
+   "keep",
+   ""
+  ],
+  "u08108": [
+   "keep",
+   ""
+  ],
+  "u08109": [
+   "keep",
+   ""
+  ],
+  "u08110": [
+   "keep",
+   ""
+  ],
+  "u08111": [
+   "keep",
+   ""
+  ],
+  "u08114": [
+   "keep",
+   ""
+  ],
+  "u08115": [
+   "keep",
+   ""
+  ],
+  "u08116": [
+   "keep",
+   ""
+  ],
+  "u08117": [
+   "keep",
+   ""
+  ],
+  "u08118": [
+   "remove",
+   "Myttro om skottdagen/helgonets onda öga snarare än en väderregel."
+  ],
+  "u08134": [
+   "keep",
+   ""
+  ],
+  "u08144": [
+   "remove",
+   "Sjuårscykler för insekter, inte om väder."
+  ],
+  "u08197": [
+   "keep",
+   ""
+  ],
+  "u08198": [
+   "remove",
+   "Handlar om lamning snarare än väder."
+  ],
+  "u08257": [
+   "keep",
+   ""
+  ],
+  "u08330": [
+   "remove",
+   "Gäller djurhållning/avel, inte en väderregel."
+  ],
+  "u08331": [
+   "remove",
+   "Handlar om spannmålspriser på marknaden."
+  ],
+  "u08332": [
+   "keep",
+   ""
+  ],
+  "u08335": [
+   "keep",
+   ""
+  ],
+  "u08336": [
+   "keep",
+   ""
+  ],
+  "u08357": [
+   "keep",
+   ""
+  ],
+  "u08362": [
+   "keep",
+   ""
+  ],
+  "u08402": [
+   "keep",
+   ""
+  ],
+  "u08405": [
+   "keep",
+   ""
+  ],
+  "u08417": [
+   "remove",
+   "Namnsdagsnotering för sådd utan väderinnehåll."
+  ],
+  "u08418": [
+   "keep",
+   ""
+  ],
+  "u08422": [
+   "keep",
+   ""
+  ],
+  "u08435": [
+   "keep",
+   ""
+  ],
+  "u08438": [
+   "keep",
+   ""
+  ],
+  "u08440": [
+   "keep",
+   ""
+  ],
+  "u08458": [
+   "keep",
+   ""
+  ],
+  "u08473": [
+   "keep",
+   ""
+  ],
+  "u08493": [
+   "keep",
+   ""
+  ],
+  "u08502": [
+   "keep",
+   ""
+  ],
+  "u08554": [
+   "keep",
+   ""
+  ],
+  "u08557": [
+   "keep",
+   ""
+  ],
+  "u08558": [
+   "keep",
+   ""
+  ],
+  "u08559": [
+   "keep",
+   ""
+  ],
+  "u08572": [
+   "keep",
+   ""
+  ],
+  "u08573": [
+   "keep",
+   ""
+  ],
+  "u08580": [
+   "keep",
+   ""
+  ],
+  "u08581": [
+   "keep",
+   ""
+  ],
+  "u08583": [
+   "keep",
+   ""
+  ],
+  "u08595": [
+   "keep",
+   ""
+  ],
+  "u08605": [
+   "keep",
+   ""
+  ],
+  "u08607": [
+   "keep",
+   ""
+  ],
+  "u08616": [
+   "keep",
+   ""
+  ],
+  "u08620": [
+   "keep",
+   ""
+  ],
+  "u08638": [
+   "keep",
+   ""
+  ],
+  "u08639": [
+   "keep",
+   ""
+  ],
+  "u08641": [
+   "keep",
+   ""
+  ],
+  "u08678": [
+   "keep",
+   ""
+  ],
+  "u08679": [
+   "keep",
+   ""
+  ],
+  "u08680": [
+   "keep",
+   ""
+  ],
+  "u08689": [
+   "keep",
+   ""
+  ],
+  "u08694": [
+   "keep",
+   ""
+  ],
+  "u08741": [
+   "keep",
+   ""
+  ],
+  "u08743": [
+   "keep",
+   ""
+  ],
+  "u08786": [
+   "remove",
+   "Kort kalenderfras utan väderinnehåll."
+  ],
+  "u08787": [
+   "unsure",
+   "Betydelsen av 'Plackwinter' är oklar och saknar tillräcklig kontext."
+  ],
+  "u08797": [
+   "keep",
+   ""
+  ],
+  "u08803": [
+   "keep",
+   ""
+  ],
+  "u08826": [
+   "keep",
+   ""
+  ],
+  "u08833": [
+   "remove",
+   "Trosföreställning/självklarhet utan väderregel."
+  ],
+  "u08834": [
+   "remove",
+   "Fragmentariskt utdrag ur en folklig sägen/talesätt om lördagssolen."
+  ],
+  "u08835": [
+   "remove",
+   "Kombinerat med skämtsam livsvisdom om kvinnor."
+  ],
+  "u08879": [
+   "keep",
+   ""
+  ],
+  "u08881": [
+   "remove",
+   "Historisk/mytisk sägen om Karl den store, saknar praktisk väderregel."
+  ],
+  "u08891": [
+   "keep",
+   ""
+  ],
+  "u08910": [
+   "keep",
+   ""
+  ],
+  "u08929": [
+   "keep",
+   ""
+  ],
+  "u08941": [
+   "keep",
+   ""
+  ],
+  "u08943": [
+   "keep",
+   ""
+  ],
+  "u08991": [
+   "keep",
+   ""
+  ],
+  "u09016": [
+   "remove",
+   "Allmänt påstående om tideräkning/månen utan konkret regel."
+  ],
+  "u09024": [
+   "remove",
+   "Allmänt och intetsägande påstående utan specifik väderregel."
+  ],
+  "u09043": [
+   "remove",
+   "Allmänt ordspråk om morgonen som bild för början, saknar egentlig väderkunskap."
+  ],
+  "u09071": [
+   "remove",
+   "Allmän livsvisdom i bildspråk."
+  ],
+  "u09106": [
+   "keep",
+   ""
+  ],
+  "u09107": [
+   "remove",
+   "Allmän ordspråksform ('många bäckar små')."
+  ],
+  "u09109": [
+   "remove",
+   "Allmänt yttrande utan konkret förutsägelse."
+  ],
+  "u09115": [
+   "remove",
+   "Religiös liknelse utan praktisk väderkunskap."
+  ],
+  "u09118": [
+   "keep",
+   ""
+  ],
+  "u09119": [
+   "remove",
+   "Skämtsamt ordspråk om kvinnor, inte väderkunskap."
+  ],
+  "u09122": [
+   "keep",
+   ""
+  ],
+  "u09133": [
+   "remove",
+   "Självklarhet eller allmänt visdomsord."
+  ],
+  "u09134": [
+   "remove",
+   "Självklarhet om mänskligt beteende i milt väder."
+  ],
+  "u09152": [
+   "keep",
+   ""
+  ],
+  "u09153": [
+   "remove",
+   "Skämtsamt käringcitat utan väderinnehåll."
+  ],
+  "u09178": [
+   "keep",
+   ""
+  ],
+  "u09179": [
+   "keep",
+   ""
+  ],
+  "u09180": [
+   "keep",
+   ""
+  ],
+  "u09181": [
+   "keep",
+   ""
+  ],
+  "u09182": [
+   "keep",
+   ""
+  ],
+  "u09183": [
+   "keep",
+   ""
+  ],
+  "u09184": [
+   "keep",
+   ""
+  ],
+  "u09185": [
+   "keep",
+   ""
+  ],
+  "u09186": [
+   "keep",
+   ""
+  ],
+  "u09187": [
+   "keep",
+   ""
+  ],
+  "u09188": [
+   "remove",
+   "Ofullständigt textfragment utan sammanhang."
+  ],
+  "u09189": [
+   "keep",
+   ""
+  ],
+  "u09190": [
+   "keep",
+   ""
+  ],
+  "u09191": [
+   "keep",
+   ""
+  ],
+  "u09194": [
+   "keep",
+   ""
+  ],
+  "u09195": [
+   "keep",
+   ""
+  ],
+  "u09196": [
+   "keep",
+   ""
+  ],
+  "u09198": [
+   "keep",
+   ""
+  ],
+  "u09199": [
+   "keep",
+   ""
+  ],
+  "u09200": [
+   "keep",
+   ""
+  ],
+  "u09201": [
+   "keep",
+   ""
+  ],
+  "u09202": [
+   "keep",
+   ""
+  ],
+  "u09203": [
+   "keep",
+   ""
+  ],
+  "u09204": [
+   "keep",
+   ""
+  ],
+  "u09205": [
+   "keep",
+   ""
+  ],
+  "u09206": [
+   "keep",
+   ""
+  ],
+  "u09208": [
+   "keep",
+   ""
+  ],
+  "u09209": [
+   "keep",
+   ""
+  ],
+  "u09210": [
+   "keep",
+   ""
+  ],
+  "u09211": [
+   "remove",
+   "Allmänt ordspråk om livets motgångar/bekvämlighet, saknar väderkunskap."
+  ],
+  "u09212": [
+   "keep",
+   ""
+  ],
+  "u09215": [
+   "keep",
+   ""
+  ],
+  "u09216": [
+   "keep",
+   ""
+  ],
+  "u09234": [
+   "keep",
+   ""
+  ],
+  "u09236": [
+   "keep",
+   ""
+  ],
+  "u09238": [
+   "keep",
+   ""
+  ],
+  "u09239": [
+   "keep",
+   ""
+  ],
+  "u09240": [
+   "remove",
+   "Allmän teologisk självklarhet om vädret."
+  ],
+  "u09241": [
+   "remove",
+   "Allmän livsvisdom eller paradox utan specifik väderkunskap."
+  ],
+  "u09242": [
+   "remove",
+   "Allmänt tyckande om regnig sommar utan specifik väderkunskap."
+  ],
+  "u09244": [
+   "remove",
+   "Självklarhet eller allmän teologisk betraktelse."
+  ],
+  "u09245": [
+   "remove",
+   "Allmän personifiering av årstiderna."
+  ],
+  "u09246": [
+   "remove",
+   "Filosofisk eller självklar betraktelse om årstider."
+  ],
+  "u09247": [
+   "remove",
+   "Allmän psykologisk levnadsvisdom klädd i årstidsord."
+  ],
+  "u09255": [
+   "remove",
+   "Allmänt ordspråk om årstidernas förrådsekonomi."
+  ],
+  "u09276": [
+   "remove",
+   "Allmän poetisk betraktelse över årstidernas förlopp."
+  ],
+  "u09278": [
+   "remove",
+   "Abstrakt allmänt talesätt om att vädret växlar."
+  ],
+  "u09279": [
+   "remove",
+   "Ordspråksliknelse/klagan utan väderförutsägelse."
+  ],
+  "u09282": [
+   "remove",
+   "Livsvisdom om vinterns stränghet."
+  ],
+  "u09292": [
+   "keep",
+   ""
+  ],
+  "u09293": [
+   "remove",
+   "Allmänt talesätt om klädsel/trasor i kyla."
+  ],
+  "u09294": [
+   "remove",
+   "Allmänt levnadsråd utan väderkunskap."
+  ],
+  "u09295": [
+   "keep",
+   ""
+  ],
+  "u09297": [
+   "remove",
+   "Allmän levnadsvisdom om värme och mat."
+  ],
+  "u09298": [
+   "keep",
+   ""
+  ],
+  "u09299": [
+   "keep",
+   ""
+  ],
+  "u09300": [
+   "keep",
+   ""
+  ],
+  "u09311": [
+   "keep",
+   ""
+  ],
+  "u09312": [
+   "keep",
+   ""
+  ],
+  "u09313": [
+   "keep",
+   ""
+  ],
+  "u09314": [
+   "keep",
+   ""
+  ],
+  "u09315": [
+   "keep",
+   ""
+  ],
+  "u09316": [
+   "keep",
+   ""
+  ],
+  "u09317": [
+   "keep",
+   ""
+  ],
+  "u09318": [
+   "keep",
+   ""
+  ],
+  "u09319": [
+   "keep",
+   ""
+  ],
+  "u09322": [
+   "keep",
+   ""
+  ],
+  "u09323": [
+   "keep",
+   ""
+  ],
+  "u09324": [
+   "keep",
+   ""
+  ],
+  "u09325": [
+   "keep",
+   ""
+  ],
+  "u09326": [
+   "keep",
+   ""
+  ],
+  "u09327": [
+   "remove",
+   "Bara ett språkligt uttryck/idiom utan regel eller prognos."
+  ],
+  "u09328": [
+   "remove",
+   "Trivialitet/självklarhet om nederbördsformer."
+  ],
+  "u09329": [
+   "remove",
+   "Fysikalisk självklarhet/påstående utan väderprognos."
+  ],
+  "u09330": [
+   "keep",
+   ""
+  ],
+  "u09425": [
+   "remove",
+   "Metafor om vinden, saknar väderkunskap."
+  ],
+  "u09427": [
+   "remove",
+   "Religiöst talesätt utan meteorologisk regel."
+  ],
+  "u09438": [
+   "remove",
+   "Enbart ett epitet utan sammanhang eller väderregel."
+  ],
+  "u09454": [
+   "remove",
+   "Allmän åsikt/självklarhet om blåst."
+  ],
+  "u09501": [
+   "remove",
+   "Allmänt ordspråk om att olyckor/tillgångar hopar sig."
+  ],
+  "u09502": [
+   "remove",
+   "Poetisk liknelse om regn och jord."
+  ],
+  "u09503": [
+   "remove",
+   "Självklarhet och nonsensrim."
+  ],
+  "u09504": [
+   "remove",
+   "Allmänt ordspråk om att många bäckar små gör en stor å."
+  ],
+  "u09505": [
+   "remove",
+   "Allmänt påstående om att fint regn ger vatten."
+  ],
+  "u09507": [
+   "remove",
+   "Allmän from livsvisdom och förtröstan på Gud snarare än en väderregel."
+  ],
+  "u09508": [
+   "remove",
+   "Allmän naturfilosofisk betraktelse."
+  ],
+  "u09509": [
+   "remove",
+   "Trivialt praktiskt råd om att hålla sig inne vid oväder."
+  ],
+  "u09527": [
+   "keep",
+   ""
+  ],
+  "u09531": [
+   "remove",
+   "Religiöst talesätt utan empirisk väderkunskap."
+  ],
+  "u09532": [
+   "remove",
+   "Trivial självklarhet utan praktiskt meteorologiskt värde."
+  ],
+  "u09533": [
+   "remove",
+   "Klagan över otur och livets motgångar snarare än en väderregel."
+  ],
+  "u09596": [
+   "remove",
+   "Idiom eller beskrivning av ljumt damväder."
+  ],
+  "u09631": [
+   "keep",
+   ""
+  ],
+  "u09638": [
+   "remove",
+   "Fragmentariskt eller obegripligt påstående om januari och sommar."
+  ],
+  "u09651": [
+   "keep",
+   ""
+  ],
+  "u09655": [
+   "remove",
+   "Allmänt talesätt/tidsmarkör utan specifik väderprognos."
+  ],
+  "u09657": [
+   "keep",
+   ""
+  ],
+  "u09658": [
+   "remove",
+   "Gårdshushållningsregel om förråd, inte väder."
+  ],
+  "u09662": [
+   "keep",
+   ""
+  ],
+  "u09663": [
+   "keep",
+   ""
+  ],
+  "u09668": [
+   "keep",
+   ""
+  ],
+  "u09702": [
+   "remove",
+   "Allmän reflektion över månadens längd."
+  ],
+  "u09703": [
+   "remove",
+   "Personifierande mytologisk/allegorisk sentens om februari."
+  ],
+  "u09722": [
+   "remove",
+   "Ofullständigt fragment."
+  ],
+  "u09731": [
+   "remove",
+   "Uppmaning till flit snarare än väderregel."
+  ],
+  "u09735": [
+   "keep",
+   ""
+  ],
+  "u09736": [
+   "keep",
+   ""
+  ],
+  "u09737": [
+   "remove",
+   "Dramatiskt herdecitat snarare än ett väderordspråk."
+  ],
+  "u09738": [
+   "remove",
+   "Fabelartad förklaring till varför februari är kort."
+  ],
+  "u09818": [
+   "keep",
+   ""
+  ],
+  "u09888": [
+   "keep",
+   ""
+  ],
+  "u09976": [
+   "keep",
+   ""
+  ],
+  "u10024": [
+   "remove",
+   "Klädesråd utan väderförutsägelse."
+  ],
+  "u10056": [
+   "keep",
+   ""
+  ],
+  "u10077": [
+   "keep",
+   ""
+  ],
+  "u10079": [
+   "keep",
+   ""
+  ],
+  "u10096": [
+   "remove",
+   "Ofullständigt fragment utan väderinnehåll."
+  ],
+  "u10111": [
+   "remove",
+   "Arbetsråd om dryck och arbete vid tröskning."
+  ],
+  "u10126": [
+   "keep",
+   ""
+  ],
+  "u10127": [
+   "keep",
+   ""
+  ],
+  "u10138": [
+   "keep",
+   ""
+  ],
+  "u10151": [
+   "remove",
+   "Faktiskt och självklart konstaterande om mörkrets infallande."
+  ],
+  "u10152": [
+   "keep",
+   ""
+  ],
+  "u10153": [
+   "keep",
+   ""
+  ],
+  "u10154": [
+   "keep",
+   ""
+  ],
+  "u10167": [
+   "keep",
+   ""
+  ],
+  "u10173": [
+   "keep",
+   ""
+  ],
+  "u10179": [
+   "remove",
+   "Önskning eller känsloyttring, ingen väderregel."
+  ],
+  "u10188": [
+   "keep",
+   ""
+  ],
+  "u10197": [
+   "keep",
+   ""
+  ],
+  "u10211": [
+   "keep",
+   ""
+  ],
+  "u10221": [
+   "keep",
+   ""
+  ],
+  "u10224": [
+   "keep",
+   ""
+  ],
+  "u10227": [
+   "keep",
+   ""
+  ],
+  "u10230": [
+   "keep",
+   ""
+  ],
+  "u10234": [
+   "keep",
+   ""
+  ],
+  "u10246": [
+   "keep",
+   ""
+  ],
+  "u10247": [
+   "keep",
+   ""
+  ],
+  "u10259": [
+   "keep",
+   ""
+  ],
+  "u10279": [
+   "keep",
+   ""
+  ],
+  "u10286": [
+   "remove",
+   "Självklarhet om att elda i spisen om det är kallt."
+  ],
+  "u10302": [
+   "remove",
+   "Praktiskt råd om vintern utan väderinnehåll."
+  ],
+  "u10309": [
+   "keep",
+   ""
+  ],
+  "u10315": [
+   "keep",
+   ""
+  ],
+  "u10319": [
+   "keep",
+   ""
+  ],
+  "u10323": [
+   "keep",
+   ""
+  ],
+  "u10341": [
+   "remove",
+   "Stående talesätt för att beskriva uselt väder, ingen väderförutsägelse."
+  ],
+  "u10355": [
+   "remove",
+   "Folktrosägen om troll utan väderregel."
+  ],
+  "u10364": [
+   "keep",
+   ""
+  ],
+  "u10367": [
+   "keep",
+   ""
+  ],
+  "u10380": [
+   "remove",
+   "Trivial fysikalisk självklarhet."
+  ],
+  "u10392": [
+   "remove",
+   "Vidskepelse eller skämt om människors utseende."
+  ],
+  "u10404": [
+   "remove",
+   "Skämtsamt talesätt om stark hetta."
+  ],
+  "u10405": [
+   "keep",
+   ""
+  ],
+  "u10406": [
+   "keep",
+   ""
+  ],
+  "u10407": [
+   "keep",
+   ""
+  ],
+  "u10410": [
+   "keep",
+   ""
+  ],
+  "u10411": [
+   "keep",
+   ""
+  ],
+  "u10412": [
+   "keep",
+   ""
+  ],
+  "u10413": [
+   "keep",
+   ""
+  ],
+  "u10414": [
+   "keep",
+   ""
+  ],
+  "u10415": [
+   "keep",
+   ""
+  ],
+  "u10416": [
+   "keep",
+   ""
+  ],
+  "u10417": [
+   "keep",
+   ""
+  ],
+  "u10418": [
+   "keep",
+   ""
+  ],
+  "u10423": [
+   "keep",
+   ""
+  ],
+  "u10425": [
+   "keep",
+   ""
+  ],
+  "u10449": [
+   "keep",
+   ""
+  ],
+  "u10470": [
+   "keep",
+   ""
+  ],
+  "u10479": [
+   "keep",
+   ""
+  ],
+  "u10480": [
+   "remove",
+   "Skrock/astrologisk spådom kopplad till veckodag och samhällshändelser."
+  ],
+  "u10481": [
+   "keep",
+   ""
+  ],
+  "u10504": [
+   "keep",
+   ""
+  ],
+  "u10509": [
+   "keep",
+   ""
+  ],
+  "u10515": [
+   "remove",
+   "Rent kalendariskt faktum utan väderprognos."
+  ],
+  "u10533": [
+   "keep",
+   ""
+  ],
+  "u10553": [
+   "remove",
+   "Ren definition/namngivning av en period, inget ordspråk."
+  ],
+  "u10563": [
+   "keep",
+   ""
+  ],
+  "u10582": [
+   "keep",
+   ""
+  ],
+  "u10607": [
+   "remove",
+   "Självklarhet om månadens slut utan meteorologisk regel."
+  ],
+  "u10650": [
+   "keep",
+   ""
+  ],
+  "u10664": [
+   "keep",
+   ""
+  ],
+  "u10672": [
+   "keep",
+   ""
+  ],
+  "u10674": [
+   "keep",
+   ""
+  ],
+  "u10678": [
+   "remove",
+   "Liknelse/fördom om rödhåriga människor."
+  ],
+  "u10679": [
+   "keep",
+   ""
+  ],
+  "u10680": [
+   "keep",
+   ""
+  ],
+  "u10682": [
+   "remove",
+   "Poetiskt/mytologiskt uttryck utan konkret väderkunskap."
+  ],
+  "u10684": [
+   "keep",
+   ""
+  ],
+  "u10690": [
+   "keep",
+   ""
+  ],
+  "u10693": [
+   "keep",
+   ""
+  ],
+  "u10703": [
+   "keep",
+   ""
+  ],
+  "u10706": [
+   "keep",
+   ""
+  ],
+  "u10708": [
+   "keep",
+   ""
+  ],
+  "u10709": [
+   "remove",
+   "Allmänt hälsoråd om mat och dryck."
+  ],
+  "u10710": [
+   "keep",
+   ""
+  ],
+  "u10711": [
+   "keep",
+   ""
+  ],
+  "u10733": [
+   "remove",
+   "Astronomiskt faktum om ljusa sommarnätter på nordliga breddgrader."
+  ],
+  "u10741": [
+   "keep",
+   ""
+  ],
+  "u10747": [
+   "keep",
+   ""
+  ],
+  "u10748": [
+   "keep",
+   ""
+  ],
+  "u10765": [
+   "keep",
+   ""
+  ],
+  "u10773": [
+   "keep",
+   ""
+  ],
+  "u10779": [
+   "keep",
+   ""
+  ],
+  "u10780": [
+   "keep",
+   ""
+  ],
+  "u10781": [
+   "keep",
+   ""
+  ],
+  "u10802": [
+   "keep",
+   ""
+  ],
+  "u10815": [
+   "keep",
+   ""
+  ],
+  "u10824": [
+   "keep",
+   ""
+  ],
+  "u10854": [
+   "keep",
+   ""
+  ],
+  "u10860": [
+   "keep",
+   ""
+  ],
+  "u10866": [
+   "remove",
+   "Kalendernamn på en viss dag utan väderregel."
+  ],
+  "u10872": [
+   "keep",
+   ""
+  ],
+  "u10877": [
+   "keep",
+   ""
+  ],
+  "u10909": [
+   "keep",
+   ""
+  ],
+  "u10916": [
+   "keep",
+   ""
+  ],
+  "u10917": [
+   "keep",
+   ""
+  ],
+  "u10921": [
+   "keep",
+   ""
+  ],
+  "u10925": [
+   "keep",
+   ""
+  ],
+  "u11018": [
+   "keep",
+   ""
+  ],
+  "u11108": [
+   "keep",
+   ""
+  ],
+  "u11109": [
+   "keep",
+   ""
+  ],
+  "u11110": [
+   "keep",
+   ""
+  ],
+  "u11112": [
+   "keep",
+   ""
+  ],
+  "u11113": [
+   "keep",
+   ""
+  ],
+  "u11114": [
+   "keep",
+   ""
+  ],
+  "u11124": [
+   "remove",
+   "Självklart råd att stanna inne när det regnar och blåser."
+  ],
+  "u11126": [
+   "remove",
+   "Religiöst talesätt om Guds vilja."
+  ],
+  "u11154": [
+   "remove",
+   "Allmän minnesregel utan konkret väderinnehåll."
+  ],
+  "u11169": [
+   "keep",
+   ""
+  ],
+  "u11172": [
+   "keep",
+   ""
+  ],
+  "u11177": [
+   "keep",
+   ""
+  ],
+  "u11180": [
+   "keep",
+   ""
+  ],
+  "u11184": [
+   "keep",
+   ""
+  ],
+  "u11194": [
+   "keep",
+   ""
+  ],
+  "u11262": [
+   "remove",
+   "Kommentar om fåglars förmåga utan själva väderregeln eller tecknet."
+  ],
+  "u11271": [
+   "remove",
+   "Skrock/amulettbruk till sjöss utan vädermärke."
+  ],
+  "u11285": [
+   "keep",
+   ""
+  ],
+  "u11289": [
+   "remove",
+   "Barnramsa/bön utan väderförutsägelse."
+  ],
+  "u11293": [
+   "keep",
+   ""
+  ],
+  "u11298": [
+   "keep",
+   ""
+  ],
+  "u11301": [
+   "keep",
+   ""
+  ],
+  "u11305": [
+   "keep",
+   ""
+  ],
+  "u11306": [
+   "keep",
+   ""
+  ],
+  "u11307": [
+   "keep",
+   ""
+  ],
+  "u11348": [
+   "keep",
+   ""
+  ],
+  "u11350": [
+   "keep",
+   ""
+  ],
+  "u11355": [
+   "keep",
+   ""
+  ],
+  "u11357": [
+   "keep",
+   ""
+  ],
+  "u11359": [
+   "keep",
+   ""
+  ],
+  "u11360": [
+   "keep",
+   ""
+  ],
+  "u11361": [
+   "remove",
+   "Allmänt och vagt talesätt om årstidernas växling."
+  ],
+  "u11376": [
+   "remove",
+   "Fysiskt påstående om blixtar, inte ett väderordspråk."
+  ],
+  "u11383": [
+   "remove",
+   "Fysisk/folklig självklarhet om blixten utan väderkunskap."
+  ],
+  "u11385": [
+   "keep",
+   ""
+  ],
+  "u11423": [
+   "keep",
+   ""
+  ],
+  "u11438": [
+   "keep",
+   ""
+  ],
+  "u11440": [
+   "keep",
+   ""
+  ],
+  "u11443": [
+   "keep",
+   ""
+  ],
+  "u11458": [
+   "keep",
+   ""
+  ],
+  "u11461": [
+   "remove",
+   "Allmänt ordstäv om hälsa och kyla, saknar väderkunskap."
+  ],
+  "u11463": [
+   "remove",
+   "Allmänt ordspråk/självklarhet om att kyla driver folk inomhus."
+  ],
+  "u11466": [
+   "keep",
+   ""
+  ],
+  "u11472": [
+   "keep",
+   ""
+  ],
+  "u11477": [
+   "remove",
+   "Självklarhet om årstidernas växling."
+  ],
+  "u11490": [
+   "remove",
+   "Allmän kommentar om oväder utan förutsägelsevärde."
+  ],
+  "u11495": [
+   "keep",
+   ""
+  ],
+  "u11503": [
+   "remove",
+   "Folktro och varning om klockringning vid åska."
+  ],
+  "u11508": [
+   "keep",
+   ""
+  ],
+  "u11510": [
+   "keep",
+   ""
+  ],
+  "u11512": [
+   "keep",
+   ""
+  ],
+  "u11513": [
+   "keep",
+   ""
+  ],
+  "u11516": [
+   "keep",
+   ""
+  ],
+  "u11524": [
+   "keep",
+   ""
+  ],
+  "u11530": [
+   "remove",
+   "Allmän självklarhet/metafor."
+  ],
+  "u11536": [
+   "remove",
+   "Allmänt hälsopåstående om milt klimat."
+  ],
+  "u11541": [
+   "keep",
+   ""
+  ],
+  "u11544": [
+   "remove",
+   "Självklarhet om naturens gång."
+  ],
+  "u11554": [
+   "keep",
+   ""
+  ],
+  "u11557": [
+   "keep",
+   ""
+  ],
+  "u11558": [
+   "keep",
+   ""
+  ],
+  "u11559": [
+   "keep",
+   ""
+  ],
+  "u11560": [
+   "remove",
+   "Allmänt bildspråk utan konkret väderinnehåll."
+  ],
+  "u11563": [
+   "remove",
+   "Kalendarisk självklarhet (februari och maj gränsar inte till varandra)."
+  ],
+  "u11570": [
+   "keep",
+   ""
+  ],
+  "u11580": [
+   "keep",
+   ""
+  ],
+  "u11586": [
+   "keep",
+   ""
+  ],
+  "u11592": [
+   "keep",
+   ""
+  ],
+  "u11599": [
+   "keep",
+   ""
+  ],
+  "u11604": [
+   "keep",
+   ""
+  ],
+  "u11607": [
+   "keep",
+   ""
+  ],
+  "u11608": [
+   "keep",
+   ""
+  ],
+  "u11632": [
+   "keep",
+   ""
+  ],
+  "u11634": [
+   "keep",
+   ""
+  ],
+  "u11638": [
+   "remove",
+   "Allmänt omdöme utan specifik väderkunskap eller regel."
+  ],
+  "u11641": [
+   "remove",
+   "Allmängiltig iakttagelse om mänsklig upplevelse av kyla."
+  ],
+  "u11642": [
+   "remove",
+   "Allmän observation om kroppslig upplevelse, inte väderlära."
+  ],
+  "u11643": [
+   "remove",
+   "Oklart bildligt uttryck utan praktisk väderregel."
+  ],
+  "u11644": [
+   "keep",
+   ""
+  ],
+  "u11645": [
+   "keep",
+   ""
+  ],
+  "u11648": [
+   "keep",
+   ""
+  ],
+  "u11651": [
+   "keep",
+   ""
+  ],
+  "u11656": [
+   "keep",
+   ""
+  ],
+  "u11690": [
+   "keep",
+   ""
+  ],
+  "u11710": [
+   "keep",
+   ""
+  ],
+  "u11712": [
+   "keep",
+   ""
+  ],
+  "u11743": [
+   "remove",
+   "Klockinskrift och apotropéisk vidskepelse utan naturkunskap."
+  ],
+  "u11755": [
+   "keep",
+   ""
+  ],
+  "u11756": [
+   "keep",
+   ""
+  ],
+  "u11779": [
+   "keep",
+   ""
+  ],
+  "u11781": [
+   "remove",
+   "Allmänt bildspråk om vårens ankomst utan konkret regel."
+  ],
+  "u11799": [
+   "keep",
+   ""
+  ],
+  "u11826": [
+   "keep",
+   ""
+  ],
+  "u11832": [
+   "keep",
+   ""
+  ],
+  "u11835": [
+   "remove",
+   "Regel om dagsljusets längd/tändande av ljus, inte väder."
+  ],
+  "u11838": [
+   "keep",
+   ""
+  ],
+  "u11846": [
+   "keep",
+   ""
+  ],
+  "u11867": [
+   "remove",
+   "Fysikalisk självklarhet."
+  ],
+  "u11868": [
+   "remove",
+   "Gåta eller ordlek utan konkret väderregel."
+  ],
+  "u11869": [
+   "remove",
+   "Allmänt ordspråk/metafor om hur något litet fördärvar det goda."
+  ],
+  "u11886": [
+   "keep",
+   ""
+  ],
+  "u11893": [
+   "keep",
+   ""
+  ],
+  "u11898": [
+   "keep",
+   ""
+  ],
+  "u11903": [
+   "remove",
+   "Orimligt/absurt påstående (tidsrymden omfattar sommaren)."
+  ],
+  "u11906": [
+   "keep",
+   ""
+  ],
+  "u11908": [
+   "keep",
+   ""
+  ],
+  "u11915": [
+   "keep",
+   ""
+  ],
+  "u11921": [
+   "keep",
+   ""
+  ],
+  "u11922": [
+   "remove",
+   "Ett skämtsamt citat eller fabel utan väderkunskap."
+  ],
+  "u11923": [
+   "remove",
+   "Självklarhet och allmän betraktelse över att regn ibland är olägligt."
+  ],
+  "u11929": [
+   "keep",
+   ""
+  ],
+  "u11934": [
+   "remove",
+   "Allmän självklarhet."
+  ],
+  "u11935": [
+   "keep",
+   ""
+  ],
+  "u11946": [
+   "remove",
+   "Självklarhet och allmän livsvisdom om förändring."
+  ],
+  "u11948": [
+   "remove",
+   "Självklarhet att höbärgning i regn är dåligt."
+  ],
+  "u11949": [
+   "keep",
+   ""
+  ],
+  "u11957": [
+   "remove",
+   "Moraliskt eller religiöst råd om att inte be om regn."
+  ],
+  "u11960": [
+   "keep",
+   ""
+  ],
+  "u11965": [
+   "keep",
+   ""
+  ],
+  "u11968": [
+   "keep",
+   ""
+  ],
+  "u11975": [
+   "keep",
+   ""
+  ],
+  "u11985": [
+   "keep",
+   ""
+  ],
+  "u11986": [
+   "keep",
+   ""
+  ],
+  "u11989": [
+   "keep",
+   ""
+  ],
+  "u11992": [
+   "keep",
+   ""
+  ],
+  "u11997": [
+   "remove",
+   "Geografisk och hydrologisk självklarhet."
+  ],
+  "u12000": [
+   "keep",
+   ""
+  ],
+  "u12009": [
+   "keep",
+   ""
+  ],
+  "u12010": [
+   "keep",
+   ""
+  ],
+  "u12011": [
+   "keep",
+   ""
+  ],
+  "u12020": [
+   "keep",
+   ""
+  ],
+  "u12025": [
+   "remove",
+   "Skeptiskt talesätt om böner och regn utan väderkunskap."
+  ],
+  "u12039": [
+   "remove",
+   "Religiöst påstående utan väderkunskap."
+  ],
+  "u12040": [
+   "remove",
+   "Fast liknelse för kraftigt regn."
+  ],
+  "u12042": [
+   "remove",
+   "Självklar tröstestrof om att vädret växlar."
+  ],
+  "u12046": [
+   "remove",
+   "Skämtsam ramsa om regn utan väderregel."
+  ],
+  "u12068": [
+   "keep",
+   ""
+  ],
+  "u12077": [
+   "keep",
+   ""
+  ],
+  "u12080": [
+   "keep",
+   ""
+  ],
+  "u12083": [
+   "remove",
+   "Skämtsam pseudoregel från 1870-talet."
+  ],
+  "u12087": [
+   "remove",
+   "Skämtsam självklarhet utan väderkunskap."
+  ],
+  "u12089": [
+   "keep",
+   ""
+  ],
+  "u12111": [
+   "remove",
+   "Ren självklarhet (när det regnar svämmar det över)."
+  ],
+  "u12115": [
+   "keep",
+   ""
+  ],
+  "u12119": [
+   "keep",
+   ""
+  ],
+  "u12120": [
+   "keep",
+   ""
+  ],
+  "u12128": [
+   "keep",
+   ""
+  ],
+  "u12131": [
+   "keep",
+   ""
+  ],
+  "u12132": [
+   "keep",
+   ""
+  ],
+  "u12133": [
+   "keep",
+   ""
+  ],
+  "u12134": [
+   "remove",
+   "Liknelse om att spår syns i snö, ingen väderkunskap."
+  ],
+  "u12135": [
+   "remove",
+   "Handlar om jakt och spårning i snö snarare än väderkunskap."
+  ],
+  "u12138": [
+   "keep",
+   ""
+  ],
+  "u12140": [
+   "remove",
+   "Allmänt konstaterande om snö och spår."
+  ],
+  "u12142": [
+   "keep",
+   ""
+  ],
+  "u12143": [
+   "keep",
+   ""
+  ],
+  "u12145": [
+   "keep",
+   ""
+  ],
+  "u12147": [
+   "keep",
+   ""
+  ],
+  "u12148": [
+   "keep",
+   ""
+  ],
+  "u12149": [
+   "keep",
+   ""
+  ],
+  "u12150": [
+   "keep",
+   ""
+  ],
+  "u12151": [
+   "remove",
+   "Allmänt talesätt om vinterbrist."
+  ],
+  "u12154": [
+   "keep",
+   ""
+  ],
+  "u12156": [
+   "keep",
+   ""
+  ],
+  "u12157": [
+   "keep",
+   ""
+  ],
+  "u12158": [
+   "keep",
+   ""
+  ],
+  "u12177": [
+   "remove",
+   "Barnramsa/skildring utan väderregel."
+  ],
+  "u12178": [
+   "remove",
+   "Barnramsa eller rim om snöväder utan egentlig väderkunskap."
+  ],
+  "u12179": [
+   "keep",
+   ""
+  ],
+  "u12180": [
+   "remove",
+   "Allmän betraktelse utan meteorologisk prognos eller väderkunskap."
+  ],
+  "u12182": [
+   "remove",
+   "Självklarhet: snö smälter bort under sommaren."
+  ],
+  "u12192": [
+   "remove",
+   "Skrock och folktro om åska."
+  ],
+  "u12198": [
+   "keep",
+   ""
+  ],
+  "u12202": [
+   "keep",
+   ""
+  ],
+  "u12203": [
+   "keep",
+   ""
+  ],
+  "u12204": [
+   "keep",
+   ""
+  ],
+  "u12213": [
+   "keep",
+   ""
+  ],
+  "u12219": [
+   "remove",
+   "Botanisk självklarhet utan väderregel."
+  ],
+  "u12228": [
+   "keep",
+   ""
+  ],
+  "u12232": [
+   "remove",
+   "Fysikalisk iakttagelse/självklarhet utan vädermärke."
+  ],
+  "u12237": [
+   "remove",
+   "Livsvisdom om översvämning gentemot solsken."
+  ],
+  "u12239": [
+   "keep",
+   ""
+  ],
+  "u12241": [
+   "keep",
+   ""
+  ],
+  "u12242": [
+   "remove",
+   "Fysikalisk självklarhet om solen och snön."
+  ],
+  "u12246": [
+   "remove",
+   "Självklarhet eller bildligt talesätt om att solen smälter snö."
+  ],
+  "u12247": [
+   "keep",
+   ""
+  ],
+  "u12255": [
+   "keep",
+   ""
+  ],
+  "u12256": [
+   "remove",
+   "Religiöst talesätt utan praktisk väderkunskap."
+  ],
+  "u12272": [
+   "keep",
+   ""
+  ],
+  "u12273": [
+   "remove",
+   "Allmän livsvisdom eller skämtsamt råd."
+  ],
+  "u12277": [
+   "remove",
+   "Självklarhet att det blir svalare när solen går ner."
+  ],
+  "u12288": [
+   "keep",
+   ""
+  ],
+  "u12289": [
+   "remove",
+   "Allmän biologisk självklarhet."
+  ],
+  "u12290": [
+   "keep",
+   ""
+  ],
+  "u12291": [
+   "keep",
+   ""
+  ],
+  "u12292": [
+   "remove",
+   "Allmänt visdomsord om att solen och regnet är nyttiga."
+  ],
+  "u12294": [
+   "keep",
+   ""
+  ],
+  "u12319": [
+   "keep",
+   ""
+  ],
+  "u12320": [
+   "keep",
+   ""
+  ],
+  "u12323": [
+   "keep",
+   ""
+  ],
+  "u12326": [
+   "keep",
+   ""
+  ],
+  "u12327": [
+   "keep",
+   ""
+  ],
+  "u12331": [
+   "keep",
+   ""
+  ],
+  "u12334": [
+   "keep",
+   ""
+  ],
+  "u12339": [
+   "remove",
+   "Skämtsamt/folkligt ordspråk om kvinnor, saknar väderkunskap."
+  ],
+  "u12352": [
+   "keep",
+   ""
+  ],
+  "u12356": [
+   "remove",
+   "Självklarhet om sjöfart i storm."
+  ],
+  "u12357": [
+   "remove",
+   "Allmän levnadsregel och jakt/fisketips kombinerat med politik."
+  ],
+  "u12361": [
+   "remove",
+   "Tautologi och allmänt påstående om att vädret skiftar med tid."
+  ],
+  "u12370": [
+   "remove",
+   "Kommentar om almanackans tillförlitlighet."
+  ],
+  "u12371": [
+   "keep",
+   ""
+  ],
+  "u12388": [
+   "keep",
+   ""
+  ],
+  "u12392": [
+   "keep",
+   ""
+  ],
+  "u12396": [
+   "keep",
+   ""
+  ],
+  "u12398": [
+   "remove",
+   "Självklarhet om dåligt väder och väglag."
+  ],
+  "u12400": [
+   "keep",
+   ""
+  ],
+  "u12403": [
+   "remove",
+   "Självklarhet om hur milt väder påverkar folk och djur."
+  ],
+  "u12404": [
+   "remove",
+   "Allmänt råd eller bildspråk om anpasslighet."
+  ],
+  "u12422": [
+   "remove",
+   "Allmän livsvisdom i rimform utan konkret väderregel."
+  ],
+  "u12439": [
+   "remove",
+   "Självklarhet om segling i motvind."
+  ],
+  "u12463": [
+   "remove",
+   "Retorisk iakttagelse/självklarhet utan egentlig väderregel."
+  ],
+  "u12475": [
+   "remove",
+   "Rent geografiskt eller meteorologiskt faktum/självklarhet utan väderkunskap."
+  ],
+  "u12486": [
+   "remove",
+   "Allmän visdom om eld och vind."
+  ],
+  "u12502": [
+   "remove",
+   "Stämningsfull naturlyrisk beskrivning, saknar regel eller spådom."
+  ],
+  "u12503": [
+   "remove",
+   "Självklarhet om att hålla i hatten i blåst."
+  ],
+  "u12505": [
+   "remove",
+   "Självklarhet om fysik/vågor, saknar väderbörd eller prognosvärde."
+  ],
+  "u12510": [
+   "keep",
+   ""
+  ],
+  "u12511": [
+   "keep",
+   ""
+  ],
+  "u12514": [
+   "keep",
+   ""
+  ],
+  "u12536": [
+   "keep",
+   ""
+  ],
+  "u12544": [
+   "remove",
+   "Fysisk självklarhet/liknelse utan väderförutsägelse."
+  ],
+  "u12546": [
+   "remove",
+   "Lokal ordlek eller geografisk anmärkning om vind."
+  ],
+  "u12553": [
+   "remove",
+   "Ren självklarhet om årstidernas följd."
+  ],
+  "u12563": [
+   "remove",
+   "Skämtsamt påstående om det engelska klimatet."
+  ],
+  "u12581": [
+   "keep",
+   ""
+  ],
+  "u12590": [
+   "remove",
+   "Bara en beskrivning av att det är hett idag."
+  ],
+  "u12591": [
+   "remove",
+   "Idiomatiskt uttryck för att det blåser kraftigt."
+  ],
+  "u12594": [
+   "remove",
+   "Allmänt tyckande och självklarhet om årstiderna."
+  ],
+  "u12599": [
+   "remove",
+   "Skämtsamt talesätt/hyperbol om en lång vinter."
+  ],
+  "u12619": [
+   "keep",
+   ""
+  ],
+  "u12627": [
+   "remove",
+   "Jordbruksvisdom om gödsel framför väder."
+  ],
+  "u12633": [
+   "remove",
+   "Självklarhet om ljus och mörka moln."
+  ],
+  "u12648": [
+   "keep",
+   ""
+  ],
+  "u12653": [
+   "remove",
+   "Metaforisk livsvisdom om att hot inte alltid förverkligas."
+  ],
+  "u12655": [
+   "remove",
+   "Självklarhet utan praktiskt vädermärke."
+  ],
+  "u12657": [
+   "remove",
+   "Självklarhet om att vädret ändras när molnen dragit förbi."
+  ],
+  "u12664": [
+   "remove",
+   "Trivial observation utan förutsägelse."
+  ],
+  "u12669": [
+   "remove",
+   "Tautologi och allmänt påstående om regn och åska."
+  ],
+  "u12671": [
+   "remove",
+   "Allmän levnadsvisdom om att vara uppmärksam, utan konkret väderregel."
+  ],
+  "u12695": [
+   "keep",
+   ""
+  ],
+  "u12697": [
+   "remove",
+   "Handlar om mathållning/helgdag snarare än väder."
+  ],
+  "u12705": [
+   "keep",
+   ""
+  ],
+  "u12711": [
+   "keep",
+   ""
+  ],
+  "u12714": [
+   "keep",
+   ""
+  ],
+  "u12715": [
+   "keep",
+   ""
+  ],
+  "u12716": [
+   "keep",
+   ""
+  ],
+  "u12719": [
+   "remove",
+   "Allmän liknelse/personifiering utan konkret väderkunskap."
+  ],
+  "u12724": [
+   "keep",
+   ""
+  ],
+  "u12731": [
+   "keep",
+   ""
+  ],
+  "u12748": [
+   "remove",
+   "Beskrivning av jordbrukets rytm snarare än vädermärke."
+  ],
+  "u12767": [
+   "remove",
+   "Fysikalisk självklarhet (blixt före dunder)."
+  ],
+  "u12804": [
+   "remove",
+   "Trivialt rim eller självklarhet."
+  ],
+  "u12809": [
+   "keep",
+   ""
+  ],
+  "u12816": [
+   "keep",
+   ""
+  ],
+  "u12817": [
+   "keep",
+   ""
+  ],
+  "u12819": [
+   "remove",
+   "Jordbruksregel om betesskötsel utan väderkoppling."
+  ],
+  "u12826": [
+   "keep",
+   ""
+  ],
+  "u12829": [
+   "keep",
+   ""
+  ],
+  "u12845": [
+   "keep",
+   ""
+  ],
+  "u12864": [
+   "remove",
+   "Skämtsamt eller absurt påstående utan verklig väderkunskap."
+  ],
+  "u12878": [
+   "remove",
+   "Poetiskt uttryck utan prognostiskt innehåll."
+  ],
+  "u12893": [
+   "keep",
+   ""
+  ],
+  "u12899": [
+   "remove",
+   "Jordbruksråd mot skadedjur, inte väderlära."
+  ],
+  "u12902": [
+   "remove",
+   "Skämtsam självklarhet utan väderkunskap."
+  ],
+  "u12924": [
+   "keep",
+   ""
+  ],
+  "u12927": [
+   "remove",
+   "Vardagligt utrop om kraftigt regn."
+  ],
+  "u12928": [
+   "remove",
+   "En självklarhet och skämtsam plattityd utan förutsägelse eller väderkunskap."
+  ],
+  "u12933": [
+   "remove",
+   "Självklarhet och skämtsam kommentar."
+  ],
+  "u12944": [
+   "keep",
+   ""
+  ],
+  "u12946": [
+   "keep",
+   ""
+  ],
+  "u12954": [
+   "remove",
+   "Biologiskt påstående om grodor vid soluppgång, ingen väderspådom."
+  ],
+  "u12964": [
+   "keep",
+   ""
+  ],
+  "u12967": [
+   "remove",
+   "Självklarhet utan egentlig väderkunskap."
+  ],
+  "u12970": [
+   "remove",
+   "Poetisk liknelse utan praktisk väderregel."
+  ],
+  "u12984": [
+   "keep",
+   ""
+  ],
+  "u12985": [
+   "remove",
+   "Allmän livsvisdom/ordspråk klätt i väderord."
+  ],
+  "u12986": [
+   "keep",
+   ""
+  ],
+  "u12987": [
+   "keep",
+   ""
+  ],
+  "u13085": [
+   "keep",
+   ""
+  ],
+  "u13088": [
+   "keep",
+   ""
+  ],
+  "u13089": [
+   "keep",
+   ""
+  ],
+  "u13121": [
+   "remove",
+   "Fragmentariskt eller bildligt uttryck utan begripligt vädersammanhang."
+  ],
+  "u13140": [
+   "remove",
+   "Sägen/folktro om troll och åska, inte en väderregel."
+  ],
+  "u13158": [
+   "remove",
+   "Folklig sägen och vantro om regnbågen och fiskregn."
+  ],
+  "u13160": [
+   "remove",
+   "Folketymologisk legend om namnet dymmelveckan."
+  ],
+  "u13174": [
+   "remove",
+   "Magi/folktro om att skingra moln med kniv, inte vädermärke."
+  ],
+  "u13186": [
+   "remove",
+   "Barnramsa/besvärjelse riktad till en nyckelpiga."
+  ],
+  "u13193": [
+   "remove",
+   "Barnramsa till nyckelpiga."
+  ],
+  "u13196": [
+   "remove",
+   "Barnramsa eller bön till en nyckelpiga, ingen verklig väderobservation."
+  ],
+  "u13201": [
+   "remove",
+   "Måltidssed/skrock för barn, inte verklig väderkunskap."
+  ],
+  "u13208": [
+   "remove",
+   "Wellerism och skämt utan väderregel."
+  ],
+  "u13219": [
+   "remove",
+   "Barnramsa/skrock riktad till en nyckelpiga."
+  ],
+  "u13234": [
+   "remove",
+   "Barnramsa/besvärjelse, inte ett vädermärke."
+  ],
+  "u13263": [
+   "remove",
+   "Wellerism och skämt om vädret i Sverige."
+  ],
+  "u13264": [
+   "remove",
+   "Skämt om Sveriges klimat."
+  ],
+  "u13266": [
+   "remove",
+   "Besvärjelse/ramsa för barn till nyckelpigan."
+  ],
+  "u13283": [
+   "keep",
+   ""
+  ],
+  "u13285": [
+   "keep",
+   ""
+  ],
+  "u13292": [
+   "keep",
+   ""
+  ],
+  "u13297": [
+   "remove",
+   "Barnramsa/besvärjelse riktad till nyckelpiga."
+  ],
+  "u13300": [
+   "remove",
+   "Magi och skrock för att locka fram vind."
+  ],
+  "u13315": [
+   "remove",
+   "Sägen och folktro om spökskepp snarare än naturbaserat vädermärke."
+  ],
+  "u13356": [
+   "remove",
+   "Nostalgiskt klagomål på kalenderreformen."
+  ],
+  "u13361": [
+   "remove",
+   "Folktro och sägen om finnars trolldom, ingen väderregel."
+  ],
+  "u13371": [
+   "remove",
+   "Beskrivning av en folklig term för markdimma, inte ett ordspråk eller väderregel."
+  ],
+  "u13399": [
+   "keep",
+   ""
+  ],
+  "u13400": [
+   "remove",
+   "Skämtsamt talesätt och skrock kring matrester."
+  ],
+  "u13407": [
+   "keep",
+   ""
+  ],
+  "u13408": [
+   "keep",
+   ""
+  ],
+  "u13415": [
+   "keep",
+   ""
+  ],
+  "u13429": [
+   "remove",
+   "Ren astrologi ur almanackan utan meteorologisk observation."
+  ],
+  "u13430": [
+   "remove",
+   "Ren astrologi utan förankring i natur- eller väderobservationer."
+  ],
+  "u13435": [
+   "keep",
+   ""
+  ],
+  "u13441": [
+   "keep",
+   ""
+  ],
+  "u13449": [
+   "remove",
+   "Astrologisk almanacksspådom (stjärntecknet Fiskarna), inte naturtecken."
+  ],
+  "u13455": [
+   "keep",
+   ""
+  ],
+  "u13460": [
+   "remove",
+   "Religiös sägen/fromhetsföreställning snarare än väderobservation."
+  ],
+  "u13477": [
+   "keep",
+   ""
+  ],
+  "u13486": [
+   "keep",
+   ""
+  ],
+  "u13487": [
+   "keep",
+   ""
+  ],
+  "u13488": [
+   "keep",
+   ""
+  ],
+  "u13495": [
+   "remove",
+   "Astrologisk almanacksspådom."
+  ],
+  "u13496": [
+   "remove",
+   "Fragmentariskt citat om almanackstecken utan sammanhang."
+  ],
+  "u13526": [
+   "keep",
+   ""
+  ],
+  "u13529": [
+   "keep",
+   ""
+  ],
+  "u13534": [
+   "keep",
+   ""
+  ],
+  "u13536": [
+   "keep",
+   ""
+  ],
+  "u13564": [
+   "keep",
+   ""
+  ],
+  "u13592": [
+   "keep",
+   ""
+  ],
+  "u13594": [
+   "remove",
+   "Fragmentariskt minne eller vädernotering utan generell regel."
+  ],
+  "u13597": [
+   "remove",
+   "Folklig benämning/mytologi om åskan, inte en väderregel."
+  ],
+  "u13598": [
+   "remove",
+   "Ren ordförklaring/definition, inget ordspråk."
+  ],
+  "u13600": [
+   "remove",
+   "Ofullständig fragmenttext utan sammanhang."
+  ],
+  "u13602": [
+   "remove",
+   "Berättelse om astrologiska tecken i almanackor."
+  ],
+  "u13604": [
+   "keep",
+   ""
+  ],
+  "u13605": [
+   "keep",
+   ""
+  ],
+  "u13606": [
+   "keep",
+   ""
+  ],
+  "u13607": [
+   "keep",
+   ""
+  ],
+  "u13608": [
+   "keep",
+   ""
+  ],
+  "u13609": [
+   "remove",
+   "Astrologisk spådom."
+  ],
+  "u13615": [
+   "remove",
+   "Spådom genom spillning i glas, inte grundat på naturobservationer."
+  ],
+  "u13617": [
+   "keep",
+   ""
+  ],
+  "u13618": [
+   "keep",
+   ""
+  ],
+  "u13619": [
+   "remove",
+   "Insamlaranteckning/metakommentar snarare än ordspråk."
+  ],
+  "u13622": [
+   "keep",
+   ""
+  ],
+  "u13625": [
+   "remove",
+   "Barnramsa/lekramsa utan egentlig väderkunskap."
+  ],
+  "u13630": [
+   "keep",
+   ""
+  ],
+  "u13635": [
+   "remove",
+   "Lokal minnesanteckning/anekdot om bön snarare än ett ordspråk."
+  ],
+  "u13651": [
+   "keep",
+   ""
+  ],
+  "u13652": [
+   "keep",
+   ""
+  ],
+  "u13657": [
+   "keep",
+   ""
+  ],
+  "u13676": [
+   "keep",
+   ""
+  ],
+  "u13698": [
+   "keep",
+   ""
+  ],
+  "u13712": [
+   "keep",
+   ""
+  ],
+  "u13717": [
+   "keep",
+   ""
+  ],
+  "u13723": [
+   "keep",
+   ""
+  ],
+  "u13726": [
+   "remove",
+   "Mytologisk förklaring/folktro utan praktisk väderregel."
+  ],
+  "u13736": [
+   "keep",
+   ""
+  ],
+  "u13737": [
+   "keep",
+   ""
+  ],
+  "u13738": [
+   "keep",
+   ""
+  ],
+  "u13741": [
+   "keep",
+   ""
+  ],
+  "u13744": [
+   "keep",
+   ""
+  ],
+  "u13746": [
+   "keep",
+   ""
+  ],
+  "u13752": [
+   "keep",
+   ""
+  ],
+  "u13755": [
+   "keep",
+   ""
+  ],
+  "u13756": [
+   "keep",
+   ""
+  ],
+  "u13757": [
+   "remove",
+   "Magi/skrock för att få bort dimma, ingen väderförutsägelse."
+  ],
+  "u13758": [
+   "remove",
+   "Moraliskt ordstäv om förtröstan på Gud."
+  ],
+  "u13760": [
+   "remove",
+   "Lokal anekdot snarare än ett väderordspråk."
+  ],
+  "u13764": [
+   "remove",
+   "Skämtsamt påstående utan väderkunskap."
+  ],
+  "u13765": [
+   "remove",
+   "Skildring av en lokal vantro snarare än ett väderordspråk."
+  ],
+  "u13792": [
+   "keep",
+   ""
+  ],
+  "u13794": [
+   "keep",
+   ""
+  ],
+  "u13802": [
+   "keep",
+   ""
+  ],
+  "u13818": [
+   "remove",
+   "Allmänt resonemang och bondepraktisk observation utan regelbunden form."
+  ],
+  "u13846": [
+   "keep",
+   ""
+  ],
+  "u13853": [
+   "remove",
+   "Arbetsrutin för potatisplockning, ingen väderförutsägelse."
+  ],
+  "u13868": [
+   "keep",
+   ""
+  ],
+  "u13878": [
+   "keep",
+   ""
+  ],
+  "u13885": [
+   "keep",
+   ""
+  ],
+  "u13887": [
+   "remove",
+   "Tabu/skrock om att arbeta på helgondag."
+  ],
+  "u13888": [
+   "keep",
+   ""
+  ],
+  "u13890": [
+   "keep",
+   ""
+  ],
+  "u13898": [
+   "keep",
+   ""
+  ],
+  "u13901": [
+   "keep",
+   ""
+  ],
+  "u13902": [
+   "keep",
+   ""
+  ],
+  "u13907": [
+   "keep",
+   ""
+  ],
+  "u13910": [
+   "keep",
+   ""
+  ],
+  "u13912": [
+   "keep",
+   ""
+  ],
+  "u13914": [
+   "keep",
+   ""
+  ],
+  "u13915": [
+   "keep",
+   ""
+  ],
+  "u13917": [
+   "keep",
+   ""
+  ],
+  "u13920": [
+   "keep",
+   ""
+  ],
+  "u13921": [
+   "remove",
+   "Allmän tröst och praktiskt konstaterande om hö."
+  ],
+  "u13922": [
+   "remove",
+   "Allmän trösterik livsvisdom."
+  ],
+  "u13933": [
+   "keep",
+   ""
+  ],
+  "u13934": [
+   "keep",
+   ""
+  ],
+  "u13942": [
+   "keep",
+   ""
+  ],
+  "u13943": [
+   "keep",
+   ""
+  ],
+  "u13946": [
+   "keep",
+   ""
+  ],
+  "u13948": [
+   "remove",
+   "Modernt ordspråk/talesätt om klädsel snarare än väderregel."
+  ],
+  "u13961": [
+   "remove",
+   "Allmän topografisk självklarhet."
+  ],
+  "u13964": [
+   "remove",
+   "Modernt talesätt/livsinställning utan väderkunskap."
+  ],
+  "u13965": [
+   "remove",
+   "Modernt ordspråk om inställning till kläder och väder."
+  ],
+  "u13966": [
+   "remove",
+   "Modernt talesätt och fragment om kläder efter väder."
+  ],
+  "u13967": [
+   "remove",
+   "Känt modernt ordspråk/talesätt om kläder."
+  ],
+  "u13968": [
+   "remove",
+   "Sägen eller teologisk uppfattning om vindens ursprung."
+  ],
+  "u13976": [
+   "remove",
+   "Allmänt modernt talesätt om kläder efter väder."
+  ],
+  "u13979": [
+   "remove",
+   "Ett modernt resonerande uttalande snarare än ett väderordspråk."
+  ],
+  "u13980": [
+   "keep",
+   ""
+  ],
+  "u13982": [
+   "remove",
+   "Religiös myt/bibelberättelse om regnbågen, ingen praktisk väderkunskap."
+  ],
+  "u13993": [
+   "remove",
+   "Beskrivning av ostadigt väder i form av ett talesätt, inte en regel."
+  ],
+  "u13994": [
+   "remove",
+   "Religiöst talesätt om vädret."
+  ],
+  "u14002": [
+   "remove",
+   "Folklig ordlek/skämtsam jargong om arbetsväder."
+  ],
+  "u14004": [
+   "remove",
+   "Magiskt skrock/tabu kring räfsan."
+  ],
+  "u14006": [
+   "remove",
+   "Folktro/sägen om virvelvindar utan väderregel."
+  ],
+  "u14011": [
+   "keep",
+   ""
+  ],
+  "u14016": [
+   "remove",
+   "Folktro/skrock om slåtterkarlar på gärdesgårdar."
+  ],
+  "u14017": [
+   "remove",
+   "Skrock och tabu utan verklig väderkunskap."
+  ],
+  "u14021": [
+   "keep",
+   ""
+  ],
+  "u14024": [
+   "keep",
+   ""
+  ],
+  "u14025": [
+   "keep",
+   ""
+  ],
+  "u14027": [
+   "keep",
+   ""
+  ],
+  "u14031": [
+   "keep",
+   ""
+  ],
+  "u14035": [
+   "keep",
+   ""
+  ],
+  "u14036": [
+   "remove",
+   "Rent talesätt/liknelse för torka, ingen väderkunskap."
+  ],
+  "u14050": [
+   "keep",
+   ""
+  ],
+  "u14053": [
+   "remove",
+   "Rent idiomatiskt uttryck för stark kyla."
+  ],
+  "u14054": [
+   "keep",
+   ""
+  ],
+  "u14062": [
+   "remove",
+   "Allmängiltig beskrivning av årstidernas gång utan egentlig väderkunskap."
+  ],
+  "u14063": [
+   "remove",
+   "Allmän och poetisk årstidsbeskrivning."
+  ],
+  "u14069": [
+   "remove",
+   "Ordspråk om vårens knappa matförråd, inte väderlära."
+  ],
+  "u14074": [
+   "keep",
+   ""
+  ],
+  "u14076": [
+   "remove",
+   "Legend/tidsmarkör för vintern utan konkret väderregel."
+  ],
+  "u14077": [
+   "keep",
+   ""
+  ],
+  "u14107": [
+   "remove",
+   "Allmän skeptisk sentens om väderprognoser."
+  ],
+  "u14110": [
+   "remove",
+   "Bara ett skämtsamt bildligt uttryck för regn."
+  ],
+  "u14129": [
+   "remove",
+   "Praktiskt råd om kläder och temperatur, inte väder."
+  ],
+  "u14130": [
+   "remove",
+   "Allmän levnadsvisdom om kläder och temperatur."
+  ],
+  "u14133": [
+   "remove",
+   "Bara en fras/idiom för kyla."
+  ],
+  "u14134": [
+   "remove",
+   "Allmänt stående uttryck om stark kyla."
+  ],
+  "u14135": [
+   "keep",
+   ""
+  ],
+  "u14141": [
+   "keep",
+   ""
+  ],
+  "u14143": [
+   "keep",
+   ""
+  ],
+  "u14147": [
+   "keep",
+   ""
+  ],
+  "u14154": [
+   "keep",
+   ""
+  ],
+  "u14156": [
+   "keep",
+   ""
+  ],
+  "u14160": [
+   "keep",
+   ""
+  ],
+  "u14161": [
+   "remove",
+   "Rent poetisk liknelse om maj och sommaren utan praktiskt väderinnehåll."
+  ],
+  "u14164": [
+   "keep",
+   ""
+  ],
+  "u14165": [
+   "keep",
+   ""
+  ],
+  "u14179": [
+   "keep",
+   ""
+  ],
+  "u14186": [
+   "keep",
+   ""
+  ],
+  "u14190": [
+   "keep",
+   ""
+  ],
+  "u14204": [
+   "remove",
+   "Stående talesätt och överdrift om tjock dimma."
+  ],
+  "u14208": [
+   "keep",
+   ""
+  ],
+  "u14210": [
+   "keep",
+   ""
+  ],
+  "u14216": [
+   "keep",
+   ""
+  ],
+  "u14218": [
+   "keep",
+   ""
+  ],
+  "u14222": [
+   "remove",
+   "Allmän hyllning till regnet."
+  ],
+  "u14225": [
+   "keep",
+   ""
+  ],
+  "u14227": [
+   "remove",
+   "Liknelse om hur tråkigt det är att gå i regn."
+  ],
+  "u14230": [
+   "keep",
+   ""
+  ],
+  "u14245": [
+   "remove",
+   "Idiomatiskt uttryck för att regnet hindrar arbete."
+  ],
+  "u14260": [
+   "remove",
+   "Lokal stolthet/talesätt om en bördig ort."
+  ],
+  "u14262": [
+   "keep",
+   ""
+  ],
+  "u14266": [
+   "remove",
+   "Självklarhet att träd blir blöta när det regnar."
+  ],
+  "u14267": [
+   "remove",
+   "Skämtsam ramsa och självklarheter utan väderregel."
+  ],
+  "u14269": [
+   "remove",
+   "Trivial självklarhet att mycket regn ger översvämning."
+  ],
+  "u14271": [
+   "remove",
+   "Bara ett bildligt uttryck för att det regnar mycket."
+  ],
+  "u14272": [
+   "remove",
+   "Idiotypiskt uttryck för att det ösregnar."
+  ],
+  "u14273": [
+   "remove",
+   "Konventionell liknelse för hällregn."
+  ],
+  "u14274": [
+   "remove",
+   "Enbart en liknelse för ösregn ('som ur baljor')."
+  ],
+  "u14275": [
+   "remove",
+   "Liknelse för kraftigt regn utan väderregel."
+  ],
+  "u14276": [
+   "remove",
+   "Bara ett talesätt för ösregn."
+  ],
+  "u14277": [
+   "remove",
+   "Beskrivning av ett enskilt regnväder, ingen väderregel."
+  ],
+  "u14280": [
+   "remove",
+   "Bildligt talesätt för vårregn utan väderregel."
+  ],
+  "u14281": [
+   "remove",
+   "Fast talesätt om regnväder på en specifik marknad."
+  ],
+  "u14282": [
+   "remove",
+   "Bara ett idiomatiskt uttryck för ösregn."
+  ],
+  "u14283": [
+   "remove",
+   "Idiomatiskt uttryck för att det öser ner."
+  ],
+  "u14284": [
+   "remove",
+   "Bara ett idiomatiskt uttryck för kraftigt regn."
+  ],
+  "u14285": [
+   "remove",
+   "Skämtsamt vardagsuttryck om regn."
+  ],
+  "u14286": [
+   "remove",
+   "Rent bildligt uttryck för att det regnar mycket."
+  ],
+  "u14287": [
+   "remove",
+   "Stående liknelse för ösregn utan prognosvärde."
+  ],
+  "u14290": [
+   "remove",
+   "Talesätt/idiom om regn utan prognos."
+  ],
+  "u14292": [
+   "remove",
+   "Bara en liknelse för kraftigt regn."
+  ],
+  "u14322": [
+   "keep",
+   ""
+  ],
+  "u14323": [
+   "remove",
+   "Grov överdrift om mycket snö, ingen väderregel."
+  ],
+  "u14339": [
+   "remove",
+   "Folktro om svalbon och skydd mot blixten."
+  ],
+  "u14344": [
+   "keep",
+   ""
+  ],
+  "u14347": [
+   "remove",
+   "Allmän betraktelse över sommar och vinter."
+  ],
+  "u14348": [
+   "keep",
+   ""
+  ],
+  "u14351": [
+   "remove",
+   "Skämtsamt citat/anekdot utan väderregel."
+  ],
+  "u14356": [
+   "remove",
+   "Allmän värdering, ingen konkret väderregel."
+  ],
+  "u14359": [
+   "remove",
+   "Ett vardagligt och allmänt påstående om förkylning, inte ett genuint väderordspråk."
+  ],
+  "u14360": [
+   "remove",
+   "Naturiakttagelse om tuppar utan väderprognos eller vädereffekt."
+  ],
+  "u14381": [
+   "keep",
+   ""
+  ],
+  "u14390": [
+   "keep",
+   ""
+  ],
+  "u14395": [
+   "remove",
+   "Ren självklarhet."
+  ],
+  "u14397": [
+   "remove",
+   "Poetisk och allmän betraktelse snarare än väderprognos."
+  ],
+  "u14402": [
+   "remove",
+   "Allmänt gnäll/levnadsregel utan naturkunskap."
+  ],
+  "u14403": [
+   "remove",
+   "Allmänt ordspråk om ekonomi/egendom, ingen väderregel."
+  ],
+  "u14408": [
+   "keep",
+   ""
+  ],
+  "u14420": [
+   "remove",
+   "Allmänt talesätt om jordbruk, ingen väderförutsägelse."
+  ],
+  "u14423": [
+   "keep",
+   ""
+  ],
+  "u14425": [
+   "remove",
+   "Allmän visdom eller självklarhet om solens verkan."
+  ],
+  "u14435": [
+   "remove",
+   "Allmän livsvisdom om att ta tillvara tillfället (klädd i skördeterm)."
+  ],
+  "u14436": [
+   "remove",
+   "Moraliskt råd om flitighet klätt i solsken."
+  ],
+  "u14437": [
+   "remove",
+   "Allmänt råd eller liknelse om försiktighet."
+  ],
+  "u14440": [
+   "remove",
+   "Skämtsamt eller gåtlikt talesätt utan naturkunskap."
+  ],
+  "u14448": [
+   "remove",
+   "Ironiskt talesätt utan väderkunskap."
+  ],
+  "u14453": [
+   "keep",
+   ""
+  ],
+  "u14455": [
+   "remove",
+   "Folktro och tabu om att skada djur, ingen väderregel."
+  ],
+  "u14456": [
+   "remove",
+   "Magi/vidskepelse för att skydda huset mot åska, inte väderförutsägelse."
+  ],
+  "u14470": [
+   "remove",
+   "Moraliskt ordspråk om flit och morgonpigghet."
+  ],
+  "u14471": [
+   "remove",
+   "Vardagligt påstående om dagens väder."
+  ],
+  "u14472": [
+   "keep",
+   ""
+  ],
+  "u14474": [
+   "keep",
+   ""
+  ],
+  "u14483": [
+   "remove",
+   "Vardagligt klagomål på dåligt väder."
+  ],
+  "u14484": [
+   "remove",
+   "Skämt om skulder och värme, saknar väderkunskap."
+  ],
+  "u14486": [
+   "remove",
+   "Allmän fatalism om vädret."
+  ],
+  "u14489": [
+   "remove",
+   "Ren självklarhet utan praktisk väderkunskap."
+  ],
+  "u14491": [
+   "remove",
+   "Anekdot eller skämt utan egentlig väderkunskap."
+  ],
+  "u14493": [
+   "remove",
+   "Vits och skämtsam wellerism."
+  ],
+  "u14504": [
+   "remove",
+   "Bön eller ramsa snarare än väderregel."
+  ],
+  "u14505": [
+   "remove",
+   "Mjölnarordspråk om husets placering, inte väderlära."
+  ],
+  "u14523": [
+   "remove",
+   "Ren poetisk liknelse utan konkret väderregel."
+  ],
+  "u14554": [
+   "remove",
+   "Självklarhet eller allmänt bildspråk."
+  ],
+  "u14622": [
+   "remove",
+   "Allmänt talesätt om att vara ute i ruskväder."
+  ],
+  "u14652": [
+   "remove",
+   "Litterär/beskrivande bild av en virvelvind, ingen regel."
+  ],
+  "u14727": [
+   "remove",
+   "Folklig föreställning om björnens vintersömn."
+  ],
+  "u14731": [
+   "remove",
+   "Självklarhet och allmän beskrivning utan praktisk väderregel."
+  ],
+  "u14732": [
+   "keep",
+   ""
+  ],
+  "u14741": [
+   "remove",
+   "Allmän levnadsvana under årstiderna, inte väderkunskap."
+  ],
+  "u14742": [
+   "remove",
+   "Praktiskt talesätt om mathållning och källare, inte väderkunskap."
+  ],
+  "u14747": [
+   "remove",
+   "Handlar om bondens sysslolöshet under vintern, inte om själva vädret."
+  ],
+  "u14760": [
+   "remove",
+   "Allmänt klädråd och självklarhet."
+  ],
+  "u14761": [
+   "keep",
+   ""
+  ],
+  "u14763": [
+   "remove",
+   "Poetisk självklarhet om årstidernas växling."
+  ],
+  "u14779": [
+   "remove",
+   "Konventionellt idiom utan väderregel."
+  ],
+  "u14804": [
+   "keep",
+   ""
+  ],
+  "u14805": [
+   "keep",
+   ""
+  ],
+  "u14806": [
+   "keep",
+   ""
+  ],
+  "u14809": [
+   "keep",
+   ""
+  ],
+  "u14817": [
+   "remove",
+   "Folkligt talesätt om kyla utan väderregel."
+  ],
+  "u14819": [
+   "remove",
+   "Bara ett fast idiomatiskt uttryck för stark kyla."
+  ],
+  "u14827": [
+   "remove",
+   "Självklarhet om dygnsrytmen."
+  ],
+  "u14828": [
+   "keep",
+   ""
+  ],
+  "u14830": [
+   "keep",
+   ""
+  ],
+  "u14831": [
+   "keep",
+   ""
+  ],
+  "u14832": [
+   "remove",
+   "Påstående om människans beteende i kyla."
+  ],
+  "u14833": [
+   "keep",
+   ""
+  ],
+  "u14835": [
+   "remove",
+   "Idiomatiskt uttryck för hetta utan prognos eller regel."
+  ],
+  "u14845": [
+   "remove",
+   "Religiös ramsa/tro om vad man får kalla regnbågen."
+  ],
+  "u14850": [
+   "remove",
+   "Bara ett liknelseuttryck för kraftigt regn."
+  ],
+  "u14852": [
+   "keep",
+   ""
+  ],
+  "u14855": [
+   "remove",
+   "Självklarhet (angiven som exempel på remove)."
+  ],
+  "u14862": [
+   "remove",
+   "Idiomatiskt uttryck för dåligt väder."
+  ],
+  "u14869": [
+   "remove",
+   "Skämtsam dialog/visa om årstiderna utan konkret väderregel."
+  ]
+ },
+ "hidden": [
+  "u02152",
+  "u02821",
+  "u05018",
+  "u05169",
+  "u06116",
+  "u07812",
+  "u09294",
+  "u10079",
+  "u13208",
+  "u13961",
+  "u14129",
+  "u14351",
+  "u14742",
+  "u14763",
+  "u14855"
+ ],
+ "responses": [
+  "triage-0bac5b22a1fe81b6.json",
+  "triage-1d9b7df4e9e29a58.json",
+  "triage-1f623ab440417d74.json",
+  "triage-2ba9dbef78bbfae8.json",
+  "triage-478c0c7eefbd8fbe.json",
+  "triage-6288025b480fa502.json",
+  "triage-6361253888ecd60e.json",
+  "triage-72ade722a5b2badd.json",
+  "triage-8c43ac2094efd15f.json",
+  "triage-99f23ba84809e1e7.json",
+  "triage-9f3dbfb2c1be0838.json",
+  "triage-a3aa7ca9a61c5959.json",
+  "triage-a8c046c2d9f81095.json",
+  "triage-b429695b2d7c32b4.json",
+  "triage-e1fbd76e1ce92ce3.json",
+  "triage-e37ddfaec731de91.json",
+  "triage-e5f8b6e8b1f2dae8.json"
+ ]
+}

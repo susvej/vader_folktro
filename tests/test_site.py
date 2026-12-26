@@ -89,7 +89,7 @@ def test_every_saying_and_event_has_a_page(tmp_path, real_graph):
     loaded = real_graph
     vb = vocab(loaded.base)
     nodes = set(loaded.data.subjects(RDF.type, vb.Saying)) | set(loaded.data.subjects(RDF.type, vb.WeatherRelatedEvent))
-    assert len(nodes) > 13000
+    assert len(nodes) > 12000  # 12,512 sayings after the owner's removals of 2026-12-26
     for node in nodes:
         assert (full / str(node)[len(BASE):] / "index.html").is_file(), node
 
