@@ -41,14 +41,27 @@ refine = true
 unknown = "OQ-10: who translates non-Swedish sayings, and how is a translation's source recorded?"
 
 [[entry]]
+id = 6
+type = "story"
+title = "Candlemas motifs are corrected, and motifs have a kind"
+description = "The owner's notes on the Candlemas motifs are applied, mostly by giving sayings more motifs. The ontology gains a motif kind (prediction, image, advice) and a link between contradicting motifs."
+verify = "The Swedish page for the wolf-in-the-fold saying lists both the bad-year motif and the wolf-or-wife image motif."
+covers = ["FR-CNT-04", "FR-CNT-03"]
+invariants = ["INV-4", "INV-6"]
+after = [2]
+hitl = true
+risk = "low"
+refine = true
+
+[[entry]]
 id = 5
 type = "story"
 title = "Undated sayings are grouped into motifs across languages"
-description = "The 8,071 sayings in no motif after story 2 are grouped by the rule they state, not by date; they may join existing motifs, and the 48 spike 6 motifs are regrouped with them."
+description = "The 8,071 sayings in no motif after story 2 are grouped by the prediction, image or advice they share, not by date; a saying may be in several motifs and may join existing ones, and the 48 spike 6 motifs are regrouped with them."
 verify = "The English 'Red sky at night' saying page lists the Swedish and German sayings with the same rule as variants."
 covers = ["FR-CNT-04"]
 invariants = ["INV-4", "INV-6"]
-after = [2]
+after = [2, 6]
 hitl = true
 risk = "medium"
 refine = true
