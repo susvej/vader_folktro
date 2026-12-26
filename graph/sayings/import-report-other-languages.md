@@ -14,7 +14,8 @@ Input: `research/content-volume/sayings.jsonl`, 20707 rows. Taken: not Swedish, 
 - Observable: 6724; not observable: 2911
 - Testability class: historical-data 5368, not-testable 899, observation 3368
 - Sayings with a calendar day: 2433
-- Motifs (`graph/variants/motifs.ttl`, all languages): **1289** (1241 of 1241 variant groups, 48 spike 6 motifs of undated sayings); 5188 `:hasMotif` links; largest motif 58 sayings; 0 group members not imported
+- Motifs (`graph/variants/motifs.ttl`, all languages): **1297** (1249 of 1249 variant groups, 48 spike 6 motifs of undated sayings); 5264 `:hasMotif` links; largest motif 58 sayings; 0 group members not imported
+- Motifs with a kind (story 3.6): 28; pairs of contradicting motifs: 2
 
 | source | attestations | sayings (as primary source) |
 |---|---|---|
@@ -330,5 +331,5 @@ Cleared = a source vetted in spike 1.2 or 1.3. A source vetted for Swedish sayin
 - Translation: `:swedishText` @sv with `:translatedBy agent:claude` and no `:translationCheckedBy`, from `research/content-volume/digests/translations-*.jsonl`, matched on `unique_id` and the exact main text. No match stops the import. Attestations keep only their verbatim original.
 - Licence: the source's (Public Domain Mark for old books; CC0 for Wander volumes 1, 3 and 4 from the Deutsches Textarchiv, whose CC0 header spike 1.3 G-1 confirms; Public Domain Mark for volumes 2 and 5, the same DTA transcription, public domain by date; rightsstatements.org NoC-NC for Müldener from the MDZ).
 - Year: the source's publication year; the Bauern-Praktik facsimile (1896) gives its text's year, 1508, except for the later or other texts Hellmann quotes in his introduction (spike 6 note "not the 1508 print"), which get the facsimile's year, 1896.
-- Variants: one `:Motif` (Swedish label) per variant group of `digests/variants-*.jsonl` and per spike 6 motif shared by undated sayings; one `:hasMotif` per member saying. No pairwise `:variantOf`.
+- Variants: one `:Motif` (Swedish label) per variant group of `digests/variants-*.jsonl` and per spike 6 motif shared by undated sayings; one `:hasMotif` per member saying. No pairwise `:variantOf`. A motif is a shared prediction, image or piece of advice; a saying may have several.
 

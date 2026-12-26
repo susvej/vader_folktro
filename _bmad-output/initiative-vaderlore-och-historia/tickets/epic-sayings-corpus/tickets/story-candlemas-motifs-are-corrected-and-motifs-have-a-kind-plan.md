@@ -3,14 +3,14 @@ title: 'Candlemas motifs are corrected, and motifs have a kind'
 type: feature
 ticket: '6'
 created: '2026-12-26'
-status: ready-for-dev
-baseline_revision: ''
+status: built
+baseline_revision: '8b524bc827e88954b53653a8efc57f95cde07224'
 route: full
 route_source: auto
 risk: low
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-english-and-other-language-sayings-are-in-the-graph-translated-and-linked-as-variants-plan.md
@@ -63,12 +63,13 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `graph/ontology/vaderlore.ttl`, `graph/schemes/motifs.ttl`, `graph/shapes/shapes.ttl` -- the two terms, the three kinds, the wider `:Motif` and `:hasMotif` descriptions; a motif has at most one kind, from the scheme, and contradicts only a declared motif
-- [ ] `src/vaderlore/import_sayings.py` -- read, validate and write `kind` and `contradicts`
-- [ ] the two digests -- memberships per Design Notes, kinds, contradictions, the translation
-- [ ] `src/vaderlore/site.py` -- the kind beside each motif label; "Andra sade tvärtom" with the contradicting motif and links to its sayings
-- [ ] `tests/` -- matrix rows; `conftest.py`
-- [ ] re-import, check, site; owner reads all Candlemas motifs
+- [x] `graph/ontology/vaderlore.ttl`, `graph/schemes/motifs.ttl`, `graph/shapes/shapes.ttl` -- the two terms, the three kinds, the wider `:Motif` and `:hasMotif` descriptions; a motif has at most one kind, from the scheme, and contradicts only a declared motif
+- [x] `src/vaderlore/import_sayings.py` -- read, validate and write `kind` and `contradicts`
+- [x] the two digests -- memberships per Design Notes, kinds, contradictions, the translation
+- [x] `src/vaderlore/site.py` -- the kind beside each motif label; "Andra sade tvärtom" with the contradicting motif and links to its sayings
+- [x] `tests/` -- matrix rows; `conftest.py`
+- [x] re-import, check, site
+- [ ] owner reads all Candlemas motifs
 
 **Acceptance Criteria:**
 - FR-CNT-04: WHEN the import runs, every `kyndelsmass-*` motif shall have exactly one kind.
@@ -77,9 +78,18 @@ context:
 
 ## Implementation Notes
 
+- New motif ids: `kyndelsmass-` + `djur-tittar-ut`, `laga-handskarna`, `hellre-varg-eller-bar-an-sol`, `spara-eller-slosa-foder`, `takdropp`, `kallt-ar-bra`, `kallt-ar-bra-varmt-ar-daligt`, `takdropp-ger-gott-lin`.
+- Digest fields: `kind` (`prediction`, `image`, `advice`) and `contradicts` (a list of motif ids; stating one side is enough).
+- "En variant har bedömts" on a saying's page ignores motifs of kind image or advice; motifs with no kind still count.
+
 ## Plan Change Log
 
 ## Review Triage Log
+
+| Lens | Finding | Verdict | Route | Evidence |
+|---|---|---|---|---|
+| quick | `site.py` `assessed_by_motif`: a verdict carries over a shared image to sayings that predict something else | medium | patch, fixed | u02335 has a verdict and joined `djur-tittar-ut`; u00255, u00378, u09748 and u10545 would have shown it. After the fix none of the four pages does, and u04533, which shares the prediction, still does. Tested in `test_verdicts.py`. |
+| quick | `site.css`: `.contradicts` has no style | low | patch, fixed | Only `.motif` had a rule; both now share it. |
 
 ## Design Notes
 

@@ -1,0 +1,37 @@
+# SKOS scheme for motif kinds (story 3.6, FR-CNT-04): what the sayings of a motif share.
+#
+# The shapes check a motif's :hasMotifKind against these concept IRIs with sh:in
+# (graph/shapes/shapes.ttl), and vaderlore-import against MOTIF_KINDS
+# (src/vaderlore/import_sayings.py); a new concept here must be added there too.
+
+@prefix scheme:       <https://example.org/vaderlore/scheme/> .
+@prefix motif-kind:   <https://example.org/vaderlore/motif-kind/> .
+@prefix skos:         <http://www.w3.org/2004/02/skos/core#> .
+
+scheme:motif-kinds
+    a skos:ConceptScheme ;
+    skos:prefLabel "Motivtyper"@sv , "Motif kinds"@en ;
+    skos:definition "Vad ordspråken i ett motiv har gemensamt."@sv ,
+        "What the sayings of a motif share."@en ;
+    skos:hasTopConcept motif-kind:prediction , motif-kind:image , motif-kind:advice .
+
+motif-kind:prediction
+    a skos:Concept ;
+    skos:inScheme scheme:motif-kinds ; skos:topConceptOf scheme:motif-kinds ;
+    skos:prefLabel "Förutsägelse"@sv , "Prediction"@en ;
+    skos:definition "Ordspråken förutsäger samma sak."@sv ,
+        "The sayings predict the same thing."@en .
+
+motif-kind:image
+    a skos:Concept ;
+    skos:inScheme scheme:motif-kinds ; skos:topConceptOf scheme:motif-kinds ;
+    skos:prefLabel "Bild"@sv , "Image"@en ;
+    skos:definition "Ordspråken har samma bild, men kan förutsäga olika saker."@sv ,
+        "The sayings use the same image, but may predict different things."@en .
+
+motif-kind:advice
+    a skos:Concept ;
+    skos:inScheme scheme:motif-kinds ; skos:topConceptOf scheme:motif-kinds ;
+    skos:prefLabel "Råd"@sv , "Advice"@en ;
+    skos:definition "Ordspråken handlar om samma råd: vad man ska göra, eller hur mycket som ska finnas kvar."@sv ,
+        "The sayings concern the same advice: what to do, or how much should be left."@en .

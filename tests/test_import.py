@@ -6,17 +6,19 @@ row. The 3.1 count tests read only the stored rows (``result_31``), so they stil
 story 3.1 unchanged; the 3.4 test checks the full file."""
 
 import json
+import subprocess
+import sys
 from pathlib import Path
 
 import pytest
-from rdflib import Graph, Literal, URIRef
+from rdflib import RDF, RDFS, SKOS, Graph, Literal, URIRef
 
 from vaderlore.check import check_graph
 from vaderlore.daynames import DAY_NAMES, day_name, movable_feast
 from vaderlore.graph import GRAPH_DIR, PLACEHOLDER_BASE, load, vocab
 from vaderlore.import_sayings import (
-    CNE, DEFAULT_INPUT, DIGESTS_DIR, GENERATED, GENERATED_32, OTHER_REPORT, SOURCES, VariantGroup,
-    build_motifs, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
+    CNE, DEFAULT_INPUT, DIGESTS_DIR, GENERATED, GENERATED_32, MOTIF_KINDS, OTHER_REPORT, SOURCES, VariantGroup,
+    build_motifs, motifs_turtle, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
     repair_mojibake, saying_turtle, taken, write,
 )
 
@@ -503,7 +505,6 @@ def test_each_group_is_one_motif_with_one_link_per_saying(tmp_path):
     m = build_motifs(sayings, groups, known, {"m1": "Odaterat motiv"})
     assert [(x.id, len(x.members)) for x in m.motifs] == [("kyndelsmass-x", 3), ("kyndelsmass-y", 2), ("spike6-m1", 2)]
     assert m.links == 7 and m.largest == 3
-    from vaderlore.import_sayings import motifs_turtle
     g = Graph().parse(data=motifs_turtle(m), format="turtle")
     motif = URIRef(PLACEHOLDER_BASE + "motif/kyndelsmass-x")
     assert g.value(motif, URIRef("http://www.w3.org/2000/01/rdf-schema#label")) == Literal("Kyndelsmäss: x", lang="sv")
@@ -590,3 +591,119 @@ def test_every_swedish_candlemas_saying_was_compared_with_the_others(result):
     swedish = [s.id for s in result.sayings if s.month_day == (2, 2)]
     mixed = {s for ids in members.values() if {lang_of[x] for x in ids} - {"sv"} for s in ids}
     assert sum(1 for s in swedish if s in mixed) >= len(swedish) // 2
+
+
+# --- Story 3.6: motif kinds, contradictions and the corrected Candlemas motifs ---------------
+
+def _digest(tmp_path, *entries):
+    lines = [json.dumps({"anchor": "--02-02", "label": f"Kyndelsmäss: {e['motif']}", "unique_ids": ["u1", "u2"], **e})
+             for e in entries]
+    (tmp_path / "variants-x.jsonl").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return tmp_path
+
+
+@pytest.mark.parametrize("second, message", [
+    ({"kind": "bild"}, "unknown kind 'bild'"),
+    ({"kind": None}, "unknown kind None"),
+    ({"kind": "prediction", "contradicts": ["nowhere"]}, "contradicts 'nowhere'"),
+    ({"kind": "prediction", "contradicts": ["b"]}, "contradicts 'b', which is itself"),
+    ({"kind": "prediction", "contradicts": ["c"]}, "contradicts 'c'"),  # an image
+    ({"kind": "image", "contradicts": ["a"]}, "contradicts 'a'"),
+    ({"kind": "prediction", "contradicts": ["d"]}, "contradicts 'd'"),  # no kind
+    ({"contradicts": ["a"]}, "contradicts 'a'"),
+    ({"kind": "prediction", "contradicts": "a"}, "must be a list"),
+])
+def test_a_bad_kind_or_contradiction_stops_the_import_naming_file_line_and_motif(tmp_path, second, message):
+    """FR-CNT-04 matrix row, bad digest."""
+    digests = _digest(tmp_path, {"motif": "a", "kind": "prediction"}, {"motif": "b", **second},
+                      {"motif": "c", "kind": "image"}, {"motif": "d"})
+    with pytest.raises(ValueError) as error:
+        read_variant_groups(digests)
+    assert str(error.value).startswith("variants-x.jsonl:2: motif 'b'") and message in str(error.value)
+
+
+def test_a_bad_digest_gives_a_non_zero_exit_and_writes_nothing(tmp_path):
+    digests = tmp_path / "digests"
+    digests.mkdir()
+    _digest(digests, {"motif": "a", "kind": "bild"})
+    (tmp_path / "in.jsonl").write_text(json.dumps(row(precision="day", month=2, day=2)) + "\n", encoding="utf-8")
+    done = subprocess.run([sys.executable, "-m", "vaderlore.import_sayings", "--input", str(tmp_path / "in.jsonl"),
+                           "--graph", str(tmp_path / "graph"), "--corpus", str(tmp_path), "--digests", str(digests)],
+                          capture_output=True, text=True, encoding="utf-8")
+    assert done.returncode != 0 and "variants-x.jsonl:1: motif 'a'" in done.stderr
+    assert not (tmp_path / "graph").exists()
+
+
+def test_kind_is_written_and_a_contradiction_is_written_once(tmp_path):
+    """The kind is optional; a contradiction stated from both sides is one link, and one to
+    a motif that is not written (fewer than two sayings) is left out."""
+    rows = [row(id=f"a{i}", unique_id=f"u{i}", text=f"T{i}", text_norm=f"T{i}", precision="day", month=2, day=2)
+            for i in (1, 2)]
+    digests = _digest(tmp_path, {"motif": "b", "kind": "prediction", "contradicts": ["a", "small"]},
+                      {"motif": "a", "kind": "prediction", "contradicts": ["b"]},
+                      {"motif": "small", "kind": "prediction", "unique_ids": ["u1"]}, {"motif": "plain"})
+    m = build_motifs(resolve(rows, tmp_path).sayings, read_variant_groups(digests), {"u1", "u2"})
+    g = Graph().parse(data=motifs_turtle(m), format="turtle")
+    motif = PLACEHOLDER_BASE + "motif/"
+    assert set(g.subject_objects(V.contradictsMotif)) == {(URIRef(motif + "a"), URIRef(motif + "b"))}
+    kind = URIRef(PLACEHOLDER_BASE + "motif-kind/prediction")
+    assert set(g.subject_objects(V.hasMotifKind)) == {(URIRef(motif + "a"), kind), (URIRef(motif + "b"), kind)}
+
+
+def test_motif_kinds_in_the_importer_are_the_concepts_of_the_scheme():
+    g = Graph().parse(GRAPH_DIR / "schemes" / "motifs.ttl", format="turtle")
+    concepts = g.subjects(SKOS.inScheme, URIRef(PLACEHOLDER_BASE + "scheme/motif-kinds"))
+    assert {str(c).rsplit("/", 1)[-1] for c in concepts} == set(MOTIF_KINDS)
+
+
+@pytest.fixture(scope="module")
+def candlemas(result, other):
+    """The shipped motifs: the graph, and each saying's motifs by ``unique_id``."""
+    g = Graph().parse(GRAPH_DIR / "variants" / "motifs.ttl", format="turtle")
+    local = lambda node: str(node).rsplit("/", 1)[-1]  # noqa: E731
+    motifs_of = {}
+    uid = {s.id: s.unique_id for s in result.sayings + other.sayings}
+    for s, m in g.subject_objects(V.hasMotif):
+        motifs_of.setdefault(uid[local(s)], set()).add(local(m).removeprefix("kyndelsmass-"))
+    return g, motifs_of
+
+
+def test_every_candlemas_motif_has_exactly_one_kind(candlemas):
+    g, _ = candlemas
+    motifs = {m for m in g.subjects(RDF.type, V.Motif) if "/motif/kyndelsmass-" in str(m)}
+    assert len(motifs) == 28
+    assert all(len(list(g.objects(m, V.hasMotifKind))) == 1 for m in motifs)
+    assert all(str(g.value(m, RDFS.label)).startswith("Kyndelsmäss:") for m in motifs)
+
+
+@pytest.mark.parametrize("uid, inside, outside", [
+    ("u08246", {"klart-ger-daligt-ar", "hellre-varg-eller-bar-an-sol"}, set()),  # several motifs
+    ("u11663", {"kallaste-tiden", "kallt-ar-bra"}, {"to-badar-ont"}),  # misplaced
+    ("u09756", {"kallt-ar-bra"}, {"to-badar-ont"}),
+    ("u10538", {"to-badar-ont", "kallt-ar-bra", "kallt-ar-bra-varmt-ar-daligt"}, set()),  # both halves
+    ("u00249", {"laga-handskarna", "kallaste-tiden"}, set()),
+    ("u11659", {"laga-handskarna", "kallaste-tiden"}, set()),
+    ("u00248", {"takdropp-ger-gott-lin", "takdropp", "to-ger-gott-ar"}, set()),
+    ("u11679", {"takdropp-ger-gott-lin", "takdropp", "to-ger-gott-ar"}, set()),
+])
+def test_candlemas_sayings_are_in_their_corrected_motifs(candlemas, uid, inside, outside):
+    """FR-CNT-04 matrix rows: several motifs, misplaced, both halves; gloves and flax."""
+    _, motifs_of = candlemas
+    assert inside <= motifs_of[uid] and not outside & motifs_of[uid]
+
+
+def test_the_shipped_contradictions_are_the_two_the_owner_named(candlemas):
+    g, _ = candlemas
+    pairs = {frozenset(str(x).rsplit("/kyndelsmass-", 1)[-1] for x in pair) for pair in g.subject_objects(V.contradictsMotif)}
+    assert pairs == {frozenset({"sol-ger-gott-lin", "sol-ger-daligt-lin"}),
+                     frozenset({"storm-ger-tidig-var", "ovader-ger-mer-vinter"})}
+
+
+def test_the_farmhand_saying_is_retranslated_and_still_unchecked(other):
+    """FR-CNT-03 matrix row, on the file in the graph."""
+    s = by_uid(other, "u11681")
+    g = Graph().parse(GRAPH_DIR / "sayings" / s.lang / f"{s.id}.ttl", format="turtle")
+    node = URIRef(PLACEHOLDER_BASE + f"saying/{s.id}")
+    assert list(g.objects(node, V.swedishText)) == [
+        Literal("Är Kyndelsmäss ljus, får bonden ta tjänst som dräng.", lang="sv")]
+    assert g.value(node, V.translatedBy) is not None and g.value(node, V.translationCheckedBy) is None

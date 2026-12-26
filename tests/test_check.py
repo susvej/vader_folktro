@@ -186,6 +186,25 @@ def test_motif_without_a_swedish_label_fails_naming_the_motif():
         assert any("Swedish rdfs:label" in p.message for p in problems)
 
 
+def test_motif_kind_and_contradiction_are_checked():
+    """FR-CNT-04 (story 3.6): at most one kind, from the scheme; a contradiction points only
+    to a declared motif. A motif without a kind passes."""
+    def problems(*triples):
+        loaded = load(FIXTURES / "valid", SHAPES)
+        v = vocab(loaded.base)
+        for name in ("a", "b"):
+            loaded.data.add((iri(loaded, f"motif/{name}"), RDF.type, v.Motif))
+            loaded.data.add((iri(loaded, f"motif/{name}"), RDFS.label, Literal(name, lang="sv")))
+        for pred, target in triples:
+            loaded.data.add((iri(loaded, "motif/a"), v[pred], iri(loaded, target)))
+        return [p.message for p in check_graph(loaded)]
+    assert problems(("hasMotifKind", "motif-kind/prediction"), ("contradictsMotif", "motif/b")) == []
+    for bad in ([("hasMotifKind", "motif-kind/prediction"), ("hasMotifKind", "motif-kind/image")],
+                [("hasMotifKind", "motif-kind/rule")]):
+        assert any(":hasMotifKind" in m for m in problems(*bad))
+    assert any(":contradictsMotif" in m for m in problems(("contradictsMotif", "motif/nowhere")))
+
+
 def test_real_non_swedish_sayings_carry_one_swedish_translation_by_claude(real_graph):
     """FR-CNT-03 on the real graph: every saying whose text is not Swedish has exactly one
     :swedishText @sv and :translatedBy; imported ones are by Claude and not yet checked."""

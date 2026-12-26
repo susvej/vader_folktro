@@ -13,7 +13,7 @@ import pytest
 from rdflib import RDF, Literal, URIRef
 from rdflib.namespace import PROV
 
-from conftest import ANDERS, RED_SKY
+from conftest import ANDERS, RED_SKY, SJUSOVARE
 from vaderlore import import_verdicts as iv
 from vaderlore.check import check_graph
 from vaderlore.graph import GRAPH_DIR, load, verdicts_of, vocab
@@ -228,6 +228,21 @@ def test_saying_with_an_assessed_motif_variant_links_to_it(site, small_graph):
     for other in others:
         content = page(site, str(other).rsplit("/", 1)[-1])
         assert f'<a href="/saying/{ANDERS}">' in content.split('class="assessed-variant"')[1].split("</p>")[0]
+
+
+@pytest.mark.parametrize("kind, counts", [(None, True), ("prediction", True), ("image", False), ("advice", False)])
+def test_a_verdict_does_not_carry_over_a_shared_image_or_advice(small_graph, kind, counts):
+    """Story 3.6: sayings that share only an image or advice may predict different things."""
+    from vaderlore import site as site_module
+    loaded = load(small_graph, small_graph / "shapes")
+    v = vocab(loaded.base)
+    motif, other = iri(loaded, "motif/test"), iri(loaded, f"saying/{SJUSOVARE}")
+    for saying in (iri(loaded, f"saying/{RED_SKY}"), other):
+        loaded.data.add((saying, v.hasMotif, motif))
+    if kind:
+        loaded.data.add((motif, v.hasMotifKind, iri(loaded, f"motif-kind/{kind}")))
+    s = site_module.Site(loaded, site_module.Config(loaded.base, "x@example.org"))
+    assert (f"/saying/{RED_SKY}" in s.assessed_variants(other)) is counts
 
 
 # --- FR-TST-01 / FR-TST-04 on the real graph ---------------------------------------------------

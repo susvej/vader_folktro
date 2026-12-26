@@ -23,11 +23,16 @@ SAME_TOPIC_EXTRA = 20  # Swedish sayings on Sjusovare's topic, more than RELATED
 # (FR-TST-12); the English red-sky saying carries many external verdicts with conditions.
 ANDERS = "om-anders-braskar-jul-slaskar-och-107557"
 RED_SKY = "sky-red-in-the-morning-is-0a2114"
+# Story 3.6: the wolf in the stable (two kinds of motif) and two sayings of contradicting motifs.
+WOLF = "auf-lichtme-sieht-der-schafer-den-af567c"
+FLAX_GOOD = "fallt-auf-lichtme-sonnenschein-wird-der-9fa391"
+FLAX_POOR = "lichtmis-vroeg-de-zon-aan-den-f0b1e1"
 
 
 def make_small_graph(dest: Path) -> Path:
     """A copy of the real graph with only a selection of the imported sayings, and
-    ``variants/motifs.ttl`` cut down to the selected sayings' links and motifs."""
+    ``variants/motifs.ttl`` cut down to the selected sayings' links and motifs, and to the
+    ``:contradictsMotif`` links between those motifs."""
     sayings_dir = GRAPH_DIR / "sayings"
     imported = {p.stem: p for p in sayings_dir.glob("*/*.ttl")}
     motifs_file = GRAPH_DIR / "variants" / "motifs.ttl"
@@ -38,8 +43,8 @@ def make_small_graph(dest: Path) -> Path:
     for saying, motif in links:
         motifs_of.setdefault(saying, set()).add(motif)
         members.setdefault(motif, set()).add(saying)
-    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, ANDERS, RED_SKY}
-    for anchor in (KYNDELSMASS, KYNDELSMASS_WINTER, ANDERS):
+    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, ANDERS, RED_SKY, WOLF, FLAX_GOOD, FLAX_POOR}
+    for anchor in (KYNDELSMASS, KYNDELSMASS_WINTER, ANDERS, WOLF, FLAX_GOOD, FLAX_POOR):
         for motif in motifs_of.get(anchor, ()):
             chosen |= members[motif]
     topic = re.search(r':hasTopic ("[^"]*"@en)', imported[SJUSOVARE].read_text(encoding="utf-8")).group(1)
@@ -65,7 +70,10 @@ def make_small_graph(dest: Path) -> Path:
     out = [head.rstrip("\n") + "\n"]
     for block in blocks:
         block = block.strip("\n")
-        if block.startswith("motif:"):
+        if " :contradictsMotif " in block:
+            out.append("\n".join(line for line in block.splitlines()
+                                 if set(re.findall(r"motif:(\S+)", line)) <= kept_motifs) + "\n")
+        elif block.startswith("motif:"):
             if block.split()[0][len("motif:"):] in kept_motifs:
                 out.append(block + "\n")
         else:

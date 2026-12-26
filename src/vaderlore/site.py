@@ -35,7 +35,7 @@ from rdflib.namespace import DCTERMS, PROV, SKOS
 from rdflib.term import Node
 
 from vaderlore.check import check_graph
-from vaderlore.graph import GRAPH_DIR, REPO_ROOT, LoadedGraph, load, sharing_topic, variants_of, verdicts_of, vocab
+from vaderlore.graph import GRAPH_DIR, REPO_ROOT, LoadedGraph, contradicting_motifs, load, sharing_topic, variants_of, verdicts_of, vocab
 
 # The Swedish name: "folktro" replaces "lore" in Swedish (builder, 2026-12-24).
 SITE_NAME = "Väderfolktro & väderhistoria"
@@ -220,11 +220,16 @@ class Site:
         self.ours_agent = URIRef(self.base + "agent/vaderlore")
         self.claude = URIRef(self.base + "agent/claude")
         # Sayings with at least one verdict, and by motif, for the "a variant has been
-        # assessed" line on the other sayings of the motif (story 4.1).
+        # assessed" line on the other sayings of the motif (story 4.1). Sayings that share
+        # only an image or advice may predict something else, so those motifs do not count
+        # (story 3.6); a motif with no kind yet does.
+        not_predictions = {URIRef(self.base + f"motif-kind/{k}") for k in ("image", "advice")}
         self.assessed = {s for s in self.sayings if verdicts_of(self.g, s, self.base)}
         self.assessed_by_motif: dict[Node, set[Node]] = {}
         for s in self.assessed:
             for m in self.g.objects(s, self.v.hasMotif):
+                if self.g.value(m, self.v.hasMotifKind) in not_predictions:
+                    continue
                 self.assessed_by_motif.setdefault(m, set()).add(s)
         self.page_set = self.saying_set | self.event_set
         for node in self.sayings + self.events:
@@ -608,23 +613,44 @@ class Site:
 
     def variants(self, saying: Node) -> str:
         """The saying's variants (FR-CNT-04): for each of its motifs, the motif's Swedish
-        label and the other sayings of that motif (story 3.2); then any sayings linked by
-        :variantOf that no motif already shows."""
+        label and kind, the other sayings of that motif (story 3.2) and the sayings of any
+        motif that contradicts it (story 3.6); then any sayings linked by :variantOf that no
+        motif already shows."""
         g, v = self.g, self.v
         blocks, shown = [], {saying}
         motifs = sorted(g.objects(saying, v.hasMotif), key=lambda m: (self.label(m), str(m)))
         for motif in motifs:
-            others = sorted((x for x in g.subjects(v.hasMotif, motif) if x in self.saying_set and x != saying),
-                            key=self._variant_key)
-            if others:
+            others = self.motif_sayings(motif, saying)
+            opposed = self.contradictions(motif, saying)
+            if others or opposed:
                 shown |= set(others)
-                blocks.append(f'<p class="motif">Motiv: {self.label(motif)}</p>\n'
-                              + self.ul([self.variant_html(x) for x in others]))
+                blocks.append(f'<p class="motif">Motiv: {self.motif_html(motif)}</p>\n'
+                              + self.ul([self.variant_html(x) for x in others]) + opposed)
         plain = sorted((x for x in variants_of(g, saying, self.base) if x in self.saying_set and x not in shown),
                        key=self._variant_key)
         if plain:
             blocks.append(self.ul([self.variant_html(x) for x in plain]))
         return self.section("Varianter", "".join(blocks))
+
+    def motif_sayings(self, motif: Node, saying: Node) -> list[Node]:
+        """The motif's sayings other than ``saying``, Swedish first."""
+        return sorted((x for x in self.g.subjects(self.v.hasMotif, motif) if x in self.saying_set and x != saying),
+                      key=self._variant_key)
+
+    def motif_html(self, motif: Node) -> str:
+        """The motif's Swedish label and, when it has one, its kind."""
+        kind = self.g.value(motif, self.v.hasMotifKind)
+        return self.label(motif) + (f' <span class="meta">({self.label(kind)})</span>' if kind is not None else "")
+
+    def contradictions(self, motif: Node, saying: Node) -> str:
+        """The motifs that contradict ``motif`` (story 3.6), each with links to its sayings."""
+        out = ""
+        for other in sorted(contradicting_motifs(self.g, motif, self.base), key=lambda m: (self.label(m), str(m))):
+            sayings = self.motif_sayings(other, saying)
+            if sayings:
+                out += (f'<p class="contradicts">Andra sade tvärtom: {self.motif_html(other)}</p>\n'
+                        + self.ul([self.variant_html(x) for x in sayings]))
+        return out
 
     def variant_html(self, node: Node) -> str:
         """A variant: its original wording (linked), its language and its Swedish translation."""

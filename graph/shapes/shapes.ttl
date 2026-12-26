@@ -19,7 +19,8 @@
 # whose :hasText is not Swedish needs exactly one :swedishText @sv and :translatedBy; an
 # attestation no longer needs one (an existing attestation translation stays valid). Variant
 # groups are motifs: every :hasMotif points to a declared :Motif, and every :Motif has a
-# Swedish label.
+# Swedish label. Story 3.6: a motif has at most one :hasMotifKind, from the scheme in
+# graph/schemes/motifs.ttl, and :contradictsMotif points only to a declared :Motif.
 #
 # Story 2.4 adds FR-HIS-02 (an event's date with exactly one precision and a calendar),
 # FR-HIS-06 (one or more evidence types from the scheme), FR-KG-10 / INV-1 (an event names
@@ -55,6 +56,7 @@
 @prefix precision: <https://example.org/vaderlore/precision/> .
 @prefix evidence: <https://example.org/vaderlore/evidence-type/> .
 @prefix calendar: <https://example.org/vaderlore/calendar/> .
+@prefix motif-kind: <https://example.org/vaderlore/motif-kind/> .
 @prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix agent:  <https://example.org/vaderlore/agent/> .
 
@@ -165,7 +167,8 @@ shape:SayingShape
         sh:message "A :hasMotif value must be a declared :Motif (FR-CNT-04)."@en
     ] .
 
-# A motif names the prediction its sayings share, in Swedish (FR-CNT-04, story 3.2).
+# A motif names the prediction, image or advice its sayings share, in Swedish (FR-CNT-04,
+# stories 3.2 and 3.6).
 shape:MotifShape
     a sh:NodeShape ;
     sh:targetClass :Motif ;
@@ -173,7 +176,16 @@ shape:MotifShape
         sh:path rdfs:label ;
         sh:qualifiedValueShape [ sh:datatype rdf:langString ; sh:languageIn ( "sv" ) ] ;
         sh:qualifiedMinCount 1 ;
-        sh:message "A :Motif needs a Swedish rdfs:label @sv naming what its sayings predict (FR-CNT-04)."@en
+        sh:message "A :Motif needs a Swedish rdfs:label @sv naming what its sayings share (FR-CNT-04)."@en
+    ] , [
+        sh:path :hasMotifKind ;
+        sh:maxCount 1 ;
+        sh:in ( motif-kind:prediction motif-kind:image motif-kind:advice ) ;
+        sh:message "A :Motif has at most one :hasMotifKind, from the three motif kinds (FR-CNT-04)."@en
+    ] , [
+        sh:path :contradictsMotif ;
+        sh:class :Motif ;
+        sh:message "A :contradictsMotif value must be a declared :Motif (FR-CNT-04)."@en
     ] .
 
 # A saying whose wording is not Swedish carries its Swedish translation as a literal of its

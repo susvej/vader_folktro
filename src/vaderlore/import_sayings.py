@@ -8,9 +8,10 @@ Reads ``sayings.jsonl`` (spike 6, one row per attestation; read only) and writes
   saying with its Swedish translation (``:swedishText``, ``:translatedBy agent:claude``),
   read from ``digests/translations-*.jsonl`` in the spike 6 run folder;
 * ``graph/variants/motifs.ttl``: the motifs (story 3.2): one ``:Motif`` with a Swedish
-  label per variant group in ``digests/variants-*.jsonl`` (dated sayings, grouped by what
-  they predict) and per spike 6 motif of undated sayings, and one ``:hasMotif`` per member
-  saying. Variants of a saying are the other sayings of its motif(s);
+  label per variant group in ``digests/variants-*.jsonl`` (dated sayings, grouped by the
+  prediction, image or advice they share) and per spike 6 motif of undated sayings, and one
+  ``:hasMotif`` per member saying. Variants of a saying are the other sayings of its
+  motif(s). A group may state its motif's kind and the motifs that contradict it (story 3.6);
 * ``graph/sources/<source>.ttl``: one file per source the sayings come from;
 * ``graph/sayings/sv/import-report.md`` and ``graph/sayings/import-report-other-languages.md``:
   counts per source, the rows left out and why, and the resolution rules used.
@@ -463,24 +464,30 @@ def read_translations(digests: Path) -> dict[tuple[str, str], str]:
 
 
 _MOTIF_ID = re.compile(r"^[a-z0-9][a-z0-9-]{0,62}$")
+PREDICTION = "prediction"
+MOTIF_KINDS = (PREDICTION, "image", "advice")  # graph/schemes/motifs.ttl
 
 
 @dataclass(frozen=True)
 class VariantGroup:
-    """Sayings that predict the same thing, grouped across languages, Swedish included
-    (story 3.2; ``digests/variants-*.jsonl``). Each group is one motif: a stable id and a
-    Swedish label naming the prediction."""
+    """Sayings that share a prediction, an image or advice, grouped across languages,
+    Swedish included (story 3.2; ``digests/variants-*.jsonl``). Each group is one motif: a
+    stable id, a Swedish label and, since story 3.6, an optional kind and the ids of the
+    motifs that contradict it."""
     file: str
     motif: str
     anchor: str
     label: str
     unique_ids: tuple[str, ...]
+    kind: str | None = None
+    contradicts: tuple[str, ...] = ()
 
 
 def read_variant_groups(digests: Path) -> list[VariantGroup]:
     """The variant groups. Raises on a missing or malformed motif id, a motif id used
-    twice, or a missing label."""
-    groups, seen = [], {}
+    twice, a missing label, an unknown kind, or a contradiction that is not between two
+    different prediction motifs of the digests."""
+    groups, seen, lines = [], {}, []
     for path in sorted(digests.glob("variants-*.jsonl")):
         for n, entry in enumerate(read_rows(path), 1):
             motif, label = entry.get("motif") or "", (entry.get("label") or "").strip()
@@ -490,8 +497,27 @@ def read_variant_groups(digests: Path) -> list[VariantGroup]:
                 raise ValueError(f"{path.name}:{n}: motif id {motif!r} also used in {seen[motif]}")
             if not label:
                 raise ValueError(f"{path.name}:{n}: motif {motif!r} has no Swedish label")
+            kind, contradicts = entry.get("kind"), entry.get("contradicts", [])
+            if "kind" in entry and kind not in MOTIF_KINDS:
+                raise ValueError(f"{path.name}:{n}: motif {motif!r} has unknown kind {kind!r}; known: {', '.join(MOTIF_KINDS)}")
+            if not isinstance(contradicts, list):
+                raise ValueError(f"{path.name}:{n}: motif {motif!r}: contradicts must be a list of motif ids")
             seen[motif] = path.name
-            groups.append(VariantGroup(path.name, motif, entry.get("anchor", ""), label, tuple(entry["unique_ids"])))
+            lines.append(n)
+            groups.append(VariantGroup(path.name, motif, entry.get("anchor", ""), label, tuple(entry["unique_ids"]),
+                                       kind, tuple(contradicts)))
+    kinds = {g.motif: g.kind for g in groups}
+    for n, g in zip(lines, groups):
+        for target in g.contradicts:
+            if target not in kinds:
+                problem = "which is not a motif in the digests"
+            elif target == g.motif:
+                problem = "which is itself"
+            elif not g.kind == kinds[target] == PREDICTION:
+                problem = f"but both must have the kind {PREDICTION!r} (they have {g.kind!r} and {kinds[target]!r})"
+            else:
+                continue
+            raise ValueError(f"{g.file}:{n}: motif {g.motif!r} contradicts {target!r}, {problem}")
     return groups
 
 
@@ -902,6 +928,7 @@ class Motif:
     label: str  # Swedish
     origin: str  # "group" (digests/variants-*.jsonl) or "spike6" (a spike 6 motif of undated sayings)
     members: list[str]  # saying IDs, sorted
+    kind: str | None = None  # one of MOTIF_KINDS
 
 
 @dataclass
@@ -909,6 +936,7 @@ class Motifs:
     motifs: list[Motif]
     groups_read: int
     not_imported: int  # group members that are not imported sayings (figurative or from a source not cleared)
+    contradictions: list[tuple[str, str]] = field(default_factory=list)  # motif id pairs, each once, sorted
 
     @property
     def links(self) -> int:
@@ -936,7 +964,10 @@ def build_motifs(sayings: list[Saying], groups: list[VariantGroup], known_uids: 
         members = sorted({s.id for u in g.unique_ids for s in by_uid.get(u, [])})
         not_imported += sum(1 for u in set(g.unique_ids) if u not in by_uid)
         if len(members) > 1:
-            motifs.append(Motif(g.motif, g.label, "group", members))
+            motifs.append(Motif(g.motif, g.label, "group", members, g.kind))
+    written = {m.id for m in motifs}
+    contradictions = sorted({(min(g.motif, t), max(g.motif, t)) for g in groups for t in g.contradicts
+                             if g.motif in written and t in written})
     in_group = {sid for m in motifs for sid in m.members}
     by_spike6: dict[str, set[str]] = defaultdict(set)
     for s in sayings:
@@ -953,24 +984,31 @@ def build_motifs(sayings: list[Saying], groups: list[VariantGroup], known_uids: 
     if unlabelled:
         raise ValueError(f"{len(unlabelled)} spike 6 motif(s) of undated sayings need a Swedish label in "
                          f"digests/motif-labels-*.jsonl: {unlabelled}")
-    return Motifs(sorted(motifs, key=lambda m: m.id), len(groups), not_imported)
+    return Motifs(sorted(motifs, key=lambda m: m.id), len(groups), not_imported, contradictions)
 
 
 def motifs_turtle(v: Motifs) -> str:
     groups = sum(1 for m in v.motifs if m.origin == "group")
     head = (f"{GENERATED_32}\n"
-            "# Motifs (story 3.2), machine-made and not yet reviewed by a person. A motif is one\n"
-            "# prediction that several sayings state, in any language; each member saying has one\n"
-            "# :hasMotif link to it, and a saying's variants are the other sayings of its motif(s).\n"
+            "# Motifs (story 3.2), machine-made. A motif is one prediction, image or piece of advice\n"
+            "# that several sayings share, in any language; each member saying has one :hasMotif link\n"
+            "# to it, a saying may have several, and its variants are the other sayings of its motif(s).\n"
             "# How they were made: Claude grouped the dated and weekday sayings (day, movable feast or\n"
             "# weekday, month, season) of every language, Swedish included, by what they predict, and\n"
             "# wrote each group's Swedish label (research/content-volume/digests/variants-*.jsonl).\n"
+            "# Story 3.6: the Candlemas motifs (kyndelsmass-*) are corrected after the owner's notes and\n"
+            "# have a :hasMotifKind; :contradictsMotif is symmetric and written once per pair. The\n"
+            "# other motifs have no kind yet and are not reviewed by a person.\n"
             "# Undated sayings in no group keep their spike 6 motif (motif_id in\n"
             f"# {INPUT_LABEL}). {len(v.motifs)} motifs ({groups} from groups,\n"
             f"# {len(v.motifs) - groups} from spike 6), {v.links} :hasMotif links.\n\n")
-    out = head + PREFIXES + "@prefix motif:       <https://example.org/vaderlore/motif/> .\n"
+    out = head + PREFIXES + ("@prefix motif:       <https://example.org/vaderlore/motif/> .\n"
+                             "@prefix motif-kind:  <https://example.org/vaderlore/motif-kind/> .\n")
     for m in v.motifs:
-        out += f"\nmotif:{m.id}\n    a :Motif ;\n    rdfs:label {lit(m.label)} .\n"
+        kind = f" ;\n    :hasMotifKind motif-kind:{m.kind}" if m.kind else ""
+        out += f"\nmotif:{m.id}\n    a :Motif ;\n    rdfs:label {lit(m.label)}{kind} .\n"
+    if v.contradictions:
+        out += "\n" + "".join(f"motif:{a} :contradictsMotif motif:{b} .\n" for a, b in v.contradictions)
     links = sorted((sid, m.id) for m in v.motifs for sid in m.members)
     out += "\n" + "".join(f"saying:{sid} :hasMotif motif:{mid} .\n" for sid, mid in links)
     return out
@@ -1103,6 +1141,8 @@ def report_other(result: Result, motifs: Motifs | None = None) -> str:
             f"{motifs.groups_read} variant groups, {len(motifs.motifs) - groups} spike 6 motifs of undated "
             f"sayings); {motifs.links} `:hasMotif` links; largest motif {motifs.largest} sayings; "
             f"{motifs.not_imported} group members not imported",
+            f"- Motifs with a kind (story 3.6): {sum(1 for m in motifs.motifs if m.kind)}; pairs of contradicting "
+            f"motifs: {len(motifs.contradictions)}",
         ]
     lines += ["", "| source | attestations | sayings (as primary source) |", "|---|---|---|"]
     for src in sorted(per_source):
@@ -1144,7 +1184,8 @@ def report_other(result: Result, motifs: Motifs | None = None) -> str:
         "except for the later or other texts Hellmann quotes in his introduction (spike 6 note \"not the 1508 "
         "print\"), which get the facsimile's year, 1896.",
         "- Variants: one `:Motif` (Swedish label) per variant group of `digests/variants-*.jsonl` and per spike 6 "
-        "motif shared by undated sayings; one `:hasMotif` per member saying. No pairwise `:variantOf`.",
+        "motif shared by undated sayings; one `:hasMotif` per member saying. No pairwise `:variantOf`. A motif is a "
+        "shared prediction, image or piece of advice; a saying may have several.",
         "",
     ]
     return "\n".join(lines)

@@ -115,6 +115,15 @@ def variants_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[UR
     return {v for v in found if isinstance(v, URIRef)}
 
 
+def contradicting_motifs(graph: Graph, motif: URIRef, base: str | None = None) -> set[URIRef]:
+    """The motifs that contradict ``motif``, honouring the symmetry of ``:contradictsMotif``
+    (FR-CNT-04): one asserted direction is enough, as in ``variants_of``."""
+    contradicts = vocab(base).contradictsMotif
+    found = set(graph.objects(motif, contradicts)) | set(graph.subjects(contradicts, motif))
+    found.discard(motif)
+    return {m for m in found if isinstance(m, URIRef)}
+
+
 def verdicts_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[URIRef]:
     """The verdicts on ``saying`` (``:hasTruthVerdict``): ours, external ones and others,
     each its own node with value, basis, attribution and date (FR-KG-05, FR-TST-11).

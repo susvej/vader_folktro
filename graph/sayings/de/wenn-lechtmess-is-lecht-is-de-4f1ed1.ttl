@@ -19,7 +19,7 @@ saying:wenn-lechtmess-is-lecht-is-de-4f1ed1
     a :Saying ;
     :hasID "wenn-lechtmess-is-lecht-is-de-4f1ed1"^^xsd:token ;
     :hasText "Wenn Lechtmess is lecht; is de Bûr 'n Knecht."@de ;
-    :swedishText "Är Kyndelsmäss ljus, är bonden en dräng."@sv ;
+    :swedishText "Är Kyndelsmäss ljus, får bonden ta tjänst som dräng."@sv ;
     :translatedBy agent:claude ;
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "sun, moon and stars"@en ;

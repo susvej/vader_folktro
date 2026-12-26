@@ -36,7 +36,7 @@ def build(out: Path, graph_dir: Path = GRAPH_DIR, shapes: Path | None = None) ->
     return main([str(graph_dir), "--shapes", str(shapes), "--out", str(out)])
 
 
-from conftest import KYNDELSMASS, KYNDELSMASS_WINTER, SJUSOVARE  # noqa: E402  (the small graph holds them)
+from conftest import FLAX_GOOD, FLAX_POOR, KYNDELSMASS, KYNDELSMASS_WINTER, SJUSOVARE, WOLF  # noqa: E402  (the small graph holds them)
 
 
 @pytest.fixture(scope="module")
@@ -449,6 +449,28 @@ def test_kyndelsmass_page_lists_english_german_and_french_variants_with_swedish(
     # and each variant's page lists this saying back (they share the motif)
     first = re.search(r'href="/(saying/[^"]+)"', items[0]).group(1)
     assert f'href="/saying/{KYNDELSMASS_WINTER}"' in read(site / first / "index.html")
+
+
+def _variants_section(page):
+    return read(page).split("<h2>Varianter</h2>", 1)[1].split("</section>", 1)[0]
+
+
+def test_wolf_page_lists_both_its_motifs_with_their_kind(site):
+    """FR-CNT-04 matrix row, several motifs (story 3.6)."""
+    section = _variants_section(site / "saying" / WOLF / "index.html")
+    for label, kind in (("klart och soligt väder ger dåligt år, mörkt väder ger gott år", "Förutsägelse"),
+                        ("hellre vargen i fållan, eller hustrun på bår, än sol", "Bild")):
+        assert f'<p class="motif">Motiv: Kyndelsmäss: {label} <span class="meta">({kind})</span></p>' in section
+
+
+def test_pages_of_contradicting_motifs_link_to_each_others_sayings(site):
+    """FR-CNT-04 matrix row, contradiction: asserted once, shown on both sides."""
+    for saying, other, outcome in ((FLAX_GOOD, FLAX_POOR, "dåligt"), (FLAX_POOR, FLAX_GOOD, "gott")):
+        section = _variants_section(site / "saying" / saying / "index.html")
+        opposed = section.split('<p class="contradicts">', 1)[1].split("<p ", 1)[0]
+        assert opposed.startswith(f"Andra sade tvärtom: Kyndelsmäss: solsken ger {outcome} lin ")
+        assert f'href="/saying/{other}"' in opposed and f'href="/saying/{saying}"' not in opposed
+    assert "Andra sade tvärtom" not in read(site / "saying" / WOLF / "index.html")
 
 
 def test_german_page_shows_original_and_swedish_translation(site):
