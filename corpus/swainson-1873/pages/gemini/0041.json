@@ -1,0 +1,16 @@
+{
+ "engine": "tesseract",
+ "lang": "eng",
+ "mean_conf": 92.0,
+ "fallback": "gemini refused the page (RECITATION); Tesseract text",
+ "page": 41,
+ "label": "41",
+ "image_url": "https://iiif.archive.org/image/iiif/3/handbookofweathe00swaiuoft%2Fhandbookofweathe00swaiuoft_jp2.zip%2Fhandbookofweathe00swaiuoft_jp2%2Fhandbookofweathe00swaiuoft_0041.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 230,
+  "wordlike": 0.995,
+  "odd_chars": 0.0008,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T21:05:00+00:00"
+}

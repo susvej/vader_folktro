@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1279,
+ "output_tokens": 378,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 150,
+ "label": "150",
+ "image_url": "https://iiif.archive.org/image/iiif/3/handbookofweathe00swaiuoft%2Fhandbookofweathe00swaiuoft_jp2.zip%2Fhandbookofweathe00swaiuoft_jp2%2Fhandbookofweathe00swaiuoft_0150.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 199,
+  "wordlike": 0.979,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T20:55:04+00:00"
+}

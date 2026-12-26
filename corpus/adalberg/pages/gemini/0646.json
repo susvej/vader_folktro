@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1293,
+ "output_tokens": 1693,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 646,
+ "label": "646",
+ "image_url": "commons:File:Samuel - Adalberg - Księga przysłów.djvu|page646-2400px",
+ "quality": {
+  "tokens": 642,
+  "wordlike": 0.956,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T18:12:13+00:00"
+}

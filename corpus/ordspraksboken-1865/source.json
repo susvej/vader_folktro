@@ -1,0 +1,15 @@
+{
+ "id": "ordspraksboken-1865",
+ "title": "Den svenska ordspråksboken, innehållande 3160 ordspråk (1865)",
+ "kind": "runeberg",
+ "ref": "dsordspr",
+ "lang": "sv",
+ "script": "antiqua",
+ "notes": "Project Runeberg proofread text (txtzip, per-page files). About 12 weather lore, about 30 weather-related entries.",
+ "sheet_row": "swedish-sayings-sources rank 4 [16]",
+ "pages": "",
+ "tesseract_lang": "",
+ "thinking": "",
+ "engine": "text",
+ "engine_note": "Text taken from the host's own text layer, not re-OCR'd. Added 2026-12-24 from the swedish-sayings-sources sweep."
+}

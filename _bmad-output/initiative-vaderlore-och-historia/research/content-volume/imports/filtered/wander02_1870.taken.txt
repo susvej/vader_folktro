@@ -1,0 +1,261 @@
+# Rows already extracted from wander02_1870.f.txt in spike 6 (source wander-1870-v2); do not take these again.
+# line | headword | entry | page | digest | text (as extracted)
+5 | Gregor | 2 | 71 | extract-wander-12.jsonl | Geht um Gregori der Wind, so geht er, bis Sanct-Jörgen (2. April) kimmt.
+7 | Gregor | 3 | 71 | extract-wander-12.jsonl | Greegöri: Plugh uun Eeerd an bööre, an at Faader skiöre (stütte), a Hingster fân a Stâl, an a Skel fân a Wâl, an a ual Wüffen fân a Aank, Jaler uun a Sköödang, Gêrs uun a Sprööd, Fask uun a Flood, Fögler unn a Logt, da spring arkên uun a bogt.
+11 | Gregor | 4 | 71 | extract-wander-12.jsonl | Gregori leggt die wilde Aant dat erste Ei.
+13 | Gregor | 5 | 71 | extract-wander-12.jsonl | Hat Gregorius grobes Wetter, so geht der Fuchs aus der Höhle; ist es aber schön, so lässt er sich noch vierzig Tage nicht sehn.
+15 | Gregor | 6 | 71 | extract-wander-12.jsonl | Noh Gregori bringt d' Byse d' Frucht i's Land und thuet's Heu d'rus.
+32 | Gregor | 9 | 72 | extract-wander-12.jsonl | Um Gregor kommt die Schwalbe vor.
+34 | Gregor | 10 | 72 | extract-wander-12.jsonl | Wenn a Gregori der Byswing geit, so geit er vierzig Tag.
+38 | Gregor | 12 | 72 | extract-wander-12.jsonl | Z' Drijöring1 muess da Wida schwör'n, dass a seinö Schefl ön Feld kan danörn.
+48 | Hagel | 1 | 136 | extract-wander-12.jsonl | Besser der Hagel im Feld als in der Küche.
+50 | Hagel | 2 | 136 | extract-wander-12.jsonl | Der Hagel macht ke Thüre, aber die's trift, arm.
+52 | Hagel | 3 | 136 | extract-wander-12.jsonl | Der Hagel macht wol arme Leute, aber keine Theuerung.
+56 | Hagel | 4 | 136 | extract-wander-12.jsonl | Der Hagel schlägt mehr frische Rosen ab als welke.
+58 | Hagel | 5 | 136 | extract-wander-12.jsonl | Einer ist des andern hagel worden.
+64 | Hagel | 6 | 136 | extract-wander-12.jsonl | Hagel bringt kei Thüri, aber hie und do Noth.
+66 | Hagel | 7 | 136 | extract-wander-12.jsonl | Hagel im Feld bringt Kält'.
+72 | Hagel | 8 | 136 | extract-wander-12.jsonl | Hagel und Brand segnet Gott mit milder Hand.
+75 | Hagel | 9 | 136 | extract-wander-12.jsonl | Man hat gut von Hagel und Schnee reden, wenn man hinter dem warmen Ofen sitzt.
+79 | Hagel | 10 | 136 | extract-wander-12.jsonl | 'S isch besser der Hagel schlot i's Feld, as i d' Chuchi.
+83 | Hagel | 11 | 136 | extract-wander-12.jsonl | Wenn der Hagel alles erschlagen hat, ist das Wetterläuten zu spät.
+85 | Hagel | 12 | 136 | extract-wander-12.jsonl | Wenn der Hagel in die Küche schlägt, dann hat es allenthalben getroffen.
+87 | Hagel | 13 | 136 | extract-wander-12.jsonl | Wenn der Hagel in die Küche schlägt, so schlägt er ins ganze Haus.
+113 | Herbst | 1 | 269 | extract-wander-12.jsonl | Auf schönen Herbst pflegt ein windiger, auf einen warmen und feuchten ein langwieriger Winter zu folgen.
+115 | Herbst | 2 | 269 | extract-wander-12.jsonl | Auf warmen Herbst folgt meist langer Winter.
+117 | Herbst | 3 | 269 | extract-wander-12.jsonl | Den Herwest säget me: Fohrmann, föhr tau, morgen wêrd et schlimmer; dat Fröijohr säget me: Fohrmann, halt inne, morgen wêrd et better.
+137 | Herbst | 10 | 269 | extract-wander-12.jsonl | Im Herbst viel Nebel, im Winter viel Schnee.
+143 | Herbst | 13 | 269 | extract-wander-12.jsonl | Ist der Herbst hell und klar, ist zu hoffen ein fruchtbar Jahr.
+145 | Herbst | 14 | 269 | extract-wander-12.jsonl | Ist im Herbst das Wetter hell, so bringt 's Wind im Winter schnell.
+147 | Herbst | 15 | 269 | extract-wander-12.jsonl | Ist im Herbst das Wetter schön, wird im Winter Sturmwind wehn.
+155 | Herbst | 18 | 269 | extract-wander-12.jsonl | Uff e länge milde Herbst chumt e länge ruche Früelig.
+157 | Herbst | 19 | 269 | extract-wander-12.jsonl | Warmer, feuchter Herbst, langer Winter; heller Herbst, windiger Winter.
+159 | Herbst | 20 | 269 | extract-wander-12.jsonl | Wenn im Herbst feist sind Dachs' und Hasen, so kommt ein kalter Winter geblasen.
+165 | Herbst | 23 | 269 | extract-wander-12.jsonl | Wo (wie, je) drööger'n Häärwst, wo köller'n Winter, wo bäter Joahr.
+188 | Heumonat | - | 323 | extract-wander-12.jsonl | Fault im Heumonat eine Bürde Heu, so wächst eine Fahrt Trauben zu.
+210 | Himmel | 6 | 329 | extract-wander-12.jsonl | Auf heitern Himmel und lachende Frauen ist nicht zu bauen.
+214 | Himmel | 7 | 329 | extract-wander-12.jsonl | Aus hellem Himmel blitzt es nicht.
+218 | Himmel | 8 | 329 | extract-wander-12.jsonl | Bei heiterm Himmel sieht man keinen Stern.
+220 | Himmel | 9 | 329 | extract-wander-12.jsonl | Bei heiterm Himmel und Sonnenschein ist gut fröhlich sein.
+259 | Himmel | 22 | 329 | extract-wander-12.jsonl | Der Himmel gibt den Winter nach den Kleidern.
+314 | Himmel | 37 | 330 | extract-wander-12.jsonl | Der Himmel ist nicht immer heiter (blau).
+352 | Himmel | 45 | 330 | extract-wander-12.jsonl | Der Himmel ist zu klar, als dass es morgen sollte Reichsthaler regnen.
+387 | Himmel | 57 | 330 | extract-wander-12.jsonl | Ein milder Himmel macht Seele und Körper frisch.
+409 | Himmel | 63 | 330 | extract-wander-12.jsonl | Es sieht mancher gen Himmel und weiss nicht, wie 's Wetter werden wird.
+435 | Himmel | 73 | 330 | extract-wander-12.jsonl | Heiterer Himmel, geschrumpftes Obst und geschminkte Frauen sind nicht von langer Dauer.
+439 | Himmel | 74 | 330 | extract-wander-12.jsonl | Heiterm Himmel und lachenden Frauen ist nicht zu trauen.
+441 | Himmel | 75 | 330 | extract-wander-12.jsonl | Heitern Himmel und helle Gesichter liebt jedermann.
+486 | Himmel | 86 | 331 | extract-wander-12.jsonl | Ist der Himmel roth am Abend und weiss am Morgen, so darf der Pilger nicht für gut Wetter sorgen.
+494 | Himmel | 88 | 331 | extract-wander-12.jsonl | Je milder der Himmel, je süsser der Wein.
+498 | Himmel | 90 | 331 | extract-wander-12.jsonl | Kein Himmel ohne Wolken.
+500 | Himmel | 91 | 331 | extract-wander-12.jsonl | Klarem himel vnd lachenden hern sol niemant trawen.
+504 | Himmel | 93 | 331 | extract-wander-12.jsonl | Liesse der Himmel nicht Wasser regnen, so wäre kein Wein.
+691 | Himmel | 145 | 332 | extract-wander-12.jsonl | Wenn der Himmel heiter ist, singen alle Vögel.
+695 | Himmel | 146 | 332 | extract-wander-12.jsonl | Wenn der Himmel lange blau gewesen, freut man sich auch über eine trübe Wolke.
+697 | Himmel | 147 | 332 | extract-wander-12.jsonl | Wenn der Himmel Milch regnen liesse, so würden nur die Reichen Krüge zum Füllen haben.
+703 | Himmel | 150 | 332 | extract-wander-12.jsonl | Wenn der Himmel sich umwölkt, nimmt der Kluge den Mantel um.
+709 | Himmel | 152 | 332 | extract-wander-12.jsonl | Wenn der Himmel trüb ist, sieht man keinen Stern.
+719 | Himmel | 155 | 332 | extract-wander-12.jsonl | Wenn sich der Himmel wülket, so wil es regnen.
+1186 | Himmelfahrt | 1 | 335 | extract-wander-12.jsonl | Gröst Himmelfahrt e Bûr den Pölz verwahrt, up Johanni titt hei em an.
+1192 | Himmelfahrt | 3 | 335 | extract-wander-12.jsonl | Himmelfahrt Mariä Sonnenschein bringt guten Wein.
+1196 | Himmelfahrt | 5 | 335 | extract-wander-12.jsonl | To Himmelfahrt Pelz onn Handschke verwohrt; to Johann töh se wedder an.
+1200 | Himmelfahrt | 6 | 335 | extract-wander-12.jsonl | Zu Himmelfahrt Sonnenschein bringt viel guten Wein.
+1211 | Hitze | 1 | 349 | extract-wander-12.jsonl | Auf grosse Hitze grosse Kälte.
+1215 | Hitze | 2 | 349 | extract-wander-12.jsonl | Auf Hitz' und Regen folgt Gottes Segen.
+1251 | Hitze | 16 | 349 | extract-wander-12.jsonl | Hitz' um Sanct-Dominicus (4. August) ein strenger Winter folgen muss.
+1272 | Hitze | 21 | 350 | extract-wander-12.jsonl | Wer nicht will in der Hitze arbeiten, muss in der Kälte Hunger leiden.
+1308 | Hornung | 1 | 399 | extract-wander-12.jsonl | Beim warmen Hornung spar' das Futter, denn gern wird dann die Ostern weiss und holt der Senn' zu seiner Butter ganz nah statt Wasser Schnee und Eis.
+1310 | Hornung | 2 | 399 | extract-wander-12.jsonl | Das He'nl soll mit Saus und Braus eingehen.
+1312 | Hornung | 3 | 399 | extract-wander-12.jsonl | De Häring schleit möt em Zagel op't Iis.
+1316 | Hornung | 4 | 399 | extract-wander-12.jsonl | Der Horner hett mit eme hörnige Schnabel cho und mit eme guldige Wedel goh.
+1320 | Hornung | 5 | 399 | extract-wander-12.jsonl | Der Hörning macht den Zagel kraus.
+1322 | Hornung | 6 | 399 | extract-wander-12.jsonl | Der Hornung macht Dreck und März holt ihn weg.
+1326 | Hornung | 7 | 399 | extract-wander-12.jsonl | Der Hornung muss die Hörner abstossen.
+1328 | Hornung | 8 | 399 | extract-wander-12.jsonl | Der kleine Horn hat grossen Grimm.
+1332 | Hornung | 9 | 399 | extract-wander-12.jsonl | Der kleine Horn1 spricht zum grossen (Januar): Hätt' ich die Macht wie du, ich liess erfrieren das Kalb in der Kuh.
+1338 | Hornung | 10 | 399 | extract-wander-12.jsonl | Der kleine Horn spricht zum grossen: Ich wollte, wär' mir deine Macht beschieden, recht vorne frieren, hinten aber sieden.
+1340 | Hornung | 11 | 399 | extract-wander-12.jsonl | Der kleine Horn und der Mai sind keine Nachbarn.
+1342 | Hornung | 12 | 399 | extract-wander-12.jsonl | Der kleine Hornung ist der schlimmste.
+1344 | Hornung | 13 | 399 | extract-wander-12.jsonl | Ein kurzer Hornung, sagt der Bauer, ist gemeiniglich ein Lauer.
+1348 | Hornung | 14 | 399 | extract-wander-12.jsonl | Es ist nünt, wenn's im Hornung nit stürmt, dass em Stier de Hörner im Kopf gewackelt.
+1350 | Hornung | 15 | 399 | extract-wander-12.jsonl | Friert es nicht im Hornung ein, wird's ein schlechtes Kornjahr sein.
+1352 | Hornung | 16 | 399 | extract-wander-12.jsonl | Geht's He'nl ein mit Saus und Braus, so haldens Mann und Ross leicht aus; geht's aber ein im Gstül, so hab'n Ross und Mann nöd vil.
+1359 | Hornung | 17 | 400 | extract-wander-12.jsonl | Gibt's im Herndl ein Tröpfl, gibt's im Mai ein Schöpfl.
+1363 | Hornung | 18 | 400 | extract-wander-12.jsonl | Horings Floth (Regen) heft en sülbern Hoth (Segen).
+1365 | Hornung | 19 | 400 | extract-wander-12.jsonl | Hornung hell und klar, gibt ein gut Flachsjahr.
+1367 | Hornung | 20 | 400 | extract-wander-12.jsonl | Hornung und Jenner haben Muth, leeren Kästen und Scheuern, oder füllen sie gut.
+1369 | Hornung | 21 | 400 | extract-wander-12.jsonl | Im Horner soll's stürmen, dass dem Stier die Hörner im Kopf gnappen1.
+1373 | Hornung | 22 | 400 | extract-wander-12.jsonl | Im Hornig gseht m' liaber a Wolf cho, weder a Ma oni Chutta.
+1375 | Hornung | 23 | 400 | extract-wander-12.jsonl | Im Hornung hat's der Bauer lieber, wenn ihm der Wolf zum Fenster hineinscheint als die Sonne.
+1377 | Hornung | 24 | 400 | extract-wander-12.jsonl | Im Hornung sieht der Bauer lieber einen hungrigen Wolf als einen Mann im Hemde auf dem Felde arbeiten.
+1379 | Hornung | 25 | 400 | extract-wander-12.jsonl | Kimt's He'nl mit Saus und Braus, Bauer, trag's Urás aus'n Haus; kimt's aba ganz stül, lass's drob nàt in da Dül.
+1383 | Hornung | 26 | 400 | extract-wander-12.jsonl | Kimt's He'nl sanft und gstül, mues mer s' Uras sauba zsam puza und affötragn ö d' Dül; kimt's awa mit Wind und Wah', de'f ma 's Uras in'astr'an.
+1385 | Hornung | 27 | 400 | extract-wander-12.jsonl | Linder Hornung ist ein Lauer, sagt der Bauer.
+1387 | Hornung | 28 | 400 | extract-wander-12.jsonl | Me g'seht im Horner lieber e Wolf umm laufe- n as e Ma ohni Chittel.
+1389 | Hornung | 29 | 400 | extract-wander-12.jsonl | Nimmt der Hornung Schnee und Eis, verdient der nächste Mai den Preis.
+1391 | Hornung | 30 | 400 | extract-wander-12.jsonl | Oen He'nl vül Tröpfl, ön Moa vül Knöpfl.
+1397 | Hornung | 32 | 400 | extract-wander-12.jsonl | Spielen im Hornung die Mücken, baut der März uns Brücken.
+1399 | Hornung | 33 | 400 | extract-wander-12.jsonl | Wan's He'nl den Gwalt het als da Jena (Janner), so that's s' Kaib'l ö da Kuah d'abrena.
+1401 | Hornung | 34 | 400 | extract-wander-12.jsonl | Wan 's He'nl kimt mit Saus und Braus, Baur' kim mit'n Pflueg heraus; wan 's ab'a kimt ö d' a Gstül, Mensch'a, tragt 's Ura's affö ö d' Dül.
+1403 | Hornung | 35 | 400 | extract-wander-12.jsonl | Was der Hornung nicht will, das nimmt der April.
+1405 | Hornung | 36 | 400 | extract-wander-12.jsonl | Wenn der Hornung gar zu gnädig, der März alsdann zu Frost erbötig.
+1407 | Hornung | 37 | 400 | extract-wander-12.jsonl | Wenn der Hornung kein Fieber macht, liefert März gar manche Schlacht.
+1411 | Hornung | 38 | 400 | extract-wander-12.jsonl | Wenn der Hornung nicht wintert, so kommt Kälte nach Ostern.
+1413 | Hornung | 39 | 400 | extract-wander-12.jsonl | Wenn im Horner d' Mügge fliege, muss im März der Schlitte gige.
+1415 | Hornung | 40 | 400 | extract-wander-12.jsonl | Wenn im Hornung die Mücken (Schnaken) geigen, müssen sie im Märzen schweigen.
+1417 | Hornung | 41 | 400 | extract-wander-12.jsonl | Wenn im Hornung die Mücken schwärmen, muss man im März den Ofen (die Ohren) wärmen.
+1420 | Hornung | 42 | 400 | extract-wander-12.jsonl | Wenn im Hornung schwärmen die Mücken, musst dich im März zum Ofen bücken.
+1422 | Hornung | 43 | 400 | extract-wander-12.jsonl | Wenn's der Hornung gnädig macht, bringt der Lenz (Mai) den Frost bei Nacht.
+1446 | Jakob | 6 | 506 | extract-wander-12.jsonl | Ist's vor Sanct Jakob drei Tage schön, so wird gut Korn gerathen auf die Böhn; so's aber an diesem Tag regnen wird, das Erdreich wenig Korn gebiert.
+1448 | Jakob | 7 | 506 | extract-wander-12.jsonl | Ist's zu Jakob dürr, geht der Winter ins Geschirr.
+1461 | Jakob | 10 | 507 | extract-wander-12.jsonl | Sanct Jakob bringt de Schnite, das Wetter wüthe wie es wüthe.
+1475 | Jakob | 15 | 507 | extract-wander-12.jsonl | Wenn Sanct Jakob machet Frunt, wächst dem Frosche zu der Mund.
+1477 | Jakob | 16 | 507 | extract-wander-12.jsonl | Wenn Sanct Jakob regnet, so zeigt's warm' und feuchte Zeit; scheint die Sonn' und regnet, so hab' kein Leid.
+1479 | Jakob | 17 | 507 | extract-wander-12.jsonl | Wenn Sanct Jakob regnet, wirst du mit wenig Korn gesegnet.
+1534 | Jakobi | 2 | 507 | extract-wander-12.jsonl | An Jakobi verwächst dem Frosch das Maul.
+1536 | Jakobi | 3 | 507 | extract-wander-12.jsonl | Fällt vor Jakobi die Blüte vom Kartoffelkraut, so werden keine guten Knollen gebaut.
+1538 | Jakobi | 4 | 507 | extract-wander-12.jsonl | Ist Jakobi hell und warm, friert man Weihnacht bis in Darm.
+1540 | Jakobi | 5 | 507 | extract-wander-12.jsonl | Ist's zu Jakobi hell und warm, macht zu Weihnachten der Ofen arm.
+1542 | Jakobi | 6 | 507 | extract-wander-12.jsonl | Jakobi klar und rein, wird Christfest kalt und frostig sein.
+1547 | Jakobi | 8 | 507 | extract-wander-12.jsonl | Jakobi Regen verderft Beeren, Schope un Summerbroke.
+1551 | Jakobi | 10 | 507 | extract-wander-12.jsonl | So warm Jakobi, so warm Weihnachten.
+1559 | Jakobi | 13 | 507 | extract-wander-12.jsonl | Warme (helle) Jakobi, kalte Weihnachten.
+1563 | Jakobi | 14 | 507 | extract-wander-12.jsonl | Wenn es um Jakobi regnet, werden wir nicht mit Eicheln gesegnet.
+1565 | Jakobi | 15 | 507 | extract-wander-12.jsonl | Wenn Jakobi an den Wolken rüttelt, er auch brav die Eicheln schüttelt.
+1569 | Jakobi | 17 | 507 | extract-wander-12.jsonl | Wenn Jakobi tagt, werden die jungen Störche vom Neste gejagt.
+1571 | Jakobi | 18 | 507 | extract-wander-12.jsonl | Wenn's Jakobi regnet, ist der Most nicht sehr gesegnet.
+1575 | Jakobi | 19 | 507 | extract-wander-12.jsonl | Wie vor Jakobi der Vormittag ist, so ist das Wetter vor Weihnacht.
+1581 | Januar (Jänner) | 1 | 508 | extract-wander-12.jsonl | Ach, lieber Jänner, sei doch recht kalt und mach' einen Fenner bei Jung und Alt.
+1583 | Januar (Jänner) | 2 | 508 | extract-wander-12.jsonl | Am zehnten Jänner Sonnenschein bringt viel Korn und Wein.
+1585 | Januar (Jänner) | 3 | 508 | extract-wander-12.jsonl | Der Jänner ist ein Holzverbrenner.
+1592 | Januar (Jänner) | 4 | 509 | extract-wander-12.jsonl | Der Jänner hat viel Mützen auf seinem Kopfe sitzen.
+1596 | Januar (Jänner) | 5 | 509 | extract-wander-12.jsonl | Der Jänner warm, dass Gott erbarm.
+1598 | Januar (Jänner) | 6 | 509 | extract-wander-12.jsonl | Ein schöner Januar bringt ein gutes Jahr.
+1602 | Januar (Jänner) | 7 | 509 | extract-wander-12.jsonl | Gelinder Januar bringt ein spätes Frühjahr.
+1604 | Januar (Jänner) | 8 | 509 | extract-wander-12.jsonl | Gibt's im Januar viel Regen, bringt's den Früchten keinen Segen.
+1608 | Januar (Jänner) | 10 | 509 | extract-wander-12.jsonl | Im Jänner ist der März und im März der Jänner zu fürchten.
+1610 | Januar (Jänner) | 11 | 509 | extract-wander-12.jsonl | Im Jänner sieht man lieber einen Wolf als einen Mann ohne Jacke.
+1612 | Januar (Jänner) | 12 | 509 | extract-wander-12.jsonl | Im Jänner viel Regen bringt den Saaten (Früchten) keinen Segen.
+1614 | Januar (Jänner) | 13 | 509 | extract-wander-12.jsonl | Im Jänner viel Regen ohne Schnee thut Bäumen, Bergen und Thälern weh.
+1616 | Januar (Jänner) | 14 | 509 | extract-wander-12.jsonl | Im Jänner viel Regen, wenig Schnee, thut Saaten, Wiesen und Bäumen weh.
+1618 | Januar (Jänner) | 15 | 509 | extract-wander-12.jsonl | Im Jänner wenig Wasser, viel Wein; bei viel Wasser wird es wenig sein.
+1620 | Januar (Jänner) | 16 | 509 | extract-wander-12.jsonl | Im Januar de Bûr na Holt fahr'; im Februar öss de Küll dar; de März zerreisst dem Winter das Herz; im April regnet's, wenn es will; im Mai fütter' das letzte Heu; im Juni jag' aus das Vieh; Juli – im Feld viel Müh'; August, Bauer, nu musst; September – dann acker'; October recht wacker; November – nicht sä'; December bringt Schnee.
+1622 | Januar (Jänner) | 17 | 509 | extract-wander-12.jsonl | Im Januar ist's besser den Wolf als den Pflug im Felde zu sehen.
+1624 | Januar (Jänner) | 18 | 509 | extract-wander-12.jsonl | Im Januar viel Wasser, wenig Wein.
+1626 | Januar (Jänner) | 19 | 509 | extract-wander-12.jsonl | Im Jenner Reiff und Schnee thut den Bäumen, Bergen und Thalen weh.
+1628 | Januar (Jänner) | 20 | 509 | extract-wander-12.jsonl | Ist der Jänner gelind, Lenz und Sommer fruchtbar sind.
+1630 | Januar (Jänner) | 21 | 509 | extract-wander-12.jsonl | Ist der Jänner linde, so folgen im Frühling rauhe Winde.
+1632 | Januar (Jänner) | 22 | 509 | extract-wander-12.jsonl | Ist der Jänner nass, bleibt leer das Fass.
+1634 | Januar (Jänner) | 23 | 509 | extract-wander-12.jsonl | Ist der Jänner von Anfang bis zu Ende gut, so hat das ganze Jahr 'nen guten Muth.
+1636 | Januar (Jänner) | 24 | 509 | extract-wander-12.jsonl | Ist der Januar feucht und lau, wird das Frühjahr trocken und rauh.
+1640 | Januar (Jänner) | 25 | 509 | extract-wander-12.jsonl | Ist der Januar gelind, sich guter Frühling und heisser Sommer findt.
+1645 | Januar (Jänner) | 26 | 509 | extract-wander-12.jsonl | Ist der Januar hell und weiss, wird der Sommer sicher heiss.
+1647 | Januar (Jänner) | 27 | 509 | extract-wander-12.jsonl | Ist der Januar nicht nass, so füllt sich des Winzers Fass.
+1651 | Januar (Jänner) | 28 | 509 | extract-wander-12.jsonl | Jänner macht Holz und Kohlen theuer, es friert der Topf beim Feuer.
+1655 | Januar (Jänner) | 29 | 509 | extract-wander-12.jsonl | Jänner und Hornung haben Muth; leeren Kästen und Scheuern, oder füllen sie gut.
+1659 | Januar (Jänner) | 30 | 509 | extract-wander-12.jsonl | Jänner warm, dass 's Gott erbarm'!
+1665 | Januar (Jänner) | 32 | 509 | extract-wander-12.jsonl | Januar kalt, das gefallt.
+1669 | Januar (Jänner) | 33 | 509 | extract-wander-12.jsonl | Januar warm, dät Gott erbarm.
+1675 | Januar (Jänner) | 34 | 509 | extract-wander-12.jsonl | Januars Fluten sind jedes Monats Fluten bis Johanni.
+1677 | Januar (Jänner) | 35 | 509 | extract-wander-12.jsonl | Lacht der Januar im Kommen und Scheiden, so bringt das Jahr noch viele Freuden.
+1679 | Januar (Jänner) | 36 | 509 | extract-wander-12.jsonl | Nasser Jänner, nasses Frühjahr.
+1681 | Januar (Jänner) | 37 | 509 | extract-wander-12.jsonl | Oen Jana viel Tropfen, ön Moa vil Zopfen.
+1685 | Januar (Jänner) | 38 | 509 | extract-wander-12.jsonl | Schlummert im milden Jänner das Grün, so wird zeitig der Garten blühn.
+1687 | Januar (Jänner) | 39 | 509 | extract-wander-12.jsonl | Sind im Jänner die Flüsse klein, so gibt es guten Wein.
+1689 | Januar (Jänner) | 40 | 509 | extract-wander-12.jsonl | Tanzen im Jänner die Mucken, muss der Bauer nach dem Futter gucken.
+1695 | Januar (Jänner) | 41 | 509 | extract-wander-12.jsonl | Wenn bis zum 6. Januar kein Winter ist, kommt keiner.
+1697 | Januar (Jänner) | 42 | 509 | extract-wander-12.jsonl | Wenn der Jänner viel Regen bringt, werden die Gottesäcker gedüngt.
+1706 | Januar (Jänner) | 43 | 510 | extract-wander-12.jsonl | Wenn der Januar ist sehr milde, so führt er einen guten Frühling und heissen Sommer im Schilde.
+1708 | Januar (Jänner) | 44 | 510 | extract-wander-12.jsonl | Wenn es im Januar donnert, mach' Bottich und Tonne zurecht.
+1710 | Januar (Jänner) | 45 | 510 | extract-wander-12.jsonl | Wenn im Jänner der Frost (Schnee) nicht kommen will, so kommt er im März und im April.
+1712 | Januar (Jänner) | 46 | 510 | extract-wander-12.jsonl | Wenn im Januar der Südwind brüllt, werden die Kirchhöfe schnell gefüllt.
+1714 | Januar (Jänner) | 47 | 510 | extract-wander-12.jsonl | Wenn im Januar die Mücken spielen, mögen die Bauern nach Hirten schielen.
+1716 | Januar (Jänner) | 48 | 510 | extract-wander-12.jsonl | Wenn's im Jänner donnert überm Feld, so kommt später grosse Kält'.
+1720 | Januar (Jänner) | 49 | 510 | extract-wander-12.jsonl | Wer im Jänner wässert und im Mai, der hat Wiesen ohne Heu.
+1742 | Johannes | 4 | 517 | extract-wander-12.jsonl | Vor Johannes behelt det Holt den Rägen; nâ Johannes krigt 'ne det Feld.
+1760 | Johannis | 1 | 517 | extract-wander-12.jsonl | Fällt Sünne Johanni Riegen in, kann de Aren1 laige2 sîn.
+1769 | Johannis | 2 | 517 | extract-wander-12.jsonl | Ist Sanct Johannis zu Sonnwendentag heiter, so gibt es viel Haselnüsse, und die Wiegen werden im nächsten Jahre theuer.
+1773 | Johannis | 3 | 517 | extract-wander-12.jsonl | Johanni thut dem Winter wieder die Thür auf.
+1777 | Johannis | 5 | 517 | extract-wander-12.jsonl | Regnet es Johanni auch nur leise, so regnet es Mäuse.
+1781 | Johannis | 7 | 517 | extract-wander-12.jsonl | Tritt auf Johannis Regen ein, so wird der Nusswachs nicht gedeihn.
+1783 | Johannis | 8 | 517 | extract-wander-12.jsonl | Vor Johanni bitt' um Regen, nachher kommt er ungelegen.
+1787 | Johannis | 10 | 517 | extract-wander-12.jsonl | Vor Johanni muss Gemeinde und Pastor um Regen bitten, nach Johanni kann's der Pastor allein.
+1791 | Johannis | 11 | 517 | extract-wander-12.jsonl | Vor Johannis möt me üm Rägen bäen, nâ, Johannis kan 't de Pâpe allene.
+1793 | Johannis | 12 | 517 | extract-wander-12.jsonl | Vor Johannis trecket de Gewitters windaf (oder: mit dem Winde)', nâ Johannis windan (oder: gegen den Wind).
+1797 | Johannis | 13 | 517 | extract-wander-12.jsonl | Wenn Johannes ist geboren, geben die langen Tage verloren.
+1803 | Johannis | 15 | 517 | extract-wander-12.jsonl | Wenn nach Johanni der Gugger schreit, so kommt ein Fehljahr und theuere Zeit.
+1807 | Johannis | 17 | 517 | extract-wander-12.jsonl | Wenn's um Johanni regnet, so gibt's eine nasse Ernte und schadet den Nüssen.
+1819 | Johannistag | 1 | 518 | extract-wander-12.jsonl | Achter Johannisdage mutt man nich um Regen bidden, wenn Een ok dat Swêt von der Swaren loppt.
+1821 | Johannistag | 2 | 518 | extract-wander-12.jsonl | Am Johannistag muss man einen borsdorfer Apfel im Flachs verstecken können, wenn er gerathen soll.
+1823 | Johannistag | 3 | 518 | extract-wander-12.jsonl | Nâ Johannesdag dreit sek det Lâf up'n Bâme un 't Hâr up der Kau.
+1827 | Johannistag | 4 | 518 | extract-wander-12.jsonl | Nach Johannistag Kukuksgeschrei zieht eine theure Zeit herbei.
+1829 | Johannistag | 5 | 518 | extract-wander-12.jsonl | Nach Johannistag muss man nicht um Regen bitten, wenn einem auch der Schweiss von der Stirn läuft.
+1831 | Johannistag | 6 | 518 | extract-wander-12.jsonl | Regnet's am (um) Johannistag, eine nasse Ernte man erwarten mag.
+1837 | Johannistag | 7 | 518 | extract-wander-12.jsonl | Regnet's am Johannistag, so regnet es noch vierzehn Tag und man hat eine schlechte Ernte zu hoffen.
+1839 | Johannistag | 8 | 518 | extract-wander-12.jsonl | Regnet's auf Johannistag, ist's der Haselnüsse Plag'.
+1847 | Johannistag | 10 | 518 | extract-wander-12.jsonl | Tropft's am Johannistag ins Fass, so ist die Ernte nass.
+1849 | Johannistag | 11 | 518 | extract-wander-12.jsonl | Vor Johannesdag helt de Busch Schûer, na Johannesdag nich.
+1863 | Johannistag | 15 | 518 | extract-wander-12.jsonl | Wenn es am Johannestage regnet, werden die Haselnüsse faul.
+1865 | Johannistag | 16 | 518 | extract-wander-12.jsonl | Wenn es am Johannistag regnet, so gibt es keinen Salatsaamen.
+1869 | Johannistag | 17 | 518 | extract-wander-12.jsonl | Wenn es auf Johannistag regnet, misrathen die Nüsse und gerathen die Huren1.
+1877 | Johannistag | 19 | 518 | extract-wander-12.jsonl | Wenn's am Johannistag regnet ins Laub, so wird die Buche taub.
+1883 | Johannistag | 20 | 519 | extract-wander-12.jsonl | Wenn's am Johannistag' regnet, wachsen Mäuse in einem Bündel Stroh, das man in den Rhein wirft.
+1895 | Joseph | 2 | 519 | extract-wander-12.jsonl | Der Josêfi mâcht dem Wäinjter en äinjt.
+1897 | Joseph | 3 | 519 | extract-wander-12.jsonl | Ist es an Josephus klar, wird es ein gesegnet Jahr.
+1907 | Joseph | 6 | 519 | extract-wander-12.jsonl | Josepe klar, göfft e godet Honnigjahr.
+1944 | Juli | 2 | 526 | extract-wander-12.jsonl | Der Juli und ein Executor nehmen den Rock vom Leibe.
+1948 | Juli | 3 | 526 | extract-wander-12.jsonl | Heisser Juli verheisst guten Wein.
+1950 | Juli | 4 | 526 | extract-wander-12.jsonl | Im Juli ist der Mehlthau am schädlichst.
+1958 | Juli | 7 | 526 | extract-wander-12.jsonl | Juli trocken, August hass (heiss), füllt den Bauern Scheuer und Fass.
+1961 | Juli | 8 | 526 | extract-wander-12.jsonl | Was Juli und August am Wein nicht vermocht, das wird vom September nicht gar gekocht.
+1963 | Juli | 9 | 526 | extract-wander-12.jsonl | Was Juli und August nicht gerathen, das lässt September ungebraten.
+1965 | Juli | 10 | 526 | extract-wander-12.jsonl | Was Juli und August nicht kochen, das lässt (das kann) der September ungebraten (nicht braten).
+1969 | Juli | 11 | 526 | extract-wander-12.jsonl | Wenn es im Juli bei Sonnenschein regnet, man viel giftigem Mehlthau begegnet.
+1971 | Juli | 12 | 526 | extract-wander-12.jsonl | Wenn im Juli die Ameisen ungewöhnlich tragen, wollen sie einen frühen und harten Winter ansagen.
+1973 | Juli | 13 | 526 | extract-wander-12.jsonl | Wenn im Juli die Immen hoch baun, kannst du dich nach Holz und Torf umschaun.
+1975 | Juli | 14 | 526 | extract-wander-12.jsonl | Wenn im Juli stets wechselt Regen und Sonnenschein, so wird im nächsten Jahr die Ernte reichlich sein.
+1979 | Juli | 15 | 526 | extract-wander-12.jsonl | Wenn Juli fängt mit Tröpfeln an, wird man lange Regen han.
+1983 | Juli | 16 | 526 | extract-wander-12.jsonl | Wenn Juli und August nicht kochen den Wein, so wird er gar auch im Herbste nicht sein.
+1985 | Juli | 17 | 526 | extract-wander-12.jsonl | Wenn's im Juli beim Neumond donnert, so verdirbt der Roggen in den Thälern und die Gerste im Gebirge.
+1987 | Juli | 18 | 526 | extract-wander-12.jsonl | Wie der Juli war, so ist (wird) der Jänner.
+1989 | Juli | 19 | 526 | extract-wander-12.jsonl | Wie Juli und August sein, so gerathet der Wein.
+1991 | Juli | 20 | 526 | extract-wander-12.jsonl | Wird der Juli trocken sein, kannst du hoffen auf guten Wein.
+1995 | Juni | 1 | 539 | extract-wander-12.jsonl | Blüht im Juni der Stock im vollen Licht, grosse Beeren er verspricht.
+1997 | Juni | 2 | 539 | extract-wander-12.jsonl | Der Juni hat die lieblichsten Thaue satt.
+2003 | Juni | 4 | 539 | extract-wander-12.jsonl | Ein dürrer Juni bringt ein unfruchtbar Jahr; so er allzu nass, leert er Scheunen und Fass; hat er aber zuweilen Regen, dann gibt er reichen Segen.
+2005 | Juni | 5 | 539 | extract-wander-12.jsonl | Im Juni viel Donner bringt einen trüben Sommer.
+2007 | Juni | 6 | 539 | extract-wander-12.jsonl | Is de Juni mehr drügge as natt, dann füllt de Wîn dat Fatt.
+2009 | Juni | 7 | 539 | extract-wander-12.jsonl | Ist der Juni warm und nass, gibt's viel Korn und noch mehr Gras.
+2013 | Juni | 8 | 539 | extract-wander-12.jsonl | Juni feucht und warm macht den Bauer nicht arm.
+2015 | Juni | 9 | 539 | extract-wander-12.jsonl | Juni hef de besten Dage.
+2017 | Juni | 9 | 539 | extract-wander-12.jsonl | Juni trocken mehr als nass, füllt mit gutem Wein das Fass.
+2019 | Juni | 11 | 539 | extract-wander-12.jsonl | Juni verdirbt das ganze Jahr, wenn er kalt und regnig war.
+2021 | Juni | 12 | 539 | extract-wander-12.jsonl | Wenn es im Juni nicht regnet, bekommt das Getreide den weissen Rost.
+2023 | Juni | 13 | 539 | extract-wander-12.jsonl | Wenn im Juni Nordwind weht, das Korn zur Ernte trefflich steht.
+2025 | Juni | 14 | 539 | extract-wander-12.jsonl | Wenn kalt und nass der Juni war, verdirbt er meist das ganze Jahr.
+2027 | Juni | 15 | 539 | extract-wander-12.jsonl | Wenn's im Juni donnert, so geräth das Korn.
+2029 | Juni | 16 | 539 | extract-wander-12.jsonl | Wie der Juni, so der December.
+2034 | Kälte | 1 | 566 | extract-wander-12.jsonl | De erste Külle doit an'n weisten.
+2042 | Kälte | 3 | 566 | extract-wander-12.jsonl | Die erste kälte thut vnsanft.
+2054 | Kälte | 7 | 566 | extract-wander-12.jsonl | Kalle kümmet mit Dreck un allen.
+2056 | Kälte | 8 | 566 | extract-wander-12.jsonl | Kält' und Kohl vertragen sich wohl.
+2058 | Kälte | 9 | 566 | extract-wander-12.jsonl | Kält' und Nachtfröst' schädlich sind, gut hingegen sein die Wind'.
+2060 | Kälte | 10 | 566 | extract-wander-12.jsonl | Kälte vertreibt das Ungeziefer.
+2072 | Kälte | 12 | 566 | extract-wander-12.jsonl | Wenn Kälte in der ersten Adventwoche kam, so hält sie zehn volle Wochen an.
+2074 | Kälte | 13 | 566 | extract-wander-12.jsonl | Wenn sich die Kält' im Winter lindet, alsbald man Schnee empfindet.
+2076 | Kälte | 14 | 566 | extract-wander-12.jsonl | Wenn vor Kälte krachen die Steine, so kommen die Kürschner auf die Beine.
+2114 | Laubfrosch | 1 | 910 | extract-wander-12.jsonl | Wann der Laubfrosch auff den bäumen schreyet, so kompt ein regen.
+2116 | Laubfrosch | 2 | 910 | extract-wander-12.jsonl | Wenn der Laubfrosch schreit, ist der Regen nicht weit.
+2118 | Laubfrosch | 3 | 910 | extract-wander-12.jsonl | Wenn die Laubfrösche knarren, so magst du wol auff einen Regen harren.
+2126 | Laurentius (s. Lorenz) | 2 | 917 | extract-wander-12.jsonl | An Sanct-Laurenti Sonnenschein bedeutet ein gut Jahr für Wein.
+2130 | Laurentius (s. Lorenz) | 3 | 917 | extract-wander-12.jsonl | Laurensi, suchs Pelsi.
+2132 | Laurentius (s. Lorenz) | 4 | 917 | extract-wander-12.jsonl | Laurentius heiter und gut, einen schönen Herbst verheissen thut.
+2134 | Laurentius (s. Lorenz) | 5 | 917 | extract-wander-12.jsonl | Laurenz zu Barthel spricht: Schür, Barthel, schür, in vierzehn Tagen ist's an dir.
+2138 | Laurentius (s. Lorenz) | 7 | 917 | extract-wander-12.jsonl | Sanct-Laurenz ist der wärmste Lenz.
+2142 | Laurentius (s. Lorenz) | 8 | 917 | extract-wander-12.jsonl | Sanct-Laurenz macht einen Seng oder Spreng.
+2146 | Laurentius (s. Lorenz) | 9 | 917 | extract-wander-12.jsonl | Sanct-Lorenz, erster Herbsttag.
+2150 | Laurentius (s. Lorenz) | 10 | 917 | extract-wander-12.jsonl | Sind Laurentius und Barthel schön, ist ein guter Herbst vorauszusehn.
+2152 | Laurentius (s. Lorenz) | 11 | 917 | extract-wander-12.jsonl | Um Sanct-Laurenzi Sonnenschein bedeutet ein gut Jahr an Wein.
+2158 | Laurentius (s. Lorenz) | 13 | 917 | extract-wander-12.jsonl | Wenn es an Sanct-Laurenz regnet, gibt es im Jahre viele Mäuse.
+2160 | Laurentius (s. Lorenz) | 14 | 917 | extract-wander-12.jsonl | Wenn man auf Laurenzen oder Bartholomä reife Trauben findet, so ist gute Hoffnung zu einem reichen Herbst vorhanden.
+2163 | Laurentius (s. Lorenz) | 15 | 917 | extract-wander-12.jsonl | Wie Laurenz und Bartholmei, so dich zum Herbst gefreu.

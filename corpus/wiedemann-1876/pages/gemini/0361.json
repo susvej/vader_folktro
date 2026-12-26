@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1282,
+ "output_tokens": 668,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 361,
+ "label": "361",
+ "image_url": "https://iiif.archive.org/image/iiif/3/ausdeminnerenun00wiedgoog%2Fausdeminnerenun00wiedgoog_tif.zip%2Fausdeminnerenun00wiedgoog_tif%2Fausdeminnerenun00wiedgoog_0361.tif/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 384,
+  "wordlike": 1.0,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T20:14:32+00:00"
+}

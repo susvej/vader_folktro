@@ -1,0 +1,12 @@
+id: 6468
+url: https://sok.folke.isof.se/records/6468
+Landskap: Dalsland
+Socken: Töftedal
+Uppteckn. av: Tryggve Heimer   år: 1928
+Berättat av: Magnus Nykvist   född år: 1847 (i Töftedal)
+Uppgiften rör: Himlavalvet ô väderleken,
+---
+NOTE: no weather sayings on this page (telling time by the stars). Listed image URL (Svenska_sagor_filer/ifgh01319_072.jpg) failed; uppteckningar/ifgh_01300-01399/ifgh01319_0072.jpg used (saved under the listed name).
+[image ifgh01319_072.jpg]
+Förr hade de inte klocker mä sej så de kunne se vá tia led. I stället såg de på stjarne. Om natta när dä va stjärneklart kunne de bestämma precis va klocka skulle vara. De såg på nólstjarna* å karlavangen för karlavangen står aldri still.
+[footnote: * polstjärnan.]

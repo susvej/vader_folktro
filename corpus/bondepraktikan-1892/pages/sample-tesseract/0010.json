@@ -1,0 +1,15 @@
+{
+ "engine": "tesseract",
+ "lang": "swe+Fraktur",
+ "mean_conf": 89.2,
+ "page": 10,
+ "label": "p. 10",
+ "image_url": "https://data.kb.se/iiif/3/dark-27575661%2FPROD_JP2000%2F001071007%2C1_0010.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 243,
+  "wordlike": 1.0,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T15:11:43+00:00"
+}

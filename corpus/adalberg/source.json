@@ -1,0 +1,13 @@
+{
+ "id": "adalberg",
+ "title": "Adalberg, Księga przysłów, przypowieści i wyrażeń przysłowiowych polskich (Warszawa 1889–94)",
+ "kind": "commons",
+ "ref": "File:Samuel - Adalberg - Księga przysłów.djvu",
+ "lang": "pl",
+ "script": "antiqua",
+ "pages": "323,335-337,341-346,352-353,355,385,400,438-439,452,458,470,477,495,524-525,552,558-560,584,601,610,615-616,618,631,636,643,646,654-655,657,660,668-670,691-692,699,701,703,727,733,735-736,740-743,745,750,761-762",
+ "tesseract_lang": "pol",
+ "sheet_row": "1.3 PL-1",
+ "notes": "Weather pages of the untranscribed half (canvases 321–765; 766+ is an index), chosen 2026-12-24 from Tesseract text by weather-word density and month/weather-saint headwords (Luty, Maciej, Marzec, Marcin, Medard, Michał, Słońce/Słota, Wiatr, Zima, Gromnica …), incl. the supplement. Canvases 1–320 are proofread on Polish Wikisource. About half the book is transcribed on Wikisource; the M headwords (Medard) are not, roughly pages 321–548.",
+ "thinking": ""
+}

@@ -1,0 +1,8 @@
+wander01_1867.f.txt lines 1-1479
+wander02_1870.f.txt lines 1-2166
+wander03_1873.f.txt lines 1-2407
+wander03_1873.f.txt lines 2408-4862
+wander04_1876.f.txt lines 1-1077
+wander04_1876.f.txt lines 1078-3071
+wander05_1880.f.txt lines 1-2490
+wander05_1880.f.txt lines 2491-4909

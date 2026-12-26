@@ -1,0 +1,16 @@
+{
+ "engine": "tesseract",
+ "lang": "eng",
+ "mean_conf": 93.6,
+ "fallback": "gemini refused the page (RECITATION); Tesseract text",
+ "page": 100,
+ "label": "84",
+ "image_url": "https://iiif.wellcomecollection.org/image/b24870638_0100.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 439,
+  "wordlike": 0.975,
+  "odd_chars": 0.0004,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T21:05:36+00:00"
+}

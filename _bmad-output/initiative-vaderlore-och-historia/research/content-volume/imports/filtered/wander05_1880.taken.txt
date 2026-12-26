@@ -1,0 +1,786 @@
+# Rows already extracted from wander05_1880.f.txt in spike 6 (source wander-1880-v5); do not take these again.
+# line | headword | entry | page | digest | text (as extracted)
+3 | Weihnachten | 1 | 53 | extract-wander-5.jsonl | Besser die Weihnachten knistern, als dass sie flüstern. / Besser Frost als Regenwetter.
+9 | Weihnachten | 2 | 53 | extract-wander-5.jsonl | Bis Weihnacht gibt es Speck und Brot, nachher kommt Kält' und Noth.
+13 | Weihnachten | 3 | 53 | extract-wander-5.jsonl | Bis Weihnacht: juchhe, nach Weihnacht: o weh.
+19 | Weihnachten | 4 | 53 | extract-wander-5.jsonl | Gröne Wînachten, witte Ostern.
+21 | Weihnachten | 5 | 53 | extract-wander-5.jsonl | Grüne Weihnachten, fetter Kirchhof.
+23 | Weihnachten | 6 | 53 | extract-wander-5.jsonl | Grüne Weihnachten, weisse Ostern.
+45 | Weihnachten | 7 | 54 | extract-wander-5.jsonl | Hat Weihnachten Fliegen, so hat Ostern Eisschollen.
+51 | Weihnachten | 9 | 54 | extract-wander-5.jsonl | Ist Weihnacht kalt, kommt der Winter hart und der Frühling bald.
+53 | Weihnachten | 10 | 54 | extract-wander-5.jsonl | Ist Weihnachten grün, ohne Schnee und Eis, so werden sein die Ostern weiss.
+55 | Weihnachten | 11 | 54 | extract-wander-5.jsonl | Lichte Weihnacht, lichte Scheuern.
+71 | Weihnachten | 14 | 54 | extract-wander-5.jsonl | Sind die Bäume zu Weihnachten weiss von Schnee, so sind sie im Frühjahr weiss von Blüten.
+75 | Weihnachten | 15 | 54 | extract-wander-5.jsonl | Sind die Weihnachten grün, kannst du zu Ostern den Pelz anziehn.
+85 | Weihnachten | 19 | 54 | extract-wander-5.jsonl | Vor Wiehnacht grossi Wasser, noh Johanni chlyni Brod.
+89 | Weihnachten | 20 | 54 | extract-wander-5.jsonl | Warme Weihnachten, kalte Ostern.
+93 | Weihnachten | 21 | 54 | extract-wander-5.jsonl | Weihnacht nass, leert Spir und Pass.
+99 | Weihnachten | 23 | 54 | extract-wander-5.jsonl | Weihnachten klar, gutes Weinjahr.
+101 | Weihnachten | 24 | 54 | extract-wander-5.jsonl | Weihnachten feucht und nass gibt leere Speicher und leeres Fass.
+109 | Weihnachten | 25 | 54 | extract-wander-5.jsonl | Weihnachten, gefroren und klar, gibt ein gutes Weinjahr.
+111 | Weihnachten | 26 | 54 | extract-wander-5.jsonl | Weihnachten im Klee (Dreck), Ostern im Schnee.
+116 | Weihnachten | 28 | 54 | extract-wander-5.jsonl | Weihnachten – Mücken; Ostern – Eis.
+120 | Weihnachten | 29 | 54 | extract-wander-5.jsonl | Weihnachten Schnee, Ostern Klee.
+122 | Weihnachten | 30 | 54 | extract-wander-5.jsonl | Weisse Weihnachten, grüne Ostern.
+124 | Weihnachten | 31 | 54 | extract-wander-5.jsonl | Wenn es vor Weihnachten nicht vorwintert, so nachwintert es gern.
+130 | Weihnachten | 33 | 54 | extract-wander-5.jsonl | Wenn um Weihnachten sich der Wein im Fass erhebt, den Winzer die Hoffnung auf ein gutes Weinjahr belebt.
+132 | Weihnachten | 34 | 54 | extract-wander-5.jsonl | Wenn vor Weihnachten der Rhein friert zu, so friert er dann noch zweimal zu.
+136 | Weihnachten | 36 | 54 | extract-wander-5.jsonl | Wenn Weihnachten flockt und stürmt auf allen Wegen, das bringt den Feldern Segen.
+140 | Weihnachten | 37 | 54 | extract-wander-5.jsonl | Wenn zu Weihnachten hängt Eis an den Weiden, so kann man zu Ostern Palmen schneiden.
+142 | Weihnachten | 38 | 54 | extract-wander-5.jsonl | Wenn's auf Weihnacht ist gelind, sich noch viele Kält' einfind't.
+144 | Weihnachten | 39 | 54 | extract-wander-5.jsonl | Wer zu Weihnachten um Maiblumen bittet, kann lange warten, bis sie blühen.
+148 | Weihnachten | 40 | 54 | extract-wander-5.jsonl | Wînachten in'n Klei, Ôstern in'n Schnei.
+152 | Weihnachten | 41 | 54 | extract-wander-5.jsonl | Zu Weihnachten der Mondenschein meint's für Scheuer und Keller fein.
+160 | Weihnachten | 43 | 54 | extract-wander-5.jsonl | Zu Weihnachten Gras, zu Ostern Eis (oder so was).
+164 | Weihnachten | 44 | 54 | extract-wander-5.jsonl | Zu Weihnachten kann man sich nicht an der Hundstagssonne wärmen.
+168 | Weihnachten | 44 | 54 | extract-wander-5.jsonl | Zu Weihnachten im Schnitt.
+170 | Weihnachten | 44 | 54 | extract-wander-5.jsonl | Zu Weihnachten im Sommer.
+174 | Weihnachten | 44 | 54 | extract-wander-5.jsonl | Zu Weihnachten in der Ernte.
+182 | Wetter | 1 | 117 | extract-wander-5.jsonl | Alle bösen Wetter klaren auff gegen den Abend.
+184 | Wetter | 2 | 117 | extract-wander-5.jsonl | Auf gut Wetter vertrau, beginnt der Tag nebelgrau.
+186 | Wetter | 3 | 117 | extract-wander-5.jsonl | Auf heiss (schwül) Wetter folgt gern der Donner.
+188 | Wetter | 4 | 117 | extract-wander-5.jsonl | Auf trübe Wetter folgt heiterer Himmel.
+190 | Wetter | 5 | 117 | extract-wander-5.jsonl | Bei gutem Wetter kann jeder Steuermann sein.
+196 | Wetter | 7 | 117 | extract-wander-5.jsonl | Bei schönem Wetter nimm den Mantel mit; wenn's regnet, so halt's, wie du willst.
+210 | Wetter | 8 | 117 | extract-wander-5.jsonl | Bei stillem Wetter ist jeder ein guter Seemann.
+214 | Wetter | 9 | 117 | extract-wander-5.jsonl | Bei stürmischem Wetter ist bös segeln.
+218 | Wetter | 10 | 117 | extract-wander-5.jsonl | Beim hellen Wetter ist gut Vögel fangen, beim trüben gut fischen und in Friedenszeiten die Feinde zu fürchten.
+224 | Wetter | 12 | 117 | extract-wander-5.jsonl | Das gute Wetter reisst bald aus, wenn früh rumort und pfeift die Maus, wenn's Vöglein ängstlich heimwärts zieht und flink ins Nestchen schlüpft, wenn Kräh' und Rabe krächzend fliegt, die Henne im Sande wühlt, die Taube sich badet und die Schwalbe über dem Wasser sich wiegt, wenn der Egel im Glase sich dreht und man an den Stichen der Mücke vergeht, wenn Spinne ihr Netz nicht weiter baut, sich verkriecht und es mit dem Rücken anschaut.
+233 | Wetter | 15 | 117 | extract-wander-5.jsonl | Das Wetter ändert sich mit der Kost (Freitags).
+235 | Wetter | 16 | 117 | extract-wander-5.jsonl | Das Wetter, das Markarius (2. Januar) war, zeigt den Herbst dir klar.
+237 | Wetter | 17 | 117 | extract-wander-5.jsonl | Das Wetter folgt der Zeit.
+245 | Wetter | 20 | 117 | extract-wander-5.jsonl | Das Wetter ist am schönsten, wenn es beim Luft heitert.
+257 | Wetter | 23 | 117 | extract-wander-5.jsonl | Das Wetter ist wie die Leute sind, sagte der Fischer zu Hall.
+261 | Wetter | 24 | 117 | extract-wander-5.jsonl | Das wetter kennt man am wind, den vatter bei seim kind vnd den herrn bei seim gesind.
+265 | Wetter | 25 | 117 | extract-wander-5.jsonl | Das wetter kent man bey dem wind vnd den herrn bei seim gesind.
+271 | Wetter | 26 | 117 | extract-wander-5.jsonl | Das Wetter lässt sich nicht drechseln.
+273 | Wetter | 27 | 117 | extract-wander-5.jsonl | Das Wetter lob am Abend, die Braut im andern Jahr, den Schwiegersohn zu Haus im dritten.
+275 | Wetter | 28 | 117 | extract-wander-5.jsonl | Das Wetter, mit dem die Heuernte beginnt, sich in der Kornernte find't.
+277 | Wetter | 29 | 117 | extract-wander-5.jsonl | Das Wetter schlegt nur (gern) in grosse (hohe) Thürn.
+283 | Wetter | 30 | 117 | extract-wander-5.jsonl | Das Wetter trifft selten ein, wie es im Kalender eingeschrieben ist.
+285 | Wetter | 31 | 117 | extract-wander-5.jsonl | Das Wetter verkauft das Gras, und die Hungersnoth kauft's.
+293 | Wetter | 33 | 117 | extract-wander-5.jsonl | Das Wetter will sein willen vnd gang haben.
+295 | Wetter | 34 | 117 | extract-wander-5.jsonl | Das Wetter will seinen Willen han, drum duck dich und lass es vorübergahn.
+304 | Wetter | 35 | 118 | extract-wander-5.jsonl | Dat is en gued Weader vör ûs Geastenkerels, sagte Einer, dô säggete (säete) he Gearste in 'ne hôle Eicke (Eiche).
+306 | Wetter | 36 | 118 | extract-wander-5.jsonl | Dat öss schön Wedder, seggt de Müller, wenn 't regnet.
+310 | Wetter | 38 | 118 | extract-wander-5.jsonl | Die Wetter, die langsam auffziehen, thun gern den grössten Schaden.
+318 | Wetter | 42 | 118 | extract-wander-5.jsonl | Es folgt gerne ein Wetter darnach, wenn die Sonne heiss scheint.
+320 | Wetter | 43 | 118 | extract-wander-5.jsonl | Es gibt gut Wetter, die Kälber spielen.
+326 | Wetter | 45 | 118 | extract-wander-5.jsonl | Es ist kein Wetter so graus, der Todte muss hinaus.
+336 | Wetter | 48 | 118 | extract-wander-5.jsonl | Es kommt alles, kalt Wetter und keine Schuh.
+338 | Wetter | 49 | 118 | extract-wander-5.jsonl | Es wil schön wätter werden, siehe die Esel gumpen vnd geylen miteinander.
+342 | Wetter | 50 | 118 | extract-wander-5.jsonl | Es wird ander Wetter werden, die Krähen schreien.
+346 | Wetter | 51 | 118 | extract-wander-5.jsonl | Es wird kein gut Wetter, bevor unser Herrgott nicht die Beine von der Erde hat.
+350 | Wetter | 52 | 118 | extract-wander-5.jsonl | Et es van Dag schleg Wêr, de Merzen Bisen sind en de Loof.
+360 | Wetter | 53 | 118 | extract-wander-5.jsonl | Et gift schlecht Weer (Wetter), de Katten prustet.
+364 | Wetter | 54 | 118 | extract-wander-5.jsonl | Et giwt anner Weader, de Isel frangelt (balgen) sick.
+366 | Wetter | 55 | 118 | extract-wander-5.jsonl | Frühe Wetter wiederholen sich des Tags neunmal.
+368 | Wetter | 56 | 118 | extract-wander-5.jsonl | Grass (grosse) Wetter hört bald auff (vertoben bald).
+372 | Wetter | 57 | 118 | extract-wander-5.jsonl | Gut Wetter, das kommt über Nacht, hat's im Sommer nie weit gebracht.
+374 | Wetter | 58 | 118 | extract-wander-5.jsonl | Gut Wetter verkündet Abendroth, doch Morgenroth bringt Wind und Koth.
+376 | Wetter | 59 | 118 | extract-wander-5.jsonl | Gut Wetter vnd Weiberlachen verkehrt sich in geringen sachen.
+380 | Wetter | 60 | 118 | extract-wander-5.jsonl | In 't stille Wêr is 't gôt Haver sei'n (säen).
+383 | Wetter | 61 | 118 | extract-wander-5.jsonl | Ist das Wetter an Petri Stuhlfeier schön, so soll man Kohl und Erbsen sä'n.
+385 | Wetter | 62 | 118 | extract-wander-5.jsonl | Ist das Wetter schön, muss man nicht ohne Mantel gehn; regnet es in Füll', mache man, was man will.
+387 | Wetter | 63 | 118 | extract-wander-5.jsonl | Ist schön Wetter auff Egydi Tag, guten Wein man dann zu hoffen hat.
+389 | Wetter | 64 | 118 | extract-wander-5.jsonl | Je ärger das Wetter heute, desto schöner das Wetter morgen.
+391 | Wetter | 65 | 118 | extract-wander-5.jsonl | Je heisser das Wetter, je mehr stechen die Fliegen.
+393 | Wetter | 66 | 118 | extract-wander-5.jsonl | Je schlechter das Wetter, je schlechter der Weg.
+395 | Wetter | 67 | 118 | extract-wander-5.jsonl | Je schlechteres Wetter, je schönere Leute.
+397 | Wetter | 68 | 118 | extract-wander-5.jsonl | Kalt Wetter und Regen ist des Nordwestwindes Segen.
+401 | Wetter | 69 | 118 | extract-wander-5.jsonl | Kleine Wetter schlagen auch ein.
+407 | Wetter | 71 | 118 | extract-wander-5.jsonl | Man muss dem Wetter seinen Lauff lassen.
+411 | Wetter | 72 | 118 | extract-wander-5.jsonl | Mildes Wetter lockt aus ihrem Haus Menschen und Thiere heraus.
+415 | Wetter | 73 | 118 | extract-wander-5.jsonl | Nach dem Wetter wechselt man den Rock (Pelz).
+417 | Wetter | 74 | 118 | extract-wander-5.jsonl | Nach langem schönen Wetter kombt vngewitter.
+419 | Wetter | 75 | 118 | extract-wander-5.jsonl | Nach trübem Wetter folgt Sonnenschein.
+423 | Wetter | 76 | 118 | extract-wander-5.jsonl | Neblicht Wetter zeigt Sterben an, Regen und Schnee bringt Thewrung heran.
+425 | Wetter | 77 | 118 | extract-wander-5.jsonl | 'S fahre gern drü Wätter e-n-angere noh.
+429 | Wetter | 78 | 118 | extract-wander-5.jsonl | 'S git chald Wätter, der Bärg isch wyss.
+431 | Wetter | 79 | 118 | extract-wander-5.jsonl | 'S git guet Wätter, der Jura isch blau und schynt wyss.
+433 | Wetter | 80 | 118 | extract-wander-5.jsonl | 'S git guet Wätter, 's isch a de Schorrbärge-n- äne g'wanget.
+437 | Wetter | 81 | 118 | extract-wander-5.jsonl | 'S git mild' Wätter, der Bärg isch schwarz.
+439 | Wetter | 82 | 118 | extract-wander-5.jsonl | 'S git schlächt Wätter, der Bahre-n-isch off.
+443 | Wetter | 83 | 118 | extract-wander-5.jsonl | 'S git schlächt Wätter, der Bärg dubacket.
+447 | Wetter | 84 | 118 | extract-wander-5.jsonl | Schlecht Wetter ist besser als gar keins.
+449 | Wetter | 85 | 118 | extract-wander-5.jsonl | Schlecht Wetter und keine Schuh, viel Hunger und kein Brot dazu.
+456 | Wetter | 86 | 119 | extract-wander-5.jsonl | Schlechtem Wetter muss man den Rücken zukehren.
+462 | Wetter | 87 | 119 | extract-wander-5.jsonl | Schön Wetter und leere Netze, sagte der Fischer.
+466 | Wetter | 88 | 119 | extract-wander-5.jsonl | Schön Wetter zu Mariä Himmelfahrt verkündet Wein von bester Art.
+468 | Wetter | 89 | 119 | extract-wander-5.jsonl | Schönem wetter vnd der fürsten lachen trawe nit, dann es hat sich bald geendert.
+472 | Wetter | 90 | 119 | extract-wander-5.jsonl | Schönes Wetter am ersten Junitag verheisst ein gesegnet's Jahr.
+474 | Wetter | 91 | 119 | extract-wander-5.jsonl | Schönes Wetter am Matthäustag hält noch vier Wochen aus.
+476 | Wetter | 92 | 119 | extract-wander-5.jsonl | Schönes Wetter bringt Gewinn, merk dir das in deinem Sinn.
+482 | Wetter | 94 | 119 | extract-wander-5.jsonl | Schönes Wetter nach den Wolken, Freude nach dem Weinen!
+484 | Wetter | 95 | 119 | extract-wander-5.jsonl | Sich auf das Wetter verstehen, macht den Steuermann.
+486 | Wetter | 96 | 119 | extract-wander-5.jsonl | So as 'et Wiär es in der Kirssen blaut, so es et ok wann de Rogge blött.
+488 | Wetter | 97 | 119 | extract-wander-5.jsonl | Still Wetter bedeutet Sturm, und zu grosse Gesundheit ist ein Vorbote baldiger Krankheit.
+490 | Wetter | 98 | 119 | extract-wander-5.jsonl | Stürmisch Wetter, kleine Segel.
+494 | Wetter | 99 | 119 | extract-wander-5.jsonl | Trau keinem Wetter im April, und keinem, der bald schwören will.
+504 | Wetter | 102 | 119 | extract-wander-5.jsonl | Wem Wetter und Wind mit ist, der kann bald fortkommen.
+506 | Wetter | 103 | 119 | extract-wander-5.jsonl | Wenn das erste Wetter hagelt, so hageln die folgenden auch gern.
+510 | Wind | 1 | 136 | extract-wander-5.jsonl | Ander Wind, ander Wetter.
+512 | Wind | 2 | 136 | extract-wander-5.jsonl | As de wind weiet, so rûsken de böme.
+514 | Wind | 3 | 136 | extract-wander-5.jsonl | Auch der beste Wind kann's nicht allen Schiffen recht machen.
+519 | Wind | 5 | 136 | extract-wander-5.jsonl | Aus einem leisen Winde wird oft grosser Sturm.
+527 | Wind | 6 | 136 | extract-wander-5.jsonl | Bei gutem wind ist gut seglen.
+537 | Wind | 7 | 136 | extract-wander-5.jsonl | Bei gutem Winde gibt's keinen schlechten Steuermann.
+541 | Wind | 8 | 136 | extract-wander-5.jsonl | Bei gutem Winde kann man den guten Steuermann nicht erkennen.
+545 | Wind | 9 | 136 | extract-wander-5.jsonl | Bei gutem Winde soll man an den Sturm gedenken.
+549 | Wind | 10 | 136 | extract-wander-5.jsonl | Bei gutem Winde versteht jeder zu schiffen.
+555 | Wind | 11 | 136 | extract-wander-5.jsonl | Bei stillem Winde ist gut Hafer säen.
+557 | Wind | 12 | 136 | extract-wander-5.jsonl | Bei widrigem Winde ist schlimm segeln.
+561 | Wind | 13 | 136 | extract-wander-5.jsonl | Bläst der Wind am Stephanitag recht, so wird der Wein aufs Jahr recht schlecht.
+563 | Wind | 14 | 136 | extract-wander-5.jsonl | Boa de Wint hiärküemt van Karfridäch bit Ostern, da blibt (bleibt) hä en Verdeljahr.
+567 | Wind | 16 | 136 | extract-wander-5.jsonl | Böse Winde vergehen wider.
+569 | Wind | 17 | 136 | extract-wander-5.jsonl | Da man den Wind nicht nach der Mühle drehen kann, so muss sich die Mühle nach dem Winde drehen.
+571 | Wind | 18 | 136 | extract-wander-5.jsonl | Das ist ein böser Wind, der keinem nützt.
+575 | Wind | 19 | 136 | extract-wander-5.jsonl | Das muss ein böser Wind sein, der einem nichts Gutes herbläst.
+577 | Wind | 20 | 136 | extract-wander-5.jsonl | De Wind, de tegen de Sünn upgeit, 't is'n Wunner, dat he nêt ewig steit.
+581 | Wind | 21 | 136 | extract-wander-5.jsonl | De Wind flüggt mit de Höner to Wîm un ôk wedder af.
+589 | Wind | 23 | 136 | extract-wander-5.jsonl | De Wind steit med den Swînen up un geit med den Swînen to bedde.
+608 | Wind | 29 | 137 | extract-wander-5.jsonl | De Wint, dä sik met der Sunne hiewet un liet, brenget selten Riägen.
+616 | Wind | 33 | 137 | extract-wander-5.jsonl | Dem Winde und dem Narren muss man Platz machen.
+620 | Wind | 34 | 137 | extract-wander-5.jsonl | Dem Winde und Narren lass seinen Lauf.
+636 | Wind | 39 | 137 | extract-wander-5.jsonl | Der stärkste Wind macht den meisten Lärm.
+638 | Wind | 40 | 137 | extract-wander-5.jsonl | Der Wind ändert sich bei Hofe öfter (schneller) als auf der Gasse (auf dem Felde).
+640 | Wind | 41 | 137 | extract-wander-5.jsonl | Der Wind bläst Lichtlein aus und facht Flammen an.
+642 | Wind | 42 | 137 | extract-wander-5.jsonl | Der Wind bläst nicht aus Einem Loche.
+646 | Wind | 43 | 137 | extract-wander-5.jsonl | Der Wind bläst nicht stets, wie der Schiffer will.
+648 | Wind | 44 | 137 | extract-wander-5.jsonl | Der Wind bläst, wie der Schiffer nicht wünscht.
+652 | Wind | 45 | 137 | extract-wander-5.jsonl | Der Wind bleibt uns nicht allemal im Segel.
+654 | Wind | 46 | 137 | extract-wander-5.jsonl | Der Wind, der dreht sich um Sanct Veit, da legt sich's Laub auf die andere Seit'.
+658 | Wind | 47 | 137 | extract-wander-5.jsonl | Der Wind dreht wohl den Wetterhahn, aber nicht den Thurm.
+660 | Wind | 48 | 137 | extract-wander-5.jsonl | Der Wind entblättert nicht alle Blumen, die Sonne reift nicht alle Früchte.
+666 | Wind | 50 | 137 | extract-wander-5.jsonl | Der Wind geht nicht so wie der Dumme meint.
+675 | Wind | 52 | 137 | extract-wander-5.jsonl | Der Wind kommt nicht immer von derselben Seite.
+681 | Wind | 53 | 137 | extract-wander-5.jsonl | Der Wind lässt sich nicht auf Flaschen ziehen.
+683 | Wind | 54 | 137 | extract-wander-5.jsonl | Der Wind lässt weder schiffen noch ruhen.
+687 | Wind | 55 | 137 | extract-wander-5.jsonl | Der Wind mag gehen, wie er will, die Wellen treiben nach dem Ufer.
+689 | Wind | 56 | 137 | extract-wander-5.jsonl | Der Wind schlägt das Korn nieder, aber nicht den Schnee.
+691 | Wind | 57 | 137 | extract-wander-5.jsonl | Der Wind schont die dürren Blätter mehr als die grünen.
+693 | Wind | 58 | 137 | extract-wander-5.jsonl | Der Wind schüttelt den Gipfel mehr als den Stamm.
+697 | Wind | 60 | 137 | extract-wander-5.jsonl | Der Wind treibt die Späne weiter als die Scheite.
+699 | Wind | 61 | 137 | extract-wander-5.jsonl | Der Wind treibt zwar die Wolken, aber nicht die Sonne.
+701 | Wind | 62 | 137 | extract-wander-5.jsonl | Der Wind verschont den Purpurmantel so wenig wie die geflickte Jacke.
+703 | Wind | 63 | 137 | extract-wander-5.jsonl | Der Wind vom Aufgang ist schönen Wetters Anfang.
+705 | Wind | 64 | 137 | extract-wander-5.jsonl | Der Wind von Mittag unstät Wetter pflag.
+707 | Wind | 65 | 137 | extract-wander-5.jsonl | Der Wind von Mitternacht, hart (kalt) Wetter bracht.
+709 | Wind | 66 | 137 | extract-wander-5.jsonl | Der Wind von Niedergang ist Regens Aufgang.
+711 | Wind | 67 | 137 | extract-wander-5.jsonl | Der Wind wartet nicht auf den Schiffer.
+727 | Wind | 71 | 137 | extract-wander-5.jsonl | Der Wind weht zwar stark, aber die Welle meint, sie hebe sich selbst.
+729 | Wind | 72 | 137 | extract-wander-5.jsonl | Der Wind, welcher von Norden weht, ist nicht der Samum.
+731 | Wind | 73 | 137 | extract-wander-5.jsonl | Der Wind wirfft nur hohe Beum vmb.
+735 | Wind | 75 | 137 | extract-wander-5.jsonl | Der Wind wirft mehr grosse, als kleine Bäume um.
+737 | Wind | 76 | 137 | extract-wander-5.jsonl | Die stärksten Winde legen sich am ersten.
+745 | Wind | 78 | 137 | extract-wander-5.jsonl | Die Winde schaden dem Zaun mehr als der Sturm.
+751 | Wind | 80 | 137 | extract-wander-5.jsonl | Ehe die grossen Winde kommen, muss man zuvor die Tücher bewahren.
+757 | Wind | 82 | 137 | extract-wander-5.jsonl | Ein grosser Wind bringt grossen Regen.
+766 | Wind | 83 | 138 | extract-wander-5.jsonl | Ein grosser wind ist selten gelegen, er bracht zuletzt ein grossen regen.
+770 | Wind | 84 | 138 | extract-wander-5.jsonl | Ein guter Wind ist dem Doctor funfzehn Kreuzer Schaden.
+772 | Wind | 85 | 138 | extract-wander-5.jsonl | Ein guter Wind weht nicht lange.
+776 | Wind | 86 | 138 | extract-wander-5.jsonl | Ein sanfter Wind biegt die Aeste, ein Sturm zerbricht sie.
+778 | Wind | 87 | 138 | extract-wander-5.jsonl | Ein schwacher Wind hilft dem Feuer, ein starker bläst es aus.
+780 | Wind | 88 | 138 | extract-wander-5.jsonl | Ein starker Wind und ein altes Weib sind nie umsonst gegangen.
+784 | Wind | 89 | 138 | extract-wander-5.jsonl | Ein Wind, der von Ostern bis Pfingsten regiert, im ganzen Jahr sich wenig verliert.
+786 | Wind | 90 | 138 | extract-wander-5.jsonl | Erhebt sich ein Wind in der dritten Nacht, auff grosse Pest man habe acht.
+788 | Wind | 91 | 138 | extract-wander-5.jsonl | Es bläset nicht immer der nämliche Wind.
+798 | Wind | 94 | 138 | extract-wander-5.jsonl | Es gohd nit eisder ei Wind.
+800 | Wind | 95 | 138 | extract-wander-5.jsonl | Es ist ein böser Wind, bei dem man weder segeln noch vor Anker liegen kann.
+802 | Wind | 96 | 138 | extract-wander-5.jsonl | Es ist ein böser Wind, der keinem dienlich ist.
+808 | Wind | 97 | 138 | extract-wander-5.jsonl | Es ist kein Wind so bös (schlimm), der nicht Einem etwas Gutes (Vortheil) brächte.
+814 | Wind | 98 | 138 | extract-wander-5.jsonl | Es ist keinem windt noch wetter zu trawen, es sehe so freundtlich, als es wolle.
+820 | Wind | 101 | 138 | extract-wander-5.jsonl | Es wehet nit alzeit ein wind.
+830 | Wind | 102 | 138 | extract-wander-5.jsonl | Es weht nicht allzeit ein günstiger Wind.
+834 | Wind | 103 | 138 | extract-wander-5.jsonl | Fehlt's an Wind, so greif' zum Ruder.
+840 | Wind | 105 | 138 | extract-wander-5.jsonl | Gegen Wind und Strom ist schwer zu segeln.
+842 | Wind | 106 | 138 | extract-wander-5.jsonl | Grosse Winde, grosse Kriege.
+844 | Wind | 107 | 138 | extract-wander-5.jsonl | Grosser Wind bringt oft nur kleinen Regen.
+848 | Wind | 108 | 138 | extract-wander-5.jsonl | Grosser Wind ist selten ohne Regen.
+851 | Wind | 109 | 138 | extract-wander-5.jsonl | Grosser Wind ohne Regen ist selten gelegen.
+857 | Wind | 110 | 138 | extract-wander-5.jsonl | Grosser Wind und starker Regen, ist mir offtermals entgegen; ich duck mich, lass vorüber gan, das Wetter will sein Fortgang han.
+867 | Wind | 113 | 138 | extract-wander-5.jsonl | Heulende Winde, ächzende Tannen.
+875 | Wind | 116 | 138 | extract-wander-5.jsonl | Je grösser des Windes Wuth, je fester muss man halten den Hut.
+877 | Wind | 117 | 138 | extract-wander-5.jsonl | Je mehr der Wind geht, je mehr klappern die Mühlen.
+881 | Wind | 119 | 138 | extract-wander-5.jsonl | Je stärker der Wind, je grösser die Wellen.
+891 | Wind | 122 | 138 | extract-wander-5.jsonl | Kommen die Wind aus Süd' oder Westen, so gehen die Fische aus ihren Nesten.
+893 | Wind | 123 | 138 | extract-wander-5.jsonl | Mag der Wind blasen, wie er will, Ostern kommt vor End' April (kommt zur rechten Zeit).
+948 | Wind | 138 | 139 | extract-wander-5.jsonl | Nachdem der Wind weht, trägt (hängt, zieht) man den Mantel.
+962 | Wind | 142 | 139 | extract-wander-5.jsonl | Ohne Wind verscheinet das Korn.
+968 | Wind | 144 | 138 | extract-wander-5.jsonl | So der warmo Wind chumet, so smilzet das Is.
+970 | Wind | 145 | 139 | extract-wander-5.jsonl | Soll der Wind dem Matten frommen, muss er vom Meere kommen.
+978 | Wind | 147 | 139 | extract-wander-5.jsonl | Stiller Wind macht schweigsame Wellen.
+982 | Wind | 149 | 139 | extract-wander-5.jsonl | Unbestännigen Wind, bestännig Wädder.
+984 | Wind | 150 | 139 | extract-wander-5.jsonl | Viel rawer Wind auff Bergen als Thalen man find.
+986 | Wind | 151 | 139 | extract-wander-5.jsonl | Viel Wind im März bringt einen schönen Mai.
+988 | Wind | 152 | 139 | extract-wander-5.jsonl | Viel Wind, viel Obst.
+992 | Wind | 153 | 139 | extract-wander-5.jsonl | Viel Wind, wenig Regen.
+996 | Wind | 154 | 139 | extract-wander-5.jsonl | Vill Wind, wennig Braud (Brot).
+1014 | Wind | 160 | 139 | extract-wander-5.jsonl | Wann de wint den Snê frietet, dann schitt he 'ne ok wi 'er.
+1016 | Wind | 161 | 139 | extract-wander-5.jsonl | Warmer Wind räumt den Schnee geschwind.
+1051 | Wind | 168 | 139 | extract-wander-5.jsonl | Wehet der Wind auf St. Stephans Tag, zeigt an, dass der Wein nit wohl gerath.
+1053 | Wind | 169 | 139 | extract-wander-5.jsonl | Weht der Wind dauernd aus Süden, ist uns bald Regen beschieden.
+1069 | Wind | 174 | 139 | extract-wander-5.jsonl | Wenn de Wend kömmt ût de Oos, dann regenet 't drei Dag on en Pôs (31/2 Tag).
+1071 | Wind | 175 | 139 | extract-wander-5.jsonl | Wenn de Wind kömmt ut Sîde, ward et regne, morge vielleicht, ok noch hîde.
+1073 | Wind | 176 | 139 | extract-wander-5.jsonl | Wenn de Wind sek dreit, oftmâls de Hitte vergeit.
+1077 | Wind | 177 | 139 | extract-wander-5.jsonl | Wenn de Wind weihet, wenn Christus im Grawe lich, so hölt he durchgeiens bis Christi Himmelfahrt.
+1083 | Wind | 179 | 139 | extract-wander-5.jsonl | Wenn der warme Wind kommt, so schmilzt das Eis.
+1085 | Wind | 180 | 139 | extract-wander-5.jsonl | Wenn der Wind an Lichtmess während der Prozession die Lichter in der Kirche auslöscht, gibt's ein schlechtes Bienenjahr.
+1099 | Wind | 186 | 139 | extract-wander-5.jsonl | Wenn der Wind der Sonne folgt, so bleibt das Wetter tagelang gut.
+1132 | Wind | 193 | 140 | extract-wander-5.jsonl | Wenn der Wind heult über die Stoppeln, muss man seinen Putz verdoppeln.
+1140 | Wind | 197 | 140 | extract-wander-5.jsonl | Wenn der Wind nicht wehet in den zwölf Nächten, damit sich die Böwme ramlen, so tragen sie auch nichts.
+1148 | Wind | 200 | 140 | extract-wander-5.jsonl | Wenn der Wind über Haferstoppeln weht, der Sommer seiner Wege geht.
+1170 | Wind | 209 | 140 | extract-wander-5.jsonl | Wenn heftige Winde sich legen, so folgt Regen.
+1186 | Wind | 216 | 140 | extract-wander-5.jsonl | Wenn Wind kommt im Advent und Regen, so wird er sich sobald nicht legen.
+1189 | Wind | 217 | 140 | extract-wander-5.jsonl | Wenn Wind kommt vor Regen, ist wenig daran gelegen, kommt aber Regen vor Wind, dann zieh die Segel ein geschwind.
+1197 | Wind | 219 | 140 | extract-wander-5.jsonl | Wenn Winde wehen im Advent, so wird uns vieles Obst gesendt.
+1199 | Wind | 220 | 140 | extract-wander-5.jsonl | Wer auf allen Wind will sehen, der wird nicht säen und nicht mähen.
+1207 | Wind | 221 | 140 | extract-wander-5.jsonl | Wer auff den Wind achtet, der säet nicht; wer auff die Wolcken siehet, erntet nicht.
+1253 | Wind | 232 | 140 | extract-wander-5.jsonl | Wer Wind säet, wird (Ungewitter) Sturm ernten.
+1268 | Wind | 234 | 141 | extract-wander-5.jsonl | Westen Wind erfrewet manches Fischers Kind.
+1270 | Wind | 235 | 141 | extract-wander-5.jsonl | Wider Wind und Flut ist selten gut.
+1272 | Wind | 236 | 141 | extract-wander-5.jsonl | Wie der Wind am dritten, besonders aber am vierten und am fünften Tage nach dem Neumond, so den ganzen Monat.
+1286 | Wind | 240 | 141 | extract-wander-5.jsonl | Wie der Wind weht, so wärmt die Sonne.
+1296 | Wind | 242 | 142 | extract-wander-5.jsonl | Wind aus Nord im Junius ist des Regens Weihekuss.
+1298 | Wind | 243 | 142 | extract-wander-5.jsonl | Wind aus Ost bringt den Kranken schlechten Trost.
+1300 | Wind | 244 | 142 | extract-wander-5.jsonl | Wind in der Nacht, am Tage Wasser macht.
+1308 | Wind | 247 | 142 | extract-wander-5.jsonl | Wind ohne Regen kommt selten gelegen.
+1318 | Wind | 250 | 142 | extract-wander-5.jsonl | Wind vom Niedergang ist Regens Aufgang; Wind vom Aufgang schönen Wetters Anfang.
+1320 | Wind | 251 | 142 | extract-wander-5.jsonl | Wo der Wind am Quatember herkommt, steht er das ganze Quartal.
+1322 | Wind | 252 | 142 | extract-wander-5.jsonl | Wo der Wind am Schafsonntage (1. Sonntag in den Fasten) wird herwehen, so wird er den ganzen Vorsommer stehen.
+1326 | Wind | 254 | 142 | extract-wander-5.jsonl | Wo viel Wind ist, da ist selten Staub.
+1369 | Wind | 256 | 142 | extract-wander-5.jsonl | Dar kummt Wind, de Swînen dragen mit Strôspieren.
+1401 | Wind | 256 | 142 | extract-wander-5.jsonl | De Wind öss Noarde, kömmt von Kerspelle.
+1405 | Wind | 256 | 142 | extract-wander-5.jsonl | De Wint get all (bereits) üöwer de Stoppeln, un me härt de hültenen Klocken (Dreschflegel) goan.
+1482 | Wind | 256 | 142 | extract-wander-5.jsonl | Der Wind geht, als wenn sich ein Paar gehängt hätten.
+1486 | Wind | 256 | 142 | extract-wander-5.jsonl | Der Wind geht über die (Hafer-) Stoppeln.
+1779 | Wind | 256 | 143 | extract-wander-5.jsonl | Heut geht der Wind aus dem Backofen.
+1874 | Wind | 256 | 144 | extract-wander-5.jsonl | 'S îs haite a Wend daussa, oass wänn d'r Taif'l Huchz't hätte.
+1918 | Wind | 256 | 144 | extract-wander-5.jsonl | Wend ohne Regen.
+1983 | Winter | 1 | 146 | extract-wander-5.jsonl | A früeha Winta hat an rund an längern Schwoaf.
+1993 | Winter | 4 | 146 | extract-wander-5.jsonl | Auf den Winter folgt der Frühling.
+1995 | Winter | 5 | 146 | extract-wander-5.jsonl | Auf einen gelinden Winter folgt ein guter Frühling und Sommer.
+1997 | Winter | 6 | 146 | extract-wander-5.jsonl | Auf harten Winters Zucht folgt gute Sommerfrucht.
+2003 | Winter | 8 | 146 | extract-wander-5.jsonl | Bleibt der Winter zu fern, nachwintert es gern.
+2005 | Winter | 9 | 146 | extract-wander-5.jsonl | Dass der winter sey grimm vnd kalt, vernimpt man auch von ferne balt.
+2009 | Winter | 10 | 146 | extract-wander-5.jsonl | Dat mütt 'n kollen Winter sîn, wo en Wulf den andern frett.
+2011 | Winter | 11 | 146 | extract-wander-5.jsonl | De Winter fragt, wat de Samer verdênt heft.
+2013 | Winter | 12 | 146 | extract-wander-5.jsonl | De Winter verfrüürt nit.
+2017 | Winter | 14 | 146 | extract-wander-5.jsonl | Denk an den Winter, weils noch Sommer ist.
+2019 | Winter | 15 | 146 | extract-wander-5.jsonl | Der beste Winter taugt nichts.
+2021 | Winter | 16 | 146 | extract-wander-5.jsonl | Der englische Winter hört am dreissigsten Juni auf und fängt am ersten Juli wieder an.
+2023 | Winter | 17 | 146 | extract-wander-5.jsonl | Der muss im Winter frieren, der seinen Pelz im Sommer verbraucht.
+2025 | Winter | 18 | 146 | extract-wander-5.jsonl | Der Winter bleibt nicht aus, kommt er nicht früh, so kommt er spät ins Haus.
+2034 | Winter | 19 | 147 | extract-wander-5.jsonl | Der Winter bleibt sowenig aus, als der Sommer.
+2038 | Winter | 20 | 147 | extract-wander-5.jsonl | Der Winter bringt viel schlimme Gäste.
+2048 | Winter | 23 | 147 | extract-wander-5.jsonl | Der Winter hat wol schöne Tage, aber die Lerchen singen nicht.
+2052 | Winter | 24 | 147 | extract-wander-5.jsonl | Der Winter ist des Sommers Erbe.
+2062 | Winter | 25 | 147 | extract-wander-5.jsonl | Der Winter ist ein böser Gast.
+2064 | Winter | 26 | 147 | extract-wander-5.jsonl | Der Winter ist ein hungrig Mann; er fragt, was hast im Sommer gethan?
+2070 | Winter | 28 | 147 | extract-wander-5.jsonl | Der Winter ist ein Verzehrer, der Sommer aber ein Bescherer.
+2076 | Winter | 30 | 147 | extract-wander-5.jsonl | Der Winter ist gewöhnlich kalt (pflegt allwege kalt zu sein).
+2078 | Winter | 31 | 147 | extract-wander-5.jsonl | Der Winter kommt zu seiner Zeit, und wär' er noch so weit.
+2080 | Winter | 32 | 147 | extract-wander-5.jsonl | Der winter kompt des Jahrs einmal, kompt er nicht zu rechter Zeit, so kompt er zur vnzeit.
+2084 | Winter | 33 | 147 | extract-wander-5.jsonl | Der Winter kompt zu seiner zeit vnd fragt, was man im Sommer vber verdient hat.
+2086 | Winter | 34 | 147 | extract-wander-5.jsonl | Der Winter lässt sich nicht abweisen.
+2088 | Winter | 35 | 147 | extract-wander-5.jsonl | Der Winter macht rüstige Leute.
+2092 | Winter | 36 | 147 | extract-wander-5.jsonl | Der Winter scheidet nicht, ohne noch einmal zurückzusehen.
+2094 | Winter | 37 | 147 | extract-wander-5.jsonl | Der Winter sieht oft dem Sommer in die Karten.
+2096 | Winter | 38 | 147 | extract-wander-5.jsonl | Der Winter verzehrt, was der Sommer beschert (gewährt).
+2108 | Winter | 39 | 147 | extract-wander-5.jsonl | Der Winter verzieht wol zuweilen, aber er bleibt nicht aus.
+2121 | Winter | 41 | 147 | extract-wander-5.jsonl | Der Winter weiss am besten, was der Sommer gebracht hat.
+2125 | Winter | 42 | 147 | extract-wander-5.jsonl | Des Winters ist es kalt, des Sommers scheint die Sonne.
+2133 | Winter | 44 | 147 | extract-wander-5.jsonl | Des Winters Schnee und des Frühlings Schnee sind zweierlei Schnee.
+2137 | Winter | 45 | 147 | extract-wander-5.jsonl | E schöne Winter, e wüeste Summer.
+2139 | Winter | 46 | 147 | extract-wander-5.jsonl | E wüeste Winter, e schöne Summer.
+2141 | Winter | 47 | 147 | extract-wander-5.jsonl | Ein kalter Winter bringt keine Theurung.
+2145 | Winter | 48 | 147 | extract-wander-5.jsonl | Ein milder Winter macht den Kirchhof reich.
+2147 | Winter | 49 | 147 | extract-wander-5.jsonl | Ein rechtschaffener Winter bringt einen guten Sommer.
+2151 | Winter | 50 | 147 | extract-wander-5.jsonl | Ein weisser Winter ist kein seltenes Ding.
+2155 | Winter | 51 | 147 | extract-wander-5.jsonl | Ein Winter ohne Schnee thut den Bäumen weh.
+2157 | Winter | 52 | 147 | extract-wander-5.jsonl | Es ist kein Winter sicher vor Schnee.
+2159 | Winter | 53 | 147 | extract-wander-5.jsonl | Es muss ein harter Winter seyn, wenn ein Wolff den andern sol fressen.
+2185 | Winter | 56 | 147 | extract-wander-5.jsonl | Faule Winter geben mürbe Schaffe.
+2187 | Winter | 57 | 147 | extract-wander-5.jsonl | Fauler Winter, schlechter Sommer.
+2196 | Winter | 59 | 148 | extract-wander-5.jsonl | Gelinder Winter bringet fein ein fruchtbar Jahr für Wein.
+2198 | Winter | 60 | 148 | extract-wander-5.jsonl | Grüner Winter macht den Kirchhof fett.
+2200 | Winter | 61 | 148 | extract-wander-5.jsonl | Halber Winter, halbes Futter.
+2206 | Winter | 62 | 148 | extract-wander-5.jsonl | Het der Winter e lânge Chopf, so überchumt er e churze Stil; het er e churze Chopf, so überchumt er e länge Stil.
+2216 | Winter | 66 | 148 | extract-wander-5.jsonl | Im Winter darf man nicht um Regen bitten, im Sommer ist er gern gelitten.
+2234 | Winter | 72 | 148 | extract-wander-5.jsonl | Im Winter ist der Schnee billig.
+2244 | Winter | 75 | 148 | extract-wander-5.jsonl | Im Winter regnet (schneit) es überall, im Sommer, wo Gott will.
+2268 | Winter | 83 | 148 | extract-wander-5.jsonl | Je gieriger der Wenter, desto tropfiger der Sommer.
+2272 | Winter | 84 | 148 | extract-wander-5.jsonl | Je länger der Winter werden soll, desto reicher ist die Beerenlese.
+2274 | Winter | 85 | 148 | extract-wander-5.jsonl | Kalter Winter, heisser Sommer.
+2283 | Winter | 88 | 148 | extract-wander-5.jsonl | Man wird einmal die Winter mit einem Kuhschweif zusammenbinden können.
+2287 | Winter | 89 | 148 | extract-wander-5.jsonl | Nach dem winter kompt der früling.
+2289 | Winter | 90 | 148 | extract-wander-5.jsonl | Nach dem winter kompt der mey.
+2295 | Winter | 91 | 148 | extract-wander-5.jsonl | Nach dem Winter kompt der Sommer (Mai, Frühling).
+2297 | Winter | 92 | 148 | extract-wander-5.jsonl | Nach Winters Leid kompt Sommers Frewd.
+2299 | Winter | 93 | 148 | extract-wander-5.jsonl | Ob der Winter kalt oder warm soll sein, so geh am Allerheiligen Tag fein in das Gehölz zu einer Buchen; allda magst du folgendes Zeichen suchen: Hau einen Span davon, und ist er trucken, so wird ein warmer Winter herrucken, ist aber nass der abgehauene Span, so kommt ein kalter Winter auf den Plan.
+2305 | Winter | 95 | 148 | extract-wander-5.jsonl | Obschon im Winter ein schöner Tag ist, so singen doch die Vögel nicht.
+2307 | Winter | 96 | 148 | extract-wander-5.jsonl | Seben Winter gewet gauen Roggen.
+2311 | Winter | 97 | 148 | extract-wander-5.jsonl | Später Winter, später Frühling.
+2313 | Winter | 98 | 148 | extract-wander-5.jsonl | Sperrt der Winter früh das Haus, hält er sicher nicht lang' aus.
+2315 | Winter | 99 | 148 | extract-wander-5.jsonl | Steigt im Winter das Grundwasser hoch, folgt der Kälte bald Thauwetter nach.
+2317 | Winter | 100 | 148 | extract-wander-5.jsonl | Steigt Winters ein dichter Nebel auf, gibt's Glatteis in nächster Tage Lauf.
+2319 | Winter | 101 | 148 | extract-wander-5.jsonl | Trockner Winter, dürrer Sommer.
+2327 | Winter | 104 | 148 | extract-wander-5.jsonl | Von kaltem Winter hört man weit.
+2333 | Winter | 105 | 148 | extract-wander-5.jsonl | Was der Winter nit thuet, das thuet der Summer.
+2348 | Winter | 107 | 149 | extract-wander-5.jsonl | Weicher Winter und Sommergüsse, bringen Armuth und Flüsse (Krankheit).
+2352 | Winter | 108 | 149 | extract-wander-5.jsonl | Weke Winter, fette Kiarkhäöwe.
+2356 | Winter | 109 | 149 | extract-wander-5.jsonl | Wenn auch im Winter ein schöner Tag ist, so singen doch die Vögel nicht.
+2364 | Winter | 112 | 149 | extract-wander-5.jsonl | Wenn der Winter milde war, gibt es ein gesegnet Jahr.
+2368 | Winter | 113 | 149 | extract-wander-5.jsonl | Wenn der Winter sich nicht im Hornung stellt ein, so wird er um Ostern gar grimmig sein.
+2370 | Winter | 114 | 149 | extract-wander-5.jsonl | Wenn es im Winter regnet, ist der Sommer gesegnet.
+2374 | Winter | 115 | 149 | extract-wander-5.jsonl | Wenn im Winter der Sommer und im Sommer der Winter ist, so ist's nie ein gut Jahr.
+2378 | Winter | 116 | 149 | extract-wander-5.jsonl | Wenn kein Winter ist, so ist auch kein Sommer.
+2382 | Winter | 117 | 149 | extract-wander-5.jsonl | Wenn man den Winter soll loben, so muss er frieren und toben.
+2386 | Winter | 118 | 149 | extract-wander-5.jsonl | Wer da will verstehen bass, ob der Winter dürr oder nass, den St. Martinitag betracht, das Siebengestirn nimb in acht; denn auff ein nass Wetter zu handt, folgt ein Winter mit vnbestandt; wenn aber die Sonne scheinet wol, ein harter Winter werden soll.
+2392 | Winter | 120 | 149 | extract-wander-5.jsonl | Wer den Winter vor Weihnacht verlangt, der verlangt ihn zweimal.
+2412 | Winter | 126 | 149 | extract-wander-5.jsonl | Wer über Winter zu dünn und über Sommer zu dick säet, muss die Scheune kleiner machen lassen.
+2435 | Winter | 133 | 149 | extract-wander-5.jsonl | Winter weich, Kirchhof reich.
+2447 | Winter | 133 | 149 | extract-wander-5.jsonl | Der Wängter hôt verkalwt.
+2492 | Wolke | 1 | 192 | extract-wander-5.jsonl | Alle Wolken regnen nicht.
+2500 | Wolke | 2 | 192 | extract-wander-5.jsonl | Auf dicke Wolken folgt grosses (schweres) Wetter.
+2506 | Wolke | 3 | 192 | extract-wander-5.jsonl | Aus einer grossen Wolke kommt oft nur ein kleiner Regen.
+2508 | Wolke | 4 | 192 | extract-wander-5.jsonl | Die glänzendsten Wolken sind nur Wasser.
+2510 | Wolke | 5 | 192 | extract-wander-5.jsonl | Die lichten Wolken sind die rechten Katzen.
+2514 | Wolke | 6 | 192 | extract-wander-5.jsonl | Die Wolke, so donnert, muss regnen.
+2516 | Wolke | 7 | 192 | extract-wander-5.jsonl | Die Wolken geben wol Regen, aber nur vom Dünger kommt der Segen.
+2522 | Wolke | 8 | 192 | extract-wander-5.jsonl | Die Wolken gehen auf und ab, aber der Himmel bleibt stets an seinem Platze.
+2526 | Wolke | 9 | 192 | extract-wander-5.jsonl | Die Wolken, welche die Sonne zieht, verdunkeln sie.
+2528 | Wolke | 10 | 192 | extract-wander-5.jsonl | Die Wolken ziehen vorüber, aber der Regen bleibt.
+2530 | Wolke | 11 | 192 | extract-wander-5.jsonl | Dunkle Wolken ohne Regen sind Leute, die versprechen und die Hand nicht regen.
+2532 | Wolke | 12 | 192 | extract-wander-5.jsonl | Dunkle Wolken verkünden Regen.
+2536 | Wolke | 13 | 192 | extract-wander-5.jsonl | Durch dunkle Wolken dringt der Mondschein nicht.
+2540 | Wolke | 14 | 192 | extract-wander-5.jsonl | Ein Wolcken kan Sonn vnnd Stern bedecken (verfinstern).
+2544 | Wolke | 15 | 192 | extract-wander-5.jsonl | Eine kleine Wolke kann den schönsten Tag verderben.
+2548 | Wolke | 16 | 192 | extract-wander-5.jsonl | Eine kleine Wolke kann grossen Regen bringen.
+2553 | Wolke | 17 | 192 | extract-wander-5.jsonl | Eine kleine Wolke kann Sonne und Mond bedecken.
+2557 | Wolke | 18 | 192 | extract-wander-5.jsonl | Eine kleine Wolke verhagelt oft ein grosses Feld.
+2561 | Wolke | 19 | 192 | extract-wander-5.jsonl | Eine trübe Wolke bedeckt (verbirgt) die Sonne nicht stets.
+2565 | Wolke | 20 | 192 | extract-wander-5.jsonl | Eine Wolke, die auf den Bergen liegt, löst sich endlich in Regen auf.
+2571 | Wolke | 21 | 192 | extract-wander-5.jsonl | Einer Wolke wegen folgt nicht stets Regen.
+2573 | Wolke | 22 | 192 | extract-wander-5.jsonl | Es geschiht leicht, dass ein Trübe wolcken die Sonn bedeckt, vielmehr ein hellen Stern.
+2575 | Wolke | 23 | 192 | extract-wander-5.jsonl | Es müssen lichte Wolken sein, aus denen es Rubel regnet.
+2577 | Wolke | 24 | 192 | extract-wander-5.jsonl | Finstre Wolken regnen (segnen) auch.
+2581 | Wolke | 25 | 192 | extract-wander-5.jsonl | Grosse Wolken, kleiner Regen.
+2587 | Wolke | 26 | 192 | extract-wander-5.jsonl | Helle Wolken, wenig Regen, schwarze Wolken bringen Segen.
+2591 | Wolke | 27 | 192 | extract-wander-5.jsonl | Hohe Wolken, seichte Wasser.
+2595 | Wolke | 28 | 192 | extract-wander-5.jsonl | Je näher den Wolken, je näher dem Wetter.
+2597 | Wolke | 29 | 192 | extract-wander-5.jsonl | Kleine Wolken schleudern oft grosse Blitze.
+2599 | Wolke | 30 | 192 | extract-wander-5.jsonl | Lehmfarbne Wolken regnen, fette Kühe geben Milch.
+2601 | Wolke | 31 | 192 | extract-wander-5.jsonl | Man kann der Wolke keinen Regen abfragen, man muss warten bis er kommt.
+2603 | Wolke | 32 | 192 | extract-wander-5.jsonl | Nach düstern Wolken scheint die Sonne am klarsten.
+2607 | Wolke | 33 | 192 | extract-wander-5.jsonl | Nicht alle Wolken bringen Regen.
+2609 | Wolke | 34 | 192 | extract-wander-5.jsonl | Nicht alle Wolken regnen gleich, so treffen auch nicht alle Streich'.
+2611 | Wolke | 35 | 192 | extract-wander-5.jsonl | Nicht aus jeder Wolke fallen Donnerkeile.
+2613 | Wolke | 36 | 192 | extract-wander-5.jsonl | Nicht jede Wolke regnet, die am Himmel steht.
+2623 | Wolke | 37 | 192 | extract-wander-5.jsonl | Ohne Wolken kein Regen.
+2625 | Wolke | 38 | 192 | extract-wander-5.jsonl | Schwarze Wolken, schwere Wetter.
+2627 | Wolke | 39 | 192 | extract-wander-5.jsonl | Trübe wolcken sindt selten on regen.
+2629 | Wolke | 40 | 192 | extract-wander-5.jsonl | Wann die dicken Wolcken fürüber sind, so wettert es wieder anders.
+2631 | Wolke | 41 | 192 | extract-wander-5.jsonl | Wann die Wolcken fallen, so ist's gut Lerchen fangen.
+2633 | Wolke | 42 | 192 | extract-wander-5.jsonl | Was kümmern uns die Wolken vom vorigen Jahre.
+2635 | Wolke | 43 | 192 | extract-wander-5.jsonl | Wat de Wolken an 'n Häven drift, Wind un Storm, dat drift ok de Minschen up de Ihr.
+2644 | Wolke | 44 | 205 | extract-wander-5.jsonl | Wat de Wolken an 'n Häven maken, Unwerer, dat maken de Minschen up de Ihr.
+2648 | Wolke | 45 | 205 | extract-wander-5.jsonl | Wat de Wolken dor bawen an 'n Häven sünd, quacklich, dat sünd de Minschen hier unner up de Ihr.
+2652 | Wolke | 46 | 205 | extract-wander-5.jsonl | Weisse Wolken befeuchten die Erde nicht.
+2654 | Wolke | 47 | 205 | extract-wander-5.jsonl | Weisse Wolken führt der Wind auch.
+2656 | Wolke | 48 | 205 | extract-wander-5.jsonl | Wen jede Wolke schreckt, der wird nicht weit reisen.
+2660 | Wolke | 49 | 205 | extract-wander-5.jsonl | Wenn auch Wolken schweben, so regnet es darum nicht gleich (stets).
+2662 | Wolke | 50 | 205 | extract-wander-5.jsonl | Wenn die Wolcken voll sind, so geben sie Regen auff Erden.
+2664 | Wolke | 51 | 205 | extract-wander-5.jsonl | Wenn die Wolken regnen, so senken sie sich.
+2666 | Wolke | 52 | 205 | extract-wander-5.jsonl | Wenn die Wolken über sein, folget klarer Sonnenschein.
+2668 | Wolke | 53 | 205 | extract-wander-5.jsonl | Wenn es aus den Wolken des Himmels platzregnet, kann man auch den Donner Gottes sehen.
+2670 | Wolke | 54 | 205 | extract-wander-5.jsonl | Wenn schwarze Wolken am Himmel sich zeigen, dann steht man allein.
+2676 | Wolke | 55 | 205 | extract-wander-5.jsonl | Wer auf jede Wolke Acht hat, versteht sich wohl aufs Wetter.
+2678 | Wolke | 56 | 205 | extract-wander-5.jsonl | Wer auff die wolcken sihet, der erndt nicht.
+2680 | Wolke | 57 | 205 | extract-wander-5.jsonl | Wer in jede Wolke schaut, den kann leicht ein Blitzstrahl treffen.
+2686 | Wolke | 59 | 205 | extract-wander-5.jsonl | Wer jede Wolke fürchtet, taugt zu einem Bauer nicht.
+2692 | Wolke | 60 | 205 | extract-wander-5.jsonl | Wolken am Martinitag, der Winter unbeständig werden mag.
+2726 | Wolke | 61 | 205 | extract-wander-5.jsonl | Es sind Wolken ohne regen.
+2735 | Wolke | 61 | 205 | extract-wander-5.jsonl | Wolke und Wind ohne Regen.
+2745 | Wolke | 61 | 205 | extract-wander-5.jsonl | Wolken und Wind, aber kein Regen.
+2753 | Wolken | - | 205 | extract-wander-5.jsonl | Wenn es sich wolket, so will es regnen.
+2765 | Abendroth | 10 | 359 | extract-wander-5.jsonl | Avendrôt, Awendrôt, morgen moie wer.
+2774 | Abendroth | 17 | 359 | extract-wander-5.jsonl | Abenrôd, morgengôd, Morgenrôd bringt Water in den Sôt.
+2778 | Abendroth | 18 | 359 | extract-wander-5.jsonl | Abendrodt, dem andern doch gut Wetter both, Morgenrodt den auwend an dem thune floth.
+2780 | Abendroth | 19 | 359 | extract-wander-5.jsonl | Abendroth gibt en gut Morgenbrot.
+2782 | Abendroth | 20 | 359 | extract-wander-5.jsonl | Abendroth, morgen Handschuh noth.
+2786 | Abendroth | 22 | 359 | extract-wander-5.jsonl | Abendroth, morgen Wind oder Koth.
+2788 | Abendroth | 23 | 359 | extract-wander-5.jsonl | Abendröthe bei West gibt dem Froste den Rest.
+2790 | Abendroth | 24 | 359 | extract-wander-5.jsonl | Avendrod mäckt Wedder god.
+2792 | Abendroth | 25 | 359 | extract-wander-5.jsonl | Injriad an Mârenriad kem eg altidj rauer ians.
+2798 | Abendroth | 26 | 359 | extract-wander-5.jsonl | Owendreöt guet Weär bedeöt, Morgenreöt füllet den Peöl (Pfütze).
+2804 | Advent | 2 | 372 | extract-wander-5.jsonl | Vor Advent den Donnerschlag, das Korn gar wohl vertragen mag.
+2806 | Advent | 3 | 372 | extract-wander-5.jsonl | Wenn im Advent das Wetter mild, und sich Morgen- und Abendroth zeigt, so missräth das Korn und bekommt im Mai die Röthe.
+2808 | Advent | 4 | 372 | extract-wander-5.jsonl | Wenn's im Advent viel Biecht git, so git's im nächste Jahr vil Obs.
+2814 | Alexius | - | 376 | extract-wander-5.jsonl | Wenn's auf Alexius regnet, so fault das Getreide auf der Mauer.
+2820 | Allerheiligen | 9 | 377 | extract-wander-5.jsonl | Allerheil'ge Mäss, da' sei mer des Wönters gewess; wann er dann nôch nödd mag, da' kimd en off Meerdes dâg.
+2824 | Allerheiligen | 10 | 377 | extract-wander-5.jsonl | Allerheiligen bringt Sommer für alte Weiber, der ist des Sommers vertreiber.
+2830 | Allerheiligen | 12 | 377 | extract-wander-5.jsonl | Allerheiligen klar und helle, sitzt der Winter auf der Schwelle.
+2832 | Allerheiligen | 13 | 377 | extract-wander-5.jsonl | Allerheiligen Reif macht zu Weihnacht alles starr und steif.
+2834 | Allerheiligen | 14 | 377 | extract-wander-5.jsonl | Allerheiligen trägt eigen den Winter zu allen Zweigen.
+2836 | Allerheiligen | 15 | 377 | extract-wander-5.jsonl | Bringt Allerheiligen Winter, so bringt Martini (11. November) Sommer.
+2838 | Allerheiligen | 16 | 377 | extract-wander-5.jsonl | De Allerhillgen Summer du'ert drai Stunnen, drai Dage oadder drai Wiäken.
+2840 | Allerheiligen | 17 | 377 | extract-wander-5.jsonl | Kommt vor Allerheiligen Frost, so kommt ein weisser Winter zur Post.
+2842 | Allerheiligen | 18 | 377 | extract-wander-5.jsonl | Wenn um Allerheiligen ein gehauener Eichenspan nass ist, so gibt's einen kalten, wenn er trocken, einen milden Winter.
+2848 | Ambrosius | 1 | 387 | extract-wander-5.jsonl | Ambrosius schneit (oft) den Bauern auf den Fuss.
+2852 | Ambrosius | 2 | 387 | extract-wander-5.jsonl | Sanct Ambrosius (4. April) man Zwiebel säen muss.
+2858 | Andreas | 5 | 392 | extract-wander-5.jsonl | Andreas, hell on klôr bröngd e gud Jôhr.
+2860 | Andreas | 6 | 392 | extract-wander-5.jsonl | Andree bringt Schnee.
+2862 | Andreas | 7 | 392 | extract-wander-5.jsonl | Andres macht Pappe süss.
+2864 | Andreas | 8 | 392 | extract-wander-5.jsonl | Andris bringt den Schnee gewiss.
+2866 | Andreas | 9 | 392 | extract-wander-5.jsonl | Den Andreas sieht man lieber dürr als nass.
+2872 | Andreas | 11 | 392 | extract-wander-5.jsonl | Nach Andris is der Winter gewiss.
+2874 | Andreas | 12 | 392 | extract-wander-5.jsonl | Sanct Andres macht das Eis, Sanct Georg (22. April) bricht das Eis.
+2880 | Andreas | 14 | 392 | extract-wander-5.jsonl | Sünten Dresmisse es de Winter gewisse, Kläsken dernoa sicht me 'ne vör allen Düören stoan.
+2888 | Antonius | 5 | 402 | extract-wander-5.jsonl | Sankt Antoni bricht Eis: find't er keins, macht er eins.
+2890 | Antonius | 6 | 402 | extract-wander-5.jsonl | Sankt Antonius mit dem weissen Bart, wenn er nicht regnet, er doch den Schnee nicht spart.
+2894 | Antonius | 7 | 402 | extract-wander-5.jsonl | Wenn Antoni (17. Januar) die Luft ist klar, so gibt es ein trocknes Jahr.
+2904 | April | 2 | 406 | extract-wander-5.jsonl | An 'n 15. Awril de Kukuk singen sull, un wier 't ut 'n Bom, de hull.
+2933 | April | 45 | 406 | extract-wander-5.jsonl | Am dretta Abarella mos der Gugger grüena Haber schnella.
+2937 | April | 47 | 406 | extract-wander-5.jsonl | Aprell ist auch ein Winterg'sell.
+2945 | April | 50 | 406 | extract-wander-5.jsonl | April, nass und kalt, gibt Roggen wie ein Wald.
+2947 | April | 51 | 406 | extract-wander-5.jsonl | April ohne tüchtig Graupeln zwingt oft, Rinden zu knaupeln.
+2949 | April | 52 | 406 | extract-wander-5.jsonl | April soll dem Mai halb Laub und halb Gras bringen.
+2951 | April | 53 | 406 | extract-wander-5.jsonl | April trocken macht die Keime stocken.
+2953 | April | 54 | 406 | extract-wander-5.jsonl | April und Herbst hat hinter jedem Hag ein Regen.
+2955 | April | 55 | 406 | extract-wander-5.jsonl | April und Mai machen fürs Jahr den Brei.
+2961 | April | 57 | 406 | extract-wander-5.jsonl | April's Gewalt wird nicht gar alt.
+2963 | April | 58 | 406 | extract-wander-5.jsonl | Auf trocken April nasser Sommer folgen will.
+2965 | April | 59 | 406 | extract-wander-5.jsonl | Bis zum achten April muss der Gügger schreien, und wäre ihn das Nest verfroren.
+2967 | April | 60 | 406 | extract-wander-5.jsonl | Bleibt der April recht sonnig warm, macht es den Bauer auch nicht arm.
+2969 | April | 61 | 406 | extract-wander-5.jsonl | Dar Aprül zöht ön Pfluag va da Dül.
+2971 | April | 62 | 406 | extract-wander-5.jsonl | De April dät, wät he will.
+2973 | April | 63 | 406 | extract-wander-5.jsonl | De April fillt und füllt.
+2977 | April | 64 | 406 | extract-wander-5.jsonl | De April stellt den Roggen es he will.
+2979 | April | 65 | 406 | extract-wander-5.jsonl | De Pröll dröwt (treibt) de Su vom Föll (Feld).
+2981 | April | 66 | 406 | extract-wander-5.jsonl | Der Apräl dit noch, wat hu wäl, drift de Kälwer än de Schtäl.
+2983 | April | 67 | 406 | extract-wander-5.jsonl | Der April die Blume macht und Mai gibt ihr die Farbenpracht.
+2987 | April | 68 | 406 | extract-wander-5.jsonl | Der April ist ein Schalk.
+2993 | April | 69 | 406 | extract-wander-5.jsonl | Der April ist keck, er lockt die Alten vom Bette (Ofen) weg.
+2997 | April | 70 | 406 | extract-wander-5.jsonl | Der April lacht und weint und hat der Blumen viel.
+3001 | April | 71 | 406 | extract-wander-5.jsonl | Der April macht (setzt) das Wetter, wie er will.
+3003 | April | 72 | 406 | extract-wander-5.jsonl | Der April treibt sein Spiel, wie er will.
+3010 | April | 73 | 407 | extract-wander-5.jsonl | Der Aprill sellet den Roggen, und der Mai den Waitzen.
+3012 | April | 74 | 407 | extract-wander-5.jsonl | Der Aprill war nie so gut, er macht dem Ackermann ein weissen Hut.
+3014 | April | 75 | 407 | extract-wander-5.jsonl | Der dürre Aprill ist nicht der Bauern Will, sondern dass Prillen regen ist ihnen gelegen.
+3016 | April | 76 | 407 | extract-wander-5.jsonl | Dürrer April stellt die Mühle still.
+3018 | April | 77 | 407 | extract-wander-5.jsonl | Ed öss kann Abbröl essu gud, e beschnied dem Schiefer den Hûd.
+3020 | April | 78 | 407 | extract-wander-5.jsonl | Es ist kein April so gut, er schneit dem Stecken auch ein Hut.
+3022 | April | 79 | 407 | extract-wander-5.jsonl | Es nimmt der April, wen der März nicht will.
+3024 | April | 80 | 407 | extract-wander-5.jsonl | Gemässigter April ist des Bauern Will.
+3028 | April | 81 | 407 | extract-wander-5.jsonl | Im April ein tiefer Schnee, keinem Dinge thut er weh.
+3030 | April | 82 | 407 | extract-wander-5.jsonl | Im April wächst das Gras ganz still (die Füll).
+3032 | April | 83 | 407 | extract-wander-5.jsonl | Ist der April schön und rein, wird der Mai dann wilder sein.
+3034 | April | 84 | 407 | extract-wander-5.jsonl | Je mehr im April die Regen strömen, desto mehr wirst du vom Felde nehmen.
+3036 | April | 85 | 407 | extract-wander-5.jsonl | Lässt der April feuern, so füllen sich die Scheuern.
+3046 | April | 87 | 407 | extract-wander-5.jsonl | Nasser Aprell, guter Grasgesell.
+3048 | April | 88 | 407 | extract-wander-5.jsonl | Nasser April und kühler Mai füllt die Speicher und macht viel Heu.
+3050 | April | 89 | 407 | extract-wander-5.jsonl | Nasser April und windiger Mai bringen ein fruchtbar Jahr herbei.
+3054 | April | 90 | 407 | extract-wander-5.jsonl | Nasser April, trockner Juni.
+3056 | April | 91 | 407 | extract-wander-5.jsonl | Nasser April verspricht der Früchte viel.
+3058 | April | 92 | 407 | extract-wander-5.jsonl | Wächst der April, steht der Mai still.
+3060 | April | 93 | 407 | extract-wander-5.jsonl | Wenn de April is no so gôd, gift he doch den 'n Tûnpâl 'n hôt.
+3062 | April | 94 | 407 | extract-wander-5.jsonl | Wenn der April feucht und nass, füllt er Scheuer und Fass.
+3064 | April | 95 | 407 | extract-wander-5.jsonl | Wenn im April die Maikäfer fliegen, bleiben die meisten im Schmuze liegen.
+3066 | April | 96 | 407 | extract-wander-5.jsonl | Wenn im April die Schlehen früh blühen, so wird man früh in die Ernte ziehen.
+3068 | April | 97 | 407 | extract-wander-5.jsonl | Wenn sich im April ein Rabe im Korn (Weizen) verbergen kann, gibt's viel Frucht.
+3070 | April | 98 | 407 | extract-wander-5.jsonl | Wenn's im April donnert, gibt's kein Reifen mehr.
+3078 | April | 100 | 407 | extract-wander-5.jsonl | Wie's im April und im Maien war, so schliesst man auf's Wetter im ganzen Jahr.
+3091 | Aschermittwoch | 2 | 427 | extract-wander-5.jsonl | Wenn 't Aschermidwoch regent, hölt dat Land kên Frucht un wät Asch.
+3093 | Aschermittwoch | 3 | 427 | extract-wander-5.jsonl | Wenn 't Aschermidwoch regent, verdrögt de Nett'l hinern Tûn.
+3095 | Aschermittwoch | 4 | 427 | extract-wander-5.jsonl | Wie am Aschermittwoch das Wetter war, so hält es sich das ganze Jahr.
+3097 | Aschermittwoch | 5 | 427 | extract-wander-5.jsonl | Wie der Aschermittwoch (wittert) so (witterts) die ganze Fasten.
+3101 | August | 2 | 441 | extract-wander-5.jsonl | Wie der August, so wird sein der folgende Horner.
+3109 | August | 10 | 441 | extract-wander-5.jsonl | Am Augusto die zween letzten Tag, vnd ersten zween September betracht. Dann so die schön und fein gespürt, wird Bachus mit Trauben geziert.
+3111 | August | 11 | 441 | extract-wander-5.jsonl | August vergeht, indem der Bauer mäht.
+3117 | August | 13 | 441 | extract-wander-5.jsonl | Der August reift, der September greift.
+3125 | August | 15 | 441 | extract-wander-5.jsonl | I der erste Wuche-n-im Augste heiss, blybt der Winter lang weiss.
+3127 | August | 16 | 441 | extract-wander-5.jsonl | Im August der Morgenregen wird vor Mittag sich noch legen.
+3133 | August | 18 | 441 | extract-wander-5.jsonl | Im August riägent alle düstern Wolken nitt.
+3137 | August | 20 | 441 | extract-wander-5.jsonl | In der Mitte des August Sonnenschein lässt hoffen viel und guten Wein.
+3139 | August | 21 | 441 | extract-wander-5.jsonl | Ist der August in den ersten Wochen heiss, so bleibt der Winter lange weiss.
+3141 | August | 22 | 441 | extract-wander-5.jsonl | Ist's im August recht klar und heiss, so lacht der Bauer im vollen Schweiss.
+3143 | August | 23 | 441 | extract-wander-5.jsonl | Stellt im August sich Regen ein, so regnet es Honig und guten Wein.
+3152 | August | 24 | 442 | extract-wander-5.jsonl | Trockner August ist der Bauern Lust.
+3156 | August | 25 | 442 | extract-wander-5.jsonl | Wenn anfangs August Gewitter sich stellen ein, wirds bis Ende so beschaffen sein.
+3158 | August | 26 | 442 | extract-wander-5.jsonl | Wenn's im August ohne Regen abgeht, das Pferd mager vor der Krippe steht.
+3164 | August | 28 | 442 | extract-wander-5.jsonl | Wie der August war, so wird sein der Februar.
+3180 | Barnabas | 7 | 463 | extract-wander-5.jsonl | Auff Barnabe die Sonne weicht, auff Lucia sie wieder zu uns schleicht.
+3182 | Barnabas | 8 | 463 | extract-wander-5.jsonl | Barnabas sorgt für (langes) Gras.
+3190 | Bartholomäus | 9 | 465 | extract-wander-5.jsonl | An Barthelmä gehn die Gewitter wieder he (heim).
+3212 | Bartholomäus | 17 | 465 | extract-wander-5.jsonl | Barthlime bringt Ryfe-n und Schnee.
+3225 | Bartholomäus | 21 | 465 | extract-wander-5.jsonl | Bartholomäus hat's Wasser parat für den Herbst bis zur Saat.
+3227 | Bartholomäus | 22 | 465 | extract-wander-5.jsonl | Bartholomäus zieht den Flor über den Flachs.
+3235 | Bartholomäus | 26 | 465 | extract-wander-5.jsonl | Battelmês geiht dörch den Hâwer un treckt em dâl.
+3241 | Bartholomäus | 28 | 465 | extract-wander-5.jsonl | Sou wä sich Bartolomee hält, sou is de ganze Hierwst bestellt.
+3251 | Bartholomäus | 32 | 465 | extract-wander-5.jsonl | Wenn 's a Barthlime und V'renetag schön isch, so bidütet's e schöne-n und guete Herbst.
+3253 | Bartholomäus | 33 | 465 | extract-wander-5.jsonl | Wenn 's an Bartholomûi regnet auf den Hut, so gerathen die Kartoffeln gut.
+3255 | Bartholomäus | 34 | 465 | extract-wander-5.jsonl | Wenn 's Bartholomäi durch ein seiden Tuch regnet, kommen alle Linsen nach Haus.
+3279 | Blitz | 26 | 520 | extract-wander-5.jsonl | Der Blitz schlägt in keine Sennhütte.
+3281 | Blitz | 27 | 520 | extract-wander-5.jsonl | Mit dem Blitz erst folgt der Donner.
+3285 | Brachmonat | 6 | 533 | extract-wander-5.jsonl | Brachmond dürr, nicht gern haben wir, Brachmond nass, leert Scheuer und Fass; aber zuweilen Regen gibt reichen Segen.
+3287 | Brachmonat | 7 | 533 | extract-wander-5.jsonl | Hat der Brachmond bisweilen Regen, so ist's dem Bauer gelegen.
+3289 | Brachmonat | 8 | 533 | extract-wander-5.jsonl | Im Brachmonnt albe-n einisch Rêge, bidütet ryhe Säge.
+3291 | Brachmonat | 9 | 533 | extract-wander-5.jsonl | Im newen nassen Brachmon gmein, Soll gerathen wohl all Frücht vnd Wein.
+3293 | Brachmonat | 10 | 533 | extract-wander-5.jsonl | Ist Brachmonat warm und nass, auch kühl und trocken, dann gibt's was in die Milch zu brocken.
+3297 | Christmonat | - | 562 | extract-wander-5.jsonl | Schaut 's Christmonat aus, so schauen alle Monate aus.
+3303 | Christtag | 9 | 563 | extract-wander-5.jsonl | Grünen um Christtag Feld und Wiesen, wird sie zu Ostern Frost verschliessen.
+3305 | Christtag | 10 | 563 | extract-wander-5.jsonl | Grüner Christtag, Ostern weiss, der Regen verwüstet des Landmanns Fleiss.
+3307 | Christtag | 11 | 563 | extract-wander-5.jsonl | Friers em um Krässtdâch af der Gass, se äss se um Ussterdâch fum Schnî nass.
+3309 | Christtag | 12 | 563 | extract-wander-5.jsonl | Säzt em um Krässtdâch häinjder de Wäinjden, se säzt em um Ussterdâch häinjder de Bräinjden.
+3319 | December | 10 | 573 | extract-wander-5.jsonl | Kalter December mit vielem Schnee, schreit der Bauer Juchhe!
+3321 | December | 11 | 573 | extract-wander-5.jsonl | Kalter December und fruchtbar Jahr sind vereinigt immerdar.
+3323 | December | 12 | 573 | extract-wander-5.jsonl | Wenn im December der Weinstock trocken eingefriert, so kann er mehr Kälte ertragen, als ein Fichtenbaum.
+3327 | Donner | 31 | 603 | extract-wander-5.jsonl | Donner im April ist des Winzers Will.
+3331 | Donner | 32 | 603 | extract-wander-5.jsonl | Donner im Winter, Frucht im Sommer.
+3333 | Donner | 33 | 603 | extract-wander-5.jsonl | Donner im Winter, viel Kält ahinter.
+3374 | Donnern | 20 | 603 | extract-wander-5.jsonl | Donnert et up 'n blâten Busch, sau gät de Gösseln dâd.
+3378 | Donnern | 21 | 603 | extract-wander-5.jsonl | Donnert's im Juni, so geräth das Getreide.
+3380 | Donnern | 22 | 603 | extract-wander-5.jsonl | Donnert's in der Hopfenzeit, macht's für das keine Freud'; aber wie Pfropfen wird ein ander Jahr der Hopfen.
+3382 | Donnern | 23 | 603 | extract-wander-5.jsonl | Wenn's donnert, schiebt der Herrgott im Himmel Kegel.
+3408 | Eis | 40 | 625 | extract-wander-5.jsonl | Wenn überm Eis der Geier schreit, dann ist der Auswärts nicht mehr weit.
+3426 | Februar | 27 | 638 | extract-wander-5.jsonl | Am Februar krachen de Schtîn, äm Mierz kracht det Eiss.
+3429 | Februar | 28 | 638 | extract-wander-5.jsonl | Der Februar vertreibt den Schmied aus der Hütte.
+3431 | Februar | 29 | 638 | extract-wander-5.jsonl | Februar hat seine Mucken, baut von Eis oft feste Brucken.
+3435 | Februar | 31 | 638 | extract-wander-5.jsonl | Im Februar soll's stürmen, dass dem Stier die Hörner wackeln.
+3439 | Februar | 33 | 638 | extract-wander-5.jsonl | Ist der Februar kalt und trocken, so soll der August heiss werden.
+3441 | Februar | 34 | 638 | extract-wander-5.jsonl | Kalter Februar bringt ein gutes Jahr.
+3443 | Februar | 35 | 638 | extract-wander-5.jsonl | Nach einem gelinden Februar pflegt ein strenger Nachwinter zu folgen.
+3445 | Februar | 36 | 638 | extract-wander-5.jsonl | Nasser Februar bringt fruchtbar Jahr.
+3449 | Februar | 38 | 638 | extract-wander-5.jsonl | Warmer Februar – kalter März.
+3451 | Februar | 39 | 638 | extract-wander-5.jsonl | Weisser Feber stärkt die Felder.
+3455 | Februar | 41 | 638 | extract-wander-5.jsonl | Wie der Februar, so der August.
+3490 | Frost | 21 | 654 | extract-wander-5.jsonl | Schneller Frost auf starken Regen kommt am Christabend (den Saaten) ungelegen.
+3492 | Frost | 22 | 655 | extract-wander-5.jsonl | Wenn Frost ist auf St. Peterstag (22. Februar), so folgen noch vierzig Fröste nach.
+3504 | Frühling | 25 | 655 | extract-wander-5.jsonl | Wenn's im Früelig vil Genseblüemle git, so git's weni Heu.
+3517 | Gallus | 21 | 661 | extract-wander-5.jsonl | Giesst St. Gallus wie ein Fass, ist's nächsten Sommer nass.
+3523 | Gallus | 23 | 661 | extract-wander-5.jsonl | Wenn St. Gallus Regen fällt, der Regen sich bis Weihnacht hält.
+3533 | Georg | 24 | 678 | extract-wander-5.jsonl | Avff S. Georg vnd Marci gut achtung hab, dann es seynd zween gefährliche Tag, warumbs auff Georgi gemeinigklich thut regn, ein klare vrsach diss anzeiget ebn. Dann etlich Sterlein, Hyades genandt, den gemeinen Bawren wol bekandt, im Stier stehend, damal in der Sonn aussgehn, darinn Vngewitter vnd Regen tröhn.
+3539 | Gertrud | 23 | 679 | extract-wander-5.jsonl | Friert's an Gertrud, der Winter sobald nicht ruht.
+3541 | Gertrud | 24 | 679 | extract-wander-5.jsonl | Gertrud flügt de Swölke ût, da maut de Bûern med de Plauge 'rut.
+3547 | Gewitter | 24 | 687 | extract-wander-5.jsonl | De Gewitters hebbet ören eigenen Wind.
+3549 | Gewitter | 25 | 687 | extract-wander-5.jsonl | Gewitter im Monat Märzen gehen dem Bauer zu Herzen.
+3555 | Gregor | 14 | 701 | extract-wander-5.jsonl | An Gregor (12. März) kommt die Schwalbe über Meeresport, an Benedict (21. März) sucht sie im Haus ein Ort, an Bartholomä (24. August) zieht sie mit Gott wieder fort.
+3571 | Herbst | 31 | 725 | extract-wander-5.jsonl | Im Herbst haben die Wolken keine Hirten.
+3575 | Heumonat | 3 | 731 | extract-wander-5.jsonl | Fault im Heumonat eine Bürde Heu, so wächst eine Fahrt Trauben zu.
+3585 | Himmel | 287 | 732 | extract-wander-5.jsonl | Bewölkter Himmel und geschminkte Frauen sind nicht von langer Dauer.
+3593 | Himmel | 290 | 732 | extract-wander-5.jsonl | Der Himmel is vuller Starne, 's wird sehr kalt warden.
+3627 | Himmel | 304 | 732 | extract-wander-5.jsonl | Wenn der Himmel gezupfter Wolle gleicht, das schöne Wetter dem Regen weicht.
+3631 | Himmel | 305 | 732 | extract-wander-5.jsonl | Wenn der Himmel heiter ist, fürchtet man keinen Blitz.
+3679 | Hornung | 44 | 737 | extract-wander-5.jsonl | Besser im Hornung an die Finger frieren, als im Felde warm spazieren.
+3681 | Hornung | 45 | 737 | extract-wander-5.jsonl | Bringt der Hornung Gewitter, merkt's mit Schmerzen der Schnitter.
+3683 | Hornung | 46 | 737 | extract-wander-5.jsonl | Im Hornung Schnee und Eis macht den Sommer heiss.
+3697 | Jakobi | 20 | 744 | extract-wander-5.jsonl | Jakobi ohne Regen sieht strengem Winter entgegen.
+3699 | Jakobi | 21 | 744 | extract-wander-5.jsonl | Schön auf Sankt Jakobi-Tag, viele Früchte es geben mag.
+3703 | Januar | 52 | 745 | extract-wander-5.jsonl | Der erste Jänner still und klar, deutet auf ein fruchtbar Jahr.
+3705 | Januar | 53 | 745 | extract-wander-5.jsonl | Der Januar baut (von Eis) eine Brücke, der Februar reisst sie in Stücke.
+3711 | Januar | 55 | 745 | extract-wander-5.jsonl | Grüner Januar macht das Bett zur Bahr'.
+3713 | Januar | 56 | 745 | extract-wander-5.jsonl | Haben wir vor dem Jenner und Hornung kein Schnee, will er im Mertz vnd April nit abgehen.
+3721 | Januar | 59 | 745 | extract-wander-5.jsonl | Im Monat Januar ist das Wetter kalt und häufig zwar.
+3725 | Januar | 61 | 745 | extract-wander-5.jsonl | Ist im Jänner dick das Eis, gibt's im Mai ein üppig Reis.
+3727 | Januar | 62 | 745 | extract-wander-5.jsonl | Ist im Januar die Frucht aufgelaufen, kann der Bauer ein Rittergut kaufen.
+3729 | Januar | 63 | 745 | extract-wander-5.jsonl | Jänner, je kälter und heller, Scheuern und Fass desto völler.
+3731 | Januar | 64 | 745 | extract-wander-5.jsonl | Januar hart und rauh, nützt dem Getreidebau.
+3733 | Januar | 65 | 745 | extract-wander-5.jsonl | Januar macht die Butter rar.
+3735 | Januar | 66 | 745 | extract-wander-5.jsonl | Januar muss vor Kälte knacken, wenn die Ernte gut soll sacken.
+3737 | Januar | 67 | 745 | extract-wander-5.jsonl | Januar Schnee zu Hauf, Bauer halt den Sack auf.
+3739 | Januar | 68 | 745 | extract-wander-5.jsonl | Januar viel Regen, ist dem Bauer nicht gelegen.
+3741 | Januar | 69 | 745 | extract-wander-5.jsonl | Januar viel Regen, wenig Schnee, thut Bergen, Thälern und Blumen weh.
+3743 | Januar | 70 | 745 | extract-wander-5.jsonl | Trockner Januar, nasser Juli.
+3746 | Januar | 71 | 745 | extract-wander-5.jsonl | Wenn der Januar im Hemde steht, der März vor Lachen fast vergeht.
+3750 | Januar | 72 | 745 | extract-wander-5.jsonl | Wenn der Januar trocken, so füllt sich der Speicher mit Roggen.
+3754 | Januar | 73 | 745 | extract-wander-5.jsonl | Wenn im Jänner viele Nebel steigen, wird sich ein schönes Frühjahr zeigen.
+3756 | Januar | 74 | 745 | extract-wander-5.jsonl | Wenn im Januar noch der Flegel klingt, dem Bauer das Geld in die Tasche springt.
+3770 | Johannis | 22 | 746 | extract-wander-5.jsonl | Johanni gibt dem Obst das Salz, Jakobi (25. Juli) das Schmalz.
+3772 | Johannis | 23 | 746 | extract-wander-5.jsonl | Sanct Johannis Regengüsse verderben die besten Nüsse.
+3774 | Johannis | 24 | 746 | extract-wander-5.jsonl | Vor Johanni macht man Gras in die Weide, nach Johanni heraus.
+3778 | Johannis | 25 | 746 | extract-wander-5.jsonl | Was es vor Johannis regnet, kommt dem Bauer in den Sack; was es aber nach Johannis regnet, geht wieder hinaus.
+3780 | Johannis | 26 | 746 | extract-wander-5.jsonl | Wenn bis Johanni kein Regen fällt, ist's um den Weinstock wohl bestellt.
+3794 | Johannistag | 23 | 747 | extract-wander-5.jsonl | Banns of Gehanneståk gitt Rê, då rênts dernåch noch verze Toi.
+3802 | Juli | 21 | 748 | extract-wander-5.jsonl | Im Juli den Regen entbehren müssen, das hilft zu kräftigen Kernen den Nüssen.
+3804 | Juli | 22 | 748 | extract-wander-5.jsonl | Im Juli muss vor Hitze braten, was im September soll gerathen.
+3806 | Juli | 23 | 748 | extract-wander-5.jsonl | Ist der Juli für die Bienen gut, so brechen die frühern Monate nicht den Muth.
+3810 | Juli | 24 | 748 | extract-wander-5.jsonl | Juli Sonnenbrand, gut für Leut und Land.
+3812 | Juli | 25 | 748 | extract-wander-5.jsonl | Tönt im Juli Kukuksgeschrei, ist die Hälfte des Jahres vorbei.
+3814 | Juli | 26 | 748 | extract-wander-5.jsonl | Wenn der Juli die Aehren wäscht, bleibt ihm das Mehl an den Fingern kleben.
+3818 | Juni | 17 | 750 | extract-wander-5.jsonl | Auf den Juni kommt es an, ob die Ernte soll bestahn.
+3820 | Juni | 18 | 750 | extract-wander-5.jsonl | Bringt der Juni trockne Glut, dann geräth der Wein uns gut.
+3826 | Juni | 20 | 750 | extract-wander-5.jsonl | Juni kalt und nass, lässt leer Scheuer und Fass.
+3828 | Juni | 21 | 750 | extract-wander-5.jsonl | Tritt im Juni Regen ein, wird's draussen nass und schmuzig sein.
+3838 | Kälte | 21 | 752 | extract-wander-5.jsonl | Kälte in der Adventwoch dauert viele andere noch.
+3854 | Laurentius | 17 | 783 | extract-wander-5.jsonl | Laurentt schön vnd Mariae Himmelfahrt, gute Hoffnung macht der Regen Art.
+3858 | Laurentius | 19 | 783 | extract-wander-5.jsonl | Sanct-Laurentius gibt das Feuer dem Wein, thut er's nicht, kommt nichts Gutes hinein.
+3860 | Laurentius | 20 | 783 | extract-wander-5.jsonl | Sanct-Laurenz bringt eine Helle oder Sprenz.
+3862 | Laurentius | 21 | 783 | extract-wander-5.jsonl | Sanct-Laurenz mit heissem Hauch füllt dem Winzer Fass und Schlauch.
+3880 | Lichtmess | 110 | 791 | extract-wander-5.jsonl | Avff Liechtmess schöner Schein der Sonnen, thun vns mit Schnee, Flachs, Hanff belohnen, gar wohl gerathet die frühe Saat, so sich schön wittert die Fassnacht.
+3882 | Lichtmess | 111 | 791 | extract-wander-5.jsonl | Grünt um Lichtmess schon der Klee, gibt's um Ostern oft noch Schnee.
+3884 | Lichtmess | 112 | 791 | extract-wander-5.jsonl | Lichtmess Sonnenschein, wird's noch sechs Wochen Winter sein.
+3890 | Lichtmess | 115 | 791 | extract-wander-5.jsonl | Scheint Lichtmess di Sonn offen Stä, so wörd der Flöes (Flachs) klä.
+3892 | Lichtmess | 116 | 791 | extract-wander-5.jsonl | Scheint Lichtmess die Sonn' wie ein Hut, dann wird der Wein gut; scheint sie wie eine Wann, o wie wird er dann?
+3894 | Lichtmess | 117 | 791 | extract-wander-5.jsonl | Vor Lichtmess Lerchengesang macht um den Lenz mich bang.
+3896 | Lichtmess | 118 | 791 | extract-wander-5.jsonl | Wenn es um Lichtmess kalt, kommt der Frühling bald.
+3908 | Lorenz | 13 | 795 | extract-wander-5.jsonl | Sind Lorenz und Barthel klar, wird ein schöner Herbst uns wahr.
+3920 | Lucia | 6 | 796 | extract-wander-5.jsonl | Kommt die heilige Lucia, findet sie schon Kälte da.
+3944 | Mai | 115 | 801 | extract-wander-5.jsonl | Där Mai is necks ze gut, er schneet dem Schäfer af'n Hut.
+3948 | Mai | 117 | 801 | extract-wander-5.jsonl | Der Mai muess sein kuehl und koi.
+3951 | Mai | 118 | 801 | extract-wander-5.jsonl | Der Mai nicht zu trocken bringt Korn und Wein, der Mai aber feucht bringt der Frauen Lein.
+3955 | Mai | 119 | 801 | extract-wander-5.jsonl | Donnert's im Mai, ist der April vorbei.
+3957 | Mai | 120 | 801 | extract-wander-5.jsonl | Ein kühler Mai und nass füllt Scheuer und Fass.
+3959 | Mai | 121 | 801 | extract-wander-5.jsonl | Ein kühler Mai und nasser Jun das Beste bei dem Feldbau thun.
+3961 | Mai | 122 | 801 | extract-wander-5.jsonl | Ein küler May und Brachmon nass, füllen gemeinigklich voll Scheur vnd Fass.
+3963 | Mai | 123 | 801 | extract-wander-5.jsonl | Ende Mai noch dürres Korn lässt Theuerung erwarten.
+3971 | Mai | 126 | 801 | extract-wander-5.jsonl | Im Mai füttere die Pferde und beeile dich hinter dem Ofen.
+3989 | Mai | 131 | 801 | extract-wander-5.jsonl | Ist der May wohl bewindt, so gfellt es wol dem Bawern Gsind.
+3991 | Mai | 132 | 801 | extract-wander-5.jsonl | Mai kalt, macht niemand reich.
+3997 | Mai | 134 | 801 | extract-wander-5.jsonl | Mai warm und trocken, schad't weder Weizen noch Roggen.
+3999 | Mai | 135 | 801 | extract-wander-5.jsonl | Schwärmen im Mai die Bienen, lass dir's zum Troste dienen.
+4001 | Mai | 136 | 801 | extract-wander-5.jsonl | Trockner Mai, Juni nass, ist die Regel, merk dir das.
+4005 | Margarethe | 23 | 806 | extract-wander-5.jsonl | Wird Margareth zum Geburtstag nass, füllt sie vier Wochen 's Regenfass.
+4017 | Maria | 60 | 806 | extract-wander-5.jsonl | Der Tag Maria Verkündigung schön vnd hell, bringt Obst genug in allem Feld.
+4019 | Maria | 61 | 806 | extract-wander-5.jsonl | Gett die Marie tråke nü (über das Gebirge), ze gettse nåss rü; gettse nåss nü, ze gettse tråke rü.
+4023 | Maria | 62 | 806 | extract-wander-5.jsonl | Mariä Heimsuch wird's bestellt, ob's Wetter vierzig Tage hält.
+4037 | Maria | 65 | 807 | extract-wander-5.jsonl | Wie es zu Mariä Geburt ist, so soll es noch acht Wochen sein.
+4039 | Maria | 66 | 807 | extract-wander-5.jsonl | Zu Mariä Verkündigung schön und heiter vor Sonnenaufgang bringt ein fruchtbares Jahr.
+4043 | Markus | 8 | 807 | extract-wander-5.jsonl | Ist Markus kalt, ist auch die Bittwoch kalt.
+4052 | Martin | 68 | 807 | extract-wander-5.jsonl | Find't um Martini die Gans kein Wasser mehr, wad't sie im Winter im Schmuz umher.
+4058 | Martin | 70 | 807 | extract-wander-5.jsonl | Regnet es auff Martini zu hand, zeiget an dess Winters Vbelstandt.
+4072 | März | 142 | 808 | extract-wander-5.jsonl | Der März ist ein Narr.
+4080 | März | 144 | 808 | extract-wander-5.jsonl | Im Märzen mag's donnern und blitzen, 's bleibt drum kein Kaninchen sitzen.
+4082 | März | 145 | 808 | extract-wander-5.jsonl | Lässt der März sich trocken an, bringt er Brot für jedermann.
+4086 | März | 146 | 808 | extract-wander-5.jsonl | März allzufeucht, macht das Brot leicht.
+4088 | März | 147 | 808 | extract-wander-5.jsonl | Mit dem Märzen ist nicht zu scherzen.
+4090 | März | 148 | 808 | extract-wander-5.jsonl | Nasser März ist wenig begehrt, Märzenstaub ist Goldes werth.
+4092 | März | 149 | 808 | extract-wander-5.jsonl | Nebelt's im März, windet's von südwärts.
+4096 | März | 151 | 808 | extract-wander-5.jsonl | Trockner März erfreut dem Bauer das Herz.
+4098 | März | 152 | 808 | extract-wander-5.jsonl | Trockner März ist der Lämmer Scherz.
+4102 | März | 154 | 808 | extract-wander-5.jsonl | Wenn der März kommt wie ein Löwe, so geht er wie ein Lamm; kommt er wie ein Lamm, so geht er wie ein Löwe.
+4104 | März | 155 | 808 | extract-wander-5.jsonl | Wenn der März nicht das Seine thut, ist der Juni nicht wohlgemuth.
+4108 | März | 156 | 808 | extract-wander-5.jsonl | Wenn der März nicht thut, was er soll, ist der April der Launen voll.
+4114 | März | 157 | 808 | extract-wander-5.jsonl | Wenn im März der Hahn kräht auf dem Mist, ändert sich das Wetter oder es bleibt wie es ist.
+4116 | März | 158 | 808 | extract-wander-5.jsonl | Wenn's im März donnern thut, wird's dem Schnee nicht gut.
+4118 | März | 159 | 808 | extract-wander-5.jsonl | Wenn's im März staubt und im April Regen fällt, glücklich der Bauer, der schon die Saaten bestellt.
+4124 | Matthias | 23 | 808 | extract-wander-5.jsonl | Gefreuerts an Sanct-Matthias Nacht, so wehret es noch ein gantz Monat. Hat es aber an Petri Stuhlfeier fein gethan, so läst sich die halbe an 40 Tägen wol an.
+4134 | Medardus | 20 | 810 | extract-wander-5.jsonl | Medardus auch zu dieser Frist, der vier nachfolgenden Wochen erklärer ist.
+4144 | Michael | 54 | 816 | extract-wander-5.jsonl | Nass vor Michaeli (29. Sept.), kalt vor Christtag.
+4146 | Michael | 55 | 816 | extract-wander-5.jsonl | Netzt Michael die Flügel an, werden wir Regen bis Weihnacht han.
+4152 | Michael | 56 | 816 | extract-wander-5.jsonl | Regnet's zu Micheli nicht, wird der Frühling schön gericht't.
+4154 | Michael | 57 | 816 | extract-wander-5.jsonl | Stehn zu Michelis die Fische hoch, kommt viel schönes Wetter noch.
+4156 | Michael | 58 | 816 | extract-wander-5.jsonl | Trockner Michael, trocknes Frühjahr.
+4158 | Michael | 59 | 816 | extract-wander-5.jsonl | Wenn Michaeli der Wind von Nord und Osten weht, ein harter Winter zu erwarten steht.
+4160 | Michael | 60 | 816 | extract-wander-5.jsonl | Zu Michaeli rauher Wind, wird der Winter nicht gelind.
+4172 | Mond | 83 | 819 | extract-wander-5.jsonl | Heller Mond im April schadet der Blüte viel.
+4174 | Mond | 84 | 819 | extract-wander-5.jsonl | Mond beringt, Regen bringt.
+4198 | Morgenroth | 32 | 820 | extract-wander-5.jsonl | Auf Morgenroth am ersten Tag viel Morgenroth noch folgen mag.
+4204 | Nebel | 44 | 828 | extract-wander-5.jsonl | Auf drei Nebel folgt ein Regen.
+4208 | Nebel | 45 | 828 | extract-wander-5.jsonl | Der Nabel zieht ei de Hieh, 's wird ra'n.
+4218 | Nebel | 48 | 828 | extract-wander-5.jsonl | Nebel in der heiligen Nacht einen heitern Carneval macht.
+4222 | Nebel | 49 | 828 | extract-wander-5.jsonl | Ohne Nebel gibt es kein Grünfutter.
+4224 | Nebel | 50 | 828 | extract-wander-5.jsonl | Viel Nebel im October, viel Schnee im Winter.
+4226 | Nebel | 51 | 828 | extract-wander-5.jsonl | Wenn der Nebel fällt, sich das Wetter gut erhält.
+4242 | Neujahr | 12 | 829 | extract-wander-5.jsonl | Wenn's um Neujahr Regen gibt, oft um Ostern Schnee noch stiebt.
+4256 | Neumond | 13 | 829 | extract-wander-5.jsonl | Neumond mit Nordwind ist ein Racker, bringt uns bald ein tüchtiges Schlacker. Vollmond mit Ostwind au contraire bringt kaltes Standwetter her.
+4274 | November | 13 | 831 | extract-wander-5.jsonl | Friert im November zeitig das Wasser, dann ist's im Januar um so nasser.
+4276 | November | 14 | 831 | extract-wander-5.jsonl | Hat der November zum Donnern Muth, wird das nächste Jahr wol gut.
+4278 | November | 15 | 831 | extract-wander-5.jsonl | Im November Mistfahren, soll das Feld vor Mäusen bewahren.
+4280 | November | 16 | 831 | extract-wander-5.jsonl | Ist im November der Buchen Holz in Saft, viel Nässe dann der Winter schafft.
+4282 | November | 17 | 831 | extract-wander-5.jsonl | November trocken und klar ist übel fürs nächste Jahr.
+4286 | October | 17 | 833 | extract-wander-5.jsonl | Schaut im October die Maus aus dem Loch, so hat sie gefressen oder es hungert sie noch.
+4288 | October | 18 | 833 | extract-wander-5.jsonl | Schneit's im October gleich, dann wird der Winter weich.
+4290 | October | 19 | 833 | extract-wander-5.jsonl | Wenn im October das Wetter leuchtet, noch mancher Sturm den Acker feuchtet.
+4292 | October | 20 | 833 | extract-wander-5.jsonl | Wenn's im October schneit, sagt jener kluge Mann, so ist vorbei die warme (schöne) Zeit.
+4300 | Ostern | 40 | 834 | extract-wander-5.jsonl | Wenn Ostern auf Georgi (23. April) fällt, erwartet grosses Weh die Welt.
+4304 | Ostern | 41 | 834 | extract-wander-5.jsonl | Wenn Ostern auf Sanct-Markus fällt, Sanct- Anton sich an Pfingsten hält, Johann sich auf den Leichnam stellt, so schreiet Weh die ganze Welt.
+4352 | Regen (Subst.) | 168 | 850 | extract-wander-5.jsonl | Beginnt der Regen, wenn die Spittelleute aufstehn, so hört er während des Tages nicht auf.
+4354 | Regen (Subst.) | 169 | 850 | extract-wander-5.jsonl | Bringt die heilige Anna (26. Juli) Regen, so wird er zum Himmelssegen.
+4358 | Regen (Subst.) | 170 | 850 | extract-wander-5.jsonl | Der Regen auff einen Ostertag, mehr Regen dann schön Wetter sagt. Darzu das Futter auff der Wiesen, wird das Viech noch vil können geniessn.
+4360 | Regen (Subst.) | 171 | 850 | extract-wander-5.jsonl | Der Regen fällt nicht so schwer als die Wolken schwarz sind.
+4364 | Regen (Subst.) | 172 | 850 | extract-wander-5.jsonl | Ein Regen im August ist für den Wald Erquickungslust.
+4368 | Regen (Subst.) | 173 | 850 | extract-wander-5.jsonl | Ein Tropfen Regen am Johannistag ist der Hasel- und Walnüsse Todschlag.
+4370 | Regen (Subst.) | 174 | 850 | extract-wander-5.jsonl | Es pflegt beim ersten Regen im August die Hitze sich zu legen.
+4374 | Regen (Subst.) | 175 | 850 | extract-wander-5.jsonl | Mai ohne Regen, fehlt's allerwegen.
+4376 | Regen (Subst.) | 176 | 850 | extract-wander-5.jsonl | Regen am Philipp- und Jakobtag deutet auf ein fruchtbares Jahr.
+4378 | Regen (Subst.) | 177 | 850 | extract-wander-5.jsonl | Regen am Sieben-Brüder-Tag dauert sieben Wochen darnach.
+4380 | Regen (Subst.) | 178 | 850 | extract-wander-5.jsonl | Regen an Margarethe dauert vierzehn Tag und bringt schlechte Heuernte.
+4382 | Regen (Subst.) | 179 | 850 | extract-wander-5.jsonl | Regen an Maria Heimsuchung dauert zehn Tage.
+4384 | Regen (Subst.) | 180 | 850 | extract-wander-5.jsonl | Regen am St. Vititag die Gerste nicht vertragen mag.
+4386 | Regen (Subst.) | 181 | 850 | extract-wander-5.jsonl | Regen, den die vierzig Märtyrer (11. März) senden, wird nach vierzig Tagen erst enden.
+4390 | Regen (Subst.) | 182 | 850 | extract-wander-5.jsonl | Regen in April- und Maientagen gilt mehr als die Ochsen sammt dem Wagen.
+4394 | Regen (Subst.) | 183 | 850 | extract-wander-5.jsonl | Regen in der Walpurgisnacht hat stets Tenn' und Keller voll gemacht.
+4396 | Regen (Subst.) | 184 | 850 | extract-wander-5.jsonl | Viel Regen am Margarethentage ist für die Wiesen eine Plage.
+4398 | Regen (Subst.) | 185 | 850 | extract-wander-5.jsonl | Viel Regen bringt Noth, viel Schnee bringt Brot.
+4404 | Regen (Subst.) | 187 | 850 | extract-wander-5.jsonl | Wann vns bringt Regen der Pfingsttag, zu gwarten haben wir allerley Plag.
+4406 | Regen (Subst.) | 188 | 850 | extract-wander-5.jsonl | Wenn Regen am Karfreitag fällt, er sich den ganzen Mai durch hält.
+4410 | Regen (Subst.) | 189 | 850 | extract-wander-5.jsonl | Wenn wir Regen an Pfingsten bekommen, wird uns die ganze Ernte genommen.
+4414 | Regen (Subst.) | 190 | 850 | extract-wander-5.jsonl | Wer beim Regen säet, der erntet mit Körben.
+4420 | Regen (Subst.) | 191 | 850 | extract-wander-5.jsonl | Wer im Regen geht, will gern noch wachsen.
+4425 | Regenbogen | 13 | 850 | extract-wander-5.jsonl | Mit dem Regenbogen kam gut Wetter gezogen.
+4443 | Regenwetter | - | 850 | extract-wander-5.jsonl | Is das ej Rahnwater, 's rant Sejgerschnuren.
+4451 | Regnen | 176 | 850 | extract-wander-5.jsonl | Es kann regnen und kann schnein, es kann aber auch gut Wetter sein.
+4453 | Regnen | 177 | 850 | extract-wander-5.jsonl | Lass es regnen, lass es schnein; nur schlecht Wetter soll nicht sein.
+4455 | Regnen | 178 | 850 | extract-wander-5.jsonl | Rägent et moal Glück, so steiht de Lümmel unner; rägent et moal Supp' hät keinen Löäper, de Plunner.
+4457 | Regnen | 179 | 850 | extract-wander-5.jsonl | Regnet es am Paphnutiustage nicht, so folgt ein trockener Herbst.
+4466 | Regnen | 181 | 851 | extract-wander-5.jsonl | Regnet es auff Johannis Tag, eine nasse Ernd man zugewarthen hat.
+4468 | Regnen | 182 | 851 | extract-wander-5.jsonl | Regnet et in min Heu, wäss mine Gerste.
+4472 | Regnen | 183 | 851 | extract-wander-5.jsonl | Regnet's am ersten Mai ein, könnte das Wetter wol besser sein.
+4474 | Regnen | 184 | 851 | extract-wander-5.jsonl | Regnet's am Medardustag, regnet's noch vierzig Tage darnach.
+4476 | Regnen | 185 | 851 | extract-wander-5.jsonl | Regnet's am St. Michaelstag, so folgt ein milder Herbst nach.
+4478 | Regnen | 186 | 851 | extract-wander-5.jsonl | Regnet's in die Ostern hinein, wird zu Wasser auch der Wein.
+4480 | Regnen | 187 | 851 | extract-wander-5.jsonl | Regnet's nicht bei der Oelzweigfeier, so regnet's auf die Ostereier.
+4484 | Regnen | 188 | 851 | extract-wander-5.jsonl | Wenn es regnet am Bibianitag (2. December), regnet's vierzig Tage und eine Woche darnach.
+4488 | Regnen | 189 | 851 | extract-wander-5.jsonl | Wenn es regnet am Philippitag (26. Mai), der Arme den Reichen entbehren mag.
+4492 | Regnen | 190 | 851 | extract-wander-5.jsonl | Wenn's regnet an der Auffahrt des Herrn, verderben Saat und Gewächse gern.
+4502 | Reif (Adj.) | 17 | 852 | extract-wander-5.jsonl | Reif zum Vollmond kündet an, dass bald Kälte kommen kann.
+4520 | Schnee | 97 | 868 | extract-wander-5.jsonl | Fällt Schnee, wenn schon die Blätter treiben, dann hat er wenig Lust zu bleiben.
+4524 | Schnee | 98 | 868 | extract-wander-5.jsonl | Liegt der Schnee im Sonnenschein, wird Schnee auf Schnee in den Wegen sein.
+4528 | Schnee | 99 | 868 | extract-wander-5.jsonl | Schnee, der erst im Märzen weht, abends kommt und morgens geht.
+4532 | Schnee | 100 | 868 | extract-wander-5.jsonl | Schnee düngt die Felder.
+4536 | Schnee | 101 | 868 | extract-wander-5.jsonl | Schnee im April darf lang nicht währen, soll er die Knospen nicht versehren.
+4538 | Schnee | 102 | 868 | extract-wander-5.jsonl | Schnee in der Christnacht bringt gute Hopfenernte.
+4540 | Schnee | 103 | 868 | extract-wander-5.jsonl | Unter dem Schnee im März, schlägt ein warmes Herz.
+4542 | Schnee | 104 | 868 | extract-wander-5.jsonl | Viel Schnee, kleines Wasser.
+4546 | Schnee | 105 | 868 | extract-wander-5.jsonl | Wenn Schnee im Winter bedeckt die Erd', ist der Sack mehr als der Weizen werth.
+4554 | Schwalbe | 49 | 873 | extract-wander-5.jsonl | Auf Schwalb und Eichhorn merks bald, wenn sie verschwunden, wird es kalt.
+4564 | Schwalbe | 51 | 873 | extract-wander-5.jsonl | Die Schwolm fliegen niedrich, 's wird ej Watter gan.
+4582 | September | 9 | 877 | extract-wander-5.jsonl | Was der September nicht kocht und brät, dann an der Traube nicht geräth.
+4584 | September | 10 | 877 | extract-wander-5.jsonl | Wittert's im September noch, liegt im März der Schnee noch hoch.
+4588 | Sommer | 97 | 879 | extract-wander-5.jsonl | Auf einen nassen Sommer fürwahr folget Theuerung im nächsten Jahr.
+4595 | Sommer | 98 | 880 | extract-wander-5.jsonl | Der Sommer, den uns Sanct Martin beschert, drei volle Tage und ein bischen währt.
+4599 | Sommer | 99 | 880 | extract-wander-5.jsonl | Im Sommer kalt, im Winter warm, gibt eine Ernte, dass Gott erbarm.
+4635 | Sonne | 360 | 880 | extract-wander-5.jsonl | Die Sonne scheint auch hinter den Wolken.
+4645 | Sonne | 363 | 880 | extract-wander-5.jsonl | Scheint die Sonn auff Vincenti bass, mit gutem Wein füllets vns die Fass.
+4647 | Sonne | 364 | 880 | extract-wander-5.jsonl | Scheint die Sonne aufs Wasser heiss, geht kein Fuchs mehr übers Eis.
+4651 | Sonne | 366 | 880 | extract-wander-5.jsonl | Sobald die Sonne aufziehet, halten die Frösch ihre Goschen.
+4653 | Sonne | 367 | 880 | extract-wander-5.jsonl | Sticht die Sonne im Juli, kränkt sie leicht das Schweinevieh.
+4660 | Sonne | 369 | 880 | extract-wander-5.jsonl | Wenn roth die Sonne untergeht, es günstig mit dem Wetter steht; doch ist sie roth beim Morgenschein, stellt sich alsbald ein Regen ein.
+4682 | Sonnenschein | 24 | 880 | extract-wander-5.jsonl | Nach dem Sonnenschein kommt oft ein Platzregen oder ein Hagelwetter.
+4686 | Sophie | 3 | 880 | extract-wander-5.jsonl | Kalte Sophie sät Lein zu gutem Gedeihn.
+4704 | Stern | 53 | 886 | extract-wander-5.jsonl | Wenn die Sterne vor heiligen drei Königen glänzen, gerathen die weissen Lämmer.
+4740 | Sturm | 32 | 889 | extract-wander-5.jsonl | Auf en Sturm g'hört au a Regen.
+4750 | Sturm | 35 | 889 | extract-wander-5.jsonl | Kommt der Sturm von Ferrara her, dann netzt er die Landschaft ringsumher.
+4754 | Sturm | 36 | 889 | extract-wander-5.jsonl | Wenn ein Sturm in Sicht, springen die Delphine.
+4770 | Thau | 12 | 895 | extract-wander-5.jsonl | Thau am Walpurgismorgen verheisst viel Butter.
+4772 | Thau | 13 | 895 | extract-wander-5.jsonl | Der Thau ist dem August so noth, als jedermann sein täglich Brot.
+4776 | Thauwetter | 3 | 895 | extract-wander-5.jsonl | 'T word Deiwêer, de Spinnen laten sück sehn.
+4788 | Urban | 42 | 905 | extract-wander-5.jsonl | Vrbani Wetter in disem Stück, vns zeiget an des Weines Glück.
+4812 | Weihnachten | 48 | 916 | extract-wander-5.jsonl | So es vmb die Weyhnachten grün, weiss Ostern zu fürchten seyn, geht aber im Fass in der Christnacht der Wein, soll folgendes Jahr ein guter Vorbott seyn.
+4814 | Weihnachten | 49 | 916 | extract-wander-5.jsonl | Zu Weihnacht beim Spiel, zu Ostern beim Feuer.
+4824 | Wetter | 221 | 918 | extract-wander-5.jsonl | Gutes Wetter ist des Bauern Retter.
+4839 | Wetter | 223 | 919 | extract-wander-5.jsonl | Schönes Wetter am Urbanitag bringt viel und guten Wein.
+4841 | Wetter | 224 | 919 | extract-wander-5.jsonl | Ueber's Wetter und über Herrensachen soll man nie sich Kummer machen.
+4896 | Wolke | 76 | 921 | extract-wander-5.jsonl | Auch eine kleine Wolke kann den Himmel trüben.
+4902 | Wolke | 78 | 921 | extract-wander-5.jsonl | Die Wolken schweben, wie die Vögel fliegen.
+4904 | Wolke | 79 | 921 | extract-wander-5.jsonl | Wenn Wolken vom Gebirg her treiben (von Norden), dann wird die Landschaft trocken bleiben; doch zeigen sich im Westen Wolken, dann wird alsbald ein Regen folgen.
+4908 | Wolke | 80 | 921 | extract-wander-5.jsonl | Ziehen die Wolken dem Wind entgegen, gibt's am andern Tage Regen.
+? | | | 138 | extract-wander-5.jsonl | Mit dem Wind macht Gott die Bäwme fruchtbar, wenn sie sich in den zwölff Nächten ramlen.
+? | | | 142 | extract-wander-5.jsonl | Wo der Wind jede Weichfasten hergehet, vom selben Orth wehet er das gantze folgende Quartal vber.
+? | | | 359 | extract-wander-5.jsonl | Abendroth â€“ Morgenroth.
+? | | | 783 | extract-wander-5.jsonl | Laurenz heiss â€“ guter Wein.
+? | | | 795 | extract-wander-5.jsonl | Ist der Lorenz gut und fein, wird es auch die Traube sein.
+? | | | 801 | extract-wander-5.jsonl | Der Mai â€“ ein halbes Winterei.
+? | | | 820 | extract-wander-5.jsonl | Morgenroth â€“ Abendkoth.
+? | | | 880 | extract-wander-5.jsonl | Trockener Sommer, nasser Winter â€“ umgekehrt, da ist's nicht minder.

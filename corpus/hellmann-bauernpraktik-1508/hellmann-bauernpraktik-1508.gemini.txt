@@ -1,0 +1,3233 @@
+=== page 1 (label 0) ===
+QC
+852
+H4
+no. 5
+cop. 2
+
+UC-NRLF
+$B 529 562
+
+=== page 2 (label 1) ===
+Main Lib.
+
+The Karl Weinhold
+Library, Presented
+to the University
+of California by
+John D. Spreckels
+A.D. MDCCCCIII
+
+=== page 3 (label 2) ===
+NEUDRUCKE VON SCHRIFTEN UND KARTEN ÜBER
+METEOROLOGIE UND ERDMAGNETISMUS.
+
+No. 5.
+
+=== page 4 (label 3) ===
+Veröffentlicht mit Unterstützung des Berliner Zweigvereins
+der Deutschen Meteorologischen Gesellschaft.
+
+=== page 5 (label 4) ===
+NEUDRUCKE VON SCHRIFTEN UND KARTEN
+ÜBER
+METEOROLOGIE UND ERDMAGNETISMUS
+HERAUSGEGEBEN VON
+PROFESSOR DR. G. HELLMANN.
+
+No. 5
+
+Die Bauern-Praktik
+
+1508
+
+Facsimiledruck mit einer Einleitung
+
+Berlin
+A. ASHER & CO.
+1896.
+
+=== page 6 (label 5) ===
+[blank]
+
+=== page 7 (label 6) ===
+INHALT
+——
+Seite
+EINLEITUNG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+Bibliographie der Bauern-Praktik . . . . . . . . . . . . . . . . . . . . . 8
+a) Datirte Ausgaben . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+b) Undatirte Ausgaben . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+c) Auszüge . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+Textgeschichte der Bauern-Praktik . . . . . . . . . . . . . . . . . . . . 28
+Uebersetzungen der Bauern-Praktik . . . . . . . . . . . . . . . . . . . 35
+a) Französische . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 36
+b) Englische . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 42
+c) Čechische . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 44
+d) Holländische . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 46
+e) Dänische und Norwegische . . . . . . . . . . . . . . . . . . . . 46
+f) Schwedische . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 47
+g) Finnische . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 53
+Die Quellen der Bauern-Praktik . . . . . . . . . . . . . . . . . . . . . . 54
+Der Wetteraberglauben in der Bauern-Praktik . . . . . . . . . . . . . . . 64
+Anmerkungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 68
+FACSIMILEDRUCK (Erste Ausgabe vom Jahre 1508) . . . . . . . . . . 6 Bl.
+
+163045
+
+=== page 8 (label 7) ===
+EINLEITUNG.
+
+Die Bauern-Praktik ist das verbreitetste aller meteorologischen Bücher.
+Sie erschien zuerst 1508 im Druck und erlebte allein in Deutschland an 60 Auf-
+lagen, die sämmtlich selten geworden sind. Um 1517 erhielt das Büchlein
+in Zürich eine etwas andere Fassung und einen angeblichen Autor, Heiny
+von Uri, der auch in späteren deutschen Ausgaben beibehalten wurde. Bald
+darauf kam die erste französische Uebersetzung (La grande prognostication
+des anciens laboureurs) ans Licht, 1553 die erste čechische und gegen Mitte
+des 16. Jahrhunderts begegnen wir der Bauern-Praktik in englischem Gewande
+(The husbandman’s practice). Etwas später, um die Wende des Jahrhunderts,
+tauchte das Buch in Dänemark als Bonde-Practica auf, und im letzten Drittel
+des 17. Jahrhunderts begann es in Schweden gleichfalls unter dem Titel
+Bonde-Practica eine ungeheuere Verbreitung zu finden. Ein volles Jahr-
+hundert später bürgerte es sich auch in Finland ein.
+Der Hauptinhalt der Bauern-Praktik in ihrer ursprünglichen Gestalt be-
+steht in der Voraussage der Witterung des ganzen Jahres aus dem Verhalten
+des Christtages und der zwölf Tage von Weihnachten bis Epiphanias. Es
+ist dies ein meteorologischer Aberglauben, der sich in ähnlicher Fassung
+bis in die Urheimath der Indogermanen zurück verfolgen lässt.
+Ich habe mich deshalb bemüht, bei Gelegenheit des Neudruckes der
+Bauern-Praktik, nicht bloss deren grosse Verbreitung durch Beibringung
+des entsprechenden bibliographischen Materials zu beweisen, sondern ich habe
+
+7
+
+=== page 9 (label 8) ===
+EINLEITUNG
+
+auch ihren Ursprung und ihre Wandlungen aufs eingehendste untersucht. Wir
+wissen über das Alter und die Entstehung des Wetter-Aberglaubens, der
+Wetter- und Bauernregeln noch so wenig, dass jeder derartige Beitrag will-
+kommen sein muss.
+
+Bibliographie der Bauern-Praktik.
+
+Um ein möglichst vollständiges Verzeichniss aller Ausgaben der Bauern-
+Praktik zu erhalten, habe ich wieder bei den grösseren Bibliotheken Nach-
+frage gehalten (vgl. Einleitung S. 8 zu L. Reynman’s Wetterbüchlein). Wenn
+ich auch nicht hoffen darf, absolute Vollständigkeit darin erreicht zu haben,
+da manche Ausgaben vielleicht ganz verschwunden oder in Privatbesitz
+übergegangen sind, so enthält das nachfolgende Verzeichniss doch erheblich
+mehr Ausgaben, als den Bibliographen bisher bekannt waren. Panzer
+(Annalen der älteren deutschen Litteratur) kennt nur eine Ausgabe der
+Bauern-Praktik, Graesse (Trésor de livres rares) drei und Weller (Repertorium
+typographicum) erwähnt 21, wenn auch nur theilweise mit genauer Titel-
+angabe. Dagegen kann ich 59 Ausgaben namhaft machen.
+
+a) Datirte Ausgaben.
+
+1) 1508. o. O.
+Diese hier in Facsimiledruck wiedergegebene erste Ausgabe von 6 Quart-
+blättern ist in Berlin (Kgl. B.) und in Wien (Hof-B.) vorhanden.
+
+2) 1508. o. O.
+Ob die von Weller (Repert. 429) nach einem Kataloge des früheren Anti-
+quariats Butsch in Augsburg angeführte Ausgabe: In disem biechlin wirt gefunden
+der Pauren Practik vnd regel, darauff sy das gantz jar ain auffmercken haben. 1508.
+(o. O. 4º. mit Titelholzschnitt) von der hier reproducirten wirklich verschieden ist
+oder ob die kleinen Abweichungen in der Orthographie des Titels auf Ungenauig-
+keiten bei der Katalogisirung beruhen, muss dahingestellt bleiben.
+
+3) 1512. o. O.
+Die zweitälteste datirte Ausgabe hat nachstehenden Titel, den ich des inter-
+essanten Holzschnittes wegen in Facsimile wiedergebe.
+
+8
+
+=== page 10 (label 9) ===
+BIBLIOGRAPHIE
+
+Jn dysem bꭢchlein wirt gefunden vnd
+verstanden der pauren Lyeſſen vnd Regel Wie dan die weyſen vnd
+klugen maiſter vnd ſtern ſeher habent funden dar auff dan die pau=
+ren das gantz iar ain auff mercken haben vnd halten
+
+b
+9
+
+=== page 11 (label 10) ===
+❧ EINLEITUNG ❧
+
+4⁰. 5 unbez. Bl. ohne Signaturen. Die Rückseite des Titelblattes ist leer. Schluss
+in der Mitte von Bl. 5b: Anno. 1512. — In München (Hof-B.).
+
+4) 1513. o. O.
+Jn dysem Byechlein || wirt gefunden der || pauren Practick || vñ regel darauff sy
+das gãtz || jar ain auffmercken || haben vnnd || halten. || [Derselbe Holzschnittrahmen wie
+in der ersten Ausgabe, im Mittelfelde aber ein Mann und eine Frau, die mit der
+rechten Hand nach dem Himmel zeigen.]
+Kl. 4⁰. 6 unbez. Bl. mit den Sign.: — Aij Aiij Aiiij — — . In der Mitte von
+Bl. 6a: ¶ Anno. 1. 5. 13. In München (Hof-B.). Panzer (Annalen, Zusätze 764 d)
+giebt den Titel nicht korrekt wieder.
+
+5) 1513. o. O.
+Pauren practica. || ¶ Jn disem buͤchlin wirt gefunden || der Pauren Practica / Lief= ||
+sen oder Regel/darauff || sy das gantz jar auff || mercken haben || vnd hallten. || Dise Practica
+oder || Liessung der tag/weret alle || jar / dann sy vahet allweg || vornen widerumb an. ||
+Kl. 8⁰. 12 unbez. Bl. Auf dem 9. Bl. die Sign. B. Ungewöhnlich kleines
+Format, Druck nur 10.5 ✕ 6.5 cm gross. In der Mitte von Bl. 12a: ¶ Hye enndet
+sich das biechlin das || genennt wirt/der Pauren Liessen || oder Regel/darauff sy das
+gantz || jar jr auffmercken haben. Vnnd va || het alle jar vornen widerumb an || Gedruckt
+Anno 2c. jm xiij. jare na= || ch Bartholomei des heyligẽ zwelf || poten. ||. — Bl. 12b leer.
+In München (Hof-B.).
+
+6) 1514. o. O.
+Jn disem biechlein wirt ge= || funden der pauren || Practick vnnd || regel darauff sy
+das gantz || jar ain auffmercken || haben vnnd || halten. || [Derselbe Titelholzschnitt, wie
+in der 4. Ausgabe.]
+Kl. 4⁰. 6 unbez. Bl. mit den Sign.: — Aij Aiij Aiiij — — . In der Mitte von
+Bl. 6a: Anno. 1. 5 . 14. In Berlin (Kgl. B.). Weller (Repert. 821). Offenbar ist diese
+Ausgabe eine neue Auflage der unter 4) aufgeführten.
+
+7) 1530. Wittenberg, G. Rhaw.
+Weller giebt im Serapeum 1858 S. 200 folgenden Titel: Gemeyne Practica oder
+Weissagung der alten weisen Menner. Von Jar zu Jar imerdar werende. 1530.
+Wittenberg, G. Rhaw. 1530. 8⁰. nach Lempertz, Bibl. germ. No. 2291.
+
+8) 1530. Liegnitz, S. Sorg.
+Gmeine Prac= || tica oder Weys || sagung der alten wey || sen Menner Von Jar
+zuͤ || iar/ymerdar we= || rend. || Vor nye also zesamen bracht. || 1530. ||
+
+10
+
+=== page 12 (label 11) ===
+☙ BIBLIOGRAPHIE ❧
+
+4°. 23 unbez. Bl. mit den Sign. a bis f. Am Ende von Bl. 23b: Getruckt in
+der Fürstlichen Stat || Lignitz, durch Simprechten Sorg. ym. 1530 ||. Der Titel, dessen
+1., 3., 5., 7. und 8. Zeile roth gedruckt sind, steht innerhalb einer reich ornamentirten
+bezw. figurirten Bordüre (Grösse 17 ✕ 12 cm). Das Format ist, offenbar in Folge
+dieser Titelbordüre, auffällig gross geworden; denn das mir vorliegende beschnittene
+Exemplar misst 20 ✕ 15 cm. Mit Ausnahme der stark ausgedehnten Vorrede schon
+ganz in Reimen und mit vielen neuen Zusätzen. In Berlin (Kgl. B.) und Olmütz
+(Studien-B.).
+
+9) 1535. o. O.
+Graesse (Trésor de livres rares V, 430) erwähnt folgende Ausgabe, die ein
+Neudruck der vorhergehenden zu sein scheint: Practica oder Weyssagung der
+alten Weyssen Menner, von Jar zu Jar, ymerdar werend. Vor nye also zesamē
+bracht. s. l. 1535. 12º.
+
+10) bis 12) 1535 bis 1544. Speyer.
+Weller (Repert. Suppl. 117) citirt ohne nähere Angabe folgende Ausgabe:
+Eyn warhafftig practica, deren sich das gemeyn Bawerszvolck durch das gantz jahr
+haltet vnd auffmerckung hat. Speyr 1535. 4º. 4 Bl. mit Titelholzschnitt.
+Zwei andere Speyersche Ausgaben führen Houzeau und Lancaster
+(Bibliographie générale de l'astronomie II Nr. 14 664), die sich sonst ganz an
+Weller halten, mit folgenden Titeln an: Eyn wahrhaftig Practica, durch langwerige
+Erfarung erlernedt. Speir 1544. 4º; und: Wahrhaftig Practica durchs gantze Jar,
+weret für und für. Speier 1544. 4º. 16 S. Sollte das nicht ein und dieselbe Aus-
+gabe sein?
+
+13) 1545. Erfurt, W. Sthürmer.
+Der Baw- || ren Practica oder || Wetterbüchlein/ein Kegel || Wie man die Lauſung
+der zeit / || durch das gantze Jar / erler- || nen vnd erfaren mag / || Von Jar zu Jar / ||
+werende. || Auffs new vleiſſig über- || ſehen / vnd gemehret / mit || Figuren / wie volget. ||
+Titel in Rothdruck innerhalb einer breiten Bordüre. Kl. 8°. 40 unbez. Bl.
+mit den Sign. A bis E. Letztes Bl. recto in der Mitte: Zu Erffurd Truckts ||
+Wolffgang Sthúmer. || Jm Jhar. M. D. xlv. || In Berlin (Kgl. B.). Erste Ausgabe mit
+Figuren im Text.
+
+14) 1555. Frankfurt a. M.
+Weller (Repert. 1042 Anm.) citirt eine Ausgabe: Frankfurt a. M. 1555. 8°.,
+jedoch ohne jede nähere Angabe.
+
+11
+
+=== page 13 (label 12) ===
+EINLEITUNG
+
+15) 1556. Frankfurt a. M., W. Han.
+Bawren Prac= || tica/Oder Wetterbuͤchlin. || Wie man die losung der zeit/durch ||
+das gantz Jar erlernen vnd erfaren mag/ || Vonn Jar zu Jar werende. Auffs || New
+mit schoͤnen Figuren || zugericht. Zeyne von Vri. || [Holzschnitt: zwei Männer und
+eine Frau, die nach dem Himmel weisen.] || Gedruckt zu Franckfurt am || Mayn/
+durch Weygandt Han/|| in der Schnurgassen. || 1556. ||
+Kl. 8⁰. 48 unbez. Bl. mit den Sign. A bis F. Die 1., 2., 3., 9. und 12. Zeile
+des Titels in Rothdruck. In Nürnberg (Germ. Mus.).
+
+16) 1557. Erfurt, M. Sachs.
+Bawren Prac- || tica oder Wetterbuͤchlein: || Wie man die lauffung der Zeit/||
+durch das gantze Jar erlernen vnd er- || faren mag/Von Jar zu Jar we- || rende. Auffs
+new mit Figu- || ren vleissig zugericht. || [Holzschnitt: Zwei Bauern mit Heugabel
+und Dreschflegel.] || Gedruckt zu Erffurdt/durch || Melcher Sachssen. || 1557. ||
+Kl. 8⁰. 48 unbez. Bl. mit den Sign. A bis F. Mit Holzschnitten. Am Ende
+von Bl. 46b: Ende dieser Bawren || Practica. || Ob auf den beiden letzten Blättern
+etwas steht, lässt das vorliegende Exemplar nicht erkennen, da dieselben abge-
+schnitten sind. Die 1., 2., 8. und letzte Zeile des Titels sind roth gedruckt. In
+Würzburg (Univ.-B.).
+
+17) 1562. Frankfurt a. M., W. Han u. G. Rabe.
+Bauren Prac= || tica/Oder Wetterbuͤchlin. Wie || man die losung der zeit durch
+das ganz || Jar erlehrnen vnd erfaren mag/Von Jar zu Jar wer- || rende. Jetz wider-
+umb auffs Ncuw gemeh- || ret vnd mit schoͤnen Figuren || gezieret. || Zeyne vom Vry. ||
+[Derselbe Holzschnitt wie in der 15. Ausgabe.] || M. DLXII. ||
+Kl. 8⁰. 52 unbez. Bl. mit den Sign. A bis giij. Auf dem letzten Bl. recto am
+Schluss: Ende diser Bauwern Practica. || Getruckt zuͦ Franckfurt || am Mayn/bey
+Weygand || Han vnd Georg || Raben. || Schöne Schwabacher Schrift und gut gedruckt,
+die Monatsbilder in guten Holzschnitten. In München (Rosenthal's Antiquariat)
+und in Darmstadt (nur Bruchstücke).
+
+18) 1564. Frankfurt.
+Weller (Repert. Suppl. 117) citirt nach dem Cat. 40 Nr. 2191 des früheren
+Antiquariats Butsch in Augsburg folgende Ausgabe: Bauren Practica vnd Wetter-
+buͤchlein ... Franckfurt 1564. 8⁰. 22 Bl.
+
+19) 1570. Frankfurt a. M., Th. Rebart u. K. Han.
+Bauwren Pra- || ctica/oder Wetterbuͤchle/Wie || man die Losung der Zeiten durch
+das || ganz Jar erlernen vnd erfahren mag/von || Jar zu Jar wehrende. Jetzt wider-
+
+12
+
+=== page 14 (label 13) ===
+BIBLIOGRAPHIE
+
+umb auffs || new gemehret/vnd mit schönen || Figuren gezieret. || Heyne von Vry. || [Der-
+selbe Holzschnitt wie in der 15. Ausgabe.] || Gedruckt zu Franckfurt am Mayn.
+M. D. LXX. ||
+Kl. 8º. 56 unbez. Bl. mit den Sign. A bis G. Mit Holzschnitten. Auf G 6b:
+Gedruckt zu Franckfurt am || Mayn/durch Thomam Re- || bart/vnnd Kilian || Han. ||
+Die beiden letzten Blätter leer. Die 1., 2., 8. und 9. Zeile des Titels sind roth ge-
+druckt. In Basel (Univ. B.).
+
+20) 1570. Frankfurt a. M.
+Weller erwähnt im Serapeum 1858 S. 198 folgende Ausgabe: Bauernpractica,
+oder Wetterbüchlein, wie man die Witterung eines jeden Jahrs eigentlich erlernen vnd
+erfahren mag. . . . Jetzt wiederum aufs neue mit etlichen nützlichen Stücken ver-
+mehret, vnd mit schönen Figuren gezieret, samt einem Bauerncompaß . . . Franck-
+furt a. M. 1570. 8º., mit dem Zusatz: „Mir nicht näher bekannt“.
+
+21) 1579. Frankfurt a. M., N. Basseus.
+Wetterbüchlin/oder || Bawren Pra- || ctica/Wie man die Witte- || rung deß ganzen
+Jars eigentlich er- || lernen mag/durch Järliche erfahrung ge- || wiß vnd war befunden.
+Jezund auffs new || widerumb ersehen/zugericht/vnd || mit artlichen Figuren || ge-
+zieret. || Mit sampt angehencktem Leyen Compaßt/ || ins Menschen lincken hand klärlich
+beschriben/ || allen Ackerleuten/Botten/Schiffleuten/Kauff || leuten/vnd andern/so zu
+Wasser vnd Lan- || de reysen/nüglich zu wissen. || [Derselbe Holzschnitt wie in der
+15. Ausgabe.] || M. D. LXXIX. ||
+Kl. 8º. 48 unbez. Bl. mit der Sign. A bis F. Auf Bl. 48a: Gedruckt zu Franck-
+furt am || Mayn / durch Nicolaum || Basseum / Im Jar || [Druckerzeichen] ||
+M.D.LXXIX. || Bl. 48b leer. Die 2., 3., 10. und letzte Zeile des Titels sind roth ge-
+druckt. In Breslau (Kgl. u. Univ. B.).
+
+22) 1579. Strassburg.
+Weller (Repert. 1042 Anm.) erwähnt ohne jede nähere Angabe eine Ausgabe:
+Strassburg 1579. 8º.
+
+23) 1580. Frankfurt a. M., J. Spies (Drucker), H. Hahn (Verleger).
+Bauwren Pra- || ctica/oder Wetterbüchle/wie || man die Losung der Zeyten
+durch || das ganze Jar erlernen vnd erfahren mag/ || von Jar zu Jar währende. Jetzt
+widerumb auffs || neuw gemehret/vnnd mit schönen || Figuren gezieret. || Heyne von Vry ||
+[Derselbe Holzschnitt wie in der 15. Ausgabe.] || Gedruckt zu Franckfurt am Mayn. ||
+M. D. LXXX. ||
+Kl. 8º. 54 unbez. Bl. mit den Sign. A bis G. Auf der Rückseite des letzten
+
+13
+
+=== page 15 (label 14) ===
+~* EINLEITUNG *~
+
+Blattes: Gedruckt zu Franckfurt am || Mayn/durch Johann Spies/ || In verlegung
+Hartman || Hahns. || [Vignette.] || M. D. LXXX || .Die 1., 2., 8. und 9. Zeile des Titels
+in Rothdruck. In Berlin (Kgl. B.).
+
+24) 1584. Frankfurt a. M., N. Basseus.
+Wetterbüchlin/oder || Bauwren Pra- || ctica/Wie man die Witte- || rung desz
+gantzen Jars eigentlich er- || lernen mag/durch Järliche erfahrung ge- || wisz vnd war
+befunden. Jetzund auffs new || widerumb ersehen / zugericht / vnnd || mit artlichen
+Figuren || gezieret. || Mit sampt angehencktem Layen Compast/ || ins Menschen lincken
+hand klärlich beschrieben/ || allen Ackerleuten/Botten/Schiffleuten/Kauff || leuten/vnd
+andern/so zu Wasser vnd Lan- || de reysen/nützlich zu wissen. || [Derselbe Holzschnitt
+wie in der 15. Ausgabe.] || M. D. LXXXIIII.
+Kl. 8°. 48 unbez. Bl. mit den Sig. A bis F. Mit Holzschnitten. Auf Bl. 47b:
+Getruckt zu Franckfurt am Mayn/ || durch Nicolaum Basseum. || M. D. LXXXIIII. ||
+Das letzte Bl. leer. Die 2., 3., 10. und letzte Zeile des Titels sind roth gedruckt.
+In Erfurt (Kgl. B.). Neu-Ausgabe von 21).
+
+25) 1585. Speyer, B. Dalbin.
+Ein wahrhafftige Practica/ || durch Langwirige erfarung erlernet/deren sich || das
+gemeyn Bewyrisch volck durch das gantz Ja- || re haltet/sich darnach richtet/vnnd auff-
+mer- || ckung hat/Sampt einem wetterbüch- || lein/Von witterung des gantzen jars || zu-
+erkennen auß ettlichen tagen. || Durch Gottes gewalt alle ding werden/ || Der gibt alle
+Frücht der gantzen Erden. || [Druckerzeichen: zwei verschlungene Hände, mit der
+Inschrift: Bona Fide] || Getruckt zu Speyer. Bey Bernard Dalbin. || M.D.LXXX V. ||
+Kl. 8°. 45 gez. S. mit den Sign. A bis C. In Berlin (Kgl. B.) und Stuttgart (Öff. B.).
+
+26) 1637. Erfurt.
+Weller (Repert. 1042 Anm.) erwähnt ohne jede nähere Angabe eine Aus-
+gabe: Erfurt 1637. 8°.
+
+27) 1656. o. O., Ch. Lochner.
+Baurenpractica || oder Wetterbüchlein/Wie man || die Witterung eines jeden
+Jahrs/eh- || gentlich erlernen vnd erfahren mag/ durch auff- || merckung der Zeiten/
+von Jahr zu Jahr || werende. Jetzt widerumb auffs new || gemehret/vnd mit schönen
+Fi- || guren gezieret. || Sampt einem Vnterricht vom Aderlassen/schrepffen/baden/ || Ab
+vnd zu schlagen desz Tags/Ab vnd zunemen desz Monds/ || von den Winden/2c.
+Allen Ackers- vnd Wandersleuten/ || Boten/Schiffleuten/Kauffleuten/ so zu Wasser
+vnd zu || Land rähsen/nutzlich zu wissen. || Durch Henricum von Bry beschrieben. ||
+[Holzschnitt] Bey Jörg Singer/vnd C. L. zu finden ||.
+
+14
+
+=== page 16 (label 15) ===
+BIBLIOGRAPHIE
+
+8º. 48 unbez. Bl. mit den Sign. A bis F. Mit Holzschnitten. Auf F 8a am Ende:
+Gedruckt durch Christoff Lochner || Im Jar/1656 ||. Letzte Seite leer. In London (British
+Museum).
+
+28) 1674. Erfurt, M. Hertz.
+Bauren Practica/oder || Wetter Büchlein: || Wie man die Lo- || sung der Zeiten/
+durch das gan- || tze Jahr erlernen und erfahren mag/ || von Jahr zu Jahr wä- || rende. ||
+Jezund widerumb auffs neue || gemehret und mit schönen Figu- || ren gezieret. ||
+Durch Heine von Ury. || [Holzschnitt: Drei Bauern mit Gabel, Schaufel, Flegel;
+einer zeigt nach dem Himmel; neben dem Holzschnitt die Jahreszahl 1674.] || Gedruckt
+zu Erffurdt/In Verlegung || Martha Hertzin. ||
+Kl. 8º. 48 unbez. Bl. mit den Sign. A bis F. Die zweite und die letzte Seite
+leer. Die 1., 3., 4., 8., 11. und 12. Zeile des Titels sind roth gedruckt. In Berlin (Kgl. B.).
+
+29) 1676. Nürnberg, M. u. J. F. Endter.
+Baurnpractica || oder Wetter-Büchlein/ || Wie man die Witterung eines je- ||
+den Jahrs/eigentlich erlernen und erfahren || mag/durch Aufmerckung der Zeiten von
+Jahr zu || Jahr werende. Jezt wiederum aufs neu mit etli- || chen nüzlichen Stücken
+gemehret/und mit schönen || Figuren gezieret. || Samt einem Bauren-Compast/ꝛc. ||
+Allen Ackerleuten/Boten/Schiffleuten/Kauff- || leuten/so zu Wasser und Land reisen/
+nuzlich || zu wissen. || Durch Henricum von Ury. || Mit Röm: Kais: Maj: Freyheit
+nicht nachzudrucken. || [Aehnlicher Holzschnitt, wie in der 15. Ausgabe.] || Nürnberg/
+in Verlegung Michael und || Johann Friederich Endters/1676. ||
+Kl. 8º. 3 unbez. Bl. u. 98 bez. S. In Kremsmünster (Stifts-B.).
+
+30) 1698. St. Annaberg, D. Nicolai.
+Bauren-Practica oder || Wetter Büchlein || Wie man die Witterung eines || jeden
+Jahres/Monat/Wochen und || Tag/auch andere Begebungen/nahe vorher se- || hen/
+und mit Säen/Pflantzen/Arzneyen/Ader- || lassen/Baden/Schröpffen/ꝛc. sich nach ||
+solcher richten kan. || [Derselbe Holzschnitt wie in der 28. Ausgabe.] || Mit Fleiß
+wiederum auffs neue übersehen || und mit schönen neuen Figuren gezieret. || St.
+Annaberg/gedruckt bey David Nicolai/|| Im Jahr Christi 1698. ||
+Kl. 8º. 144 bez. S. mit den Sign. A bis J. Mit vielen Holzschnitten. Die 2., 3.,
+4., 9. und 11. Zeile des Titelblattes sind roth gedruckt. In Breslau (Kgl. u. Univ. B.).
+
+31) 1750. o. O.
+Allgemeine Practica || Oder || Wetter-Spiegel || Wie man || Die Witterung eines
+jeden Jahrs eigentlich er- || lernen und erfahren mag, durch Aufmerksamkeit || der
+
+15
+
+=== page 17 (label 16) ===
+❧ EINLEITUNG ☙
+
+Zeit, von Jahr zu Jahr währende, || Ietzt wiederum aufs neue mit etlichen nützlichen
+Stucken || vermehret/und mit schönen Figuren gezieret/ || Samt einem Bauren-Com-
+pasz || Allen Ackerleuten/Boten/Schifleuten/Kaufleuten so zu || Wasser und zu Lande
+reisen/nützlich zu wissen/ || durch || Henricum von Uri || [Derselbe Holzschnitt wie in
+der 28. Ausgabe.] || Gedruckt in diesem Jahr/1750 || (6) || .
+Kl. 8⁰. 96 gez. Seiten. Die 1., 3., 10. und 14. Zeile des Titels in Rothdruck.
+In Berlin (Kgl. B.).
+
+32) 1758. o. O.
+Bauren- || Practica, || Oder || Wetter- || Büchlein, || Wie man || die Witterung
+eines jeden || Jahres, Monats, Wochen und || Tage, wie auch andern Begebenhei- ||
+ten, nahe vorher sehen, und mit Säen, || Pflanzen, Artzneyen, Aderlassen, Ba- || den,
+Schröpfen, ꝛc. sich nach sol- || cher richten kan, || Mit Fleisz aufs neue wiederum ||
+übersehen, und von allen Druckfeh- || lern gereiniget. || Gedruckt im Jahr 1758. ||
+Kl. 8⁰. 110 gez. Seiten. In Berlin (Kgl. B.).
+
+33) 1849. Berlin.
+Weller (Repert. 1042 Anm.) erwähnt ohne jede nähere Angabe eine Aus-
+gabe: Berlin 1849. 8⁰, die indessen die Bücherlexica nicht kennen.
+
+34) 1854. Augsburg, Jacquet.
+Das „Allgemeine Bücher-Lexicon“ von W. Heinsius verzeichnet folgendes
+Buch, das wahrscheinlich die letzte deutsche Ausgabe der Bauern-Praktik ist:
+Aufs neue verbesserte Bauern-Practica, oder Planeten-Büchlein worin die im
+Calender vorkommenden, merkwürdigsten Begebenheiten am Himmel, die Zeit-
+rechnungen und Calender-Zeichen faßlich erklärt sind. Mit einem Anhang von
+Witterungs-Anzeigen, und Haus- und Kranken-Büchlein. Auf’s neue herausgegeben
+zunächst für den Bürger und Landmann. 4. verm. u. verb. Aufl. Augsburg, Jacquet
+1853. 12⁰. 72 S.
+
+b) Undatirte Ausgaben.
+
+1) c. 1512. Strassburg, (M. Schürer).
+In disem Biechlin wirt || funden der Pauren Practick vnd || Regel/daruff sie das
+gantz || jar ein vffmercken ha- || ben vnd halten. || [Holzschnitt: links ein halb kniender
+Bauer, der nach dem Firmament zeigt, rechts ein sitzender Bauer, der eine Mist-
+gabel über die linke Schulter hält.] ||
+
+16
+
+=== page 18 (label 17) ===
+BIBLIOGRAPHIE
+
+Kl. 4⁰. 6 unbez. Bl. mit den Sign.: — a ij a iij a iiij — —. Am Schluss
+von Bl. 6 a: Getruckt zů Straßburg. M. S. ||. Sehr gut gedruckt. In Kassel (Stän-
+dische Landesb.) und in Wolfenbüttel (Herzogl. B.). Weller (Repert. 679) verlegt
+diese Ausgabe ins Jahr 1512. Einer gefälligen Mittheilung des Hrn. Dr. K. Schor-
+bach zufolge ist der Drucker Mathias Schürer, der von 1508 bis 1520 zu Strassburg
+druckte.
+
+2) c. 1515. Erfurt, M. Maler.
+Der bawren practica. || Jn disem bůchlein wirt gefundẽ der bawrẽ || Lůsen vnnd
+Regel darauff sie das gantz iar || eyn auffmercken haben vnnd haltenn. || [Holzschnitt:
+Zwei Männer und eine Frau zeigen mit der linken Hand zum Firmament, im
+Vordergrunde ein Hund; am Himmel Sonne, Mond und Sterne.]
+Kl. 8⁰. 8 unbez. Bl. mit den Sign.: — A ij A iij A iiij A v — — —. Auf
+der Rückseite des letzten Blattes in der Mitte: Getruckt zu Erffurdt durch || Matthes
+Maler. ||. In Berlin (Kgl. B.).
+
+3) c. 1517. (Zürich).
+
+Bl. 1 a: Der Buren practica gemacht
+vff das Fünftzehenthunrdert. vnd. xviij. Jar.
+
+Der buten (sic!) practica bin ich genant
+Den alten frummen buren wol bekant
+Uon gott byn ich vnen (sic!) geoffenbort
+wie ich her nach lůt von wort zů wort
+Du würst ynnen jñ zů künfftigen joren
+Das die alten nit synt thoren
+Die mich von jugent vff hant probiert
+Kauff mich du würst nit verfyert
+Jch gyb dir eyn getrůwen rot
+Jch wåre die wil die welt stot
+Dann wann ich wolt liegen
+Jch wolt dir ander bossen zů fůgen
+*
+
+Saturnus
+(Holzschnitt)
+
+Mars
+(Holzschnitt)
+
+Uenus
+
+Bl. 1 b: ES ist zu wissen das ein altt || man genant heiny von Ure frum̃ vnd gerecht
+gewe || sen /siech worden ist vnnd im der geyst entzuckt dem || hatt gott durch den engel
+c
+17
+
+=== page 19 (label 18) ===
+[image: ornament] EINLEITUNG [image: ornament]
+
+Raphael in dem entzuckten geyst ge||offenbart dise her nach geschribne zeichen || das er
+sy solt kuntt || thůn allen menschen/Und als der cörper den geyst wider ent-|| phangen
+hatt/verließ er gůt vnd er (Daß er grossen gewalt jm || Landt hatt) vnd buwet aller
+Oberest vff dem gothart eyn capell || vnd eyn Brüderhuß/vnd dienet gott/vnd gab
+den armen byl-||gerin Tranck vñ Spiß vnd herberg vm gottes willen/do mit || sy nit
+hunger vnd thurst litten/Daß es ist ein herber witer weg || von den lůten besunder im
+winter so der schne lyt/das wissen || die wol die dar vber gangē sindt Und vff der
+hòhe vnd wůste || das hymelrich verdiet/dañ er wust dz er vff d’ hòhe aller nehest ||
+zu dē hymelrich hat/vnd sint d’ zeichē vij. wie harnach volgt.||
+Kl. 4º. 4 unbez. Bl. mit den Sign.: — a ij, a iij —. Auf Bl. 4a: Beschluß. ||
+[Darunter 8 Reimzeilen, und zuletzt:] || Dem geschmidigendheus || Sye lob vnd ere. ||.
+Bl. 4b leer. Erste Schweizerische Ausgabe, stark verändert und mit erstmaliger
+Nennung Heyne’s von Uri als angeblichen Verfasser. Vermuthlich 1517 in Zürich
+gedruckt. Vorhanden in Zürich (Stadt-B.). Von Weller (Serapeum 1858 S. 198)
+zuerst beschrieben.
+
+4) c. 1518. (Basel, A. Petri.)
+Der Buren Practica alweg || werende: gemacht von den || alten durch erfarung. ||
+Der buren Practica bin ich genant || Den alten frummen buren wol bekant || Von got
+bin ich jnen geoffenbart || Wie ich hernach lut von wort zů wort || Du würst innen in
+zůkünftigen ioren || Das die alten nit synd thoxen || Die mich von iugent vff handt
+probiert || Koust mich du würst nit verfürt || Ich gib dir eyn getrůwen rat || Ich were
+die wyl die welt stat || Dañ wañ ich wólt liegen || Ich wólt dir ander züfügen. ||
+[Holzschnitt: eine strahlende Sonne].
+Kl. 4º. 4 unbez. Bl. mit den Sign.: — ij iij —. Am Schluss auf Bl. 4b eine
+Zierleiste. Wahrscheinlich in Basel von A. Petri ums Jahr 1518 gedruckt. Vor-
+handen in Basel (Univ. B.). Vermuthlich identisch mit der von Weller (Repert.
+Suppl. 117) erwähnten Ausgabe.
+
+5) c. 1520. Zürich, (E. Froschauer).
+Der buren Practica || alweg werēde: gemacht || von den alten durch || erfarung. ||
+Der bureñ Practica bin ich genant || Den alten fromen buren wol bekant || Von got bin
+ich inen geoffenbart || Wie ich hernach lut võ wort zu wort || Du wirst iñen in zů-
+kúnfftigen jaren || Das die alten nit sind thoxen || Die mich von iugent vff hand pro-
+biert || Koust mich du wirst nit verfůrt || Ich gib dir eyn getrůwen rat || Ich were die
+wyl die welt stat || Dann wann ich wòlt liegen || Ich welt dir ander boffen zůfůgen. ||
+[Dieser Titel innerhalb eines Holzschnittrahmens.]
+Kl. 4º. 4 unbez. Bl. mit den Sign.: — A ij A iij —. Auf Bl. 4b am Schluss:
+Getruckt zů Zürich. Darunter eine Zierleiste. In Freiburg i. B. (Univ.-B.) und
+
+18
+
+=== page 20 (label 19) ===
+~⚯ BIBLIOGRAPHIE ⚯~
+
+Zürich (Stadt-B.). Weller (Serapeum 1858 S. 199) nimmt als Druckjahr 1546 an, was
+nicht richtig sein kann, da am Schluss auf eine bevorstehende Sonnenfinsterniss
+des Jahres 1542 Bezug genommen wird. Der Druck soll nach Weller einer der
+seltenen von Eustachin Froschower sein.
+
+6) c. 1520. o. O.
+Leyeñ Regel vnd Prac= || tic/Allwegen werend \ deren sich das ge || meyn volck/
+täglicher erfarung/durchs gantz Jar über haltet. || [Die nun folgenden zwei Verse
+von je sechs Zeilen stehen nebeneinander.] Die Soñ scheyn vff Sant Lentzen
+tag/ || Zeygt gůt wein (geb was lůgbůch sag) || Von meim groszuatter hab ichs glernt/ ||
+Es fahlt nit vmb ein härlin fernt. || Ob gleich die kirsen ern erfrůrt/ || Achts kleyn/so
+mit das trůncklin wůrt. || Als mich der Mertzen anesicht/ || Wie er noch bisz ietz einher
+bzicht/ || Uerhoffen bin ein gůttes Jar/ || Oh dz die wůchrer hiengen gar. || Wañ ie der
+nussen wenig wern/ || So isz ich gschälte trůblin gern. || [Holzschnitt: links ein säender
+Bauer, rechts ein solcher, der einen Ast eines Baumes absägt.] ||
+Kl. 4º. 6 unbez. Bl. mit den Sign.: — A ij A iij — b —. Auf Bl. 6a am Schluss ein
+von zwei Engeln gehaltener Schild. Bl. 6b leer. In Berlin (Kgl. B.) und Königs-
+berg (Univ.-B.).
+
+7) ca. 1540. Speyer, Anastasius Nolt.
+Eyn warhafftig Practica durch || Langwerige erfarung erlernet/deren sich das
+gemeyn || Bauwers volck durch das gantz Jare haltet vnd auff= || merckung hat. Ist
+ein gewisse regel wañ du sein nůr war || nymbſt/Wie du hernach hören wirst/hůbſch
+mit figu= || ren geziert. Vnd weret diese Practica fur vn fur. || CWeitter ist zů mercken/
+das in einem yeglichen Jar seind Drey= || sig vnd zwen tag/Die man nendt die ver=
+worffen tag/darinn man || nichts anfahen soll/do hab acht/zc. Wie ein yeglicher || Monat
+hernach mit im bringt. ¶ Getruckt || zů Speir bey Anstat Nolt. || [Holzschnitt: am
+Himmel Sonne, Mond und ein Regenbogen, im Vordergrunde ein Haus und ein
+Mann.]
+4º. 8 unbez. Bl. mit den Sign. A, B. Mit Holzschnitten. Schluss auf Bl. 8a
+mit zwei kleinen Holzschnitten. Bl. 8b leer. In London (British Museum). Der
+Schnitt der grösseren goth. Typen soll denjenigen sehr ähnlich sein, die Pfister
+in Bamberg für den Druck der 36zeiligen Bibel im Jahre 1471 gebrauchte.
+
+8) c. 1545. Bern, Apiarius.
+Practica. || Gemacht durch erfarung || der alten einfaltigen vnd from= || men Bawrs
+lůtten/durch erfa= || rung der zyt/allweg wå= || rende. || [Eine nach oben gerichtete
+Hand] || Der Buren Practica bin ich genant || Den alten frommen Buren wol bekant ||
+Von Gott bin ich jnen geoffenbart || Wie ich hernach lut von wort zů wort || Du wirst
+
+19
+
+=== page 21 (label 20) ===
+EINLEITUNG
+
+innen in zükünfftigen jaren || Das die alten nit sind thoren || Die mich von jugend vff
+hand probiert || Kouff mich du wirst nit verfürt || Jch gib dir ein getrüwen rath || Jch
+wäre diewyl die Welt stadt || Dann wann ich wölt liegen || Jch wölt dir ander bossen
+zufügen. ||
+Kl. 8⁰. 8 unbez. Bl. mit den Sig.: — A ij A iij A iiij A v — — —. Ohne
+Holzschnitte. Am Schluss von Bl. 7ᵇ: Getruckt zü Bernn/By || Mathia Apiario. ||.
+Das letzte Blatt leer. In Zürich (Stadt-B.). Erwähnt von Weller (Serapeum 1858
+S. 199).
+Inhaltlich ganz mit den Ausgaben b 3 bis b 5 übereinstimmend; nur die Angaben
+über die Sonnenfinsternisse der Jahre 1542 und 1544 sind weggelassen, woraus man
+schliessen muss, dass diese Ausgabe später, etwa um 1545, gedruckt wurde. Das
+Format ist ungewöhnlich klein, da der Druck nur 11.8 × 7.6 cm einnimmt.
+
+9) c. 1545. Augsburg, P. Ulhart.
+Bauren Pra- || ctica/oder Wetter || Büchlin. || [Holzschnitt: links sitzt ein Ge-
+lehrter, der mit der Rechten auf ein Buch, mit der Linken nach dem Himmel weist;
+ihm gegenüber rechts steht ein Landmann, der eine Axt über der linken Schulter
+trägt.]
+Kl. 8⁰. 40 unbez. Bl. mit den Sign. A bis E. Auf der Vorderseite des letzten
+Blattes am Schluss: Getruckt zü Augspurg/durch || Philipp Vlhart/inn Sant ||
+Katherinen gassen. || Letzte Seite leer. In Graz (Univ.-B.), München (Hof.-B.) und
+Wien (Hof-B.). Weller (Repert. 1042 Anmerk.) nimmt als Jahr des Druckes ca.
+1540 an.
+
+10) c. 1550. Nürnberg, K. Wachterin.
+❧ Der Bawren || Practica oder Wet- || terbüchlein/ein regel/wie man die ||
+Laufung der zeyt/durch das ganze || Jar/ erlernen vnd erfaren mag/ || Von Jar zü
+Jar || werende. || Auffs new fleyssig vbersehen/ || vnd gemehret mit figuren || wie volget. ||
+[Holzschnitt.]
+8⁰. 40 unbez. Bl. mit den Sign. A bis E. Mit Holzschnitten. Die 1., 2., 3.
+und 8. Zeile des Titels sind roth gedruckt. Auf E 7ᵇ: Gedruckt zu Nürmberg ||
+durch Kúnegund Wachterin. || [Druckerzeichen.] Letztes Blatt leer. In London
+(British Museum).
+
+11) c. 1550. Nürnberg, F. Gutknecht.
+Das Germanische Museum in Nürnberg besitzt eine von Friderich Gutknecht
+zu Nürnberg gedruckte Ausgabe, der das Titelblatt und das 8. Bl. fehlen. Am
+Kopf jedes Blattes findet sich die Aufschrift: Gemeine Practica oder Wetterbüchlein.
+8⁰. 5 Bogen. Weller (Repert. Suppl. 117) nimmt als Druckjahr ca. 1550 an.
+
+20
+
+=== page 22 (label 21) ===
+BIBLIOGRAPHIE
+
+12) c. 1560. Augsburg, P. Ulhart.
+Bauren Pra || ctica/oder Wetter || bůchlin. [Derselbe Holzschnitt wie in der
+Ausgabe b 9).]
+Kl. 8⁰. 40 unbez. Bl. mit den Sign. A bis E. Mit Holzschnitten. Auf Bl. 40a:
+Finis. || Getruckt zu Augspurg/durch || Philipp Vlhart/inn Sant || Katherinen gassen. ||
+Letzte Seite leer. In Berlin (Kgl. B.). Neudruck der Ausgabe b 9).
+
+13) c. 1580. Augsburg, M. Manger.
+Der Bawren || Practica oder Wet- || terbůchlein/ein Regel/ || wie man die Losung
+der Zegt/durch das || gantze Jar/erlernen vnd erfahren || mag/von Jar zu Jar ||
+wehrende. || ¶Auffs new mit fleyß vbersehen/ || vnd gemehret: Auch mit schönen
+Fi- || guren geziert/wie volgt. || [Holzschnitt: zwei Männer u. eine Frau, im Hinter-
+grund Berge und Häuser, am Himmel Sonne, Sterne und der Mond.]
+Kl. 8⁰. 48 unbez. Bl. Auf der Vorderseite des letzten Blattes am Schluss:
+Getruckt zů Augspurg/bey || Michael Manger. || In München (Hof-B.).
+
+14) c. 1580. Köln, G. von Kampen.
+Pawren Pra- || ctica/Wie man die Witte- || rung deß gantzen jars eigentlich er- ||
+lernen mag/durch Järliche erfarung gewiß || vnnd war befunden. Jetzund auffs new
+wider- || umb gemehret/Vnnd mit schönen || Figuren gezieret. || Zeyne von Dry. || [Holz-
+schnitt: Bäuerin und zwei Bauern, der rechte mit einem Dreschflegel.] || Mit sampt
+angehendtem Layen Compaß/ || ins Menschen lincken Hand klärlich beschrieben/ || Allen
+Ackerleuten/Botten/Schiffleuten/ || Kauffleuten/vnd andern/so zu Was- || ser und Lande
+Reysen/nützlich || zu wissen. ||
+Kl. 8⁰. 48 unbez. Bl. mit den Sign. A bis F. Mit Holzschnitten. Am Ende
+von Bl 48a: Gedruckt zu Cölln am Rhein/ || Bey Gerhart von Campen/ || Wônhafftlich
+in Margarten || Gasse. || Auf Bl. 48b eine Vignette (Druckerzeichen?). Die 1., 2., 8.
+und 9. Zeile des Titels sind roth gedruckt. In Münster (Kgl. Paulinische B.).
+
+15) c. 1600. Augsburg, V. Schönigk.
+DEr Bauren || Practica/oder Wet- || terbůchlein/ein Regel/wie man die || Losung
+der Zegt/durch das gantze Jar/ || erlernen vnd erfahren mag/von || Jar zu Jar
+wehrende. || [Kl. Verzierung.] || ¶Auffs new mit fleyß vbersehen/ || vnd gemehret: Auch
+mit schönen Fis || guren geziert/wie volgt. || [Dieselbe kl. Verzierung, wie oben,
+darunter ein Holzschnitt: zwei bewaffnete Männer.]
+Kl. 8⁰. 48 unbez. Bl. mit den Sign. A bis F. Mit Holzschnitten. Am Schluss
+von F 8a: ¶Getruckt zu Augspurg/ || durch Valentin Schönigk/ || auff vnser Frawen
+Thor. || Letzte Seite leer. In Ulm Stadt-B.).
+
+21
+
+=== page 23 (label 22) ===
+EINLEITUNG
+
+16) c. 1620. Augsburg, J. U. Schönigk.
+
+Bauren Practi= || ca/oder Wetterbüchlein/ein || Regel/wie man die Losung der
+Zeit || durch das ganze Jahr erlehrnen vnd || erfahren mag/von Jahr zu || Jahr
+wehrende. || Auffs newe mit sonderm fleiß vber- || sehen vnd gemehret: Mit schönen
+Figuren gezieret/nutzlich || zulesen. || [Holzschnitt.]
+8°. 40 unbez. Bl. mit den Sign. A bis E. Mit Holzschnitten. Am Ende von
+E 8a: Gedruckt zu Augspurg/bey || Joh: Vlrich Schönigk. || Letzte Seite leer. In
+London (British Museum).
+
+17) c. 1700. o. O.
+
+Der Bauren und Land-Leut || hellpolirter || Wetterspiegel/ || In welchem man ||
+Die Witterung eines jeden Jahrs/ || Monat, Wochen und Tag/auch andere Bege- ||
+bungen/nahe vorher sehen/und mit Säen/Pflan- || zen/Arbeiten/Leibs-Übung/Artz-
+neyen/Aderlassen/Baden/ || Schrepffen/2c. sich nach solcher richten kan. || Aus || Der
+alten Astrologen und erfahrner Bauersleut || fleissiger Aufmerckung/zusammen ge-
+tragen. || Nun aber || Mit Fleiß durchsehen/in gar vielem verbessert/ || mit neuen
+Reguln vermehrt/und in vier || Theil eingetheilet. || [Holzschnitt: Drei Männer mit
+Flegel, Spaten, Gabel; am Himmel Sonne, Mond und Sterne] || . . . . . gedruckt
+[Unterer Rand so scharf beschnitten, dass man nur noch das eine Wort gedruckt
+lesen kann.]
+Kl. 8°. In Erlangen (Univ. B., Trew'sche Sammlung).
+
+18) c. 1720. o. O.
+
+Bauren-Practica || Oder || Wetter-Büchlein/ || Wie man || Die Witterung eines
+jeden Jahres || eigentlich erlernen und erfahren mag/durch || Aufmerckung der Zeiten/
+von Jahr || zu Jahr währende. || Jetzt wiederum aufs neu mit etlichen nütz- || lichen
+Stücken vermehret/und mit schönen || Figuren gezieret/ || Samt einem Bauren-Com-
+paß/allen Acker- || Leuten/Boten/Schiff-Leuten/Kauffleuten/ || so zu Wasser und Land
+reisen/nützlich || zu wissen/ || Durch || HENRICUM von Uri || [Holzschnitt: Links eine
+Frau mit einem Korb auf dem Rücken, in der Mitte ein Bauer mit einer Harke,
+rechts ein Bauer mit einem Dreschflegel; am Himmel Sonne, Mond und Sterne.] ||
+Gedruckt im . . 16 Jahr. ||
+Kl. 8°. 96 gez. Seiten mit den Sign. A bis F. Auf schlechtem Papier schlecht
+gedruckt. Die 1., 3., 5., 9., 12. und 17. Zeile des Titels in Rothdruck. In Erlangen
+(Univ.-B., Trew'sche Sammlung).
+
+22
+
+=== page 24 (label 23) ===
+BIBLIOGRAPHIE
+
+19) c. 1750. o. O.
+Bauern-Practica, || oder || Wetter-Büchlein, || wie man || Die Witterung eines
+jeden Jahrs ei- || gentlich erlernen und erfahren mag, durch || Aufmerksamkeit der
+Zeiten, von Jahr zu || Jahr währende. || Jetzt wiederum aufs neue mit etlichen
+nütz- || lichen Stücken vermehret, und mit schönen || Figuren gezieret. || Samt einem
+Bauern-Compaß, || allen Ackerleuten, Boten, Schiffleuten, Kaufleuten, || so zu Wasser
+und Land reisen, nützlich zu wissen, || durch || Henricum von Uri. || [Holzschnitt: Mann
+am Baum beschäftigt.] || Gedruckt in diesem Jahr || (6) ||.
+Kl. 8º. 96 gez. Seiten mit den Sign. A bis F. Schlechtes Papier und schlechte
+Figuren. In Giessen (Univ. B.) und Strassburg (Univ. B.).
+
+20) c. 1760. o. O.
+Bauren-Practica || Oder || Wetter-Büchlein/ || Wie man || Die Witterung eines
+jeden Jahrs || eigentlich erlernen und erfahren mag, durch || Aufmerckung der Zeiten,
+von Jahr zu || Jahr währende. || Jetzt wiederum aufs neu mit etlichen nütz- || lichen
+Stücken vermehret, und mit schönen || Figuren gezieret, || Samt einem Bauren-Com-
+paß, || Allen Ackerleuten, Boten und Schiffleuten, || Kauffleuten, so zu Wasser und
+Land reisen, || nützlich zu wissen || Durch Henricum von Uri. || [Holzschnitt mit zwei
+Männern.] || Gedruckt in diesem Jahr (6). ||
+8º. 96 gez. S. mit dem Columnentitel: Bauren-Practica. Die 1., 3., 5., 9., 12.,
+16. und 17. Zeile des Titels sind roth gedruckt, mit Ausnahme der in der 17. Zeile
+stehenden (6). In München (Hof-B.).
+
+21) c. 1770. o. O.
+Bauern-Practica, || oder || Planeten-Büchlein, || wie man || die Witterung eines
+jeden Jahrs eigent- || lich erlernen und erfahren mag, durch Auf- || merksamkeit der Zeiten,
+von Jahr zu || Jahr währende. || Jetzt wiederum aufs neue mit etlichen nütz- || lichen
+Stücken vermehret, und mit schönen || Figuren gezieret. || Samt einem Bauern-Com-
+paß, || allen Ackerleuten, Boten, Schiffleuten, Kaufleuten || so zu Wasser und Land
+reisen, nützlich zu wissen. || Durch || Henricum von Uri. || [Derselbe Holzschnitt wie in
+der Ausgabe a 28)] || Gedruckt in diesem Jahr. ||
+Kl. 8º. 96 gez. Seiten mit den Sign. A bis F. Auf der letzten Seite am
+Schluss: ENDE. Schlechte Holzschnitte, schlechter Druck und schlechtes Papier.
+In Darmstadt (Grossh. B.) und Ulm (Stadt-B.).
+
+23
+
+=== page 25 (label 24) ===
+❧ EINLEITUNG ❧
+
+22) c. 1780.  o. O.
+
+Bauern-Practica, || Oder || Planeten-Büchlein, || Wie man || Die Witterung eines
+jeden Jahrs eigent- || lich erlernen und erfahren mag, durch Auf- || merksamkeit der
+Zeiten, von Jahr zu || Jahr währende. || Jetzt wiederum aufs neue mit etlichen
+nütz- || lichen Stücken vermehret, und mit schönen || Figuren gezieret. || Samt einem
+Bauern-Compaß, || Allen Ackerleuten, Boten, Schiffleuten, Kaufleuten, || so zu Wasser
+und Land reisen, nützlich zu wissen. || Durch || Henricum von Uri. || [Derselbe Holz-
+schnitt wie in der vorigen Ausgabe.] || Gedruckt in diesem Jahr. ||
+
+Kl. 8⁰. 96 gez. Seiten mit den Sign. A bis F. Mit Holzschnitten. Auf der
+letzten Seite am Schluss: ENDE. Schlechte Ausstattung. In Weimar (Grossh. B.).
+
+23) c. 1780.  o. O.
+
+Bauern-Practica, || oder || Wetter-Büchlein. || Wie man || die Witterung eines
+jeden Jahrs, durch || Aufmerksamkeit der Zeiten, von Jahr zu Jahr || während, eigent-
+lich erlernen und erfahren mag. || Jetzt wiederum aufs neu mit etlichen nützlichen ||
+Stücken vermehret, und mit schönen Figuren || gezieret. || Samt einem Bauern-Com-
+pasz. || Allen Ackerleuten, Boten, Schiffleuten, Kaufleuten, || so zu Wasser und zu Land
+reisen nützlich zu wissen, || durch || Henericum von Uri. || [Derselbe Holzschnitt wie in
+der Ausgabe a 28)] || Gedruckt in diesem Jahr (6) ||
+
+Kl. 8⁰. 96 gez. Seiten. Grobe Holzschnitte, schlechtes Papier. In Berlin
+(Hellmann's B.).
+
+24) c. 1780.  Frankfurt u. Leipzig.
+
+Bauern-Practica, || oder || Planeten-Büchlein || wie man || die Witterung eines
+jeden Jahrs eigentlich erlernen || und erfahren mag, durch Aufmerksamkeit der Zeiten, ||
+von Jahr zu Jahr währende. Jetzt wiederum aufs || neue mit etlichen nützlichen
+Stücken vermehret, || und mit schönen Figuren gezieret. || Sammt einem Bauern-Com-
+pasz, || allen Ackerleuten, Boten, Schiffleuten, Kaufleuten, || so zu Wasser und Land
+reisen, nützlich zu wissen. || Vom || Henricum von Uri. || [Holzschnitt: ein Bauer streckt
+beide Arme zum Himmel, im Hintergrund Berge und ein Paar Häuser.] || Frankfurt
+und Leipzig. ||
+
+Kl. 8⁰. 88 gez. Bl. mit den Sign. A bis F. Mit schlechten Holzschnitten.
+Schlechtes Papier. Der Text endet auf S. 88. In München (Hof-B.) und in Ulm
+(Stadt-B.).
+
+24
+
+=== page 26 (label 25) ===
+❧ BIBLIOGRAPHIE ☙
+
+25)  c. 1790.  o. O.
+
+Bauern=Practica, || oder || Wetter=Büchlein. || Wie man || die Witterung eines jeden
+Jahrs, durch || Aufmerksamkeit der Zeiten, von Jahr zu Jahr || eigentlich erlernen
+und erfahren mag. || Jetzt wiederum aufs neue mit etlichen nützlichen || Stücken ver=
+mehret, und mit schönen Figuren || gezieret. || Samt einem Bauern=Compasz. || Allen
+Ackerleuten, Boten, Schiffleuten, Kaufleuten, || so zu Wasser und zu Land reisen nütz=
+lich zu wissen, || durch || Henericum von Uri. || [Derselbe Holzschnitt wie in der Aus-
+gabe a 28)] || Neu gedruckt. || (7) ||.
+
+Kl. 8°. 88 gez. Seiten mit den Sign. A bis F. Schlechte Holzschnitte. In
+Hannover (Kgl. öff. B.).
+
+Eine übersichtliche Zusammenstellung der vorstehend aufgeführten
+59 Ausgaben nach Druckort und Jahr zeigt, dass die Bauern-Praktik haupt-
+sächlich in Frankfurt a. M., Erfurt, Nürnberg, Augsburg, Speyer und Zürich
+gedruckt wurde. Auf die Jahrhunderte vertheilen sie sich, wie folgt:
+
+16. Jahrhundert 40 Ausgaben    18. Jahrhundert 10 Ausgaben
+17.     ”       7     ”        19.     ”        2     ”
+
+Die Blüthezeit fällt in Deutschland auf die 60 Jahre von 1530 bis 1590,
+in denen 29 Auflagen erschienen; dagegen lieferten die nächstfolgenden
+60 Jahre von 1590 bis 1650 eine auffällig geringe Zahl, nämlich nur zwei.
+
+Was ich über den Verbrauch und die daraus folgende Seltenheit des
+Wetterbüchleins (a. a. O. Einleitung S. 25) ausführen konnte, gilt in noch
+erhöhtem Maasse von der Bauern-Praktik.
+
+Von den insgesammt 59 Ausgaben liess sich nur für 46 der Standort,
+und zwar in 27 verschiedenen Bibliotheken, nachweisen. Die Mehrzahl dieser
+46 Ausgaben, nämlich 35, ist nur in einem einzigen Exemplar vertreten,
+von 10 sind je 2 und nur von einer 3 Exemplare vorhanden. Trotz früherer
+massenhafter Verbreitung gehört also die Bauern-Praktik jetzt zu den wirk-
+lich seltenen Büchern. Die grösste Zahl von Ausgaben besitzt die Kgl.
+Bibliothek in Berlin (12), demnächst die Hof-Bibliothek in München (7).
+
+4
+
+25
+
+=== page 27 (label 26) ===
+EINLEITUNG
+
+c) Auszüge.
+
+Ausser den 59 selbständigen Ausgaben der Bauern-Praktik giebt es
+noch einige Werke, in denen dieselbe ganz oder auszugsweise Aufnahme
+gefunden hat.
+
+Es liegt in der Natur der Sache, dass in dieser Beziehung Vollständig-
+keit viel schwerer zu erreichen ist, als bei der Bibliographie der Bauern-
+Praktik selbst, da jene Werke nur sehr selten durch ihren Titel verrathen,
+dass sie dieses Volksbuch mit enthalten. Ich kann also nur solche Drucke
+anführen, deren Inhalt zu prüfen ich Gelegenheit hatte.
+
+In erster Linie nenne ich den „Kalender mit allen Astronomischen haltun-
+gen . . .“ von E. Rösslin aus den Jahren 1533, 1534, 1537 und später, den ich
+bereits in der Einleitung S. 27 zu L. Reynman's Wetterbüchlein genauer
+beschrieben habe. Die Bauern-Praktik ist in diesem interessanten Kalender
+zusammen mit dem genannten Wetterbüchlein in einer Fassung wiederge-
+geben, wie sie der englischen Uebersetzung in „The Husbandman's Practice“
+zu Grunde liegt. Der Titel erinnert an die unter b 9) und b 12) aufge-
+führten Ausgaben von P. Ulhart in Augsburg, in denen allein ich eine solche
+Zusammenstellung von Astrologen angetroffen habe:
+
+Rösslin (Bl. LIII a)
+¶ Wetter Büchlin/oder Pawren Practica
+vnd Regeln. Nach der Leer Alberti/
+Alfindi/Hali/vnd Ptolomei.
+
+P. Ulhart (Bl. 2 a)
+Gemayne Practica oder Wet-
+terbüchlin der altē weysen/Nach der
+leere Alberti/Alfindi/Hali
+vnd Ptolomei. Von
+Jar zü jar ym-
+merdar we
+rende.
+
+Aus diesem Kalender ist die Bauern-Praktik übergegangen in das in
+demselben Verlage (Chr. Egenolff in Frankfurt a. M.) erschienene Werk
+„Des Himmels Lauffes Wirckung, vnd Natürliche Influenz der Planeten“, von dem
+ich zwei Ausgaben aus den Jahren 1551 und 1556 kenne (vgl. Einleitung S. 38
+zu L. Reynman's Wetterbüchlein).
+
+26
+
+=== page 28 (label 27) ===
+BIBLIOGRAPHIE
+
+Das folgende, für den Gärtner und Landmann bestimmte Buch ent-
+hält auf Bl. 59b bis 78b die Bauern-Praktik vollständig, sowie Theile des
+Wetterbüchleins:
+
+Pflanzbüchlin || Der Lustgär || ten/Mit wunsamer zier- || de/ . . . . [10 Zeilen] ||
+Bawren Practica/oder || Wetterbüchlin/wie man die wit || terung durch das ganze Jar
+erler- || nen vnd erfaren mag/von jar zu || jar werende. || Cum Gratia & Priuilegio
+Imperiali. || Franckfort am Meyn/1570. || (Kl. 8⁰. 80 gez. Bl. mit den Sign. A bis K.
+In der Kgl. u. Univ.-B. zu Breslau.)
+
+Auszugsweise findet man die Bauern-Praktik in der seltenen kleinen
+Schrift:
+
+Calendarium Astrono- || micum Priscum || . . . . [11 Zeilen] || Jtem zu mehrern
+Erlustigung || auch die gemein Bauren-Practic || vnnd was dergleichen zu observiern ||
+sein möchte. || Alles durch R. P. F. Gabrie- || lem Bucelinum von Wein- || garten/Priorn
+dess Gottshauß || S. Joan. Bapt. zu Veld- || kirch. || In dem Jahr M. DC. L. VII. ||
+(12⁰. 15 Bl. In meiner Bibliothek).
+
+Auch noch in Handschriften begegnet man der Bauern-Praktik nach
+ihrer Drucklegung in mehr oder minder freien Bearbeitungen. So hat
+R. M. Werner aus dem Ms. 334 des Ossolineums zu Lemberg folgende
+Wetterregel veröffentlicht (Vierteljahrsschrift f. Litteraturgeschichte, hrsg.
+von B. Seuffert, VI, 297—300. Weimar 1893. 8⁰):
+
+Gemeine vnndt auß Langer Erfah- || rung der alten Approbierte Wet- || ter
+Regell, Kurtzlich auß der || Bawren Practick auff die || 12 Monath des gantzen Jahrs ||
+zuSamen gezogen. ||
+
+Es ist dies eine sehr freie poetische Bearbeitung der Bauern-Praktik in
+129 Verszeilen, nach den Monaten geordnet und mit einem Epilog „an den
+günstigen Leser“. Nach einer gefälligen Mittheilung des Herrn Professor
+R. M. Werner stammt die Handschrift aus der Zeit zwischen 1634 und 1650.
+
+Eine ähnliche Sammlung gereimter Wetterregeln für die zwölf Monate,
+die mit denen in der Bauern-Praktik meist übereinstimmen, veröffentlichte
+F. Pfaff (Alemannia XIX, 169—173, 1892) aus einer der Univ.-Bibl. in Frei-
+berg gehörigen Handschrift des 17. Jahrhunderts: „Practica auf alle Monat
+durch das gantze Jahr gestölt“.
+
+27
+
+=== page 29 (label 28) ===
+EINLEITUNG
+
+Schliesslich mag noch eine Druckschrift erwähnt werden, die zwar
+ihrem Titel nach sehr, ihrem Inhalt nach aber nur wenig an die Bauern-
+Praktik erinnert:
+
+Bawren PRACTICA, || Das ist: || Kurtzer Unterricht/ || Wie man die Zeit deß
+gantzen Jahrs/recht || vnd wohl solle in acht nehmen/Dann wann die Zeit versäumet
+wird || so ist es versehen/vnd muß dann auff das ander Jahr || geschehen vnd ver-
+richtet werden. || [Holzschnitt: Gelehrter mit einem Himmelsglobus in der Hand.] ||
+Für diejenigen/so keine Bücher vmb grosser || weitläufftigkeit lesen noch zahlen mügen/
+gerichtet/vnd an den || tag geben/so alle Jahr gleiche New/biß zu ewigen || Zeiten.
+Durch || M. J. C. S. || Gedruckt Im Jahr/1637. || (4°. 8 unbez. Bl. In Dresden, Kgl.
+öff. Bibl, und in Hamburg, Stadt-B.)
+
+Einzelne Theile der Bauern - Praktik, wie namentlich die gereimten
+Wetterregeln der späteren Ausgaben, haben in zahlreiche Werke (Kalender,
+Volksschriften u. s. w.) Aufnahme gefunden, doch würde es zu weit führen,
+alle diese Druckschriften hier anzuführen. Ein einfacher Hinweis darauf
+mag genügen.
+
+Textgeschichte der Bauern-Praktik.
+
+Während Reynman's Wetterbüchlein in allen 17 Auflagen, die es erlebt,
+ganz unverändert geblieben ist, hat der Inhalt der Bauern-Praktik im Laufe der
+Jahre manigfache Wandlungen erfahren. In späteren Ausgaben wurde allerlei
+hinzugefügt, was dem Bauern zu wissen lieb war und was die Marktfähigkeit
+des Buches erhöhte, namentlich medicinischer und astrologischer Aberglauben,
+so dass der Umfang des Büchleins von 11 bis zu 96 Seiten allmählich
+anschwoll.
+
+Ich will die wichtigsten Veränderungen in der Textgestaltung der
+Bauern-Praktik hier kurz besprechen.
+
+Der Inhalt der ältesten Ausgabe wurde bis zum Jahre 1517 unverändert
+beibehalten (Ausgaben a1 bis a6 und b1, b2), wo das Büchlein in Zürich eine
+specifisch schweizerische Fassung erhielt, von der 4 Ausgaben (b3, b4, b5, b8)
+bekannt geworden sind. Die beiden wichtigsten Aenderungen dieser
+Schweizer Ausgaben sind die dem Heiny von Ure beigelegte Autorschaft
+und die Abfassung des zweiten Theiles in gebundener Rede.
+
+28
+
+=== page 30 (label 29) ===
+TEXTGESCHICHTE
+
+Aus der auf S. 17/18 mitgetheilten Einleitung zur ältesten Züricher Aus-
+gabe, die in den drei anderen wiederkehrt, ersieht man zur Genüge, dass die
+Geschichte der Offenbarung der Bauern-Praktik durch den Engel Raphael
+nur erfunden ist, um dem Büchlein grösseres Ansehen beim Landmann zu
+geben. Dagegen erscheint es nach den sehr gefälligen Mittheilungen der
+Herren Professor B. Amberg und Archivar Dr. Th. von Liebenau in
+Luzern nicht ausgeschlossen, dass wirklich ein Heiny von Ure „gut vnd eer“
+verliess und auf dem St. Gotthard ein Hospiz mit Kapelle erbaute.
+Die „von Uri“ sind ein gegenwärtig ausgestorbenes Geschlecht des
+Landes Uri, das sich später auch nach den Kantonen Schwyz und Unter-
+walden verpflanzte. Wie auch A. Nüscheler (Histor. Notizen über den
+St. Gotthardpass, im Jahrbuch des Schweiz. Alpenclub VII, Bern 1872,
+S. 81 ff.) berichtet, wird im Jahrzeitbuche des Lazariterhauses in Seedorf
+(Uri) aus der zweiten Hälfte des 13. bis ersten des 14. Jahrhunderts ein
+„Heini von Uri“ erwähnt. Ferner nennt die Chronik des Abtes Silbereisen
+(um 1576) unter den „drei Tellen“ als Theilnehmer am Rütlibund von 1308
+statt des Walther Fürst den Heini von Uri (Kopp, Geschichtsblätter II, 340).
+Diese Person ist mit der vorigen wahrscheinlich identisch. Schliesslich wird
+noch ein Heini von Uri als Hofnarr des Herzogs Leopold von Oesterreich
+erwähnt, der den Herzog vor der Schlacht von Sempach (1386) eindringlich
+gewarnt haben soll. Wenn nun auch das Geschlecht derer von Uri von
+jeher sehr angesehen war und selbst durch Bildung hervorragende Mitglieder
+zählte, wie aus Leu's Schweiz. Lexikon erhellt, so scheint es mir doch sehr
+fraglich, ob Heini von Uri an der Textgestaltung der Schweizer Ausgaben
+der Bauern-Praktik betheiligt ist. Ich glaube vielmehr, dass die erste
+Züricher Ausgabe vom Jahre 1517 ihre Fassung erst dann erhalten hat, nach-
+dem die Bauern-Praktik zuerst 1508 in Süddeutschland erschienen war und
+sich in mehreren Auflagen verbreitet hatte. Thatsache aber bleibt es, dass
+vom Jahre 1556 (Ausgabe a 15) ab auch die meisten deutschen Ausgaben
+Heiny von Ure, in manigfach wechselnder Schreibweise, als Verfasser auf dem
+Titelblatt führen.
+
+29
+
+=== page 31 (label 30) ===
+~3 EINLEITUNG &
+
+Die zweite wichtige Textveränderung der Schweizer Ausgaben sind
+die gereimten Bauernregeln, die ich ihrer Ursprünglichkeit wegen, unter
+Nachahmung des Druckes, nach der unter b5 aufgeführten Züricher Ausgabe
+bis zum Schluss hier wiedergebe.
+
+¶ Von sterben/kriegen/vñ thůrung.
+Sant Paulus der bekerer
+Er ist ein grosser lerer
+Schynt vff sinen tag die Sunn
+Wůrt vil frucht/weyd vnd wunn
+¶ Weget der wind daran
+Wirt die welt vil krieg han
+¶ Regnet es oder ist es schnees vol
+Bedůt thůrung ůberal
+¶ Sind nebel daruff fůrwar
+So kumpt ein sterben in dem jår.
+
+¶ Von dem win.
+Merckend vff sant Vincentz tag
+Ich ůch fůr ware sag
+Ist es hell mit der sunnen schin
+Wirt wachsen das jar vil vin
+
+¶ Von thůrung der frůcht.
+Die thůrung der frucht
+Wůrt von den alten also gesucht
+So sy ge seet wirt vnd vff gat
+Zůch vß dem erdtrich ein gräslin sat
+So vil wůrtzlin daran sind
+Wirt so vil geltē ein fiertel schilling ¶ Nota.
+Item weñ es regnet vff den Ostertag bedůt mind' frucht.
+
+¶ Von der Ern.
+Der brachmon bringt vns sant Medart
+Der puwer vff sinen tag wart
+Regnet es daran ist der alten klag
+Wirt wåren dryssig tag
+Ist es klar das sicht man gern
+Bedůt ein schỏne gůte Ern
+
+30
+
+=== page 32 (label 31) ===
+TEXTGESCHICHTE
+
+¶ Von regen wåtter.
+Wann der nebel im summer vff zůcht
+Bedůt am tag oder am morgen fůcht
+Vnd das erdtrich nit ist gesprengt mit towen
+Daruff mercken ir mann vnd frowen
+
+¶ Enderung des wåtters.
+Wañ die hanen widerstrits kråyen
+Wider einander fůren ein wilden reyen
+Da by soltu mercken vnd verston
+Das wir kůnůg der wind od' wetters werdē hō
+
+¶ Zeichen der Suñen wie es witteren wirt.
+Item Morgenrōtty der inñen bedůt vff den abend regē/
+Aber die abendt rōtty bedůtt den anderen tag schōn.
+
+¶ Itē am morgen so die sunn vff gat/ vnd lang strymen || durch die wolcken
+gegen dem erdtrich hat/ so zůcht sy wa || sser an sich / ist ein zeichen das es nit lang
+schōn blipt.
+
+¶ Zeichen des Mōns wie es wetteren wirt.
+Itē ist der Mon bleych so bedůt es regen wetter. Vnnd ist || er aber rot/so bedůt
+er wind / Jst er aber wyß / so bedůt er || schon wetter.
+
+¶ Von dem Nůwen wie es witteren wirt.
+Item wañ es schōn ist am nåchsten zinstag nach dē nůwē || so wirt sich der
+Monat neygenn zu schōnen tagen. Jst er || aber fůcht vnd regnet daran / so wirt sich
+der monat ouch || neygen zu fůchten tagen.
+
+¶ Von den Ryffen.
+Item als viel ryffen vor sant Michels tag vallen/vnd so || vil tag daruor/Also
+vil ryffen werden nach sant Jōrgen || tag vallen/vñd so vil tag darnach.
+
+¶ Von dem winter.
+Item nym das brust bret von einem antuogel im herbst || oder darnach / vnd
+besihe es wol/Jst es durch vß wyß/so || bedůt es ein warmen wintter. Jst es aber am
+anfanng rot || vnd darnach wyß / bedůt ein vor winter. Jst es aber vor= || nen vnd
+hinden wyß/vnd in der mitte rot/bedůt kelt des || mittels wyntters. Jst es aber gegen
+dem weydloch rot/be || důt ein nach wynter.
+
+¶ Von dem Fůter des Vihes.
+Vff vnser frowen Liechtmes tag
+Schynt die Suñ ist der alten sag
+
+31
+
+=== page 33 (label 32) ===
+EINLEITUNG
+
+Das noch ein wynter sy da hynden
+Drumb sich nieman on fůter laß finden
+Das weyst das vnuernůnfftig thier
+Der Bår er kumpt noch nit herfůr
+¶ Von Lassen.
+Sant Veltin hat der guldin låsse ein
+Macht dem menschen sin blůt reyn
+Wer am abent lat daruor
+Den kumpt das fieber nit an das jar
+¶ Von sterben ein regel.
+Essen die menschen fleisch im Mertzen
+So wirt er syn wadel nit stertzen
+Ist es aber darinn nit verbotten
+So wirt ers essen vngesotten
+¶ Ein ander regel von lassen.
+Wer klarheit der ougen begert
+Vff sant Gertruten tag wirt er gewert
+Der laß am rechten arm zů der Median
+So wirt das jar ein klar gesicht han
+¶ Regel von der geburt.
+Item welcher mensch geboren wirt vff dise nach genante || tag vnd nacht/das ist
+sant Mathis/sãt hyppolitus vñ || vff on ein den letzten tag des Jenners/des lychnam
+wirt || nit verſeren/byß an den jůngsten tag. nisi
+¶ Ander Regel.
+¶ Item wer ein ader schlecht am xix tag od’ xxiiij. || oder am xxv. tag des
+Mertzen/oder am erstē tag des Au || gstmons/oder am letzten tag des hōwmonets/
+oder am er || stenn tag des Christmonats/es sy mensch oder vihe/das || stirbt/oder·
+ůberkumpt ein grossen siech tagen. Aber welch || es kind in disen tagen geborē wirt dz
+stirbt eins bōse tods
+¶ Nota bene:
+¶ Itē regnet es vff sant Jacobs tag/so geraten die Ey- || chlen nit. ¶ Item
+regnet es vff sant Johans tag des teu || ffers/so geraten die haselnuß nit.
+¶ Regel.
+Das nechst Nůw nach Lichtmessen
+Das soltu ganz vnd gar nit vergessen
+Den Zynstag darnach betracht
+Vff den du hast die klein Fastnacht.
+
+32
+
+=== page 34 (label 33) ===
+TEXTGESCHICHTE
+
+¶ Von sterben/kriegen/vnd fruchtbarkeiten.
+
+¶ Item nim alle jar ein Eychöppfel von eim eychboum || wañ sy zytig sind nach
+Martini/vnnd thů inn vff/ist ein || würmly darin/so bedút es fruchtbarkeit. Ist aber
+ein mů || cſlin darin/so bedůt es krieg. Ist aber ein ſpynn darin/so || bedút es ein
+sterben das zükünfftig jar.
+¶ Wan̄ man wirt zelen von der geburt Christi. M. D. || xlij. jar/an dem xj. tag
+des Ougſtmonats wirt eine gantz || finsternuß der Sunnen in der nacht.
+¶ Anno. M. D. xliiij. wirt aber ein ganz finsternuß der || Sunnē am xxiiij. tag
+deß Jenners/vmb die ix. vor mi= || tag vnd xvij minuten.
+¶ Anno. xv. hundert. lxxiiſ. wirt D Sunntag bůch= || ſtab/vnd. v. wochen. iij.
+tag zwüſchen wynachten vnd der || herren fasnacht. xvj. die guldin zal. Vnd wirt
+vnser fro= || wen Liechtmeß vff mentag nach der herrẽ aſn ſacht (sic!). Vn̄ || wirt nůw mon
+ouch vff disen tag nach mittag so es .viij. || ſchlecht vn̄ .lij. minuten. Vn̄ beſchicht in
+.C. jarē/vn̄ etlich || jar mer vor vn̄ nach nit meer dañ ein mal in der zyt.   .
+Getruckt zů Zůrich
+
+Die bereits aus dem Mittelalter stammenden lateinischen Mönchsverse
+ähnlichen Inhalts mögen wohl den Anlass dazu gegeben haben, die in den
+ersten Auflagen der Bauern-Praktik enthaltenen Bauern- und Wetterregeln
+ebenfalls in gebundene Rede zu fassen. Gleich die erste an St. Pauli
+Bekehrung (25. Januar) anknüpfende Bauernregel hatte im Mönchslatein
+dreierlei Gestalt angenommen, von denen ich eine hier anführen will, um
+zu zeigen, wie manche deutsche Bauernregeln nur freie Uebersetzungen aus
+dem Lateinischen sind:
+
+Clara dies Pauli bona tempora denotat anni,
+Si nix vel pluvia, designat tempora cara,
+Si fiant nebulae, morietur bestia quaeque,
+Si fiant venti, praeliabunt praelia genti.
+
+Die Lust zum Reimen war in der ersten Hälfte des 16. Jahrhunderts
+entschieden gross — Reime prägen sich ja dem Gedächtniss sehr viel
+leichter ein! —, weshalb es uns nicht wundern darf, dass die deutsche
+Bauern-Praktik vom Jahre 1530 ab, mit Ausnahme der Einleitung, ganz in
+gebundener Rede auftritt (Ausgabe a 8). Bis in die neuesten Auflagen
+ist diese gereimte Form beibehalten worden, die man auch in den dänischen,
+schwedischen, finnischen und čechischen Uebersetzungen antrifft.
+
+33
+
+=== page 35 (label 34) ===
+—» EINLEITUNG «—
+
+Die Auflagen vom Jahre 1530 sind für die Textgeschichte der Bauern-
+Praktik aber auch deshalb wichtig, weil sie zuerst eine neue und längere Ein-
+leitung, sowie mancherlei Zusätze im Text aufweisen, die in die späteren Aus-
+gaben übergegangen sind. Die drei Seiten lange Einleitung beginnt mit den
+Worten:
+
+„Es ist seer ein gemein sprichwort / vnnd ist auch war. Es müsz ein gůter
+freůnnd sein / der eins für schaden warnet. Dagegẽ ist auch ein gůte fröliche bot-
+schafft / eins gůten bottenbrodts wol werd. Nach dẽ denn alle Practicken vnnd
+weyssagungen / nicht allein so ausʒ offenbarung des heiligen Geistes geschriben /
+Sondern ....
+
+und verräth in ihrer ganzen Fassung einen der Geistlichkeit angehörigen
+Verfasser. Da diese Ausgabe zuerst in Wittenberg erschien, liegt die Ver-
+muthung nahe, dass sie im Kreise der Reformatoren entstand, zumal sich
+unter den Zusätzen, die sie enthält, der Cisiojanus¹) befindet. Wir wissen aber,
+dass sowohl Luther wie Melanchthon den Cisiojanus in neue deutsche bezw.
+lateinische Verse gesetzt hat. Ja, ich halte es sogar für möglich, dass
+Melanchthon selbst an der Gestaltung der Wittenberger Auflage vom Jahre
+1530 Antheil hat; denn er betrieb bekanntlich eingehende astronomisch-
+physikalische Studien und hatte gerade vorher den Aratus (1521) und Pontani
+Meteora (1524) neu herausgegeben (vgl. Bernhardt, Philipp Melanchthon
+als Mathematiker u. Physiker. Wittenberg 1865. 8°.)
+
+Die wichtigsten Zusätze dieser Ausgabe (a 8) sind: „Cisio Janus für die
+Leyen“ (3½ S.), „Ein nutzliche Lafstafel“ (8¼ S.), „Ein kurtzer vnderricht
+vom Aderlafzen“ (1¼ S.), „Von den vier Complexionen der Menschen“ (1½ S.),
+„Von den zwelff Winden“ (1½ S.), „Folget ein Ordentlich Regiment, wie sich
+yeder Mensch, in einem yeglichen Monat halten sol“ (2½ S.). Da auch die
+Reime des ersten Theils, der eigentlichen Bauern-Praktik, sehr verlängert
+sind, wächst der Umfang des Buches nunmehr schon auf 46 Quartseiten an.
+
+Weitere Zusätze enthält die schöne Ausgabe vom Jahre 1545, die
+W. Sthürmer in Erfurt gedruckt hat. Hinter dem mit Monatsbildern²) ge-
+schmückten Cisiojanus „volgen andere gemeine schöne Bawern Regel“, die
+
+34
+
+=== page 36 (label 35) ===
+TEXTGESCHICHTE
+
+aus L. Reynman's Wetterbüchlein entlehnt sind, und zwar von dem Reim ab:
+„Wenn sich die Kält im Winter lindet . . . .“ Neu ist ferner das 7 Oktav-
+seiten lange Kapitel „Der VII. Planeten/ Eygenschafft/ Vnd was jnn eines
+jeden stund/ gut zu thun oder zu laſzen sey.“, ferner „Von den vier zeitten
+des Jhars“ (3 S.), „Wie lange des Nachts der Mond scheine/ zu erfaren“, An-
+gaben über Sonnen-Aufgang und Untergang, Tages- und Nachtlänge, und
+zum Schluss „Terrarum cultus“ („See Korn Egidij/ Gersten/ Haffern/ Benedicti.“
+u. s. w.). Fast alle diese Kapitel finden sich bereits in Kalender- und astro-
+logischen Handschriften des 14. und 15. Jahrhunderts, z. Th. auch in den
+gedruckten Planeten-Büchern (vgl. Graesse, Trésor V, 310).
+
+Es würde zu weit führen, die zahlreichen Auslassungen und Zusätze
+der späteren Ausgaben eingehend zu besprechen; ich will hier nur noch der
+Erwähnung eines angeblichen neuen Autors der Bauern-Praktik gedenken,
+welche sich in der Ausgabe a 19 findet. In der Vorrede heisst es:
+
+Die kunstreichen Meister/ Sternkündiger/
+Auch alte weiſe erfahrne Männer,
+Als D. Thomas von Filtzbach einer war.
+Vnd Heyne von Bry man saget zwar.
+.    .    .    .    .    .    .    .    .    .    .
+
+Es giebt zwar ein Dorf Filtzbach bei Peuerbach in Oberösterreich, aber
+über einen D. Thomas von Filtzbach habe ich, auch nach Umfrage im be-
+nachbarten Stift Kremsmünster, nichts in Erfahrung bringen können. In der
+Erfurter Ausgabe von 1674 ist aus dem D. Thomas von Filtzbach ein
+D. Thomas Fischbach geworden!
+
+Uebersetzungen aus der Bauern-Praktik.
+
+Wie ich bereits zu Anfang der Einleitung erwähnte, hat die ursprüng-
+lich deutsche Bauern-Praktik durch Uebersetzungen auch in den meisten
+Ländern Nord- und Mitteleuropas weiteste Verbreitung gefunden. Der
+specielle Nachweis hierfür soll im folgenden Abschnitt geführt werden.
+
+35
+
+=== page 37 (label 36) ===
+EINLEITUNG
+
+a) Französische.
+
+Das Vorhandensein einer französischen Uebersetzung vermuthete ich,
+nachdem mir die Durchsicht des Artikels „Prognostication“ in Brunet’s
+Manuel du libraire (t. IV, 901) gezeigt hatte, dass eine kleine Schrift im
+Umfange der Bauern-Praktik mit dem Titel „La grande prognostication des
+anciens laboureurs ...“ in der ersten Hälfte des 16. Jahrhunderts mehrfach
+ausgegeben worden ist. Da nun A. de Montaiglon in seinem „Recueil de
+poésies françoises des XVe et XVIe siècles“ (Paris 1855. 8°. t. II, 87—98) eine
+solche „Prenostication“, deren Originaldrucke in Deutschland gar nicht zu
+finden und sogar in Frankreich sehr selten sind, wörtlich abgedruckt hat, so
+war es mir möglich, die Frage selbst zu entscheiden. Schon ein flüchtiger
+Vergleich ergab die Richtigkeit meiner Vermuthung. Diese „Prenostication“
+— und, wie ich gleich hinzufügen kann, alle anderen Ausgaben derselben — sind
+nichts anderes, als eine wörtliche Uebersetzung der Bauern-Praktik in der-
+jenigen schweizerischen Fassung, wie sie unter b 4 und b 5 unserer Biblio-
+graphie auf S. 18 verzeichnet steht. Es dürfte dies auch für Literatur-
+historiker von einigem Interesse sein, da A. de Montaiglon und die fran-
+zösischen Bibliographen an der Originalität der „Prenostication“ anscheinend
+nicht gezweifelt haben.
+
+Schwieriger war es, über die verschiedenen Ausgaben der französischen
+Uebersetzung Aufschluss zu erhalten, da, wie gesagt, unsere deutschen
+Bibliotheken dergleichen Drucke nicht besitzen. Immerhin kann ich mehr
+Ausgaben namhaft machen, als in irgend einer Bibliographie bisher zu
+finden waren. In erster Linie verdanke ich dies dem liebenswürdigen Ent-
+gegenkommen des Herrn L. Delisle, Administrateur général der Biblio-
+thèque Nationale in Paris, welcher die grosse Güte hatte, die Titel
+der in dieser Bibliothek vorhandenen sechs Ausgaben mir selbst zu
+übermitteln.
+
+Bezüglich der Reihenfolge habe ich die Annahme gemacht, dass die
+Quart-Ausgaben die älteren sind.
+
+36
+
+=== page 38 (label 37) ===
+UEBERSETZUNGEN
+
+1) Bibliothèque Nationale, Réserve V. 1341. Brunet (IV, 901).
+Bl. 1a: La grande prognoſti || cation des laboureurs durant a tout iamais / faicte ꝛ
+compo- || see par les anciens par usage de scavoir moult utile et prof || fſitable. Nouvel-
+lement imprimee a Paris. ||
+¶ Prognoſtication nouvelle
+Des anciens laboureurs m appelle
+Ie fus de Dieu transmise aux vieulx
+Qui m ont approuvee en tous lieux
+Et comme je diray motz a motz
+Les anciens ne ſont pas sotz
+Achepte moy quand m auras veu
+Car tu ne seras point deceu
+Je te donray une doctrine
+Qui te vauldra d'or une mine
+Et hardiment sur moy te fonde
+Car je dure autant que le monde
+Et si te veulx bien advertir
+Que je ne te veulx point mentir.
+Bl. 1b: Il eſt assavoir quil a eſté un hōme moult an || cien appellé Heyne de
+Bre qui eſtoit bon et || loyal / il devint malade et fut ravy en Espe || rit / auquel Dieu
+manifeſta par l'ange Ra || phael les signes cy apres escriptz ....
+4º. 4 Bl. Ohne Datum- und Druckerangabe. Goth. Type. Ausgangspunkt
+der Zeitangaben am Schluss 1542, wie beim deutschen Original (vgl. oben S. 33).
+
+2) Bibl. Nat., Réserve p. V. 147.
+Bl. 1a: La grande pno || ſtication des Laboureurs durãt a tous || jours mais. Faicte
+ꝛ cõposee p les anciẽs || p usaige de scavoir moult utile ꝛ pfita || ble. ¶ Pronoſticatiõ
+nouvelle des anciẽs || laboureurs m appelle || Je fus de Dieu || trãsmise aux vieulx Qui
+mõt approvee || en to' lieux Et cõme diray mot a motz || Les anciẽs ne sõt pas sotz.
+Achate moy || quãt m auras veu. Car tu ne ſeras poit ||
+Bl. 1b: deceu ....
+4º. 4 Bl. (Paris), o. J. Goth. Type. Ausgangspunkt der Zeitangabe am
+Schluss 1542.
+
+3) Catalogue de la Bibliothèque de M. N. Yemeniz. Paris 1867. 8º. Nr. 951.
+La grãde pnosticaciõ d's laboureurs durant a tousioursmais, faicte ꝛ composee
+par les anciens par usage de scauoir.
+4º. 4 Bl. o. O. u. J. Goth. Type.
+
+37
+
+=== page 39 (label 38) ===
+EINLEITUNG
+
+4) A. de Montaiglon, Recueil de poésies françoises des XVe et XVIe siècles.
+Paris 1855. 8°. t. II, 87.
+
+La grant Prenostication perpetuelle composée par les anciens, à congnoistre
+quant il sera bonne saison on cherté de vivres, guerres, ou aussi pestillence. [Am
+Schluss:] Cy fine la prenostication des anciens laboureurs, pour congnoistre quant
+il sera bonne saison ou cherté de vivres, guerre ou pestilences.
+8°. 4 Bl. mit 33 Zeilen auf der Seite. O. O. u. J. Goth. Type. Ausgangs-
+punkt der Zeitangaben am Ende 1542.
+
+5) Catalogue Yemeniz Nr. 950.
+La Prognostication des Laboureurs. [Mond zwischen zwei Vignetten, darunter
+die bei 1) wiedergegebenen Verse; am Ende:] En rue Thomassin, chez Iames Munier
+à la paix univelselle.
+8°. 4 Bl. (Lyon) o. J.
+
+6) Brunet (IV, 901).
+Prognostication des laboureulx a toujours durant, faicte et composee par les
+anciens par usaige de scavoir.
+Lyon, maison de feu Barnabe Chaussard, 1542. Kl. 8°.
+
+7) Bibl. Nat., Réserve p. V. 148.
+La grande prono- || ſticatiõ des labou || reurs durant a || tous jamais faicte et
+com || posee par les anciens par || usage de scavoir. || [Folgen die 14 Verse.]
+8°. 8 Bl. Imprimé en Avignon. o. J. Goth. Type. 1542 Ausgangspunkt.
+
+8) Bibl. Nat., Réserve p. V. 149.
+La grande pro || noſtication des laboureurs durant a per || petuite faicte & com-
+posee par les || anciens par usaige de scavoir. — Imprimé a Lyon chez le Prince
+pres || Noſtre dame de confort.
+8°. 8 Bl. o. J. Goth. Type. 1542 Ausgangspunkt.
+
+9) Bibl. Nat., Réserve p. V. 150.
+La grand || Pronoſtication des la || boreurs durant a per- || petuite: faicte &
+com || posee par les anciens || par usaige de sçavoir.
+8°. 8 Bl. o. O. u. J. 1573 Ausgangspunkt, also um 1550 erschienen, ähnlich
+wie die Berner Ausgabe b 8 auf S. 19.
+
+38
+
+=== page 40 (label 39) ===
+—3 UEBERSETZUNGEN 8—
+
+10) Bibl. Nat., Réserve p. V. 150.
+La grand || prenoſtication des || bons laboureurs, durant a tousjours || Faicte &
+composee par les anci- || ens, Par usage de sçavoir, || pour le temps present || & ad-
+venir. || A Troyes, || par Blaise Boutart, Ruë noſtre || Dame, devant les || trois escus.
+8º. 8 Bl. o. J. Ohne jede Zeitangabe am Schluss.
+
+Die vorstehend aufgeführten zehn Ausgaben der französischen Ueber-
+setzung der Bauern-Praktik halten sich genau an das Original, soweit ich
+dies aus der von A. de Montaiglon gegebenen Reproduktion und aus den
+gefälligen Mittheilungen des Herrn Delisle über die in der Bibliothèque
+Nationale vorhandenen Ausgaben entnehmen kann. Das Jahr des Erscheinens
+ist nicht angegeben, doch dürften die ältesten Ausgaben dem Jahrzehnt
+1520—30 angehören, da das Original vor 1520 in Zürich und in Basel ge-
+druckt wurde. Die späteren Ausgaben stammen wohl aus der zweiten Hälfte
+des 16. Jahrhunderts. Aus den Druckorten Paris, Lyon, Avignon, Troyes
+dürfen wir ferner schliessen, dass das Büchlein über ganz Frankreich ver-
+breitet war. Auch in Belgien fand es Eingang; denn die von A. Warzée
+(Recherches bibliogr. sur les Almanachs Belges. Bruxelles 1852. 8º. S. 167)
+beschriebene „Prognostication des laboureurs“, welche die Kgl. Bibliothek
+in Brüssel besitzt, ist offenbar eine freie Uebersetzung der Bauern-Praktik:
+
+11) Bibl. Royale, Bruxelles, incun. Nr. 1456.
+La grande et perpétuelle prognostication des laboureurs extraicte et copilee
+non pas de quelque livre frivole, mais de la longue expérience des anciens, très
+utile et profitable à tous les laboureurs et paysans, car en icelle l'on trouvera par
+certains signes, la fertilité ou cherté des grains, fruictz, herbes et de touttes les
+années à tousjours.
+Anvers, Jehan de Liesvelt 1553. 4º. 4 Bl.
+
+Aehnlich wie diese belgische Ausgabe, weichen die späteren französischen
+mehr und mehr vom Originale ab. Ich habe noch folgende Drucke ausfindig
+machen können:
+
+12) Catalogue Yemeniz Nr. 952.
+ALMANACH, on Prognostication des Laboureurs reduite selon le Kalendrier
+Gregorien. Avec quelques observations particulieres sur l'annee 1588, de si long
+temps menacee. Par Jean Vostet Breton.
+A Paris, chez Jean Richer . . . . MDLXXXVIII. Kl. 8º.
+
+39
+
+=== page 41 (label 40) ===
+~3 EINLEITUNG 8~
+
+13) Bibliothek Hellmann, Berlin.
+La Pronoſtication || des Peres Anciens, fort vtille || & neceſſaire à toute per-
+ſonne || pour ſe bien gouuerner en || toute les ſaiſons de l'Année. || Auec le remede pour
+ſoy garder de la peſte, || neceſſaires à toutes perſonnes. || [Holzschnitt: Abmessungen mit
+dem Zirkel auf einer Himmelskugel durch die Hand einer nicht sichtbaren Per-
+son] || A PARIS, || Par HVBERT VELVT, tenant ſa || boutique contre l'Hoſtel Dieu. ||
+Kl. 8⁰. 16 unbez. Bl. mit den Sign. A, B. Mit Holzschnitten. Auf der letzten
+Seite das Medaillon-Portrait eines Mannes mit der Inschrift: D CORMOPEDY
+MATHEMATICI CLARISS . EFFIGIES ÆTATIS SVÆ . 52.
+Dieses etwa 1600 erschienene Büchelchen ist für die Text-Geschichte der
+französischen Bauern-Praktik von besonderem Interesse, weil es eine Mischung
+der ursprünglichen deutschen und der schweizerischen Fassung darstellt, und
+weil es uns zeigt, wie man in Frankreich um diese Zeit den Beginn der
+„Zwölften“ von Weihnachten auf Neujahr wieder zu verlegen begann.
+Auf Bl. Aiij heisst es nämlich: La Pronoſtication des Peres Anciens.
+Qvand le iour de Noel a eſté au Dimanche, le premier iour de l'an ſera auſſi
+le Dimanche, & ainſi des autres iours de la ſepmaine. parquoy commen-
+cerons ainſi. La premiere reigle. Si le premier iour de l'an vient le Dimanche,
+l'Hyuer ſera doux & clair . . .
+Ueber den Herausgeber Cormopedy, dessen Holzschnittbildniss sich
+auf der letzten Seite befindet, habe ich nichts in Erfahrung bringen können.
+Hierher gehört vermuthlich auch folgende Ausgabe:
+14) Catalogue Yemeniz Nr. 948.
+PRONOSTICATION fort utile et proffitable a toutes gens: inuentée par les bons
+Peres anciens, pour le temps present et aduenir, auec un tresnecessaire Regime
+pour toutes gens. A Paris, par Antoine Houic, demourant en la rue S. Iacques, à l'enseigne
+de l'Elephant, deuant les Mathurins. s. a. Mit Holzschnitten.
+15) Le Roux de Lincy, Le livre des proverbes français. Sec. éd. Paris 1859.
+8⁰. t. II, 591.
+Le Kalendrier perpétuel aux bons Laboureurs, et Almanach pour l'an de grace
+mil six cens soixante et dix-huit, composé par maistre Antoine Maginus, dit
+l'Hermite Solitaire, contenant toutes les prognostications générales et perpétuelles
+pour toutes les années. Commode et utile aux laboureurs, jardiniers et à toutes
+
+40
+
+=== page 42 (label 41) ===
+UEBERSETZUNGEN
+
+autres personnes pour toutes les remarques et observations véritables qui s'y ren-
+contrent; et par lequel l'on congnoistra la stérilité, cherté avec l'abondance de
+bled, vins, argent et toutes autres utilitez nécessaires.
+A Rouen (1677). 12°. — Bei den einzelnen Wetterregeln selbst citirt Le Roux
+de Lincy den „Calendrier des bons Laboureurs, pour 1618“. Wahrscheinlich liegt
+ein Druckfehler (1678 statt 1618) vor. Der „maistre Antoine Maginus“ ist offenbar
+der italienische Astrolog Antonio Magini aus Padua, der 1617 starb.
+Um die Mitte des 18. Jahrhunderts taucht die Bauern-Praktik unter fol-
+gendem neuen Titel wieder auf:
+
+16) Bibliothek Hellmann, Berlin.
+PROPHETIES || OU || PREDICTIONS || PERPETUELLES, || Composée par
+PITAGORAS, & par || plusieurs autres anciens || Philosophes. || Pour l'utilité des Marchands
+& La- || boureurs, & Vignerons. || Avec un Traité fort curieux de la bonne ou || mauvaise
+fortune des Enfants, sur les || douze Signes du Zodiaque || [Holzschnitt, sehr ähnlich
+dem in der Ausgabe 13] || A TROYES, || Chez la Veuve de J. OUDOT Imprimeur-
+Libraire || ruë du Temple. 1749. Avec Approbation & Permission. ||
+8°. 12 unbez. Bl. mit den Sig. A, B. Die Druckerlaubniss am Schluss datirt
+vom 29. März 1749.
+Auf der Rückseite des Titelblattes stehen die 14 Verse (vgl. die erste französ.
+Ausgabe) in etwas geänderter Fassung; die zwölf Tage beginnen am 1. Januar.
+In der Annahme, dass diese Ausgabe öfters erschienen sei, da Troyes
+von jeher die französische Volksliteratur bereichert hat, wandte ich mich an
+Herrn S. Det, den Director der Bibliothek genannter Stadt, um diesbezüg-
+liche Auskunft. Herr Det konnte mir aber nur noch folgende Ausgabe
+namhaft machen:
+
+17) Bibliothèque de la ville de Troyes.
+Propheties || ou || Predictions || perpétuelles, || Composées par Pytagoras, et par
+plusieurs || autres anciens Philosophes. || Pour l'utilité des Marchands, Laboureurs || et
+Vignerons. || Avec un Traité fort curieux de la bonne ou || mauvaise fortune des En-
+fants, sur les douze || signes du Zodiaque || A Troyes, || Chez la Veuve Garnier, Im-
+primeur - libraire || rue du Temple.
+8°. o. J., aber 1749 oder 1750, da die Wittwe von Pierre Garnier zwischen 1748
+und 1750 eine Druckerei geführt hat und die Druckerlaubniss, wie bei der vorigen
+Ausgabe, am 29. März 1749 ertheilt wurde.
+Eine spätere belgische Ausgabe verzeichnet Warzée (l. c. S. 25.):
+
+f
+41
+
+=== page 43 (label 42) ===
+EINLEITUNG
+
+18) Bibliothèque de M. Ul. Capitaine.
+Prophéties et prédictions perpétuelles composées par Pitagoras et par plusieurs
+autres anciens prophètes; pour l'utilité des marchands, laboureurs et vignerons.
+Liège, D. de Boubers 1783. 16°.
+In dieser Form scheint die Bauern-Praktik in Frankreich bis zur Mitte dieses
+Jahrhunderts fortgelebt zu haben, wo sie mit den Prophezeiungen von Nostra-
+damus zu folgender Ausgabe verschmilzt:
+
+19) Nisard, Histoire des livres populaires. Paris 1854. 8°. t. I, 262.
+Prophéties ou prédictions perpétuelles, composées par Pitagoras, Joseph le
+Juste, Daniel le Prophète, Michel Nostradamus, et plusieurs autres philosophes
+pour l'utilité des marchands-forains, laboureurs, vignerons, et autres personnes de
+commerce; avec un Traité des jours heureux et non heureux, en la naissance de
+chaque personne.
+Montbéliard, Deckherr et Barbier. o. J. (1850?) 18°. 24 S.
+Der nächste von Nisard citirte Titel gehört wahrscheinlich nicht mehr hier-
+her, weshalb ich dessen Wiedergabe unterlasse. Eine ältere Ausgabe (um 1600) in
+dieser Fassung verzeichnet der Catalogue Yemeniz Nr. 948.
+
+b) Englische.
+
+Ich habe bereits in der Einleitung (S. 27 ff.) zu L. Reynman's Wetter-
+büchlein erwähnt, dass dieses wie die Bauern-Praktik in der auf S. 26 be-
+schriebenen Fassung um die Mitte des 16. Jahrhunderts in's Englische übersetzt
+worden sind: „The Husbandman's Practise, or Prognostication for euer. As
+teacheth Alberte, Alkin, Haly, and Ptholome“. Die ältesten Ausgaben dieses
+englischen Volksbuches, welches nach Watt's Bibl. Brit. in der zweiten Hälfte
+des 16. Jahrhunderts von den Londoner Druckern Jackson, Kytson und Veale
+öfters gedruckt wurde, scheinen von der grössten Seltenheit zu sein, da selbst
+das British Museum keine einzige selbständige Ausgabe von The Husbandman's
+Practice besitzt. Nach W. C. Hazlitt (Handbook to the popular literature of
+Great Britain. London 1867. 8°.) soll es solche geben aus den Jahren 1642, 1660,
+1664, 1693, o. J., sämmtlich in London gedruckt. Später wurde dieses Buch
+mit einem anderen vereinigt, das als „The Book of Knowledge . . .“ gleich-
+falls seit der zweiten Hälfte des 16. Jahrhunderts grosse Verbreitung gefunden
+
+42
+
+=== page 44 (label 43) ===
+[decorations] UEBERSETZUNGEN [decorations]
+
+hatte. Hazlitt citirt eine vereinigte Ausgabe beider Volksbücher aus dem
+Jahre 1649, ich besitze eine solche von 1668 (vgl. S. 28 u. 39 der Einleitung
+zu Reynman's Wetterbüchlein), im British Museum befinden sich Ausgaben
+von 1673, 1676, 1688 und 1743. In diesen bildet The Husbandman's Practice
+den zweiten Theil mit besonderem Titelblatt, in noch späteren Ausgaben des
+Book of Knowledge tritt eine Verschmelzung und wesentliche Umarbeitung
+beider Bücher ein, so z. B. in „The Book of Knowledge; Treating of the
+Wisdom of the Ancients...“ (London 1750. 8°), das ich besitze.
+
+Die englische Uebersetzung der Bauern-Praktik ist, soweit ich dies nach
+der Ausgabe von 1668 beurtheilen kann, eine fast ebenso wörtliche, wie die
+vom Wetterbüchlein; nur beim Juli wird ein Zusatz über St. Swithin, den
+englischen Regen-Heiligen, gemacht. Ich lasse den Anfang als Uebersetzungs-
+probe hier folgen:
+
+„The wise and cunning Masters in Astronomy have found, that man may see
+and mark the weather of the holy Christmass night, how the whole year after shall
+be on his working and doing, and they shall speak on this wise.
+
+When on the Christmass night and evening it is very fair and clear weather,
+and is without wind and whitout rain, then it is a token that this year will be plenty
+of wine and fruit.
+
+But if the contrariwise, foul weather, and windy, so shall it be very scant
+of wine and fruit....“
+
+Aus dieser, mit der ältesten deutschen fast genau übereinstimmenden
+Fassung darf man schliessen, dass The Husbandman's Practice schon in der
+ersten Hälfte des 16. Jahrhunderts gedruckt wurde; denn, wenn sie erst später
+erschienen wäre, könnte man nicht recht verstehen, warum nicht die in-
+zwischen veränderten deutschen Ausgaben der englischen Uebersetzung zu
+Grunde gelegt worden wären (vgl. oben S. 26 u. 33).
+
+Auszügen aus der Bauern-Praktik begegnet man auch in anderen eng-
+lischen Volksbüchern, so z. B. in „The Shepherd's Kalender: or, the Citizen's
+and Country Man's Daily Companion“ (London (1705). 8°.), in „Husband-
+Man's Almanach“ (Edinburgh 1704. 12°.) und wahrscheinlich in manchen
+
+43
+
+=== page 45 (label 44) ===
+EINLEITUNG
+
+anderen Büchern ähnlichen Charakters. Diese Art von Literatur ist selbst
+in Grossbritannien selten geworden und auf unseren Bibliotheken natürlich
+fast gar nicht anzutreffen.
+
+c) Čechische.
+
+O. Frh. von Reinsberg-Düringsfeld giebt im „Fest-Kalender aus
+Böhmen“ (Prag 1862. 8°. S. 561—570, 589—595) Auszüge aus einer 1704 in
+Prag erschienenen „Pranostyka sedlská“, die mich in dieser Schrift eine
+wörtliche čechische Uebersetzung der Bauern-Praktik sofort erkennen liessen.
+Ich wandte mich deshalb an Herrn Professor Dr. Augustin in Prag mit der
+Bitte um Nachforschungen nach weiteren Ausgaben der Pranostyka in den
+dortigen Bibliotheken. Seinen Bemühungen verdanke ich die genauen Titel
+von 5 Ausgaben aus den Jahren 1676, 1704, 1710, 1766 und 1786, während
+J. Jungmann’s „Historie literatury české“ (Prag 1825, 2. Ausgabe 1849. 8°.)
+einige ältere verzeichnet, die anscheinend nicht mehr vorhanden sind.
+
+So erwähnt Jungmann (S. 171) ein Ms. aus der ersten Hälfte des 16. Jahr-
+hunderts von 3 Bl., das 1558 auch gedruckt wurde (8°), mit dem Titel:
+
+1) Praktika sedlská . . . (Bauern-Praktik in allem brauchbar, in der bereits
+mit der Beobachtung derjenigen Zeit begonnen wird, aus welcher die zukünftige
+Witterung und Fruchtbarkeit vorausgesagt wird),
+
+sodann auf S. 173 die Ausgabe:
+
+2) Pranostika sedlská, v Praze u Mik. Pstrossa, 1612. 12°.
+
+3) Pranostyka Se||dlská/neb Knjžka o Powětřj || a Spráwě/kterak Spůsob-
+nost Czasu || přes celý Rok přezwěděti a poznati || se může/Rok od Roku || trwajjcy. ||
+A nynj znowu s pilnostj pře- || hljdnutá a rozssjřená. || [Holzschnitt.] || Wytisstěná w
+Městě Litomyssli || u Jana Arnolta. || Léta Páně 1676. ||
+
+Kl. 8°. 46 S. mit Holzschnitten. In Prag (Museumsbibl.). Die ersten 6 Zeilen
+des Titels lauten in deutscher Uebersetzung: Die Bauern-Praktik, ein Büchlein über
+das Wetter und die Regel, wie man den Witterungscharakter für das ganze Jahr
+vorherbestimmen und erkennen kann, von Jahr zu Jahr andauernd.
+
+4) Pranostyka Se-||dlská/neb Knjžka o Powětřj || a Spráwě/kterak Spůsob-
+nost času přes celý Rok přezwěděti a poznati || se může/Rok od Roku || trwajjcy. ||
+
+44
+
+=== page 46 (label 45) ===
+UEBERSETZUNGEN
+
+A nynj znowu s Pilnostj přehljdnu- || tá a rozssjřená. || [Holzschnitt.] || Wytisstěná w
+Starém Městě Pražskem/u Petra || Antonjna Benneka. Léta 1704. ||
+Kl. 8⁰. 47 S. Mit Holzschnitten. In Prag (Mus.-B.).
+
+5) Pranostyka Se || dlska / neb Knjžka o Powětřj a || Spráwě/kterak Spůsob-
+nost Czasu přes celý Rok přezwěděti a poznati || se může / Rok od Roku || trwajjcj. ||
+A nynj z nowu s pilnostj přehljdnutá || a rozssyřená. || [Holzschnitt.] || Wytisstěná w
+Starém Městě Praž || ském / u Jiřjho Labauna / Léta 1710. ||
+Kl. 8⁰. 46 S. Mit Holzschnitten In Prag (Univ.-B.).
+
+6) Pranostyka || Sedlská || neb || Knjžka o Powěttj a Sprá= || wě / kterak
+Spůsobnost času přes || celý rok přezwěděti a poznati || se může rok / od roku ||
+trwajicj. || [Holzschnitt.] || W Praze. || Jaureich 1766. ||
+Kl. 8⁰. 48 S. In der Bibl. des Strahower Præmonstratenser-Klosters bei Prag.
+Diese Ausgabe ist offenbar identisch mit der von Jungmann (S. 285) citirten
+Praktika sedlská.
+
+7) Jungmann (S. 473) erwähnt eine Olmützer Ausgabe vom Jahre 1775:
+Pranostyka sedlská v Holom., von der 1786 folgende neue Auflage erschien:
+
+8) Pranostyka Sedlská/ || to jest || Knjžka o Powětrj || a Spráwě, || kterak
+Spůsobnost Czasu přes celý || Rok předzwěděti a poznati se může, Rok || od Roku
+trwajjcy. || Nynj z nowu s Pilnostj přehljdnutá || a rozssyřená. || [Holzschnitt.] ||
+Wytisstěna w Holomoncy, u Jozeffy Hirnlowy, || skrz Josefa Losertha, Faktora 1786. ||
+Kl. 8⁰. 48 S. Mit Holzschnitten. In Prag (Mus.-B.).
+
+Schliesslich kann ich nach einem in meinem Besitz befindlichen Exemplar
+noch eine Ausgabe aus dem Jahre 1877 anführen, welche beweist, dass die
+Bauern-Praktik bei den čechisch sprechenden mährischen und slowakischen
+Bauern noch heutigen Tages ein beliebtes Volksbuch ist:
+
+9) Pranostyka Sedlská, || to jest: || Knižka o Powětři, || aneb || Zpráwa o
+Způsobnosti času, || kterak || Rok od Roku předzwěděti || se může. || [Holzschnitt: drei
+Bauern.] || W Skalici. || Pismem Jozefa Škarnicla. || 1877. ||
+Kl. 8⁰. 48 S. Der Druckort ist Ungarisch Skalitz, dicht an der mährischen
+Grenze Ungarns.
+
+Die Vorrede ist in allen von Herrn Augustin eingesehenen Ausgaben
+dieselbe, und der Inhalt hat mit der Zeit nur sehr unbedeutende Zusätze
+erhalten. Man darf auch annehmen, dass die von Jungmann erwähnten,
+
+45
+
+=== page 47 (label 46) ===
+EINLEITUNG
+
+Ausgaben gleichfalls in Fraktur gesetzt waren. Der Uebersetzung zu Grunde
+liegt die gereimte Fassung der deutschen Bauern-Praktik aus der zweiten
+Hälfte des 16. Jahrhunderts.
+d) Holländische.
+Obwohl es mir nicht gelungen ist, ein Exemplar einer holländischen
+Uebersetzung der Bauern-Praktik aufzufinden, möchte ich an das Vorhanden-
+sein einer solchen doch glauben. G. D. J. Schotel (Vaderlandsche Volks-
+boeken en Volksprookjes. Haarlem 1873. 8°. I, 19) spricht ausdrücklich von
+der „Boerenpractizijn“ und D. Bierens de Haan (Bibl. Néerland. historique-
+scientifique. Rome 1883. 4°. S. 14) schreibt dem Leeuwardener Arzt P. Baerdt
+eine „Friesch Boerenpractica“ (c. 1630) zu. Es kann auch sein, dass die
+Bauern-Praktik in den Niederlanden weniger als selbständige Schrift, als
+vielmehr als ein Bestandtheil anderer Volksbücher Eingang gefunden hat;
+dafür spricht ihr Vorkommen in holländischen Handschriften astrologischen
+und medicinischen Inhalts, wovon später die Rede sein wird.
+e) Dänische und Norwegische.
+Die ältesten dänischen Uebersetzungen der Bauern-Praktik stammen
+wahrscheinlich aus dem Anfang des 17. Jahrhunderts, wenigstens finde ich
+eine Ausgabe aus dem Jahre 1603, allerdings mit geschriebenem Titelblatt,
+in Lynge’s Auctionskatalog vom 12. Februar 1895 angezeigt:
+1) Bonde-Practica. En nyttelig liden Bog som kaldis Bonde-Practica eller
+Veyerbog.
+Sodann verzeichnet Ch. V. Bruun in der Bibliotheca Danica II, 130
+eine Ausgabe aus dem 17. Jahrhundert, die sich in Karen Brahe’s Bibliothek
+in Odense befindet:
+2) Bonde Practica: En nyttelig liden Bog, som kaldis Bonde Practica eller
+Vejrbog, Indeholdendis nogle sköne Regle, hvorledis mand skal kiende oc laere
+det gandske Aars løb, stedsevarendis, Aar fra Aar. Nu paa ny forbedrit, oc med
+skøne Figurer besprydet... Kiöbenhavn [Jahreszahl abgerissen]. 8°.,
+und F. S. Bangs’ Bibliothek, die 1890 in Kopenhagen versteigert wurde,
+enthielt eine Ausgabe vom Jahre 1680 (3). Andere Ausgaben aus dem
+17. Jahrhundert sind vermuthlich verloren gegangen.
+
+46
+
+=== page 48 (label 47) ===
+🙤 UEBERSETZUNGEN 🙦
+
+Den Nachweis der nachstehend verzeichneten Ausgaben aus dem 18.
+und 19. Jahrhundert verdanke ich den gefälligen Mittheilungen der Ober-
+bibliothekare der Königlichen und der Universitätsbibliothek in Kopenhagen,
+sowie der Universitätsbibliothek in Christiania, Herren Ch. V. Bruun,
+S. Birket Smith und A. C. Drolsum. Dem entsprechend bezeichne ich den
+Standort mit (KK), (UK), (C). Nur der Titel der ersten Ausgabe soll hier
+genau wiedergegeben werden:
+
+4) Bonde-Practica || Eller || Veyr-Bog, || Hvoraf man kan kiende || Det gandske
+Aars stedseva- || rende Løb og Veyrligt, fra || Aar til Aar. || Nu paa ny forbedret, og
+med mange skien- || ne Figurer beprydet. || [Holzschnitt] || Trykt Aar 1708. (Kiøben-
+havn). 8º. (C). (KK). (UK). 5) Kiøbenhavn trykt hos Johan Jörgen Höpffner 1737. 8º.,
+nach gef. Mitth. des Herrn Bruun, aber in keiner der drei genannten Bibliotheken
+vorhanden. 6) (Kiøbenhavn) 1744. 8º. (KK). (UK). 7) (Kiøbenhavn) 1754. 8º. (C).
+(KK). (UK). 8) (Kiøbenhavn) 1760. 8º. (C). (KK). (UK). 9) (Kiøbenhavn) 1772. 8º.
+(C). (KK). 10)—12) Fragmente dreier Ausgaben aus dem Ende des 18. Jahrhunderts.
+(KK). 13) Viborg 1799. 8º. (F. S. Bangs' Bibl.) 14) Haderslev 1804. 8º. (KK). 15)
+Christiania 1848. 8º. 48 S. (C). 16) Lillehammer [in Norwegen] 1853. 8º. (C). (KK).
+
+M. Bugge (Nogle aeldgamle Danske Bonderegler og Maerkedage for
+Veirliget, sammenlignede med nyere Erfaringer. Kiöbenhavn 1816 8º) spricht
+von der grossen Verbreitung der Bonde Practica unter den Landleuten
+(„Landalmuens Orakel“), kennt aber offenbar den deutschen Ursprung des
+Buches nicht. Da er annimmt, dass einzelne Theile der Bonde Practica aus
+Niels Michelsen Aalborgs Huusholdnings-Calender, Kiøb. 1634, und Jens
+Lauritzen Wolffs evigvarende .... Calender, Kiøb. 1648, entlehnt sind,
+darf man vermuthen, dass umgekehrt der Inhalt der Bonde Practica schon
+frühzeitig in dänische Kalender überging. Auch in modernen Volksschriften
+begegnet man noch solchen Bruchstücken, so z. B. in:
+
+Tyge Brahes Drømme-og Spaabog. Udgivet af Daniel Heire. Kiøbenhavn
+1872. 8º. (S. 26: Veirspaadomme. Om Solskin paa de 12 Maerkedage. Om Storm paa
+de 12 Maerkedages Naetter).
+
+f) Schwedische.
+In keinem Lande, selbst Deutschland nicht ausgenommen, hat sich die
+Bauern-Praktik solcher Beliebtheit zu erfreuen gehabt, wie in Schweden, wo
+
+47
+
+=== page 49 (label 48) ===
+EINLEITUNG
+
+sie noch heutigen Tages ein Volksbuch ist. Die grosse Zahl der verschiedenen
+Ausgaben, die sie theils selbständig, theils in Verbindung mit anderen
+schwedischen Volksbüchern erlebt hat, beweist dies am besten.
+
+Ich verdanke die Möglichkeit der Zusammenstellung der nachfolgenden
+Bibliographie der „Bonde-Practica“ dem liebenswürdigen Entgegenkommen
+der Herren Graf Snoilsky, Direktor der Königl. Bibliothek in Stock-
+holm, Professor H. H. Hildebrandsson, Direktor des Meteorologischen
+Observatoriums in Upsala, Dr. Cl. Annerstedt, Oberbibliothekar in Upsala
+und Gymnasiallehrer A. M. Malmstedt in Linköping, die meine Anfragen
+aufs bereitwilligste beantwortet haben. Den Nachweis einiger anderen Aus-
+gaben entnahm ich dem „Svenskt Bok-Lexikon Åren 1830—1865. Utarb. af
+Hjalmar Limström“, sowie Antiquariatskatalogen.
+
+Da die genaue Titelwiedergabe aller Ausgaben hier zu viel Raum be-
+anspruchen würde, beschränke ich mich darauf, nur die älteste eingehender
+zu beschreiben und den Druckort, den Drucker, sowie das Jahr des Erscheinens
+der übrigen hinzuzufügen. Die in Klammern beigefügten Abkürzungen be-
+deuten folgende Standorte: L = Stifts-Bibl. in Linköping, St = Kgl. Bibl.
+in Stockholm, U = Univ.-Bibl. in Upsala; von (L) und (U) habe ich mir nur
+die Ausgaben vor 1800 mittheilen lassen, da (St) die späteren nahezu voll-
+ständig besitzt.
+
+Selbständige Ausgaben der Bonde-Practica.
+
+Die älteste Ausgabe stammt aus dem Jahre 1662 und wurde von Nils
+Klint, Pastor in „Komble“ (Kumla?) aus dem Deutschen übersetzt (vgl.
+H. H. Hildebrandsson, Om väderleksmärken. Stockholm 1894. 8°. S. 23).
+Sie führt den Titel:
+
+1) Een lijten Book/ || Som kallas || Bonde-Practica, || Eller || Wädher-
+Book/ || Innehållandes någhra sköna || Reglor/huruledes man skal känna/ || och
+lära heela Åhrsens Lopp/alltijdh || warandes åhr ifra åhr || Fromme Läsare kiöp
+nu migh/ || Mykit Förstånd lärer iagh tigh. || Bonde-Practica är mitt Nampn/ ||
+Lääsz migh/thet skal wara titt Gagn. || Thet heela Åhrsens Lopp wil iagh tigh
+
+48
+
+=== page 50 (label 49) ===
+UEBERSETZUNGEN
+
+lära/ || Hwar effter tu tigh skalt regera. || [Drei kleine Holzschnitte nebeneinander:
+in der Mitte eine Sanduhr, links ein Bauer, rechts eine Kuh] || Stockholm/ ||
+[Horizontaler Strich] || Tryckt och oplagt aff Ignatio Meurer/ || åhr 1662. ||
+Kl. 8⁰. In (St).
+Diese Fassung des Titels wurde, abgesehen von Aenderungen in der Ortho-
+graphie, in allen Ausgaben bis etwa zum Jahre 1780 beibehalten; von da ab liess
+man bisweilen die beiden ersten Zeilen im Titel weg und begann gleich mit „Bonde-
+Practica". Der Kürze wegen werde ich beide Arten von Ausgaben mit den
+Anfangsbuchstaben der Titel in Klammern, also mit (B) bezw. (E) bezeichnen.
+2) (E). Stockholm 1670. kl. 8⁰. 52 Bl. (U). 3) (E). o. O. 1685. kl 8⁰. (St).
+4) (E). Stockholm 1688. kl. 8⁰. (L). 5) (E). (Stockholm), N. Goldenau 1696. kl. 8⁰.
+(St). 6) (E). o. O. 1703. kl. 8⁰. 40 Bl. (St), (U). 7) (E). o. O. 1743. kl. 8⁰. (St).
+8) (E). o. O. 1747. kl. 8⁰. 80 S. (St), (U). 9) (E). Stockholm 1767. kl. 8⁰. (St).
+10) (E). Jönköping, N. Falck 1769. kl. 8⁰. (St). 11) (E). Stockholm, Wennberg
+& Nordström 1770. kl 8⁰. (St). 12) (E). Stockholm 1773. 8⁰. 80 S. (L), (U).
+13) (B). o. O. u. J. („Tryckt i år", wie es ja auch bei den späteren
+deutschen Ausgaben heisst; da die unter 35) verzeichnete Auflage der
+Bonde-Praktika auf dem Titel den Zusatz enthält: „Ånyo upplagd efter 1781 års
+upplaga", so nehme ich an, dass diese erste Ausgabe (B) 1781 erschienen ist). 8⁰.
+(St). 14) (E). Örebro 1786. 8⁰. (L), (St). 15) (E). Örebro, J. P. Lindh 1791. 8⁰. (St).
+16) (B). Gefle, E. P. Sundqvist 1794. kl. 8⁰. (St). 17) (B). Örebro, N. M. Lindh 1802.
+8⁰. (St). 18) (B). Örebro, N. M. Lindh 1805. 8⁰. (St). 19) (B). Fahlun, P. O. Axman 1805.
+8⁰. (St). 20) (E). Örebo, N. M. Lindh 1817. 8⁰. (St). 21) (B). Norrköping, A. F. Raams
+Enka 1819. 8⁰. (St). 22) (E). Jönköping, J. P. Lundström 1826. 8⁰. (St). 23) (E). Örebro,
+N. M. Lindh 1826. 8⁰. (St). 24) (E). Ulricehamn, C. F. Dejrich 1831. 8⁰. (St). 25)
+(E). Örebro, N. M. Lindh 1834. 8⁰. (St). 26) (E). Götheborg, Sam. Norberg 1834. 8⁰.
+(St). 27) Nach dem Svenskt Boklexikon erlebte die Ausgabe 26) im selben Jahre
+eine zweite Auflage. 28) (B). Jönköping, J. P. Lundström 1849. 8⁰. (St). 29) (B).
+Jönköping, J. A. Björk 1852. 8⁰. (St). 30) (E). Stockholm, R. Wall 1854. 12⁰. (St).
+31) (E). Kalmar, Ströhm 1855. 16⁰. (Sv. Boklexikon). 32) (E). Stockholm, J. K. Lund-
+berg 1856. 12⁰. (Sv. Boklexikon). 33) (B). Jönköping, J. A. Björk & Comp. 1856. 8⁰.
+(St). 34) (B). Jönköping, J. A. Björk & Comp. 1857. 8⁰. (St). 35) (B) Söderhamn,
+A. Landin 1858. 12⁰. 36) (E). Söderhamn, E. G. Johansson 1859 12⁰. (St). 37) (E).
+Stockholm, E. Westrell 1859. 12⁰. (St). 38) (E). Stockholm, J. Marcus 1860. 12⁰. (St).
+39) (B). Jönköping, O. F. Bergman 1860. 8⁰. (St). 40) (E). Stockholm, Bergström &
+Lindroth 1875. 12⁰. (St). 41) (E). Carlshamn, E. G. Johansson 1877. 16⁰. (St). 42) (E).
+Stockholm, W. Löfwing 1882. 12⁰. (St).
+
+E
+49
+
+=== page 51 (label 50) ===
+->3 EINLEITUNG &
+
+Ausser diesen 42 selbständigen Ausgaben der Bonde Practica giebt es
+noch zwei andere, die mit einem Zusatz von Daniel Melanderhjelm,
+Professor der Astronomie in Upsala (geb. 1726, gest. 1810), über den Gebrauch
+des Barometers zur Wetterprognose versehen sind:
+
+43) En förnyad och tillökt Bonde-Practica Eller Wäder-Bok ... Härhos
+finnes också tillika infördt: Ett Utdrag af Professorens och Riddarens af Kongl.
+Nordstjerne-Orden! Välborne Herr Daniel Melanderhjelms Afhandling och Beskrif-
+ning om Barometerns Nytta och Bruk .... Gefle, E. P. Sundqvist 1800. 8º.
+44) Dieselbe Ausg.: Ulricehamn, S. M. Kjöllerström 1892. 8º. 99 S. (Preis 60 öre).
+
+Von den hier aufgezählten 44 Ausgaben erschienen 5 im 17. Jahrhundert,
+11 im 18. und 28 im 19.; wahrscheinlich giebt es aber deren noch mehr
+aus der Zeit von 1662 bis 1750. Die Blüthezeit der Bonde-Practica fällt in
+die fünfziger Jahre dieses Jahrhunderts, in denen sie neun Auflagen erlebt hat.
+Die Hauptdruckorte sind Stockholm, namentlich in der ältesten und in der
+neuesten Zeit, sodann Jönköping und Örebro.
+Die Bonde-Practica hält sich genau an das deutsche Original, das wört-
+lich übersetzt worden zu sein scheint. Der Uebertragung zu Grunde liegt
+die gereimte Textfassung, welche die Bauern-Praktik seit der Mitte des
+16. Jahrhunderts angenommen hatte; der Anfang stimmt mit dem oben auf
+S. 26 und 33 erwähnten überein. Unter den kleinen Zusätzen am Schlusse
+der Bonde-Practica ist beachtenswerth ein Auszug aus dem „Speculum vitae
+humanae", dessen Verfasser bekanntlich Rodericus Zamorensis ist. Der
+Inhalt der Bonde-Practica hat sich, soweit ich dies nach den in meinem
+Besitz befindlichen Ausgaben (No. 10, 42, 44) beurtheilen kann, und abgesehen
+von dem Zusatz Melanderhjelm's, bis auf die Neuzeit so gut wie gar
+nicht geändert. Immer und immer wieder hat man dieselbe Einleitung in
+Prosa und dieselben Regeln in Versen abgedruckt.
+
+Ausgaben der Bonde-Practica in anderen Schriften.
+In wesentlich kürzerer Fassung erscheint die Bonde-Practica in einem
+schwedischen Volksbuch, das unter dem Namen „Sibyllae Prophetia" oder
+„Sibyllae Spådom" bekannt ist, sowie in Kalendern.
+
+50
+
+=== page 52 (label 51) ===
+UEBERSETZUNGEN
+
+Das erstere Buch scheint ursprünglich auch eine Uebersetzung aus dem
+Deutschen („Zwolf Sibyllen Weissagungen", vgl. Graesse, Trésor VI¹, 397)
+gewesen zu sein, das aber im 17. Jahrhundert eine specifisch schwedische
+Gestalt annahm und vom Jahre 1738 ab einen Auszug aus der Bauern-Praktik
+enthält. Der Titel dieser Ausgabe lautet:
+
+1) En mächta skiön och härlig || Prophetia || Sibyllae, || Stält på Rim, || hvilken
+innehåller om Christi || Tilkommelse, Pino och Död. || Item || Om then Yttersta
+dagen ... || Item || Några Märcke-teckn på Juledagar || na som ock äre härvti
+skrefne af || gamle, förfarne Män, och vptänckte i fordom tid. || (o. O. 1738.
+kl. 8°.) Diese und alle folgenden Angaben befinden sich in der Königl. Bibl. in
+Stockholm. 2) o. O. 1740. kl. 8°. 3) o. O. u. J. kl. 8°. 4) En Skön och Lustig ...
+Efteråt följa några, af förfarne Män anmärkta och uptecknade, Märketekn på Jule-
+dagarne, om storm i Julehelgen, och om Tordön uti Månaderne i året. Lund 1749.
+kl. 8°. 5) En mägta skön ... Gefle 1781. 8°. 6) Gefle 1785. 8°. 7) Gefle, E. P.
+Sundqvist 1787. 8°. 8) Örebro, J. P. Lindh 1789. 8°. 9) En ganska trovärdig Pro-
+phetia ... Fahlun, P. O. Axman 1794. 8°. 10) En mäkta skön ... Gefle, E. P.
+Sundqvist 1801. 8°. 11) Gefle, E. P. Sundqvist 1802. 8°. 12) Sibyllae Prophetia ...
+Jönköping, S. C. Falck 1806. kl. 8°. 13) Sibyllae spådom ... Wexjö, S. Rask
+1808. 8°. 14) En mägda skön ... Götheborg, Sam. Norberg 1809. 8°. 15) En
+ganska trovärdig ... Fahlun, P. O. Axmar 1810. 8°. 16) Sibyllae Prophetia ...
+Jönköping, Lundströmska Boktryckeriet 1811. 8°. 17) Sibyllae Spådom ... Wexiö.
+C. F. Berg 1813. 8°. 18) En mäkta skiön ... Gefle, P. Sundqvist 1815. 8°.
+19) Sibyllae prophetia ... Jönköping 1816. 8°. 20) En i Rim författad Pro-
+phetia ... Carlskrona, Kon. Amiral. Boktryckeriet 1816. 8°. 21) En skiön ...
+Malmö 1820. 8°. 22) Sibyllae Prophetia ... Jönköping, N. E. Lundström 1828.
+8°. 23) En skön ... Malmö, Berlingska Boktryckeriet 1832. kl. 8°. 24) Lund,
+Lundberg & Lönnegren 1833. 8°. 25) Sibyllae Spådom ... Linköping, C. F. May
+1834. 8°. 26) Sibyllae Prophetia ... Jönköping, N. E. Lundström 1836. 8°.
+27) Westervik, C. O. Ekblad & Comp. 1836. kl. 8°. 28) Sibyllae Spådom ...
+Stockholm, A. Wallin 1838 8°. 29) Stockholm, Kon. Ordens-Bocktryck. 1842.
+8°. 30) Jönköping, N. E. Lundström Enka 1843. 8°. 31) Norrköping, C. Törnequist
+1844. 8°. 32—35) Jönköping, J. P. Lundström 1845. 1847. 1848. 1849. 8°. 36) Sibyllae
+Prophetia ... Westervik, C. O. Ekblad & Comp. 1849. 12°. 37—38) Jönköping, J.
+P. Lundström 1851. 8°. 2 Ausgaben. 39) Skara, C. J. Forssell 1851. 8°. 40) Jön-
+köping, J. A. Bjork 1853. 8°. 41) Sibyllae Prophetia ... Westervik, C. O. Ekblad
+& Comp. 1853. 8°. 42—43) Kalmar, Ströhm & Bröder Westin 1853. 1854. 16°.
+44) Stockholm, J. W. Lundberg 1854. 12°. 45) Jönköping, J. A. Björk 1855. 8°.
+
+51
+
+=== page 53 (label 52) ===
+EINLEITUNG
+
+46) Den högst märkwärdiga . . . Kalmar, Ströhm & Bröder Westin 1855. 16°.
+47) Sibyllae Prophetia . . . Stockholm, J. W. Lundberg 1855. 12°. 48) Jönköping,
+J. A. Björk & Comp. 1856. 8°. 49) Stockholm, E. Westrell 1857. 12°. 50) Fal-
+köping, C. J. Forssell 1857. 8°. 51) Westervik, C. O. Ekblad & Comp. 1858. 12°.
+52—53) Jönköping, O. F. Bergmann 1858. 1859. 12°. 54) Sibyllae Prophetia . . .
+Säkra och gamla väderleksmärken och tecken. Huruledes man skall känna Wäder-
+leken hela året igenom af de Tolf Dagar . . . (Allt efter de godkändaste och tro-
+värdigaste Bondepraktikar förklaradt . . .) Köping, G. A. Lindegren 1859. 12°.
+55) Stockholm, E. Westrell 1859. 12°. 56) Den högst märkvärdiga . . . Carlshamn,
+E. G. Johansson 1863. 12°. 57—58) Sibyllae Prophetia . . . Köping, J. F. Säfberg
+1863. 1864. 12°. 59) En ganska . . . Stockholm, E. Westrell 1865. 8°. 60) Sibyllae
+Prophetia . . . Jönköping, F. J. Lundströmska Boktryck. 1866. 8°. 61) Den högst . . .
+Carlshamn, E. G. Johansson 1867. 16°. 62) En ganska . . . Stockholm, E. Westrell
+1867. 8°. 63) Sibyllae Prophetia . . . Köping, A. J. Edholm 1867. 8°. 64) Köping,
+J. F. Säfberg 1868. 12°. 65) En ganska . . . Hudiksvall, S. Hellström 1868. 8°.
+66) Den högst . . . Carlshamn, E. G. Johansson 1873. 16°. 67) Sibyllae Prophetia . . .
+Luleå 1873. 8°. 68) En ganska . . . Stockholm, Assoc. Boktryck. 1874. 8°. 69) Si-
+byllae Prophetia . . . Köping, J. F. Säfberg 1875. 16°. 70) En ganska . . . Stockholm,
+Assoc. Boktryck. 1880. 8°. 71) Sibyllae Prophetia . . . Luleå 1881. 8°. 72) Bonde-
+Praktikan och Sebyllas Spådomar. Trelleborg, Sydkusteus Boktryckeribolag 1883.
+12°. 73) Sibyllae Spådom . . . Eksjö, A. Nilssons Boktr., Craelius & Lindberg 1890.
+16°. 74) Sibyllae Prophetia . . . Ulricehamn, S. M. Kjöllerström 1893. 8°.
+
+Alle diese Ausgaben, deren es im vorigen Jahrhundert vermuthlich noch
+mehr gab, enthalten aus der Bauern-Praktik die beiden Abschnitte „Några
+märketecken på Juldagarne“ und „Några märketecken om det stormar om
+nätterna i Julhelgen“, einzelne auch noch andere Kapitel, darunter solche,
+die aus Reynman’s Wetterbüchlein stammen. Ausserdem bringt „Sibyllae
+Prophetia“ am Schluss stets „Tordöns märketecken“, d. h. Prognosen für
+das ganze Jahr aus dem Donner in den einzelnen Monaten, wie sie sich in
+ähnlicher Fassung schon bei Beda Venerabilis (gest. 732) finden und die
+sich ins graue Alterthum zurück verfolgen lassen.
+
+Von schwedischen Kalendern, die grössere Theile aus der Bauern-Praktik
+enthalten, sind mir folgende zwei, in (L) vorhandene, bekannt geworden:
+
+En gammal försökt norrsk patriots och landtmans hushålls- och åkerbruks-
+allmanach, san kan tjena til en ny tilförlåtelig och med vårt climat öfverens
+
+52
+
+=== page 54 (label 53) ===
+UEBERSETZUNGEN
+
+stämmande Bonde-praktika. Stockholm 1767. 8⁰., und: En gammal försökt Swensk
+och Norrsk ..... bonde praktika. 2 uppl. Westerås 1778. 8⁰.
+Schliesslich erwähne ich noch einige schwedische Schriften, welche die
+Bauern-Praktik zum Gegenstand haben:
+Johan L. Munthe, Försök til en bondepraktika, eller afhandling til all-
+mogens underrättelse i Swenska åkerbruket. Stockholm 1787. 8⁰. (L.).
+Erik P. Möller, II försöket till en bondepraktika eller .... Stockholm
+1788. 8⁰. (L).
+Anders Nordell, Landtbruks-cateches eller bondepractica. Linköping
+1798. 8⁰. (L).
+Nyaste bonde-praktika, omgjord efter den gamla af G. Swederus.
+Gefle 1836 8⁰.
+C. Janson & G. Johansson, Den redliga svenska Bonde-Praktika.
+Upsala 1837 8⁰.
+(J. Backlund), Försök till Herr-och Bondpraktika af abcd. Upsala 1840. 8⁰.
+Die letzten drei Titel habe ich Katalogen des Antiquariats Klemming
+in Stockholm entnommen.
+
+g) Finnische.
+Bei dem früheren politischen, und heute noch vorhandenen engen geistigen
+Zusammenhange Finland’s mit Schweden ist es begreiflich, dass die Bauern-
+Praktik über dieses Land ihren Weg nach Finland fand. Seit 1773 giebt es
+Uebersetzungen der schwedischen Bonde-Practica in finnischer Sprache. Den
+Nachweis der folgenden 20 Ausgaben der finnischen Bauern-Praktik verdanke
+ich einer gefälligen Mittheilung des Herrn Oberbibliothekars Prof W. Bolin
+in Helsingfors.
+Talon * Pojan Sää * eli Ilma * Kirja, Joka sisällänsä pitä Muutamia Kaunita
+Opetuxia, Kuinga wuoden juoxu, ajat ja muutoxed, yhdestä wuodesta toiseen tunettaman
+pitä. Stockholmissa, Pränd. Kuning: sesa Suomalais. Prändisä 1773. 8⁰. (in deut-
+scher Uebersetzung: Des Bauers Wetter- oder Klima-Buch, das einige schöne Wahr-
+heiten über den Lauf des Jahres, die Zeit und ihre Veränderungen von einem Jahre
+zum anderen, enthält. Stockholm, gedruckt in der Königl. Finnischen Buchdruckerei).
+Von dieser Ausgabe erschienen 16 weitere Auflagen: Stockholmissa
+1774, 1779, 1782, 1799; Wasa 1783, 1785, o. J., o. J.; Turusa (Åbo) 1791, 1799,
+1808, 1813, 1818, 1820, 1829, o. J. Sodann wurde der Titel umgeändert:
+
+53
+
+=== page 55 (label 54) ===
+EINLEITUNG
+
+Talon-pojan Sää-eli Ilma-Kirja, Taikka Tarpeellisia Tietoja maanviljeliöille
+Ilman-muutteista. Uusi parattu ja lisätty paino. Turussa 1848. 8º.
+Talon-pojan Sää-eli Ilma-Kirja, taikka tarpeellisia tietoja maanviljeli-
+jöille ilman-muutteista. Uusi paranneltu ja lisätty painos. Helsingissä, J. C.
+Frenckell & Pojan kirjapainossa 1861 und 1875. 8º. Der neueste Titel lautet in
+deutscher Uebersetzung: Des Bauers Wetter- oder Klima-Buch, oder nöthige Notizen
+für den Ackersmann über die Witterungsveränderungen.
+
+Polnische, russische und ungarische Uebersetzungen der Bauern-Praktik
+soll es nach gefälligen Mittheilungen der Herren Estreicher in Krakau,
+F. Th. Köppen in St. Petersburg und von Fejérpataky László
+in Budapest nicht geben. Ob südslavische existiren, kann ich nicht
+sagen, da meine nach Agram gerichtete Anfrage unbeantwortet geblieben ist.
+In den romanischen Ländern Italien, Spanien und Portugal hat die Bauern-
+Praktik als selbständige Schrift keinen Eingang gefunden, wenn schon, wie
+ich später zeigen werde, die zu Grunde liegende Idee den romanischen Völkern
+wohl bekannt ist. —
+
+Der vorstehende bibliographische Apparat dürfte die Richtigkeit meiner
+zu Anfang der Einleitung aufgestellten Behauptung zur Genüge beweisen:
+Die Bauern-Praktik ist in der That das verbreitetste aller
+meteorologischen Bücher. Allerdings hat der „Hundertjährige Kalender“
+in Deutschland mehr Auflagen erlebt, als die Bauern-Praktik, aber er ist fast
+ganz auf sein Heimathland beschränkt geblieben.
+
+Ich gehe nun dazu über, die Quellen der Bauern-Praktik aufzusuchen
+und zugleich darzuthun, warum sich gerade dieses Büchlein so grosser und
+andauernder Beliebtheit zu erfreuen gehabt hat.
+
+Die Quellen der Bauern-Praktik.
+
+Die Quellen der Bauern-Praktik aufzufinden, war der interessanteste,
+zugleich aber auch der schwierigste Theil meiner Aufgabe. Derselbe hat
+mich in Wissensgebiete geführt, die meinen bisherigen Studien fern lagen.
+Ich muss deshalb um Nachsicht bitten, wenn ich in dem einen oder anderen
+
+54
+
+=== page 56 (label 55) ===
+QUELLEN
+
+Punkte gefehlt haben sollte, oder wenn ich Dinge berühre, die Sprach- und
+Alterthumsforschern, Cultur- und Litteraturhistorikern geläufig, meinen Fach-
+genossen wahrscheinlich aber unbekannt sind.
+
+Die zunächstliegende Frage nach dem Verfasser der Bauern-Praktik ist
+kurz abgethan. Ich habe bereits oben (S. 29, 35) gezeigt, dass weder Heiny
+von Ure noch Thomas von Filtzbach auf die Autorschaft Anspruch machen
+können. Eine nähere Durchsicht des Textes zeigt aber auch, dass die Bauern-
+Praktik in der Fassung ihrer ersten Drucklegung vom Jahre 1508 keinem
+damals lebenden und nur ungenannt gebliebenen Gelehrten als geistiges
+Eigenthum zugesprochen werden kann. Ausser der eigentlichen Bauern-
+Praktik, d. h. den auf die Voraussicht der Witterung und der Fruchtbarkeit
+bezüglichen Regeln, enthalten die ersten Ausgaben am Schluss ein ganz
+heterogenes Kapitel „Von den XII gueten Freytagen", das vom „Sant
+Clemens", d. h. von dem Kirchenvater Clemens Alexandrinus herrührt. Hin-
+gegen lässt der Anfang des Büchleins („Die weisen vnd klugen Maister vnd
+sternschauwer haben funnden ...") darauf schliessen, dass der Herausgeber
+der ersten gedruckten Bauern-Praktik, dessen Namen man wahrscheinlich
+nie erfahren wird, diesen Theil ebenfalls schon in Manuskripten überliefert
+vorgefunden hat.
+
+Es lag also nahe, nach Handschriften mich umzusehen, welche die
+Bauern-Praktik in dieser oder ähnlicher Fassung enthalten. Ist es nun schon
+nicht leicht, ein Manuskript, dessen Autor man nicht kennt, mit Hülfe der
+vorhandenen Handschriften-Kataloge in unseren Bibliotheken aufzufinden, so
+wird dies doppelt schwierig, wenn es sich um ein so kleines Ms. handelt, wie
+die Bauern-Praktik. Nur in Katalogen mit ausführlicher Inhaltsangabe der
+gerade bei Handschriften so zahlreichen Mischbände, wie ihn z. B. W. Schum
+für die Amplonianische Sammlung in Erfurt geliefert hat³), darf man erwarten,
+das Vorhandensein oder Fehlen eines gesuchten Ms. mit Sicherheit nach-
+weisen zu können. So erklärt es sich wohl, dass ich nach vergeblicher
+Durchsicht der umfangreichen Handschriften-Verzeichnisse einiger grossen
+
+55
+
+=== page 57 (label 56) ===
+EINLEITUNG
+
+Bibliotheken erst in diesem Schum’schen Kataloge einer für die heutigen Ver-
+hältnisse doch nur kleinen Sammlung das Gewünschte gefunden habe. Nach-
+dem ich aber erst einmal die Form kennen gelernt hatte, in der die Bauern-
+Praktik in Handschriften auftritt, war es viel leichter, sie auch anderwärts
+aufzusuchen. So gelang es mir allmählich, 10 verschiedene Handschriften zu
+ermitteln, welche 12 Mal die eigentliche Bauern-Praktik ganz oder theilweise
+enthalten. Den Nachweis von vier derselben verdanke ich einer gütigen Mit-
+theilung des Herrn L. Delisle in Paris.
+
+Ich lasse nun eine kurze Beschreibung dieser 10 Codices, in aufsteigender
+Reihenfolge ihres Alters, hier folgen:
+
+1) Cod. lat. Paris. (nouv. acq.) 497, um 1478 kopirt.
+F. 78: „Incipit Supputatio quam supputavit Esdra propheta in templo Salomonis
+in Jerusalem. Si die dominico kalende januarii fuerint, hyems erit bona, ver ventosus ..“
+
+2) G. D. J. Schotel (Vaderlandsche Volksboeken I, 4 ff.) giebt aus einem
+handschriftlichen „almanak“ aus der zweiten Hälfte des XV. Jahrhunderts,
+dessen Standort er nicht nennt, einige Auszüge, unter denen sich auch die
+Bauern-Praktik befindet:
+
+„Hoe men in der H. Christnacht mach syen ende mercken aen den weder hoe
+dat ganse iaer sich regieren en halden sal. Wanneert aen Christnacht ende avont
+schoen, claer weder is sonder wyndt ende regen, soe sal dat selve iaer wyns ende
+koerns genoech wasschen. ...“
+
+Nach den von Schotel gegebenen Proben zu urtheilen, schliesst sich
+diese Fassung der Bauern-Praktik ziemlich eng an die gedruckte deutsche
+vom Jahre 1508 an. Auch die drei Rauchnächte („rownachte, dat is aen
+kersavont, nye iars avont ende der H. III Coningen avont“) werden in dem-
+selben Zusammenhange, wie dort, erwähnt.
+
+3) Das im British Museum befindliche MS. Harl. 2252, aus der Mitte
+des XV. Jahrhunderts, enthält zwei verschiedene Bearbeitungen der Bauern-
+Praktik in gebundener Rede, die man bei M. A. Denham (A collection of
+proverbs and popular sayings relating to the seasons, the weather, and agri-
+cultural pursuits... London, Percy Society 1846. 8°. S. 69—72) abgedruckt findet:
+
+56
+
+=== page 58 (label 57) ===
+⤹ QUELLEN ⤸
+
+F. 153a:		YF Crystmas day on the Sonday be,
+		A trobolus wynter ye shall see,
+		Medlyd with waters stronge;
+		.   .   .   .   .   .   .   .   .,
+
+im Ganzen 36 Strophen in sechs Versen.
+
+F. 154a:		Lordynges, I warne yow al be-forne,
+		Yef that day that Cryste was borne
+		Falle uppon a Sonday,
+		That wynter shalbe good par fay,
+		But grete wyndes alofte shalbe,
+		The somer shalbe fayre and drye;
+		.   .   .   .   .   .   .   .   .,
+
+im Ganzen 90 Strophen in sieben Versen, den sieben Wochentagen ent-
+sprechend.
+
+	4) Cod. germ. Monac. 398, ein Mischband astronomisch-medicinischen
+Inhalts aus dem Jahre 1435, den der Direktor der Münchener Hof- und Staats-
+Bibliothek, Herr von Laubmann, in bekannter Liebenswürdigkeit mir zur
+Benutzung nach Berlin sandte.
+
+	F. 29a: Die kalenden des jenn's so sy sint an dem || Suntag So ist der wint'
+guet vnd warm So || hat der lenz vnd der herbst vil windes der || sumer truken vnd
+das choren guet viel viechs ||
+	Ende in der Mitte von F. 30a: alle frucht wird genug. ||
+
+	Diese Handschrift, deren süddeutschen Ursprung die Sprache sofort
+verräth (choren = Korn, guet, Erichtag = Dinstag, u. s. w.), enthält nur den
+ersten Theil der Bauern-Praktik.
+
+	5) Schotel (l. c. I, 168) beschreibt ein im Archiv von Gelderland
+befindliches Ms. „Dat kleine Planeten-Boeck“ aus dem Anfang des XV. Jahr-
+hunderts, das auch folgende Stelle enthält:
+
+	„Item als die jairssdach koempt opte sondach, so salt lange wynteren, somer
+ind herffste wijndech. Guede tyt van allen koern, mer wenyche weytz enn luttel
+frentz, planteyt van wynen . . . .“
+
+	6) Cod. lat. Paris. (nouv. acq.) 299 aus dem XIV. Jahrhundert.
+
+h
+57
+
+=== page 59 (label 58) ===
+-- EINLEITUNG --
+
+F. 25: „Capitolo de cognicione de diversitade de tuti li anni segundo la
+mutacion de gli di de le septimane et kalende del mese de çener el qual sie el
+primo mese de l anno secundum Latinos . . .“
+
+7) Cod. Amplon. O. 62 b. Mischband medic.-astron. Inhalts aus dem XII.
+bis XIV. Jahrh. Die hier in Frage kommenden Stellen sind in steifer Cursive
+deutschen Charakters in der Mitte der ersten Hälfte des XIV. Jahrhunderts
+geschrieben.
+
+F. 185 b: „Si nativitas Domini fuerit die solis . . . .
+(Ende): rerum habundantia et pax bona erit“.
+
+Nach verschiedenen medicinischen Recepten folgt derselbe Theil der
+Bauern-Praktik in der anderen Fassung:
+
+„Kalende Ianuarii si fuerint feria 6a, hyemps erit temperata . . .“
+
+8) Cod. lat. Paris. 6584 aus dem XIII. Jahrhundert.
+F. 35 b: „Si kalende januarii fuerint die dominica, yems erit calida . . .“
+
+9) Aus dem der Bodleian Library in Oxford gehörigen MS. Junius 23
+das um 1120 in angelsächsischer Sprache niedergeschrieben wurde, giebt
+O. Cockayne (Leechdoms, Wortcunning, and Starcraft of Early England .
+London 1866. gr. 8°. III, 159 ff.) umfangreiche Auszüge, die auch die Bauern-
+Praktik umfassen. Aus typographischen Rücksichten muss ich darauf ver-
+zichten, den Originaltext hier zu reproduciren, und begnüge mich mit der
+Wiedergabe der von Cockayne selbst gegebenen englischen Uebersetzung:
+
+F. 149 a: If the mass day of midwinter fall on a Sunday, then there shall be
+a good winter, and a windy spring, and a dry summer, and good vineyards . . .
+
+Die Handschrift enthält ausser diesem Theil der Bauern-Praktik noch
+die Abschnitte von den Winden und vom Sonnenschein in den zwölf Nächten
+bezw. Tagen.
+
+10) Herr L. Delisle hat aus dem Fragment eines Sacramentariums,
+welches der Vatikanischen Bibliothek (Stift. d. Königin von Schweden No. 567)
+gehört, aus dem X. Jahrhundert stammt und früher in der Kathedrale von
+Sens (Burgund) im Gebrauch war, folgende Stelle kopirt, für deren gefällige
+Mittheilung ich auch hier verbindlichst danke:
+
+58
+
+=== page 60 (label 59) ===
+~3 QUELLEN &~
+
+„Kalende januarii si fuerint sabbato, arbores hoc anno inserere debes, hiems
+turbinosus & ver ventuosus, & fructus laborans; et servare omnem annonem debes;
+valde salubris vindemia; serotina fieri debet; oportet vinum emere et servare, quia
+carum erit. Hos hominis languebit. Hoc anno oves peribunt & casae crema-
+buntur . . .“
+
+Damit wäre zunächst der Beweis erbracht, dass der Herausgeber der
+ersten gedruckten Bauern-Praktik vom Jahre 1508 den ersten und Haupt-
+Theil derselben in älteren Handschriften vor sich gehabt haben muss. Diesem
+fügte er die auf die einzelnen Monate bezüglichen Bauern- und Wetterregeln
+hinzu, welche sich von Geschlecht zu Geschlecht überliefert hatten, und
+manchen anderen kleinen Abschnitt nicht-meteorologischer Natur, wie das
+Kapitel von den zwölf guten Freitagen.
+
+Nunmehr tritt uns aber die Frage entgegen, woher stammen jene hand-
+schriftlichen Fragmente der Bauern-Praktik, die, obwohl in den verschiedensten
+Sprachen (angelsächsisch, deutsch, englisch, italienisch, lateinisch) abgefasst
+ihrem Inhalt nach untereinander doch so sehr übereinstimmen, dass sie auf eine
+gemeinschaftliche Quelle hinweisen? Der Hauptunterschied liegt im Aus-
+gangspunkt, der bald Weihnachten, bald Neujahr ist; in der unter 7) aufge-
+führten Handschrift kommen beide Versionen gleichzeitig vor. Wie ich
+später zeigen werde, darf man die an die Kalenden des Januar anknüpfende
+Bauern-Praktik als die ältere ansehen. Unter Vorwegnahme dieses Befundes
+glaube ich die Quelle jener Handschriften in einem Kapitel „Pronostica
+Temporum“ suchen zu müssen, das man in den gedruckten Werken des
+schottischen Kirchenvaters Beda Venerabilis († 732) findet. Nach der
+neuesten Ausgabe (Migne, Patrologia latina t. XC, 951. Lut. Paris. 1862. 8°.)
+lautet dasselbe:
+
+„Si prima feria fuerint Kalend. Januarii, hiems bona erit, ver ventuosum, æstas
+sicca, vindemia bona, boves crescent, mel abundabit, vetulæ morientur, abundantia
+et pax erit.
+Si secunda feria, hiems mista erit, ver bonum, æstas sicca, et ventuosa tempestas
+et vindemia non bona, et valetudo hominum, apes morientur, et prodigia quæ dabit
+hominibus Deus.
+
+59
+
+=== page 61 (label 60) ===
+EINLEITUNG
+
+Si tertia feria, hiems umbrosa erit, ver tempestuosum, et ventuosum et pluvio-
+sum, æstas sicca, vindemia laborabit, et visa erit, et mulieres morientur, naves
+periclitabuntur, et reges peribunt.
+Si quarta feria, hiems dura et aspera erit, ver malum et ventuosum, æstas bona,
+vindemia bona et laboriosa, et frumentum bonum, juvenes morientur, et qui navi-
+gabunt satis laborabunt.
+Si quinta feria, hiems bona, ver ventuosum, æstas sicca, vindemia bona;
+abundantia erit, et principes sive reges peribunt.
+Si sexta feria, hiems mutabilis, et ver bonum, æstas sicca et bona, dolor ocu-
+lorum, vindemia bona, et copia magna erit, et oves peribunt.
+Si septima feria, hiems turbinosa, ver ventuosum, et fructus laboriosus erit:
+oves peribunt, homines vetuli morientur, et casæ cremabuntur.
+
+Nun wird allerdings die Echtheit dieses Kapitels sehr in Frage gestellt
+(vgl. Oudin bei Migne l. c. XC, 76), und da es noch keine wirklich kritische
+Ausgabe der Werke Beda's giebt, muss ich es zunächst unentschieden lassen,
+ob derselbe an der Abfassung dieser Prognostik irgendwie selbst betheiligt
+war. Indessen kann ich doch mittheilen, dass der fragliche Abschnitt schon
+frühzeitig in Beda-Handschriften vorkommt. Herr R. Proctor in London
+war so freundlich, mich auf eine diesbezügliche Anfrage wissen zu lassen, dass
+das dem British Museum gehörige MS. Cotton Tiberius A III., welches aus dem
+Anfang des XI. Jahrhunderts (c. 1020) stammt, auf F. 36 a einen Text (mit
+englischen Glossen) enthält, der mit dem oben wiedergegebenen Kapitel
+wesentlich übereinstimmt, während auf F. 39 b ein wenig verschiedener Text
+in angelsächsischer Sprache nachfolgt. Da sich aber ein ganz ähnlicher Text
+in dem unter 10) erwähnten Sacramentarium der Kathedrale von Sens aus
+dem X. Jahrhundert befindet, so kann man annehmen, dass derselbe schon
+damals mehrfach kopirt worden war und in dieser Fassung also doch viel-
+leicht bis in das Zeitalter Beda's zurückreicht.
+
+Es darf hier nicht unerwähnt bleiben, dass auch die an die Kalenden
+des Januar anknüpfende Fassung der Bauern-Praktik, in der also der Neujahrs-
+tag für die Witterung und Fruchtbarkeit des folgenden Jahres entscheidend
+angesehen wird, einige Verbreitung gefunden hat; allerdings nicht als selbst-
+ständige Schrift, sondern in Büchern astrologischen, meteorologischen und
+
+60
+
+=== page 62 (label 61) ===
+QUELLEN
+
+verwandten Inhalts. Das älteste derartige Werk ist wohl der astrologische
+Traktat von Leupold aus Oesterreich, der zuerst 1489 gedruckt, aber schon
+um 1300 geschrieben wurde.⁵) Der betreffende Abschnitt befindet sich im
+6. Kapitel „de mutatione aeris“ und stammt wahrscheinlich aus einer Beda-
+Handschrift; denn die vorausgehende kurze Sentenz über die Bedeutung des
+Donners in den verschiedenen Monaten (vgl. oben S. 52) gehört sicherlich
+Beda an (Migne l. c. XC, 609). Von Leupold’s Werk ging diese Bauern-
+Praktik über in das für weitere Kreise bestimmte Büchlein des französischen
+Arztes und Meteorologen A. Mizauld: Les ephemerides perpetuelles de l’air,
+autrement l’astrologie des rustiques (Paris 1554. 16°.), von dem im nämlichen
+Jahr auch eine lateinische Uebersetzung erschien. Ein Jahr später begegnen
+wir ihr in der ausserordentlich selten gewordenen Schrift von Leonard Digges:
+A Prognostication euerlasting[?] . . . (London 1555. 4°.), gleichfalls im Verein
+mit dem kurzen Kapitel „Of thunders what they fignifie.“ Auch Lloyd’s
+Diall of Daies (London 1590. 4°.) und das oben (S. 42) erwähnte „Book of
+Knowledge“ enthalten diese Fassung der Bauern-Praktik. Da letzteres Volks-
+buch, wie ich bereits auf S. 43 bemerkte, im XVII. Jahrhundert zusammen
+mit „The Husbandman’s Practice“ als ein Buch ausgegeben wurde, passirte
+es, dass in demselben Werke beide Versionen nebeneinander vorkamen, in
+ähnlicher Weise, wie dies bei dem oben genannten Manuskript 7) der Fall ist.
+Auch das „Calendarium oeconomicum et perpetuum“ von J. Coler us (Witten-
+berg 1591. 4°.) weist die Bauern-Praktik in beiderlei Gestalt auf. —
+Wir wollen nun kurz die Frage erörtern, zu welcher Zeit ungefähr die
+Bauern-Praktik zuerst an Weihnachten als Ausgangstermin anknüpft.
+Während in den ältesten Manuskripten aus dem X. und XI. Jahrhundert
+als Loostag für das ganze Jahr der Neujahrstag angesehen wird, tritt in der
+angelsächsischen Handschrift vom Jahre c. 1120 zum ersten Male der „Mess-
+tag des Mitwinters“ oder, wie es weiterhin heisst, „der Geburtstag unseres
+Herren“ („here is told about the birth day of our Lord, about the Christmas
+twelve nights“) an dessen Stelle. Dieser Wechsel hängt aber offenbar mit
+der wachsenden Bedeutung des Weihnachtsfestes zusammen, welche dasselbe
+
+61
+
+=== page 63 (label 62) ===
+~o EINLEITUNG o~
+
+seit seiner Einführung im Jahre 354 allmählich erlangt hatte. Weitere Belege
+hierfür beizubringen, würde zu weit führen; ich muss mich darauf be-
+schränken, den Leser auf zwei Werke zu verweisen, in denen die Geschichte
+des Weihnachtsfestes gründlich behandelt wird. Es sind dies: H. Usener,
+Religionsgeschichtliche Untersuchungen. I. II. Bonn 1889. 8°. und A. Tille,
+Die Geschichte der deutschen Weihnacht. Leipzig 1893. 8°. Vor 354, in
+welchem Jahre zuerst Weihnachten in Rom als Geburtsfest Christi gefeiert
+wurde, betrachtete die Kirche den 6. Januar (Epiphanias), das Fest der Gott-
+werdung und der Taufe, als Hauptfest neben Ostern und Pfingsten, welchem
+Umstande wohl die Bedeutung dieses Tages als Loostag in Griechenland
+zuzuschreiben sein mag. Ich komme hierauf noch später zurück. Da sich
+das neue Weihnachtsfest nur sehr allmählich einbürgerte, namentlich bei den
+germanischen Völkern, kann jene Uebertragung der prognostischen Bedeutung
+des Neujahrstages auf den Christtag (d. h. auf denselben Wochentag eine
+Woche früher!) erst spät, vielleicht nicht vor dem Jahre 1000, erfolgt sein.
+Gehen wir nun einen Schritt weiter und fragen, wo und wann etwa
+jene ältere Fassung der Bauern-Praktik (Si kalende januarii ...) entstanden
+ist, so müssen wir leider gestehen, dass wir darüber nichts Sicheres zu sagen
+vermögen, sondern nur einige plausibel erscheinende Hypothesen aufstellen
+können.
+Da sich der Inhalt so mancher Wetterregel aus dem Alterthum bis auf
+unsere Zeit erhalten hat, liegt es nahe zu vermuthen, dass es auch der
+Bauern-Praktik so ergangen ist, mit anderen Worten, dass schon die Griechen
+und Römer ähnliche Regeln zur Voraussicht der Witterung und der Frucht-
+barkeit des ganzen Jahres besessen haben. Dies ist in der That der Fall.
+Ich kann aus den Schriftstellern des klassischen Alterthums einige Stellen
+anführen, denen derselbe Elementargedanken zu Grunde liegt, wie der
+Bauern-Praktik. Plinius (Hist. nat. XVIII, 26, 62) schreibt: „Democritus talem
+futuram hiemem arbitratur, qualis fuerit brumae dies, et circa eum terni: item
+solstitio aestatem", und in dem griechischen Sammelwerk „Geoponica", das
+Cassianus Bassus im VI. Jahrhundert aus den jetzt zum Theil nicht mehr
+
+62
+
+=== page 64 (label 63) ===
+QUELLEN
+
+vorhandenen Schriften der Griechen und Römer über den Landbau zusammen-
+gestellt hat, wird nach dem aus Alexandria gebürtigen Didymus Folgendes
+berichtet⁶):
+    Δημόκριτος δὲ καὶ Ἀπουλήϊός φασι, τοιοῦτον χρὴ προσδοκᾷν ἔσεσθαι τὸν χειμῶνα, ὁποία
+ἔσται ἡ ἡμέρα τῆς ἑορτῆς, ἣν οἱ Ῥωμαῖοι Βροῦμα καλοῦσι, τουτέστιν ἡ τετάρτη εἰκὰς τοῦ Δίου
+μηνὸς ἤτοι Νοεμβρίου. Ἕτεροι δέ τινες βούλονται ἐκ παρατηρήσεώς τινος, καθ’ ὁμοιότητα τῆς
+τετάρτης εἰκάδος τοῦ εἰρημένου Δίου ἤτοι Νοεμβρίου μηνός, καθ’ ἣν τὰ Βροῦμα γίνεται, ἔσεσθαι
+τὸν ἐφεξῆς Δεκέμβριον μῆνα. καθ’ ὁμοιότητα δὲ τῆς πέμπτης εἰκάδος τοῦ αὐτοῦ Νοεμβρίου
+μηνὸς τὸν Ἰαννουάριον μῆνα. καθ’ ὁμοιότητα δὲ τῆς ἕκτης εἰκάδος τοῦ αὐτοῦ Νοεμβρίου μηνὸς
+τὸν Φευρουάριον μῆνα. τοῦτο δὲ ποτὲ μὲν συμβαίνειν εἴωθε, ποτὲ δὲ οὐδαμῶς.
+
+    Erinnert diese Fassung, nach welcher das Wetter dreier Tage demjenigen
+der Monate December, Januar und Februar entsprechen soll, schon sehr an
+die Bauern-Praktik, so ist die Uebereinstimmung in anderer Weise noch auf-
+fälliger beim 8. Kapitel des I. Buches der Geoponica. Dasselbe enthält ganz im
+Stile der Bauern-Praktik eine Prognose über Witterung, Fruchtbarkeit u. s. w.
+des Jahres, je nachdem zur Zeit des Aufganges des Hundsternes der Mond
+in dem einen oder anderen der zwölf Zeichen des Thierkreises steht⁵).
+    Ein ähnlicher Abschnitt findet sich ferner im „Liber de ostentis“ von
+Joa. Laurentius Lydus, das im VI. Jahrhundert aus älteren byzantinischen
+Quellen zusammengestellt wurde. Als Ausgangspunkt der Prognose gilt hier
+der Stand des Mondes in den Thierkreis-Zeichen zur Zeit des Sommer-
+solstitiums⁶). Da nun die Werke Beda’s unter dem oben (S. 59) abge-
+druckten Kapitel „Pronostica Temporum“ ein anderes „De praecognitione
+copiae aut paupertatis futurae“ enthalten, dessen Fassung mit jenen im
+Wesentlichen übereinstimmt (Stellung des Mondes in den zwölf Thierkreis-
+Zeichen zu Anfang des Jahres), so hat es viel Wahrscheinliches für sich,
+anzunehmen, dass beide Kapitel solchen, wie in den Geoponicis und bei
+Lydus, nachgebildet worden sind. Da Beda das bereits mehrfach erwähnte
+„Libellus de tonitruis ad Herenfridum“, wie er in der Einleitung selbst sagt,
+aus dem Griechischen ins Lateinische übersetzt hat, das griechische Original
+sich aber unter den von Lydus zusammengestellten Fulguralbüchern nicht
+befindet, auch sonst nicht bekannt ist, so wäre es wohl möglich, dass sowohl
+
+63
+
+=== page 65 (label 64) ===
+م EINLEITUNG م
+
+das Buch über den Donner wie die Kapitel über die Voraussicht des Wetters
+aus einer verloren gegangenen griechischen Handschrift übersetzt worden
+sind. Mag dem sein, wie ihm wolle; die vorstehenden Ausführungen dürften
+gezeigt haben, dass die Uranfänge der Bauern-Praktik im klassischen Alter-
+thume zu suchen sind.
+
+Der Wetterabglauben in der Bauern-Praktik.
+
+Obwohl die Bauern-Praktik, wie wir eben sahen, schon in Handschriften
+einige Verbreitung gefunden hatte, so wäre sie nach ihrer Drucklegung doch
+nie ein wirkliches Volksbuch von ganz Mittel-, West- und Nordeuropa ge-
+worden, wenn ihr nicht ein beim Volke tief eingewurzelter Aberglauben zu
+Grunde läge. Es ist dies der uralte germanische, ja sogar indogermanische
+Aberglauben von den sogen. „Zwölften“, die im Allgemeinen in die
+Zeit der kürzesten Tage bezw. um die Wende des Jahres fallen, und die
+später, jedenfalls unter dem Einfluss des an kirchlicher Bedeutung immer
+mehr zunehmenden Weihnachtsfestes, vom Christtage bis Epiphanias ge-
+rechnet wurden¹). Im Norden fielen die heiligen zwölf Nächte mit dem
+Julfest zusammen.
+
+Ich kann hier natürlich nicht all' den Aberglauben berühren, der an
+diese verhängnissvollste Schicksalsperiode des ganzen Jahres anknüpft, und
+verweise deshalb auf Werke wie die von A. Wuttke, Der deutsche Volks-
+aberglaube, Berlin 1869. 8°.; E. H. Meyer, German. Mythologie, Berlin 1891. 8°.;
+E. Mogk, Mythologie in Paul’s Grundriss der germ. Philologie. Strassburg 1891. I.
+Dagegen will ich den uns interessirenden Wetterabglauben in den „Zwölften“
+etwas eingehender behandeln, da dies noch nirgends geschehen, und weil
+seine grosse Verbreitung zugleich die Erklärung dafür liefert, warum die
+gedruckte Bauern-Praktik überall so gute Aufnahme fand.
+
+Es liegt in der Natur der Sache, dass die uns überkommenen schrift-
+lichen Dokumente über einen aus mythologischer Zeit stammenden Wetter-
+abglauben viel jünger sind, als dieser selbst. So rührt das älteste bisher
+bekannt gewordene Zeugniss über den Wetterabglauben der „Zwölften“ in
+
+64
+
+=== page 66 (label 65) ===
+WETTERABERGLAUBEN
+
+Deutschland erst vom Jahre 1468 her. Es befindet sich, wie H. Usener,
+Christlicher Festbrauch. Bonn 1889. 8°. S. 86 gezeigt hat, in einem Merk-
+zettel für die Beichte aus dem bayerischen Kloster Scheyern und lautet:
+„Qui tenent dies natiuitatis Christi et sequentes quantum ad auram“, also in
+freier Uebersetzung etwa: die festhalten an dem Glauben vom Einfluss des
+Christtages und der folgenden Tage auf das Wetter. Aus späterer wie aus
+neuester Zeit liessen sich viele Bücher nennen, welche die Loostage der
+Weihnachtszeit behandeln, da aber die Bauern-Praktik selbst schon 1508
+erschien und in Deutschland bis zur Wende des 19. Jahrhunderts ein Volks-
+buch war, hätte deren Aufzählung keinerlei Bedeutung⁸). Jedenfalls ist
+A. Tille (Geschichte der deutschen Weihnacht. S. 176) im Unrecht, wenn
+er meint, dass sich erst im XVII. Jahrhundert, nachdem Weihnachten im Volke
+allgemein zu Ehren gekommen war, allerhand Wetterglaube einfand und
+dass derselbe nie recht volksthümlich geworden sei. Tille kennt offenbar die
+gedruckte Bauern-Praktik gar nicht, sondern nur Auszüge aus derselben in
+den Schriften von Prätorius (1663), Hilscher (1722) u. A.⁹) Dass aber der
+deutsche Landmann noch heutigen Tages an jenem Aberglauben der Zwölften
+festhält, zeigen die aufs Wetter bezüglichen Sprichwörter-Sammlungen von
+Th. Boebel, Müldener, Petri und O. v. Reinsberg-Düringsfeld.¹⁰)
+
+Auch in Dänemark kennt man die „Iulemercke“ seit uralter Zeit.
+Olaus Worm (Fasti Danici. Hafniae 1643. Fol. S. 109) berichtet, dass die
+Bauern das Wetter an den zwölf Tagen fleissig beobachteten: An die Balken
+des Hauses zeichneten sie mit Kreide einen Kreis, wenn der ganze Tag heiter
+war, füllten ihn mit Kreide ganz aus, wenn er bewölkt war, u. s. w., und
+schlossen daraus auf das Wetter des folgenden Jahres; der erste Tag ent-
+sprach dem Januar, der zweite dem Februar u. s. w.¹¹)
+
+In Grossbritannien werden, wie aus der auf S. 58 beschriebenen Hds.
+hervorgeht, schon um 1120 die zwölf Weihnachtsnächte mit dem ihnen zu-
+gehörigen Wetteraberglauben erwähnt. Spätere Zeugnisse dafür geben
+J. Brand (Observations on popular antiquities I. London 1813. 4°.) und
+C. Swainson (A Handbook of Weather Folk-Lore. Edinburgh 1873. 8°.).
+
+65
+
+=== page 67 (label 66) ===
+EINLEITUNG
+
+In einzelnen Gegenden, namentlich in Schottland, gilt der Neujahrstag als
+Loostag, wobei die Zwölften vom 1. Januar ab gerechnet werden¹²).
+Auch in Frankreich spielen neben den Zwölften um Weihnachten
+(„jours compteurs“) die ersten Tage des Januar („les calendes“) eine grosse
+Rolle,¹³) die in Italien noch mehr hervortritt.
+Der Landmann in Oberitalien begnügt sich nicht mit den gewöhnlichen
+zwölf Loostagen; er geht sicherer und nimmt doppelt soviel, nämlich die vom
+1. bis 24. Januar. Dabei entsprechen der 1. und der 24. dem Januar, der 2.
+und der 23. dem Februar u. s. w. Man nennt diese Zeit in der Lombardei
+„ghirlanda“, in Venetien „l'endegaro“ („zorni endegari“). Allein viel höhere
+prognostische Bedeutung für das Wetter des ganzen Jahres wird dem fol-
+genden Tage, dem 25. Januar (St. Pauli Bekehrung), beigelegt, so dass, wenn
+dieser klar ist, man sich wenig um den „endegaro“ bezw. die „ghirlanda“
+kümmert (vgl. oben S. 33). So erklären sich die Sprichwörter:¹⁴)
+Se’l giorn de San Paol l'è scüro
+De la ghirlanda no me n’incüro (Lombardei)
+oder: No me ne curo de l'endegaro
+Se’l di de San Paolo no xe nè scuro nè ciaro (Venetien).
+Auf Sicilien haben wieder die „Zwölften“ Geltung, die aber hier vom
+13. bis zum 24. December gezählt werden, wie dies auch in einigen Gegenden
+Deutschlands (Schlesien) der Fall ist¹⁵). In der Gegend von Modica nennt
+man diese Tage „li Cariènnulli“ und sagt: „Di li Cariènnulli si conusci l’an-
+nata.“ In einem alten Manuscript, das G. Pitré (Proverbi siciliani. Palermo
+1880. 8º. III, 26) erwähnt, heisst es noch deutlicher: „Li dudici misi di
+l’annu novu, si conuscinu di li dudici jorna prima di Natali.“
+In Griechenland gilt neben dem ersten Jahrestage auch der 6. Januar
+(Epiphanias) als Loostag für die Witterung des nächsten Jahres (A. Mommsen,
+Griechische Jahreszeiten. I. Neugriechische Bauernregeln. Schleswig 1873.
+8º. S. 9). Ebenso schliesst man in Albanien (nach J. G. von Hahn, Alba-
+nesische Studien. Jena 1854. 4º. S. 154) aus dem Winde an Epiphanias
+auf den Verlauf des Jahres. Daneben sollen aber auch die ersten zwölf Tage
+
+66
+
+=== page 68 (label 67) ===
+WETTERABERGLAUBEN
+
+im August das Wetter der kommenden 12 Monate anzeigen. Diese Ver-
+schiebung der „Zwölften“ rührt vermuthlich daher, dass bei den Riças
+Albaniens der Jahresanfang auf den 1. September fällt.
+Mit den vorstehenden Angaben glaube ich das Vorhandensein eines in
+Europa weitverbreiteten Wetteraberglaubens nachgewiesen zu haben, der
+auf eine gemeinschaftliche Quelle hinweist. Der zu Grunde liegende Ele-
+mentargedanke, welcher je nach der Gegend etwas verschiedene Fassung
+angenommen hat, bisweilen sogar merklich umgebildet worden ist, besteht
+offenbar darin, dass man die Zeit um die Jahreswende als eine Looszeit
+betrachtet, in der die Blicke in die Zukunft gerichtet sind, und in der man
+aus natürlichen Anzeichen, neben anderen Ereignissen, auch die Witterung
+und die Fruchtbarkeit des nächsten Jahres zu weissagen bestrebt ist. Dass
+sich das besondere System der Wetterprophezeiung, wie sie in der Bauern-
+Praktik zum Ausdruck kommt, erst im Laufe von Jahrhunderten ausbilden
+konnte, liegt auf der Hand. Es entstand aus dem Zusammenwirken mytho-
+logischer Vorstellungen und wirklicher Beobachtungen, aus denen, wie es ja
+heute noch geschieht, Regeln abstrahirt wurden, die in dem einen oder
+anderen Falle zugetroffen haben mögen, in Wahrheit indessen nur Aber-
+glauben sind.
+Wo aber sollen wir den Ursprung dieses Aberglaubens suchen? Ich glaube,
+zunächst nirgends anders, als in der Heimath der Indogermanen; denn auch
+die Inder kennen die heiligen „zwölf Nächte“ und glauben, dass sie das Jahr
+selbst sinnbildlich darstellen¹⁶). Wir dürfen deshalb annehmen, dass die indo-
+germanischen Völker, ehe sie sich trennten, jenen Glauben schon besessen
+haben. Dieser Befund scheint mir aber für die Frage nach dem Ursprung
+des Wetter- und anderen Aberglaubens von höchster Bedeutung; denn er
+zeigt, mit welcher Zähigkeit die Völker, trotz aller äusseren Wechselfälle
+und Verschiedenheiten in ihren Existenzbedingungen, derartige, einmal er-
+worbene Vorstellungen festzuhalten vermögen.
+Zum Schluss möchte ich noch eine Thatsache erwähnen, die zu wei-
+teren Betrachtungen Anlass geben kann. Ich hatte vor einigen Jahren in
+
+67
+
+=== page 69 (label 68) ===
+EINLEITUNG
+
+einem populären Aufsatz gelesen, dass die chinesischen Astronomen in der
+Neujahrsnacht fleissig Wetterschau halten und insbesondere die Wind-
+richtung beobachten, um daraus eine Prognose der Witterung für das
+folgende Jahr zu stellen. Leider konnte ich diesen Aufsatz nicht wieder
+auffinden, und eine dieserhalb mit mehreren Sinologen geführte Korrespondenz
+ergab auch kein Resultat. Dabei wurde ich aber durch eine gütige Mitthei-
+lung des Herrn Professor G. Schlegel in Leiden auf einen chinesischen
+Volksbrauch, in der Neujahrsnacht das Wetter des ganzen Jahres zu pro-
+phezeien, aufmerksam gemacht¹⁷), der mit dem in der Anmerkung 13) be-
+schriebenen der indogermanischen Völker so grosse Aehnlichkeit hat, dass
+man sich unwillkürlich die Frage vorlegen muss, liegt hier ein „Völker-
+gedanke" vor, oder haben beide einen gemeinschaftlichen Ursprung? Ich
+möchte an das Letztere glauben und Alt-Babylonien als die Urheimath dieses,
+sowie manchen anderen, dem Gebiet der Astro-Meteorologie angehörigen
+Aberglaubens annehmen. Für einen noch heute bestehenden Gewitteraber-
+glauben (vgl. oben S. 52) werde ich den Beweis a. a. O. demnächst liefern.
+
+ANMERKUNGEN.
+
+¹) Der Cisiojanus (zusammengezogen aus circumcisio und januarius) war ein
+Memorial-Kalender, der aus lateinischen Hexametern, später auch aus deutschen Versen
+bestand, und die Folge der wichtigsten Fest- und Heiligentage angab. Er entstand
+im XIV. Jahrhundert und verschwand erst nach 1700.
+
+²) Die sogenannten Monatsbilder, die eine für jeden Monat charakteristische
+Thätigkeit im Freien oder im Hause darstellen, findet man schon frühzeitig in
+Handschriften. Sie haben sich in Kalendern bis auf den heutigen Tag erhalten.
+Besonders schön sind die von Hans Sebald Beham, welche die Ausgabe a 17 der
+Bauern-Praktik in verkleinertem Maassstabe enthält.
+
+Ausser Titelbildern haben die ältesten Ausgaben der Bauern-Praktik keine
+Holzschnitte. Diese treten erst vom Jahre 1545 (Ausgabe a 13) ab im Text auf. Es
+sind gewöhnlich die bekannten Bilder der Thierkreiszeichen, der Planeten, das
+
+68
+
+=== page 70 (label 69) ===
+ANMERKUNGEN
+
+Aderlassmännchen und die Windrose. Alle diese typischen Darstellungen, die sich
+Jahrhunderte lang fast unverändert forterhalten haben, verdienten vom kunsthisto-
+rischen Standpunkte einmal gründlich untersucht zu werden. Einen sehr werth-
+vollen Beitrag hierzu lieferte kürzlich F. Lippmann (Die sieben Planeten. Berlin,
+Internationale Chalkographische Gesellschaft 1895. Fol. 14 S. Text und 43 Tafeln
+in Heliogravüre).
+
+3) W. Schum, Beschreibendes Verzeichniss der Amplonianischen Hand-
+schriften-Sammlung zu Erfurt. Berlin 1887. gr. 8º.
+
+4) Aus derselben Quelle stammt auch der Zusatz zum Hornung (Ende von
+Bl. 6b der Originalausgabe): „Es spricht Beda drey tag vnd drey nächt seind / wirt
+dann ain kind geboren des leib bleybet ganz biß an den jungſten tag.“ Das
+lateinische Original lautet (Migne l. c. XC, 960): „Tres dies et noctes sunt in quibus
+si vir natus fuerit, corpus ejus sine dubio integrum manet usque in diem judicii“.
+
+5) Compilatio Leopoldi ducatus Austrie filij de astrorum scientia Decem con-
+tinens tractatus. Venet. 1489. 4º. 110 Bl. Eine zweite Ausgabe erschien ebenda
+1520. 4º. Das Werk Leupold's, von dessen Lebensverhältnissen man nichts weiss,
+scheint schon handschriftlich grössere Verbreitung gefunden zu haben.
+
+6) Die beste Ausgabe der Geoponica ist die von H. Beckh besorgte (Leipzig,
+Teubner 1895. 8º). Wegen der Unsicherheit in der Deutung des Wortes brumalia
+vgl. die ältere Ausgabe von J. N. Niclas (Lipsiae 1781. 8º. I, 25 ff.).
+Die hier angenommene Abfassungszeit der Geoponica weist nach E. Oder,
+Beiträge zur Geschichte der Landwirthschaft bei den Griechen. III. Rhein. Museum
+f. Philologie N. F. XLVIII, 1893.
+Der Aufgang des Hundssternes galt im ganzen Alterthum, in dem z. Th.
+(Aegypten, Theile von Griechenland) das Jahr damit anfing, als besonders bedeutungs-
+voll, wie die Stellen bei Horus Apollo Hieroglyphica I, 3; Cicero, De divinat. I
+(nach Heraclides Ponticus) und Manilius, Astronomicon I, 391 beweisen. Auch
+der im IV. Jahrhundert lebende Astrolog Hephaestion behandelt im 23. Kapitel
+des I. Buches seines astrologischen Traktats in grosser Ausführlichkeit die Prognosen
+der Aegypter aus dem Aufgehen des Hundsterns oder Sothis (vgl. A. Engelbrecht,
+Hephaestion von Theben und sein astrologisches Compendium. Wien 1887. 8º. S. 91).
+Die fragliche Stelle des Lydus steht in der Ausgabe von C. B. Hase (Paris.
+1823. 8º.) auf S. 164—167 (mit latein. Uebersetzung), in der neuesten von C. Wachs-
+muth (Lips. 1863. 8º.) auf S. 89—91.
+Da im Kapitel „De praecognitione...“, das sich in Beda's Werken abgedruckt
+findet, von den Saracenen, im Gegensatz zu den Christen, gesprochen wird, kann
+dasselbe in dieser Fassung nicht über das VII. Jahrhundert hinausreichen
+
+69
+
+=== page 71 (label 70) ===
+~o~ EINLEITUNG ~o~
+
+⁷) Die Zeit zwischen dem alten (Epiphanias) und neuen (Weihnachten)
+Geburtsfest Christi wurde bereits im IV. Jahrhundert als heilig bezeichnet, und die
+Synode von Tours erkannte 567 dieses „Dodekahaemeron“ als kirchliche Festzeit an.
+
+⁸) In erster Linie verdient genannt zu werden die „Historia Metorologica“ von
+Uranophilus Cyriandrus (Cassel 1651. 4⁰), welche die erste Prüfung von Wetter-
+regeln auf Grund wirklicher Beobachtungen enthält. Der pseudonyme Verfasser
+war der Landgraf Hermann von Hessen (1607—1658).
+
+⁹) H. Praetorius, Saturnalia, das ist, Eine Compagnie Weihnachts-Fratzen . . .
+Leipzig 1663. 8⁰. — P. C. Hilscher, Der Weynachts-Aberglaube. Dresden 1722, 8⁰.
+
+¹⁰) Th. Boebel, Die Haus- und Feldweisheit des Landwirths. Die Kalender-
+namen, Bauernregeln . . . Berlin 1854. kl. 8⁰. Diese Sammlung von Wetterregeln
+aus Norddeutschland ist deshalb besonders wichtig, weil sie unter Mitwirkung der
+zahlreichen landwirthschaftlichen Vereine zu Stande kam (mittelst Fragebogen),
+also wirklich die im Munde des Volkes circulirenden Wetter-Sprüchwörter u. s. w.
+enthält. — R. Müldener, Das Buch vom Wetter oder das Wetter im Sprüchwort.
+Bernburg und Leipzig. o. J. 8⁰. — O. Freiherr von Reinsberg-Düringsfeld,
+Das Wetter im Sprichwort. Leipzig 1864. 8⁰. — R. W. Th. Petri, Des Landwirth’s
+Orakel. Breslau 1866. 8⁰.
+
+¹¹) Diese interessante Stelle bei Olaus Worm lautet: „Ab hoc (nämlich Christ-
+tag) duodecim inclusive diligenter Agricolae observant dies, quorum temperiem
+circulo creta inducto trabibus ita appingunt, ut si totus fuerit serenus, circulo
+saltim delineetur, sin totus nubilus totus circulus creta inducatur, si dimidius
+serenus, dimidius nubilus, proportionaliter in circulo descriptio id annotent. Ex iis
+autem totius anni futuram temperiem colligere solent; affirmant namque primum
+diem Januario, secundum Februario, & ita consequenter respondere. Idque Iulemercke
+vocant.“ Darnach haben also schon die alten dänischen Bauern in derselben Weise
+die Bewölkung des Himmels notirt, wie es auf den modernen Wetterkarten ge-
+schieht!
+
+¹²) In Banffshire wird auf das Wetter in der Neujahrsnacht („Oidhch’ Choille“)
+besonders aufgepasst, auch werden im Gaelischen die ersten zwölf Tage des Januar
+„Gourdérsiou“, d. h. Haupttage, genannt; vgl. Swainson l. c. S. 27 u. 28. J. Brady
+(Clavis Calendaria. London 1812. 8⁰. I, 42) sagt, dass im schottischen Hochlande
+die 12 Loostage vom 31. December ab gerechnet werden. Vgl. auch bei Brand
+(l. c.) das Kapitel „New Year’s Day“.
+
+¹³) Vgl. L. X. Sauvé, Le Folk-Lore des Hautes-Vosges. Paris 1889. 8⁰. S. 377 ff.,
+wo auch die sehr verbreitete Sitte, mittelst 12 Zwiebelhälften in der Weihnachts-
+
+70
+
+=== page 72 (label 71) ===
+ANMERKUNGEN
+
+nacht das Wetter der nächsten 12 Monate zu erfahren, vorgetragen wird. Dieser
+schon von B. Anhorn (Magiologia. Bas. 1674. 8°.) erwähnte Brauch besteht darin,
+dass man am Christabend zwölf ausgehöhlte Zwiebelhälften mit Salz füllt und jeder
+den Namen eines Monats giebt. Am nächsten Morgen zieht man aus der Beschaffen-
+heit des Salzes Schlüsse auf die Witterung des Monats; ist es geschmolzen, so bedeutet
+es einen nassen Monat u. s. w.
+
+14) Vgl. Bonifacio Samarani, Proverbi Lombardi. Milano 1858–60. 8°. S. 426,
+und Cristoforo Pasqualigo, Raccolta di proverbi veneti. Venezia 1857. 8°. II S. 91.
+Es sei hier daran erinnert, dass auch in der deutschen Bauern-Praktik ausser den
+„Zwölfen“ noch sechs Loostage nach dem „Obersten“, d. h. nach dem 6. Januar
+vorgesehen sind, vgl. den Anfang von Bl. 6b des Facsimiledruckes: „Die sechs tag nach
+dem obristen seind wider liestag . . .“
+
+15) Die „Zwölfnächte“ heissen im Voigtlande „Unternächte“. Sie werden meist
+von Weihnachten bis Epiphanias gerechnet, in Schlesien vom 13. (St. Lucientag) bis
+Weihnachten, in Bayern vom 21. (St. Thomas) ab, in Mecklenburg, Franken und
+anderen Theilen erst vom 1. Januar ab. Die Verschiebung auf die 12 Tage vor
+Weihnachten hängt vielleicht mit der gregorianischen Kalenderreform zusammen,
+da ja auch die bereits vor dieser Reform entstandene Bauernregel, der zu Folge
+St. Lucientag der kürzeste Tag ist („St. Luzzen macht den Tag stutzen“ und ähn-
+lich in anderen Sprachen), nur so verständlich wird. Uebrigens erwähnt Brand
+(l. c. I, 466 Anm.) einen alten (handschriftlichen) Kalender der römischen Kirche, in
+welchem beim 13. December steht: „Decemb. XIII. prognostica Mensium per totum
+annum“. Ich will hier noch bemerken, dass Brand an derselben Stelle a curious
+old book called „Practica Rusticorum“ erwähnt, das er für eine frühere Ausgabe
+von „The Husbandman’s Practice“ ansieht. Auch in Lloyd’s Diall of Daies wird ein
+solches Buch citirt. Es ist mir indessen nicht gelungen, die Existenz einer der-
+artigen lateinischen Uebersetzung der Bauern-Praktik wirklich nachzuweisen. —
+Bezüglich der Deutung der „Zwölften“ vgl. auch: E. L. Rochholz, Naturmythen.
+Leipzig 1862. 8°. S. 3. — Dass die „Zwölften“ die Ausgleichung zwischen dem Sonnen-
+und dem Mondjahr darstellen sollen, scheint mir nur eine gelehrte, nicht aber eine
+volksthümliche Auffassung zu sein, die deshalb wenig Beachtung verdient.
+
+16) Ueber die „zwölf Nächte“ der Inder vgl. die Schriften des Berliner Sans-
+kritisten A. Weber: Zwei vedische Texte über Omina und Portenta. Berlin 1859. 4°.
+S. 388 und Der çabalīhoma, ein Waldorakel im Frühling, in des Verf. Indischen
+Studien V, 1862, 437–447. Auch ebenda X, 1868, 242 „Zur Frage über die nakshatra“
+(Mondstationen) kommt Weber auf die Indern und Germanen gemeinsame Heilig-
+keit der „zwölf Nächte“ zurück und sagt wörtlich: „Ohne Zweifel sind die Zwölften
+
+71
+
+=== page 73 (label 72) ===
+EINLEITUNG
+
+ein alt-indogermanisches Gut, aber ich vermag in ihnen denn doch zunächst eben
+nur ein symbolisches Abbild der zwölf Monate des Jahres (denn diese Theilung ist
+offenbar den Indogermanen bekannt gewesen!) und wenn auch vielleicht in der
+That ein solches, das mit der Winterwende (resp. dem Jahresschluss?) in Bezug
+stand, so doch keineswegs etwa eine wirklich astronomisch-chronologische Marke
+der angegebenen Art zu erkennen." Wegen weiterer Belegstellen vgl. noch die
+Note 4 zu S. 242 der zuletzt genannten Arbeit.
+
+17) Prof. J. J. M. de Groot beschreibt in seinem Werke „Les fêtes annuellement
+célébrées à Émoui (Amoy). Étude concernant la religion populaire des Chinois"
+(Annales du Musée Guimet, Paris 1886. 4°. XII S. 611) folgenden Brauch am
+Sylvesterabend: „Dès que le souper est fini et que, pour conclusion, l'on a fait
+partir bon nombre de pétards devant la porte, on allume un petit feu de papier
+d'offrande, on remplace les anciennes lampes de l'autel par de nouvelles et l'on
+jette au feu les petits pieds en bambou des vieilles. Ensuite, au moyen de pincettes,
+on recueille dans le cendres chaudes du papier douze petits morceaux de bambou
+allumé, on les dépose en rond sur le sol, on donne à chacun le nom d'un des
+mois de l'année en suivant l'ordre dans lequel on les a retirés du feu, et l'on re-
+marque soigneusement lesquels s'éteignent tout de suite et lesquels conservent
+quelque temps leur braise. Les premiers présagent de la pluie et un temps
+obscur pour le mois qui y correspond, ceux dont la braise dure annoncent pour
+leurs mois respectifs un temps serein et ensoleillé, et ceux qui continuent
+partiellement à brûler pronostiquent un temps variable. Cette manière de prévoir
+le temps qu'il fera se nomme sio ting-kào „brûler le singe" (c. à. d. le pied) de lampe".
+
+Bei der auffälligen Uebereinstimmung dieses Brauches mit dem in An-
+merkung 13) beschriebenen der europäischen Völker scheint es mir sehr wahr-
+scheinlich, dass die oben (S. 68) erwähnte Gepflogenheit der chinesischen Astronomen,
+in der Neujahrsnacht auf die Windrichtung zu achten, de facto besteht. Wie ich
+eben zeigte, hält auch das Landvolk in Schottland und in Albanien an demselben
+Wahrzeichen fest.
+
+Berlin, im Februar 1896.
+
+G. HELLMANN.
+
+72
+
+=== page 74 (label 73) ===
+In disem biechlein wirt ge-
+funden der Bauren
+Practick vnnd
+regel darauff sy das gantz
+iar ain auffmercken
+haben vnnd
+halten.
+
+=== page 75 (label 74) ===
+Die hebet sich an der Pau-
+ren Practick/ vnnd ir regel darauff sy dann mercken
+vnd halten das gantz Jar.
+
+DIe weisen vnd klugen Maister vnd stern
+schauwer haben funnden/ wie man in der
+hailigen Christ nacht/ mag sehen vñ mer-
+cken an dem wetter wie das gantz Jar in
+wirckung sein zukunfft werd thün. Vnnd
+spricht also. Wenn es an der Christnacht vnnd abent
+lauter vnd klar / on windt vnd on regen ist. So wirt
+des iars weins vnd frucht genug. Ist es aber wider-
+wertig/ so werdenn die ding auch widerwertig. Hat
+aber der wind von aufgang der sönnen. So bedeüt es
+sterben des fischs vñ der thÿer des iars. Hat aber der
+wind von nydergang der sonnen. So bedeüt es sterbē
+der Künig vñ der grossen herren. Hat aber der wind
+von aquilone von mitnacht. So bedeüt es ain frucht-
+bars iar/ hat aber der wind von Austro von mittag.
+So bezaichnet vns der wind täglich kranckhait.
+
+Von dem Christag.
+GEfelt der Christag auff den sonntag/ so wirt ain
+varmer gütter winter / vnd beginnet fast ween
+vnd starck wind kommé von vngewitter. Der glentz
+wirt senfft / warm vnd naß. Der summer haiß vnnd
+trucken vnd schön. Der herbst wirt feücht vnd winte-
+risch. Wein vnnd korn genügsamlich vnd gütt/ vnnd
+wirt vil honig/ vnd die schaff thünd güet. Die schmal
+sat vnd garten frucht thünd wol. Die alten leüt ster-
+ben geren/ vnd sunder frauwen die mitt kinden gand/
+gütter frid in eelichem stand.
+
+=== page 76 (label 75) ===
+GEfelt er auff den Montag / so wirt ain gemisch-
+ter winneter / weder zü kalt nach zü warm. Der
+glentz wirt güt. Der summer windig/groß sturm wet-
+ter des selb iar in vil landen. Der herbst wirt güt/vil
+weins vnd lützel honigs/dan die ymmen sterben gern
+vnd das fich/vnd vil frauwen werden an der klag si-
+tzen vmb ir man das selb iar.
+
+GEfelt er an dem afftermontag/So wirt ain kal-
+ter winter vnd früehe mit vil schnees. Der glentz
+wirt güt vnd windig. Ain nasser sommer / ain truck-
+ner herbst vnd böß. Es wirt wein vnd koren zü mitler
+maß/öl schmaltz genüg/ auch honig vnd flasch genüg.
+Die schwein sterben vnnd die schaff leiden arbait/ die
+frümen sterben geren. Die schiff im wasser hond groß
+vnglück/vnd werden vil brünst/vnd wirt gütter frid
+vnder den fürsten vnd künigen/ vñ pristerschafft ster-
+ben auch gern das iar.
+
+GEfelt er an der mittwoch/ So wirt der winnter
+hart vnd scharpff vnnd warm. Der glentz wirt
+starck vnd übel wetter. Der sommer vnnd der herbst
+werden güt/vnd wirt das iar heüw weins vnd korns
+genüg vnd güt. Das honig wirt theür das iar/äpffel
+werden wenig vñ vil zwyfel/bauwleüt vnd kauffleüt
+leiden grosse arbait. Jung leüt vnd kinder sterben vil
+vnd ander fich stirbt auch vil.
+
+GEfelt er an dem Dorstag/ So wirt der winnter
+ter güt mitt regenn. Der glentz fast windig/ain
+gütter sommer vnd ain gemischter herbst mitt regen
+vnd kälte/ vnd wirt korn vnnd alle frucht in dem erd-
+trich genügsam. Wein zü mitler maß/ deß gleichen öl
+vnnd schmaltz genügsam/ vnnd wenig honig. Künig
+Fürsten vnnd herren sterben vil das iar/vnnd ander
+leüt sterben auch vil. Vnd wirt gütter frid/ vnd groß
+eer den Herren.
+
+A ij
+
+=== page 77 (label 76) ===
+GEfelt er an dem freytag / so wirt der winter fäst
+vnd stät / der glentz wirt güt / der summer vnstät
+vnd der herbst wirt güt / vnnd wirt weins vnd korns
+vnd heuws genüg vnd gütt. Die schaff vnnd ymmen
+sterben geren das iar / vnd thünd den leüten geren die
+augen wee / zwifel sat vnd öl wirt theür vñ obs genüg
+vnd kinder werden gern siech.
+GEfelt er an dem sambstag. So wirtt der winter
+nyblich mit grosser kele vnd vil schnees vnd auch
+trüb vnd vnstät mit vil winden. Der glentz wirt böß
+vnd windig. Der summer wirt güt vnd ain truckner
+herbest / vnd wirt wenig korns vnd theür vnd wirt nit
+vil frucht. Die fisch wayd wirt güt / aber die schiff vff
+dem mör vnnd anderen wassern hand groß vnglück.
+Vnd grosse brunst an vil heüsern. Vnnd werden krieg
+das selb iar an vil enden. Die leüt werden gern siech.
+Vnd die alten sterben geren. Die bauwn werden türt /
+vnd die immen sterben geren.
+
+Von der bauren practica.
+DEr pauren practick stat also Sy habe am Chris
+stag an vnd mercken auff die zwölff tag. Biß an
+den obristen / vnnd wie es wittert an yr yecklichen der
+zwölff tag. Also sol es auch witteren an seynem monat
+der im zü gehöret / vnd ist zü mercken der Cristag lies-
+set den Jenner / vnd sant steffans tag den Hornung /
+vnd sant Johans tag den mertzen / vnd also für vnd
+für biß auff den obristen.
+¶ Von der sonnen schein die
+zwölff zaichen.
+¶ Den Christag so die sonn volkomlich scheint / bedüt
+ain fridlichs iar.
+Den andern tag So schwint das gold vnd das koren
+wirt lieb.
+
+=== page 78 (label 77) ===
+Scheint sy an dem dritten tag. So kriegen die bischof
+vñ die prelaten gern/ vñ wirt irrung vnd den pfaffen
+Den.iiij.tag so leyden die iungen die müelich seind
+Den.v.tag/so gerat die winter frucht vnd die garten
+Den.vj.tag so wirt vil garten frucht vñ ander frücht
+genüg.
+Den.vij.tag so vil hūgers vnd gůte vischwaid vñ wer
+den etwan teürung vnnd mangel an der speyß/ als
+wein vnd koren.
+Den.viij.tag/so wirt ain vischreich jar.
+Den.ix.tag/bedeüt glück an schaffen
+Den.x.tag/so wirt vil schweres wetter das jar
+Den.xi.tag/so wirt vil nebel das jar vnnd gewonlich
+sterbendt.
+Den.xij.tag/so wirt vil kriegs vnd streits
+¶ Die Christnacht / so der wint wähet/so sterben die
+Fürsten in landen.
+¶ Die ander nacht/so versirzet der wein
+¶ Die dritt nacht/so sterben die künig
+¶ Die vierde nacht/so wirt hunger in dem land
+¶ Die fünfft nacht/so sterben die maister der bücher
+¶ Die sechstennacht/ so wirt wein vnnd korn vnnd öle
+genüg.
+¶ Die sibend nacht/bringt wider schaden nach frum
+men.
+¶ Die achtend nacht / so sterben alter oder junnger
+leüt vil.
+¶ Die neündte nacht/so wirdt der leüt vil siech vnnd
+sterben.
+¶ Die zehende nacht/ so vellet das vich nyder vnnd
+stirbt.
+¶ Die aylffte nacht/so wirt auch vil vichs sterben.
+¶ Die zwölffte nacht / so wirdt auch vil kriegs vnnd
+streyt inn landen.
+¶ Von der zeyt zů Weyhennachten.
+A iij
+
+=== page 79 (label 78) ===
+¶Die Pawren halten also/ Wenn es an der Christ=
+nacht zu mitternacht die windt vnden her gat. Das
+bedeüt ain fruchtbar jar. Wañ es zü weyhennächtn̄
+in feyertagen windig ist/das bedeüt vil obs. Wann
+die Sonn in weyhenacht feirtagn̄ des morgens schei=
+net/bedeüt vil waytze. An dem obristen ist nymmer
+stetz wetter / wann die monat liessent alle durch ain=
+ander denselben tag. Jstes aber schön den tag/ist
+glücklich. Die sechs tag nach dem obristen seind wis
+der ließtag vnnd bestätten das erst Liessen also das
+an den sechs tagen yetlichem zwen monat liessent hin=
+der sich/also der nechst tag nach dem obristn̄ liesset der
+Hornüg vor mittag vn̄ der Jenner nach mittag /vnd
+also liessen sy für vnd für.
+¶In dem Jenner.
+¶Item ist es an dem neüwen iarstag vil morgē röte
+an dem gewülck So wirdt es ain zornig jar mit krieg
+vnnd vngewitter /scheindt die Sonn an sant Vincen=
+zen tag/So wirdt vil weins. Scheindt die Sonn an
+sant Paulus tag bedeüt ain fruchtpar jar. Regnet
+oder schneydt es/so ist es mittelmessig/seindt aber nebel
+bedeüt ain todt.
+¶In dem Hornung.
+¶Am Afftermontag der rechten faßnacht ist aller
+Enngel tag/vnnd man soll inn aller Enngel namen
+pflantzen/säen am montag / so beleybent sy allwegen
+grüen. Item wie wenig die sonn auff den selben tag
+scheint/ so vil erscheyndt sy die gantzen vasten. Vnnd
+allweg das nechst new nach liechtmeß / vnd darnach
+der nechst Afftermontag ist allweg die recht vaßna=
+cht/vnd wenn die sonn früe auffgeet / so gerat die früe
+sat wol. ¶Es spricht Beda drey tag vnd drey nä=
+cht seind/ wirt dann ain kind geboren des leib bleybet
+gantz biß an den jungsten tag. Das ist der abent des
+Hornungs vnnd sein gehaym seind wunderlich vnnd
+
+=== page 80 (label 79) ===
+wann ain holtz dar gehawen wirdt/das faullet nym-
+mer. ¶ In dem Mertzen.
+¶ Jtem wie vil nebel seindt in dem Mertzen so vil güß
+sendt im jar vnnd wie vil taw im Mertzen seind / so vil
+reyffen komen nach Ostern Als manig nebel kompt
+in dem Augsten Alles das holtz das nydergeschlagen
+wirt in den letsten zwayen freytagen in dem Mertzen
+das kombtenymer. Jtem ist es am palmtag nit schön
+ist nicht güt.
+¶ In dem Apprillen.
+¶ Jtem wie wenig es regnet an dem Auffertag das
+bedeüt dürrung des fütters . Wenn es aber schön ist /
+so ist es glücklich schmaltz wolfayl . Auff den Auffers
+tag ist güt kind entwenen. Jn dem namen des vaters
+vnd des suns vnd des hailigen gaysts/vnnd bet drey
+Pater noster ⁊c.
+¶ In dem Mayen
+¶ Jtem scheint die sonn an sannt Vrbans tag/so ge-
+rat der wein wol/regnet es aber so ist es schad. Jtem
+regnet es an dem Pfingstag ist nit güt. Jtem im auß
+gang des Maien/so plüen die aychel baum / geratet
+die plüe wol so wirt ain güt schmaltz jar.
+¶ In dem Brachmonat.
+¶ Jtem wie wenig es regnet auff sannt Johans tag
+des tauffers/so geraten die hasel nut. Jtem ist es vn-
+sers herren fronleichnams tag schön/ist güt.
+¶ In dem Heümonat.
+¶ Jtem regnet es an vnnser frawen tag als sy über
+das gebürg gieng / so wirt das selb regen wetter vier-
+tzig tag an ainander weren!
+¶ In dem Augstmonat.
+¶ Scheint die sonn an vnser frawen tag/als sy zü hy
+mel für das ist ain güt zaiche vn̄ sunderlich dem wein
+¶ In dem Augstmonat.
+¶ Wiltu sehen wie das jar geraten sol/so nym war 8
+A iij
+
+=== page 81 (label 80) ===
+aychöpffel vmb sant michelstag/bey dem sicht man
+wie das iar geraten soll/hond sy spinnen so kompt ain
+bössiar.Handt sy fliegen so ist es ain milte zeit.Hand
+sy maden so kompt ain güt jar. Jst nichts darinn/so
+kompt aintod. Jst der öpffel vil vnnd früe/so wirt der
+winter/vn vil schnee vor weihennachten vnd darnach
+wirt es kalt. Seind die nerlich darinn schön/so wirdt
+der Sūmer schön vnnd das korn.Seindt sy aber naß/
+so wirt der sumer auch naß.Seindt sy aber mager/so
+wirt es ain haysser sūmmer.
+¶ Jn dem Weinmonat.
+¶ Lūg wen das laub nit gern ab den baumen fallen
+wil/so kompt darnach ain kalter wintrer.Oder aber
+hinauß so komen vil raupen auf den baumen.
+¶ Jm wintermon.
+¶ Ob der winter kalt oder warm werd So gang vmb
+allerhailigen tag zū ainer bůchen vnd haw ain span
+darauß vn ist er trucken so ist der winter warm. An
+sant andres abent versůch ob ain feücht oder dūrr jar
+kūmbt/vn das thůt man mit ainem glaß vol wasser
+kombt ain feücht naß jar so laufft es über vn soll ain
+dūrr iar kommen.So schwimpt es oben entbor.Jtem
+wann recht rauch necht kumen.So komen gütte jar
+Das ist wañ sy komē an doinstag nechten od do man
+flaisch an ißt vn nit an freytag vnd sambstag nåcht
+da man nit flaisch an yßt. ¶ Jn dem Chriſtmon.
+¶ Wan̄s Cristag kumpt an wachsendemon/so wirt
+ain gūt jar/vñ ye neher dem newen mon ye bösser daz
+iar/kūmpt er aber am abnemē des mons/so wirt ain
+hert jar vñ ye neher dem abnemen/ye herter das iar
+wirt. Wer dz holtz niderschlecht an den zwaien letstē ta
+gen des Cristmonatz vñ am erstē tag im jenner als er
+new ist worden/dasselb holtz faulet nicht vñ wirt auch
+nit wurmig vñ ye lenger ye herter vñ im alter als ain
+¶ Das dem vich glücklich hall das jar. (stain.
+
+=== page 82 (label 81) ===
+¶ Item raum den parn oder was du habest zů wein-
+nachten/ die drey rach nächt gar schon/ vñ gib dem fich
+nict darein zů essen. Im namen Jesu die selben nacht.
+Aber du solt yn geben an die erd für den paren/ das ist
+gůt. Vnnd das seind die drey nächt. Die Christnacht
+Das neüw iar. Der hailigen drey künig nacht.
+¶ Ain alter Paur.
+¶ Item wenn es drey sonntag vor sannt Jacobs tag
+schön ist/ so wirt gůt korn. Regnet es aber/ so wirt das
+korn miltzig. Sannt iacobs tag bedeüt vor mittag die
+zeit vor weihenachten des winters. Vnd nach mittag
+bedeüt die zeit nach weiñachtenn. Also scheint die sonn
+an sant Jacobs tag/ bedeüt kältte/ regnet es aber da-
+ran/ bedeüt warm vnd feüchte zeit. Jst es aber fünst/
+das bedeüt ain mittels nachlassen/ vnd ain mittel wet
+ter.
+
+¶Wie es sol witteren nach
+den zwölff Monaten.
+W Olt ir wissen/ ob es in aim yetlichen Monat
+schön wetter sey oder regen werd. So lüg in
+welcher stund ain neüwer mon werd an wel-
+chem zaichen vnd welcher Planet zů der selben stünd
+regiert. So wirt der selbig monat gern haiß vnd truc
+ken/ kalt vnd feücht/ nach dem vrtailen der fier zeiten
+des iars. Item wenn der mon neüw ist worden/ wie es
+dann den selben monat wint eren sol/ das findestu al-
+so. Scheint der mon weiß. So wirt es gern schön. schei-
+net er aber rot/ so wirt es gern windig. scheint er aber
+blaich/ so regnet es geren.
+¶ Item wen es regnet an dem nächstē montag nach
+dem vnd der mon neüw ist worden. So der mon new
+ist worden. So sol es den gantzen monat auß regnen.
+¶ Es spricht ain mayster haysset Solinus vnnd Pe
+
+=== page 83 (label 82) ===
+ttus. Wen die sonn hart mall des morgens darunder
+trübe wolcken. So regnet es gern vn vil vngewitter
+sein. Seind die wolcken trüebe vnd schwartz deß mor-
+gens frü / so weet starcker nordwind. Jst die sonn des
+morgens hell vnnd damitte liecht yr scheines vol sun-
+der leben als die geschoß Jr liechte brechen auff der vo
+deren strassen/ yst ain zaichenn das der tag grossen re-
+gen vnd wind macht als der verß außweist.
+¶ Nocte rubens Celum cras indicat esse serenum.
+¶ Celum rubens mane. Tempus significat pluuiale.
+¶ Vns sagen die maister von dem mon/ wen der mon
+ist new/ hat er an dem horn ain tückeln schein schwar-
+tze måll das bedeüt in seiner newe regen tag. Wenn er
+wirt fier tag alt als gold farb scheint in dem mon das
+bedeüt kürtzlich starcke windt. Jst er aber schwartz in
+derr mitte/ so wirt sein schön wetter. Clar vnd haitter
+biß an das ende gar hinnauß.
+
+Von den .xii. gueten Freyta-
+gen.
+S[?]ant Clemens schreibe vnnd spricht. Jch wil eüch
+machen ewigs leben. Jch han gefunnden in dem
+bůch das da haisset Canones Apostolorum/ da gott
+sprach zů sant Peter von zwölff freytagen in den alle
+Christen menschen in wasser vnnd brot fasten sollen/
+vnd wissen das brůder vnnd schwester wer die tag in
+wasser vnnd brot wol fastet vnd wol haltet. Das sei-
+ner sele vor gand die Engel vnd ir dienend.
+
+¶ Der erst freytag/ Das ist der erst freytag in dem
+Mertzen.
+¶ Der ander freytag/ der nechst vor vnser frawen
+verkündunge.
+
+=== page 84 (label 83) ===
+¶ Der dreit auff den Karfreitag.
+¶ Der fierd der nechste vor dem auffart tag
+¶ Der fünfft der nechst vor dem Pfingstag
+¶ Der sechstest in der Catember zů pfingsten
+¶ Der sybend/der nehest vor sant Johannes tag des
+Tauffers/
+¶ Der acht/der nechst vor sant Peter vñ Pauls tag
+¶ Der neündt/der nechst nach sant Peters tag.
+¶ Der zehendt der erst im herbst monat
+¶ Der aylfft der erst im Christmonat
+¶ Der zwölfft der nechst vor dem hailigen Christtag.
+¶ Thůst du das gott zů lob vñ zů eeren/ So wirt dei-
+ner sele hail wie du wilt
+
+¶ Anno.M.CCCCC.vij.
+
+=== page 85 (label 84) ===
+[blank]
+
+=== page 86 (label 85) ===
+Neudrucke von schriften	no. 5
+und karten (Bauern-	cop. 2
+praktik)
+MAY 31 1927	Heighly	MAY 31 1927
+
+QC 852
+H4
+no. 5
+cop. 2
+163045
+Hellmann
+UNIV	BRARY
+
+=== page 87 (label 86) ===
+[blank]

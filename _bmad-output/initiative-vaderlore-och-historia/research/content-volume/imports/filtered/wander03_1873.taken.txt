@@ -1,0 +1,900 @@
+# Rows already extracted from wander03_1873.f.txt in spike 6 (source wander-1873-v3); do not take these again.
+# line | headword | entry | page | digest | text (as extracted)
+13 | Lenz | 1 | 31 | extract-wander-3a.jsonl | Der Lenz ist feucht, der Sommer dürr, der Herbst weich, der Winter rauh.
+21 | Lenz | 4 | 31 | extract-wander-3a.jsonl | Im Lenze Sonnenfinsterniss gibt wenig Korn, doch Wein gewiss.
+23 | Lenz | 5 | 31 | extract-wander-3a.jsonl | Im Lenze wachsen die Blätter, im Herbste fallen sie ab; den einen trägt man zur Taufe, den andern ins Grab.
+25 | Lenz | 6 | 31 | extract-wander-3a.jsonl | Lenz kühl und nass füllt Scheuer und Fass.
+66 | Lichtmess | 2 | 74 | extract-wander-3a.jsonl | An Lichtmess muss die Lerche singen und sollt' der Kopf ihr auf dem Stein zerspringen.
+68 | Lichtmess | 3 | 74 | extract-wander-3a.jsonl | An Lichtmess Schnee, zu Ostern Wasser zu Thee (Regen).
+70 | Lichtmess | 4 | 74 | extract-wander-3a.jsonl | Auf Lichtmess, du, flick' die Handschuh.
+74 | Lichtmess | 5 | 74 | extract-wander-3a.jsonl | Auf Lichtmess hat (sieht) der Bauer (Schäfer) lieber den Wolf im Stall als die Sonne.
+80 | Lichtmess | 6 | 74 | extract-wander-3a.jsonl | Auf Mariä Liechtmess haben wir den Winter gewess.
+84 | Lichtmess | 7 | 74 | extract-wander-3a.jsonl | Es Lechtmisse hell un klar, dann giet't en guet Flassjâr; es Lechtmisse dunkel, dann wärt de Bur en Junker.
+86 | Lichtmess | 8 | 74 | extract-wander-3a.jsonl | Fällt auf Lichtmess Sonnenschein, wird der Flachs sehr lang und fein.
+88 | Lichtmess | 9 | 74 | extract-wander-3a.jsonl | Gibt's an Lichtmess Sonnenschein, wird's ein spätes Frühjahr sein.
+90 | Lichtmess | 10 | 74 | extract-wander-3a.jsonl | Haben zu Lichtmess die Gänse nass, so haben die Schafe zu Marien Gras.
+92 | Lichtmess | 11 | 74 | extract-wander-3a.jsonl | Ist Lichtmess ein Dunkler, wird der Bauer ein Junker.
+94 | Lichtmess | 12 | 74 | extract-wander-3a.jsonl | Ist Lichtmess hell und klar, verspricht's ein gutes Jahr.
+96 | Lichtmess | 13 | 74 | extract-wander-3a.jsonl | Ist Lichtmess sehr kalt, so kommt grössere Kälte nicht bald.
+98 | Lichtmess | 14 | 74 | extract-wander-3a.jsonl | Ist Lichtmess stürmisch und kalt, so kommt der Frühling bald.
+107 | Lichtmess | 15 | 75 | extract-wander-3a.jsonl | Ist's zu Lichtmess hell und rein, wird ein langer Winter sein; wenn es stürmt und schneit, ist der Frühling nicht mehr weit.
+109 | Lichtmess | 16 | 75 | extract-wander-3a.jsonl | Je stürmischer es an Lichtmess ist, desto sicherer ein gut Frühjahr ist.
+111 | Lichtmess | 17 | 75 | extract-wander-3a.jsonl | Kommt Lichtmess heran, ist's Ende der Schlittenbahn.
+113 | Lichtmess | 18 | 75 | extract-wander-3a.jsonl | Kriecht um Lichtmess der Dachs aus seiner Höhle in die Sonne, so geht er noch vier Wochen ins Loch.
+117 | Lichtmess | 19 | 75 | extract-wander-3a.jsonl | Lechmessen hell, schindt dem Bûr et Fell.
+119 | Lichtmess | 20 | 75 | extract-wander-3a.jsonl | Lechtmess hell un kloar dat bedüt en gut Joar.
+125 | Lichtmess | 22 | 75 | extract-wander-3a.jsonl | Lechtmiss lecht (licht, hell), is de Bûer en Knecht; Lechtmiss dunkel, is de Bûer en Junker.
+129 | Lichtmess | 23 | 75 | extract-wander-3a.jsonl | Lechtmisse dunkel, dann gitt de Bûre en Junker.
+131 | Lichtmess | 24 | 75 | extract-wander-3a.jsonl | Lechtmissen hebbe' we Winter wissen.
+137 | Lichtmess | 25 | 75 | extract-wander-3a.jsonl | Lechtmissen hell und klar gift en gôt Frîefâr.
+143 | Lichtmess | 27 | 75 | extract-wander-3a.jsonl | Lichtmess ändert das Wetter.
+153 | Lichtmess | 30 | 75 | extract-wander-3a.jsonl | Lichtmess dunger, macht den Bauer zum Junker.
+157 | Lichtmess | 31 | 75 | extract-wander-3a.jsonl | Lichtmess dunkel, ist der Winter versunken.
+159 | Lichtmess | 32 | 75 | extract-wander-3a.jsonl | Lichtmess halb Futter, halb Brot.
+168 | Lichtmess | 33 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar bringt ein gutes Bienenjahr.
+170 | Lichtmess | 34 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar gibt ein gutes Flachsjahr.
+174 | Lichtmess | 35 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar gibt ein gutes Roggenjahr.
+178 | Lichtmess | 36 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar gibt ein schlechtes Jahr.
+180 | Lichtmess | 37 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar, macht die Bienen schwar.
+184 | Lichtmess | 38 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar, werd de Garwe (Garbe) swar; Lichtmess dunkel, werd de Bur en Junker.
+186 | Lichtmess | 39 | 75 | extract-wander-3a.jsonl | Lichtmess hell und klar zeigt noch viel Schnee fürwahr.
+188 | Lichtmess | 40 | 75 | extract-wander-3a.jsonl | Lichtmess helle, krigt de Schlaxer de Felle.
+192 | Lichtmess | 41 | 75 | extract-wander-3a.jsonl | Lichtmess im Klee, Ostern im Schnee.
+194 | Lichtmess | 42 | 75 | extract-wander-3a.jsonl | Lichtmess im Schnee; Palmtag im Klee.
+204 | Lichtmess | 47 | 75 | extract-wander-3a.jsonl | Lichtmess Sonnenschein bringt viel Schnee herein.
+219 | Lichtmess | 50 | 76 | extract-wander-3a.jsonl | Lichtmesse – Schneefresse.
+227 | Lichtmess | 52 | 76 | extract-wander-3a.jsonl | Lichtmessen hell, gerbt (schindet) dem Bauer das Fell, Lichtmessen dunkel, macht den Bauer zum Junker.
+239 | Lichtmess | 56 | 76 | extract-wander-3a.jsonl | Lichtmessen Stôt (Stoss) deit de ôlen Pagen den Dod.
+243 | Lichtmess | 57 | 76 | extract-wander-3a.jsonl | Lichtmiss, Winter gewiss.
+249 | Lichtmess | 58 | 76 | extract-wander-3a.jsonl | Mariä Lichtmess hell und klar, zeigt noch viel Schnee fürwahr.
+251 | Lichtmess | 59 | 76 | extract-wander-3a.jsonl | Marie Lechtmiss dunkel, wät't de hauge (hochwohnende) Bûr en Junker.
+253 | Lichtmess | 60 | 76 | extract-wander-3a.jsonl | Marie Lechtmiss hell und kloar giew en gut Flassjoar.
+263 | Lichtmess | 63 | 76 | extract-wander-3a.jsonl | Na Lechtmess trauet de Voss 't Is nich mehr.
+265 | Lichtmess | 64 | 76 | extract-wander-3a.jsonl | Nach Lichtmess ist es Aushalt, es sei warm oder kalt; die Tage werden lang und der Fuss bekommt seinen Gang.
+271 | Lichtmess | 66 | 76 | extract-wander-3a.jsonl | Scheint an Lichtmess die Sonne dem Pfaffen aufs Altar, so muss der Fuchs wieder sechs Wochen ins Loch.
+274 | Lichtmess | 67 | 76 | extract-wander-3a.jsonl | Scheint an Lichtmess die Sonne heiss, so kommt noch sehr viel Schnee und Eis.
+278 | Lichtmess | 68 | 76 | extract-wander-3a.jsonl | Scheint auf Lichtmess die Sonne auf den Mist, schliesse der Bauer das Futter in die Kist'.
+280 | Lichtmess | 69 | 76 | extract-wander-3a.jsonl | Scheint auf Lichtmess die Sonne froh, bewahr' der Wirth nur all sein Stroh.
+282 | Lichtmess | 70 | 76 | extract-wander-3a.jsonl | Sind um Lichtmess die Vögel feist, so rechne auf Schnee und Kälte dreist.
+284 | Lichtmess | 71 | 76 | extract-wander-3a.jsonl | So lange vor Lichtmess die Lerche singt, so lange schweigt sie nachher.
+288 | Lichtmess | 72 | 76 | extract-wander-3a.jsonl | To Lichtmösse geiht de Schnei pösse1.
+294 | Lichtmess | 74 | 76 | extract-wander-3a.jsonl | Uemme Lechtmisse is de Winter wisse.
+300 | Lichtmess | 76 | 76 | extract-wander-3a.jsonl | Vor und nach Lichtmess liegt der Schnee auf einem heissen Stein.
+302 | Lichtmess | 77 | 76 | extract-wander-3a.jsonl | Wann et up Lechtmissen is helle, sau is de Buer en Geselle; wenn et is dunkel, sau is der Buer en Junker.
+306 | Lichtmess | 78 | 76 | extract-wander-3a.jsonl | Wann man zu Liechtmess die Kertzen beim Grünen weyhet, so weyht man die Palmen beym Weissen.
+310 | Lichtmess | 79 | 76 | extract-wander-3a.jsonl | Wann 't up Lechtmiss hell is, wät't nachier köller, as 't west is.
+312 | Lichtmess | 80 | 76 | extract-wander-3a.jsonl | Wenn an Lichtmess der Wind ein Bund Stroh vom Berge weht, so darf der Schäfer nicht für Futter sorgen.
+314 | Lichtmess | 81 | 76 | extract-wander-3a.jsonl | Wenn an Lichtmess die Sonne sich findet ein, so ist noch viel Schnee in Winters Schrein.
+316 | Lichtmess | 82 | 76 | extract-wander-3a.jsonl | Wenn an Lichtmess Schneegestöber die Wege zuweht, weht es Futter darunter.
+318 | Lichtmess | 83 | 76 | extract-wander-3a.jsonl | Wenn Lichtmess die Dächer flenzen (weinen), wird im Jahr der Flachs bass glänzen.
+329 | Lichtmess | 85 | 77 | extract-wander-3a.jsonl | Wenn d' Liechtmess hell ist, gids fitz (zu) gern läär Ställ.
+331 | Lichtmess | 86 | 77 | extract-wander-3a.jsonl | Wenn Lichtmess die Sonne so lange scheint, dass ein Reiter sein Pferd satteln kann, dann dauert der Winter noch so lange, als er schon gedauert hat.
+333 | Lichtmess | 87 | 77 | extract-wander-3a.jsonl | Wenn Lechtmess is lecht; is de Bûr 'n Knecht.
+335 | Lichtmess | 88 | 77 | extract-wander-3a.jsonl | Wenn Lichtmess im Klee, ist Ostern im Schnee.
+339 | Lichtmess | 89 | 77 | extract-wander-3a.jsonl | Wenn Lichtmess kommt heran, ist's Ende mit der Schlittenbahn.
+341 | Lichtmess | 90 | 77 | extract-wander-3a.jsonl | Wenn Lichtmess trüb' und windstill war, so gibt's ein gutes Weinjahr.
+343 | Lichtmess | 91 | 77 | extract-wander-3a.jsonl | Wenn Lichtmess viel Schnee, so viel Heu, doch wenig Stroh und Faser.
+345 | Lichtmess | 92 | 77 | extract-wander-3a.jsonl | Wenn Lichtmessen hell und schön, will Winter noch nicht weiter gehn; steigt aber Regen zu Lichtmess nieder, dann kommt der Winter gewiss nicht wieder.
+347 | Lichtmess | 93 | 77 | extract-wander-3a.jsonl | Wenn um Lichtmess der Dachs noch im Loche bleibt, kommt späterhin noch Kälte.
+349 | Lichtmess | 94 | 77 | extract-wander-3a.jsonl | Wenn um Lichtmess die Sonne scheint, kommt arges Wetter und Heunoth.
+351 | Lichtmess | 95 | 77 | extract-wander-3a.jsonl | Wenn z' Liechtmäss d' Sunne-n-'em Pfarrer uff'em Altar i d' Cherze schynt, so muess der Wolf no sechs Wuche-n i d' Hühli.
+353 | Lichtmess | 96 | 77 | extract-wander-3a.jsonl | Wenn z' Liechtmäss der Bär über e Berg us g'seht, so muess er no sechs Wuche-n-i d' Hühli.
+355 | Lichtmess | 97 | 77 | extract-wander-3a.jsonl | Wenn zu Lichtmess die Sonne dem Pfaffen auf den Altar scheint, ist es noch sechs Wochen Winter.
+357 | Lichtmess | 98 | 77 | extract-wander-3a.jsonl | Wenn zu Lichtmessen der Bär seinen Schatten sieht, so kriecht er wieder sechs Wochen ins Loch.
+361 | Lichtmess | 99 | 77 | extract-wander-3a.jsonl | Wenn's an Lichtmess stürmt und schneit, ist der Frühling nicht mehr weit; ist es aber klar und hell, kommt der Lenz wol nicht so schnell.
+369 | Lichtmess | 100 | 77 | extract-wander-3a.jsonl | Wenn's an Lichtmess stürmt und tobt, der Bauer sich das Wetter lobt.
+371 | Lichtmess | 101 | 77 | extract-wander-3a.jsonl | Wenn's Lichtmess schneit, ist der Frühling nicht weit.
+382 | Lichtmess | 104 | 77 | extract-wander-3a.jsonl | Wie lange vor Lichtmess die Lerche singen will, so lange muss sie hernachmals schweigen still.
+384 | Lichtmess | 105 | 77 | extract-wander-3a.jsonl | Wyssi Lichtmess, grüeni Ostern.
+386 | Lichtmess | 106 | 77 | extract-wander-3a.jsonl | Zu Lichtmess sieht der Bauer lieber sein Weib auf der Bahr als den Himmel schön und klar.
+390 | Lichtmess | 107 | 77 | extract-wander-3a.jsonl | Zu Lichtmessen hat der Schäfer (Bauer) lieber den Wolf als die Sonne im Stall.
+402 | Lichtmesstag | 1 | 77 | extract-wander-3a.jsonl | Am Liachtmösstoag hoate' (heiter), troag' d' U'ress'n1 übe' d' Loate2; am Lichtmösstoag külb'3, thua d' U'ress'n hî, wo d'willst.
+410 | Lichtmesstag | 2 | 77 | extract-wander-3a.jsonl | Am Lichtmesstag sieht kaum der Bär 'nen Sonnenblick, kehrt er in seine Höhl' zurück.
+416 | Lichtmesstag | 4 | 77 | extract-wander-3a.jsonl | Scheint Lichtmesstag die Sonne klar, gibt's Spätfrost und kein fruchtbar Jahr.
+420 | Lichtmesstag | 5 | 77 | extract-wander-3a.jsonl | Scheint Lichtmesstag die Sonne klar, wird grösseres Eis, als vorher war; ist aber Regen und kein Sonnenblick, ist der Winter fort und kommt nicht zurück.
+424 | Lichtmesstag | 6 | 77 | extract-wander-3a.jsonl | Wenn es am Lichtmesstag schneit, so schneit es Blattern.
+426 | Lichtmesstag | 7 | 77 | extract-wander-3a.jsonl | Wenn es am Lichtmesstage recht dunkel ist, folgt ein fruchtbares Jahr.
+428 | Lichtmesstag | 8 | 77 | extract-wander-3a.jsonl | Wenn's auf den Lichtmesstag hell und schön ist, so bleibt der Dachs im Loche.
+438 | Lorenz | 1 | 131 | extract-wander-3a.jsonl | Der Lerenz1 sêcht än de Bàch.
+442 | Lorenz | 2 | 131 | extract-wander-3a.jsonl | Der Lorenz zündet gärn a.
+458 | Lorenz | 6 | 131 | extract-wander-3a.jsonl | Sanct-Lorenz hat d' Wetter verschrenzt (gebrochen).
+460 | Lorenz | 7 | 131 | extract-wander-3a.jsonl | Sankt Loarenz will a G'wenz1, hat e koa's (keins), aft (so) macht er oa's (eins).
+464 | Lorenz | 8 | 131 | extract-wander-3a.jsonl | Wenn Sanct-Lorenz das Haupt gut hält, dann wol auch schönes Wetter fällt.
+495 | Lucia | 4 | 138 | extract-wander-3a.jsonl | Wenn Luciä die Gans geht im Dreck, so geht sie am Christtag auf Eis.
+499 | Magdalena | 1 | 177 | extract-wander-3a.jsonl | Magdalein (22. Juli) knackt die Nüsse allein.
+503 | Magdalena | 2 | 177 | extract-wander-3a.jsonl | Magdalene weinet um ihren Herrn, drum regnet's an diesem Tage gern.
+505 | Magdalena | 3 | 177 | extract-wander-3a.jsonl | Magdalene weint (regnet) gerne.
+507 | Magdalena | 4 | 177 | extract-wander-3a.jsonl | Magdalenen fehlt's nicht an Thränen.
+512 | Magdalena | 5 | 177 | extract-wander-3a.jsonl | Sünte Magdalene frett (frisst) de Nüte allêne.
+514 | Magdalena | 6 | 177 | extract-wander-3a.jsonl | Sünte Magdalene pisset in de Nüete (Nüsse).
+516 | Magdalena | 7 | 177 | extract-wander-3a.jsonl | Sünte Magdeloine niemt dei Nüete miet hoime.
+522 | Mai | 1 | 186 | extract-wander-3a.jsonl | Auf nassen Mai kommt trockner Juni herbei.
+528 | Mai | 3 | 186 | extract-wander-3a.jsonl | Den Maien voll Wind begehrt das Bauerngesind.
+530 | Mai | 4 | 186 | extract-wander-3a.jsonl | Den Maien zwischen zweien.
+545 | Mai | 9 | 186 | extract-wander-3a.jsonl | Der Mai ist selten so gut, er bringt dem Zaunpfahl einen Hut (von Schnee).
+551 | Mai | 10 | 186 | extract-wander-3a.jsonl | Der Mai ist so verwegen und setzet noch ein Schneechen.
+553 | Mai | 11 | 186 | extract-wander-3a.jsonl | Der Mai kommt gezogen wie der November verflogen.
+557 | Mai | 12 | 186 | extract-wander-3a.jsonl | Der Mai kühl, der Brachmond nicht nass, füllet dem Landmann Speicher, Keller, Kasten und Fass.
+567 | Mai | 15 | 186 | extract-wander-3a.jsonl | Der May kühl, der Brachmond nass, die füllen Scheunen und Fass.
+577 | Mai | 18 | 186 | extract-wander-3a.jsonl | Des Maies Mitte hat für den Winter noch eine Hütte.
+581 | Mai | 20 | 186 | extract-wander-3a.jsonl | E Maai kiehl on naas fölld Scheier on Fass.
+583 | Mai | 21 | 186 | extract-wander-3a.jsonl | Ein feuchtwarmer Mai erzeugt viel Stroh und wenig Korn.
+585 | Mai | 22 | 186 | extract-wander-3a.jsonl | Ein heisser Mai ist des Todes Kanzlei.
+589 | Mai | 23 | 186 | extract-wander-3a.jsonl | Ein kalter Mai bringt keine böse Zeit.
+591 | Mai | 24 | 186 | extract-wander-3a.jsonl | Ein kühler Mai bringt Allerlei (Vielerlei).
+591 | Mai | 24 | 187 | extract-wander-3a.jsonl | Kühler Mai bringt allerlei.
+593 | Mai | 25 | 186 | extract-wander-3a.jsonl | Ein kühler Mai bringt Gras (Stroh) und Heu.
+597 | Mai | 26 | 186 | extract-wander-3a.jsonl | Ein kühler Mai, gut Geschrei.
+601 | Mai | 27 | 186 | extract-wander-3a.jsonl | Ein kühler Mai und nass dabei gibt viel und gutes Heu.
+603 | Mai | 28 | 186 | extract-wander-3a.jsonl | Ein kühler Mai wird hoch geacht't weil er schon vielen Nutzen bracht'.
+605 | Mai | 29 | 186 | extract-wander-3a.jsonl | Ein nasser Mai macht viel Geschrei und wenig Heu.
+619 | Mai | 33 | 187 | extract-wander-3a.jsonl | Es ist kein Mai so gut, er schneit dem Jäger (Schäfer) auf den Hut.
+633 | Mai | 37 | 187 | extract-wander-3a.jsonl | Gibt's im Mai der Nebel viel, fehlt's an Aepfel und Birnen zum Spiel.
+657 | Mai | 44 | 187 | extract-wander-3a.jsonl | Im Mai Regen und Kälte bringt reiche Ernte, Heu und Milch.
+661 | Mai | 45 | 187 | extract-wander-3a.jsonl | Im Mai regnet es Gras.
+665 | Mai | 46 | 187 | extract-wander-3a.jsonl | Im Mai soll dem Hirten der Sack vom Leibe faulen, dann wird gutes Jahr.
+669 | Mai | 47 | 187 | extract-wander-3a.jsonl | Im Mai wächst Brot und Heu.
+676 | Mai | 49 | 187 | extract-wander-3a.jsonl | Im Maien fällt der meiste und nach dem halben Mai der gesundeste Thau.
+700 | Mai | 54 | 187 | extract-wander-3a.jsonl | In der Mitte des Mai ist der Winter vorbei.
+704 | Mai | 55 | 187 | extract-wander-3a.jsonl | In 'n Mai verdröögt (vertrocknet) nischt.
+706 | Mai | 56 | 187 | extract-wander-3a.jsonl | Ist der Mai ein Gärtner, so ist er auch ein Ackerer.
+708 | Mai | 57 | 187 | extract-wander-3a.jsonl | Ist der Mey kühl und nass, thut der Brachmond auch das, und der Heumond ist nicht nass, so füllen sie die Söller und Fass.
+710 | Mai | 58 | 187 | extract-wander-3a.jsonl | Kalter Mai bringt Korn (Stroh) und Heu.
+712 | Mai | 59 | 187 | extract-wander-3a.jsonl | Kaule Mê giwt vêl Hê.
+722 | Mai | 61 | 187 | extract-wander-3a.jsonl | Kollen (kalter) Mai giff viel Heu.
+726 | Mai | 63 | 187 | extract-wander-3a.jsonl | Kühler Mai bringt allerlei, gut Geschrei, Gras und Heu.
+728 | Mai | 64 | 187 | extract-wander-3a.jsonl | Kühler Mai gibt guten Wein und vieles Heu.
+734 | Mai | 65 | 187 | extract-wander-3a.jsonl | Kühler Mai schad kein Ei.
+736 | Mai | 66 | 187 | extract-wander-3a.jsonl | Kühler Mai, viel Stroh und Heu.
+738 | Mai | 67 | 187 | extract-wander-3a.jsonl | Kühler Mai, voller Kasten.
+753 | Mai | 72 | 188 | extract-wander-3a.jsonl | Mai kalt un natt, füllt dem Bûre Schüre un Fatt.
+755 | Mai | 73 | 188 | extract-wander-3a.jsonl | Mai kiehl un Juni nass filt de Spycher an un d' Fass.
+757 | Mai | 74 | 188 | extract-wander-3a.jsonl | Mai kold un natt, füllt (de Bur) Sack un Fatt.
+759 | Mai | 75 | 188 | extract-wander-3a.jsonl | Mai kôlt un natt füllt Hûs, Keller, Schün un Fatt.
+763 | Mai | 76 | 188 | extract-wander-3a.jsonl | Mai kühl, Brach (oder: Juni) nass, füllt dem Bauer Scheune und Fass.
+765 | Mai | 77 | 188 | extract-wander-3a.jsonl | Mai kühl und nass füllt Keller, Boden und Fass.
+773 | Mai | 78 | 188 | extract-wander-3a.jsonl | Mai natt füllt Schünen un Vatt.
+777 | Mai | 79 | 188 | extract-wander-3a.jsonl | Mai nicht zu kalt und nicht zu nass füllt die Scheuer und das Fass.
+783 | Mai | 81 | 188 | extract-wander-3a.jsonl | Mai warm füllt dem Jahre den Darm.
+787 | Mai | 82 | 188 | extract-wander-3a.jsonl | Man mot den Mai sau nähmen as e kümt.
+791 | Mai | 83 | 188 | extract-wander-3a.jsonl | Man muss den May nemen wie (wann) er kommt und käme er zu Weihnacht.
+797 | Mai | 85 | 188 | extract-wander-3a.jsonl | Mê kühl un natt füllet Keller un Fatt.
+799 | Mai | 86 | 188 | extract-wander-3a.jsonl | Mer muss de Mä namme wiere felt.
+801 | Mai | 87 | 188 | extract-wander-3a.jsonl | Nasser Mai, volles Heu.
+803 | Mai | 88 | 188 | extract-wander-3a.jsonl | Trockner Mai, dürres Jahr.
+836 | Mai | 96 | 188 | extract-wander-3a.jsonl | Wenn am ersten Mai der Reif liegt offen, ist ein gutes Jahr zu hoffen.
+838 | Mai | 97 | 188 | extract-wander-3a.jsonl | Wenn am ersten Mai der Wald grünt, so ist an Jakobi die Ernte zu hoffen.
+840 | Mai | 98 | 188 | extract-wander-3a.jsonl | Wenn am ersten Mai Reif fällt, geräth die Frucht wohl.
+842 | Mai | 99 | 188 | extract-wander-3a.jsonl | Wenn der Mai ein Gärtner ist, so ist er auch ein Bauer.
+846 | Mai | 100 | 188 | extract-wander-3a.jsonl | Wenn im Mai der Wolf im Saatfeld liegt, die Last des Korns die Scheuer biegt.
+852 | Mai | 102 | 188 | extract-wander-3a.jsonl | Wenn im Mai die Laubfrösche knarren, magst du wol auf Regen harren.
+858 | Mai | 104 | 188 | extract-wander-3a.jsonl | Wenn's im Mai donnert, so riegelt's d' Erden.
+860 | Mai | 105 | 188 | extract-wander-3a.jsonl | Wenn's im Mai hagelt, so hagelt's jeden Monat.
+864 | Mai | 107 | 188 | extract-wander-3a.jsonl | Wenn't im Mai recht rägent, wart Joêr woll gesägent.
+866 | Mai | 108 | 188 | extract-wander-3a.jsonl | Wer im Mai die Saat sieht an, kehrt heim als ein betrübter Mann; wer im Juni geht hinaus, kehrt vergnügt nach Haus.
+874 | Mai | 111 | 188 | extract-wander-3a.jsonl | Will der Mai ein Gärtner sein, trägt er nicht in die Scheuern ein.
+888 | Margarethe | 1 | 243 | extract-wander-3a.jsonl | An Margarethen (13. Juli) Regen bringt den Nüssen keinen Segen.
+890 | Margarethe | 2 | 243 | extract-wander-3a.jsonl | Auf Margarethe Regen und Sturm bringt der Haselnuss den Wurm.
+892 | Margarethe | 3 | 243 | extract-wander-3a.jsonl | Bringt Margarethe Regen statt Sonnenschein, so kommt das Heu schlecht ein.
+894 | Margarethe | 4 | 243 | extract-wander-3a.jsonl | Bringt Margarethe Regenzeit, so verdirbt Most und Nuss weit und breit.
+900 | Margarethe | 7 | 243 | extract-wander-3a.jsonl | Gegen Margarethen und Jakoben (25. Juli) die stärksten Gewitter toben.
+902 | Margarethe | 8 | 243 | extract-wander-3a.jsonl | Margareth, die Wetterfrau.
+906 | Margarethe | 9 | 243 | extract-wander-3a.jsonl | Margarethe bringt den Flachs auf Beete.
+908 | Margarethe | 10 | 243 | extract-wander-3a.jsonl | Margarethe nass gibt für die Backen nur hohle (Hasel-)Nüsse zu knacken.
+910 | Margarethe | 11 | 243 | extract-wander-3a.jsonl | Margarethe und Jakobi bringen starke Gewitter.
+912 | Margarethe | 12 | 243 | extract-wander-3a.jsonl | Margarethen's Regen bring wenig Segen.
+914 | Margarethe | 13 | 243 | extract-wander-3a.jsonl | Margreite lätt us de Nüette (Nüsse) geneiten, Magdeleine (22. Juli) ietet se alleine.
+921 | Margarethe | 14 | 243 | extract-wander-3a.jsonl | Margreten deit sess Wêk heten of sess Wêk gêten
+927 | Margarethe | 16 | 243 | extract-wander-3a.jsonl | Regnet es an Sanct-Margareth, die Nuss schlecht geräth.
+929 | Margarethe | 17 | 243 | extract-wander-3a.jsonl | Sanct-Margret pisst in de Nöt.
+939 | Margarethe | 19 | 243 | extract-wander-3a.jsonl | Wann Margrêt pesst en de Nöss1, dann gerôden se schläeg.
+944 | Margarethe | 20 | 243 | extract-wander-3a.jsonl | Wenn auf Margarethe Regen fallt ins Laub, so fallen die Wallnüsse ab und die Haselnüsse werden taub.
+946 | Margarethe | 21 | 243 | extract-wander-3a.jsonl | Wenn Margarethe pisst, misräth die welsch' und Haselnuss.
+954 | Maria | 1 | 244 | extract-wander-3a.jsonl | An Maria Verkündigung (25. März) geht unsere liebe Frau mit einem brennenden Scheit unter der Erde hin.
+958 | Maria | 2 | 244 | extract-wander-3a.jsonl | An Mariä Verkündung kehrt der Storch zurück mit Vespermündung (Vesperbrot).
+962 | Maria | 4 | 244 | extract-wander-3a.jsonl | Auf Mariä Lichtmess haben wir den Winter gewiss.
+964 | Maria | 5 | 244 | extract-wander-3a.jsonl | Bringt Mariä Himmelfahrt (15. Aug.) Sonnenschein, so gibt es heuer guten Wein.
+966 | Maria | 6 | 244 | extract-wander-3a.jsonl | Bringt Mariä Reinigung Sonnenschein, wird die Kälte hernach noch grösser sein.
+972 | Maria | 8 | 244 | extract-wander-3a.jsonl | Is det Marien gries, denn lohnt der Weit (Weizen) et Ries (Reis).
+974 | Maria | 9 | 244 | extract-wander-3a.jsonl | Ist's Marien schön und hell, kommt viel Obst in alle Fäll'.
+976 | Maria | 10 | 244 | extract-wander-3a.jsonl | Ist's Marien (Verkündigung) schön und rein, wird das Jahr sehr fruchtbar sein.
+980 | Maria | 11 | 244 | extract-wander-3a.jsonl | Ist's vor Maria Magdalein trocken mit wenig Sonnenschein, so wird das Korn recht wichtig sein.
+989 | Maria | 14 | 244 | extract-wander-3a.jsonl | Maria breitet die Schürze über den Lein.
+993 | Maria | 15 | 244 | extract-wander-3a.jsonl | Maria G'bort, Pau'r sê fort.
+995 | Maria | 16 | 244 | extract-wander-3a.jsonl | Maria G'bort zîn d' Schwoalma fort.
+1003 | Maria | 19 | 244 | extract-wander-3a.jsonl | Mariä Geburt jagt alle Schwalben (auch: zieht der Vogel) fort.
+1007 | Maria | 20 | 244 | extract-wander-3a.jsonl | Maria Geburt jagt die Schwalben und die Studenten fort.
+1009 | Maria | 21 | 244 | extract-wander-3a.jsonl | Maria Geburt trecken die Swâlkes furt.
+1013 | Maria | 22 | 244 | extract-wander-3a.jsonl | Mariä Geburt ziehen die Störche furt.
+1019 | Maria | 24 | 244 | extract-wander-3a.jsonl | Maria hete ick, dat Wedder verdriewe ick.
+1023 | Maria | 25 | 244 | extract-wander-3a.jsonl | Mariä Himmelfahrt Sonnenschein bringt guten Wein.
+1027 | Maria | 26 | 244 | extract-wander-3a.jsonl | Maria Lichtmäss äss der Wäinjter gewäss.
+1029 | Maria | 27 | 244 | extract-wander-3a.jsonl | Mariä Lichtmess (2. Febr.) hell und klar, zeigt noch viel Schnee fürwahr.
+1031 | Maria | 28 | 244 | extract-wander-3a.jsonl | Maria Rînjunk schîn unt häl, bräinjd Ubst genag än aler Fäl.
+1035 | Maria | 30 | 244 | extract-wander-3a.jsonl | Maria Verkündigung (25. März) bläst das Licht aus, Sanct-Michael (29. Sept.) zündet er wieder an.
+1037 | Maria | 31 | 244 | extract-wander-3a.jsonl | Maria Verkündigung bringt die Schwalben wieder.
+1039 | Maria | 32 | 244 | extract-wander-3a.jsonl | Maria Verkündigung nimmt die liegenden Reben auf.
+1047 | Maria | 34 | 244 | extract-wander-3a.jsonl | Maria zieht die bedeckten Reben auf und nimmt den leichten Frost in Kauf.
+1051 | Maria | 35 | 244 | extract-wander-3a.jsonl | Mariens Himmelfahrt (15. August) klaren Sonnenschein bringt gewöhnlich guten (oder: bringt vieles Obst und guten) Wein.
+1053 | Maria | 36 | 244 | extract-wander-3a.jsonl | So lange vor Marien die Mücken (Bienen) sich zeigen, müssen sie nachher wieder schweigen.
+1060 | Maria | 37 | 245 | extract-wander-3a.jsonl | So viel Tage vor Maria Verkündigung die Frösche quaken, so viel Wochen danach müssen sie schweigen.
+1066 | Maria | 40 | 245 | extract-wander-3a.jsonl | Wenn Maria heimsucht auf nassen Wegen, so folgen vierzig Tage Regen.
+1068 | Maria | 41 | 245 | extract-wander-3a.jsonl | Wenn Marien wird verkündet, die Schwalbe sich wieder findet.
+1070 | Maria | 42 | 245 | extract-wander-3a.jsonl | Wenn sich Maria beschlumpert, wenn sie übers Gebirge geht, so regnet es sechs Wochen.
+1072 | Maria | 43 | 245 | extract-wander-3a.jsonl | Wenn's a Maria Opferig (21. Nov.) so schön Wätter isch, 'ass d' Imbi flüge, so isch's nöchst' Johr es Hunggjohr.
+1074 | Maria | 44 | 245 | extract-wander-3a.jsonl | Wenn's an Maria Heimsuchung (2. Juli) regnet, regnet es vierzig Tage nacheinander.
+1076 | Maria | 45 | 245 | extract-wander-3a.jsonl | Wenn's an Maria Verkündigung schön ist, haben drei schartner Bauern kaum an einem Tische Platz; ist's grob (unfreundlich), schmiegen sich ihrer dreizehn leicht zusammen.
+1080 | Maria | 46 | 245 | extract-wander-3a.jsonl | Wenn's zu Maria Heimsuchung regnet, so regnet es lauter Hâr (Flachs), und wenn man'n auf Stein erbaut hätt'.
+1082 | Maria | 47 | 245 | extract-wander-3a.jsonl | Wenn's zu Maria (Heimsuchung) regnen mag, so regnet's auch noch manchen Tag.
+1090 | Maria | 51 | 245 | extract-wander-3a.jsonl | Wie Maria über das Gebirge geht (2. Juli), so kehrt sie (nach sechs Wochen) wieder zurück.
+1096 | Maria | 53 | 245 | extract-wander-3a.jsonl | Z' Maria Verkündigung kemant d' Schwalim widerum.
+1110 | Maria | 53 | 245 | extract-wander-3a.jsonl | Marie beschlumpert sich gern.
+1116 | Markus | 1 | 248 | extract-wander-3a.jsonl | Gibt's an Markus (25. April) Sonnenschein, so bekommt man guten Wein.
+1118 | Markus | 2 | 248 | extract-wander-3a.jsonl | Ist's vor Markus warm, friert man nachher bis in den Darm.
+1120 | Markus | 3 | 248 | extract-wander-3a.jsonl | Sanct Markus Kornähren bringen muss.
+1124 | Markus | 4 | 248 | extract-wander-3a.jsonl | So lange vor Markus die Frösche quaken, so lange müssen sie hernach schweigen.
+1126 | Markus | 5 | 248 | extract-wander-3a.jsonl | Wenn an Markus die dritten Buchen grünen, so will er mit einem guten Jahr dienen.
+1128 | Markus | 6 | 248 | extract-wander-3a.jsonl | Wenn auf Markus eine Krähe sich ins Korn verbirgt, auf Maitag ein Wolf darin liegt, die Last des Korns die Scheuer biegt.
+1143 | Martin | 1 | 250 | extract-wander-3a.jsonl | An Martini (10. Nov.) Sonnenschein tritt ein kalter Winter ein.
+1147 | Martin | 3 | 250 | extract-wander-3a.jsonl | Auf Sanct Martin kommt der Winter.
+1151 | Martin | 4 | 250 | extract-wander-3a.jsonl | Bleibt vor Martin Schnee schon liegen, wird man gelinden Winter kriegen.
+1165 | Martin | 8 | 250 | extract-wander-3a.jsonl | Giet et vör Sünte Märten starken Fuorst, dann wärt de Winter gelinne.
+1179 | Martin | 13 | 250 | extract-wander-3a.jsonl | Ist es um Martini trüb', wird der Winter auch nicht lieb.
+1181 | Martin | 14 | 250 | extract-wander-3a.jsonl | Ist Martin trocken und kalt, im Winter die Kälte nicht lang anhalt.
+1183 | Martin | 15 | 250 | extract-wander-3a.jsonl | Ist Martini nass und kalt, kommt die Frucht zur Theurung bald.
+1185 | Martin | 16 | 250 | extract-wander-3a.jsonl | Ist um Martin der Baum schon kahl, macht der Winter keine Qual.
+1187 | Martin | 17 | 250 | extract-wander-3a.jsonl | Ist vor Sanct Martin starker Frost, dann wird der Winter gelind.
+1189 | Martin | 18 | 250 | extract-wander-3a.jsonl | Ist zu Martini das Laub noch nicht von den Bäumen und Reben gefallen, dann soll ein strenger Winter folgen.
+1191 | Martin | 19 | 250 | extract-wander-3a.jsonl | Ist's an Martini trübe, so wird ein leidlicher, ist's aber hell, ein kalter Winter folgen.
+1198 | Martin | 21 | 250 | extract-wander-3a.jsonl | Kommt Sanct Martin mit Winterkält', ist's gut, wenn bald ein Schnee einfällt.
+1208 | Martin | 25 | 250 | extract-wander-3a.jsonl | Martini Eis, Weihnachten Scheiss.
+1210 | Martin | 26 | 250 | extract-wander-3a.jsonl | Martini zeigt die Witterung auf den ganzen Winter an.
+1212 | Martin | 27 | 250 | extract-wander-3a.jsonl | Martinke fröst't, Kathrinke pösst.
+1216 | Martin | 29 | 250 | extract-wander-3a.jsonl | Nach Martini scherzt der Winter nicht.
+1220 | Martin | 30 | 250 | extract-wander-3a.jsonl | Nebliger Martin, Winter gelind; heller Martin, Winter streng.
+1238 | Martin | 36 | 250 | extract-wander-3a.jsonl | Sanct Martin macht Feuer im Kamin.
+1240 | Martin | 37 | 250 | extract-wander-3a.jsonl | Sanct Martin macht Feuer ins Kamin; dann, o Mädel, greif' zum Rädel.
+1244 | Martin | 38 | 250 | extract-wander-3a.jsonl | Sanct Martin Miss is de Winter wiss.
+1246 | Martin | 39 | 250 | extract-wander-3a.jsonl | Sanct Martin setzt sich schon mit Dank am warmen Ofen auf die Bank.
+1252 | Martin | 41 | 250 | extract-wander-3a.jsonl | Sanct Martin weiss nichts mehr von heiss.
+1254 | Martin | 42 | 250 | extract-wander-3a.jsonl | Sanct Martins breckt dat Is, man find he gên, so mâkt he ên.
+1265 | Martin | 44 | 251 | extract-wander-3a.jsonl | Steht an Martin noch das Laub, gar manches wird des Winters Raub.
+1267 | Martin | 45 | 251 | extract-wander-3a.jsonl | Sünne Martin Füer int Kamin.
+1273 | Martin | 47 | 251 | extract-wander-3a.jsonl | Um Sanct Martin ist der Schnee auf dem Kamin.
+1283 | Martin | 50 | 251 | extract-wander-3a.jsonl | Wenn auf Martini Nebel sind, so wird der Winter lind.
+1285 | Martin | 51 | 251 | extract-wander-3a.jsonl | Wenn auf Martini Regen fällt, ist's mit dem Weizen schlimm bestellt.
+1287 | Martin | 52 | 251 | extract-wander-3a.jsonl | Wenn Martini Nöbel findt, wird da Winta ganz gelind.
+1291 | Martin | 54 | 251 | extract-wander-3a.jsonl | Wenn um alt Martini1 nasses Wetter ist, folgt ein unbeständiger, ist helles Wetter, ein harter Winter.
+1295 | Martin | 55 | 251 | extract-wander-3a.jsonl | Wenn vor Martini die Gans auf dem Eise ausglitscht, kann sie sich nach Sanct Martin ins Wasser tauchen.
+1297 | Martin | 56 | 251 | extract-wander-3a.jsonl | Wenn zu Martini die Gäns' auf dem Eis stehn, so müssen sie zu Weihnacht im Kothe gehn.
+1299 | Martin | 57 | 251 | extract-wander-3a.jsonl | Wenn zu Martini die Gans geht auf Eis, so geht das Christkind auf Dreck.
+1301 | Martin | 58 | 251 | extract-wander-3a.jsonl | Wenn's vor Martini g'frürt, 'ass 's Ysch e Gans treit, so isch der Winter verfrore.
+1309 | Martin | 60 | 251 | extract-wander-3a.jsonl | Zu Martin kommt der Winter auf einem Schimmel geritten.
+1319 | Martin | 60 | 251 | extract-wander-3a.jsonl | Der Marti will syn Esel heue.
+1323 | Martin | 60 | 251 | extract-wander-3a.jsonl | Der Martin kommt auf dem Schimmel geritten.
+1358 | Martinstag | 4 | 252 | extract-wander-3a.jsonl | Wenn am Martinitag die Wagengleise auf der Strasse von Wasser überlaufen, so laufen am Herbst die Zuber von Wein über.
+1362 | Martinstag | 5 | 252 | extract-wander-3a.jsonl | Wenn am Martinstage Wind ist, fehlt's im ganzen Jahre nicht daran.
+1364 | Martinstag | 6 | 252 | extract-wander-3a.jsonl | Wenn der Martinstag trübe oder regnerisch ist, so folgt ein unbeständiger, ist er hell, ein harter Winter.
+1371 | März | 1 | 253 | extract-wander-3a.jsonl | Aem März wirt der Schni madig.
+1373 | März | 2 | 253 | extract-wander-3a.jsonl | Aes der Mierz hîs ug drêch, se môcht hie de Gebouer rech.
+1375 | März | 3 | 253 | extract-wander-3a.jsonl | Auf einen freundlichen März folgt ein freundlicher April.
+1383 | März | 7 | 253 | extract-wander-3a.jsonl | Da März mue' s' Holz gefr'n bis ön Kên, eh mag nöd Sum'a we'n.
+1385 | März | 8 | 253 | extract-wander-3a.jsonl | De Märt röhrt de Stêrt.
+1399 | März | 14 | 253 | extract-wander-3a.jsonl | De Merz is der Lammer Scherz.
+1405 | März | 16 | 253 | extract-wander-3a.jsonl | De sik wahrt vör Mârzens Sünn un Aprils Wind, de is un bliv en schön Kind.
+1409 | März | 18 | 253 | extract-wander-3a.jsonl | Den März fürcht' ich im Januar, im Januar den März fürwahr.
+1415 | März | 19 | 253 | extract-wander-3a.jsonl | Der arge März hat ein böses Herz, alte Weiber schlägt er auf den Perz und lässt den Bauern greifen nach dem Sterz.
+1419 | März | 20 | 253 | extract-wander-3a.jsonl | Der böse März hat ein arges Herz.
+1421 | März | 21 | 253 | extract-wander-3a.jsonl | Der März bricht der Kuh das Herz.
+1423 | März | 22 | 253 | extract-wander-3a.jsonl | Der März greift dem Winter ans Herz.
+1425 | März | 23 | 253 | extract-wander-3a.jsonl | Der März hat Gift im Sterz.
+1436 | März | 26 | 253 | extract-wander-3a.jsonl | Der März kriet (kriegt) en Pfluck bein Sterz, der April hält en widder still.
+1444 | März | 28 | 253 | extract-wander-3a.jsonl | Der März rührt den Sterz, der April thut, was er will.
+1450 | März | 30 | 253 | extract-wander-3a.jsonl | Der März schött de Stääz, der Aprell deit, watte well.
+1452 | März | 31 | 253 | extract-wander-3a.jsonl | Der März schüttelt den Sterz.
+1454 | März | 32 | 253 | extract-wander-3a.jsonl | Der März soll komme es wie ein Wolf und gehen wie ein Lamm.
+1458 | März | 33 | 253 | extract-wander-3a.jsonl | Der März treibt seinen Scherz.
+1462 | März | 34 | 253 | extract-wander-3a.jsonl | Der März versteht keinen Scherz.
+1466 | März | 35 | 253 | extract-wander-3a.jsonl | Der März zu Anfang oder zu End' seine Gifte send't.
+1489 | März | 43 | 254 | extract-wander-3a.jsonl | Drögen (trocken) Mêrt, natte April un kolde Mei füllt Schüer un Keller un bringt gôd Heu.
+1497 | März | 44 | 254 | extract-wander-3a.jsonl | Ein feuchter (fauler, nasser) Mertz ist der Bawren Schmertz.
+1501 | März | 45 | 254 | extract-wander-3a.jsonl | Ein grüner März bringt selten etwas Gutes.
+1501 | März | 45 | 254 | extract-wander-3a.jsonl | Grüner März bringt selten etwas Gutes.
+1507 | März | 47 | 254 | extract-wander-3a.jsonl | Ein März fein treug', April wohl nass, das füllt den Kornsack und das Fass.
+1509 | März | 48 | 254 | extract-wander-3a.jsonl | Ein trockener März und ein nasser April ist der Bauern Will'.
+1515 | März | 49 | 254 | extract-wander-3a.jsonl | Es ist kein März so gut, er setzt dem Zaun einen Hut.
+1519 | März | 50 | 254 | extract-wander-3a.jsonl | Geht der März ein wie ein Stier, geht er aus wie ein Lampl; geht er ein wie ein Lampl, geht er aus wie ein Stier.
+1529 | März | 53 | 254 | extract-wander-3a.jsonl | Hat der März viel Wind und der April viel Regen, so folgt ein schöner Mai zum Segen.
+1531 | März | 54 | 254 | extract-wander-3a.jsonl | Heitrer März erfreut des Landmanns Herz.
+1534 | März | 55 | 254 | extract-wander-3a.jsonl | Hell und heiter der März ganz, der April im Schwanz.
+1540 | März | 58 | 254 | extract-wander-3a.jsonl | Im März soll es so kalt sein, dass es dem Raben seine Eier ausgefriert.
+1548 | März | 61 | 254 | extract-wander-3a.jsonl | Im März Thau, um Pfingsten Reif, im August ein Nebelstreif.
+1550 | März | 62 | 254 | extract-wander-3a.jsonl | Im März viel Nebel, viel Gewitter im Sommer.
+1554 | März | 64 | 254 | extract-wander-3a.jsonl | Im Märzen Staub, im April Kath, das hilft der schwachen Wintersaat.
+1560 | März | 66 | 254 | extract-wander-3a.jsonl | Im Merze Thau, im Meie kris.
+1564 | März | 68 | 254 | extract-wander-3a.jsonl | Innehaltender März ist Gold werth.
+1566 | März | 69 | 254 | extract-wander-3a.jsonl | Ist der März neblig, kommen viel Hochwetter.
+1578 | März | 74 | 254 | extract-wander-3a.jsonl | Märten spâk (trocken), giwt Roggen in de Sack.
+1580 | März | 75 | 254 | extract-wander-3a.jsonl | März, dar du Schnee rausschlärzt, un de April tutt a noch wosser will.
+1584 | März | 77 | 254 | extract-wander-3a.jsonl | März hät 't Gebent un Nähment.
+1588 | März | 78 | 254 | extract-wander-3a.jsonl | März in der Blum', Sommer ohne Thau, trocknet die Felder, dörret die Au.
+1590 | März | 79 | 254 | extract-wander-3a.jsonl | März in der Blum' und Sommer ohne Thau, dess wird man am Ende nicht frauh.
+1592 | März | 80 | 254 | extract-wander-3a.jsonl | März ist der Lämmer Scherz, April (Aprel) treibt sie wieder in die Still' (Ställ).
+1594 | März | 81 | 254 | extract-wander-3a.jsonl | März muss der Bauer den Pflug sterz, April jägt er'n widder hinner de Hell.
+1601 | März | 82 | 255 | extract-wander-3a.jsonl | März nicht zu trocken und nicht zu nass, füllt den Bauern Kisten und Fass.
+1603 | März | 83 | 255 | extract-wander-3a.jsonl | März Pake (Thau), April Nate (Nässe, Regen), Mai von beiden giwt gudde Hau (Hut, Viehweide) un Weiden.
+1605 | März | 84 | 255 | extract-wander-3a.jsonl | März spricht zum Februar, würde mir so viel Macht wie dir gebühren, macht' ich das Kalb in der Kuh erfrieren.
+1607 | März | 85 | 255 | extract-wander-3a.jsonl | März trocken, April nass, Mai kühl, gibt in Scheuern, Kellern, Schoppen viel.
+1609 | März | 86 | 255 | extract-wander-3a.jsonl | März trocken, April nass, Mai lustig, von beiden was, bringt Korn in'n Sack und Wein ins Fass.
+1611 | März | 87 | 255 | extract-wander-3a.jsonl | März un April un Mai, sind's dröög un kolt all dree, un de Juni brengt dänn waarm'n Rägen, dät bedüüd't en grôden Gottessegen.
+1613 | März | 88 | 255 | extract-wander-3a.jsonl | Märzen seer (soär) ist Roggen schmeer (schmoär).
+1615 | März | 89 | 255 | extract-wander-3a.jsonl | Nasser März ist Bauernschmerz.
+1617 | März | 90 | 255 | extract-wander-3a.jsonl | Nimmt der März den Pflug beim Sterz, so hält April ihn wieder still.
+1621 | März | 92 | 255 | extract-wander-3a.jsonl | Schöner März macht den Bauern Schmerz.
+1623 | März | 93 | 255 | extract-wander-3a.jsonl | Sind März und April zu trocken und licht, so geräth das Futter nicht.
+1625 | März | 94 | 255 | extract-wander-3a.jsonl | So viel im Märzen Nebel steigen, so viel im Sommer sich Wetter zeigen.
+1627 | März | 95 | 255 | extract-wander-3a.jsonl | So weit herab es im März biechtet1, so weit herab schneit's im Mai.
+1631 | März | 96 | 255 | extract-wander-3a.jsonl | Staubiger März bringt viel Roggen und Weizen.
+1633 | März | 97 | 255 | extract-wander-3a.jsonl | Trockener März, feuchter April, Mai kühl und nass, füllt den Leuten Speicher und Fass.
+1637 | März | 98 | 255 | extract-wander-3a.jsonl | Trockener März füllt die Keller.
+1641 | März | 99 | 255 | extract-wander-3a.jsonl | Trockener März, nasser April und kühler Mai füllen den Boden und geben brav Heu.
+1643 | März | 100 | 255 | extract-wander-3a.jsonl | Trockener März und feuchter April thut dem Landmann nach seinem Will'.
+1645 | März | 101 | 255 | extract-wander-3a.jsonl | Truckener Mertz, feuchter April, May kühl vnd nass füllet den Leuten Speicher vnd Fass (oder: ist des Bauern Will').
+1651 | März | 102 | 255 | extract-wander-3a.jsonl | Truckner Mertz, nasser April, kühler May machen ein guts Geschrey.
+1653 | März | 103 | 255 | extract-wander-3a.jsonl | Truckner Mertz, nasser Aprill, kühler Mey füllet Keller vnd Kasten vnd macht viel Hew.
+1680 | März | 111 | 255 | extract-wander-3a.jsonl | Wenn de März spaket un de Mai natet, so bedüt (giwt) et ên gôd Johr.
+1682 | März | 112 | 255 | extract-wander-3a.jsonl | Wenn der März gar nass und regnerisch ist, folgt selten ein gutes Jahr.
+1690 | März | 114 | 255 | extract-wander-3a.jsonl | Wenn der März und April zu trocken und zu licht, so geräth das Futter nicht.
+1692 | März | 115 | 255 | extract-wander-3a.jsonl | Wenn der März Wind bringt und der April Regen streut, so folgt ein Mai, der das Herz erfreut.
+1694 | März | 116 | 255 | extract-wander-3a.jsonl | Wenn draussen stürmet der März, blüht drinnen das Herz.
+1696 | März | 117 | 255 | extract-wander-3a.jsonl | Wenn eine-n-im Merze mit eme Sack voll Schnee über e Rogge-n-acher geit, so g'seht me wo-n er düre gange-n-isch.
+1698 | März | 118 | 255 | extract-wander-3a.jsonl | Wenn es im März donnert, gibt es ein fruchtbar Jahr.
+1704 | März | 120 | 255 | extract-wander-3a.jsonl | Wenn im März der Kukuk schreit, der Storch klappert und die wilde Gans zieht ins Land, so gibt's einen Frühling im Hochzeitsband.
+1706 | März | 121 | 255 | extract-wander-3a.jsonl | Wenn im März fallen die Flocken, wird sich der Hopfen bestocken.
+1708 | März | 122 | 255 | extract-wander-3a.jsonl | Wenn im März ist Mückenspiel, so sterben der Schafe viel.
+1710 | März | 123 | 255 | extract-wander-3a.jsonl | Wenn im März viel Nebel fallen, im Sommer viel Gewitter schallen.
+1712 | März | 124 | 255 | extract-wander-3a.jsonl | Wenn man im März in einem Sieb Schnee über die Saaten trägt, so sieht man es in der Ernte noch.
+1714 | März | 125 | 255 | extract-wander-3a.jsonl | Wenn's donnert in den März hinein, wird der Roggen gut gedeihn.
+1718 | März | 126 | 255 | extract-wander-3a.jsonl | Wenn's im März biechtet, so schneit's im Mai.
+1720 | März | 127 | 255 | extract-wander-3a.jsonl | Wenn's im März schneit, so sitzt der Senne auf der Horst ob und isst Weissbrot.
+1722 | März | 128 | 255 | extract-wander-3a.jsonl | Wenn's im Märzen donnern thut, ist's zur Fruchtbarkeit recht gut.
+1729 | März | 129 | 256 | extract-wander-3a.jsonl | Wenn's im Märzen donnert, wird's im April (Maien) schneien.
+1741 | März | 133 | 256 | extract-wander-3a.jsonl | Wie de Merz de Tolder1 föndt, so lod er d' Worza.
+1745 | März | 134 | 256 | extract-wander-3a.jsonl | Wie der März den Wald trifft, so verlässt er ihn.
+1747 | März | 135 | 256 | extract-wander-3a.jsonl | Wie der März die Bach findet, so verlässt er sie.
+1749 | März | 136 | 256 | extract-wander-3a.jsonl | Wie der März, so ist der ganze Sommer.
+1751 | März | 137 | 256 | extract-wander-3a.jsonl | Wie viel im Märzen Thau vom Himmel steigen, so viel Reife sich nach Ostern zeigen, und so viel Nebel im Augstmond kommen, was du merken magst zu deinem Frommen.
+1753 | März | 138 | 256 | extract-wander-3a.jsonl | Wie's im März regnet, wird's im Juni wieder regnen.
+1755 | März | 139 | 256 | extract-wander-3a.jsonl | Windiger und dürrer März, nasser April, Mai windig und zwischen beiden macht gutes Jahr und Weiden.
+1763 | Matthäus | 1 | 262 | extract-wander-3a.jsonl | An Matthäi (21. Sept.) die Mütz' über die Ohren zieh'.
+1769 | Matthäus | 3 | 262 | extract-wander-3a.jsonl | Hat Matthäus1 der Evangelist schön Wetter im Haus, so hält es noch vier Wochen aus.
+1777 | Matthäus | 4 | 263 | extract-wander-3a.jsonl | Ist an Matthäus Sonnenschein, gibt es nächstes Jahr viel Wein.
+1781 | Matthäus | 5 | 263 | extract-wander-3a.jsonl | Ist Matthäi hell und klar, hoff' auf viel Wein im nächsten Jahr.
+1783 | Matthäus | 6 | 263 | extract-wander-3a.jsonl | Ist Matthäus hell und klar, gute Zeiten bringt's fürwahr.
+1785 | Matthäus | 7 | 263 | extract-wander-3a.jsonl | Ist Matthäus schön, wird's noch also vier Wochen gehn.
+1787 | Matthäus | 8 | 263 | extract-wander-3a.jsonl | Matthäus hell und klar bringt guten Wein im nächsten Jahr.
+1791 | Matthäus | 10 | 263 | extract-wander-3a.jsonl | Matthäus packt die Bienen ein.
+1803 | Matthäus | 13 | 263 | extract-wander-3a.jsonl | Wenn Matthäus weint statt lacht, er aus dem Weine Essig macht.
+1807 | Matthäus | 15 | 263 | extract-wander-3a.jsonl | Wie es Matthäus treibt, so es vier Wochen bleibt.
+1821 | Matthias | 1 | 263 | extract-wander-3a.jsonl | An Sanct Mattheis geht kein Fuchs mehr übers Eis.
+1823 | Matthias | 2 | 263 | extract-wander-3a.jsonl | An Sanct Mattheis trinkt die Lerch' aus'm Gleis.
+1825 | Matthias | 3 | 263 | extract-wander-3a.jsonl | An Sanct Matthias (24. Febr.) erste Frühlingshoffhung.
+1827 | Matthias | 4 | 263 | extract-wander-3a.jsonl | Hat Mattheis seine Hacke verloren, wird Joseph das Eis durchbohren.
+1829 | Matthias | 5 | 263 | extract-wander-3a.jsonl | Heute schliesst Matthias die Erde auf oder zu.
+1831 | Matthias | 6 | 263 | extract-wander-3a.jsonl | Ist Matthias schön, so darf man alle Scherhaufen anbauen.
+1835 | Matthias | 7 | 263 | extract-wander-3a.jsonl | Ist Sanct Matthias kalt, so hat die Kälte Halt.
+1839 | Matthias | 8 | 263 | extract-wander-3a.jsonl | Maddtheis michd Eis oder bricht Eis.
+1856 | Matthias | 12 | 263 | extract-wander-3a.jsonl | Mattheis bricht all Eis, findt er keins, so macht er eins.
+1862 | Matthias | 13 | 263 | extract-wander-3a.jsonl | Matthis bricket Is.
+1866 | Matthias | 14 | 263 | extract-wander-3a.jsonl | Nach Mattheis geht kein Fuchs mehr übers Eis.
+1868 | Matthias | 15 | 263 | extract-wander-3a.jsonl | Sanct Mattheis macht oder bricht Eis.
+1870 | Matthias | 16 | 263 | extract-wander-3a.jsonl | Sanct Mattheis wirft 'nen heissen Stein ins Eis.
+1876 | Matthias | 17 | 263 | extract-wander-3a.jsonl | Sanct Matthias hab' ich lieb, er gibt dem Baum den Trieb.
+1880 | Matthias | 18 | 263 | extract-wander-3a.jsonl | Sanct Matthias reisst die Brücken ein oder baut sie.
+1882 | Matthias | 19 | 263 | extract-wander-3a.jsonl | Schneit's an Sanct Mathis, so schneit's an sieben e dreissg.
+1884 | Matthias | 20 | 263 | extract-wander-3a.jsonl | Sünte Matthîs brekt dat Îs.
+1886 | Matthias | 21 | 263 | extract-wander-3a.jsonl | Tritt Matthias stürmisch ein, wird's bis Ostern Winter sein.
+1894 | Medardus | 1 | 291 | extract-wander-3a.jsonl | Auf Medard (8. Juni) wird der Flachs wie ein Haar.
+1896 | Medardus | 2 | 291 | extract-wander-3a.jsonl | Der Medardus pischt än de Bâch.
+1898 | Medardus | 3 | 291 | extract-wander-3a.jsonl | Ist es an Medardi kühl, so bleibt es so in der Ernte.
+1900 | Medardus | 4 | 291 | extract-wander-3a.jsonl | Macht Medardus nass, so regnet es ohn' Unterlass.
+1902 | Medardus | 5 | 291 | extract-wander-3a.jsonl | Medardi Regen, gibt der Gerste keinen Segen.
+1904 | Medardus | 6 | 291 | extract-wander-3a.jsonl | Medardus bringt keinen Frost mehr, der den Früchten (dem Weinstock) gefährlich war'.
+1906 | Medardus | 7 | 291 | extract-wander-3a.jsonl | Medardus Gairste kompt alltît in Huses Fairste.
+1908 | Medardus | 8 | 291 | extract-wander-3a.jsonl | Rênd ed um Medardus, se rênd et nôch firzig Dâg.
+1910 | Medardus | 9 | 291 | extract-wander-3a.jsonl | Sanct Medard keinen Regen trag', es regnet sonst wol vierzehn (vierzig) Tag' und mehr, wer's glauben mag.
+1914 | Medardus | 10 | 291 | extract-wander-3a.jsonl | Sanct Medardus gibt den Wein, so wie ist sein Wetterlein.
+1916 | Medardus | 11 | 291 | extract-wander-3a.jsonl | Up Medardus Riegen brenk de Gierste kînen Siegen.
+1918 | Medardus | 12 | 291 | extract-wander-3a.jsonl | Wann et op Medardus rähnt1, sich der Wingbôer2 krüz un besähnt3.
+1928 | Medardus | 13 | 291 | extract-wander-3a.jsonl | Was Sanct Medardus für Wetter hält, solch Wetter in die Ernte fällt.
+1932 | Medardus | 14 | 291 | extract-wander-3a.jsonl | Wenn auf Medardus Regen schiessen, die Trauben im Rhein hinunterfliessen.
+1934 | Medardus | 15 | 291 | extract-wander-3a.jsonl | Wenn es an Medardi wittert, so soll es vier Wochen nacheinander wittern.
+1936 | Medardus | 16 | 291 | extract-wander-3a.jsonl | Wer auf Medard baut, erhält viel Flachs und Kraut.
+1938 | Medardus | 17 | 291 | extract-wander-3a.jsonl | Wie an Medardi das Wetter ist, so ist es auch in der Ernte.
+1940 | Medardus | 18 | 291 | extract-wander-3a.jsonl | Wie an Medardus das Wetter fällt, es bis zum Mondesschluss anhält.
+1942 | Medardus | 19 | 291 | extract-wander-3a.jsonl | Wie Sanct Medardus wittert, solch Wetter dreissig Tage zittert.
+1951 | Michael | 3 | 340 | extract-wander-3a.jsonl | Bringt Michel nicht Regen, so bringt ein gut Frühjahr uns Segen.
+1953 | Michael | 4 | 340 | extract-wander-3a.jsonl | Bringt Michel Wind aus Nord und Ost, bedeutet's starken Winterfrost.
+1955 | Michael | 5 | 340 | extract-wander-3a.jsonl | Da Michel zündt's Liecht an und da Joseph löscht's aus.
+1957 | Michael | 6 | 340 | extract-wander-3a.jsonl | Haben um Michaeli die Galläpfel Maden, im andern Jahr dann alle Früchte gerathen; sind sie früh dran und gibt es viel, dies Schnee und grosse Kält' bedeuten will.
+1959 | Michael | 7 | 340 | extract-wander-3a.jsonl | Hat zu Michael die Sonne keinen Rand, so hat das Wetter vier Wochen Bestand.
+1965 | Michael | 10 | 340 | extract-wander-3a.jsonl | Kommt Michel heiter und schön, so wird es noch vier Wochen so gehn.
+1976 | Michael | 13 | 340 | extract-wander-3a.jsonl | Michael mit Nord und Ost verkündet einen scharfen Frost.
+1980 | Michael | 14 | 340 | extract-wander-3a.jsonl | Michaele heizen vele, Galle (16. Oct.) alle.
+2016 | Michael | 24 | 340 | extract-wander-3a.jsonl | So viel mal es vor Michaeli reift, so viel mal soll es nach Georgi reifen.
+2018 | Michael | 25 | 340 | extract-wander-3a.jsonl | So viel Tag' es vor Michael reift, so viel Fröste nach Sanct Georg.
+2022 | Michael | 27 | 340 | extract-wander-3a.jsonl | Um Michaeli viel Eicheln, um Weihnacht viel Schnee.
+2024 | Michael | 28 | 340 | extract-wander-3a.jsonl | Von Michel und Hieronymus mach' aufs Weihnachtswetter den Schluss.
+2026 | Michael | 29 | 340 | extract-wander-3a.jsonl | Wenn es einige Tage vor Michaelis reift, so beschädigen die Maifröste den Weinberg.
+2028 | Michael | 30 | 340 | extract-wander-3a.jsonl | Wenn es vor Michaelis drei oder vier Wochen friert, so friert es auch drei oder vier Tage vor dem ersten Mai.
+2030 | Michael | 31 | 340 | extract-wander-3a.jsonl | Wenn Michael de Wind stieg, sau wet de Roggen düer.
+2032 | Michael | 32 | 340 | extract-wander-3a.jsonl | Wenn Michael viel Eicheln bringt, Weihnachten die Felder mit Schnee dann düngt.
+2034 | Michael | 33 | 340 | extract-wander-3a.jsonl | Wenn Michel das Wetter ist gut, steckt der Schäfer 'ne goldene Feder an Hut.
+2036 | Michael | 34 | 340 | extract-wander-3a.jsonl | Wenn um Michael Gewitter sind, so deutet dies auf grossen Wind.
+2045 | Michael | 35 | 341 | extract-wander-3a.jsonl | Wenn vor Michaeli der Wein erfriert, so soll er im nächsten Mai wieder erfrieren.
+2047 | Michael | 36 | 341 | extract-wander-3a.jsonl | Wenn vor Michaeli schon Reife kommen, so folgt ein schlechter Frühling und späte Kälte.
+2049 | Michael | 37 | 341 | extract-wander-3a.jsonl | Wenn vor (um) Michaelis die Vögel nicht wegziehen, so bleibt gelind Wetter bis Weihnacht.
+2051 | Michael | 38 | 341 | extract-wander-3a.jsonl | Wie viel vor Michaelis Fröste kommen, so viel sollen dann auch nach Walpurgis oder Philippi Jakobi fallen.
+2105 | Mond | 2 | 370 | extract-wander-3b.jsonl | Bei rothem Mond und hellem Sterne sind Gewitter nicht gar ferne.
+2107 | Mond | 3 | 370 | extract-wander-3b.jsonl | Bleicher Mond regnet gern, rötlicher windet vnd weisser bedeutet schön Wetter.
+2168 | Mond | 15 | 371 | extract-wander-3b.jsonl | Bleicher Mond kündigt Regen an, roth weissagt er Wind, und glänzend, verspricht er schönes Wetter.
+2168 | Mond | 15 | 371 | extract-wander-3b.jsonl | Blasser Mond bringt Regen, rother und weisser helles Wetter.
+2168 | Mond | 15 | 371 | extract-wander-3b.jsonl | Ist der Mond am vierten Tage schön und klar, so bedeutet es schönes Wetter; ist er bewölkt, Regen; und ist er am sechsten Tage sehr feurig, Sturm und Unwetter.
+2168 | Mond | 15 | 371 | extract-wander-3b.jsonl | Mond(anfang) am Mittwoch, Ruin für dich und mich, weil er Gewitter und Regen bringen soll.
+2204 | Mond | 25 | 371 | extract-wander-3b.jsonl | Heller Mond und strenge Kält' lange nicht zusammenhält.
+2210 | Mond | 28 | 371 | extract-wander-3b.jsonl | Ma' wachs, Tag wachs, Köldn wachs.
+2245 | Mond | 38 | 371 | extract-wander-3b.jsonl | Wenn der Mond hat einen Ring, so folgt der Regen allerding.
+2247 | Mond | 38 | 371 | extract-wander-3b.jsonl | Ring um den Mond und die Gestirne, bleibt das Wetter nicht mehr schön.
+2247 | Mond | 38 | 371 | extract-wander-3b.jsonl | Mond mit Ring, Wasser mit Eimern.
+2247 | Mond | 38 | 371 | extract-wander-3b.jsonl | Wenn der Mond einen Ring hat, will es regnen.
+2247 | Mond | 38 | 371 | extract-wander-3b.jsonl | Ring nahe, Regen noch fern, Ring weit, Regen nahe.
+2247 | Mond | 38 | 371 | extract-wander-3b.jsonl | Wenn ein Ring um den Mond ist, ist's ein Zeichen vom Regen.
+2247 | Mond | 38 | 371 | extract-wander-3b.jsonl | Bleicher Mond regnet, rother weht und weisser klärt.
+2255 | Mond | 41 | 371 | extract-wander-3b.jsonl | Wenn der Mond neu worden, so merke diesen Orden: scheint er weiss, so ist das Wetter schön und rein; scheint er roth, so ist er ein Windesbot'; scheint er bleich, so ist er feucht und regenreich.
+2259 | Mond | 43 | 371 | extract-wander-3b.jsonl | Wenn der Mond scheint hell im April, so schadet er der Baumblut viel.
+2269 | Mond | 47 | 371 | extract-wander-3b.jsonl | Wenn der Mond voll wird, geht er über.
+2409 | Morgenroth | 1 | 380 | extract-wander-3b.jsonl | Dat Maorgenrauth in de Gausken (Gossen) flaut, dat Aovenrauth guet Wiäder baut.
+2411 | Morgenroth | 2 | 380 | extract-wander-3b.jsonl | Dem Morgenroth ist nicht zu trauen.
+2413 | Morgenroth | 3 | 380 | extract-wander-3b.jsonl | Ein Morgenröt, die leugt nicht, ein bauchete Magd treugt nicht; die röte bedeut ein Regen oder Wind, so ist die Magd feist oder tregt ein Kind.
+2419 | Morgenroth | 5 | 380 | extract-wander-3b.jsonl | Moargenräut füllt den Päut, Awendräut gued Wiär bedäut.
+2425 | Morgenroth | 6 | 380 | extract-wander-3b.jsonl | Moergenräud in de Bieke fläut, Awendräut guet Weader bäut.
+2427 | Morgenroth | 7 | 380 | extract-wander-3b.jsonl | Moergenräud in de Gausken flaut.
+2431 | Morgenroth | 8 | 380 | extract-wander-3b.jsonl | Morgenrod bringt Water in'n Sôd (Brunnen).
+2433 | Morgenroth | 9 | 380 | extract-wander-3b.jsonl | Morgenrod, de Beke flot.
+2435 | Morgenroth | 9 | 380 | extract-wander-3b.jsonl | Morgenroth – Klarheit, Abendroth auf Regen deut't.
+2437 | Morgenroth | 10 | 380 | extract-wander-3b.jsonl | Morgenrôd mâkt't Werder gôd, Âbendrôd bringt Water in'n Sôd.
+2439 | Morgenroth | 11 | 380 | extract-wander-3b.jsonl | Morgenrot geit a dreckêts Neunebrot.
+2447 | Morgenroth | 13 | 380 | extract-wander-3b.jsonl | Morgenroth am ersten Tag, Unwetter und grosse Plag'.
+2449 | Morgenroth | 13 | 380 | extract-wander-3b.jsonl | Beginnt das Jahr mit Sonnenschein, so hofft man in der Altmark auf eine gute Flachsernte, in Böhmen auf gutes Wetter im August, in Tirol auf ein fruchtbares Jahr.
+2451 | Morgenroth | 14 | 380 | extract-wander-3b.jsonl | Morgenroth am Neujahrstage bringt Ungewitter und viel Plage.
+2453 | Morgenroth | 15 | 380 | extract-wander-3b.jsonl | Morgenroth am Neujahrstage pflegt den Leuten Krieg und Ungewitter zu bedeuten.
+2456 | Morgenroth | 16 | 380 | extract-wander-3b.jsonl | Morgenroth brengt Water in de Slôt, Abendroth moj' (schön) Wêer in de Bôt.
+2458 | Morgenroth | 17 | 380 | extract-wander-3b.jsonl | Morgenroth bringt Koth.
+2462 | Morgenroth | 18 | 380 | extract-wander-3b.jsonl | Morgenroth bringt Koth, Abendroth bäckt Brot.
+2464 | Morgenroth | 19 | 380 | extract-wander-3b.jsonl | Morgenroth bringt Wind oder Koth.
+2468 | Morgenroth | 20 | 380 | extract-wander-3b.jsonl | Morgenroth, dat Water up der Straten flot; Abendrôd, den andern Dag gaud Weder bôd.
+2470 | Morgenroth | 21 | 380 | extract-wander-3b.jsonl | Morgenroth fällt in Koth, Abendröthe bringt hêmliches Wetter mete.
+2472 | Morgenroth | 22 | 380 | extract-wander-3b.jsonl | Morgenroth gyt'n nass Nänibrot.
+2474 | Morgenroth | 23 | 380 | extract-wander-3b.jsonl | Morgenroth hebt im Teiche das Boot.
+2482 | Morgenroth | 25 | 380 | extract-wander-3b.jsonl | Morgenroth mit Regen droht.
+2484 | Morgenroth | 25 | 380 | extract-wander-3b.jsonl | Morgenroth verkündet Regen, Abendroth Wind.
+2484 | Morgenroth | 25 | 380 | extract-wander-3b.jsonl | Roth am Morgen, ist der Regen nahe.
+2490 | Morgenroth | 26 | 380 | extract-wander-3b.jsonl | Morgenroth pladdert god.
+2492 | Morgenroth | 27 | 380 | extract-wander-3b.jsonl | Morgeroth, Obechot.
+2494 | Morgenroth | 28 | 380 | extract-wander-3b.jsonl | Morjeroth un Wîwerweh isch am Midda (Mittag) nicks meh.
+2496 | Morgenroth | 29 | 380 | extract-wander-3b.jsonl | Muorgenrot dat füllt den Pot, Oawentrot dröget den Pot.
+2500 | Morgenroth | 30 | 380 | extract-wander-3b.jsonl | Wärt 'et Muorgenrot swatt, dann tüh in de Statt, wärt et awwer witt, dann dau et nitt.
+2512 | Nebel | 2 | 503 | extract-wander-3b.jsonl | Der Nebel bleibt auf der Erde, bis ihn die Sonne hinaufzieht.
+2514 | Nebel | 3 | 503 | extract-wander-3b.jsonl | Der Nebel und der Reaga verkommed anand uff der Steaga.
+2516 | Nebel | 4 | 503 | extract-wander-3b.jsonl | Drei Nebel machen einen Regen, drei Regen eine Flut und drei Feste eine Hur' aus leichtem Blut.
+2518 | Nebel | 5 | 503 | extract-wander-3b.jsonl | Ein kleiner Nebel verdirbt einen schönen Tag.
+2520 | Nebel | 6 | 503 | extract-wander-3b.jsonl | Fallender Nebel und Nebelregen schönes Wetter zu machen pflegen.
+2522 | Nebel | 7 | 503 | extract-wander-3b.jsonl | Fällt der Nebel zu der Erden, wird ein gutes Wetter werden; steigt er nach dem Erdendach, folgt ein grosser Regen nach.
+2536 | Nebel | 11 | 503 | extract-wander-3b.jsonl | Näbeli uff 'm Horn – rägnet's nit hüt, so rägnet's morn.
+2540 | Nebel | 12 | 503 | extract-wander-3b.jsonl | Nebel, der sich steigend erhält, bringt Regen; doch schönes Wetter, wenn er fällt.
+2542 | Nebel | 13 | 503 | extract-wander-3b.jsonl | Nebel im Januar deutet auf ein nass Frühjahr.
+2544 | Nebel | 14 | 503 | extract-wander-3b.jsonl | So viel Nebel im März, so viel Frost im Mai.
+2546 | Nebel | 15 | 503 | extract-wander-3b.jsonl | So viel Nebel im März, so viel Gewitter im Sommer.
+2548 | Nebel | 16 | 503 | extract-wander-3b.jsonl | So viel Nebel im Märzen, so viel Gewässer (Schlagregen) im Sommer (nach hundert Tagen) sterzen.
+2553 | Nebel | 17 | 503 | extract-wander-3b.jsonl | So vil Näbel im Merze, so vil Schlagwätter im Summer.
+2555 | Nebel | 18 | 503 | extract-wander-3b.jsonl | Viel Nebel im April und Höhenrauch im Mai, die führen wol die Pest und Hungersnoth herbei.
+2557 | Nebel | 19 | 503 | extract-wander-3b.jsonl | Viel Nebel im Februar bringen Regen oft im Jahr.
+2559 | Nebel | 20 | 503 | extract-wander-3b.jsonl | Viel Nebel im Herbst, viel Schnee im Winter.
+2561 | Nebel | 21 | 503 | extract-wander-3b.jsonl | Viel Nebel im Januar macht ein nass Frühjahr.
+2563 | Nebel | 22 | 503 | extract-wander-3b.jsonl | Wann de Niewel den Biärch 'rop tüht, küemt he in drai Dagen as Riägen wi'er.
+2565 | Nebel | 23 | 503 | extract-wander-3b.jsonl | Wenn der Nebel am Abend roth, ist der Morgen voll Sterne; ist der Nebel früh roth, ist der Abend voll Koth.
+2569 | Nebel | 24 | 503 | extract-wander-3b.jsonl | Wenn der Nebel fällt zur Erden, wird bald gutes Wetter werden; steigt der Nebel nach dem Dach, folgt bald grosser Regen nach.
+2571 | Nebel | 25 | 503 | extract-wander-3b.jsonl | Wenn der Nebel gen Plafeyen zieht, so nimm (zum Ausbessern) Pfriemen (Nadel) und Flecken; wenn der Nebel gen Wallis zieht, magst du zur Sense den Wetzstein stecken.
+2587 | Nebel | 29 | 503 | extract-wander-3b.jsonl | Wie viel Nebel seynd in dem Mertz, so viel seynd Güss im Jahr ohn Schertz.
+2589 | Nebel | 29 | 503 | extract-wander-3b.jsonl | Wie viel Näbel im Mertz, so viel Güss im Jahr, vnd wie vil Taw, so viel Reiff kommen nach Ostern dar, vnnd so manch Näbel im Augst zuvor.
+2603 | Nebel | 29 | 504 | extract-wander-3b.jsonl | Die böhmischen Nebel kommen, es wird regnen.
+2650 | Neujahr | 1 | 519 | extract-wander-3b.jsonl | An Neujahr wächst der Tag um einen Hahnenschritt, am heiligen Dreikönig um einen Hirschensprung, an Sebastian um eine ganze Stund', an Mariä Lichtmess merkt man erst was drum.
+2654 | Neujahr | 2 | 519 | extract-wander-3b.jsonl | Is 's Näojar anö Sturm un Rög'n, bleibt God nöd aus mît Glik und Säg'n.
+2656 | Neujahr | 3 | 519 | extract-wander-3b.jsonl | Ist das Neujahr schön hell und klar, so deutet das ein fruchtbar Jahr.
+2664 | Neujahr | 6 | 519 | extract-wander-3b.jsonl | Uemme Nijoar hed de Dage en Hanenschriet wunnen.
+2666 | Neujahr | 6 | 520 | extract-wander-3b.jsonl | Um Nîjahr hebbt de Dage en Hahnentritt wunnen.
+2666 | Neujahr | 6 | 520 | extract-wander-3b.jsonl | Um Nêjahr hebben de Dagen 'n Hahnträ wunnen.
+2677 | Neujahr | 7 | 520 | extract-wander-3b.jsonl | Wenn am Neujahr scheint die Sonne klar, so lacht darob der Fischer Schar.
+2679 | Neujahr | 7 | 520 | extract-wander-3b.jsonl | Viel Fische im Jahr gebe, wenn die Sonne am Neujahrstag scheine.
+2679 | Neujahr | 7 | 520 | extract-wander-3b.jsonl | Wenn sich am Neujahrsmorgen die Sonne roth zeigt, so ist das Jahr zu Krieg geneigt.
+2699 | Neumond | 1 | 520 | extract-wander-3b.jsonl | Bei Neumonds trüben, dunkeln Spitzen mag man, sich wohl vor Regen schützen.
+2704 | Neumond | 2 | 520 | extract-wander-3b.jsonl | Der Neumond macht das Wetter.
+2710 | Neumond | 4 | 520 | extract-wander-3b.jsonl | Fällt der Neumond vor Speciosus (Mitte oder 15. März), frühe Ernte folgen muss.
+2716 | Neumond | 6 | 520 | extract-wander-3b.jsonl | Neumond im hellen Kleid bringt schöne Weinleszeit.
+2718 | Neumond | 7 | 520 | extract-wander-3b.jsonl | Neumond mit Wind ist zu Regen oder Schnee gesinnt.
+2720 | Neumond | 8 | 520 | extract-wander-3b.jsonl | Seht ihr den Neumond hell und rein, so wird ein gutes Wetter sein; ist aber selbiger sehr roth, so ist er vieles Windes Bot'; ist er denn bleich, so glaube frei, dass nasse Zeit dahinter sei.
+2722 | Neumond | 9 | 520 | extract-wander-3b.jsonl | Wenn's im Neumond regnet, so wascht's ihn aus.
+2726 | Neumond | 10 | 520 | extract-wander-3b.jsonl | Wie der Neumond (im September) eintritt, wittert's den ganzen Herbst.
+2728 | Neumond | 11 | 520 | extract-wander-3b.jsonl | Wirds nach dem Neumond nächster Tag regnen, wird solches den ganzen Monat begegnen.
+2743 | Nikolaus | 4 | 530 | extract-wander-3b.jsonl | Es schneit, es schneit, ass's Fetze schneit, der Samichlaus is nimme weit.
+2766 | November | 1 | 547 | extract-wander-3b.jsonl | Ein heller (kalter, trockener) November gibt Regen und milde Luft im Januar.
+2768 | November | 2 | 547 | extract-wander-3b.jsonl | Fällt im November das Laub sehr früh zur Erden, soll ein feiner Sommer werden.
+2770 | November | 3 | 547 | extract-wander-3b.jsonl | Hat im November die Buche noch ihren Saft, so wird der Regen stärker als der Sonne Kraft.
+2772 | November | 4 | 547 | extract-wander-3b.jsonl | Im November viel Nass, auf den Wiesen viel Gras.
+2774 | November | 5 | 547 | extract-wander-3b.jsonl | Im November Wässerung ist der Wiesen Besserung.
+2776 | November | 6 | 547 | extract-wander-3b.jsonl | Ist im November die Buche starr und fest, sich grosse Kält' erwarten lässt.
+2778 | November | 7 | 547 | extract-wander-3b.jsonl | Wenn der November regnet und frostet, dies der Saat ihr Leben kostet.
+2782 | November | 8 | 547 | extract-wander-3b.jsonl | Wenn es im November donnert, so soll dies ein fruchtbar Jahr bedeuten.
+2787 | November | 9 | 547 | extract-wander-3b.jsonl | Wenn im November noch sitzt an den Bäumen das Laub, so kommt ein harter Winter, das glaub'.
+2791 | November | 11 | 547 | extract-wander-3b.jsonl | Wie der November, so der (nächste) März.
+2795 | November | 12 | 547 | extract-wander-3b.jsonl | Wie der November (in der letzten Hälfte) wittert, so wird es auch im künftigen März wittern.
+2800 | October | 1 | 571 | extract-wander-3b.jsonl | Bringt der October viel Frost und Wind, sind Jänner und Hornung gelind.
+2806 | October | 3 | 571 | extract-wander-3b.jsonl | Hat der October viel Regen gebracht, so hat er die Gottesäcker bedacht.
+2808 | October | 3 | 571 | extract-wander-3b.jsonl | Der October muss zwölf schöne Tage aufweisen wie der März.
+2810 | October | 4 | 571 | extract-wander-3b.jsonl | Ist der October kalt, macht er dem Raupenfrass (des nächsten Jahres) Halt.
+2814 | October | 6 | 571 | extract-wander-3b.jsonl | October und März gleichen sich allerwärts.
+2816 | October | 7 | 571 | extract-wander-3b.jsonl | Octobers Ende reicht aller Heiligen die Hände.
+2822 | October | 8 | 571 | extract-wander-3b.jsonl | Sitzt im October das Laub noch fest auf dem Baum, fehlt ein strenger Winter kaum.
+2824 | October | 9 | 571 | extract-wander-3b.jsonl | Warmer October bringt kalten Februar (Hornung).
+2826 | October | 10 | 571 | extract-wander-3b.jsonl | Wenn im October die Eich' ihr Laub behält, so folgt ein Winter mit strenger Kält'.
+2828 | October | 11 | 571 | extract-wander-3b.jsonl | Wenn's Ende October warm regnet, kommt ein kalter Jänner und Hornung.
+2830 | October | 12 | 571 | extract-wander-3b.jsonl | Wenn's im October donnert, so kommt ein Sudelwinter.
+2832 | October | 13 | 571 | extract-wander-3b.jsonl | Wenn's im October donnert und wetterleucht't, der Winter dem April an Launen gleicht.
+2834 | October | 14 | 571 | extract-wander-3b.jsonl | Wie der October wittert, so der März ausfüttert.
+2836 | October | 15 | 571 | extract-wander-3b.jsonl | Wie's im October wettert, so wird es im März wettern.
+2838 | October | 16 | 571 | extract-wander-3b.jsonl | Wie's im October wittert, so im nächsten April.
+2854 | Ostern | 5 | 593 | extract-wander-3b.jsonl | Ist's von Ostern bis Pfingsten schön, wird man wohlfeile Butter sehn.
+2892 | Ostern | 15 | 593 | extract-wander-3b.jsonl | Ostern komme früh oder spat, es kommt etwas im grünen Staat.
+2894 | Ostern | 16 | 593 | extract-wander-3b.jsonl | Ostern wolle oder wolle nicht, so kommet sie nicht ohne Blätter vnnd Grass.
+2905 | Ostern | 19 | 593 | extract-wander-3b.jsonl | Wenn es Ostern regnet, so regnet es der Kuh in die Schüssel.
+2907 | Ostern | 19 | 593 | extract-wander-3b.jsonl | Ostern mit Regen bringen uns Weizen und Korn
+2917 | Ostern | 21 | 593 | extract-wander-3b.jsonl | Wenn Ostern der Wind aus Norden kommt, so gehen die Kühe vor Mittsommer nicht durch.
+2919 | Ostern | 22 | 593 | extract-wander-3b.jsonl | Wenn's Ostern regnet, ist die Erde den ganzen Sommer durstig.
+2929 | Ostern | 25 | 593 | extract-wander-3b.jsonl | Woher zu Ostern der Wind kommt gekrochen, daher kommt er sieben Wochen.
+2978 | Pankratius | 1 | 599 | extract-wander-3b.jsonl | Ist Sanct Pankratius (12. Mai) schön, wird guten Wein man sehn.
+2980 | Pankratius | 2 | 599 | extract-wander-3b.jsonl | Noe Pankratius un Servatius (12. und 13. Mai) keine Nachtföerste mehr.
+2982 | Pankratius | 3 | 599 | extract-wander-3b.jsonl | Pangrazi, Servazi und Bonifazi (12.-14. Mai) sind noch drei Winterhelden.
+2986 | Pankratius | 4 | 599 | extract-wander-3b.jsonl | Pankratius holt seine Tuffeln (Pantoffeln) wieder.
+2990 | Pankratius | 5 | 599 | extract-wander-3b.jsonl | Pankratius, Horatius (Bonifacius), Servatius, der Gärtner sie beachten muss; gehn sie vorüber ohne Regen, dem Wein (Weizen) bringt es Segen.
+2994 | Pankratius | 6 | 599 | extract-wander-3b.jsonl | Pankratius, Servaz und Bonifacius machen dem Gärtner noch manchen Verdruss.
+3003 | Pankratius | 7 | 600 | extract-wander-3b.jsonl | Pankraz und Urban ohne Regen, bringt dem Weine grossen Segen.
+3005 | Pankratius | 7 | 600 | extract-wander-3b.jsonl | Wenn's am Pankrazitag regnet, so rinnt der Most am Stamm herab.
+3007 | Pankratius | 8 | 600 | extract-wander-3b.jsonl | Pankraz und Urban (25. Mai) ohne Regen bringt grossen Erntesegen.
+3009 | Pankratius | 9 | 600 | extract-wander-3b.jsonl | Was der Pankraz übrig lässt, nimmt der Servaz weg.
+3011 | Pankratius | 10 | 600 | extract-wander-3b.jsonl | Was Pankraz und Servaz noch übrig lässt, dem gibt nur selten Urban den Rest.
+3013 | Pankratius | 11 | 600 | extract-wander-3b.jsonl | Wenn's an Pankrazi regnet, so fallen die Birnen herunter und wären sie mit Eisendraht an den Baum gebunden.
+3035 | Peter (s. Petrus) | 5 | 622 | extract-wander-3b.jsonl | Hat Sanct Peter das Wetter, schön, soll man Kohl und Erbsen sä'n.
+3100 | Peter (s. Petrus) | 26 | 622 | extract-wander-3b.jsonl | Sanct Peter hebt den Lenz an, der geht aus auf Sanct Urban (25. Mai).
+3147 | Peter (s. Petrus) | 41 | 623 | extract-wander-3b.jsonl | Sünte Peiter fällt de Snei up en heiten Stein.
+3149 | Peter (s. Petrus) | 42 | 623 | extract-wander-3b.jsonl | Sünte Peiter geut de Winter weiter.
+3151 | Peter (s. Petrus) | 43 | 623 | extract-wander-3b.jsonl | Sünte Peiter mot (geht) de Winter weiter.
+3287 | Pfingsten | 1 | 676 | extract-wander-3b.jsonl | Auf helle (schöne) Pfingsten folgen magere und dürre Weihnachten.
+3289 | Pfingsten | 2 | 676 | extract-wander-3b.jsonl | Bis Pfingsten lass den Pelz nicht fahren, nach Pfingsten ist's gut, ihn bewahren.
+3291 | Pfingsten | 3 | 676 | extract-wander-3b.jsonl | Die Pfingsten nass, wünsch' dir das.
+3293 | Pfingsten | 4 | 676 | extract-wander-3b.jsonl | Nasse Pfingsten, fette Weyhnachten.
+3314 | Pfingsten | 10 | 676 | extract-wander-3b.jsonl | Sin öm Pingsten de Erbeln rîf, geit em Hervs et Kelter stîf.
+3324 | Pfingsten | 12 | 676 | extract-wander-3b.jsonl | Wann vmb Pfingsten reiff erdbeeren gefunden werden, so wird dasselb Jahr gut werden.
+3326 | Pfingsten | 13 | 676 | extract-wander-3b.jsonl | Wenn es an Pfingsten regnet, wird keine Frucht gesegnet.
+3330 | Pfingsten | 15 | 676 | extract-wander-3b.jsonl | Wenn 't up Pfingsten riegnet, sau wet buten (draussen) niks siegnet.
+3340 | Pfingsten | 18 | 676 | extract-wander-3b.jsonl | Zwischen Pfingsten vnd Ostern kompt allzeit der herteste Winter.
+3397 | Philipp | 2 | 684 | extract-wander-3b.jsonl | Auf Philippi und Jakobi (1. Mai) Regen folget sicherer Erntesegen.
+3399 | Philipp | 3 | 684 | extract-wander-3b.jsonl | Der Lippe muss flicke.
+3405 | Philipp | 5 | 684 | extract-wander-3b.jsonl | Philippi und Jakobi Regen, folgt ein Jahr voll Segen.
+3416 | Philipp | 7 | 685 | extract-wander-3b.jsonl | Vmb Philipp Jacobi seynd die grössten Wetter.
+3425 | Regen (Subst.) | 1 | 802 | extract-wander-3b.jsonl | Alltäglicher Regen ist ungelegen, zuweilen ein Regen ist Segen.
+3429 | Regen (Subst.) | 2 | 802 | extract-wander-3b.jsonl | An mässigem (etwas) Regen ist viel gelegen.
+3431 | Regen (Subst.) | 3 | 802 | extract-wander-3b.jsonl | Auch ein kleiner Regen kann einen grossen Wind legen.
+3433 | Regen (Subst.) | 4 | 802 | extract-wander-3b.jsonl | Auf eisernen Regen folgt langwierig schön Wetter.
+3435 | Regen (Subst.) | 5 | 802 | extract-wander-3b.jsonl | Auf Regen folgt Sonnenschein.
+3444 | Regen (Subst.) | 6 | 802 | extract-wander-3b.jsonl | Auf Regen folgt Sonnenschein, sagte Töffel und stellte sich unter die Dachtraufe.
+3446 | Regen (Subst.) | 7 | 802 | extract-wander-3b.jsonl | Besser ein ordentlicher Regen als ein stetes Tröpfeln.
+3458 | Regen (Subst.) | 10 | 802 | extract-wander-3b.jsonl | Der feine Regen verdirbt die Strasse.
+3462 | Regen (Subst.) | 11 | 802 | extract-wander-3b.jsonl | Der Regen erfrischt das Gras, den Menschen das Gebet.
+3464 | Regen (Subst.) | 12 | 802 | extract-wander-3b.jsonl | Der Regen fällt aus den niedrigsten Wolken.
+3466 | Regen (Subst.) | 13 | 802 | extract-wander-3b.jsonl | Der Regen fällt nicht so schwarz als er (als Wolke) aussieht.
+3470 | Regen (Subst.) | 14 | 802 | extract-wander-3b.jsonl | Der Regen fällt stets in den Fluss, wann wird der Fluss in den Regen fallen?
+3474 | Regen (Subst.) | 15 | 802 | extract-wander-3b.jsonl | Der Regen felt ins Wasser.
+3478 | Regen (Subst.) | 16 | 802 | extract-wander-3b.jsonl | Der Regen fördert Gras und Kraut, der Wein macht die Gedanken laut.
+3482 | Regen (Subst.) | 17 | 803 | extract-wander-3b.jsonl | Der Regen hört nicht auf, wenn auch einige unter dem Schirme gehen.
+3484 | Regen (Subst.) | 18 | 803 | extract-wander-3b.jsonl | Der Regen ist gülden.
+3488 | Regen (Subst.) | 19 | 803 | extract-wander-3b.jsonl | Der Regen ist nicht gescheit, sagte der Bauer, ich brauch' ihn auf'm Feld, aber nicht auf'm Kleid.
+3492 | Regen (Subst.) | 20 | 803 | extract-wander-3b.jsonl | Der Regen kommt nicht immer (oder: kommt oft sehr) gelegen.
+3496 | Regen (Subst.) | 21 | 803 | extract-wander-3b.jsonl | Der Regen netzt das Kleid, aber nicht das Herz.
+3500 | Regen (Subst.) | 22 | 803 | extract-wander-3b.jsonl | Der Regen netzt das Kleid, das Herze nicht; wer recht thut, achtet's nicht, was ein Verleumder spricht.
+3502 | Regen (Subst.) | 23 | 803 | extract-wander-3b.jsonl | Der Regen, welcher einem Narren die Kappe wäscht, macht zehn Felder fruchtbar.
+3504 | Regen (Subst.) | 24 | 803 | extract-wander-3b.jsonl | Der stärkste Regen fängt mit Tropfen an.
+3508 | Regen (Subst.) | 25 | 803 | extract-wander-3b.jsonl | Drei Tag Regen, drei Tag Schnee thut dem Kinde numma weh.
+3512 | Regen (Subst.) | 26 | 803 | extract-wander-3b.jsonl | Ein gnädiger Regen, ein reicher Segen.
+3514 | Regen (Subst.) | 27 | 803 | extract-wander-3b.jsonl | Ein goldener Regen dringt durch ein zehnfach Dach.
+3516 | Regen (Subst.) | 28 | 803 | extract-wander-3b.jsonl | Ein kleiner Regen dämpft ein grosses Gewitter.
+3520 | Regen (Subst.) | 29 | 803 | extract-wander-3b.jsonl | Ein kleiner Regen gibt auch Wasser.
+3524 | Regen (Subst.) | 30 | 803 | extract-wander-3b.jsonl | Ein kleiner Regen macht auch nass.
+3528 | Regen (Subst.) | 31 | 803 | extract-wander-3b.jsonl | Ein kleiner Regen macht nicht alles nass.
+3535 | Regen (Subst.) | 32 | 803 | extract-wander-3b.jsonl | Ein kleiner Regen 'macht nicht nass.
+3539 | Regen (Subst.) | 33 | 803 | extract-wander-3b.jsonl | Ein kleiner regen thut auch ein grossen wind legen.
+3555 | Regen (Subst.) | 34 | 803 | extract-wander-3b.jsonl | Ein Regen kommt wohl, wenns dürr ist.
+3557 | Regen (Subst.) | 35 | 803 | extract-wander-3b.jsonl | Ein Tag Regen tränkt sieben dürre Wochen.
+3559 | Regen (Subst.) | 36 | 803 | extract-wander-3b.jsonl | Eines Regens wegen kauft man keinen Schirm.
+3563 | Regen (Subst.) | 37 | 803 | extract-wander-3b.jsonl | Es gibt Regen, man hört Löwengebrüll.
+3567 | Regen (Subst.) | 38 | 803 | extract-wander-3b.jsonl | Es ist besser im Regen als unter der Traufe stehen.
+3569 | Regen (Subst.) | 39 | 803 | extract-wander-3b.jsonl | Es ist besser, man geht im Regen aus und läuft in die Sonne als umgekehrt.
+3571 | Regen (Subst.) | 40 | 803 | extract-wander-3b.jsonl | Es ist vorhanden Regens viel, wenn Rauch nicht aus dem Hause will.
+3573 | Regen (Subst.) | 41 | 803 | extract-wander-3b.jsonl | Es kommt nicht allzeit ein Regen, so oft die Wolken sich bewegen.
+3577 | Regen (Subst.) | 42 | 803 | extract-wander-3b.jsonl | Feiner Regen dringt ein.
+3581 | Regen (Subst.) | 43 | 803 | extract-wander-3b.jsonl | Früh Regen und früh Bettelleute machen sich bald wieder aus dem Dorfe.
+3583 | Regen (Subst.) | 44 | 803 | extract-wander-3b.jsonl | Frühe Regen und frühe Bettelleut bleiben nicht bis man zwölfe läut't.
+3585 | Regen (Subst.) | 45 | 803 | extract-wander-3b.jsonl | Frühe Regen und frühe Bettler kommen des Tages öfter.
+3587 | Regen (Subst.) | 46 | 803 | extract-wander-3b.jsonl | Gib Regen, Herr, und Sonnenschein für Greiz und Schleiz und Lobenstein; und woll'n die andern auch was han, so mögen sie's dir selber sa'n.
+3591 | Regen (Subst.) | 47 | 803 | extract-wander-3b.jsonl | Heute Regen, morgen Wind, alles ändert sich geschwind.
+3595 | Regen (Subst.) | 48 | 803 | extract-wander-3b.jsonl | Ich bin der Regen, ich thue Gutes, ich thue Böses.
+3599 | Regen (Subst.) | 49 | 803 | extract-wander-3b.jsonl | Im Regen ist bös Heu machen.
+3603 | Regen (Subst.) | 50 | 803 | extract-wander-3b.jsonl | Im Regen ist ein Mantel gut und auf dem Kopf ein breiter Hut.
+3608 | Regen (Subst.) | 51 | 803 | extract-wander-3b.jsonl | Ist Regen mit dem neuen Licht, an Regen es dann nicht gebricht.
+3610 | Regen (Subst.) | 52 | 803 | extract-wander-3b.jsonl | Ist's kein Regen, so ist's doch Wind.
+3614 | Regen (Subst.) | 53 | 803 | extract-wander-3b.jsonl | Je mehr Regen im August, je weniger Wein.
+3616 | Regen (Subst.) | 54 | 803 | extract-wander-3b.jsonl | Je mehr Regen, je mehr Dreck.
+3620 | Regen (Subst.) | 55 | 803 | extract-wander-3b.jsonl | Kalte regen, die vor St. Georgentag fallen, solt man mit Nadeln wieder auss der erden graben.
+3622 | Regen (Subst.) | 56 | 803 | extract-wander-3b.jsonl | Kleine Regen geben auch Wasser.
+3626 | Regen (Subst.) | 57 | 803 | extract-wander-3b.jsonl | Kleine Regen machen auch nass.
+3632 | Regen (Subst.) | 58 | 803 | extract-wander-3b.jsonl | Kleine Regen verderben grosse Strassen.
+3636 | Regen (Subst.) | 59 | 803 | extract-wander-3b.jsonl | Kleiner Regen löscht grossen Staub.
+3640 | Regen (Subst.) | 60 | 803 | extract-wander-3b.jsonl | Kleiner Regen stilt offt grosse wind.
+3648 | Regen (Subst.) | 61 | 803 | extract-wander-3b.jsonl | Man mott va 'n Riagen to Schuer (Obdach) gan.
+3650 | Regen (Subst.) | 62 | 803 | extract-wander-3b.jsonl | Man muss den Regen fallen und die Nebel steigen lassen.
+3654 | Regen (Subst.) | 63 | 803 | extract-wander-3b.jsonl | Man schulde nicht bidden um regen, schôn de Drôgde so grôt wurde, dat ênen de schwarde up den Koppe burste.
+3658 | Regen (Subst.) | 64 | 803 | extract-wander-3b.jsonl | Manchen verschont ein kleiner Regen vnd thut eim grössern bald begegnen.
+3660 | Regen (Subst.) | 65 | 803 | extract-wander-3b.jsonl | Mancher entgeht einem kleinen Regen und kommt unter die Traufe.
+3666 | Regen (Subst.) | 66 | 803 | extract-wander-3b.jsonl | Nâ Rägen kümt Sunnenschîn.
+3670 | Regen (Subst.) | 67 | 803 | extract-wander-3b.jsonl | Nach dem Regen ist gut fischen.
+3672 | Regen (Subst.) | 68 | 803 | extract-wander-3b.jsonl | Nach dem Regen kommt der Segen, nach dem Leide kommt die Freude.
+3674 | Regen (Subst.) | 69 | 803 | extract-wander-3b.jsonl | Nach dem regen kompt ein sonnenschein.
+3686 | Regen (Subst.) | 70 | 803 | extract-wander-3b.jsonl | Nach dem regen scheinet die Sonn.
+3715 | Regen (Subst.) | 71 | 803 | extract-wander-3b.jsonl | Nach dem Regen wächst das Kraut, nach dem Wein wird 's Zünglein laut.
+3721 | Regen (Subst.) | 72 | 804 | extract-wander-3b.jsonl | Nach dem Regen wird's schön, sagt der Narr, wenn es nicht schneit.
+3727 | Regen (Subst.) | 73 | 804 | extract-wander-3b.jsonl | Nach einem grossen Regen kompt gern ein schöner Sonnenschein.
+3729 | Regen (Subst.) | 74 | 804 | extract-wander-3b.jsonl | Nicht immer kommt ein Regen, wenn die Wolken sich bewegen.
+3731 | Regen (Subst.) | 75 | 804 | extract-wander-3b.jsonl | Nô'm Rên brôcht em nichen Moankel.
+3733 | Regen (Subst.) | 76 | 804 | extract-wander-3b.jsonl | Ohne Regen fehlt der Segen.
+3735 | Regen (Subst.) | 77 | 804 | extract-wander-3b.jsonl | Regen am Charfreitag muss tropfenweis aus der Erde gekratzt werden.
+3739 | Regen (Subst.) | 78 | 804 | extract-wander-3b.jsonl | Regen am Himmelfahrtstage zeigt schlechte Heuernte an.
+3741 | Regen (Subst.) | 79 | 804 | extract-wander-3b.jsonl | Regen am Jakobitag, die Eichel nicht gerathen mag.
+3745 | Regen (Subst.) | 80 | 804 | extract-wander-3b.jsonl | Regen am Jakobitag (25. Juli) schadet der Brotfrucht.
+3749 | Regen (Subst.) | 81 | 804 | extract-wander-3b.jsonl | Regen am Johannistag gibt viel Körner in den Sack.
+3751 | Regen (Subst.) | 82 | 804 | extract-wander-3b.jsonl | Regen am Johannistag, nasse (schlechte) Ernte kommen mag.
+3753 | Regen (Subst.) | 83 | 804 | extract-wander-3b.jsonl | Regen am Medardustage bringt sechs Wochen Regenplage.
+3757 | Regen (Subst.) | 84 | 804 | extract-wander-3b.jsonl | Regen am Michelstag – früher Winter, Regen danach – milder Winter.
+3761 | Regen (Subst.) | 85 | 804 | extract-wander-3b.jsonl | Regen am Petronellentag, der Hafer sich dann legen mag.
+3763 | Regen (Subst.) | 86 | 804 | extract-wander-3b.jsonl | Regen am Tage der sieben Brüder (10. Juli) hält sieben Tage an.
+3765 | Regen (Subst.) | 87 | 804 | extract-wander-3b.jsonl | Regen an Peter und Paul wird die Weinernte faul.
+3769 | Regen (Subst.) | 88 | 804 | extract-wander-3b.jsonl | Regen an Sanct-Barthelme (24. Aug.) bringt nassen Herbst zuwä(ge).
+3772 | Regen (Subst.) | 89 | 804 | extract-wander-3b.jsonl | Regen an Sanct-Bartholome thut den Trauben weh.
+3774 | Regen (Subst.) | 90 | 804 | extract-wander-3b.jsonl | Regen an Sanct-Gorgonstag, den ganzen Herbst es regnen mag.
+3776 | Regen (Subst.) | 91 | 804 | extract-wander-3b.jsonl | Regen auf dem Sande gibt Kummer im Lande.
+3778 | Regen (Subst.) | 92 | 804 | extract-wander-3b.jsonl | Regen auf die Potten (Knospen) bringt volle Hotten (Tragkörbe).
+3780 | Regen (Subst.) | 93 | 804 | extract-wander-3b.jsonl | Regen auf Sanct-Johann verdirbt den Wein und gibt kein Brot.
+3782 | Regen (Subst.) | 94 | 804 | extract-wander-3b.jsonl | Regen auf Walpurgisnacht hat stets ein gutes Jahr gebracht.
+3784 | Regen (Subst.) | 95 | 804 | extract-wander-3b.jsonl | Regen bei Sturm und Wind legt den Sturm geschwind.
+3786 | Regen (Subst.) | 96 | 804 | extract-wander-3b.jsonl | Regen, der ins Wasser fällt, macht nur Blasen.
+3790 | Regen (Subst.) | 97 | 804 | extract-wander-3b.jsonl | Regen im Anfang Maien thut den Reben (Früchten) dräuen.
+3794 | Regen (Subst.) | 98 | 804 | extract-wander-3b.jsonl | Regen im Februar bringt flüssigen Dünger fürs Jahr.
+3798 | Regen (Subst.) | 99 | 804 | extract-wander-3b.jsonl | Regen im Januar bringt der Saat Gefahr.
+3800 | Regen (Subst.) | 100 | 804 | extract-wander-3b.jsonl | Regen im Januar schafft doppelte Keime, aber nur halbe Frucht für die Feime.
+3802 | Regen (Subst.) | 101 | 804 | extract-wander-3b.jsonl | Regen im October, Sturm im December.
+3804 | Regen (Subst.) | 102 | 804 | extract-wander-3b.jsonl | Regen in den Brautkranz bedeutet Glück und Segen.
+3806 | Regen (Subst.) | 103 | 804 | extract-wander-3b.jsonl | Regen in Sanct-Walpurgisnacht deutet auf ein gutes Jahr.
+3810 | Regen (Subst.) | 104 | 804 | extract-wander-3b.jsonl | Regen macht den Sabbatweg zur Meile.
+3814 | Regen (Subst.) | 105 | 804 | extract-wander-3b.jsonl | Regen und Besuche sind angenehm, wenn sie zu gelegener (rechter) Zeit kommen.
+3818 | Regen (Subst.) | 106 | 804 | extract-wander-3b.jsonl | Regen und Segen kommt vom Herrn.
+3822 | Regen (Subst.) | 107 | 804 | extract-wander-3b.jsonl | Regen und Sonnenschein am Jakobstag (25. Juli), gute Ernte kommen mag.
+3824 | Regen (Subst.) | 108 | 804 | extract-wander-3b.jsonl | Regen und Wind wechseln geschwind.
+3828 | Regen (Subst.) | 109 | 804 | extract-wander-3b.jsonl | Regen vnd vngewitter machen den Hund in der spur jrr.
+3830 | Regen (Subst.) | 110 | 804 | extract-wander-3b.jsonl | 'S wird Rege gä, denn's gahd kei Bost.
+3834 | Regen (Subst.) | 111 | 804 | extract-wander-3b.jsonl | So viel Regen im März, so viel Regen im Sommer.
+3836 | Regen (Subst.) | 112 | 804 | extract-wander-3b.jsonl | 'T gift boll Regen, de Swâlkes flegen hoch.
+3840 | Regen (Subst.) | 113 | 804 | extract-wander-3b.jsonl | Ungestümer Regen kommt aus vorübergehendem Wind allewegen.
+3847 | Regen (Subst.) | 114 | 805 | extract-wander-3b.jsonl | Viel kleine Regen machen einen Platzregen.
+3851 | Regen (Subst.) | 115 | 805 | extract-wander-3b.jsonl | Viel Regen im Mai, wenig im September und umgekehrt.
+3853 | Regen (Subst.) | 116 | 805 | extract-wander-3b.jsonl | Viel Regen im October, viel Wind im December.
+3857 | Regen (Subst.) | 118 | 805 | extract-wander-3b.jsonl | Vom Regen im April zeugt der Mai seine Blumen.
+3863 | Regen (Subst.) | 120 | 805 | extract-wander-3b.jsonl | Vom vielen Regen wird der Marmor rauh.
+3867 | Regen (Subst.) | 121 | 805 | extract-wander-3b.jsonl | Warme Regen im April verheissen gute Ernte und reichen Herbst.
+3869 | Regen (Subst.) | 122 | 805 | extract-wander-3b.jsonl | Warmer Regen macht die Pilze gross.
+3871 | Regen (Subst.) | 123 | 805 | extract-wander-3b.jsonl | Was der Regen nicht tränkt, netzt der Thau.
+3873 | Regen (Subst.) | 124 | 805 | extract-wander-3b.jsonl | Wegen Eines Regens macht man keinen Schirm (Mantel).
+3877 | Regen (Subst.) | 125 | 805 | extract-wander-3b.jsonl | Welchem der Regen netzt den Rucken, der wird vom Schüttlen wieder drucken.
+3883 | Regen (Subst.) | 127 | 805 | extract-wander-3b.jsonl | Wenn der Regen vorüber ist, nimmst du den Mantel um.
+3887 | Regen (Subst.) | 128 | 805 | extract-wander-3b.jsonl | Wenn kein Regen auf die Berge fiele, so trüge die Donau bald keine Kiele.
+3889 | Regen (Subst.) | 129 | 805 | extract-wander-3b.jsonl | Wenn Regen bringt der Pfingsttag, erwartet uns so manche Plag'.
+3891 | Regen (Subst.) | 130 | 805 | extract-wander-3b.jsonl | Wenn Regen fällt in den Kranz der Braut, der Reichthum einst aus dem Hause schaut.
+3893 | Regen (Subst.) | 131 | 805 | extract-wander-3b.jsonl | Wenn Regen kommt, ist Schnee verdorben (verloren).
+3897 | Regen (Subst.) | 132 | 805 | extract-wander-3b.jsonl | Wer beim Regen ist unter Dach, verlässt nicht leichtlich sein Gemach.
+3901 | Regen (Subst.) | 133 | 805 | extract-wander-3b.jsonl | Wer dem Regen entgehen will, geräth in den Hagel.
+3905 | Regen (Subst.) | 134 | 805 | extract-wander-3b.jsonl | Wer dem Regen entlaufen will, fällt oft ins Wasser.
+3911 | Regen (Subst.) | 135 | 805 | extract-wander-3b.jsonl | Wer den Regen fürchtet, darf nicht auf die Strasse gehen.
+3913 | Regen (Subst.) | 136 | 805 | extract-wander-3b.jsonl | Wer im Regen geht, wird auch nass.
+3917 | Regen (Subst.) | 137 | 805 | extract-wander-3b.jsonl | Wer im Regen vnnd Wind zunechst in der Haussthür stehet, der ist eben sowohl in der gefahr vnnd im Wetter wie der mitten im Weg.
+3919 | Regen (Subst.) | 138 | 805 | extract-wander-3b.jsonl | Wer nie im Regen verkehrt, weiss nicht, was Sonnenschein werth.
+3923 | Regen (Subst.) | 139 | 805 | extract-wander-3b.jsonl | Wer noch nicht im Regen gewesen, weiss nicht, was Sonnenschein ist.
+3925 | Regen (Subst.) | 140 | 805 | extract-wander-3b.jsonl | Zu viel Regen ist kein Segen (oder: verdirbt der Ernte Segen).
+3930 | Regen (Subst.) | 141 | 805 | extract-wander-3b.jsonl | Zu viel Regen verdirbt auch türkisch Korn.
+3934 | Regen (Subst.) | 142 | 805 | extract-wander-3b.jsonl | Zu viel und kalte Regen kommen dem Bienen- und Weinstock nicht gelegen.
+4065 | Regenbogen | 1 | 806 | extract-wander-3b.jsonl | Ein Regenbogen am Morgen lässt für Regen nicht sorgen.
+4071 | Regenbogen | 2 | 806 | extract-wander-3b.jsonl | Regenbogen am Abend lässt gut Wetter hoffen.
+4075 | Regenbogen | 3 | 806 | extract-wander-3b.jsonl | Regenbogen am Morgen machen dem Schäfer Sorgen, aber am Abend ist er ihm labend.
+4079 | Regenbogen | 4 | 806 | extract-wander-3b.jsonl | Regenbogen über den Rhein, dass mor'n gut Wetter gibt.
+4081 | Regenbogen | 5 | 806 | extract-wander-3b.jsonl | Regenbogen übers Land, regnet mor'n in alle Land.
+4083 | Regenbogen | 6 | 806 | extract-wander-3b.jsonl | Regenbogen und Weiberschöne vergehen sobald wie das Echo im Wald.
+4085 | Regenbogen | 6 | 806 | extract-wander-3b.jsonl | Wenn ein Regenbogen wird des Abends sein, bedeutet's Regen und Sonnenschein; wird er aber morgens sein, so fällt ein langer Regen drein.
+4087 | Regenbogen | 7 | 806 | extract-wander-3b.jsonl | Wenn der Regenbogen tagelang am Himmel stünde, würde man nicht mehr nach ihm aufschauen.
+4091 | Regenbogen | 8 | 806 | extract-wander-3b.jsonl | Wenn der Regenbogen über das Wasser steht, so bedeutet's Regen, wenn er über das trockne Land steht, so gibt's schön Wetter.
+4093 | Regenbogen | 9 | 806 | extract-wander-3b.jsonl | Wer dem Regenbogen traut, hat sein Haus auf Dunst gebaut.
+4110 | Regentag | 1 | 807 | extract-wander-3b.jsonl | Ein Regentag macht die Dürre von Wochen gut.
+4112 | Regentag | 2 | 807 | extract-wander-3b.jsonl | Regentage sind schlimm, wenn man auf gut Wetter wartet.
+4120 | Regnen | 1 | 810 | extract-wander-3b.jsonl | As (wenn) 't regent en (und) de Sonn schinnt, is et in de Hell Kermes.
+4122 | Regnen | 2 | 810 | extract-wander-3b.jsonl | Besser regnen sehen, als im Regen stehen.
+4126 | Regnen | 3 | 810 | extract-wander-3b.jsonl | Dat regent bî Sünnenschîn, da kummt en Snider na'n Himmel.
+4128 | Regnen | 4 | 810 | extract-wander-3b.jsonl | Dat regent bî Sünnenschîn, de Düwel hett sîn Grotmûder up de Blêk.
+4130 | Regnen | 5 | 810 | extract-wander-3b.jsonl | Der es regnen lässt, der hat auch Wind zum Trocknen.
+4132 | Regnen | 6 | 810 | extract-wander-3b.jsonl | Deshalb regnet's nicht, wenn auch die Pfaffen beten.
+4136 | Regnen | 7 | 810 | extract-wander-3b.jsonl | Ehe es regnet, pflegt's zu tröpfeln.
+4138 | Regnen | 8 | 810 | extract-wander-3b.jsonl | Es hat noch nie so lange geregnet, es hat endlich einmal wieder auffgehört.
+4145 | Regnen | 9 | 811 | extract-wander-3b.jsonl | Es mag regnen oder nicht, die Schwalbe trinkt Wasser.
+4149 | Regnen | 10 | 811 | extract-wander-3b.jsonl | Es muss lange regnen, ehe eine Sintflut kommt.
+4151 | Regnen | 11 | 811 | extract-wander-3b.jsonl | Es muss regnen, wenn es tropfen soll.
+4153 | Regnen | 12 | 811 | extract-wander-3b.jsonl | Es regnen nicht alle Wolken (die in der Luft hängen).
+4161 | Regnen | 13 | 811 | extract-wander-3b.jsonl | Es regnet auch wol bei hellem Himmel.
+4165 | Regnen | 14 | 811 | extract-wander-3b.jsonl | Es regnet dem Spötter auch zuweilen in die Blumen.
+4167 | Regnen | 15 | 811 | extract-wander-3b.jsonl | Es regnet drumb nicht alsbald, obgleich die Wolken schweben.
+4169 | Regnen | 16 | 811 | extract-wander-3b.jsonl | Es regnet gern, wo es vor nass ist.
+4177 | Regnen | 18 | 811 | extract-wander-3b.jsonl | Es regnet nicht alle Tage Butter in den Brei.
+4179 | Regnen | 19 | 811 | extract-wander-3b.jsonl | Es regnet nicht aus jeder Wolke.
+4183 | Regnen | 20 | 811 | extract-wander-3b.jsonl | Es regnet nicht in einem Stück, 's gibt auch dazwischen Sonnenblick'.
+4185 | Regnen | 21 | 811 | extract-wander-3b.jsonl | Es regnet nicht, wann die Bawern auff steltzen gehn.
+4189 | Regnen | 22 | 811 | extract-wander-3b.jsonl | Es regnet, wenn ich will.
+4193 | Regnen | 23 | 811 | extract-wander-3b.jsonl | Es regnet, wo Gott will.
+4195 | Regnen | 24 | 811 | extract-wander-3b.jsonl | Es regnt, as wounn's mid Schaffann giasad.
+4199 | Regnen | 25 | 811 | extract-wander-3b.jsonl | Es wird regnen, die Katze sitzt am Ofen.
+4203 | Regnen | 26 | 811 | extract-wander-3b.jsonl | Itz regnets vnd schneits vnd wehet der Wind, doch bald wieder gut Wetter sich find.
+4205 | Regnen | 27 | 811 | extract-wander-3b.jsonl | Kanstu regnen, so kan ich auff holtzschuhen gehn.
+4208 | Regnen | 28 | 811 | extract-wander-3b.jsonl | Kanstu regnen, so kann ich auf Stelzen gehen (oder: Regenkleider anlegen), sagte der Bauer.
+4212 | Regnen | 29 | 811 | extract-wander-3b.jsonl | Lass es regnen auf trockene Stellen.
+4218 | Regnen | 30 | 811 | extract-wander-3b.jsonl | Lass regnen, weil es regnen mag, das Wasser will seinen Lauf; und wenn es ausgeregnet hat, so hört's von selber auf.
+4220 | Regnen | 31 | 811 | extract-wander-3b.jsonl | Lat et regne grote Dröppe, dat dem Bûre de Schöske wöppe.
+4222 | Regnen | 32 | 811 | extract-wander-3b.jsonl | Man muss es regnen lassen.
+4226 | Regnen | 33 | 811 | extract-wander-3b.jsonl | Räänd ed off Sanct-Margarêd, de Noss schlechd gerääd.
+4228 | Regnen | 34 | 811 | extract-wander-3b.jsonl | Räänd ed Sonndâgs iwer'd Mössebuch, krigd mer de gans Woch genug.
+4230 | Regnen | 35 | 811 | extract-wander-3b.jsonl | Rägent et Abends nâ sesse in en'n Rägenbogen, sau rägent et an'n anderen Dâge wêer.
+4232 | Regnen | 36 | 811 | extract-wander-3b.jsonl | Rägnet's am Barnabas (11. Juni), so schwynet der Wy bis i's Fass.
+4236 | Regnen | 37 | 811 | extract-wander-3b.jsonl | Rähnt et nitt, dann dröp et doch.
+4238 | Regnen | 38 | 811 | extract-wander-3b.jsonl | Rähnt et op der Här, dann dröpt et op der Kiäch.
+4240 | Regnen | 39 | 811 | extract-wander-3b.jsonl | Reagent 't up Kriutwigge (Krautweihe, Mariä Himmelfahrt, 15. Aug.), dann spinnet de Spinnen den Immen de Heide tau.
+4242 | Regnen | 40 | 811 | extract-wander-3b.jsonl | Reagnert (für: regnet es) des Sundâges unner der Misse, dann reagnert de gansse Wieke gewisse.
+4244 | Regnen | 41 | 811 | extract-wander-3b.jsonl | Regnet es am Ostertag, so regnet's alle Sonntag.
+4246 | Regnen | 42 | 811 | extract-wander-3b.jsonl | Regnet es an Margarethen (13. Juli), so gehn die Nüsse flöten.
+4248 | Regnen | 43 | 811 | extract-wander-3b.jsonl | Regnet es an Sanct-Dionys, so regnet's den ganzen Winter gewiss.
+4252 | Regnen | 44 | 811 | extract-wander-3b.jsonl | Regnet es an Sanct-Gorgon, so ist der October ein Dämon.
+4254 | Regnen | 45 | 811 | extract-wander-3b.jsonl | Regnet es an unsrer Frauen Tag (2. Juli), gibt's vierzig Tage Regenplag'.
+4256 | Regnen | 46 | 811 | extract-wander-3b.jsonl | Regnet es an Walpern(Walpurgis-)tag, so gibt es ein unfruchtbares, regnet es aber in der Nacht, ein fruchtbares Jahr.
+4258 | Regnen | 47 | 811 | extract-wander-3b.jsonl | Regnet es auf Sanct-Jakobitag, dann können zwei Mehl tragen und einer Wasser.
+4262 | Regnen | 48 | 811 | extract-wander-3b.jsonl | Regnet es nicht, so tropft es doch.
+4266 | Regnen | 49 | 811 | extract-wander-3b.jsonl | Regnet es Sonntags und Mondtags och (auch), kann's noch geben eine gute Woch'.
+4268 | Regnen | 50 | 811 | extract-wander-3b.jsonl | Regnet Sanct-Johann (24. Juni) ins Laub, so wird die Buche taub.
+4270 | Regnen | 51 | 811 | extract-wander-3b.jsonl | Regnet's am Auffahrtstag, so misräth das Heu;
+4270 | Regnen | 51 | 811 | extract-wander-3b.jsonl | wenn am Pfingsttage, so regnet's sieben (aufeinanderfolgende) Sonntage;
+4270 | Regnen | 51 | 811 | extract-wander-3b.jsonl | wenn am Dreifaltigkeitsfest, so regnet's den dritten Theil der Früchte ab.
+4274 | Regnen | 52 | 811 | extract-wander-3b.jsonl | Regnet's am Charfreitag, so beschüsst der Regen den ganzen Sommer nichts.
+4276 | Regnen | 53 | 811 | extract-wander-3b.jsonl | Regnet's am Jakobitag (25. Juli), die Eichel nicht gerathen mag.
+4283 | Regnen | 54 | 812 | extract-wander-3b.jsonl | Regnet's am Jakobitag, kommt der schlechte Flachs noch nach.
+4285 | Regnen | 55 | 812 | extract-wander-3b.jsonl | Regnet's am Mäderlitag, so regnet's einundzwanzig Tag.
+4287 | Regnen | 56 | 812 | extract-wander-3b.jsonl | Regnet's am Marie Magdalenen-Tag (22. Juli), so folgt gewiss mehr Regen nach.
+4289 | Regnen | 57 | 812 | extract-wander-3b.jsonl | Regnet's am Medarditag, so können die Schinder Meth und Wein trinken.
+4293 | Regnen | 58 | 812 | extract-wander-3b.jsonl | Regnet's am Pfingstsonntag, so regnet's sieben Sonntag.
+4295 | Regnen | 59 | 812 | extract-wander-3b.jsonl | Regnet's am Pfingsttag, so bringt's alle Plag'.
+4297 | Regnen | 60 | 812 | extract-wander-3b.jsonl | Regnet's am Sanct-Gorgonstag, der Herbst nicht schlechter werden mag.
+4301 | Regnen | 61 | 812 | extract-wander-3b.jsonl | Regnet's am Sanct-Gorgonstag, geht die Saat verloren bis auf den Sack.
+4303 | Regnen | 62 | 812 | extract-wander-3b.jsonl | Regnet's am Siebenbrüdertag (10. Juli), so hat man sieben Wochen Regenplag'.
+4305 | Regnen | 63 | 812 | extract-wander-3b.jsonl | Regnet's am Sonntage Sanct-Barnabas, schwimmen die Trauben bis ins Fass.
+4307 | Regnen | 64 | 812 | extract-wander-3b.jsonl | Regnet's am Sonntage vor der Miss (Messe, auch überm Messbuch), so regnet's die Woche gewiss.
+4311 | Regnen | 65 | 812 | extract-wander-3b.jsonl | Regnet's am Tag unser lieben Frauen, da sie das Gebirge thät beschauen, so wird sich das Regenwetter mehren vnd vierzig Tage nach einander wehren.
+4315 | Regnen | 66 | 812 | extract-wander-3b.jsonl | Regnet's am Vitstag, so regnet's einunddreissig Tag.
+4317 | Regnen | 67 | 812 | extract-wander-3b.jsonl | Regnet's an den sieben Schläfern (27. Juni), so, hat man gesprochen, regnet's ganzer sieben Wochen.
+4319 | Regnen | 68 | 812 | extract-wander-3b.jsonl | Regnet's an der Auffahrt (nämlich der Reben), so regnet's ein Drittel von der Frucht ab.
+4321 | Regnen | 69 | 812 | extract-wander-3b.jsonl | Regnet's an Mariä Heimsuchtage (2. Juli), hat man sechs Wochen Regenplage.
+4323 | Regnen | 70 | 812 | extract-wander-3b.jsonl | Regnet's an Philippi Jakobi (1. Mai), so hält der Acker keine Frucht.
+4325 | Regnen | 71 | 812 | extract-wander-3b.jsonl | Regnet's an Sanct-Barnabas (11. Juni), so rehren die Trauben bis ins Fass.
+4327 | Regnen | 71 | 812 | extract-wander-3b.jsonl | Wenn es regnet im August, regnet's Honig und guten Most.
+4329 | Regnen | 72 | 812 | extract-wander-3b.jsonl | Regnet's an Sanct-Gallentag (s. d.), ein nasser Frühling folgen mag.
+4331 | Regnen | 73 | 812 | extract-wander-3b.jsonl | Regnet's an Unserer-Frauentag (Mariä Heimsuchung 2./14. Juli), wenn sie übers Gebirge geht, so regnet's nacheinander vierzig Tage.
+4335 | Regnen | 74 | 812 | extract-wander-3b.jsonl | Regnet's auf Johannistag, ist's der Haselnüsse Plag'.
+4337 | Regnen | 75 | 812 | extract-wander-3b.jsonl | Regnet's auf Johannistag, misrathen die Nüsse und gerathen die Huren.
+4339 | Regnen | 76 | 812 | extract-wander-3b.jsonl | Regnet's beim Heu'n, kommt Hafer hinein.
+4341 | Regnen | 77 | 812 | extract-wander-3b.jsonl | Regnet's in die Hopfenstöcken, wird das neue Bier schlecht schmecken.
+4343 | Regnen | 78 | 812 | extract-wander-3b.jsonl | Regnet's ins Heilige Grab, so regnet's das ganze Jahr nicht satt.
+4346 | Regnen | 79 | 812 | extract-wander-3b.jsonl | Regnet's nicht am Michels- und Sanct-Gallustag, auf gutes Frühjahr man hoffen mag.
+4348 | Regnen | 80 | 812 | extract-wander-3b.jsonl | Regnet's nicht hier, so regnet's dort.
+4352 | Regnen | 81 | 812 | extract-wander-3b.jsonl | Regnet's nicht, so geht doch der Wind; ist die Magd nit feist, so ists ein Kind.
+4354 | Regnen | 82 | 812 | extract-wander-3b.jsonl | Regnet's nicht, so tröpfelt's doch.
+4358 | Regnen | 83 | 812 | extract-wander-3b.jsonl | Regnet's oder nebelt's an Kleophas (25. Sept.), so ist der ganze Winter nass.
+4360 | Regnen | 84 | 812 | extract-wander-3b.jsonl | Regnet's stark zu Albinus (16. April), macht's dem Bauer viel Verdruss.
+4364 | Regnen | 85 | 812 | extract-wander-3b.jsonl | Regnet's zum Juli hinaus, so guckt der Bauer nicht gern aus dem Haus.
+4366 | Regnen | 86 | 812 | extract-wander-3b.jsonl | Rênd et nit, se tripst et; git et net Féier, se git et doch Rûch.
+4368 | Regnen | 87 | 812 | extract-wander-3b.jsonl | Rênts dem Parre (Pfarrer) ufs Buch, rênts die ganze Wuch.
+4370 | Regnen | 88 | 812 | extract-wander-3b.jsonl | Rintj 'at üb ean, do dript 'at üb thi öther.
+4374 | Regnen | 89 | 812 | extract-wander-3b.jsonl | 'T regent doch gên Backstênen un (of) olde Wife.
+4376 | Regnen | 90 | 812 | extract-wander-3b.jsonl | 'T regent Gras und Goseeier (auch Ânteier), seggt de Riepster.
+4380 | Regnen | 91 | 812 | extract-wander-3b.jsonl | 'T regent nich altîd (alle Dag) Botter in de Rîsbrê.
+4382 | Regnen | 92 | 812 | extract-wander-3b.jsonl | 'T regent un de Sünn' schînt; 't is in de Höll' Hochtîd.
+4384 | Regnen | 93 | 812 | extract-wander-3b.jsonl | 'T regent ut Südwesten, dat is de wahre Mieghörn.
+4390 | Regnen | 95 | 812 | extract-wander-3b.jsonl | Wann ed räänd mödd Onnerwand da räänd ed mödd Onverstand.
+4394 | Regnen | 96 | 812 | extract-wander-3b.jsonl | Wann es regnet, so ist der schnee vnd hagel verdorben.
+4402 | Regnen | 97 | 812 | extract-wander-3b.jsonl | Wann 't reggent upp den Kerkenpâd, is et de ganze Wêke nât.
+4404 | Regnen | 97 | 812 | extract-wander-3b.jsonl | Gibt's im Mai viel Donnerschläge, hat der Juni dreissig Täge.
+4409 | Regnen | 97 | 813 | extract-wander-3b.jsonl | Tanzt der Muck auf der Bruck, thut das Wetter einen Ruck.
+4409 | Regnen | 97 | 813 | extract-wander-3b.jsonl | Wenn nach dem Regen die Amsel man hör' hat der Regen aufgehört.
+4411 | Regnen | 98 | 813 | extract-wander-3b.jsonl | Wann 't riagnet Marie Madelene (22. Juli), et se de Niete allêne.
+4413 | Regnen | 99 | 813 | extract-wander-3b.jsonl | Wann 't riegnet, wêret de Sûgen reggen un de Minsken siölig.
+4419 | Regnen | 100 | 813 | extract-wander-3b.jsonl | Wenn es an Sanct-Gorgon regnet, folgen sieben grosse Ueberschwemmungen und eine kleine.
+4429 | Regnen | 102 | 813 | extract-wander-3b.jsonl | Wenn es nicht eher regnet, so regnet es zum glogauer Jahrmarkt.
+4433 | Regnen | 103 | 813 | extract-wander-3b.jsonl | Wenn es regnen wollte, so hätten sich Wolken gezeigt.
+4435 | Regnen | 104 | 813 | extract-wander-3b.jsonl | Wenn es regnet auf Ostertag eine Thrän', dann wird das Korn bis in die Sichel vergehn.
+4437 | Regnen | 105 | 813 | extract-wander-3b.jsonl | Wenn es regnet auf Palmtag, dann säet man den Flachs an den Bach.
+4439 | Regnen | 106 | 813 | extract-wander-3b.jsonl | Wenn es regnet auf Sanct-Gervasius (19. Juli), es vierzig Tage regnen muss.
+4443 | Regnen | 107 | 813 | extract-wander-3b.jsonl | Wenn es regnet bei Sonnenschein, so hat der Teufel seine Grossmutter auf der Bleiche.
+4445 | Regnen | 108 | 813 | extract-wander-3b.jsonl | Wenn es regnet bei Sonnenschein, so kommt ein Schneider in den Himmel.
+4447 | Regnen | 109 | 813 | extract-wander-3b.jsonl | Wenn es regnet, muss man es machen wie die Nürnberger und drunter herlaufen.
+4449 | Regnen | 110 | 813 | extract-wander-3b.jsonl | Wenn es regnet, muss man mahlen.
+4453 | Regnen | 111 | 813 | extract-wander-3b.jsonl | Wenn es regnet, so reisen die Geistlichen.
+4455 | Regnen | 112 | 813 | extract-wander-3b.jsonl | Wenn es regnet Sonntags vor der Miss, so regnet's die ganze Woche gewiss.
+4457 | Regnen | 113 | 813 | extract-wander-3b.jsonl | Wenn es regnet und die Sonne scheint, ist in der Hölle Kirmess.
+4459 | Regnen | 114 | 813 | extract-wander-3b.jsonl | Wenn es regnet und die Sonne scheint, so schlägt der Teufel seine Grossmutter; er lacht und sie weint.
+4461 | Regnen | 115 | 813 | extract-wander-3b.jsonl | Wenn es regnet, wird man nass, meine liebe Frau Bas; wenn's schneit, so wird man weiss, und wenn's gefriert, so gibt es Eis.
+4465 | Regnen | 116 | 813 | extract-wander-3b.jsonl | Wenn es zugleich regnet und die Sonne scheint, so prügelt der Teufel sein Weib.
+4467 | Regnen | 117 | 813 | extract-wander-3b.jsonl | Wenn et nich rägent, sau drüppelt et doch.
+4474 | Regnen | 118 | 813 | extract-wander-3b.jsonl | Wenn et regent on de Sonn schingt, hät d'r Deuwel Kirmes.
+4478 | Regnen | 119 | 813 | extract-wander-3b.jsonl | Wenn et regent vör de Mess, dann regent 't den ganzen Dag gewess.
+4482 | Regnen | 120 | 813 | extract-wander-3b.jsonl | Wenn et regnet ünner de Miss, so is et de Wêk gewiss.
+4484 | Regnen | 121 | 813 | extract-wander-3b.jsonl | Wenn 't regent hett, is de Nachtigall am lustigsten.
+4486 | Regnen | 122 | 813 | extract-wander-3b.jsonl | Wenn's auf mich regnet, wird's auf dich tropfen.
+4490 | Regnen | 123 | 813 | extract-wander-3b.jsonl | Wenn's regnet am Johannistag, nasse Ernte folgen mag.
+4492 | Regnen | 124 | 813 | extract-wander-3b.jsonl | Wenn's regnet am Sanct-Gorgonstag, den ganzen Herbst es regnen mag.
+4496 | Regnen | 125 | 813 | extract-wander-3b.jsonl | Wenn's regnet am Tag vnser l. Frawen, da sie das Gebirg thet beschawen, so thut sich das Regenwetter mehren vnd vierzig Tag nach einander wehren.
+4500 | Regnen | 126 | 813 | extract-wander-3b.jsonl | Wenn's regnet an Margarethen (13. Juli), so gehn die Nüsse flöten.
+4502 | Regnen | 127 | 813 | extract-wander-3b.jsonl | Wenn's regnet an Peter und Paul, ist's dreissig Tage faul.
+4506 | Regnen | 128 | 813 | extract-wander-3b.jsonl | Wenn's regnet bei Sonnenschein, so backen die Hexen Pfannkuchen.
+4512 | Regnen | 129 | 813 | extract-wander-3b.jsonl | Wenn's regnet, fährt man nicht zu Schlitten, sondern wenn's schneit.
+4516 | Regnen | 130 | 813 | extract-wander-3b.jsonl | Wenn's regnet, gibt's keine bestaubten Schuhe.
+4518 | Regnen | 131 | 813 | extract-wander-3b.jsonl | Wenn's regnet, machen wir's wie in Aken, dann lassen wir's regnen.
+4522 | Regnen | 132 | 813 | extract-wander-3b.jsonl | Wenn's regnet, muss man schon im nassen Wetter gehen.
+4524 | Regnen | 133 | 813 | extract-wander-3b.jsonl | Wenn's regnet, so wird's nass.
+4526 | Regnen | 134 | 813 | extract-wander-3b.jsonl | Wenn's regnet Sonntags über das Messbuch, so hat man die ganze Woche genug.
+4528 | Regnen | 135 | 813 | extract-wander-3b.jsonl | Wenn's regnet, sucht anch der Narr ein Dach.
+4530 | Regnen | 136 | 813 | extract-wander-3b.jsonl | Wenn's regnet und die Sonne scheint, haben die Hühner Kirmes.
+4532 | Regnen | 137 | 813 | extract-wander-3b.jsonl | Wenn's regnet, wenn d' Marie über d' Alpe gat, nau regnet's au wieder, wenn se kommt.
+4534 | Regnen | 138 | 813 | extract-wander-3b.jsonl | Wenn's regnet, will der Aasgeier ein Nest bauen, wenn's trocken wird, vergisst er's.
+4545 | Regnen | 140 | 814 | extract-wander-3b.jsonl | Wenn's regnet zum Graus, wer muss, geht doch hinaus.
+4549 | Regnen | 141 | 814 | extract-wander-3b.jsonl | Wenn's viel regnet, so lauffen die Wasser vber.
+4553 | Regnen | 142 | 814 | extract-wander-3b.jsonl | Wo es regnet, da trieft's auch.
+4555 | Regnen | 143 | 814 | extract-wander-3b.jsonl | Wo(hin) es stets hinregnet, da wird es nicht trucken.
+4559 | Regnen | 144 | 814 | extract-wander-3b.jsonl | Wonn 's nid regn'd, so drepf'ld's.
+4561 | Regnen | 144 | 814 | extract-wander-3b.jsonl | Wenn et nich regnet, sau drüppelt et doch.
+4727 | Reif (Subst) | 1 | 830 | extract-wander-3b.jsonl | Der Reif in einer einzigen Nacht hat oft den Blüten den Tod gebracht.
+4732 | Reif (Subst) | 2 | 830 | extract-wander-3b.jsonl | Kein Reif nach Servaz (13. Mai), kein Schnee nach Bonifaz (5. Juni).
+4734 | Reif (Subst) | 3 | 830 | extract-wander-3b.jsonl | Liegt Reif auf den Bergen, so ist's kalt im Thal.
+4738 | Reif (Subst) | 4 | 830 | extract-wander-3b.jsonl | Liegt Reif um Bartholomäi offen, so ist ein warmer Herbst zu hoffen.
+4740 | Reif (Subst) | 5 | 830 | extract-wander-3b.jsonl | Mancher lacht über den Reif und beugt sich vorm Hagel.
+4744 | Reif (Subst) | 6 | 830 | extract-wander-3b.jsonl | Reif und Regen begegnen sich auf den Stegen.
+4748 | Reif (Subst) | 7 | 830 | extract-wander-3b.jsonl | Rîf und Schnee, d' Bûaba n'im See, zîtig Chirsa n'n blüjeda Wî, isch alls einisch i eim Meja gsî.
+4750 | Reif (Subst) | 8 | 830 | extract-wander-3b.jsonl | So viel Rîf vor Michaeli (29. Sept.), so viel nach Waldburgi (30. April).
+4754 | Reif (Subst) | 9 | 830 | extract-wander-3b.jsonl | Wenn Reif an den Bäumen im Advent sich zeigt, wird uns ein fruchtbar Jahr bezeugt.
+4756 | Reif (Subst) | 10 | 830 | extract-wander-3b.jsonl | Wer sich für den Reiffen schewet, vber den felt der Schnee.
+4758 | Reif (Subst) | 11 | 830 | extract-wander-3b.jsonl | Wider reiff vnd schne gehört ein Nebelkappe.

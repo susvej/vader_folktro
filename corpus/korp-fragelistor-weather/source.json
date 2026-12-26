@@ -1,0 +1,13 @@
+{
+ "id": "korp-fragelistor-weather",
+ "title": "Nordiska museet questionnaire answers 1926–1988, weather sentences (Språkbanken Korp corpus FRAGELISTOR)",
+ "kind": "api",
+ "ref": "https://ws.spraakbanken.gu.se/ws/korp/v8/ (corpus FRAGELISTOR)",
+ "lang": "sv",
+ "script": "typed transcripts, OCR'd",
+ "pages": "",
+ "engine": "text",
+ "records": 10764,
+ "sheet_row": "swedish-sayings-sources rank 1 [10][12]",
+ "notes": "Downloaded 2026-12-24 via the Korp API. Sentences that contain a weather word, from NM 72 (Kalendern och dess märkesdagar, 1943), NM 8, 21, 27, 28, 41, 212, ULMA 25, ULMA M150. One sentence per line in the jsonl, with topic, document, page, sentence id; tokens are space-separated as Korp gives them. No place attribute in the corpus. Licence CC BY 4.0; credit Nordiska museet and Språkbanken Text, DOI 10.23695/4WTF-AP88. Script: research/swedish-sayings-sources/harvest/scripts/korp_harvest.py."
+}

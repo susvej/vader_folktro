@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1259,
+ "output_tokens": 2179,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 472,
+ "label": "471",
+ "image_url": "https://iiif.archive.org/image/iiif/3/spreekwoordenbo02harrgoog%2Fspreekwoordenbo02harrgoog_jp2.zip%2Fspreekwoordenbo02harrgoog_jp2%2Fspreekwoordenbo02harrgoog_0471.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 1056,
+  "wordlike": 0.995,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T20:44:34+00:00"
+}

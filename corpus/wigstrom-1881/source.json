@@ -1,0 +1,15 @@
+{
+ "id": "wigstrom-1881",
+ "title": "Wigström, Folkdiktning, andra samlingen (1881)",
+ "kind": "ia",
+ "ref": "folkdiktningvis00wigsgoog",
+ "lang": "sv",
+ "script": "antiqua",
+ "notes": "Internet Archive raw OCR (djvu XML, Google scan), not proofread. Page N = IA image position N.",
+ "sheet_row": "swedish-sayings-sources rank 7 [18]",
+ "pages": "",
+ "tesseract_lang": "",
+ "thinking": "",
+ "engine": "text",
+ "engine_note": "Text taken from the host's own text layer, not re-OCR'd. Added 2026-12-24 from the swedish-sayings-sources sweep."
+}

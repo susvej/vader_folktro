@@ -1,0 +1,44 @@
+Verzeichniß der Abkürzungen.
+
+äth. bedeutet: äthiopisch.
+afr.        "       afrikanisch.
+agr.       "       altgriechisch.
+alb.       "       albanesisch.
+altm.     "       altmärkisch.
+andl.     "       andalusisch.
+anh.      "       anhaltisch.
+ar.        "       arabisch.
+b.         "       bergamaskisch.
+ba.       "       baskisch.
+brt.       "       bretagnisch.
+bs.        "       bosnisch.
+bulg.     "       bulgarisch.
+cz.        "       czechisch.
+cors.     "       corsisch.
+d.         "       deutsch.
+dä.       "       dänisch.
+d.-b.     "       deutschböhmisch.
+d.-ö.     "       deutschösterreichisch.
+Eif.       "       Eifel.
+engl.     "       englisch.
+esth.     "       esthnisch.
+Etschld. "       Etschland.
+fin.       "       finnisch.
+frk.       "       fränkisch.
+frkf.     "       Frankfurt a. M.
+frl.        "       furlanisch (Friaul).
+frz.       "       französisch.
+g.         "       galizisch.
+h.         "       holländisch.
+hbr.      "       hebräisch.
+hd.       "       hindostanisch.
+hess.     "       hessisch.
+hlst.      "       holsteinisch.
+Hrz.      "       Harz.
+Hrzg.    "       Herzegowina.
+ill.        "       illyrisch.
+isl.        "       isländisch.
+it.         "       italienisch.
+K.         "       Köln.
+klr.       "       kleinrussisch.
+kr.        "       krainerisch.

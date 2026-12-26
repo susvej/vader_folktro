@@ -1,0 +1,20 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1326,
+ "output_tokens": 321,
+ "thinking_tokens": 754,
+ "thinking_level": "medium",
+ "finish_reason": "FinishReason.STOP",
+ "attempt": 1,
+ "page": 60,
+ "label": "54",
+ "image_url": "https://litteraturbanken.se/txt/lb1180356/lb1180356_4/lb1180356_4_0060.jpeg",
+ "quality": {
+  "tokens": 167,
+  "wordlike": 0.994,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T22:03:43+00:00"
+}

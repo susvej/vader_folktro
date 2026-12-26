@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1310,
+ "output_tokens": 437,
+ "thinking_tokens": 450,
+ "thinking_level": "medium",
+ "page": 60,
+ "label": "60",
+ "image_url": "https://litteraturbanken.se/txt/lb2514088/lb2514088_4/lb2514088_4_0060.jpeg",
+ "quality": {
+  "tokens": 211,
+  "wordlike": 0.882,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T16:19:08+00:00"
+}

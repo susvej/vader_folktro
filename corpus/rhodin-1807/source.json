@@ -1,0 +1,15 @@
+{
+ "id": "rhodin-1807",
+ "title": "Rhodin, Samling af swenska ordspråk (1807)",
+ "kind": "gutenberg",
+ "ref": "56567",
+ "lang": "sv",
+ "script": "antiqua",
+ "notes": "Project Gutenberg #56567, proofread e-text (2018). Gutenberg licence header and footer kept. No page markers.",
+ "sheet_row": "swedish-sayings-sources rank 6 [17]",
+ "pages": "",
+ "tesseract_lang": "",
+ "thinking": "",
+ "engine": "text",
+ "engine_note": "Text taken from the host's own text layer, not re-OCR'd. Added 2026-12-24 from the swedish-sayings-sources sweep."
+}

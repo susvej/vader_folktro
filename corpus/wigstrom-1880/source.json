@@ -1,0 +1,15 @@
+{
+ "id": "wigstrom-1880",
+ "title": "Wigström, Folkdiktning, visor, sägner, sagor, gåtor, ordspråk … samlad och upptecknad i Skåne (1880)",
+ "kind": "runeberg",
+ "ref": "wefolkdikt",
+ "lang": "sv",
+ "script": "antiqua",
+ "notes": "Project Runeberg proofread text (txtzip, per-page files). Weather block on pages 0135–0136.",
+ "sheet_row": "swedish-sayings-sources rank 3 [15]",
+ "pages": "",
+ "tesseract_lang": "",
+ "thinking": "",
+ "engine": "text",
+ "engine_note": "Text taken from the host's own text layer, not re-OCR'd. Added 2026-12-24 from the swedish-sayings-sources sweep."
+}

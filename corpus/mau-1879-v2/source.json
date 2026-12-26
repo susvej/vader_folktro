@@ -1,0 +1,13 @@
+{
+ "id": "mau-1879-v2",
+ "title": "Mau, Dansk Ordsprogs-Skat, vol. 2 (1879)",
+ "kind": "ia",
+ "ref": "danskordsprogssk02maueuoft",
+ "lang": "da",
+ "script": "antiqua",
+ "pages": "10-11,44-45,72,158,160,164-167,237-238,326-329,338,376-377,402,427-433,446-447,489-490,527-528,533-536,578-580",
+ "tesseract_lang": "dan",
+ "sheet_row": "1.3 DA-1",
+ "notes": "Weather pages only, by running head: Maane, Morgen, Nat (Mikkels-Nat), Regn, Sol, Sommer, Storm, Søndag, Tid/tidlig, Torden, Tørke, Varme, Vejr, Vinter. Widened 2026-12-24 by weather-word density: 158, 160 (Ravn), 237–238 (sejle: wind), 338 (spaa: weather signs).",
+ "thinking": ""
+}

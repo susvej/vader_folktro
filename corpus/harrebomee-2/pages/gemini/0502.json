@@ -1,0 +1,16 @@
+{
+ "engine": "tesseract",
+ "lang": "nld",
+ "mean_conf": 89.6,
+ "fallback": "gemini refused the page (RECITATION); Tesseract text",
+ "page": 502,
+ "label": "501",
+ "image_url": "https://iiif.archive.org/image/iiif/3/spreekwoordenbo03harrgoog%2Fspreekwoordenbo03harrgoog_jp2.zip%2Fspreekwoordenbo03harrgoog_jp2%2Fspreekwoordenbo03harrgoog_0501.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 859,
+  "wordlike": 0.995,
+  "odd_chars": 0.0007,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T21:04:36+00:00"
+}

@@ -1,0 +1,301 @@
+# Rows already extracted from wander04_1876.f.txt in spike 6 (source wander-1876-v4); do not take these again.
+# line | headword | entry | page | digest | text (as extracted)
+3 | Schauer | 1 | 63 | extract-wander-4.jsonl | Dat Schûr hangt üm lange bâven 'n Kopp.
+7 | Schauer | 2 | 63 | extract-wander-4.jsonl | Der Schauer im Haus ist grösser als der auf dem Felde.
+21 | Schnee | 1 | 152 | extract-wander-4.jsonl | An den alten Schnee denkt man nicht meh.
+25 | Schnee | 2 | 152 | extract-wander-4.jsonl | Aus Schnee wird nichts als Wasser.
+37 | Schnee | 5 | 152 | extract-wander-4.jsonl | Den Schnee hat d' Sonn' g'holt, drum bringt sen au wieder.
+39 | Schnee | 6 | 152 | extract-wander-4.jsonl | Der Schnee fällt auf grosse Häuser wie auf kleine.
+43 | Schnee | 7 | 152 | extract-wander-4.jsonl | Der Schnee in der Sonne, das Salz im Wasser.
+47 | Schnee | 8 | 152 | extract-wander-4.jsonl | Der Schnee ist der Erden Peltz.
+51 | Schnee | 9 | 152 | extract-wander-4.jsonl | Der Schnee ist ein gutes Deckbett.
+57 | Schnee | 10 | 152 | extract-wander-4.jsonl | Der Schnee ist ein gutes Kleid, kommt er zu rechter Zeit.
+63 | Schnee | 11 | 152 | extract-wander-4.jsonl | Der Schnee ist ein Leithund, der viel Thürlein spürt vnd verreth.
+67 | Schnee | 13 | 152 | extract-wander-4.jsonl | Der Schnee verräth manchem Hasen den Halss.
+69 | Schnee | 14 | 152 | extract-wander-4.jsonl | Der Schnee verweht die Wege.
+79 | Schnee | 16 | 152 | extract-wander-4.jsonl | Des Schnees lacht man, der fern gefallen ist.
+83 | Schnee | 18 | 152 | extract-wander-4.jsonl | Ein Schnee im Mertzen ist kalte tunge.
+94 | Schnee | 20 | 153 | extract-wander-4.jsonl | Es wird einmal ein güldener Schnee fallen, da würd man Gold vnd Gelt in Kübeln samblen.
+98 | Schnee | 21 | 153 | extract-wander-4.jsonl | Fällt auch nur ein kleiner Schnee, so sieht man schon die Spur nicht meh.
+100 | Schnee | 22 | 153 | extract-wander-4.jsonl | Fällt de îrste Snee in'n Dreck, ward de Winter en Geck.
+108 | Schnee | 23 | 153 | extract-wander-4.jsonl | Fällt der erste Schnee in Koth, so gibt's einen milden Winter.
+110 | Schnee | 24 | 153 | extract-wander-4.jsonl | Fölt de erste Schnee in den Dreck, dan hölt he den ganzen Winter nich up de Däck.
+116 | Schnee | 25 | 153 | extract-wander-4.jsonl | Grosser Schnee, grosses Wasser (kleine Wasser).
+120 | Schnee | 26 | 153 | extract-wander-4.jsonl | Grusse Schneä, klänne Wasser.
+128 | Schnee | 29 | 153 | extract-wander-4.jsonl | Kleiner Schnee – grosse Wasser; grosser Schnee – kleine Wasser.
+132 | Schnee | 31 | 153 | extract-wander-4.jsonl | Lang Schnee im März bricht dem Korn das Herz.
+144 | Schnee | 34 | 153 | extract-wander-4.jsonl | Man muss nicht unter dem Schnee mähen (schneiden, ernten) wollen.
+148 | Schnee | 35 | 153 | extract-wander-4.jsonl | Nach Schnee und Regen kommt Segen.
+150 | Schnee | 36 | 153 | extract-wander-4.jsonl | Neuer Schnee, neue Kälte.
+162 | Schnee | 39 | 153 | extract-wander-4.jsonl | Schnee im April mag kommen, wann he will.
+164 | Schnee | 40 | 153 | extract-wander-4.jsonl | Schnee im Februar ist vergängliche Waar'.
+168 | Schnee | 41 | 153 | extract-wander-4.jsonl | Schnee in'n Dreck, Fröst gên Gebreck.
+170 | Schnee | 42 | 153 | extract-wander-4.jsonl | Schnee ist des armen Mannes Dünger.
+174 | Schnee | 43 | 153 | extract-wander-4.jsonl | Schnee und Frost bringt (schlechte) Kost.
+177 | Schnee | 44 | 153 | extract-wander-4.jsonl | Schnee und Zorn vergehen mit der Zeit.
+181 | Schnee | 45 | 153 | extract-wander-4.jsonl | Schnee zerschmilzt in der Sonne und Salz im Wasser.
+183 | Schnee | 46 | 153 | extract-wander-4.jsonl | Snei dünget.
+187 | Schnee | 47 | 153 | extract-wander-4.jsonl | So viel Schnee im März, so viel Gewitter im Sommer.
+189 | Schnee | 48 | 153 | extract-wander-4.jsonl | Später Schnee macht den Bauern angst und weh.
+193 | Schnee | 49 | 153 | extract-wander-4.jsonl | Unter dem dicksten (tiefsten) Schnee liegt oft der hitzigste Sommer.
+197 | Schnee | 50 | 153 | extract-wander-4.jsonl | Viel Schnee, den April entfernte, lässt zurück eine reiche Ernte.
+199 | Schnee | 51 | 153 | extract-wander-4.jsonl | Viel Schnee, viel Flachs.
+201 | Schnee | 52 | 153 | extract-wander-4.jsonl | Viel Schnee, viel Heu; aber wenig Korn und Obst (Gartenfrüchte) dabei.
+205 | Schnee | 53 | 153 | extract-wander-4.jsonl | Viel und lange Schnee – viel Heu, aber mager Korn und dicke Spreu.
+207 | Schnee | 54 | 153 | extract-wander-4.jsonl | Viel und langer Schnee gibt viel Frucht und Klee.
+213 | Schnee | 56 | 153 | extract-wander-4.jsonl | Was im Schnee verborgen lag, kommt, wenn er schmilzt, an hellen Tag.
+221 | Schnee | 58 | 153 | extract-wander-4.jsonl | Was vnterm Schnee verborgen steht, das lest sich sehn, wenn er vergeht.
+225 | Schnee | 59 | 153 | extract-wander-4.jsonl | Wenn de Snei up't Lâf felt, sau is de Winter belemmert.
+229 | Schnee | 60 | 153 | extract-wander-4.jsonl | Wenn der Schnee fällt in den Koth, so gibt's grosse Noth.
+233 | Schnee | 61 | 153 | extract-wander-4.jsonl | Wenn der Schnee gefroren, so knistert (glistert) er.
+237 | Schnee | 62 | 153 | extract-wander-4.jsonl | Wenn der schnee vergeht, so wird man sehen, was drunder verborgen gelegen.
+245 | Schnee | 63 | 153 | extract-wander-4.jsonl | Wenn der Schnee vergeht, vergehen auch die Spuren davon.
+249 | Schnee | 64 | 153 | extract-wander-4.jsonl | Wenn der Schnee vergeht, wird es viel Koth geben.
+258 | Schnee | 65 | 154 | extract-wander-4.jsonl | Wenn der Schnee vergeht, wird sich's finden.
+266 | Schnee | 66 | 154 | extract-wander-4.jsonl | Wenn jeder den Schnee vor seiner Thür wegfegt, so wird die ganze Strasse frei.
+270 | Schnee | 67 | 154 | extract-wander-4.jsonl | Wenn Schnee auf den Bergen liegt, so ist es auch im Thal kalt.
+276 | Schnee | 68 | 154 | extract-wander-4.jsonl | Wer im Schnee geht, lässt auch eine Spur zurück.
+278 | Schnee | 69 | 154 | extract-wander-4.jsonl | Wer nach Schnee zieht, kann leicht in Koth kommen.
+282 | Schnee | 70 | 154 | extract-wander-4.jsonl | Wer Schnee sä't (zieht), seh' zu, dass er nicht vergeht im Nu.
+284 | Schnee | 71 | 154 | extract-wander-4.jsonl | Wie der Schnee im Sommer vnd Regen in der Erndte, Also reymet sich dem Narren ehre nicht.
+286 | Schnee | 72 | 154 | extract-wander-4.jsonl | Wo der Schnee am meisten getreten ist, da schmilzt ihn die Sonne nicht bald.
+288 | Schnee | 73 | 154 | extract-wander-4.jsonl | Wo ist der Schnee, der für 'nem Jahr lag.
+292 | Schnee | 74 | 154 | extract-wander-4.jsonl | Wo Schnee dauert, zerfliesst auch die Butter nicht.
+387 | Schneien | 1 | 158 | extract-wander-4.jsonl | Es schneit, es schneit, dass 's Baura kheit, dass 's Beattelleut gräbt, dass d' Hirta frät.
+389 | Schneien | 2 | 158 | extract-wander-4.jsonl | Es schneit, es schneit, dass 's Baura kheit; es lumpet, es lumpet, dass d' Hirta gumpet.
+391 | Schneien | 3 | 158 | extract-wander-4.jsonl | Je länger es schneit, je besser man fährt.
+393 | Schneien | 4 | 158 | extract-wander-4.jsonl | Schneit es in den Dreck, so geht man drüber weg.
+395 | Schneien | 5 | 158 | extract-wander-4.jsonl | Wenn et schneit en den Dreck, dann früs (friert) et, dat et bäck.
+399 | Schneien | 6 | 158 | extract-wander-4.jsonl | Wie lange (oder wie dicht) es auch schneit, über den Sommer dauert kein Schnee.
+416 | Schwalbe | 1 | 212 | extract-wander-4.jsonl | An den Schwalben merkt man, dass es Sommer ist.
+423 | Schwalbe | 2 | 212 | extract-wander-4.jsonl | De ersten Swalften brenget noch kainen Suemer.
+441 | Schwalbe | 8 | 212 | extract-wander-4.jsonl | Die Schwalben fliegen dem Sommer, die Tauben den weissen Dächern und die Freunde dem Glück nach.
+455 | Schwalbe | 12 | 212 | extract-wander-4.jsonl | Eine Schwalbe macht (bringt) keinen Sommer (bringt keinen Frühling).
+490 | Schwalbe | 13 | 212 | extract-wander-4.jsonl | Eine Schwalbe macht keinen Sommer, wenn sie gleich die erste ist, und ein Mädchen keinen Kummer, wenn es gleich die schönste ist.
+494 | Schwalbe | 14 | 212 | extract-wander-4.jsonl | Ên oder twei Swaleken mâket keinen Sommer.
+496 | Schwalbe | 15 | 212 | extract-wander-4.jsonl | Êne Schwolbe macht kin Summer.
+521 | Schwalbe | 18 | 213 | extract-wander-4.jsonl | Schwalben und Küchenfreunde sind Sommervögel.
+539 | Schwalbe | 22 | 213 | extract-wander-4.jsonl | Weisse Schwalben, kalter Sommer.
+543 | Schwalbe | 23 | 213 | extract-wander-4.jsonl | Wenn d' Schwalmi teuf fliege, git's wüescht's, flüge sie höch, git's schön's Wetter.
+555 | Schwalbe | 28 | 213 | extract-wander-4.jsonl | Wenn die Schwalben das Wasser im Fluge berühren, so ist Regen zu spüren.
+564 | Schwalbe | 29 | 214 | extract-wander-4.jsonl | Wenn die Schwalben fischen, kommt ein Gewitter.
+572 | Schwalbe | 33 | 214 | extract-wander-4.jsonl | Wenn die Schwalben niedrig fliegen und die Tauben baden, so bedeutet's Regen.
+574 | Schwalbe | 34 | 214 | extract-wander-4.jsonl | Wenn die Schwalben niedrig fliegen, verkünden sie Regen.
+578 | Schwalbe | 35 | 214 | extract-wander-4.jsonl | Wenn man Schwalben im Hause hat, schlägt der Blitz nicht ein.
+586 | Schwalbe | 37 | 214 | extract-wander-4.jsonl | Wie die schwalb ist dess frülings bott, also die krä dess winters.
+588 | Schwalbe | 38 | 214 | extract-wander-4.jsonl | Ziehen die Schwalben zu Mariä Geburt nicht zum Süden furt, dann wollen sie sehen, wie die Blumen im Weinmonat stehen.
+590 | Schwalbe | 39 | 214 | extract-wander-4.jsonl | Zwei Schwälken maket keinen Sommer.
+630 | Sebastian (s. Fabian) | 3 | 249 | extract-wander-4.jsonl | Sebastian (20. Jan.) lätt den Sap in de Böme goan.
+640 | September | 1 | 278 | extract-wander-4.jsonl | Der September ist der Mai des Herbstes.
+644 | September | 2 | 278 | extract-wander-4.jsonl | Der September ist wie März und Juni wie December, ohne Scherz.
+660 | September | 6 | 278 | extract-wander-4.jsonl | Wenn der September noch donnern kann, so setzen die Bäume viel Blüten an.
+668 | Servatius | 2 | 278 | extract-wander-4.jsonl | Erst wenn Servazi vorüber, kommt der Sommer.
+674 | Servatius | 4 | 278 | extract-wander-4.jsonl | Nach Servatij befahret man sich keines Frostes mehr.
+676 | Servatius | 5 | 278 | extract-wander-4.jsonl | Nach Servaz findet der Frost keinen Platz.
+678 | Servatius | 6 | 278 | extract-wander-4.jsonl | Vor Servatius kann kein Sommer bestehen, nach Servatius ist kein Frost zu sehen.
+699 | Siebenschläfer | 2 | 284 | extract-wander-4.jsonl | Nach den Siebenschläfern (27. Juni) richten sich sieben Tage und sieben Wochen.
+701 | Siebenschläfer | 3 | 284 | extract-wander-4.jsonl | Wenn die Siebenschläfer Regen kochen, so regnet es vier ganzer Wochen.
+703 | Siebenschläfer | 4 | 284 | extract-wander-4.jsonl | Wenn et up Säbenslöper rägent, denn rägent et sêben Wêken, un wenn âk mant all Dâge en pâr Droppen fallet.
+707 | Siebenschläfer | 5 | 284 | extract-wander-4.jsonl | Wenn's an den Siebenschläfern regnet, so ist man sieben Wochen mit Regen gesegnet.
+721 | Simon | 1 | 288 | extract-wander-4.jsonl | Auf St. Simmen (28. Oct.) die Nespeln kimmen.
+729 | Simon | 5 | 288 | extract-wander-4.jsonl | Sanct Simon Jüd (18. Oct.) bringt den Winter unter die Lüd.
+731 | Simon | 6 | 288 | extract-wander-4.jsonl | Semendü smit den Dreck mank de Lü.
+735 | Simon | 7 | 288 | extract-wander-4.jsonl | Sima' wirft ön Schnee a', wirft'n da Sima' nöd a', sa helfant allö Heiligng z'sam.
+737 | Simon | 8 | 288 | extract-wander-4.jsonl | Simon Judä schmeisst uns (fällt der) Schnee auf die Bude.
+742 | Simon | 9 | 288 | extract-wander-4.jsonl | Simon Juda, Schnee a Studa; und hänkt de der Juda nit a, so hänkt de der Marti a.
+744 | Simon | 10 | 288 | extract-wander-4.jsonl | Simon und Juda, ist kein Wind und Regen da, bringt ihn erst Sanct Cäcilia.
+746 | Simon | 11 | 288 | extract-wander-4.jsonl | Simon und Juda, jag's Vieh in d' Studi; Marte stellt i, d' Kathri muess d' Fuettermagd si.
+748 | Simon | 12 | 288 | extract-wander-4.jsonl | Simon und Jude schreit der Gänshirt nimme hude.
+750 | Simon | 13 | 288 | extract-wander-4.jsonl | Simon und Judi hänkt der Schnee an d' Studi.
+752 | Simon | 14 | 288 | extract-wander-4.jsonl | Up Simon Jüd kümp de Winter tüsken de Lüd'.
+754 | Simon | 15 | 288 | extract-wander-4.jsonl | Wenn Simon Judä schaut, so pflanze Bäume, schneide Kraut.
+756 | Simon | 16 | 288 | extract-wander-4.jsonl | Wenn Simon und Judä vorbei, so rückt der Winter herbei.
+760 | Simon | 17 | 288 | extract-wander-4.jsonl | Wenn zu uns Simon und Judas wandeln, wollen sie um den Winter handeln.
+768 | Sommer | 1 | 309 | extract-wander-4.jsonl | Auf einen heissen Sommer folgt ein kalter (strenger) Winter.
+770 | Sommer | 2 | 309 | extract-wander-4.jsonl | Bô is woll en Summer, bô et nit en Dunnerschlag inne gitt.
+776 | Sommer | 4 | 309 | extract-wander-4.jsonl | Den Sommer bringt vns St. Vrban, der Herbst hebt Bartolomäus an.
+784 | Sommer | 7 | 309 | extract-wander-4.jsonl | Den Sommer schändet kein Donnerwetter.
+790 | Sommer | 9 | 309 | extract-wander-4.jsonl | Der Sommer dauert nicht das ganze Jahr.
+804 | Sommer | 11 | 309 | extract-wander-4.jsonl | Der Sommer gibt Korn, der Herbst leert sein Horn (gibt Wein), der Winter verzehrt, was die beiden beschert.
+806 | Sommer | 12 | 309 | extract-wander-4.jsonl | Der Sommer hat auch kalte Tage.
+833 | Sommer | 21 | 309 | extract-wander-4.jsonl | Die gefährlichsten Sommer sind auch die fruchtbarsten.
+841 | Sommer | 24 | 309 | extract-wander-4.jsonl | En Suemer, gued vöer Enten un Fiske, is slecht vöer den Biuer.
+849 | Sommer | 26 | 309 | extract-wander-4.jsonl | Es ist selten ein Sommer ohne Hagel und ein Kopf ohne Nagel.
+853 | Sommer | 27 | 309 | extract-wander-4.jsonl | Es kann nicht immer Sommer sein, drum sammelt der Kluge für den Winter ein.
+859 | Sommer | 29 | 309 | extract-wander-4.jsonl | Et ward nig vor Sommer, bet unse Herr de Föt (Füsse) wun de Eer hett.
+863 | Sommer | 30 | 309 | extract-wander-4.jsonl | Früher Sommer, schlechte Ernte.
+867 | Sommer | 31 | 309 | extract-wander-4.jsonl | Früher Sommer, später Hunger.
+869 | Sommer | 32 | 309 | extract-wander-4.jsonl | Heisse Sommer und kalte Winter bringen keine böse Zeit.
+871 | Sommer | 33 | 309 | extract-wander-4.jsonl | Heisser Sommer, guter Wein.
+893 | Sommer | 42 | 309 | extract-wander-4.jsonl | In einem trockenen Sommer verdirbt kein Bauer.
+899 | Sommer | 44 | 309 | extract-wander-4.jsonl | Ist im Sommer Höhenrauch in Menge, so ist's ein Vorbote von des Winters Strenge.
+906 | Sommer | 45 | 310 | extract-wander-4.jsonl | Kühler Sommer, kalter Herbst.
+908 | Sommer | 46 | 310 | extract-wander-4.jsonl | Kurzem Sommer geht ein früher Lenz voran.
+928 | Sommer | 53 | 310 | extract-wander-4.jsonl | Was der Sommer nit thuet, das thut der Winter.
+932 | Sommer | 54 | 310 | extract-wander-4.jsonl | Was ist ein Sommer ohne Sonne!
+936 | Sommer | 55 | 310 | extract-wander-4.jsonl | Wenn der Sommer im Winter kommt, so gibt's ein verdorbenes Jahr.
+944 | Sommer | 57 | 310 | extract-wander-4.jsonl | Wenn's im Sommer warm ist, so ist's im Winter kalt.
+948 | Sommer | 58 | 310 | extract-wander-4.jsonl | Wenn's i'me heisse Summer a'me Morge-n-i's Thau rägent, so git's am Nohmittag es Donnerwätter.
+1023 | Sommer | 82 | 310 | extract-wander-4.jsonl | Wollen wir den Sommer haben, so müssen wir auch den Donner haben.
+1081 | Sonne | 2 | 312 | extract-wander-4.jsonl | An der Sonne öffnet sich die Rose.
+1083 | Sonne | 3 | 312 | extract-wander-4.jsonl | Auch die Sonne hat ihre Flecken.
+1087 | Sonne | 4 | 312 | extract-wander-4.jsonl | Auch die Sonne ist nicht ohne Flecken.
+1093 | Sonne | 5 | 312 | extract-wander-4.jsonl | Auch die Sonne kann nicht leuchten, wenn sie durch eine Wolke bedeckt wird.
+1095 | Sonne | 6 | 312 | extract-wander-4.jsonl | Auch die Sonne zeigt sich zuweilen da, wo sie nicht ist.
+1097 | Sonne | 7 | 312 | extract-wander-4.jsonl | Auf die Sonn volgt kelte vnd regen, nach freuden muss man trauernd pflegen.
+1103 | Sonne | 9 | 312 | extract-wander-4.jsonl | De Sünne föllt in'n Sump, morgen regent', dat't so plumpt.
+1105 | Sonne | 10 | 312 | extract-wander-4.jsonl | De Sünne geiht under den Huddick, morgen regent 't uns in de Fuddick.
+1111 | Sonne | 11 | 312 | extract-wander-4.jsonl | De Sunne geit in'n Swalk et giewt morgen Reagen.
+1115 | Sonne | 12 | 312 | extract-wander-4.jsonl | De Sunne het noch keinen Bûeren ût den Lanne schênen.
+1117 | Sonne | 13 | 312 | extract-wander-4.jsonl | De Sunne schinnt nit so kloar, et küemet doch woel en Wölksken dervöer.
+1133 | Sonne | 18 | 312 | extract-wander-4.jsonl | Der Sonne im August ist nicht zu trauen.
+1166 | Sonne | 23 | 312 | extract-wander-4.jsonl | Die heisse Sonne sticht nach einem Regen.
+1184 | Sonne | 30 | 312 | extract-wander-4.jsonl | Die Sonn zeucht die Wolcken vff in die höhe vnd die stehen hernach der Sonn vors liecht.
+1192 | Sonne | 33 | 312 | extract-wander-4.jsonl | Die Sonne bleibt hell, wenn auch Wolken vor (neben) ihr stehen.
+1198 | Sonne | 35 | 312 | extract-wander-4.jsonl | Die Sonne brennt am meist, wenn sie am höchsten kreist.
+1210 | Sonne | 38 | 312 | extract-wander-4.jsonl | Die Sonne, die schon sehr früh brennt (scheint), eine Frau, die lateinisch redet und ein mit Wein aufgezogen Kind nehmen kein gutes End'.
+1235 | Sonne | 44 | 313 | extract-wander-4.jsonl | Die Sonne geht durch schwarze Wolken und bleibt rein.
+1255 | Sonne | 50 | 313 | extract-wander-4.jsonl | Die Sonne hat (im Juli) noch keinen Bauer aus dem Lande geschienen.
+1261 | Sonne | 51 | 313 | extract-wander-4.jsonl | Die Sonne hat noch keinen Bauer aus seinem Hofe hinausgeschienen, aber 's Wasser schon manchen herausgeschwemmt.
+1299 | Sonne | 64 | 313 | extract-wander-4.jsonl | Die Sonne lindet das Wachs, die Sonne hartet den Lett.
+1356 | Sonne | 81 | 313 | extract-wander-4.jsonl | Die Sonne scheint eher ein Brot aus, als dass es eins ausregnet.
+1372 | Sonne | 84 | 313 | extract-wander-4.jsonl | Die Sonne scheint im Winter so schön als im Sommer, aber sie wärmt wenig.
+1397 | Sonne | 88 | 314 | extract-wander-4.jsonl | Die Sonne scheint keinen Hunger ins Land.
+1411 | Sonne | 93 | 314 | extract-wander-4.jsonl | Die Sonne schmilzt den Schnee und thut dem Reife weh.
+1437 | Sonne | 101 | 314 | extract-wander-4.jsonl | Die Sonne vertreibt die Wolken.
+1447 | Sonne | 105 | 314 | extract-wander-4.jsonl | Die Sonne wird offt mit einer trüben Wolcken bedeckt, aber nicht versehrt.
+1449 | Sonne | 106 | 314 | extract-wander-4.jsonl | Die Sonne zieht Wasser, es gibt Regen.
+1453 | Sonne | 108 | 314 | extract-wander-4.jsonl | Ein und dieselbe Sonne macht das Wachs weich und den Koth hart.
+1469 | Sonne | 113 | 314 | extract-wander-4.jsonl | Eine Sonne zerschmelzt viel Schnee.
+1471 | Sonne | 114 | 314 | extract-wander-4.jsonl | Erst Sonne, dann Regen kann die Früchte bewegen.
+1506 | Sonne | 122 | 314 | extract-wander-4.jsonl | Frühe Sonne währet nicht lange.
+1508 | Sonne | 123 | 314 | extract-wander-4.jsonl | Gait de Sünn' ünner gel, gift et Regen hêl vêl; gait de Sünn' ünner roth, ward dat Wedder hêl gôd.
+1520 | Sonne | 127 | 314 | extract-wander-4.jsonl | Hat die Sonn' am Michelstage (29. Sept.) keinen Rand, so hat das Wetter vier Wochen Bestand.
+1526 | Sonne | 130 | 314 | extract-wander-4.jsonl | Je drei Tag Sonne und ein Tag Regen gleicht aus in Höh' und Niederung den Segen.
+1619 | Sonne | 156 | 315 | extract-wander-4.jsonl | Scheint die Sonn' am Christtag hell und klar, so hofft man ein fruchtbar Jahr.
+1621 | Sonne | 157 | 315 | extract-wander-4.jsonl | Scheint die Sonn' am Fastweihnachtstag auf den Tisch, so bringt das nächste Jahr viel Aepfel.
+1623 | Sonne | 158 | 315 | extract-wander-4.jsonl | Scheint die Sonn' am Jakobitag, so führt man Kälte halber grosse Klag'.
+1631 | Sonne | 161 | 315 | extract-wander-4.jsonl | Schient de Sun uppen natten Schtên, jift et glîk noch werra ên.
+1635 | Sonne | 162 | 315 | extract-wander-4.jsonl | Schöpfft die Sonn' heut' Wasser, so geust sie morgen dass Bad auss.
+1645 | Sonne | 165 | 315 | extract-wander-4.jsonl | Sonn vnd Regen gehören zu einem guten Jahr.
+1654 | Sonne | 167 | 315 | extract-wander-4.jsonl | Sonne und Regen von Gottes wegen.
+1670 | Sonne | 172 | 315 | extract-wander-4.jsonl | Vor finstrer Sonne in der Blüte, der liebe Gott das Korn behüte.
+1676 | Sonne | 174 | 315 | extract-wander-4.jsonl | Wann de Sonn' schengk un et rähnt, dann het de Düfel Kirmess.
+1678 | Sonne | 175 | 315 | extract-wander-4.jsonl | Wann de Sunne schint op'n natten Twick (Zweig), dann reagen't alle Aeugenblick.
+1732 | Sonne | 190 | 315 | extract-wander-4.jsonl | Wenn de Sonne schînt unn't regnet, dann krigt de Düwel Affkaten in de Hölle.
+1734 | Sonne | 191 | 315 | extract-wander-4.jsonl | Wenn de Sünn schînt un 't regent, backen die Hexen Pankôk.
+1741 | Sonne | 192 | 316 | extract-wander-4.jsonl | Wenn de Sünn schînt un 't regent, is in de Höll Hochtîd.
+1743 | Sonne | 193 | 316 | extract-wander-4.jsonl | Wenn de Sunn schînt upp'n natten Paol (Pfahl), so regn't glîck noch'n maol.
+1749 | Sonne | 195 | 316 | extract-wander-4.jsonl | Wenn de Sunne sau frô schînt, gift es Regen.
+1763 | Sonne | 199 | 316 | extract-wander-4.jsonl | Wenn die Sonn' am Sanct-Paulustage scheint, dadurch wird ein fruchtbar Jahr gemeint; ganz friedsam wird leben der ehelich Stand, und solches wird man spüren in manchem Land.
+1767 | Sonne | 200 | 316 | extract-wander-4.jsonl | Wenn die Sonn scheinet vnnd zugleich regnet, so ist in der Hölle Kirchweih.
+1773 | Sonne | 203 | 316 | extract-wander-4.jsonl | Wenn die Sonne am hellsten scheint, tritt eine Wolke vor.
+1781 | Sonne | 206 | 316 | extract-wander-4.jsonl | Wenn die Sonne am Lichtmesstag den Geistlichen auf der Kanzel anscheint, so soll die grosse Dirn geschwind heimlaufen und alles z'samputz'n, sogar 's Gesod aus'n Bar'n, denn es wird ein schlechtes Jahr.
+1793 | Sonne | 208 | 316 | extract-wander-4.jsonl | Wenn die Sonne an Fastnacht scheint, so behalte, Bauer, den Lein im Sack.
+1801 | Sonne | 210 | 316 | extract-wander-4.jsonl | Wenn die Sonne auff Lichtmess schön scheinet, so soll der flachs auch wol gerathen.
+1812 | Sonne | 213 | 316 | extract-wander-4.jsonl | Wenn die Sonne aufgeht, ist's um Reif und Thau geschehen.
+1818 | Sonne | 215 | 316 | extract-wander-4.jsonl | Wenn die Sonne aufgeht, so ist der Reif am Zaun verloren.
+1838 | Sonne | 224 | 316 | extract-wander-4.jsonl | Wenn die Sonne im Löwen geht, die grosse Hitz' im Jahr anfäht.
+1846 | Sonne | 228 | 316 | extract-wander-4.jsonl | Wenn die Sonne scheint am Jakobstag (25. Juli), bringt ein harter Winter Plag'.
+1848 | Sonne | 229 | 316 | extract-wander-4.jsonl | Wenn die Sonne scheint am Urbanstag, so wird der Wein gut, wie ich sag'.
+1866 | Sonne | 234 | 316 | extract-wander-4.jsonl | Wenn die Sonne scheint fein klar, nach ihrer Art, an unsrer Frauen Himmelfahrt, so soll dies bei den Leuten guten Wein bedeuten.
+1882 | Sonne | 238 | 316 | extract-wander-4.jsonl | Wenn die Sonne scheint, nimm den Mantel mit auf die Reise.
+1888 | Sonne | 239 | 316 | extract-wander-4.jsonl | Wenn die Sonne scheint, nimm den Mantel mit, wenn's regnet, thue wie du willst.
+1895 | Sonne | 240 | 317 | extract-wander-4.jsonl | Wenn die Sonne scheint sehr bleich, ist die Luft an Regen reich.
+1921 | Sonne | 247 | 317 | extract-wander-4.jsonl | Wenn die Sonne Steipen stellt, bald vom Himmel Regen fällt.
+1923 | Sonne | 248 | 317 | extract-wander-4.jsonl | Wenn die Sonne sticht, der Bauer spricht: die Kühe beissen und brommen, es wird ein Regen kommen.
+1925 | Sonne | 249 | 317 | extract-wander-4.jsonl | Wenn die Sonne sticht, so folget gern ein Wetter hernach.
+1939 | Sonne | 252 | 317 | extract-wander-4.jsonl | Wenn die Sonne untergeht, erkaltet die Luft.
+1945 | Sonne | 254 | 317 | extract-wander-4.jsonl | Wenn die Sonne Wasser zieht, gibt's bald Regen.
+1953 | Sonne | 257 | 317 | extract-wander-4.jsonl | Wenn in der Sonne Niedergehen rothe Wolken am Himmel stehen, so wird gewöhnlich nächster Tag gar schön nach der Abendröthe Sag'.
+2030 | Sonne | 283 | 317 | extract-wander-4.jsonl | Wie viel die Sonne scheint am Fastnachttag, so viel scheint sie die Fasten ohn alle Tag.
+2069 | Sonne | 295 | 318 | extract-wander-4.jsonl | Wun de San äm Angdergôn zeräksekt, äss hisch Wäder ze erworden.
+2071 | Sonne | 296 | 318 | extract-wander-4.jsonl | Wun de San rît angdergît, kit Wäinjt.
+2091 | Sonnenschein | 1 | 319 | extract-wander-4.jsonl | Auf einen Sonnenschein folgt gemeiniglich ein Platzregen.
+2097 | Sonnenschein | 3 | 319 | extract-wander-4.jsonl | Früher Sonnenschein bringt abends Regen ein.
+2099 | Sonnenschein | 4 | 319 | extract-wander-4.jsonl | Früher Sonnenschein, ein Weib, das spricht Latein, und ein Kind, aufgezogen mit Wein, werden nicht von Dauer sein.
+2103 | Sonnenschein | 5 | 319 | extract-wander-4.jsonl | Kein Sonnenschein ohne Schatten.
+2109 | Sonnenschein | 6 | 319 | extract-wander-4.jsonl | Nach dem Sonnenschein kompt Regen.
+2119 | Sonnenschein | 7 | 319 | extract-wander-4.jsonl | Nach Sonnenschein kommt gemeiniglich ein gross Wetter.
+2123 | Sonnenschein | 8 | 319 | extract-wander-4.jsonl | Nicht jeder Sonnenschein bringt Thauwetter.
+2125 | Sonnenschein | 9 | 319 | extract-wander-4.jsonl | Ohne Sonnenschein kommt die Pflanze nicht zur Blüte.
+2129 | Sonnenschein | 10 | 319 | extract-wander-4.jsonl | Ohne Sonnenschein wird der Wein nicht fein.
+2133 | Sonnenschein | 11 | 319 | extract-wander-4.jsonl | Sonnenschein hat den Brotschrank nie geleert, aber Nässe den Mangel mehrt.
+2135 | Sonnenschein | 12 | 319 | extract-wander-4.jsonl | Sonnenschein und Regen bringt dem Menschen Segen.
+2137 | Sonnenschein | 13 | 319 | extract-wander-4.jsonl | Sonnenschein zerbricht keine Bäume.
+2139 | Sonnenschein | 14 | 319 | extract-wander-4.jsonl | Sunnenschein brenget kenne Düürdâge.
+2141 | Sonnenschein | 15 | 319 | extract-wander-4.jsonl | Wenn es bei Sonnenschein regnet, buttern die Hexen.
+2145 | Sonnenschein | 16 | 319 | extract-wander-4.jsonl | Wenn es bei Sonnenschein regnet, hat der Teufel seine Grossmutter auf der Bleiche.
+2147 | Sonnenschein | 17 | 319 | extract-wander-4.jsonl | Wenn es bei Sonnenschein regnet, so ist Kirmes in der Hölle.
+2154 | Sonnenschein | 18 | 320 | extract-wander-4.jsonl | Wenn es bei Sonnenschein regnet, so kommt ein Schneider in den Himmel.
+2156 | Sonnenschein | 19 | 320 | extract-wander-4.jsonl | Wenn es bei Sonnenschein regnet, so schlägt der Teufel seine Grossmutter; er lacht und sie weint.
+2170 | Sophie | 1 | 322 | extract-wander-4.jsonl | Sophie (25. Mai) Flachs wächst bis ans Knie.
+2174 | Sophie | 2 | 322 | extract-wander-4.jsonl | Sophie wächst der Lein, er weiss nicht wie.
+2212 | Stern | 16 | 426 | extract-wander-4.jsonl | Flimmernde Sterne bringen Wind recht gerne.
+2216 | Stern | 18 | 426 | extract-wander-4.jsonl | So viel Sterne in der Altfassnacht-Nacht, so viel Schnitter in der Ernte.
+2333 | Storch | 2 | 446 | extract-wander-4.jsonl | Bleiben die Störche noch nach Bartholomä (24. August), so kommt ein Winter, der thut nicht weh.
+2378 | Storch | 18 | 447 | extract-wander-4.jsonl | Ein Storch macht keinen Sommer.
+2386 | Storch | 21 | 447 | extract-wander-4.jsonl | Findet der Storch zu Sanct-Petri (Stuhlfeier, 22. Febr.) offen den Bach, so kommt keine Frostdecke nach.
+2388 | Storch | 22 | 447 | extract-wander-4.jsonl | Göh d' Storche gly furt, git's gly Winter und gly Früelig, göh sie spot furt, git's spot Winter und spot Früelig.
+2422 | Storch | 33 | 447 | extract-wander-4.jsonl | Wenn die Störche Eier aus dem Neste fegen, gibt's ein Jahr mit viel Regen.
+2424 | Storch | 34 | 447 | extract-wander-4.jsonl | Wenn die Störche zeitig reisen, kommt ein Winter von Eisen.
+2435 | Storch | 37 | 447 | extract-wander-4.jsonl | Wirft der Storch aus dem Nest eins von der jungen Schar, so gibt es ein trockenes Jahr.
+2534 | Sturm | 1 | 480 | extract-wander-4.jsonl | Der Sturm bläst das Feuer aus oder facht es an.
+2538 | Sturm | 2 | 480 | extract-wander-4.jsonl | Der Sturm bricht mehr Aeste als Halme.
+2540 | Sturm | 3 | 480 | extract-wander-4.jsonl | Der Sturm schadet den Stoppeln weniger als dem Getreide.
+2544 | Sturm | 5 | 480 | extract-wander-4.jsonl | Der Sturm will seinen Willen han, drum lass ihn erst vorüber gahn.
+2548 | Sturm | 6 | 480 | extract-wander-4.jsonl | Ehe der Sturm kommt, warnt ein Windlein.
+2550 | Sturm | 7 | 480 | extract-wander-4.jsonl | Ein grosser (heftiger) Sturm dauert nicht lange.
+2580 | Sturm | 15 | 480 | extract-wander-4.jsonl | Im Sturm zeigt sich der Steuermann.
+2586 | Sturm | 16 | 480 | extract-wander-4.jsonl | In Stürmen gilt's die Segel einzuziehen.
+2592 | Sturm | 18 | 480 | extract-wander-4.jsonl | Je grösser die Stürme, desto fester wurzelt die Eiche.
+2596 | Sturm | 19 | 480 | extract-wander-4.jsonl | Nach dem Sturme Sonnenschein.
+2611 | Sturm | 20 | 481 | extract-wander-4.jsonl | Stürme halten sich an Thürme.
+2625 | Sturm | 23 | 481 | extract-wander-4.jsonl | Wenn der Sturm die Eiche schüttelt, erschrickt das Rohr.
+2629 | Sturm | 24 | 481 | extract-wander-4.jsonl | Wenn Sturm ist, wachen die Gebetbücher auf.
+2633 | Sturm | 25 | 481 | extract-wander-4.jsonl | Wenn's Sturm gibt, schreien die Gimpel.
+2641 | Sturm | 27 | 481 | extract-wander-4.jsonl | Wie der Sturm braust, so heult das Meer.
+2735 | Thau | 1 | 577 | extract-wander-4.jsonl | Der Thau fällt nur, wenn Windstille ist.
+2739 | Thau | 2 | 577 | extract-wander-4.jsonl | Ein guter Thau ist so viel werth als ein schlechter Regen.
+2741 | Thau | 3 | 577 | extract-wander-4.jsonl | Kommt der Thau, so kommt an Tag, was unterm Schnee verborgen lag.
+2743 | Thau | 4 | 577 | extract-wander-4.jsonl | Ohne Thau kein Regen, heisst's im Juli allerwegen.
+2745 | Thau | 5 | 577 | extract-wander-4.jsonl | So viel Thau im März, so viel Frost im Mai.
+2747 | Thau | 6 | 577 | extract-wander-4.jsonl | So viel Thau im März, so viel Regen nach Ostern und so viel Nebel im August.
+2751 | Thau | 7 | 577 | extract-wander-4.jsonl | Viel Thau im Monat März bringt Reif um Pfingsten, den Feldern Schmerz.
+2760 | Thau | 9 | 578 | extract-wander-4.jsonl | Wie viel Thau im März vom Himmel steigen, so viel sich Reife nach Ostern zeigen, und so viel Nebel im August kommen; das merk zu deinem grossen Frommen.
+2772 | Thauwetter | 1 | 578 | extract-wander-4.jsonl | Bei Thauwetter im Februar müssen die Weinschenken ihre Keller zustopfen, damit ihnen das Wasser nicht in die Fässer laufe.
+2774 | Thauwetter | 2 | 578 | extract-wander-4.jsonl | Thauwetter – Sauwetter.
+2778 | Thomas | 1 | 584 | extract-wander-4.jsonl | Is Sünt Thomas Eis up'm Grawen, is Sünt Peter nor nig drawe.
+2800 | Trockenheit | - | 671 | extract-wander-4.jsonl | Nach grosser Trockenheit kommt grosser Regen.
+2826 | Urban | 2 | 753 | extract-wander-4.jsonl | An Urban der Hirse gut gerathen kann.
+2844 | Urban | 9 | 753 | extract-wander-4.jsonl | Hat Urban gut Wetter und Vit (15. Juni) starken Regen, dann bringt's den Bauern grossen Segen.
+2846 | Urban | 10 | 753 | extract-wander-4.jsonl | Hat Sanct Urban Sonnenschein, gibt es viel und guten Wein.
+2854 | Urban | 13 | 753 | extract-wander-4.jsonl | Sanct Urban hell und rein, segnet die Fässer ein.
+2861 | Urban | 15 | 753 | extract-wander-4.jsonl | Sanct Urban ist ein kalter (oder nasser) Mann.
+2873 | Urban | 19 | 753 | extract-wander-4.jsonl | Um Urbani schön und klar gibt viel Wein in diesem Jahr.
+2875 | Urban | 20 | 753 | extract-wander-4.jsonl | Up Urbanus Sönnenschîn, dat brenk immer guete Wîn.
+2877 | Urban | 21 | 753 | extract-wander-4.jsonl | Urban den Sommer send't, Symphor (22. August) behält das (des Sommers) End'.
+2879 | Urban | 22 | 753 | extract-wander-4.jsonl | Urban gibt den Rest, wenn Servaz (13. Mai) noch was übrig lässt.
+2887 | Urban | 25 | 753 | extract-wander-4.jsonl | Urban ohne Regen, bringt dem Weine grossen Segen.
+2891 | Urban | 27 | 753 | extract-wander-4.jsonl | Wenn Sanct Urban kein gut Wetter geit, wird er in die Pfützen geleit.
+2893 | Urban | 28 | 753 | extract-wander-4.jsonl | Wenn Sanct Urban lacht, thun die Trauben weinen; weint Urbanus, so gibt's der Trauben nur ganz kleinen.
+2895 | Urban | 29 | 753 | extract-wander-4.jsonl | Wenn Urbanus gut Wetter und Vitus viel Regen, so bringt's im Feld' viel Segen.
+2897 | Urban | 30 | 753 | extract-wander-4.jsonl | Wenn's a Sanct Urban schön isch, so git's vil Wy.
+2899 | Urban | 31 | 753 | extract-wander-4.jsonl | Wie es sich um Sanct Urban verhält, so ist's noch zwanzig Tag bestellt.
+2901 | Urban | 32 | 753 | extract-wander-4.jsonl | Wie Urbanus das Wetter hat, so findet's in der (Wein-)Lese statt.
+2903 | Urban | 33 | 753 | extract-wander-4.jsonl | Wie Urbanus sich verhält, so ist auch das Heuwetter bestellt.
+2905 | Urban | 34 | 753 | extract-wander-4.jsonl | Wie's an S. Urban wittert, also witterts in der Weinlese.
+2959 | Veit | 4 | 766 | extract-wander-4.jsonl | Nach St. Veit wandelt sich die Zeit.
+2961 | Veit | 5 | 766 | extract-wander-4.jsonl | Sanct Vit bringt den Regen mit.
+2965 | Veit | 7 | 766 | extract-wander-4.jsonl | Sünt Vijt sünt de Dêrens de Stöfkens (Feuerkieker) quît, un um Sünt Jan (24. Juni) denn faten se ol wer an.
+2967 | Veit | 8 | 766 | extract-wander-4.jsonl | Sünte Vijt ännert sik de Tijd; geit dat Läuw (Laub) up de Kante stoan het de Bäume dat Schuern dan (auch: het de Vüegel dat Leppen doan).
+2973 | Veit | 9 | 766 | extract-wander-4.jsonl | Sünte Viyt ännert sik de Tiyd un 't Blad upp'n Bôme.
+2975 | Veit | 10 | 766 | extract-wander-4.jsonl | Sünte Viyt legget sick dat Blatt up de Sît.
+2979 | Veit | 12 | 767 | extract-wander-4.jsonl | Vit bringt die Fliegen mit.
+3003 | Vitus | 3 | 828 | extract-wander-4.jsonl | O heiliger Vit, o regne nicht, damit es nicht an Gerst (Gras) gebricht.
+3010 | Vitus | 4 | 829 | extract-wander-4.jsonl | Sanct Vit bringt die Fliegen mit.
+3020 | Vitus | 6 | 829 | extract-wander-4.jsonl | Sünte Vit ändert sek de Tid, da dreit sek de Blad up'n Bôme.
+3022 | Vitus | 7 | 829 | extract-wander-4.jsonl | Um Viti kommen die Fliegen selb neun.
+3036 | Vitus | 12 | 829 | extract-wander-4.jsonl | Wenn's an Vitus regnet fein, soll das Jahr gar fruchtbar sein.
+3040 | Vitus | 13 | 829 | extract-wander-4.jsonl | Wenn's um Viti regnet, so ist das Land mit Früchten gesegnet.
+3066 | Walpurgis | 1 | 893 | extract-wander-4.jsonl | Um Walpurgis (1. Mai) fährt der Saft in die Birken und der Teufel in die Weiber.

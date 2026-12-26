@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1286,
+ "output_tokens": 709,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 21,
+ "label": "0021",
+ "image_url": "https://runeberg.org/img/hhhomvader/0021.1.jpg",
+ "quality": {
+  "tokens": 328,
+  "wordlike": 0.991,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T16:58:41+00:00"
+}

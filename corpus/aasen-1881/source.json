@@ -1,0 +1,13 @@
+{
+ "id": "aasen-1881",
+ "title": "Aasen, Norske Ordsprog (1881)",
+ "kind": "ia",
+ "ref": "norskeordsprog00aasegoog",
+ "lang": "no,da,de,nl,en",
+ "script": "fraktur",
+ "pages": "27-28,38-41,79,102,122,125,131,139,157,160,167,169-170,189,193-194,199,201,211-214,255",
+ "tesseract_lang": "nor+Fraktur",
+ "sheet_row": "1.3 NO-1",
+ "notes": "Existing OCR is poor. Weather pages: headwords Aar, Byr, Dag, Helg, Kveld, Maane, Morgen, Sol, Sumar, Unveder, Vaar, Veder, Vetter (Vinter), Vind; widened 2026-12-24 from the Tesseract text (Byr, nord, regn, sky/sol, storm, sunnan, vind): 38, 131, 139, 157, 167, 170, 255; plus the appendix 'Tillæg af Tidsmærker eller Ordsprog om Aarstider og Dage' (canvases 211–214).",
+ "thinking": "medium"
+}

@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1317,
+ "output_tokens": 385,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 39,
+ "label": "29 (0039)",
+ "image_url": "https://api.digitale-sammlungen.de/iiif/image/v2/bsb11641441_00039/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 201,
+  "wordlike": 0.959,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T19:47:59+00:00"
+}

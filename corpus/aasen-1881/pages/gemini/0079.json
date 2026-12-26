@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1315,
+ "output_tokens": 561,
+ "thinking_tokens": 1833,
+ "thinking_level": "medium",
+ "page": 79,
+ "label": "79",
+ "image_url": "https://iiif.archive.org/image/iiif/3/norskeordsprog00aasegoog%2Fnorskeordsprog00aasegoog_tif.zip%2Fnorskeordsprog00aasegoog_tif%2Fnorskeordsprog00aasegoog_0079.tif/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 275,
+  "wordlike": 0.996,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T18:15:43+00:00"
+}

@@ -1,0 +1,15 @@
+{
+ "engine": "tesseract",
+ "lang": "swe+Fraktur",
+ "mean_conf": 65.3,
+ "page": 65,
+ "label": "65",
+ "image_url": "https://litteraturbanken.se/txt/lb2514088/lb2514088_4/lb2514088_4_0065.jpeg",
+ "quality": {
+  "tokens": 254,
+  "wordlike": 0.893,
+  "odd_chars": 0.0034,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T15:42:36+00:00"
+}

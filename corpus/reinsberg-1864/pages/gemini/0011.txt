@@ -1,0 +1,55 @@
+VI
+
+kro.    bedeutet: kroatisch.
+l.                 "     lombardisch.
+lat.              "     lateinisch.
+les.              "     lesignanisch (auf Lesina).
+lett.             "     lettisch.
+lit.               "     litauisch (preuß.-litauisch).
+ls.               "     lausitzisch.
+m.                "     mailändisch.
+ma.               "     magyarisch.
+malt.             "     maltesisch.
+Mrk.              "     Grafschaft Mark.
+neg.engl.         "     Negerenglisch.
+ngr.              "     neugriechisch.
+nls.              "     niederlausitzisch.
+nor.              "     Dialekt der Normandie.
+nord.engl.        "     nordenglisch.
+ols.              "     oberlausitzisch.
+oschl.            "     oberschlesisch.
+p.                "     polnisch.
+parm.             "     parmesanisch.
+Pat.              "     Patois der französischen Schweiz.
+pers.             "     persisch.
+Pf.               "     Pfalz.
+Pic.              "     Dialekt der Picardie.
+plattd.           "     plattdeutsch.
+port.             "     portugiesisch.
+prov.             "     provençalisch.
+r.                "     russisch.
+rh.               "     rheinisch.
+s.                "     serbisch.
+sa.               "     sardinisch.
+scho.             "     schottisch.
+schw.             "     schwedisch.
+schwb.            "     schwäbisch.
+schwei.           "     schweizerisch.
+sic.              "     sicilianisch.
+slov.             "     slovenisch (Kärnten).
+sp.               "     spanisch.
+t.                "     toscanisch.
+ta.               "     tatarisch.
+th.               "     thüringisch.
+tur.              "     türkisch.
+tyr.              "     tyrolisch.
+v.                "     venetianisch.
+ver.              "     veronesisch
+vl.               "     vlämisch.
+wstph.            "     westphälisch.
+Z.                "     Zigeuner-Sprache.
+
+a. bedeutet: auch.
+g. ä.       "     ganz ähnlich.
+o.          "     oder.
+u.          "     und.

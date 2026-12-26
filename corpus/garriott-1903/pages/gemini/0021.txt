@@ -1,0 +1,49 @@
+15
+
+| Barometer reduced to sea level. | Wind direction. | Character of weather indicated. |
+| --- | --- | --- |
+| 30.10 and above and falling rapidly.. | E. to NE.... | In summer rain probable within 12 to 24 hours.<br>In winter rain or snow, with increasing winds, will often set in, when the barometer begins to fall and the wind sets in from the NE. |
+| 30 or below and falling slowly....... | SE. to NE... | Rain will continue 1 to 2 days. |
+| 30 or below and falling rapidly...... | SE. to NE... | Rain with high wind, followed within 24 hours by clearing and cooler. |
+| 30 or below and rising slowly........ | S. to SW..... | Clearing within a few hours, and continued fair for several days. |
+| 29.80 or below and falling rapidly ... | S. to E...... | Severe storm of wind and rain or snow imminent, followed within 24 hours by clearing and colder. |
+| 29.80 or below and falling rapidly ... | E. to N ..... | Severe northeast gales and heavy rain or snow, followed in winter by a cold wave. |
+| 29.80 or below and rising rapidly .... | Going to W. | Clearing and colder. |
+
+  Northerly and southerly winds may be classed with either fair or
+storm winds. When they blow from points west of north and south
+they are fair-weather winds; when from points east of north and
+south they are foul-weather winds.
+  During the colder months, when the land temperatures are below
+the water temperatures of the oceans and the Gulf of Mexico, pre-
+cipitation will begin when the wind shifts and blows steadily from the
+water over the land without regard to the height of the barometer.
+In such cases the moisture in the warm ocean winds is condensed by
+the cold of the continental area. During the summer months, on the
+contrary, the on-shore winds are not necessarily rain winds, for the
+reason that they are cooler than the land surfaces and their capacity
+for moisture is increased by the warmth that is communicated to them
+by the land surface. In such cases thunderstorms commonly occur
+when the ocean winds are intercepted by mountain ranges or peaks.
+If, however, the easterly winds increase in force, with falling barom-
+eter, the approach of an area of low barometric pressure from the
+westward is indicated and rain will follow within a day or two.
+  Rapid changes in the barometer indicate early and marked changes in the weather.
+  A sudden rise in the barometer is very nearly as dangerous as a sudden fall,
+because it shows that the level is unsteady. In an ordinary gale the wind often
+blows hardest when the barometer is just beginning to rise, directly after having
+been very low.
+  Should the barometer continue low when the sky becomes clear, expect more rain
+within twenty-four hours.—*C. L. Prince.*
+  If the barometer fall gradually for several days during the continuance of fine
+weather, much wet will probably ensue in the end. In like manner, if it keep
+rising while the wet continues, the weather, after a day or two, is likely to set in
+fair for some time.—*Jenyns.*
+  A very low barometer is usually attendant upon stormy weather, with wind and
+rain at intervals, but the latter not necessarily in any great quantity. If the weather,
+notwithstanding a very low barometer, is fine and calm, it is not to be depended
+upon; a change may come on very suddenly.—*Jenyns.*
+          If the barometer and thermometer both rise together,
+          It is a very sure sign of coming fine weather.
+  If the barometer falls two or three tenths of an inch in four hours, expect a gale
+of wind.—*C. L. Prince.*

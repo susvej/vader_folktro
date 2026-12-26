@@ -1,0 +1,13 @@
+{
+ "id": "mau-1879-v1",
+ "title": "Mau, Dansk Ordsprogs-Skat, vol. 1 (1879)",
+ "kind": "ia",
+ "ref": "danskordsprogssk01maueuoft",
+ "lang": "da",
+ "script": "antiqua",
+ "pages": "21-22,25-26,41,128-133,282-283,311,416-417,430-431,487,492-494,504-505,509-512,556,564-565,593,596-597",
+ "tesseract_lang": "dan",
+ "sheet_row": "1.3 DA-1",
+ "notes": "Weather pages only, chosen by running head: Aar, Aften, April, Dag, Frost, Helgen, Himmel, Høst, Is, Jul/Juli, Kulde, Kyndelmisse. Widened 2026-12-24 by weather-word density (frost, blæst, sky, Østen vejr): 311, 487, 494, 556, 593.",
+ "thinking": ""
+}

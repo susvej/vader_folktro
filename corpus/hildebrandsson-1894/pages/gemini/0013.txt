@@ -1,0 +1,40 @@
+Förklaring:
+
+klart
+nästan klart
+halfklart
+nästan mulet
+mulet
+
+regn
+snö
+dimma
+hagel
+åska
+
+LÄGRE
+
+Bar.
+fall.
+
+770
+
+Temp.
+fall.
+
+HÖGT
+
+Bar.
+stig
+
+765
+
+760
+
+760
+
+LÄGRE
+
+Väderleken den 8 April 1892 kl. 8 f. m.
+
+13

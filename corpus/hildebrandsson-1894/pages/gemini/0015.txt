@@ -1,0 +1,31 @@
+Förklaring:
+klart
+nästan klart
+halfklart
+nästan mulet
+mulet
+regn
+snö
+dimma
+hagel
+åska
+
+720
+LÅGT
+Bar.
+fall.
+Temp. stig.
+725
+735 730
+Bar. stig.
+740
+Temp.
+fall.
+745
+750
+HÖGRE
+755
+
+15
+
+Väderleken den 11 December 1891 kl. 8 f. m.

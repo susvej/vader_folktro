@@ -1,0 +1,13 @@
+{
+ "id": "harrebomee-3",
+ "title": "Harrebomée, Spreekwoordenboek der Nederlandsche taal, deel III (Utrecht; IA metadata gives 1858 for the set)",
+ "kind": "ia",
+ "ref": "spreekwoordenbo01harrgoog",
+ "lang": "nl",
+ "script": "antiqua",
+ "pages": "380,488,533,588,591,633,644-645,647,686,740,811",
+ "tesseract_lang": "nld",
+ "sheet_row": "1.3 NL-1",
+ "notes": "Supplements and additions. Weather pages by weather-word density, incl. Regen (645) and Winter (686).",
+ "thinking": ""
+}

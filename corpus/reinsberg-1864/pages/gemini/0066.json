@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1304,
+ "output_tokens": 387,
+ "thinking_tokens": 441,
+ "thinking_level": "low",
+ "page": 66,
+ "label": "65",
+ "image_url": "https://iiif.archive.org/image/iiif/3/bub_gb_rBCMWgIlMO4C%2Fbub_gb_rBCMWgIlMO4C_jp2.zip%2Fbub_gb_rBCMWgIlMO4C_jp2%2Fbub_gb_rBCMWgIlMO4C_0065.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 206,
+  "wordlike": 0.99,
+  "odd_chars": 0.0016,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T19:23:10+00:00"
+}

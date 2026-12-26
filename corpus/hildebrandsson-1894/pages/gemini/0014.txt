@@ -1,0 +1,28 @@
+14
+
+Förklaring:
+○ klart
+☉ nästan klart
+◐ halfklart
+● nästan mulet
+● mulet
+⋮ regn
+* snö
+▱ dimma
+△ hagel
+ϟ åska
+
+735 740 745 750
+730
+725
+720 755
+715
+710
+LÄGST
+Temp.
+stig.
+Bar. fall.
+Bar.
+fall.
+
+Väderleken den 10 December 1891 kl. 8 f. m.

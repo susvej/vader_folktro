@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1314,
+ "output_tokens": 420,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 135,
+ "label": "135",
+ "image_url": "https://iiif.archive.org/image/iiif/3/antiqvarisktidsk07kung%2Fantiqvarisktidsk07kung_jp2.zip%2Fantiqvarisktidsk07kung_jp2%2Fantiqvarisktidsk07kung_0135.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 193,
+  "wordlike": 1.0,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T16:53:11+00:00"
+}

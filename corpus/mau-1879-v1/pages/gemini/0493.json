@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1264,
+ "output_tokens": 831,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 493,
+ "label": "493",
+ "image_url": "https://iiif.archive.org/image/iiif/3/danskordsprogssk01maueuoft%2Fdanskordsprogssk01maueuoft_jp2.zip%2Fdanskordsprogssk01maueuoft_jp2%2Fdanskordsprogssk01maueuoft_0493.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 368,
+  "wordlike": 0.997,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T20:27:50+00:00"
+}

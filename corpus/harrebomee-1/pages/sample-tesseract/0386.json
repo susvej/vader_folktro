@@ -1,0 +1,15 @@
+{
+ "engine": "tesseract",
+ "lang": "nld",
+ "mean_conf": 87.0,
+ "page": 386,
+ "label": "385",
+ "image_url": "https://iiif.archive.org/image/iiif/3/spreekwoordenbo02harrgoog%2Fspreekwoordenbo02harrgoog_jp2.zip%2Fspreekwoordenbo02harrgoog_jp2%2Fspreekwoordenbo02harrgoog_0385.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 935,
+  "wordlike": 0.985,
+  "odd_chars": 0.001,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T15:28:18+00:00"
+}

@@ -1,0 +1,13 @@
+{
+ "id": "berg-1846-ordsprak",
+ "title": "Berg, Svenska folkets seder (1846), chapter 'Svenska ordspråk'",
+ "kind": "litteraturbanken",
+ "ref": "BergPG/SvenskaFolketsSeder",
+ "lang": "sv",
+ "script": "fraktur",
+ "pages": "243-262",
+ "tesseract_lang": "swe+Fraktur",
+ "sheet_row": "swedish-sayings-sources, not yet measured [27]",
+ "notes": "Litteraturbanken facsimile; its PDF has no text layer. Positions 243-262 = printed pp. 237-256 (offset +6).",
+ "thinking": "medium"
+}

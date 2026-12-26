@@ -1,0 +1,13 @@
+{
+ "id": "isof-folke-weather",
+ "title": "ISOF Folke, transcribed weather records (mostly IFGH Göteborg forms, 1927–1941)",
+ "kind": "api",
+ "ref": "https://ull.isof.se/folkeservice/api/es/documents/",
+ "lang": "sv",
+ "script": "handwriting (volunteer transcriptions)",
+ "pages": "",
+ "engine": "text",
+ "records": 691,
+ "sheet_row": "swedish-sayings-sources rank 2 [1][5]",
+ "notes": "Downloaded 2026-12-24 from the open Folke API (no key). folke-weather.jsonl = one record per line with id, url, place, year, collector, informant, licence, transcriber, text. Licence per record: CC BY 2.5 SE on 117 records, blank on the rest. Credit: Institutet för språk och folkminnen (ISOF) and the named volunteer transcriber. 296 core weather records, 98 found only by 'väder' with weather titles, 297 others. Script: research/swedish-sayings-sources/harvest/scripts/folke_harvest.py."
+}

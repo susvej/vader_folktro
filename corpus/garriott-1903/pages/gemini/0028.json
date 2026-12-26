@@ -1,0 +1,18 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1262,
+ "output_tokens": 760,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "page": 28,
+ "label": "28",
+ "image_url": "https://iiif.archive.org/image/iiif/3/weatherfolklorel00garrrich%2Fweatherfolklorel00garrrich_jp2.zip%2Fweatherfolklorel00garrrich_jp2%2Fweatherfolklorel00garrrich_0028.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 587,
+  "wordlike": 0.997,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T18:49:57+00:00"
+}

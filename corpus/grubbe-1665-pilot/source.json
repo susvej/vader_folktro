@@ -1,0 +1,13 @@
+{
+ "id": "grubbe-1665-pilot",
+ "title": "Grubbe, Penu proverbiale (Stockholm 1665), pilot: letter R",
+ "kind": "litteraturbanken",
+ "ref": "GrubbeCL/PenuProverbiale",
+ "lang": "sv",
+ "script": "fraktur",
+ "pages": "698-722",
+ "tesseract_lang": "swe+Fraktur",
+ "sheet_row": "swedish-sayings-sources, not yet measured",
+ "notes": "Litteraturbanken facsimile (GUB copy), no OCR text, entries A–Ö by headword, no subject register. Positions 698-722 = printed pp. 681-705 (letter R: Regn etc.; offset drifts from +16 to +17). If the yield is good: S = positions 722-806 (pp. 705-789), W = 857-901 (pp. 840-884).",
+ "thinking": "medium"
+}

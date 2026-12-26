@@ -1,0 +1,15 @@
+{
+ "id": "isof-ifgh-forms",
+ "title": "ISOF untranscribed weather forms (IFGH, VFF, LiU; 1927–1940s), read from the page images by Claude",
+ "kind": "api",
+ "ref": "https://ull.isof.se/folkeservice/api/es/documents/ (transcriptionstatus untranscribed/readytotranscribe)",
+ "lang": "sv",
+ "script": "handwriting",
+ "pages": "",
+ "engine": "claude-vision",
+ "records": 138,
+ "sayings": 348,
+ "sayings_duplicate_scan": 7,
+ "sheet_row": "swedish-sayings-sources, not yet measured [1][4]",
+ "notes": "Read 2026-12-24 by Claude (no Gemini) from ISOF's public page JPEGs. records/<id>.txt = diplomatic transcription with the form header; [?] = unreadable, word[?] = doubtful. sayings.jsonl = one weather saying per line (record_id, image, item, saying, date_or_day, parish, province, year, uncertain, duplicate_scan, url). duplicate_scan=true marks a repeat of the same saying and parish, usually a second scan of the same page: skip it when counting. Place and year follow Folke; where the form header disagrees, the record file says so. Many records linked to weather titles hold other topics and give no sayings. Not checked by a human. Credit: Institutet för språk och folkminnen (ISOF). Scripts: research/swedish-sayings-sources/harvest/scripts/."
+}

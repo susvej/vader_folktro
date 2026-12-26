@@ -1,0 +1,15 @@
+{
+ "engine": "tesseract",
+ "lang": "nor",
+ "mean_conf": 81.3,
+ "page": 85,
+ "label": "85",
+ "image_url": "https://iiif.archive.org/image/iiif/3/norskeordsprog00aasegoog%2Fnorskeordsprog00aasegoog_tif.zip%2Fnorskeordsprog00aasegoog_tif%2Fnorskeordsprog00aasegoog_0085.tif/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 289,
+  "wordlike": 0.993,
+  "odd_chars": 0.0006,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T15:47:16+00:00"
+}

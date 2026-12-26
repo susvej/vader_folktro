@@ -1,0 +1,81 @@
+14
+
+are the best guide we now have for determining future weather con-
+ditions. As low barometer readings generally attend stormy weather,
+and high barometer readings are usually associated with clearing or
+fair weather, it follows that, as a rule, falling barometer indicates pre-
+cipitation and wind, and rising barometer fair weather or the approach
+of fair weather. Upon the rapidity of the barometric changes depends
+the character of the weather that follows. As atmospheric waves and
+depressions. are, by natural laws, caused to assume circular or oval
+forms, the wind directions with reference to barometric depressions,
+or areas of low barometer, are spirally inward toward the region of
+lowest atmospheric pressure, as indicated by readings of the barom-
+eter. The areas of low barometric pressure are, in fact, whirlwinds of
+greater or less magnitude and intensity, depending upon the steepness
+of the barometric gradient. The crests of the atmospheric waves, on
+the contrary, show winds flowing spirally outward from the region of
+highest barometric pressure.
+  The wind directions thus produced give rise to, and are responsible
+for, all local weather signs. The south winds bring warmth, the north
+winds cold, the east winds, in the middle latitudes, indicate the
+approach from the westward of a low barometer, or storm area, and
+the west winds show that the storm area has passed to the eastward.
+The indications of the barometer generally forerun the shifts of the
+wind. This much is shown by local observations.
+  In modern meteorological work, as conducted by the United States
+Weather Bureau, observations, simultaneously taken, are collected by
+telegraph from great areas, and it is possible by this means to calcu-
+late for periods of one to three days in advance the local signs that
+will be produced by the general conditions that are presented. In
+other words, modern meteorological appliances, methods, and skill
+make possible forecasts of the conditions that produce the local signs
+upon which all weather proverbs are based. Furthermore, it is now
+practicable not only to forecast general weather changes, but also
+to calculate with great accuracy the intensity and duration of storms.
+  The barometer and wind indications for the United States are gen-
+erally summarized in the following table:
+
+Barometer reduced to sea level.
+Wind direc-
+tion.
+Character of weather indicated.
+
+30.10 to 30.20 and steady
+SW. to NW
+Fair with slight temperature changes for 1 to 2
+days.
+30.10 to 30.20 and rising rapidly
+SW. to NW
+Fair followed within 2 days by warmer and rain.
+30.10 to 30.20 and falling slowly
+SW. to NW
+Warmer with rain in 24 to 36 hours.
+30.10 to 30.20 and falling rapidly
+SW. to NW
+Warmer with rain in 18 to 24 hours.
+30.20 and above and stationary
+SW. to NW
+Continued fair with no decided temperature
+change.
+30.20 and above and falling slowly
+SW. to NW
+Slowly rising temperature and fair for 2 days.
+30.10 to 30.20 and falling slowly
+S. to SE.
+Rain within 24 hours.
+30.10 to 30.20 and falling rapidly
+S. to SE.
+Wind increasing in force with rain within 12 to 24
+hours.
+30.10 to 30.20 and falling slowly
+SE. to NE
+Rain in 12 to 18 hours.
+30.10 to 30.20 and falling rapidly
+SE. to NE
+Increasing wind with rain within 12 hours.
+30.10 and above and falling slowly
+E. to NE.
+In summer, with light winds, rain may not fall
+for several days. In winter rain within 24
+hours.

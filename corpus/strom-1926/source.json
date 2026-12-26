@@ -1,0 +1,15 @@
+{
+ "id": "strom-1926",
+ "title": "Ström, Svenskarna i sina ordspråk jämte sju tusen svenska ordspråk (1926)",
+ "kind": "litteraturbanken",
+ "ref": "StrömF/SvenskarnaSinaOrdspråk",
+ "lang": "sv",
+ "script": "antiqua",
+ "notes": "Litteraturbanken PDF text layer (lb1192030), OCR not proofread. Page N here = PDF page N = image position N; printed page = N - 7. Weather chapters printed pp. 302–306, 315–319, 336.",
+ "sheet_row": "swedish-sayings-sources rank 5 [21]",
+ "pages": "",
+ "tesseract_lang": "",
+ "thinking": "",
+ "engine": "text",
+ "engine_note": "Text taken from the host's own text layer, not re-OCR'd. Added 2026-12-24 from the swedish-sayings-sources sweep."
+}

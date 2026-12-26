@@ -1,0 +1,15 @@
+{
+ "id": "tellander-1891",
+ "title": "Tellander, Allmogelif i Vestergötland. Folklifsskildringar, sagor och sägner (1891)",
+ "kind": "litteraturbanken",
+ "ref": "TellanderKO/Allmogelif",
+ "lang": "sv",
+ "script": "antiqua",
+ "notes": "Litteraturbanken PDF text layer (lb1620805), OCR not proofread. Weather-dense images 45–88. Not yet counted.",
+ "sheet_row": "swedish-sayings-sources, not yet measured [26]",
+ "pages": "",
+ "tesseract_lang": "",
+ "thinking": "",
+ "engine": "text",
+ "engine_note": "Text taken from the host's own text layer, not re-OCR'd. Added 2026-12-24 from the swedish-sayings-sources sweep."
+}

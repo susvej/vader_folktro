@@ -1,0 +1,27 @@
+Inhalt.
+
+Vorwort.	Seite
+I. Das Jahr . . . . . . . . . . . 1
+II. Die Monate.
+Januar . . . . . . . . . . . . . 14
+Februar . . . . . . . . . . . . 21
+März . . . . . . . . . . . . . 29
+April . . . . . . . . . . . . . 39
+Mai . . . . . . . . . . . . . 47
+Juni . . . . . . . . . . . . . 55
+Juli . . . . . . . . . . . . . 62
+August . . . . . . . . . . . . 68
+September . . . . . . . . . . . 72
+October . . . . . . . . . . . . 77
+November . . . . . . . . . . . 82
+December . . . . . . . . . . . 88
+III. Die Woche . . . . . . . . . . . 94
+IV. Die Jahreszeiten . . . . . . . . . 101
+Winter . . . . . . . . . . . . 103
+Frühling . . . . . . . . . . . 113
+Sommer . . . . . . . . . . . . 119
+Herbst . . . . . . . . . . . . 124
+V. Die beweglichen Feste . . . . . . . 127
+VI. Der Mond . . . . . . . . . . . 134
+VII. Regen, Schnee, Wolken, Gewitter . . . 141
+VIII. Der Wind . . . . . . . . . . . 150

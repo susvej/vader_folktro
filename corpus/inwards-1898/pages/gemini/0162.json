@@ -1,0 +1,20 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash",
+ "prompt_tokens": 1279,
+ "output_tokens": 612,
+ "thinking_tokens": null,
+ "thinking_level": "low",
+ "finish_reason": "FinishReason.STOP",
+ "attempt": 1,
+ "page": 162,
+ "label": "146",
+ "image_url": "https://iiif.wellcomecollection.org/image/b24870638_0164.jp2/full/2400,/0/default.jpg",
+ "quality": {
+  "tokens": 429,
+  "wordlike": 0.986,
+  "odd_chars": 0.0,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T21:00:23+00:00"
+}

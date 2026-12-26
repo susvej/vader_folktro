@@ -1,0 +1,15 @@
+{
+ "engine": "tesseract",
+ "lang": "pol",
+ "mean_conf": 89.2,
+ "page": 631,
+ "label": "631",
+ "image_url": "commons:File:Samuel - Adalberg - Księga przysłów.djvu|page631-2400px",
+ "quality": {
+  "tokens": 675,
+  "wordlike": 0.978,
+  "odd_chars": 0.0024,
+  "unreadable": 0
+ },
+ "created": "2026-12-24T17:51:02+00:00"
+}
