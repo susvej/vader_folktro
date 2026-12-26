@@ -3,7 +3,7 @@ title: 'Sayings that share an idea are gathered under parent motifs, such as rai
 type: feature
 ticket: '8'
 created: '2026-12-26'
-status: built
+status: done
 baseline_revision: '97e690006aa0770e76c70e5653e1d87077279f18'
 route: full
 route_source: auto
