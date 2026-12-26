@@ -78,12 +78,12 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `graph/ontology/vaderlore.ttl`, `graph/shapes/shapes.ttl` -- `:ScheduleSlot` with `:scheduledOn` (xsd:date), `:scheduledSaying` (one), `:scheduledEvent` (at most one), `:slotFit` (xsd:token: day, near, month, season, any) and `:approvedBy` (a prov:Person), and its shape.
-- [ ] `src/vaderlore/schedule.py` -- candidates and assignment: exact day or movable feast, then within 3 days, then month, then season, then observable undated; each group once; events by precision. Weekday sayings count as undated.
-- [ ] `src/vaderlore/schedule.py` -- lookup `items_for(graph, date)`: the date's saying and event, or the fallback (an observable undated Swedish saying, fixed by the date).
-- [ ] `src/vaderlore/check.py` -- a stored year has one slot for each of its dates; no group twice in a year.
-- [ ] `src/vaderlore/schedule.py`, `pyproject.toml` -- command `vaderlore-schedule` with `candidates`, `rank` (Gemini, responses saved), `page` (local review page) and `store` (decision file to `graph/schedule/2027.ttl`; refuses undecided days and repeated groups).
-- [ ] `tests/test_schedule.py`, `tests/conftest.py` -- every matrix row, with Gemini faked; the small graph drops `schedule/`.
+- [x] `graph/ontology/vaderlore.ttl`, `graph/shapes/shapes.ttl` -- `:ScheduleSlot` with `:scheduledOn` (xsd:date), `:scheduledSaying` (one), `:scheduledEvent` (at most one), `:slotFit` (xsd:token: day, near, month, season, any) and `:approvedBy` (a prov:Person), and its shape.
+- [x] `src/vaderlore/schedule.py` -- candidates and assignment: exact day or movable feast, then within 3 days, then month, then season, then observable undated; each group once; events by precision. Weekday sayings count as undated.
+- [x] `src/vaderlore/schedule.py` -- lookup `items_for(graph, date)`: the date's saying and event, or the fallback (an observable undated Swedish saying, fixed by the date).
+- [x] `src/vaderlore/check.py` -- a stored year has one slot for each of its dates; no group twice in a year.
+- [x] `src/vaderlore/schedule.py`, `pyproject.toml` -- command `vaderlore-schedule` with `candidates`, `rank` (Gemini, responses saved), `page` (local review page) and `store` (decision file to `graph/schedule/2027.ttl`; refuses undecided days and repeated groups).
+- [x] `tests/test_schedule.py`, `tests/conftest.py` -- every matrix row, with Gemini faked; the small graph drops `schedule/`.
 - [ ] Pilot: rank February; show the owner the result and the cost of a full run. HALT for approval.
 - [ ] Full run and review page. HALT while the owner approves the year; then `store`, check and site build.
 
@@ -95,6 +95,15 @@ context:
 - INV-1: Every scheduled saying and event shall be a declared node in the graph.
 
 ## Implementation Notes
+
+2026-12-26:
+- Code, shapes, check and tests are done: 202 tests pass, `vaderlore-check` OK, site builds.
+- Candidates share no variant group with each other (2,920, 8 a day), so any alternative is safe to pick.
+- "Near" takes the nearest day first; Swedish, Nordic, other decides at equal distance.
+- Gemini can also mark a candidate unfit, which puts it last; otherwise it orders only within equal fit, distance and language.
+- The page is a local server that saves each decision to `decisions.json`; it has a button that approves a month's remaining proposals.
+- February pilot: 28 days, 10,695 input and 1,947 output tokens, 0.015 USD; a year about 0.20 USD (0.40 from 2027-01-01).
+- `main` has moved (story 3.8, 134 new `:hasMotif` links to parent motifs, which the schedule will count as groups). To merge before the full run; the owner decides at the pilot.
 
 ## Plan Change Log
 

@@ -29,8 +29,8 @@
 <https://example.org/vaderlore/ontology>
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
-    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2), motif kinds and contradicting motifs (story 3.6); uncertainty, a comment, a review marker and agreement with external verdicts on verdicts (story 4.1)."@en ;
-    owl:versionInfo "0.8.0 (story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2), motif kinds and contradicting motifs (story 3.6); uncertainty, a comment, a review marker and agreement with external verdicts on verdicts (story 4.1); the slots of the static year schedule (story 7.2)."@en ;
+    owl:versionInfo "0.9.0 (story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy added; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -591,3 +591,47 @@
     rdfs:range rdf:langString ;
     rdfs:label "bearbetning"@sv , "processing note"@en ;
     rdfs:comment "A statement that the data has been processed and how, as the licence requires (\"ange om du har ändrat i licensmaterialet\", NFR-LIC-03)."@en .
+
+# ---------------------------------------------------------------------------------------
+# The static year schedule (FR-CNT-10, epic 7 story 2)
+# ---------------------------------------------------------------------------------------
+
+:ScheduleSlot
+    a owl:Class ;
+    rdfs:label "Schemaplats"@sv , "Schedule slot"@en ;
+    rdfs:comment "What one date of a year shows: a saying of the day and at most one history item, chosen beforehand and approved by a person. No rules change it at run time (FR-CNT-10). Added in epic 7 story 2."@en .
+
+:scheduledOn
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain :ScheduleSlot ;
+    rdfs:range xsd:date ;
+    rdfs:label "schemalagd datum"@sv , "scheduled on"@en ;
+    rdfs:comment "The date of the slot. One slot per date."@en .
+
+:scheduledSaying
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :ScheduleSlot ;
+    rdfs:range :Saying ;
+    rdfs:label "dagens ordspråk"@sv , "scheduled saying"@en ;
+    rdfs:comment "The saying of the day. A variant group (the sayings of one motif) appears at most once in a year."@en .
+
+:scheduledEvent
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :ScheduleSlot ;
+    rdfs:range :WeatherRelatedEvent ;
+    rdfs:label "dagens historia"@sv , "scheduled event"@en ;
+    rdfs:comment "The history item of the day, where one fits (FR-WEB-02)."@en .
+
+:slotFit
+    a owl:DatatypeProperty , owl:FunctionalProperty ;
+    rdfs:domain :ScheduleSlot ;
+    rdfs:range xsd:token ;
+    rdfs:label "passform"@sv , "slot fit"@en ;
+    rdfs:comment "How the saying fits its date: day (of that very day), near (of a day within 3 days), month, season or any."@en .
+
+:approvedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :ScheduleSlot ;
+    rdfs:range prov:Person ;
+    rdfs:label "godkänt av"@sv , "approved by"@en ;
+    rdfs:comment "The person who approved the slot. A slot is stored only with this decision."@en .

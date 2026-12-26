@@ -5,7 +5,8 @@ checking it with SHACL most of a minute, and building the site from it minutes. 
 that only read the real graph share one load (``real_graph``; never change it). Tests that
 change a graph and check it, and most site tests, use ``small_graph``: every file of the
 real graph except the imported sayings, plus a selection of real imported sayings and the
-verdict files (graph/verdicts/, story 4.1) of the selected sayings only."""
+verdict files (graph/verdicts/, story 4.1) of the selected sayings only, and no year schedule
+(graph/schedule/, story 7.2)."""
 
 import re
 import shutil
@@ -55,7 +56,7 @@ def make_small_graph(dest: Path) -> Path:
     shutil.copytree(GRAPH_DIR, dest, ignore=lambda d, names: [
         n for n in names
         if (Path(d) == sayings_dir and (sayings_dir / n).is_dir()) or (Path(d) == motifs_file.parent and n == motifs_file.name)
-        or Path(d) == verdicts_dir
+        or Path(d) == verdicts_dir or (Path(d) == GRAPH_DIR and n == "schedule")  # its sayings are not all chosen
     ])
     for path in sorted(verdicts_dir.glob("*.ttl")):
         if path.stem in chosen:

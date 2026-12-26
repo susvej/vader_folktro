@@ -898,3 +898,38 @@ shape:ObservationShape
         sh:class dcat:Dataset ;
         sh:message "A derived result needs prov:wasDerivedFrom the dcat:Dataset it comes from (FR-DAT-01, INV-1)."@en
     ] .
+
+# ---------------------------------------------------------------------------------------
+# The static year schedule (story 7.2)
+# ---------------------------------------------------------------------------------------
+
+shape:ScheduleSlotShape
+    a sh:NodeShape ;
+    sh:targetClass :ScheduleSlot ;
+    sh:property [
+        sh:path :scheduledOn ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message "A schedule slot needs exactly one :scheduledOn, an xsd:date."@en
+    ] , [
+        sh:path :scheduledSaying ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :Saying ;
+        sh:message "A schedule slot needs exactly one :scheduledSaying that is a :Saying of the graph (INV-1)."@en
+    ] , [
+        sh:path :scheduledEvent ;
+        sh:maxCount 1 ;
+        sh:class :WeatherRelatedEvent ;
+        sh:message "A :scheduledEvent is at most one :WeatherRelatedEvent of the graph (INV-1)."@en
+    ] , [
+        sh:path :slotFit ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype xsd:token ;
+        sh:in ( "day"^^xsd:token "near"^^xsd:token "month"^^xsd:token "season"^^xsd:token "any"^^xsd:token ) ;
+        sh:message "A schedule slot needs one :slotFit: day, near, month, season or any."@en
+    ] , [
+        sh:path :approvedBy ;
+        sh:minCount 1 ;
+        sh:class prov:Person ;
+        sh:message "A stored slot names the person who approved it in :approvedBy (FR-CNT-10)."@en
+    ] .

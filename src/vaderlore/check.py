@@ -15,7 +15,9 @@ cannot state without listing every property or parsing a literal:
   a decade ``YYYX`` (story 6.2);
 * no event before 1722 carries the evidence type instrumental (FR-HIS-06): the
   Uppsala series, the first instrumental series, starts in 1722. A range or decade
-  counts from its start year.
+  counts from its start year;
+* a stored year of the schedule has one slot for each of its dates, and no variant
+  group twice (story 7.2).
 
 It also fails on any file under ``graph/`` that is not Turtle (``.ttl``), since such
 a file would never be loaded or checked (``.md`` notes are allowed).
@@ -31,7 +33,7 @@ import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from pyshacl import validate
@@ -251,6 +253,48 @@ def instrumental_problems(data: Graph, base: str | None = None) -> list[Problem]
     return problems
 
 
+def schedule_problems(data: Graph, base: str) -> list[Problem]:
+    """A stored year has one slot for each of its dates (NFR-OPS-01), and no variant group,
+    a saying's motifs or the saying itself, appears twice in a year (FR-CNT-10)."""
+    v = vocab(base)
+    by_date: dict[str, list] = defaultdict(list)
+    for slot in data.subjects(RDF.type, v.ScheduleSlot):
+        for value in data.objects(slot, v.scheduledOn):
+            by_date[str(value)].append(slot)
+    problems = []
+    years: set[int] = set()
+    groups: dict[tuple[int, URIRef], set[str]] = defaultdict(set)
+    for on, slots in sorted(by_date.items()):
+        try:
+            year = date.fromisoformat(on).year
+        except ValueError:
+            continue  # the shapes report it
+        years.add(year)
+        if len(slots) > 1:
+            names = " and ".join(sorted(_name(data, s) for s in slots))
+            problems.append(Problem(f"schedule {on}", "schedule-days", f"several slots for one date: {names}"))
+        for slot in slots:
+            for saying in data.objects(slot, v.scheduledSaying):
+                for group in set(data.objects(saying, v.hasMotif)) or {saying}:
+                    groups[year, group].add(_name(data, slot))
+    for year in sorted(years):
+        day, missing = date(year, 1, 1), []
+        while day.year == year:
+            if day.isoformat() not in by_date:
+                missing.append(day.isoformat())
+            day += timedelta(days=1)
+        if missing:
+            problems.append(Problem(f"schedule {year}", "schedule-days",
+                                    f"{len(missing)} date(s) have no slot: {', '.join(missing[:10])}"
+                                    f"{' …' if len(missing) > 10 else ''}"))
+    for (year, group), slots in groups.items():
+        if len(slots) > 1:
+            names = " and ".join(sorted(slots))
+            problems.append(Problem(f"schedule {year}", "schedule-group",
+                                    f"variant group {_name(data, group)} is used twice, in {names}"))
+    return problems
+
+
 def file_problems(loaded: LoadedGraph) -> list[Problem]:
     return [
         Problem(str(path), "turtle-only", "only .ttl files are loaded; this file is never checked")
@@ -269,6 +313,7 @@ def check_graph(loaded: LoadedGraph) -> list[Problem]:
         + language_tag_problems(loaded.data)
         + event_date_problems(loaded.data, loaded.base)
         + instrumental_problems(loaded.data, loaded.base)
+        + schedule_problems(loaded.data, loaded.base)
     )
     return sorted(set(problems))
 
