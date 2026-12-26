@@ -46,3 +46,4 @@ Verify: At least one saying page shows the "spread everywhere, yet not true" lab
 ## Notes
 
 - Assumption: "Several languages" means at least three; the builder may change the threshold.
+- Decision (2026-12-26): To save Claude usage, the candidate list is made by a deterministic script over the graph: motifs with sayings in at least three languages, ranked by language count, joined with their verdicts from story 4.1. A verdict is carried to the other sayings of its motif by the script, not judged again. The local embedding model `bge-m3` may help find motif look-alikes that lack a verdict; it only proposes. Claude chooses the sayings to tell and writes the Swedish anecdotes, since the local models write weak Swedish. Before the build, the options and their quality risks are shown to the owner (see `CLAUDE.md`).
