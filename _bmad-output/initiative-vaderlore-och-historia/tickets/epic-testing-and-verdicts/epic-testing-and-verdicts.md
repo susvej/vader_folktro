@@ -58,6 +58,7 @@ Kerstin sees, for each saying, a verdict on the four-step scale with what exactl
 | 3 | Kerstin's corrections with consent | FR-EXP-01, FR-EXP-02, NFR-PRIV-02 | INV-1, INV-2 | — |
 | 4 | A handful of our own statistical tests | FR-TST-05, FR-TST-07, FR-TST-09, NFR-RIG-01 | INV-1, INV-2 | — |
 | 5 | Spread everywhere, yet not true | FR-CNT-08 | INV-1 | — |
+| 6 | Every saying has a verdict or a recorded no-prior-work outcome | FR-TST-01, FR-TST-02, FR-TST-05, NFR-RIG-01 | INV-1, INV-3, INV-4 | — |
 
 ## Done when
 

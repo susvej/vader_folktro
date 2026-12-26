@@ -521,7 +521,7 @@ def read_variant_groups(digests: Path) -> list[VariantGroup]:
     for path in sorted(digests.glob("variants-*.jsonl")):
         for n, entry in enumerate(read_rows(path), 1):
             motif, label = entry.get("motif") or "", (entry.get("label") or "").strip()
-            if not _MOTIF_ID.fullmatch(motif) or motif.startswith("spike6-"):
+            if not _MOTIF_ID.fullmatch(motif) or motif.startswith(("spike6-", "fam-")):
                 raise ValueError(f"{path.name}:{n}: bad motif id {motif!r}")
             if motif in seen:
                 raise ValueError(f"{path.name}:{n}: motif id {motif!r} also used in {seen[motif]}")
@@ -583,7 +583,7 @@ def read_undated_grouping(digests: Path, groups: list[VariantGroup]) -> Grouping
                 raise ValueError(f"{at}: motif {e.get('motif') or e.get('motif_kind')!r} has no known kind ({kind!r}); known: {', '.join(MOTIF_KINDS)}")
             if "motif" in e:
                 motif, label = e["motif"] or "", (e.get("label") or "").strip()
-                if not _MOTIF_ID.fullmatch(motif) or motif.startswith("spike6-"):
+                if not _MOTIF_ID.fullmatch(motif) or motif.startswith(("spike6-", "fam-")):
                     raise ValueError(f"{at}: bad motif id {motif!r}")
                 if motif in dated or motif in where:
                     raise ValueError(f"{at}: motif id {motif!r} is already used")
@@ -623,6 +623,51 @@ def read_undated_grouping(digests: Path, groups: list[VariantGroup]) -> Grouping
     both = sorted(out.alone & out.placed.union(*(g.unique_ids for g in groups)))
     if both:
         raise ValueError(f"saying(s) both alone and in a motif: {', '.join(both)}")
+    return out
+
+
+PARENT_BY = ("gemini", "claude")  # agents in graph/agents/agents.ttl
+_PARENT_ID = re.compile(r"^fam-[a-z0-9][a-z0-9-]{0,58}$")
+
+
+@dataclass(frozen=True)
+class ParentMotif:
+    """A parent motif (story 3.8; ``digests/parent-motifs-*.jsonl``): a broader idea that
+    child motifs and sayings in no child share, such as "Regn i solsken: något ovanligt händer"."""
+    at: str  # file:line, for messages
+    motif: str
+    label: str
+    kind: str
+    by: str
+    children: tuple[str, ...]
+    unique_ids: tuple[str, ...]
+
+
+def read_parent_motifs(digests: Path) -> list[ParentMotif]:
+    """The parent motifs, or an empty list when there is no digest. Raises, naming the
+    line, on a bad or repeated id, an empty label, an unknown kind or author, or fewer than
+    two members (child motifs and sayings together). Links to motifs and sayings are checked
+    in ``build_motifs``, which knows them."""
+    out, seen = [], {}
+    for path in sorted(digests.glob("parent-motifs-*.jsonl")):
+        for n, e in enumerate(read_rows(path), 1):
+            at = f"{path.name}:{n}"
+            motif, label = e.get("parent") or "", (e.get("label") or "").strip()
+            children, uids = tuple(e.get("motifs") or ()), tuple(e.get("unique_ids") or ())
+            if not _PARENT_ID.fullmatch(motif):
+                raise ValueError(f"{at}: bad parent motif id {motif!r} (it starts with 'fam-')")
+            if motif in seen:
+                raise ValueError(f"{at}: parent motif id {motif!r} also used at {seen[motif]}")
+            if not label:
+                raise ValueError(f"{at}: parent motif {motif!r} has no Swedish label")
+            if e.get("kind") not in MOTIF_KINDS:
+                raise ValueError(f"{at}: parent motif {motif!r} has no known kind ({e.get('kind')!r}); known: {', '.join(MOTIF_KINDS)}")
+            if e.get("by") not in PARENT_BY:
+                raise ValueError(f"{at}: parent motif {motif!r}: 'by' must be one of {', '.join(PARENT_BY)}")
+            if len(set(children)) + len(set(uids)) < 2:
+                raise ValueError(f"{at}: parent motif {motif!r} has fewer than two members")
+            seen[motif] = at
+            out.append(ParentMotif(at, motif, label, e["kind"], e["by"], children, uids))
     return out
 
 
@@ -1020,9 +1065,10 @@ def source_turtle(info: SourceInfo) -> str:
 class Motif:
     id: str  # local name of motif:<id>
     label: str  # Swedish
-    origin: str  # "group" (digests/variants-*.jsonl) or "gemini" (digests/undated-motifs-*.jsonl)
-    members: list[str]  # saying IDs, sorted
+    origin: str  # "group" (digests/variants-*.jsonl), "gemini" (digests/undated-motifs-*.jsonl) or "parent" (digests/parent-motifs-*.jsonl)
+    members: list[str]  # saying IDs, sorted; for a parent, only the sayings linked to it directly
     kind: str | None = None  # one of MOTIF_KINDS
+    by: str | None = None  # agent a parent is attributed to (PARENT_BY)
 
 
 @dataclass
@@ -1033,6 +1079,20 @@ class Motifs:
     contradictions: list[tuple[str, str]] = field(default_factory=list)  # motif id pairs, each once, sorted
     per_language: dict[str, tuple[int, int]] = field(default_factory=dict)  # sayings in a motif, and in none
     joined: int = 0  # links from the grouping to variant group motifs
+    broader: list[tuple[str, str]] = field(default_factory=list)  # (child, parent), sorted
+
+    @property
+    def parents(self) -> int:
+        return sum(1 for m in self.motifs if m.origin == "parent")
+
+    @property
+    def under_parents(self) -> tuple[int, int]:
+        """Motifs under a parent, and sayings in a parent family (directly or through a child)."""
+        members = {m.id: m.members for m in self.motifs}
+        children = {c for c, _ in self.broader}
+        sayings = {s for c in children for s in members[c]}
+        sayings |= {s for m in self.motifs if m.origin == "parent" for s in m.members}
+        return len(children), len(sayings)
 
     @property
     def links(self) -> int:
@@ -1044,10 +1104,11 @@ class Motifs:
 
 
 def build_motifs(sayings: list[Saying], groups: list[VariantGroup], known_uids: set[str],
-                 grouping: Grouping | None = None) -> Motifs:
+                 grouping: Grouping | None = None, parents: list[ParentMotif] = ()) -> Motifs:
     """One motif per variant group and, with a ``grouping`` (story 3.5), per new motif, each
-    with at least two imported sayings. Raises on a member unknown to the input and, with a
-    grouping, on a saying in no variant group that the grouping does not mention."""
+    with at least two imported sayings, then the ``parents`` (story 3.8). Raises on a member
+    unknown to the input, with a grouping on a saying in no variant group that the grouping
+    does not mention, and on a parent that breaks a rule (``_add_parents``)."""
     by_uid: dict[str, list[str]] = defaultdict(list)
     lang_of = {s.id: s.lang for s in sayings}
     for s in sayings:
@@ -1080,13 +1141,46 @@ def build_motifs(sayings: list[Saying], groups: list[VariantGroup], known_uids: 
             if len(members) > 1:
                 kind = g.kind or (grouping.kinds.get(g.motif) if grouping else None)
                 motifs.append(Motif(g.motif, g.label, origin, sorted(members), kind))
+    broader = _add_parents(motifs, parents, by_uid, known)
     written = {m.id for m in motifs}
     pairs = [(g.motif, t) for g in groups for t in g.contradicts] + (grouping.contradictions if grouping else [])
     contradictions = sorted({(min(p), max(p)) for p in pairs if written.issuperset(p)})
     in_motif = {sid for m in motifs for sid in m.members}
     inside, total = Counter(lang_of[s] for s in in_motif), Counter(lang_of.values())
     return Motifs(sorted(motifs, key=lambda m: m.id), len(groups), not_imported, contradictions,
-                  {lang: (inside[lang], total[lang] - inside[lang]) for lang in sorted(total)}, joined)
+                  {lang: (inside[lang], total[lang] - inside[lang]) for lang in sorted(total)}, joined, broader)
+
+
+def _add_parents(motifs: list[Motif], parents: list[ParentMotif], by_uid: dict[str, list[str]],
+                 known: set[str]) -> list[tuple[str, str]]:
+    """Append the parent motifs (story 3.8) to ``motifs`` and return the (child, parent)
+    links. Raises, naming the line, on a child that is not a motif in the graph or is a
+    parent itself, a parent id already used by a motif, a saying unknown to the input, or a
+    saying listed directly that is already in one of the parent's children, or fewer than two
+    members in the graph once the sayings are resolved. Only parents have ids starting with
+    ``fam-`` (the readers of the other digests refuse it), so a parent id never clashes."""
+    by_id = {m.id: m for m in motifs}
+    parent_ids = {p.motif for p in parents}
+    broader, added = [], []
+    for p in parents:
+        for child in p.children:
+            if child in parent_ids:
+                raise ValueError(f"{p.at}: parent motif {p.motif!r}: child {child!r} is a parent itself; parents have one level")
+            if child not in by_id:
+                raise ValueError(f"{p.at}: parent motif {p.motif!r}: child {child!r} is not a motif in the graph")
+        unknown = [u for u in p.unique_ids if u not in known]
+        if unknown:
+            raise ValueError(f"{p.at}: parent motif {p.motif!r} names unique_id(s) not in the input: {unknown}")
+        direct = {sid for u in p.unique_ids for sid in by_uid.get(u, [])}
+        if len(set(p.children)) + len(direct) < 2:
+            raise ValueError(f"{p.at}: parent motif {p.motif!r} has fewer than two members in the graph")
+        in_child = sorted(direct & {s for c in p.children for s in by_id[c].members})
+        if in_child:
+            raise ValueError(f"{p.at}: parent motif {p.motif!r}: saying(s) already in one of its child motifs: {', '.join(in_child)}")
+        broader += [(c, p.motif) for c in set(p.children)]
+        added.append(Motif(p.motif, p.label, "parent", sorted(direct), p.kind, p.by))
+    motifs += added
+    return sorted(broader)
 
 
 def motifs_turtle(v: Motifs) -> str:
@@ -1104,16 +1198,30 @@ def motifs_turtle(v: Motifs) -> str:
             "# Story 3.5: Gemini (gemini-3.8-flash) grouped the sayings that were in no group, dated or\n"
             "# not, into the motifs that say prov:wasAttributedTo agent:gemini, wrote their labels and\n"
             f"# kinds, joined some sayings to Claude's motifs ({v.joined} links) and gave those motifs the\n"
-            "# kinds they lacked (research/content-volume/digests/undated-motifs-*.jsonl).\n"
-            f"# {len(v.motifs)} motifs ({groups} from groups, {len(v.motifs) - groups} by Gemini), {v.links} :hasMotif links.\n\n")
+            "# kinds they lacked (research/content-volume/digests/undated-motifs-*.jsonl).\n")
+    parents = v.parents
+    if parents:
+        children, sayings = v.under_parents
+        head += ("# Story 3.8: parent motifs (ids fam-*) gather motifs and sayings in no such motif that share\n"
+                 "# a broader idea; each child motif points to its parent with :broaderMotif, and the sayings\n"
+                 "# linked to a parent with :hasMotif are the members in no child. Each family was proposed\n"
+                 "# by the agent it is attributed to and approved by the owner\n"
+                 f"# (research/content-volume/digests/parent-motifs-*.jsonl): {parents} parents, {children} child\n"
+                 f"# motifs, {sayings} sayings in a family.\n")
+    gemini = sum(1 for m in v.motifs if m.origin == "gemini")
+    of_parents = f", {parents} parents" if parents else ""
+    head += f"# {len(v.motifs)} motifs ({groups} from groups, {gemini} by Gemini{of_parents}), {v.links} :hasMotif links.\n\n"
     out = head + PREFIXES + ("@prefix motif:       <https://example.org/vaderlore/motif/> .\n"
                              "@prefix motif-kind:  <https://example.org/vaderlore/motif-kind/> .\n")
     for m in v.motifs:
         kind = f" ;\n    :hasMotifKind motif-kind:{m.kind}" if m.kind else ""
-        by = " ;\n    prov:wasAttributedTo agent:gemini" if m.origin == "gemini" else ""
+        agent = m.by or ("gemini" if m.origin == "gemini" else None)
+        by = f" ;\n    prov:wasAttributedTo agent:{agent}" if agent else ""
         out += f"\nmotif:{m.id}\n    a :Motif ;\n    rdfs:label {lit(m.label)}{kind}{by} .\n"
     if v.contradictions:
         out += "\n" + "".join(f"motif:{a} :contradictsMotif motif:{b} .\n" for a, b in v.contradictions)
+    if v.broader:
+        out += "\n" + "".join(f"motif:{a} :broaderMotif motif:{b} .\n" for a, b in v.broader)
     links = sorted((sid, m.id) for m in v.motifs for sid in m.members)
     out += "\n" + "".join(f"saying:{sid} :hasMotif motif:{mid} .\n" for sid, mid in links)
     return out
@@ -1243,14 +1351,19 @@ def report_other(result: Result, motifs: Motifs | None = None) -> str:
         groups = sum(1 for m in motifs.motifs if m.origin == "group")
         lines += [
             f"- Motifs (`graph/variants/motifs.ttl`, all languages): **{len(motifs.motifs)}** ({groups} of "
-            f"{motifs.groups_read} variant groups, {len(motifs.motifs) - groups} motifs by Gemini, "
+            f"{motifs.groups_read} variant groups, {sum(1 for m in motifs.motifs if m.origin == 'gemini')} motifs by Gemini, "
             f"story 3.5); {motifs.links} `:hasMotif` links, {motifs.joined} of them joined to variant groups by Gemini; largest motif {motifs.largest} sayings; "
             f"{motifs.not_imported} group members not imported",
             f"- Motifs with a kind (story 3.6): {sum(1 for m in motifs.motifs if m.kind)}; pairs of contradicting "
             f"motifs: {len(motifs.contradictions)}",
+            *([f"- Of the motifs, {motifs.parents} are parent motifs (story 3.8)"] if motifs.parents else []),
             "- Sayings in a motif / in none, per language, Swedish included: "
             + ", ".join(f"{k} {a}/{b}" for k, (a, b) in motifs.per_language.items()),
         ]
+        if motifs.parents:
+            children, sayings = motifs.under_parents
+            lines.append(f"- Parent motifs (story 3.8): {motifs.parents}, with {children} child motifs and "
+                         f"{sayings} sayings in a family")
     lines += ["", "| source | attestations | sayings (as primary source) |", "|---|---|---|"]
     for src in sorted(per_source):
         lines.append(f"| {src} | {per_source[src]} | {sayings_per_source.get(src, 0)} |")
@@ -1368,7 +1481,7 @@ def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: P
     if groups and grouping is None:
         raise ValueError(f"{digests} has variant groups but no undated-motifs-*.jsonl: the other sayings would lose their motifs")
     motifs = build_motifs(result.sayings + other.sayings, groups,
-                          {r["unique_id"] for r in rows if r.get("unique_id")}, grouping)
+                          {r["unique_id"] for r in rows if r.get("unique_id")}, grouping, read_parent_motifs(digests))
     stats = write(result, graph_dir, other, motifs)
     for label, res in (("Swedish", result), ("other languages", other)):
         atts = sum(len(s.attestations) for s in res.sayings)
@@ -1379,6 +1492,9 @@ def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: P
         print(f"  skipped: {len(res.skipped_source)} row(s) from sources not cleared, "
               f"{len(res.no_year)} row(s) kept without a year")
     print(f"Motifs: {len(motifs.motifs)}, {motifs.links} :hasMotif links, largest {motifs.largest} sayings")
+    if motifs.parents:
+        children, sayings = motifs.under_parents
+        print(f"Parent motifs: {motifs.parents}, with {children} child motifs and {sayings} sayings in a family")
     print("Sayings in a motif / in none: " + ", ".join(f"{k} {a}/{b}" for k, (a, b) in motifs.per_language.items()))
     print(f"OK: {stats['written']} files written, {stats['unchanged']} unchanged, {stats['removed']} removed. "
           f"Reports: {graph_dir / 'sayings' / 'sv' / 'import-report.md'}, {graph_dir / 'sayings' / OTHER_REPORT}")
@@ -1392,7 +1508,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--input", default=str(DEFAULT_INPUT), help="spike 6 sayings.jsonl")
     parser.add_argument("--graph", default=str(GRAPH_DIR), help="graph directory (default: graph/)")
     parser.add_argument("--corpus", default=str(CORPUS_DIR), help="corpus directory, for page images")
-    parser.add_argument("--digests", default=str(DIGESTS_DIR), help="folder with removed-*.jsonl, translations-*.jsonl, variants-*.jsonl and undated-motifs-*.jsonl")
+    parser.add_argument("--digests", default=str(DIGESTS_DIR), help="folder with removed-*.jsonl, translations-*.jsonl, variants-*.jsonl, undated-motifs-*.jsonl and parent-motifs-*.jsonl")
     args = parser.parse_args(argv)
     run(Path(args.input), Path(args.graph), Path(args.corpus), Path(args.digests))
     return 0

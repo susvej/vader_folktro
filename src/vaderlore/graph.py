@@ -124,6 +124,25 @@ def contradicting_motifs(graph: Graph, motif: URIRef, base: str | None = None) -
     return {m for m in found if isinstance(m, URIRef)}
 
 
+PARENT_PREFIX = "fam-"  # the importer gives this prefix to parent motifs and to no other motif
+
+
+def is_parent_motif(motif: URIRef) -> bool:
+    """Whether ``motif`` is a parent motif (story 3.8), with or without child motifs."""
+    return str(motif).rsplit("/", 1)[-1].startswith(PARENT_PREFIX)
+
+
+def parent_motifs(graph: Graph, motif: URIRef, base: str | None = None) -> set[URIRef]:
+    """The parent motifs of ``motif`` (``:broaderMotif``, story 3.8)."""
+    return {m for m in graph.objects(motif, vocab(base).broaderMotif) if isinstance(m, URIRef)}
+
+
+def child_motifs(graph: Graph, parent: URIRef, base: str | None = None) -> set[URIRef]:
+    """The motifs whose parent is ``parent`` (``:broaderMotif``, story 3.8); empty when
+    ``parent`` is not a parent motif."""
+    return {m for m in graph.subjects(vocab(base).broaderMotif, parent) if isinstance(m, URIRef)}
+
+
 def verdicts_of(graph: Graph, saying: URIRef, base: str | None = None) -> set[URIRef]:
     """The verdicts on ``saying`` (``:hasTruthVerdict``): ours, external ones and others,
     each its own node with value, basis, attribution and date (FR-KG-05, FR-TST-11).

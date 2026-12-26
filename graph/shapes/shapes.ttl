@@ -20,7 +20,8 @@
 # attestation no longer needs one (an existing attestation translation stays valid). Variant
 # groups are motifs: every :hasMotif points to a declared :Motif, and every :Motif has a
 # Swedish label. Story 3.6: a motif has exactly one :hasMotifKind (story 3.5), from the scheme in
-# graph/schemes/motifs.ttl, and :contradictsMotif points only to a declared :Motif.
+# graph/schemes/motifs.ttl, and :contradictsMotif points only to a declared :Motif. Story 3.8:
+# :broaderMotif points only to a declared :Motif (a parent has a label and a kind like any motif).
 #
 # Story 2.4 adds FR-HIS-02 (an event's date with exactly one precision and a calendar),
 # FR-HIS-06 (one or more evidence types from the scheme), FR-KG-10 / INV-1 (an event names
@@ -186,6 +187,10 @@ shape:MotifShape
         sh:path :contradictsMotif ;
         sh:class :Motif ;
         sh:message "A :contradictsMotif value must be a declared :Motif (FR-CNT-04)."@en
+    ] , [
+        sh:path :broaderMotif ;
+        sh:class :Motif ;
+        sh:message "A :broaderMotif value must be a declared :Motif (FR-CNT-04)."@en
     ] .
 
 # A saying whose wording is not Swedish carries its Swedish translation as a literal of its

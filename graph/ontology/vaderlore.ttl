@@ -30,7 +30,7 @@
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
     rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2), motif kinds and contradicting motifs (story 3.6); uncertainty, a comment, a review marker and agreement with external verdicts on verdicts (story 4.1); the slots of the static year schedule (story 7.2)."@en ;
-    owl:versionInfo "0.9.0 (story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy added; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    owl:versionInfo "0.10.0 (story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy added; 0.9.0 story 3.8, 2026-12-26: :broaderMotif added for parent motifs; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -141,6 +141,13 @@
     rdfs:range :Motif ;
     rdfs:label "motsäger motivet"@sv , "contradicts motif"@en ;
     rdfs:comment "Two prediction motifs where the same sign gives opposite outcomes for the same thing, such as sunshine giving good flax and sunshine giving poor flax. Not linked when the outcomes are about different things, or when it is not certain that they are opposites. Symmetric: asserting one direction is enough; the site reads both, with no reasoner (FR-CNT-04). Added in epic 3 story 6."@en .
+
+:broaderMotif
+    a owl:ObjectProperty ;
+    rdfs:domain :Motif ;
+    rdfs:range :Motif ;
+    rdfs:label "har övermotiv"@sv , "broader motif"@en ;
+    rdfs:comment "The parent motif of a motif: a broader idea that several motifs, and sayings in no motif, share, such as \"Regn i solsken: något ovanligt händer\"@sv above \"Regn i solsken: häxorna bakar pannkakor\"@sv. A parent is itself a :Motif with a label and a kind; sayings in no child motif link to it with :hasMotif. One level only: a parent has no parent. A family shares an idea, not a claim, so a verdict does not carry over a parent (FR-CNT-04). Added in epic 3 story 8."@en .
 
 :hasTestabilityClass
     a owl:ObjectProperty , owl:FunctionalProperty ;

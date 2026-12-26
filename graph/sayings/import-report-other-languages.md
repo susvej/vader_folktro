@@ -14,9 +14,11 @@ Input: `research/content-volume/sayings.jsonl`, 20707 rows. Taken: not Swedish, 
 - Observable: 6723; not observable: 2393
 - Testability class: historical-data 5238, not-testable 511, observation 3367
 - Sayings with a calendar day: 2401
-- Motifs (`graph/variants/motifs.ttl`, all languages): **2231** (1249 of 1249 variant groups, 982 motifs by Gemini, story 3.5); 9737 `:hasMotif` links, 523 of them joined to variant groups by Gemini; largest motif 114 sayings; 0 group members not imported
-- Motifs with a kind (story 3.6): 2231; pairs of contradicting motifs: 33
-- Sayings in a motif / in none, per language, Swedish included: csb 2/0, da 115/28, de 2668/791, en 2418/1243, es 18/1, et 8/6, eu 10/2, fi 57/35, fr 368/144, grc 1/0, hi 1/0, is 109/50, it 200/29, ksh 2/0, la 47/6, lmo 1/0, nds 23/1, nl 100/53, no 36/15, oc 15/12, pl 366/124, sc 3/1, sv 2384/1011, vec 1/0, zun 6/1
+- Motifs (`graph/variants/motifs.ttl`, all languages): **2313** (1249 of 1249 variant groups, 982 motifs by Gemini, story 3.5); 9871 `:hasMotif` links, 523 of them joined to variant groups by Gemini; largest motif 114 sayings; 0 group members not imported
+- Motifs with a kind (story 3.6): 2313; pairs of contradicting motifs: 33
+- Of the motifs, 82 are parent motifs (story 3.8)
+- Sayings in a motif / in none, per language, Swedish included: csb 2/0, da 117/26, de 2699/760, en 2460/1201, es 18/1, et 8/6, eu 10/2, fi 60/32, fr 377/135, grc 1/0, hi 1/0, is 110/49, it 201/28, ksh 2/0, la 47/6, lmo 1/0, nds 23/1, nl 102/51, no 37/14, oc 17/10, pl 372/118, sc 3/1, sv 2418/977, vec 1/0, zun 6/1
+- Parent motifs (story 3.8): 82, with 158 child motifs and 794 sayings in a family
 
 | source | attestations | sayings (as primary source) |
 |---|---|---|

@@ -16,6 +16,13 @@ Gemini API, which makes every grouping decision. Started from tools/grouping/loc
   uv run group_undated.py digest  --run full             write the digest the importer reads
   uv run group_undated.py show    --run pilot            motifs, averages, tokens, cost
 
+Story 3.8, families (parent motifs) among lone sayings and small motifs:
+  uv run group_undated.py family-candidates              cut the units into batches
+  uv run group_undated.py families --run pilot --batches 3,9,20
+  uv run group_undated.py family-merge --run pilot       join families split across batches
+  uv run group_undated.py family-proposal --run pilot    the families and the cost, for the owner
+  uv run group_undated.py family-digest --run full       write the approved families
+
 Work files and raw responses: imports/grouping/. Every response is saved under a hash of its
 request, so a stopped run resumes without paying twice. The key is read from the Windows user
 variable GEMINI_API_KEY, goes only into the request header, and is never printed or saved.
@@ -73,7 +80,7 @@ def read_sayings():
         uid = re.search(r"^#.*unique_id ([^\s,)]+)", t, re.M)
         text, lang = literal("hasText", t)
         sv = text if lang == "sv" else literal("swedishText", t)[0]
-        out[uid[1] if uid else m[1]] = {"lang": lang, "text": text, "sv": sv or text}
+        out[uid[1] if uid else m[1]] = {"lang": lang, "text": text, "sv": sv or text, "id": m[1]}
     return out
 
 
@@ -270,7 +277,7 @@ def bare_ids(x, key=""):
         return {k: bare_ids(v, k) for k, v in x.items()}
     if isinstance(x, list):
         return [bare_ids(v, key) for v in x]
-    if isinstance(x, str) and key in ("id", "motif", "motifs", "a", "b"):
+    if isinstance(x, str) and key in ("id", "motif", "motifs", "a", "b", "members", "families"):
         return re.sub(r"^([a-z]\d+):.*", r"\1", x, flags=re.S)
     return x
 
@@ -640,6 +647,271 @@ def triage(args):
     print("tokens", used, "cost now $%.2f" % (sum(i * 0.75 + o * 3.75 for _, i, o, _ in used.values()) / 1e6))
 
 
+# --- story 3.8: families (parent motifs) -----------------------------------------------------
+#
+# Units are lone sayings ("s:<key>") and motifs of two or three sayings ("m:<motif id>"), read
+# from the graph as story 3.5 left it. Larger motifs near a batch are shown as context and may
+# join a family. bge-m3 only cuts the batches; Gemini decides every family; the owner approves.
+
+SMALL_MOTIF, CONTEXT_PER_BATCH = 3, 15
+
+
+def read_graph_motifs(d):
+    """{motif id: {label, kind, keys}} from graph/variants/motifs.ttl (parents left out)."""
+    text = (ROOT / "graph" / "variants" / "motifs.ttl").read_text(encoding="utf-8")
+    key_of = {s["id"]: k for k, s in d.sayings.items()}
+    out = {}
+    for block in text.split("\n\n"):
+        m = re.match(r"motif:(\S+)\s*\n\s+a :Motif", block.strip())
+        if m and not m[1].startswith("fam-"):
+            label = re.search(r'rdfs:label "((?:[^"\\]|\\.)*)"@sv', block)
+            kind = re.search(r"motif-kind:(\w+)", block)
+            out[m[1]] = {"label": re.sub(r"\\(.)", r"\1", label[1]), "kind": kind[1] if kind else None, "keys": []}
+    for sid, motif in re.findall(r"^saying:(\S+) :hasMotif motif:(\S+) \.", text, re.M):
+        if motif in out and sid in key_of:
+            out[motif]["keys"].append(key_of[sid])
+    return out
+
+
+class Families:
+    """The units, their vectors and the graph's motifs."""
+
+    def __init__(self):
+        self.d = d = Data()
+        self.motifs = read_graph_motifs(d)
+        ids, V = motif_vectors(d, self.motifs)
+        self.mvec = dict(zip(ids, V))
+        in_motif = {k for m in self.motifs.values() for k in m["keys"]}
+        self.units = ([f"m:{i}" for i in sorted(self.motifs) if len(self.motifs[i]["keys"]) <= SMALL_MOTIF]
+                      + [f"s:{k}" for k in d.keys if k not in in_motif])
+        self.large = sorted(i for i in self.motifs if len(self.motifs[i]["keys"]) > SMALL_MOTIF)
+
+    def vec(self, unit):
+        kind, x = unit.split(":", 1)
+        return self.mvec[x] if kind == "m" else self.d.vec(x)
+
+    def text(self, unit, examples=2):
+        kind, x = unit.split(":", 1)
+        return motif_text(self.d, self.motifs[x], examples) if kind == "m" else self.d.line(x) + "\n"
+
+    def keys(self, units):
+        """The sayings of some units, motifs included."""
+        return {k for u in units for k in (self.motifs[u[2:]]["keys"] if u[0] in "mc" else [u[2:]])}
+
+
+FAMILY_RULES = """Du hittar familjer bland gamla väderordspråk och motiv. Ett motiv är en grupp ordspråk som delar en förutsägelse, en bild eller ett råd. En familj är bredare: en gemensam idé som flera motiv och ensamma ordspråk delar, fast de uttrycker den på olika sätt. Ordspråken står på originalspråket och, efter ||, på svenska.
+
+Exempel: när det regnar i solsken säger folktron att något ovanligt händer någonstans: djävulen slår sin hustru, häxorna bakar pannkakor, en skräddare kommer till himlen, en sjöman kommer hem. Varje bild är ett eget motiv eller ett ensamt ordspråk, men alla förklarar samma sak. Det är familjen "Regn i solsken: något ovanligt händer".
+
+Regler:
+1. En familj delar en idé: en förklaring, en tro eller ett slags tecken med samma innebörd. Ett gemensamt ämne räcker ALDRIG: "handlar om vind", "om fåglar" eller "om januari" är inga familjer.
+2. Samma helgondag, dag, månad eller årstid räcker inte.
+3. Motsatta utfall hör inte till samma familj, och inte heller olika tecken med olika innebörd.
+4. Ta bara med det som verkligen delar idén. Ett ordspråk som förutsäger väder hör inte till en familj av förklaringar bara för att det nämner samma väder.
+5. En familj har minst två medlemmar med olika bilder eller formuleringar. Två ordspråk som säger samma sak på samma sätt är ett motiv, ingen familj.
+6. De flesta ordspråk och motiv hör inte till någon familj. Hitta hellre få säkra familjer än många osäkra.
+7. Etiketten är svensk och säger idén, i formen "Ämne: idé", till exempel "Regn i solsken: något ovanligt händer".
+8. Typen är prediction när familjen delar en förutsägelse, image när den delar en bild eller förklaring, advice när den delar ett råd."""
+
+FAMILY_TASK = """
+Uppgift: nedan står små motiv (id m1, m2 …), ensamma ordspråk (s1, s2 …) och, som sammanhang, större motiv (c1, c2 …). Hitta familjer enligt reglerna: etikett, typ och medlemmarnas id. Ett id hör till högst en familj. Ett större motiv (c) får vara med i en familj men behöver inte. Finns ingen säker familj, svara med en tom lista."""
+
+FAMILY_SCHEMA = obj(families=arr(obj(label=STR, kind=KIND, members=arr(STR))))
+FAMILY_MERGE_TASK = """
+Uppgift: familjerna nedan hittades i skilda omgångar, så samma familj kan finnas flera gånger.
+merges: grupper av familje-id (minst två) som delar SAMMA idé enligt reglerna, med en gemensam etikett och typ. Slå inte ihop familjer med olika idéer, motsatta utfall eller bara samma ämne. Är du osäker: slå inte ihop."""
+FAMILY_MERGE_SCHEMA = obj(merges=arr(obj(families=arr(STR), label=STR, kind=KIND)))
+
+
+def family_candidates(_args):
+    f = Families()
+    X = np.stack([f.vec(u) for u in f.units])
+    sims = X @ X.T
+    np.fill_diagonal(sims, -1)
+    near = np.argsort(-sims, axis=1, kind="stable")[:, :NEIGHBOURS]
+    L = np.stack([f.mvec[i] for i in f.large])
+    batches = []
+    for batch in cut_batches(X, near):
+        best = (X[batch] @ L.T).max(0)
+        context = [f.large[j] for j in np.argsort(-best, kind="stable")[:CONTEXT_PER_BATCH]]
+        # larger motifs whose label starts like two or more small motifs here ("Regn i solsken: …")
+        prefix = Counter(f.motifs[f.units[i][2:]]["label"].split(":")[0] for i in batch
+                         if f.units[i][0] == "m" and ":" in f.motifs[f.units[i][2:]]["label"])
+        context += [i for i in f.large if prefix[f.motifs[i]["label"].split(":")[0]] > 1 and i not in context][:5]
+        batches.append({"batch": len(batches), "units": [f.units[i] for i in batch], "context": context})
+    (OUT / "family-batches.json").write_text(json.dumps(batches, ensure_ascii=False, indent=1), encoding="utf-8")
+    small = sum(u[0] == "m" for u in f.units)
+    print(f"units {len(f.units)} ({small} small motifs, {len(f.units) - small} lone sayings), "
+          f"larger motifs {len(f.large)}, batches {len(batches)}")
+    sun = {i for i, m in f.motifs.items() if m["label"].startswith("Regn i solsken")}
+    for b in batches:
+        hits = sum(u[2:] in sun for u in b["units"]) + len(sun & set(b["context"]))
+        flag = f"  <- {hits} rain-in-sunshine motif(s)" if hits else ""
+        print(f"{b['batch']:3} n={len(b['units']):3}{flag} | " + " / ".join(f.text(u, 0).strip()[:40] for u in b["units"][:60:20]))
+
+
+def family_problems(answer, refs):
+    members = [x for fam in answer["families"] for x in fam["members"]]
+    out = [f"unknown id {x}" for x in set(members) if x not in refs]
+    out += [f"id {x} in two families" for x, c in Counter(members).items() if c > 1]
+    out += [f"family '{fam['label']}' has fewer than two members" for fam in answer["families"] if len(set(fam["members"])) < 2]
+    out += [f"a family has no label" for fam in answer["families"] if not fam["label"].strip()]
+    return out
+
+
+def families(args):
+    f = Families()
+    batches = json.loads((OUT / "family-batches.json").read_text(encoding="utf-8"))
+    chosen = [batches[int(i)] for i in args.batches.split(",")] if args.batches else batches
+    state = {"batches": [b["batch"] for b in chosen], "families": {}}
+
+    def one(b):
+        refs = {}
+        for u in b["units"]:
+            refs[f"{u[0]}{sum(r[0] == u[0] for r in refs) + 1}"] = u
+        refs |= {f"c{n}": f"c:{i}" for n, i in enumerate(b["context"], 1)}
+        body = "".join(f"{r}: {f.text(u if u[0] != 'c' else 'm' + u[1:])}" for r, u in refs.items())
+        prompt = FAMILY_TASK + "\n\n" + body
+        return b, refs, ask_checked(f"family-{b['batch']:03}", prompt, FAMILY_SCHEMA, lambda a: family_problems(a, refs),
+                                    rules=FAMILY_RULES, tolerate=1)
+
+    for b, refs, answer in parallel(one, chosen):
+        taken = set()
+        for n, fam in enumerate(answer["families"], 1):
+            units = sorted({refs[x] for x in fam["members"] if x in refs} - taken)
+            if len(units) > 1 and fam["label"].strip():
+                taken |= set(units)
+                state["families"][f"b{b['batch']}-f{n}"] = {"label": fam["label"].strip(), "kind": fam["kind"], "units": units}
+    family_save(args.run, state, f)
+
+
+def family_save(run, state, f):
+    state["responses"] = sorted({*state.get("responses", []), *USED})
+    (OUT / f"family-state-{run}.json").write_text(json.dumps(state, ensure_ascii=False, indent=1), encoding="utf-8")
+    sayings = len(f.keys(u for fam in state["families"].values() for u in fam["units"]))
+    print(f"family-state-{run}: {len(state['families'])} families, {sayings} sayings in them")
+
+
+def family_merge(args):
+    f = Families()
+    state = json.loads((OUT / f"family-state-{args.run}.json").read_text(encoding="utf-8"))
+    ids = sorted(state["families"])
+    if len(ids) < 2:
+        return family_save(args.run, state, f)
+    V = embed([state["families"][i]["label"] for i in ids])
+    for n, i in enumerate(ids):
+        c = np.mean([f.vec(u if u[0] != "c" else "m" + u[1:]) for u in state["families"][i]["units"]], axis=0)
+        V[n] += c / np.linalg.norm(c)
+    V /= np.linalg.norm(V, axis=1, keepdims=True)
+    S = V @ V.T
+    np.fill_diagonal(S, -1)
+    near = {i: [ids[j] for j in np.argsort(-S[n], kind="stable")[:6] if S[n, j] > 0.75] for n, i in enumerate(ids)}
+    left, sets = set(ids), []
+    for i in ids:
+        if i in left and near[i]:
+            chosen, queue = [], [i]
+            while queue and len(chosen) < 20:
+                j = queue.pop(0)
+                if j in left:
+                    left.discard(j)
+                    chosen.append(j)
+                    queue += near[j]
+            if len(chosen) > 1:
+                sets.append(chosen)
+
+    def one(members):
+        refs = {f"f{n}": i for n, i in enumerate(members, 1)}
+        prompt = FAMILY_MERGE_TASK + "\n\nFamiljer:\n" + "".join(
+            f"{r}: {state['families'][i]['label']} ({state['families'][i]['kind']})\n"
+            + "".join(f"   t.ex. {f.text(u if u[0] != 'c' else 'm' + u[1:], 1).splitlines()[0]}\n" for u in state["families"][i]["units"][:3])
+            for r, i in refs.items())
+        check = lambda a: [f"unknown family {x}" for g in a["merges"] for x in g["families"] if x not in refs]  # noqa: E731
+        return refs, ask_checked("family-merge", prompt, FAMILY_MERGE_SCHEMA, check, rules=FAMILY_RULES)
+
+    merged = 0
+    for refs, a in parallel(one, sets):
+        for g in a["merges"]:
+            group = sorted({refs[x] for x in g["families"] if x in refs and refs[x] in state["families"]})
+            if len(group) < 2:
+                continue
+            keep = state["families"][group[0]]
+            for i in group[1:]:
+                keep["units"] = sorted({*keep["units"], *state["families"].pop(i)["units"]})
+                merged += 1
+            if g["label"].strip():
+                keep["label"], keep["kind"] = g["label"].strip(), g["kind"]
+    print(f"{len(sets)} set(s) compared, {merged} families merged into another")
+    family_save(args.run, state, f)
+
+
+def family_proposal(args):
+    """imports/grouping/families-proposal-<run>.md: every family for the owner, and the cost."""
+    f = Families()
+    state = json.loads((OUT / f"family-state-{args.run}.json").read_text(encoding="utf-8"))
+    used = tokens(state["responses"])
+    cost = {when: sum(i * pi + o * po for _, i, o, _ in used.values()) / 1e6 for when, (pi, po) in PRICES.items()}
+    lines = [f"# Proposed families ({args.run})", "",
+             f"{len(state['families'])} families from {len(state['batches'])} batch(es). "
+             + "; ".join(f"{s}: {c} calls, {i} tokens in, {o} out" for s, (c, i, o, _) in used.items())
+             + f". Cost: ${cost['until 2026-12-31']:.2f} (at the price until 2026-12-31).", ""]
+    total = len(json.loads((OUT / "family-batches.json").read_text(encoding="utf-8")))
+    if len(state["batches"]) < total:
+        each = cost["until 2026-12-31"] / max(len(state["batches"]), 1)
+        lines += [f"Full run estimate: {total} batches × ${each:.3f} plus about 15% for merging = "
+                  f"${each * total * 1.15:.2f} before 2027-01-01, ${each * total * 1.15 * 2:.2f} after.", ""]
+    for i, fam in sorted(state["families"].items(), key=lambda x: -len(f.keys(x[1]["units"]))):
+        keys = f.keys(fam["units"])
+        langs = Counter(f.d.sayings[k]["lang"] for k in keys if k in f.d.sayings)
+        lines += [f"## {i}: {fam['label']} ({fam['kind']})", "",
+                  f"{len(keys)} sayings in {len(langs)} languages ({', '.join(f'{l} {n}' for l, n in langs.most_common())}).", ""]
+        for u in fam["units"]:
+            if u[0] in "mc":
+                m = f.motifs[u[2:]]
+                lines.append(f"- Motif: {m['label']} ({len(m['keys'])} sayings), e.g. {f.d.sayings[m['keys'][0]]['sv'][:100]}")
+            else:
+                lines.append(f"- [{f.d.sayings[u[2:]]['lang']}] {f.d.sayings[u[2:]]['sv'][:140]}")
+        lines.append("")
+    path = OUT / f"families-proposal-{args.run}.md"
+    path.write_text("\n".join(lines), encoding="utf-8")
+    print(f"{path}: {len(state['families'])} families; cost ${cost['until 2026-12-31']:.2f}")
+
+
+def family_digest(args):
+    """digests/parent-motifs-gemini.jsonl from the families the owner approved
+    (imports/grouping/families-approved-<run>.json: {"approve": [family ids]})."""
+    f = Families()
+    state = json.loads((OUT / f"family-state-{args.run}.json").read_text(encoding="utf-8"))
+    approval = json.loads((OUT / f"families-approved-{args.run}.json").read_text(encoding="utf-8"))
+    approved = list(state["families"]) if approval["approve"] == "all" else approval["approve"]
+    # The owner's corrections: {"merge": [[keep, gone]], "add": {family: [unit]}}; the first family keeps its label.
+    for keep, gone in approval.get("merge", []):
+        state["families"][keep]["units"] = sorted({*state["families"][keep]["units"], *state["families"][gone]["units"]})
+        approved.remove(gone)
+    for i, units in approval.get("add", {}).items():
+        unknown = [u for u in units if u[2:] not in (f.d.sayings if u[0] == "s" else f.motifs)]
+        if unknown:
+            raise SystemExit(f"families-approved-{args.run}.json: unknown saying(s) or motif(s) {unknown}")
+        state["families"][i]["units"] = sorted({*state["families"][i]["units"], *units})
+    lines, names = [], set()
+    for i in approved:
+        fam = state["families"][i]
+        children = sorted(u[2:] for u in fam["units"] if u[0] in "mc")
+        in_children = f.keys(f"m:{c}" for c in children)
+        direct = sorted(k for u in fam["units"] if u[0] == "s" for k in [u[2:]] if k not in in_children)
+        plain = unicodedata.normalize("NFKD", fam["label"].lower()).encode("ascii", "ignore").decode()
+        base = "fam-" + re.sub(r"[^a-z0-9]+", "-", plain).strip("-")[:50].strip("-")
+        name, n = base, 2
+        while name in names:
+            name, n = f"{base}-{n}", n + 1
+        names.add(name)
+        lines.append({"parent": name, "label": fam["label"], "kind": fam["kind"], "by": "gemini",
+                      "motifs": children, "unique_ids": direct})
+    lines.sort(key=lambda e: e["parent"])
+    path = DIGESTS / "parent-motifs-gemini.jsonl"
+    path.write_bytes("".join(json.dumps(e, ensure_ascii=False) + "\n" for e in lines).encode("utf-8"))
+    print(f"{path.name}: {len(lines)} parent motifs")
+
+
 # --- reporting -----------------------------------------------------------------------------
 
 
@@ -734,7 +1006,8 @@ def digest(args):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    p.add_argument("command", choices=["candidates", "gemini", "merge", "loners", "kinds", "triage", "show", "digest"])
+    p.add_argument("command", choices=["candidates", "gemini", "merge", "loners", "kinds", "triage", "show", "digest",
+                                       "family-candidates", "families", "family-merge", "family-proposal", "family-digest"])
     p.add_argument("--run", default="pilot", help="name of the run's state file")
     p.add_argument("--batches", help="batch numbers, comma-separated (default: all)")
     p.add_argument("--limit", type=int, help="kinds: only the first N motifs")
@@ -744,7 +1017,7 @@ def main():
     RESPONSES.mkdir(parents=True, exist_ok=True)
     (OUT / ".gitignore").write_text("emb.npz\n", encoding="utf-8")
     DATED_IDS.update(read_dated())
-    globals()[args.command](args)
+    globals()[args.command.replace("-", "_")](args)
 
 
 if __name__ == "__main__":
