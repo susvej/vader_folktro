@@ -3,7 +3,7 @@ title: 'The start page shows Dagens ordspråk with click-to-reveal and the daily
 type: feature
 ticket: '3'
 created: '2026-12-26'
-status: built
+status: done
 baseline_revision: '9ec5ac68501bcc17f35d1044a20e8aec1ae3c52c'
 route: full
 route_source: auto
