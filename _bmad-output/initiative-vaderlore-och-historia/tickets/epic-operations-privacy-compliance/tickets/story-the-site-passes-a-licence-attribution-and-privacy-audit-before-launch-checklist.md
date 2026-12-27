@@ -1,7 +1,7 @@
 # Launch audit checklist (story 8.2)
 
 Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`).
-**Status: not closed. 2 items are open and 1 is deferred**, listed at the end.
+**Status: not closed. 1 item is open and 1 is deferred**, listed at the end.
 
 ## Results
 
@@ -16,7 +16,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 | NFR-PRIV-01 no tracking | `scan.py` on all pages; `tools/audit/network_check.py` on the start page, built and live, on a scheduled and a fallback day | Passed: own origin only, no cookies, no browser storage |
 | NFR-PRIV-02 consent | `scan.py`: tracked files naming Kerstin | Deferred by the owner (item 1) |
 | FR-EXP-02 unnamed without consent | `scan.py`: no built page names her | Passed |
-| Live site is the build | `tools/audit/live_check.py`: 12,534 files of a `main` build against the live site | Identical (before this branch is deployed) |
+| Live site is the build | `tools/audit/live_check.py`: 12,534 files of a `main` build against the live site | Identical, before and after the fixes were deployed (`abfa5782`) |
 
 ## Findings and fixes
 
@@ -58,7 +58,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
    No: remove her name from `README.md`, `graph/ontology/vaderlore.ttl` and the
    planning files that `scan.py` lists, including this checklist and the plan.
 2. **Spot-check** (owner). On each page: is every saying or event text followed by a source and
-   licence that fit it? The pages show the new fixes only after the deploy, or in a local build.
+   licence that fit it? The fixes are live.
    - <https://vader.vejdemo.se/>
    - <https://vader.vejdemo.se/om-sajten>
    - <https://vader.vejdemo.se/event/1695-1697-stora-svalten>
@@ -75,5 +75,5 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
      10.1175/1520-0477(1978)059<1432:GHETWS>2.0.CO;2, 10.1111/ehr.13095
    - loc.gov Everyday Mysteries (red sky)
    - sverigesradio.se/artikel/20-ar-sedan-snokanonen-lamslog-gavle
-4. **After an approved push:** run `live_check.py` on a build of `main` and
-   `network_check.py --live` again.
+4. **Done, 2026-12-27:** after the push of `abfa5782`, `live_check.py` found 0 differences in
+   12,534 files and `network_check.py --live` 0 findings.
