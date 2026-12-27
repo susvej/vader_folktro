@@ -53,6 +53,13 @@ header {
 }
 
 .site-name { font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text); }
+.site-name { display: flex; align-items: center; gap: 0.5rem; }
+.site-name img { width: 3.5rem; height: auto; flex: none; border-radius: 0.5rem; }
+/* A mid-blue header across the whole window, its content in line with the page. */
+header { max-width: none; padding-left: max(1rem, calc((100% - 42rem) / 2 + 1rem)); padding-right: max(1rem, calc((100% - 42rem) / 2 + 1rem)); background: #2a628f; border-bottom: 0; }
+header a, header .site-name { color: #fff; }
+header a:focus-visible { outline-color: #fff; }
+.logo { display: block; width: min(16rem, 100%); height: auto; margin: 0 auto; }
 
 a { color: var(--link); text-underline-offset: 0.15em; }
 a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }

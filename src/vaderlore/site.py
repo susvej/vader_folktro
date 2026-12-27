@@ -52,6 +52,9 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
+# The site's logo, drawn for the site; the header and "Om sajten" show it.
+LOGO_FILE = Path(__file__).with_name("logo.png")
+LOGO_SIZE = (480, 480)
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
 # No third-party resources: only the site's own CSS and, on two pages, its own scripts.
@@ -99,6 +102,10 @@ TOPIC_LABELS = {
     "red sky at morning": "Morgonrodnad", "seasons": "Årstider", "snow": "Snö",
     "sun, moon and stars": "Sol, måne och stjärnor", "thunder": "Åska",
     "weather signs": "Vädertecken", "wind": "Vind",
+    # Topics that only events have.
+    "cold summer": "Kall sommar", "fog": "Dimma", "glacier": "Glaciär", "harvest failure": "Missväxt",
+    "ice": "Is", "sea ice": "Havsis", "storm": "Storm", "storm surge": "Stormflod",
+    "temperature": "Temperatur", "volcano": "Vulkan",
 }
 # Above the list on "Alla ordspråk", which shows each translation under its wording.
 TRANSLATIONS_NOTE = ('<p class="meta">Ordspråk på andra språk har en svensk översättning under sig. '
@@ -314,7 +321,7 @@ class Site:
             f"<title>{e(title)}</title>\n"
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
             "</head>\n<body>\n"
-            f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
+            f'<header><a class="site-name" href="/"><img src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}">{e(SITE_NAME)}</a>\n'
             '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
@@ -347,7 +354,7 @@ class Site:
 
     def topics(self, node: Node) -> str:
         lits = sorted(self.g.objects(node, self.v.hasTopic), key=lambda x: (getattr(x, "language", "") or "", str(x)))
-        return ", ".join(text(t) for t in lits)
+        return ", ".join(e(TOPIC_LABELS[str(t)]) if str(t) in TOPIC_LABELS else text(t) for t in lits)
 
     # sources (NFR-LIC-01, INV-2)
 
@@ -422,8 +429,8 @@ class Site:
     def related(self, node: Node) -> str:
         shared = sorted(sharing_topic(self.g, node, self.base), key=str)
         shown, more = self.capped_sayings(shared)
-        keep = set(shown) | self.event_set
-        items = [self.link(n) for n in shared if n in keep]
+        # No events: a shared topic tag does not say that the event has to do with the saying.
+        items = [self.link(n) for n in shown]
         return self.section("Samma ämne", self.ul(items) + (self.more(more) if items else ""))
 
     def event_related(self, event: Node) -> str:
@@ -697,7 +704,16 @@ class Site:
             ("Licens", self.licences(att)),
             ("Sidbild", external_link(scan, "visa sidan") if (scan := g.value(att, v.hasScan)) is not None else ""),
         ]
-        return quote_html + self.dl(rows) + "<p>Källa:</p>\n" + self.sources_list(g.objects(att, v.hasSource))
+        return quote_html + self.dl(rows) + self.sources_list(g.objects(att, v.hasSource))
+
+    def saying_sources(self, saying: Node) -> str:
+        """Each attestation with its source, then any primary source that no attestation
+        shows, so that no source is told twice."""
+        g, v = self.g, self.v
+        attestations = self.attestations_by_date(saying)
+        shown = {s for a in attestations for s in g.objects(a, v.hasSource)}
+        rest = set(g.objects(saying, v.hasPrimarySource)) - shown
+        return self.ul([self.attestation_html(a) for a in attestations]) + self.sources_list(rest)
 
     def calendar_day(self, saying: Node) -> str:
         """The old Swedish day name and the modern date, such as "Sjusovaredagen, 27 juli"
@@ -849,10 +865,9 @@ class Site:
             ("Granskning", self.review(saying)),
         ])
         body += self.widespread(saying)
-        body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
         body += self.verdicts_section(saying)
         body += self.section("Hur det kan testas", self.test_methods(saying))
-        body += self.section("Belägg", self.ul([self.attestation_html(a) for a in self.attestations_by_date(saying)]))
+        body += self.section("Källa", self.saying_sources(saying))
         body += self.climate_contexts(saying)
         body += self.variants(saying)
         body += self.related(saying)
@@ -1079,6 +1094,10 @@ class Site:
             '<div class="filter-fields">\n'
             '<p><label for="filter-q">Sök i ordalydelse och översättning</label>\n'
             '<input type="search" id="filter-q"></p>\n'
+            '<p><label for="filter-w">Sökordet ska vara</label>\n<select id="filter-w">\n'
+            '<option value="">var som helst i ett ord</option>\n'
+            '<option value="word">ett helt ord</option>\n'
+            '<option value="start">början av ett ord</option>\n</select></p>\n'
             + select("m", "Månad", [(f"{i:02d}", name) for i, name in enumerate(MONTHS, 1)])
             + select("d", "Dag", [(f"{i:02d}", str(i)) for i in range(1, 32)])
             + select("n", "Helgdag eller namnsdag", [(str(i), f"{name} ({n})") for i, name, n in names])
@@ -1098,6 +1117,8 @@ class Site:
         body = (
             "<h1>Om sajten</h1>\n"
             "<section>\n"
+            f'<p><img class="logo" src="/logo.png" alt="Sajtens logotyp: sol, moln och vind över ett landskap, under en väderflöjel" '
+            f'width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}"></p>\n'
             f"<p>{e(SITE_NAME)} samlar väderspråk på svenska och andra språk, prövar dem mot "
             "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
             "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
@@ -1189,6 +1210,7 @@ class Site:
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["filter.js"] = FILTER_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files["logo.png"] = LOGO_FILE.read_bytes()
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
         return dict(sorted(files.items()))
 

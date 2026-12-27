@@ -89,7 +89,7 @@ def check_start(page: str) -> list[str]:
 
 
 def check_tags(rel: str, page: str) -> list[str]:
-    """Nothing loaded from elsewhere, no images, no inline script (NFR-PRIV-01, INV-3)."""
+    """Nothing loaded from elsewhere, no image but the logo, no inline script (NFR-PRIV-01, INV-3)."""
     out = []
     if "Content-Security-Policy" not in page:
         out.append("no Content-Security-Policy")
@@ -101,6 +101,9 @@ def check_tags(rel: str, page: str) -> list[str]:
         if tag == '<script src="/today.js" defer>' and rel == "index.html":
             continue
         if tag == '<script src="/filter.js" defer>' and rel == "alla/index.html":
+            continue
+        # The site's own logo, in the header and on "Om sajten" (story 7.7).
+        if re.fullmatch(r'<img (?:class="logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+">', tag):
             continue
         out.append(f"loads or embeds: {tag}")
     return out
