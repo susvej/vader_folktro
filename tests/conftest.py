@@ -16,6 +16,7 @@ from pathlib import Path
 import pytest
 
 from vaderlore.graph import GRAPH_DIR, LoadedGraph, load
+from vaderlore.outcomes import write as write_outcomes
 
 KYNDELSMASS = "kyndelsmess-to-fruset-korn-och-ruttet-e38f36"
 SJUSOVARE = "som-vadret-ar-sjusofvaredagen-blir-det-eb1b41"
@@ -94,6 +95,7 @@ def make_small_graph(dest: Path) -> Path:
                                  if line.split(" ", 1)[0][len("saying:"):] in chosen) + "\n")
     (dest / "variants").mkdir(exist_ok=True)
     (dest / "variants" / "motifs.ttl").write_text("\n".join(out), encoding="utf-8")
+    write_outcomes(dest)  # the records depend on which sayings were chosen (story 4.6)
     return dest
 
 
