@@ -25,7 +25,7 @@ def main() -> None:
     quoted = sorted({saying for att, source in g.subject_objects(v.hasSource) if source in restricted
                      for saying in g.objects(att, v.attests)}, key=str)
     print(f"1. {LIVE}")
-    print(f"2. {LIVE}om-sajten")
+    print(f"2. {LIVE}kallor")
     for number, pool in enumerate((site.events, tested, quoted), 3):
         node = pick(pool)
         print(f"{number}. {LIVE}{site.page_path(node)}  {site.title_plain(node)}")

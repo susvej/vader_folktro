@@ -60,7 +60,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 2. **Spot-check** (owner). On each page: is every saying or event text followed by a source and
    licence that fit it? The fixes are live.
    - <https://vader.vejdemo.se/>
-   - <https://vader.vejdemo.se/om-sajten>
+   - <https://vader.vejdemo.se/kallor>
    - <https://vader.vejdemo.se/event/1695-1697-stora-svalten>
    - <https://vader.vejdemo.se/saying/smoke-falling-to-the-ground-indicates-8e9ff6>
    - <https://vader.vejdemo.se/saying/det-bada-ocksa-styggt-vader-nar-b5adda>

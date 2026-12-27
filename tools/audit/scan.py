@@ -123,8 +123,8 @@ def main(argv: list[str]) -> int:
             if not rel.startswith("saying/"):  # a saying may hold the name of someone else
                 findings["FR-EXP-02 no page names her"].append(rel)
 
-    about = (site_dir / "om-sajten" / "index.html").read_text(encoding="utf-8")
-    listed = section(about, "Källor") + section(about, "Förebild")
+    about = (site_dir / "kallor" / "index.html").read_text(encoding="utf-8")
+    listed = section(about, "Verk och webbsidor")
     for source in site.sources:
         if site.source_html(source, uses=True) not in about and site.source_html(source) not in listed:
             findings["FR-WEB-08 Källor lists every source and dataset"].append(str(source))
