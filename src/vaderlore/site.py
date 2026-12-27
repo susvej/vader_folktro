@@ -100,6 +100,10 @@ TOPIC_LABELS = {
     "sun, moon and stars": "Sol, måne och stjärnor", "thunder": "Åska",
     "weather signs": "Vädertecken", "wind": "Vind",
 }
+# Above the list on "Alla ordspråk", which shows each translation under its wording.
+TRANSLATIONS_NOTE = ('<p class="meta">Ordspråk på andra språk har en svensk översättning under sig. '
+                     'Ordspråkets sida visar vem som har översatt och om en person har granskat '
+                     'översättningen.</p>\n')
 # How many sayings on the same topic a page lists before it says how many more there are.
 RELATED_SAYINGS = 12
 # The guesses offered on the start page: the verdict scale without "Kan ej avgöras".
@@ -995,8 +999,9 @@ class Site:
             "<h1>Alla ordspråk och händelser</h1>\n"
             "<p>Väderspråk och bondepraktika prövade mot källor och mätningar, och väder som "
             "ändrade historien. Sajten byggs upp steg för steg.</p>\n"
-            + self.section("Ordspråk", panel + lines)
-            + self.section("Händelser", self.ul(events))
+            + self.section("Ordspråk", (TRANSLATIONS_NOTE if 'class="translation"' in lines else "") + panel + lines)
+            # Events cannot be filtered: filter.js hides them while a filter is on.
+            + f'<div id="events">\n{self.section("Händelser", self.ul(events))}</div>\n'
             + '<script src="/filter.js" defer></script>\n'
         )
         return self.page("alla", f"Alla ordspråk och händelser – {SITE_NAME}", body)
@@ -1020,8 +1025,8 @@ class Site:
                 "n": {str(n) for n in _swedish(g, s, v.dayName) if not is_weekday(str(n))},
                 "k": sources_of.get(s, set()) | set(g.objects(s, v.hasPrimarySource)),
                 "l": {t.language for t in wordings if t.language},
-                # The link shows one wording; search the others and the translation too.
-                "x": " ".join([str(t) for t in wordings if t != shown] + [str(t) for t in _swedish(g, s, v.swedishText)]),
+                # The link shows one wording; search the others too.
+                "x": " ".join(str(t) for t in wordings if t != shown),
             })
 
         def options(key: str, name) -> tuple[list[tuple[int, str, int]], dict]:
@@ -1057,7 +1062,9 @@ class Site:
                      ("x", f["x"])]
             data = "".join(f' data-{key}="{e(value)}"' for key, value in attrs if value)
             meta = e(", ".join(language_name(x) for x in sorted(f["l"])))
-            lines.append(f'<li{data}>{self.link(s)} <span class="meta">({meta})</span></li>\n')
+            translation = "".join(f'<span class="translation">{text(t)}</span>'
+                                  for t in _swedish(g, s, v.swedishText))
+            lines.append(f'<li{data}>{self.link(s)} <span class="meta">({meta})</span>{translation}</li>\n')
 
         def select(key: str, heading: str, choices: list[tuple[str, str]]) -> str:
             found = "".join(f'<option value="{e(value)}">{e(shown)}</option>\n' for value, shown in choices)
@@ -1078,7 +1085,8 @@ class Site:
             + select("k", "Källa", [(str(i), f"{name} ({n})") for i, name, n in sources])
             + select("l", "Språk", language_choices)
             + "</div>\n"
-            '<p class="meta">Månad och dag gäller de ordspråk som hör till en bestämd dag.</p>\n'
+            '<p class="meta">Sökningen gäller både ordalydelsen och den svenska översättningen. '
+            'Månad och dag gäller de ordspråk som hör till en bestämd dag.</p>\n'
             '<p><button type="button" id="filter-clear">Rensa</button></p>\n'
             '<p id="filter-count" role="status"></p>\n</div>\n'
         )
