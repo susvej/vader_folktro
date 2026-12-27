@@ -293,7 +293,7 @@ class Site:
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
             "</head>\n<body>\n"
             f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
-            '<nav><a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
+            '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
