@@ -158,7 +158,7 @@ def test_external_verdict_shows_its_source_tier_and_licence(tmp_path):
     sv = files["saying/red-sv/index.html"].decode("utf-8")
     assert "Kan ej avgöras" in sv
     assert "Lilla istiden" in sv  # the saying's own climate context
-    assert 'href="/event/frost-1658"' in sv  # shares the topic "frost"
+    assert 'href="/event/frost-1658"' not in sv  # a shared topic alone lists no event
     event = files["event/frost-1658/index.html"].decode("utf-8")
     assert "vintern 1657–1658" in event
 
@@ -251,6 +251,8 @@ def test_no_scripts_or_third_party_resources(site):
             assert content.count(own) == 1
             content = content.replace(own, "")
         assert "<script" not in content.lower(), page
+        # the only image is the site's own logo
+        content = re.sub(r'<img (?:class="logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+">', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
         assert re.search(r"<[^>]*\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers (in tags; saying text may hold "Onsdags=")
@@ -374,7 +376,7 @@ def test_swedish_name_uses_folktro_not_lore(site, small_graph):
     assert "lore" not in fixed.lower().replace("vaderlore", "")
     for page in html_pages(site):
         content = read(page)
-        assert f'<a class="site-name" href="/">Väderfolktro &amp; väderhistoria</a>' in content, page
+        assert re.search(r'<a class="site-name" href="/"><img [^>]*>Väderfolktro &amp; väderhistoria</a>', content), page
         assert re.search(r"<title>.*Väderfolktro &amp; väderhistoria</title>", content), page
 
 
@@ -418,7 +420,7 @@ def test_kyndelsmass_page_shows_day_name_date_attestation_flag_and_class(site):
     assert "<dt>Observerbart</dt><dd>ja" in content
     assert "<dt>Testbarhet</dt><dd>Testbart på historiska data</dd>" in content
     # an attestation with its source and edition
-    assert "<h2>Belägg</h2>" in content
+    assert "<h2>Källa</h2>" in content
     assert "Samling af bemärkelsedagar" in content and "Antiqvarisk tidskrift för Sverige 7:2" in content
     assert "<dt>Ställe</dt><dd>s. 36 (bild 142)</dd>" in content
     assert "ännu inte granskat av en person" in content
@@ -535,7 +537,7 @@ def test_attestations_are_listed_in_date_order(tmp_path):
     out = tmp_path / "site"
     assert build(out, graph) == 0
     content = read(out / "saying" / "red-sv" / "index.html")
-    section = content.split("<h2>Belägg</h2>", 1)[1].split("</section>", 1)[0]
+    section = content.split("<h2>Källa</h2>", 1)[1].split("</section>", 1)[0]
     years = [int(y) for y in re.findall(r"<dt>År</dt><dd>(\d{4})</dd>", section)]
     assert len(years) >= 3 and years == sorted(years)
 

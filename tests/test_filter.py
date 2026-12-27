@@ -112,7 +112,7 @@ const items = lines.map(x => ({dataset: x.data, firstElementChild: {textContent:
 const boxes = Array.from({length: 20}, (_, i) => ({value: String(i), checked: false}));
 const on = target => Object.assign(target, {on: {}, addEventListener(type, f) { this.on[type] = f; }});
 const fields = {};
-for (const key of ["q", "m", "d", "n", "k", "l", "clear", "count"])
+for (const key of ["q", "w", "m", "d", "n", "k", "l", "clear", "count"])
   fields["filter-" + key] = on({value: "", textContent: ""});
 const panel = on({hidden: true, querySelectorAll: () => boxes});
 const events = {hidden: false};
@@ -211,3 +211,16 @@ def test_the_script_filters_the_built_page(page):
     expected = [i for i, x in enumerate(lines)
                 if topic in x["data"]["t"].split() and x["data"].get("d", "").startswith("02")]
     assert chosen["shown"] == expected
+
+
+@node
+def test_search_can_ask_for_a_whole_word_or_the_start_of_one():
+    lines = [line("Ringar kring månen", l="sv"), line("Käringar i mars", l="sv"),
+             line("Ringarna syns", l="sv"), line("En ring, sedan regn.", l="sv")]
+    _, anywhere, word, start, ring = run(lines, [
+        {"set": {"q": "ringar"}}, {"set": {"w": "word"}}, {"set": {"w": "start"}},
+        {"set": {"q": "ring", "w": "word"}}])
+    assert anywhere["shown"] == [0, 1, 2]
+    assert word["shown"] == [0]
+    assert start["shown"] == [0, 2]
+    assert ring["shown"] == [3]
