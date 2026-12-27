@@ -31,6 +31,7 @@ context:
 - Consent: the owner asks Kerstin now. A yes is saved with its date beside the ticket. A no, or no answer when the audit closes, means her name is removed from README, ontology comments and planning files (git history stays).
 - Spot-check: the owner checks five pages (departs from the ticket's "second person").
 - Story 8.1 does not come before 8.3.
+- Changed later on 2026-12-27: the consent question is put off until the site is ready for January use, since no one else will have the URL. Her name stays in the repository until then; no page names her. This replaces the removal when the audit closes.
 
 ## Boundaries & Constraints
 

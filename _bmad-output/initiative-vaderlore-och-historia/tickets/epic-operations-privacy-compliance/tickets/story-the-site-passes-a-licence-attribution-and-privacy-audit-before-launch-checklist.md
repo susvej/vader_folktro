@@ -1,7 +1,7 @@
 # Launch audit checklist (story 8.2)
 
 Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`).
-**Status: not closed. 4 items are open**, listed at the end.
+**Status: not closed. 3 items are open and 1 is deferred**, listed at the end.
 
 ## Results
 
@@ -14,7 +14,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 | NFR-LIC-02 nothing copied | `tools/audit/copy_check.py`: 877 of our texts against 74 source copies | 1 hit, not copying; 12 sources not read (open item 3) |
 | NFR-LIC-02 no photos | `scan.py`: no image, frame or embed on any page | Passed |
 | NFR-PRIV-01 no tracking | `scan.py` on all pages; `tools/audit/network_check.py` on the start page, built and live, on a scheduled and a fallback day | Passed: own origin only, no cookies, no browser storage |
-| NFR-PRIV-02 consent | `scan.py`: tracked files naming Kerstin | Open item 1 |
+| NFR-PRIV-02 consent | `scan.py`: tracked files naming Kerstin | Deferred by the owner (item 1) |
 | FR-EXP-02 unnamed without consent | `scan.py`: no built page names her | Passed |
 | Live site is the build | `tools/audit/live_check.py`: 12,534 files of a `main` build against the live site | Identical (before this branch is deployed) |
 
@@ -45,7 +45,9 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 
 ## Open items
 
-1. **Consent.** No record exists. The owner asks Kerstin:
+1. **Consent (deferred by the owner, 2026-12-27).** No record exists. No page names her, and no one else
+   will have the site's URL. The repository is public and keeps her name meanwhile. When the site is
+   ready for January use, the owner asks Kerstin:
 
    > Hej Kerstin! Sajten Väderfolktro & väderhistoria är snart klar för din genomläsning. Får ditt
    > förnamn stå i projektets öppna filer på GitHub, och på sajten om dina rättelser och
@@ -53,7 +55,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
    > men det finns kvar i deras ändringshistorik.
 
    Yes: her answer and its date go in `consent-record.md` in the epic folder (beside `tickets/`).
-   No, or no answer: remove her name from `README.md`, `graph/ontology/vaderlore.ttl` and the
+   No: remove her name from `README.md`, `graph/ontology/vaderlore.ttl` and the
    planning files that `scan.py` lists, including this checklist and the plan.
 2. **Spot-check** (owner). On each page: is every saying or event text followed by a source and
    licence that fit it? The pages show the new fixes only after the deploy, or in a local build.
