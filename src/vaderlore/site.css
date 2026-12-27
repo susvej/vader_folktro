@@ -116,6 +116,8 @@ header nav a { margin-left: 0.75rem; }
 .reveal summary { cursor: pointer; font-weight: 600; padding: 0.35rem 0; }
 
 /* The filter panel on "Alla ordspråk". */
+#sayings .translation { display: block; }
+#sayings li > a:first-child { vertical-align: top; }
 .filter { background: var(--accent); padding: 0.25rem 1rem 0.5rem; margin: 0 0 1.5rem; }
 .filter fieldset { border: 1px solid var(--line); margin: 0.75rem 0; padding: 0.25rem 0.75rem 0.5rem; min-width: 0; }
 .filter fieldset label { display: inline-block; margin-right: 1.25rem; padding: 0.35rem 0; }

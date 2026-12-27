@@ -224,7 +224,7 @@ HTML with two scripts of its own and no third-party resources:
 |---|---|
 | `index.html` | Start page: Dagens ordspråk with a guess and a reveal, and the day's history item. Holds every scheduled day and 90 fallback sayings, all hidden |
 | `today.js` | Shows the block for the visitor's own date; stores and sends nothing |
-| `alla/index.html` | Links to every saying and event, with a filter panel for the sayings: topic, month, day, day name, source, language and free text in the wording and translation. Month and day cover only sayings with a calendar day |
+| `alla/index.html` | Links to every saying and event, with a filter panel for the sayings: topic, month, day, day name, source, language and free text in the wording and translation. Month and day cover only sayings with a calendar day. Translations show under their wording; the events are hidden while a filter is on |
 | `filter.js` | Shows the panel and hides the lines that do not match; without it the whole list shows. Stores and sends nothing |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
 | `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |

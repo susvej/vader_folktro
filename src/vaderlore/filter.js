@@ -5,6 +5,7 @@
   "use strict";
   var panel = document.getElementById("filter");
   var list = document.getElementById("sayings");
+  var events = document.getElementById("events");
   if (!panel || !list) return;
 
   function field(key) { return document.getElementById("filter-" + key); }
@@ -12,7 +13,7 @@
   function fold(value) { return value.toLocaleLowerCase("sv"); }
   var boxes = Array.prototype.slice.call(panel.querySelectorAll('input[name="filter-t"]'));
   var lines = Array.prototype.map.call(list.children, function (li) {
-    var data = li.dataset;
+    var data = li.dataset, translation = li.querySelector(".translation");
     return {
       li: li,
       topics: words(data.t),
@@ -21,7 +22,8 @@
       sources: words(data.k),
       languages: words(data.l),
       // The wording is the link's text; the language name after it is not searched.
-      text: fold(li.firstElementChild.textContent + " " + (data.x || ""))
+      text: fold([li.firstElementChild.textContent, data.x || "",
+        translation ? translation.textContent : ""].join(" "))
     };
   });
 
@@ -33,6 +35,8 @@
     var source = field("k").value, language = field("l").value;
     var search = fold(field("q").value.trim());
     var shown = 0;
+    // The filters are about sayings, so the events show only when none is on.
+    if (events) events.hidden = !!(topics.length || month || day || name || source || language || search);
     lines.forEach(function (line) {
       var match = (!topics.length || topics.some(function (t) { return line.topics.indexOf(t) >= 0; })) &&
         (!month || line.day.slice(0, 2) === month) &&

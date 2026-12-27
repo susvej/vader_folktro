@@ -32,9 +32,12 @@ def page(site) -> str:
 def lines_of(page: str) -> list[dict]:
     listed = page.partition('<ul id="sayings">\n')[2].partition("</ul>")[0]
     lines = []
-    for attrs, href, link in re.findall(r'<li([^>]*)><a href="/([^"]+)">(.*?)</a> <span class="meta">', listed):
+    found = re.findall(r'<li([^>]*)><a href="/([^"]+)">(.*?)</a> <span class="meta">[^<]*</span>(.*?)</li>\n',
+                       listed, re.S)
+    for attrs, href, link, rest in found:
         data = {k: unescape(v) for k, v in re.findall(r' data-([a-z])="([^"]*)"', attrs)}
-        lines.append({"href": href, "data": data, "text": unescape(re.sub(r"<[^>]+>", "", link))})
+        lines.append({"href": href, "data": data, "text": unescape(re.sub(r"<[^>]+>", "", link)),
+                      "translation": unescape(re.sub(r"<[^>]+>", "", rest))})
     return lines
 
 
@@ -83,6 +86,12 @@ def test_a_weekday_is_no_choice_and_no_sayings_give_no_panel(small_graph):
     assert s.filtered_sayings() == ("", "")
 
 
+def test_a_translation_shows_under_its_wording(page):
+    lines = lines_of(page)
+    assert any(x["data"]["l"] != "sv" and x["translation"] for x in lines)
+    assert not any(x["translation"] for x in lines if x["data"]["l"] == "sv")
+
+
 def test_the_choices_are_swedish(page):
     assert set(options(page, "t").values()) <= set(site_module.TOPIC_LABELS.values())
     assert options(page, "m")["02"] == "februari"
@@ -98,19 +107,21 @@ def test_every_topic_of_the_importer_has_a_swedish_name():
 # lines show and what the count says.
 RUNNER = """
 const [lines, script, actions] = JSON.parse(require("fs").readFileSync(0, "utf8"));
-const items = lines.map(x => ({dataset: x.data, firstElementChild: {textContent: x.text}, hidden: false}));
+const items = lines.map(x => ({dataset: x.data, firstElementChild: {textContent: x.text}, hidden: false,
+  querySelector: () => x.translation ? {textContent: x.translation} : null}));
 const boxes = Array.from({length: 20}, (_, i) => ({value: String(i), checked: false}));
 const on = target => Object.assign(target, {on: {}, addEventListener(type, f) { this.on[type] = f; }});
 const fields = {};
 for (const key of ["q", "m", "d", "n", "k", "l", "clear", "count"])
   fields["filter-" + key] = on({value: "", textContent: ""});
 const panel = on({hidden: true, querySelectorAll: () => boxes});
-global.document = {getElementById: id => ({filter: panel, sayings: {children: items}, ...fields})[id]};
+const events = {hidden: false};
+global.document = {getElementById: id => ({filter: panel, sayings: {children: items}, events, ...fields})[id]};
 global.window = on({});
 eval(script);
 const state = () => ({shown: items.flatMap((x, i) => x.hidden ? [] : [i]),
                       count: fields["filter-count"].textContent, panel: !panel.hidden,
-                      checked: boxes.filter(b => b.checked).length});
+                      checked: boxes.filter(b => b.checked).length, events: !events.hidden});
 const out = [state()];
 for (const a of actions) {
   if (a.clear) fields["filter-clear"].on.click();
@@ -135,15 +146,15 @@ def run(lines: list[dict], actions: list[dict]) -> list[dict]:
 node = pytest.mark.skipif(shutil.which("node") is None, reason="Node is not installed")
 
 
-def line(text: str, **data: str) -> dict:
-    return {"text": text, "data": data}
+def line(text: str, translation: str = "", **data: str) -> dict:
+    return {"text": text, "translation": translation, "data": data}
 
 
 LINES = [
     line("Regn i februari", t="0", d="0214", l="sv", k="1 2", n="3"),
     line("Vind i februari", t="1", d="0202", l="sv", k="1"),
     line("Snö i mars", t="2", d="0302", l="sv", k="2"),
-    line("April showers", t="0", l="en", k="3", x="Aprilregn ger majblommor"),
+    line("April showers", t="0", l="en", k="3", translation="Aprilregn ger majblommor"),
 ]
 
 
@@ -152,6 +163,14 @@ def test_no_choice_shows_all_and_the_panel():  # F1
     [start] = run(LINES, [])
     assert start["shown"] == [0, 1, 2, 3] and start["panel"]
     assert start["count"] == "Visar 4 av 4 ordspråk."
+
+
+@node
+def test_events_show_only_when_no_filter_is_on():
+    start, *after = run(LINES, [{"set": {"q": "regn"}}, {"set": {"q": "finns inte"}}, {"clear": True},
+                                {"set": {"m": "02"}}])
+    assert start["events"]
+    assert [x["events"] for x in after] == [False, False, True, False]
 
 
 @node
