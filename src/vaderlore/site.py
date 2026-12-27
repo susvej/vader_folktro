@@ -33,8 +33,8 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from rdflib import RDF, RDFS, Graph, Literal, URIRef
-from rdflib.namespace import DCTERMS, PROV, SKOS
+from rdflib import RDF, RDFS, Graph, Literal, Namespace, URIRef
+from rdflib.namespace import DCTERMS, PROV, SKOS, SOSA, TIME
 from rdflib.term import Node
 
 from vaderlore.check import check_graph
@@ -101,6 +101,10 @@ SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 AGREEMENT_LABELS = {"agreesWith": "vi håller med", "partlyAgreesWith": "vi håller delvis med",
                     "disagreesWith": "vi håller inte med"}
 _DCAT = "http://www.w3.org/ns/dcat#"
+_DISTRIBUTION = URIRef(_DCAT + "distribution")
+_VERSION = URIRef(_DCAT + "version")
+QUDT = Namespace("http://qudt.org/schema/qudt/")
+SCHEMA = Namespace("https://schema.org/")
 # Story 4.5: the story type "spread everywhere, yet not true" (FR-CNT-08).
 WIDESPREAD_LABEL = "Spritt överallt, men stämmer inte"
 NO_OWN_TEST = "Vi har inte gjort något eget test; bedömningen bygger på andras arbete."
@@ -471,12 +475,16 @@ class Site:
         basis = ("Grund", ", ".join(self.label(b) for b in _sorted_nodes(g.objects(verdict, v.hasBasis))))
         comment = " ".join(text(c) for c in _swedish(g, verdict, v.hasTruthComment))
         if self.is_ours(verdict):
+            comment_rows = []
+            if test := self.test_link(verdict):
+                comment_rows = [("Vår prövning", test)]
             heading = f"<p><strong>Vår bedömning: {value_html}</strong></p>\n"
             rows = [
                 conditions,
                 ("Vår analys", comment),
                 ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
                 basis,
+                *comment_rows,
                 ("Bygger på", self.derived_from(verdict)),
                 ("Bedömd av", self.label(self.ours_agent)),
                 ("Datum", ", ".join(e(swedish_date(str(d))) for d in _sorted_nodes(g.objects(verdict, DCTERMS.date)))),
@@ -523,6 +531,128 @@ class Site:
             based.append(f"bedömningen av {self.agents(d, PROV.wasAttributedTo)}"
                          + (f" ({self.label(dv)})" if dv is not None else ""))
         return ", ".join(based)
+
+    # our own tests (FR-TST-07, NFR-RIG-01)
+
+    def test_link(self, verdict: Node) -> str:
+        """A link to the page of the test our verdict rests on."""
+        for result in _sorted_nodes(self.g.objects(verdict, self.v.supportedBy)):
+            if (test := self.g.value(result, self.v.testId)) is not None:
+                title = label(self.g, self.g.value(result, SOSA.usedProcedure))
+                return f'<a href="/test/{e(test)}">{e(title)}: metod, data och resultat</a>'
+        return ""
+
+    def tested(self) -> dict[str, tuple[Node, Node, Node]]:
+        """test id -> (main result, our verdict resting on it, the saying)."""
+        g, v = self.g, self.v
+        found = {}
+        for verdict, result in sorted(g.subject_objects(v.supportedBy), key=str):
+            test = g.value(result, v.testId)
+            saying = g.value(None, v.hasTruthVerdict, verdict)
+            if test is not None and saying is not None:
+                found[str(test)] = (result, verdict, saying)
+        return found
+
+    def test_results(self, test: str) -> str:
+        """One row per variant and period: years, rates, difference, interval and p."""
+        g, v = self.g, self.v
+
+        def number(node: Node, pred: URIRef) -> float:
+            return float(g.value(node, pred).toPython())
+
+        def points(x: float) -> str:
+            sign = "+" if round(x) > 0 else "−" if round(x) < 0 else ""
+            return f"{sign}{abs(round(x))}"
+
+        def order(node: Node) -> tuple:
+            variant = str(g.value(node, v.testVariant))
+            return (variant != "main", variant.startswith("period-"), variant)
+
+        rows = ""
+        for node in sorted(g.subjects(v.testId, g.value(self.tested()[test][0], v.testId)), key=order):
+            years = g.value(node, SOSA.phenomenonTime)
+            begin, end = (str(g.value(g.value(years, p), TIME.inXSDDate))[:4]
+                          for p in (TIME.hasBeginning, TIME.hasEnd))
+            name = label(g, node).split(": ", 1)[-1]
+            p = number(node, v.pValue)
+            cells = [
+                f"{begin}–{end}",
+                str(int(number(node, v.sampleSize))),
+                str(int(number(node, v.signYears))),
+                f"{number(node, v.rateWithSign):.0f} %",
+                f"{number(node, v.rateWithoutSign):.0f} %",
+                points(float(g.value(g.value(node, SOSA.hasResult), QUDT.numericValue).toPython())),
+                f"{points(number(node, v.intervalLow))} till {points(number(node, v.intervalHigh))}",
+                "under 0,001" if p < 0.001 else f"{p:.3f}".replace(".", ","),
+                str(int(number(node, v.yearsLeftOut))),
+            ]
+            rows += f'<tr><th scope="row">{e(name)}</th>' + "".join(f"<td>{e(c)}</td>" for c in cells) + "</tr>\n"
+        heads = ("Prövning", "Period", "År", "År med tecknet", "Utfall med tecknet", "Utfall utan tecknet",
+                 "Skillnad, procentenheter", "95 % intervall", "p", "Utelämnade år")
+        return ('<div class="table-scroll">\n<table>\n<thead><tr>'
+                + "".join(f'<th scope="col">{e(h)}</th>' for h in heads)
+                + f"</tr></thead>\n<tbody>\n{rows}</tbody>\n</table>\n</div>\n")
+
+    def test_data(self, result: Node) -> str:
+        """The raw series with their versions and the derived tables of the test."""
+        g, v = self.g, self.v
+        run = g.value(result, PROV.wasGeneratedBy)
+        used = set(g.objects(run, PROV.used))
+        derived = [d for d in _sorted_nodes(g.objects(result, PROV.wasDerivedFrom))
+                   if (g.value(d, PROV.wasDerivedFrom) is not None)]
+        items = []
+        for table in derived:
+            for raw in _sorted_nodes(g.objects(table, PROV.wasDerivedFrom)):
+                versions = sorted(str(g.value(d, _VERSION) or g.value(d, DCTERMS.issued))
+                                  for d in g.objects(raw, _DISTRIBUTION) if d in used)
+                pages = _sorted_nodes(g.objects(raw, URIRef(_DCAT + "landingPage")))
+                title = text(_pick(g, raw, DCTERMS.title))
+                items.append((external_link(pages[0], title) if pages else title)
+                             + f", version {e(', '.join(versions))}. "
+                             + " ".join(text(c) for c in _swedish(g, raw, v.creditText))
+                             + f" Licens: {self.licences(raw)}.")
+        out = self.ul(items)
+        for table in derived:
+            links = [f'<a href="/{e(path)}" download>{e(path.rsplit("/", 1)[-1])}</a>'
+                     for path in self.table_paths(table)]
+            out += ("<p>Våra tabeller, år för år (CC BY 4.0): " + ", ".join(links) + ".</p>\n")
+        return out
+
+    def table_paths(self, table: Node) -> list[str]:
+        return sorted(str(self.g.value(d, self.v.localPath)) for d in self.g.objects(table, _DISTRIBUTION))
+
+    def test_page(self, test: str) -> str:
+        g, v = self.g, self.v
+        result, verdict, saying = self.tested()[test]
+        procedure = g.value(result, SOSA.usedProcedure)
+        title = label(g, procedure)
+        run = g.value(result, PROV.wasGeneratedBy)
+        script = next(s for s in g.objects(run, PROV.used) if g.value(s, v.gitCommit) is not None)
+        commit, repo = str(g.value(script, v.gitCommit)), str(g.value(script, SCHEMA.codeRepository))
+        value = g.value(verdict, v.hasVerdictValue)
+        verdict_rows = self.dl([
+            ("Ordspråket", self.link(saying)),
+            ("Vår analys", " ".join(text(c) for c in _swedish(g, verdict, v.hasTruthComment))),
+            ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
+            ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
+        ])
+        body = (f"<h1>Vår prövning: {e(title)}</h1>\n"
+                f"<p><strong>Vår bedömning: {self.label(value)}</strong></p>\n"
+                + verdict_rows
+                + self.section("Vad vi prövade", self.claims(saying))
+                + self.section("Metod", "".join(
+                    f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description)))
+                + self.section("Resultat", self.test_results(test))
+                + self.section("Data", self.test_data(result))
+                + self.section("Skript", self.dl([
+                    ("Version", external_link(URIRef(f"{repo}/blob/{commit}/src/vaderlore/owntests.py"),
+                                              f"vaderlore-owntests, commit {e(commit[:8])}")),
+                    ("Prövningarna som de bestämdes", external_link(
+                        URIRef(f"{repo}/blob/{commit}/_bmad-output/initiative-vaderlore-och-historia/"
+                               "research/own-tests/tests.toml"), "tests.toml")),
+                    ("Kört", e(swedish_date(str(g.value(run, PROV.endedAtTime))[:10]))),
+                ])))
+        return self.page(f"test/{test}", f"{title} – {SITE_NAME}", body)
 
     def claims(self, saying: Node) -> str:
         """Ordagrant and Testbart with the statement that sayings are not tested word for
@@ -657,6 +787,8 @@ class Site:
         ])
         if (ours, v.hasBasis, URIRef(self.base + "basis/own-test")) not in g:
             out += f"<p>{e(NO_OWN_TEST)}</p>\n"
+        elif test := self.test_link(ours):
+            out += f"<p>Vår prövning: {test}.</p>\n"
         tiers = {g.value(d, v.hasTier) for d in externals}
         if tiers == {URIRef(self.base + "tier/t3")}:
             out += f"<p><strong>{e(LOW_TRUST_ONLY)}</strong></p>\n"
@@ -1075,7 +1207,17 @@ class Site:
             out[f"{self.page_path(s)}/index.html"] = self.saying_page(s)
         for ev in self.events:
             out[f"{self.page_path(ev)}/index.html"] = self.event_page(ev)
+        tested = self.tested()
+        for test in sorted(tested):
+            out[f"test/{test}/index.html"] = self.test_page(test)
         files = {path: content.encode("utf-8") for path, content in out.items()}
+        # The derived tables the test pages offer, at the path their access URL names.
+        for result, _, _ in tested.values():
+            for table in self.g.objects(result, PROV.wasDerivedFrom):
+                if self.g.value(table, PROV.wasDerivedFrom) is None:
+                    continue
+                for path in self.table_paths(table):
+                    files[path] = (REPO_ROOT / path).read_bytes().replace(b"\r\n", b"\n")
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"

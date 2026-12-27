@@ -374,6 +374,26 @@ def results_json(runs: list[TestRun], definitions: dict, drafted: str) -> str:
     return json.dumps({"tests": tests}, ensure_ascii=False, indent=1) + "\n"
 
 
+def method_text(rules: dict, tests_run: int) -> str:
+    """How every test is computed, with the numbers of the fixed rules, for the test page."""
+    effect, top = percent(rules["min_effect"]), percent(rules["max_top"])
+    rain = f"{rules['rain_day_mm']:g}".replace(".", ",")
+    return (
+        "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är "
+        f"medelvärdet av de {rules['normal_years']} omgivande åren, utan året självt. Ett värde som är lika med "
+        f"normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst {rain} mm nederbörd. "
+        "Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet "
+        "inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden "
+        f"(Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort {tests_run} test "
+        "korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst "
+        f"{effect} procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den "
+        "går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt "
+        f"motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under {top} "
+        "procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med "
+        f"{rules['early_to']} med åren från {rules['late_from']}."
+    )
+
+
 # --- CSV and Turtle -------------------------------------------------------------------------
 
 def csv_name(test_id: str, variant_id: str) -> str:
@@ -446,7 +466,8 @@ def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawIn
             f"procedure:own-test-{t['id']}",
             "    a sosa:Procedure , prov:Plan ;",
             f"    rdfs:label {_lang(t['title'], 'sv')} ;",
-            f"    rdfs:comment {_lang(t['testable_claim'], 'sv')} .",
+            f"    rdfs:comment {_lang(t['testable_claim'], 'sv')} ;",
+            f"    dct:description {_lang(method_text(rules, len(runs)), 'sv')} .",
         ]
         raw = raws[definitions["series"][run.main.series]["dataset"]]
         slug = f"own-test-{t['id']}"
