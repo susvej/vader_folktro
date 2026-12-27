@@ -184,3 +184,10 @@ def test_a_test_page_shows_claim_method_result_data_and_script(real_graph):
         assert part in html, part
     _, verdict, saying = site.tested()["sjusovare"]
     assert 'href="/test/sjusovare"' in site.saying_page(saying)
+
+
+def test_the_method_text_shows_the_note_and_any_change_of_rules():
+    plain = o.method_text(RULES, 4)
+    assert "Ändrat" not in plain and "Holms metod" in plain
+    text = o.method_text(RULES, 4, "Vi prövar mars.", ["Gränsen ändrades."])
+    assert text.startswith("Vi prövar mars. ") and text.endswith("bestämdes: Gränsen ändrades.")

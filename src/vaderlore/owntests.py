@@ -374,11 +374,14 @@ def results_json(runs: list[TestRun], definitions: dict, drafted: str) -> str:
     return json.dumps({"tests": tests}, ensure_ascii=False, indent=1) + "\n"
 
 
-def method_text(rules: dict, tests_run: int) -> str:
-    """How every test is computed, with the numbers of the fixed rules, for the test page."""
+def method_text(rules: dict, tests_run: int, note: str | None = None, changes: list[str] = ()) -> str:
+    """How a test is computed, with the numbers of the fixed rules, for its page: what the test
+    leaves out of the saying (``note``) and any rule changed after the rules were fixed."""
     effect, top = percent(rules["min_effect"]), percent(rules["max_top"])
     rain = f"{rules['rain_day_mm']:g}".replace(".", ",")
-    return (
+    before = f"{note} " if note else ""
+    after = f" Ändrat efter att reglerna bestämdes: {' '.join(changes)}" if changes else ""
+    return before + (
         "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är "
         f"medelvärdet av de {rules['normal_years']} omgivande åren, utan året självt. Ett värde som är lika med "
         f"normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst {rain} mm nederbörd. "
@@ -391,7 +394,7 @@ def method_text(rules: dict, tests_run: int) -> str:
         f"motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under {top} "
         "procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med "
         f"{rules['early_to']} med åren från {rules['late_from']}."
-    )
+    ) + after
 
 
 # --- CSV and Turtle -------------------------------------------------------------------------
@@ -467,7 +470,7 @@ def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawIn
             "    a sosa:Procedure , prov:Plan ;",
             f"    rdfs:label {_lang(t['title'], 'sv')} ;",
             f"    rdfs:comment {_lang(t['testable_claim'], 'sv')} ;",
-            f"    dct:description {_lang(method_text(definitions["rules"], len(runs)), 'sv')} .",
+            f"    dct:description {_lang(method_text(definitions["rules"], len(runs), t.get("note"), definitions.get("changes", [])), 'sv')} .",
         ]
         raw = raws[definitions["series"][run.main.series]["dataset"]]
         slug = f"own-test-{t['id']}"
