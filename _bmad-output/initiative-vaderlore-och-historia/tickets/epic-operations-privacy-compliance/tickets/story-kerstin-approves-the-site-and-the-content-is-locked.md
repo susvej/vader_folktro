@@ -49,3 +49,4 @@ Verify: Kerstin's approval is recorded with its date, and the content lock is in
 
 - Unknown: OQ-08 — what exactly "lock the contents" means and how content is changed after the lock.
 - Assumption: Timing the review for autumn or winter months (R-11) is the builder's call.
+- Before Kerstin's approval, after stories 4.2 and 4.4: re-run the audit checks in tools/audit/ (story 4.6 added sources after the 8.2 audit).
