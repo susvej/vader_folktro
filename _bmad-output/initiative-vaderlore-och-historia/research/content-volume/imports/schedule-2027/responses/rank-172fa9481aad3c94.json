@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-12-11",
+  "2027-12-12",
+  "2027-12-13",
+  "2027-12-14",
+  "2027-12-15",
+  "2027-12-16",
+  "2027-12-17",
+  "2027-12-18"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-12-11 (11 december, Daniel)\n1. [de] Lucia hell, Weihnachten dunkel (d. h. mit Schnee); Lucia mit Schnee, Weihnachten klar, || Ljus Lucia, mörk jul (dvs. med snö); Lucia med snö, klar jul, (hör till 13 december, Lucia)\n2. Om vid denna månads början och slut är kallt, men vid medlet lent väder, så följer en långvarig vinter.\n3. [de] Geht's im December auf, Giebt's wetterwendischen Lauf; || Går isen upp i december, blir det ett ombytligt förlopp;\n4. Mycket rönnbär sträng vinter\n5. faller första vintern icke snö, kommer dess mera den senare.\n6. Om rönnen bär ymnigt, spår man en våt ('sur') vinter.\n7. När det är rimfrost en natt, 6 månader därefter får vi regn. Om det nu till exempel var rimfrost om jul och det varte en natt eller så, så om midsommar har vi regn.\n8. [en] Early frosts are generally followed by a long and hard winter. || Tidiga frostnätter följs i allmänhet av en lång och hård vinter.\n\nDag 2027-12-12 (12 december)\n1. [nl] Van Sinte Lucie tot Kersmis meerdert de dag eene haneschrede. (Zie DAG.) || Från Lucia till jul ökar dagen ett tuppsteg. (Se DAG.) (hör till 13 december, Lucia)\n2. Om han höres i december, det betyder ymnigt korn, god frukt, frid och endrägt.\n3. [en] Thunder in December presages fine weather. || Åska i december förebådar vackert väder.\n4. Då granbarren faller på vintren har endast hälften snön fallit det året.\n5. När axen varda små om året, följer en stor vinter.\n6. När det 'flödar' på första vinternätterna, så blir blid vinter och ostadig sommar et contra.\n7. När björkar och pilar länge behålla sitt löf grönt i toppen, under det de falla tidigt från nedre grenarna, så kan man vänta tidig vinter och god vår.\n8. [de] Je mehr Schwamm, je stärker wächst der Winter. || Ju mer svamp, desto starkare växer vintern.\n\nDag 2027-12-13 (13 december, Lucia)\n1. Sådant väder det var Luciadagen, sådant vara det till jul.\n2. [de] St. Luzzen macht den Tag stutzen || S:t Lucia gör dagen kort.\n3. [fr] De l' bruen dins ch's Avints, Sène d' boco d' pins, i.e. pommes. || Dimma i advent, tecken på mycket trä, dvs. äpplen.\n4. När talgoxar och mesar komma fram till husen vintertid, blir det snart snö.\n5. Åska under Torsmånad var äfven ett tecken till god gröda.\n6. Iskalla Fötter på fullväxt Folk i varmt Rum, om Vintern, är altid tecken til Snö.\n7. Om svinmjälten vid slagten om senhösten är framtill grof och baktill spetsig, blir det först sträng och sedan len vinter, har den en knöl på midten, blir midvintern skarpast, men är den spetsig framåt och tjock bakåt, så blir vintern mild i förstone.\n8. [en] Many meteors presage much snow next winter. || Många meteorer bådar mycket snö nästa vinter.\n\nDag 2027-12-14 (14 december)\n1. När lussebocken går i skiten, då skall julabocken gå på isen. (hör till 13 december, Lucia)\n2. En ensam skata i december förkunnar dåligt väder.\n3. [fr] Si i tonne in Décembre L'hiver est corrompu, i.e. manqué. || Om det åskar i december, är vintern fördärvad, dvs. misslyckad.\n4. Likaså när murar få rimfrost och stengolf blifva fuktiga om vintern.\n5. När löfven sitta länge qvar, blir sträng vinter och mycket kolmaskar nästa sommar.\n6. Så hade hälst de gamla sina fördomar var det så att sjöarna dönade på vintren det var som åskan gått.\n7. Enl sägnen skulle denna plats vara tillhåll för gasten, många av dom gamla har också hört gasten skrik här under mörka vinterkvällar vilket alltid varslade oväder.\n8. [en] When squirrels are scarce in the autumn, it indicates a cold winter. || När ekorrarna är få på hösten, tyder det på en kall vinter.\n\nDag 2027-12-15 (15 december)\n1. Stark storm vanlig på Lucia; kullfallna stockar i mossar kallas Lussefall. (hör till 13 december, Lucia)\n2. är vinter och kallt så kommer det till att töa under julen.\n3. [de] Dezemberschnee, Drei Monat Schnee. || Decembersnö, tre månaders snö.\n4. Svart vintergata gör vit vinter.\n5. men långsam skarp Nordost vind om vinteren, gjör botnefrussna Sjöar.\n6. När våmmen på slagtade kreatur finnes mycket hoplagd eller liksom dubbel af djupa rynkor, utmärker den en påföljande stark vinter.\n7. Vintern sa det, att om´en inte kom riane, så kom´en skriane.\n8. [en] The number of days the last snow remains on the ground indicates the number of snow storms which will occur during the following winter. || Antalet dagar som den sista snön ligger kvar visar hur många snöstormar som kommer följande vinter.\n\nDag 2027-12-16 (16 december)\n1. [no] Fraa Lussi Langenatt (13 Decbr.) og til Jol er kvar Dag Merkedag. || Från Lucia långnatt (13 dec.) och fram till jul är varje dag en märkesdag. (hör till 13 december, Lucia)\n2. Om ljungen i julmånaden blommar i toppen, blir vintern i början hård och sedan len, men blommar han från roten, blir det skarp vinter mot våren.\n3. [fr] Dans l'Avent, le temps chaud Remplit caves et tonneaux. || I advent fyller varmt väder källare och tunnor.\n4. Då luften under isen på sjöar prässar sig upp med ett väldigt dån (slår råk) betyder det omslag i vädret.\n5. Om den var ljus hela då blev det en kall och stadig vinter.\n6. Så många dagar första snön ligger, så många små vintrar skola det året blifva, och så många lenväder.\n7. Den fierde Tid är Vinteren, som är kall och våt,\n8. [en] A warm and open winter portends a hot and dry summer.—Bacon. || En varm och öppen vinter förebådar en het och torr sommar. – Bacon.\n\nDag 2027-12-17 (17 december)\n1. kall december med mycken snö lofvar godt år\n2. [is] Svo sem viðrar þann dag, sem sólhvörf verða, og 3 daga fyrir og eptir, svo mun veturinn verða. || Såsom vädret är den dag då solståndet inträffar, och 3 dagar före och efter, så blir vintern.\n3. [de] Schaut 's Christmonat aus, so schauen alle Monate aus. || Som december ser ut, så ser alla månader ut.\n4. Är hackspätten mycket orolig heter det: nu blir här snart len (tö).\n5. Flög de vid Hunneberg blev – vintertid – det kallt och yrväder. Flög de vid Halleberg blev det töväder.\n6. Det måste vara baris, var det mycket snö på isen kunde vasskörden slå fel:\n7. Vintern är sommarens arfvinge.\n8. [en] If high, dark clouds are seen, in spring, winter, or fall, expect cold weather. || Om man ser höga, mörka moln om våren, vintern eller hösten, vänta kallt väder.\n\nDag 2027-12-18 (18 december)\n1. 'Om stubben bär hatt Tomesmässenatt, Då blir hela jorden fullsatt' (med gröda). (hör till 21 december, Tomasmäss)\n2. [en] Frost on the shortest day is said to indicate a severe winter. || Frost på årets kortaste dag sägs tyda på en sträng vinter. (hör till 21 december, Tomasmäss)\n3. [fr] Quand les Avents sont secs, l'année sera abondante. || När advent är torr, blir året rikligt.\n4. Om månskäran strax äfter nytändningen, visar sig skarp ell. vass, betyder det sträng vinter vintertid.\n5. När 'kaulen' (Alfogeln, Fulig. glac.) sjunger i sjön på vintern, blir det blidväder.\n6. Om man drömde om torv, att man gick på torv-jord skulle det betyda att sträng vinter stundade\n7. [is] það þykir vita á góðan vetur, ef áin Blanda ryður sig þrysvar fyrir miðjan vetur. || Det anses betyda en god vinter, om älven Blanda bryter upp sin is tre gånger före midvintern.\n8. [en] Hogs rubbing themselves in winter indicates an approaching thaw. || Svin som skrubbar sig om vintern tyder på annalkande tö."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\"days\":[{\"date\":\"2027-12-11\",\"order\":[2,3,4,6,8,5,7,1],\"unfit\":[1]},{\"date\":\"2027-12-12\",\"order\":[3,4,8,5,6,7,2,1],\"unfit\":[2,1]},{\"date\":\"2027-12-13\",\"order\":[1,2,4,3,7,6,5,8],\"unfit\":[5]},{\"date\":\"2027-12-14\",\"order\":[1,2,3,5,8,4,7,6],\"unfit\":[4,7,6]},{\"date\":\"2027-12-15\",\"order\":[3,4,5,6,8,2,7,1],\"unfit\":[2,7,1]},{\"date\":\"2027-12-16\",\"order\":[2,3,4,6,8,1,5,7],\"unfit\":[5,7]},{\"date\":\"2027-12-17\",\"order\":[1,2,3,4,8,5,6,7],\"unfit\":[5,6,7]},{\"date\":\"2027-12-18\",\"order\":[3,5,4,8,1,2,6,7],\"unfit\":[6,7]}]}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3sKpP2nVPNwso6Sc+ETUDP7gC5Kzg9dpsB43lHEd/dDSxAwE7kKx/S8UeQ0Y9YENqQTpBwztGJtV+sJ7hqv/mOmFzb6Rk2I7oxf8xTWDU9Hem31gCoAJvU+jDV0yOOJXC/wzERlTetBUUQos9GSmMHE5Wg3J6bQu0eFgKnUXme1Bpotq1Nqip1zBQNCy8WfOWDRjYtCtaqHBH3+tyTENJHtDK8emWk="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2717,
+   "candidatesTokenCount": 317,
+   "totalTokenCount": 3034,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2717
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "CVUwa-CNMfCD1sgP6fXxiAs"
+ }
+}

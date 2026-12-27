@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-06-18",
+  "2027-06-19",
+  "2027-06-20",
+  "2027-06-21",
+  "2027-06-22",
+  "2027-06-23",
+  "2027-06-24",
+  "2027-06-25"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-06-18 (18 juni, Leontius)\n1. [fr] S'il pleut la veille saint Gervais Pour les bleds c'est signe mauvais, Car d'iceux la tierce partie Est ordinairement périe, A cause que par trente jours Le temps humide aura son cours; Que si tel jour estoit serain, Qu'on s'assure d'avoir du grain. || Om det regnar kvällen före S:t Gervasius / är det ett dåligt tecken för säden, / för en tredjedel av den / går vanligtvis förlorad, / eftersom det fuktiga vädret / får hålla på i trettio dagar; / men om den dagen vore klar / kan man vara säker på att få säd.\n2. [de] Hat vor Sanct Vit Der Wein abgeblüht, So bringt er ein schön Weinjahr mit. || Har vinet blommat ut före Sankt Vitus, så för det med sig ett vackert vinår. (hör till 15 juni, Vitus)\n3. [de] Die Nachtigall singt nur bis Vitustag, || Näktergalen sjunger bara till Vitus dag, (hör till 15 juni, Vitus)\n4. [de] Wer die Gerste säet auf Sanct Vit, Ist sie mit sammt dem Sacke quitt. || Den som sår kornet på Sankt Vitus, han blir av med det, säcken och allt. (hör till 15 juni, Vitus)\n5. [de] Brachmonds Brach und Augusts Rohr gibt das beste Korn im Flor (Flur). || Trädan i juni och plöjningen i augusti ger den bästa säden på fältet.\n6. Kall sommar gör varm lada.\n7. [de] Der Sommer ist ein herber Bauer, er macht den Weibern die Milch gern sauer. || Sommaren är en barsk bonde, han gör gärna kvinnornas mjölk sur.\n8. Hönorna bada sig i sanden och kycklingarna pipa mycket;\n\nDag 2027-06-19 (19 juni, Gervasius)\n1. [fr] Quant il pleut à la saint Gervais, Il pleut quarante jours après. || När det regnar på S:t Gervasius dag / regnar det fyrtio dagar efteråt.\n2. [en] The birds are silent on St Tychon's day. || Fåglarna tystnar på S:t Tichons dag. (hör till 16 juni, Justina)\n3. [en] It never clouds up in a June night for a rain. || Det mulnar aldrig till regn en junikväll.\n4. [en] When it is the hottest in June, it will be the coldest in the next February at corresponding days. || När det är som hetast i juni blir det som kallast nästa februari på motsvarande dagar.\n5. [fr] C'est le mois de Juin Qui fait le foin. || Det är juni månad som gör höet.\n6. Frosten kunde även ta rågen om sommaren när de så kallade järnnätterna kom, när rågen strax gått i ax.\n7. [pl] Deszcz we żniwa, płacz przy obiedzie, śmiech w kościele — niepotrzebne. || Regn under skörden, gråt vid middagen, skratt i kyrkan — onödiga.\n8. När ugglan tidigare på aftonen än vanligt flyger ut och tjuter ängsligt, blir ruskväder.\n\nDag 2027-06-20 (20 juni)\n1. [de] An der Vigilie (dem Vorabend) von St. Johannis regnet es alle Jahre, || På vigilian (aftonen) före S:t Johannes regnar det varje år, (hör till 23 juni, Midsommarafton)\n2. Så djupt som regnet gick åttonde veckan, så djupt gick torken på midsommar.\n3. [en] When the bramble blossoms early in June, an early harvest is expected. || När björnbärsbusken blommar tidigt i juni väntar man en tidig skörd.\n4. [de] Tritt im Juni Regen ein, wird's draussen nass und schmuzig sein. || Kommer regn i juni, blir det vått och smutsigt ute.\n5. [en] Wheat or barley 'll shoot in June If they bain't no higher 'n a spoon. || Vete eller korn går i ax i juni, även om de inte är högre än en sked.\n6. Sommaren föder, vintern öder.\n7. [de] Heisser Sommer, guter Wein. || Het sommar, gott vin.\n8. Är gården kring solen eller månen deremot tunn och liksom genomskinlig och snart klarnar bort, så blir vackert väder.\n\nDag 2027-06-21 (21 juni, Albanus)\n1. Fyra dagar före och efter sommarsolståndet angifva den rådande väderleken ända till Michaeli.\n2. Sådan väderleken är på midsommardagen blir den under hösten, sade man förr. (hör till 24 juni, Midsommardagen)\n3. [da] Ved Sankte Hans kan Bonden saa trøstelig lé, og dog er det skjult, hvad hans Høst vil té. R. 739. || Vid midsommar kan bonden så tröstligt le, och ändå är det dolt vad hans skörd vill bli. R. 739. (hör till 24 juni, Midsommardagen)\n4. [de] wenn um Johanni viele Schmetterlinge fliegen, es im nächsten Jahre viele Raupen giebt || om det flyger många fjärilar kring midsommar, så blir det många larver nästa år (hör till 24 juni, Midsommardagen)\n5. [de] Zu Johanni klein der Rhein, Giebt's sauren Wein. || Är Rhen liten till midsommar, blir det surt vin. (hör till 24 juni, Midsommardagen)\n6. [de] Vor Johannesdag helt de Busch Schûer, na Johannesdag nich. || Före midsommardagen håller busken undan en skur, efter midsommardagen inte. (hör till 24 juni, Midsommardagen)\n7. [pl] Czasem bywa świętojanka Wisła brzegom swym tyranka. || Ibland gör midsommarfloden Wisła till en tyrann mot sina stränder. (hör till 24 juni, Midsommardagen)\n8. När ljusen brinna dåligt och visa färgade ringar kring lågan, blir nederbörd.\n\nDag 2027-06-22 (22 juni, Paulinus)\n1. Solståndsregn är vanligen långvarigt.\n2. Sådant väder som det är fyrai dagar föres och fyra dagar efter midsommar, sådant skulle det bli i fyra veckor framåt. (hör till 24 juni, Midsommardagen)\n3. [is] ef mjög rignir á Jónsmessu, minkun gróða gegnir þessu. || om det regnar mycket på Jonsmässan (midsommar), möter minskad gröda detta. (hör till 24 juni, Midsommardagen)\n4. [de] — es giebt keinen Salatsamen. || — det blir inget salladsfrö. (hör till 24 juni, Midsommardagen)\n5. [nl] Wanneer Johannes is geboren, Is 't lengen der dagen verloren. || När Johannes är född är dagarnas längande förlorat. (hör till 24 juni, Midsommardagen)\n6. [de] Wenn die Johannis-würmchen ungewöhnlich leuchten und glänzen, kann man sicher auf schönes Wetter rechnen. Lassen sie sich bis zum Johannistage nicht sehen, so ist das ein Zeichen kalter unfreundlicher Witterung. || När lysmaskarna lyser och glänser ovanligt kan man säkert räkna med vackert väder. Visar de sig inte före midsommar är det ett tecken på kall och otrevlig väderlek. (hör till 24 juni, Midsommardagen)\n7. [pl] Święty Janie głuchy na kukanie. || Vid S:t Johannes döv för gökens rop. (hör till 24 juni, Midsommardagen)\n8. [de] Johannisblut thut immer gut, Margarethenblut thut selten gut || Midsommarblom gör alltid gott, Margaretablom gör sällan gott (hör till 24 juni, Midsommardagen)\n\nDag 2027-06-23 (23 juni, Midsommarafton)\n1. [en] If it rains on Midsummer Eve, the filberts will be spoiled. || Regnar det på midsommarafton blir hasselnötterna fördärvade.\n2. När göken vänder igen att gala om Johannistid, begynner bittida frysa om hösten. (hör till 24 juni, Midsommardagen)\n3. Man kan aldrig få nog regn före midsommar. (hör till 24 juni, Midsommardagen)\n4. [de] Wenn der Kukuk lange nach Johanni schrei't, Bringt er Mißwachs und theure Zeit, || Om göken gal länge efter midsommar, bringar han missväxt och dyr tid, (hör till 24 juni, Midsommardagen)\n5. [de] Wenn's am Johannistag' regnet, wachsen Mäuse in einem Bündel Stroh, das man in den Rhein wirft. || Om det regnar på midsommardagen växer det möss i en kärve halm som man kastar i Rhen. (hör till 24 juni, Midsommardagen)\n6. [pl] Gdy się deszcz w święto Jana opuści obfity, po nim w kilka dni, wierz mi, bywa pozbyty. || När ett rikligt regn faller på S:t Johannes, så är det, tro mig, borta några dagar efter. (hör till 24 juni, Midsommardagen)\n7. [en] Cut your thistles before St. John, You will have two instead of one. || Hugger du dina tistlar före Johannes döparens dag får du två i stället för en. (hör till 24 juni, Midsommardagen)\n8. [fr] Saint Jean doit une averse ; S'il ne la paye pas Saint Pierre la doit. || Johannes döparen är skyldig en skur; om han inte betalar den, är S:t Petrus skyldig den. (hör till 24 juni, Midsommardagen)\n\nDag 2027-06-24 (24 juni, Midsommardagen)\n1. Regn midsommartiden är alltid långvarigt.\n2. Om det finnes smultron vid midsommartid, så kommer »Olle med bulle».\n3. Bed om regn före midsommar: efteråt kommer det nog din bön förutan!\n4. [de] Ist Sanct Johannis zu Sonnenwendetag heiter, so giebt es viel Haselnüsse. und die Wiegen werden theuer, || Är Sankt Johannes på solståndsdagen klar, så blir det mycket hasselnötter, och vaggorna blir dyra,\n5. [de] Nâ Johannesdag dreit sek det Lâf up'n Bâme un 't Hâr up der Kau. || Efter midsommardagen vänder sig lövet på trädet och håret på kon.\n6. [pl] Jak się na św. Jana rozpada, to też pada nielada. || När det börjar regna på S:t Johannes, så regnar det ordentligt.\n7. [fr] Déshabillez vous pour la Saint Jean, Et le lendemain Reprenez vos vêtements. || Klä av er till midsommar, och dagen därpå ta på er kläderna igen.\n8. [de] Wer Theekräuter sammelt nach Johanni, Der macht sich vergebens Müh'. || Den som samlar teörter efter midsommar, han gör sig förgäves möda.\n\nDag 2027-06-25 (25 juni)\n1. Torrt väder ger dålig sommar. (hör till 24 juni, Midsommardagen)\n2. \" Bliver frost midsommarnatten, då får kronan betala gårdsskatten \". (hör till 24 juni, Midsommardagen)\n3. [de] Regnet's Sanct Johann in's Laub, So wird die Buche taub. || Regnar det på Sankt Johannes i lövverket, så blir boken ofruktsam. (hör till 24 juni, Midsommardagen)\n4. [de] Wenn bis Johanni kein Regen fällt, ist's um den Weinstock wohl bestellt. || Om inget regn faller före midsommar, är det väl beställt med vinstocken. (hör till 24 juni, Midsommardagen)\n5. [pl] Gdy święty Jan łąki rosi, to chłop siano kosi, suszy, zwozi, a czasami i z wody wynosi. || När S:t Johannes daggar ängarna, så slår bonden hö, torkar det, kör hem det, och ibland bär han det också upp ur vattnet. (hör till 24 juni, Midsommardagen)\n6. [en] Never rued the man That laid in his fuel before St. John. || Aldrig ångrade sig den man som lade in sin ved före Johannes döparens dag. (hör till 24 juni, Midsommardagen)\n7. [pl] Od św. Jana do św. Michała ciągle błoto. || Från S:t Johannes till S:t Mikael ständigt lera. (hör till 24 juni, Midsommardagen)\n8. När holmar i sjön synas närmare än de äro, bebådas regn."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-06-18\",\n      \"order\": [1, 6, 5, 8, 7, 2, 4, 3],\n      \"unfit\": [8, 7, 2, 4, 3]\n    },\n    {\n      \"date\": \"2027-06-19\",\n      \"order\": [1, 5, 3, 4, 8, 7, 6, 2],\n      \"unfit\": [7, 6, 2]\n    },\n    {\n      \"date\": \"2027-06-20\",\n      \"order\": [2, 3, 5, 7, 4, 8, 6, 1],\n      \"unfit\": [6, 1]\n    },\n    {\n      \"date\": \"2027-06-21\",\n      \"order\": [1, 6, 4, 5, 8, 3, 2, 7],\n      \"unfit\": [2, 7]\n    },\n    {\n      \"date\": \"2027-06-22\",\n      \"order\": [1, 2, 6, 5, 8, 3, 7, 4],\n      \"unfit\": [7, 4]\n    },\n    {\n      \"date\": \"2027-06-23\",\n      \"order\": [1, 3, 2, 4, 8, 6, 7, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-06-24\",\n      \"order\": [1, 3, 6, 4, 7, 8, 5, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-06-25\",\n      \"order\": [8, 1, 4, 7, 3, 5, 2, 6],\n      \"unfit\": [2, 6]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vUNU+nJt9vWFVqurL88zxf8wS7Y07eZaa8Ogn+uWUYYjmtw0Vb3+G6aeMICbiSUYtvas6GjonPrzlwF7MAnNJcjv3yElwWR+JSTILkekpchY5F83Eh+0rLClDXN/ulKPsaJ9raZ8/DE11jdjARVjcez76nYdz6dpzkik+/PQvTKNUlVTWS/uitSkcNdJ+x5Q2UKGgQHJYnELKmAxpSK479Uijpisg="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3628,
+   "candidatesTokenCount": 530,
+   "totalTokenCount": 4158,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3628
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "tFQwa4SVNJiwytMP1fCUiAk"
+ }
+}

@@ -21,6 +21,7 @@ saying:den-ix-tag-bedeut-gluck-an-c7705f
     :hasText "Den.ix.tag/bedeüt glück an schaffen"@de ;
     :swedishText "Den nionde dagen: betyder lycka med fåren"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Nionde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

@@ -21,6 +21,7 @@ saying:den-xi-tag-so-wirt-vil-da82c2
     :hasText "Den.xi.tag/so wirt vil nebel das jar vnnd gewonlich sterbendt."@de ;
     :swedishText "Den elfte dagen: då blir det mycket dimma det året och vanligen farsot."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Elfte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

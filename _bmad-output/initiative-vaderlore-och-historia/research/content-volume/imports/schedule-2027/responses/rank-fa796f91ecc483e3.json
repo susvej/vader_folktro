@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-06-10",
+  "2027-06-11",
+  "2027-06-12",
+  "2027-06-13",
+  "2027-06-14",
+  "2027-06-15",
+  "2027-06-16",
+  "2027-06-17"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-06-10 (10 juni, Svante)\n1. Regn denna dag gör rågen lång med korta ax.\n2. [de] Regnet's am Margarethentag, Dauert der Regen vierzehn Tag'; || Regnar det på Margaretadagen, varar regnet i fjorton dagar;\n3. [de] Margareth die Wetterfrau, || Margareta, väderkvinnan,\n4. [de] Blüht im Juni der Stock im vollen Licht, (Das heißt im Vollmond,) Große Beeren er verspricht. || Blommar vinstocken i juni i fullt ljus (det vill säga vid fullmåne), lovar han stora bär.\n5. [de] Im Juni greif' zur Sichel. || I juni grip skäran.\n6. När Solen om Sommaren går hel röd, både ned och up, vil Torkan continuera med någon blåst.\n7. [en] New moon far in north in summer, cool weather; in winter, cold. || Nymåne långt i norr om sommaren: svalt väder; om vintern: kallt.\n8. När måsarna flyga till havs, blir det vackert väder.\n\nDag 2027-06-11 (11 juni, Barnabas)\n1. [de] Regnet's auf Sanct Barnabas, Rehren (schwimmen) die Trauben bis in's Faß. || Regnar det på Sankt Barnabas, simmar druvorna ända in i fatet.\n2. [de] Rägnet's am Barnabas (11. Juni), so schwynet der Wy bis i's Fass. || Regnar det på Barnabas (11 juni), så krymper vinet ända ner i fatet.\n3. [la] Barnabae festo tempestas saepe oritur. || På S:t Barnabas fest uppstår ofta oväder.\n4. [fr] A la Saint Barnabé Le seigle perd le pied. || På S:t Barnabas förlorar rågen foten.\n5. [en] Thunder in June signifieth that same year that woods shall be overthrown with winds, and great raging shall be of lions and wolves, and so like of other harmful beasts. || Åska i juni betyder att samma år ska skogar fällas av vindar, och lejon och vargar ska rasa svårt, och likaså andra skadliga djur.\n6. När 'vindspofven' skriker mycket på sommaren, blir regn.\n7. [de] Den Sommer maut alles wassen. || Om sommaren måste allting växa.\n8. Därifrån varifrån vinden blåste tre dagar efter vändagen, skulle det blåsa ifrån hela våren.\n\nDag 2027-06-12 (12 juni, Eskil)\n1. \" Eskil-regn \" ansågs skadligt, ty detta regn stoppade växtligheten.\n2. [fr] Lorsqu'il pleut à la Saint Barnabé, Il n'y a d'avoine partout où on a semé. || När det regnar på S:t Barnabas, blir det ingen havre någonstans där man har sått. (hör till 11 juni, Barnabas)\n3. [it] Se piöv la matina de San Barnabà L'öa bianca töta la va, E se'l piöv de matina a sera, La seguasta la bianca e po la nera || Om det regnar på S:t Barnabas morgon, går alla de vita druvorna förlorade, och om det regnar från morgon till kväll, följer den vita och sedan den svarta (hör till 11 juni, Barnabas)\n4. [en] On St. Barnabas' Day The sun is come to stay. || På S:t Barnabas dag har solen kommit för att stanna. (hör till 11 juni, Barnabas)\n5. [de] Ein dürrer Brachmonat bringt ein unfruchtbares Jahr; || En torr juni bringar ett ofruktbart år;\n6. Går solen ned klar, torsdagskvällen (under sommarn), blir det en veckas solväder.\n7. [de] Der Tag wächst zum Hahnenfuss. || Dagen växer med en hanefot.\n8. Om katten slickade tassen och tog över örat: Ombyte i väderleken.\n\nDag 2027-06-13 (13 juni)\n1. Efter rof-Eskil (rofsådd) komma jernnätter; nätterna till den 14—18:de tändas rishögar å gärdena mot frost. (hör till 12 juni, Eskil)\n2. [fr] Blés fleuris à la Saint Barnabé, Présage d'abondance et de qualité. || Vete i blom på S:t Barnabas, förebud om överflöd och kvalitet. (hör till 11 juni, Barnabas)\n3. [de] Sanct Barnabas nimmer die Sichel vergaß, Hat den längsten Tag und das längste Gras. || Sankt Barnabas glömde aldrig skäran, har den längsta dagen och det längsta gräset. (hör till 11 juni, Barnabas)\n4. [de] Hungersnoth kommt zu Kahn in die Lombardei. || Hungersnöden kommer med båt till Lombardiet.\n5. [de] Auf den Juni kommt es an, ob die Ernte soll bestahn. || På juni beror det om skörden ska bestå.\n6. Så varmt som det har varit nu i slåttan i år, skall det bli så kallt i vinter, så blir det kallt. När det är så varmt på sommaren, så 'pläar' (brukar) det bli lika många frostgrader på vintern, som det har varit värmegrader på sommaren.\n7. [en] A mild, wet winter always follows an unproductive summer. || En mild, våt vinter följer alltid på en ofruktbar sommar.\n8. När ljusen brinna klart och glöden tindra i spiseln, blir kallt och klart.\n\nDag 2027-06-14 (14 juni)\n1. Är vädret klart H. Lekamen dag, den 15 Juni, det betyder et godt år. (hör till 15 juni, Vitus)\n2. [de] Wenn's am Tage von St. Vitus regnet, geht die Hälfte der Trauben verloren, || Om det regnar på S:t Vitus dag, går hälften av druvorna förlorad, (hör till 15 juni, Vitus)\n3. [pl] Na św. Wita jaskółka zawita. || På S:t Vitus kommer svalan på besök. (hör till 15 juni, Vitus)\n4. [de] Sünt Vijt sünt de Dêrens de Stöfkens (Feuerkieker) quît, un um Sünt Jan (24. Juni) denn faten se ol wer an. || På S:t Vitus blir pigorna av med fotvärmarna, och kring Johannes (24 juni) tar de alla i dem igen. (hör till 15 juni, Vitus)\n5. [de] Brachmond (Juni) nass, leert Scheuer und Fass. || Våt juni tömmer lada och fat.\n6. Man sade: \"När göken gal i såta, då må folket gråta.\" såta = höstack. Det var inte bra att göken stannade så länge, det kunde betyda missväxt eller för mycket nederbörd under sommaren e.t.c.\n7. [nl] Veel zon, veel hooijen. || Mycket sol, mycket höbärgning.\n8. Snön kommer från vintergatan, och om våren kan man se på den, om der finnes mera qvar, som skall ned.\n\nDag 2027-06-15 (15 juni, Vitus)\n1. När Viti tid regnar, blir fruktbart år.\n2. [en] If St. Vitus day (15th of June) be rainy weather, It will rain for thirty days together. || Är det regnväder på S:t Vitus dag (15 juni), / regnar det i trettio dagar i sträck.\n3. [fr] S'il pleut le jour de Saint Cyr, Le vin diminue jusqu'à la tire. || Om det regnar på S:t Cyricus dag, minskar vinet ända till tappningen.\n4. [pl] Na św. Wita zboże zakwita. || På S:t Vitus blommar säden.\n5. [de] Der Juni hat die lieblichsten Thaue satt. || Juni har gott om de ljuvligaste daggfallen.\n6. Förekomst av mjöldrygor \" boxhorn \" ansågs dock bero av okänlig väderlek under blomningstiden \" rykningen \", inträdde under denna lungt väder med stark solhetta sades det att rågen \" rann \", vilket i sin tur framkallade \" boxhorn \".\n7. [en] Five changes of the moon in one month denotes cool weather in summer and cold in winter. || Fem månskiften på en månad betyder svalt väder om sommaren och kallt om vintern.\n8. Då tuppen gol kl. 2 på natten blev det snö\n\nDag 2027-06-16 (16 juni, Justina)\n1. Den 16:de - Vitusdagen medför vanligen regn.\n2. [de] Ein Tag nach St. Vit giebt acht Tage nach Michaeli, || En dag efter S:t Vitus ger åtta dagar efter Mikaelsdagen,\n3. [de] Vit bringt die Fliegen mit. || Vitus för flugorna med sig. (hör till 15 juni, Vitus)\n4. [de] Pflanze Kohl Viti. || Plantera kål på Vitus. (hör till 15 juni, Vitus)\n5. [fr] Pluie de Juin n'est que fumée. || Regn i juni är bara rök.\n6. Kommer så sädesknäppen med stark värme och solsken, så torkar kärnan ihop, säden blir \"Bråmårven\" (brådmogen) med mycken slösäd vid tröskningen.\n7. [de] Der Sommer hat auch kalte Tage. || Sommaren har också kalla dagar.\n8. de bådade vackert väder om de sågs flyga högt.\n\nDag 2027-06-17 (17 juni, Botolf)\n1. Botolfsregn ger skörd som är bättre än kungens stora guldstycke.\n2. [pl] Deszcz na Wita, źle z jęczmiony, źle na żyta; a gdy jeszcze Chrzciciel skropi, już ich wtedy nikt nie skopi. || Regn på Vitus, illa för kornet, illa för rågen; och när Johannes döparen också stänker, så är det ingen som slår dem. (hör till 15 juni, Vitus)\n3. [de] St. Veit, Legt sich das Blatt auf die Seit'. || S:t Vitus, lägger sig bladet på sidan. (hör till 15 juni, Vitus)\n4. [de] Wer den Lein säet nach Sanct Vit, Geht der Saat quitt; Wer ihn säet vor Medar, Der ist ein Narr. || Den som sår linet efter Sankt Vitus, blir av med sådden; den som sår det före Medardus, han är en narr. (hör till 15 juni, Vitus)\n5. [pl] Mokry czerwiec, chłodny maj — wszystkim gburom prawy raj. || Våt juni, sval maj — för alla bönder ett rätt paradis.\n6. Den visar ända fram till midsommar. Är där vita fläckar blir där kallt och frost ända fram till midsommar, men är där långt emellan de vita fläckarna blir det en blid vinter.\n7. [de] Sommerregen trifft nur eine Gegend || Sommarregn träffar bara en trakt\n8. Sådant väder som det var på denna dag, sådant skulle det bli hela vintern."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-06-10\",\n      \"order\": [1, 6, 8, 4, 7, 2, 5, 3],\n      \"unfit\": [5, 3]\n    },\n    {\n      \"date\": \"2027-06-11\",\n      \"order\": [3, 1, 2, 4, 6, 8, 5, 7],\n      \"unfit\": [5, 7]\n    },\n    {\n      \"date\": \"2027-06-12\",\n      \"order\": [1, 5, 6, 8, 4, 3, 2, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-06-13\",\n      \"order\": [1, 5, 6, 7, 3, 2, 8, 4],\n      \"unfit\": [8, 4]\n    },\n    {\n      \"date\": \"2027-06-14\",\n      \"order\": [5, 7, 6, 1, 4, 2, 3, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-06-15\",\n      \"order\": [1, 2, 4, 3, 5, 7, 6, 8],\n      \"unfit\": [6, 8]\n    },\n    {\n      \"date\": \"2027-06-16\",\n      \"order\": [1, 2, 5, 3, 4, 7, 6, 8],\n      \"unfit\": [6, 8]\n    },\n    {\n      \"date\": \"2027-06-17\",\n      \"order\": [1, 5, 4, 7, 3, 2, 8, 6],\n      \"unfit\": [8, 6]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3twzsVX6z2C5A/nR4zvzC4XVLXFJCoRiYi+3nveSJS5N5ztZ9JRvbyJ5h5aJEnLTh/ibtimfHVkkic2tiSljUdSjGESPC1/eBOzEkaxHUMBGO6mpLoBelVlc4DVtVX32ERNLyq5QysjSpWAPIzq83LQwMXkZng7wsdMyggcr9952knm7x4Zn1v6RqulPivbN9KADJq6Yir7clHOWB41fdwxHz/Pzg=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3193,
+   "candidatesTokenCount": 518,
+   "totalTokenCount": 3711,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3193
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "sVQwa4TSA4jviLMPndiN2AQ"
+ }
+}

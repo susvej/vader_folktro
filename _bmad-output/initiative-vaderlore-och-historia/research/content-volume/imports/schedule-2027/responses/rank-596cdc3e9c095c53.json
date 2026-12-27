@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-08-05",
+  "2027-08-06",
+  "2027-08-07",
+  "2027-08-08",
+  "2027-08-09",
+  "2027-08-10",
+  "2027-08-11",
+  "2027-08-12"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-08-05 (5 augusti, Dominicus)\n1. [de] Wenn's an Oswald regnet, wird's Getreide theuer und wenn alle Berge voll Mehl wären. || Om det regnar på Oswald, blir säden dyr, även om alla berg vore fulla av mjöl.\n2. [de] Wenn der Erlöser kommt, so halte die Handschuhe bereit. || När Frälsaren kommer, så håll handskarna redo. (hör till 6 augusti, Sixtus)\n3. Man räknade med att skörden av säden skulle infalla under loppet av Augusti månad, om det var torr och klar väderlek (värakt) var det regnig väderlek (vätår) kunde skörden fördröjas tu l September månad.\n4. [en] When the dew is heavy in August the weather generally remains fair. || När daggen är tung i augusti förblir vädret i allmänhet vackert.\n5. [de] Im August vertrocknen die Setzlinge; || I augusti torkar plantorna bort;\n6. [de] Donnert's in der Hopfenzeit, macht's für das keine Freud'; aber wie Pfropfen wird ein ander Jahr der Hopfen. || Åskar det i humletiden, ger det ingen glädje för den; men ett annat år blir humlen som proppar.\n7. När bergesvalan komme fram, vänte vi regn.\n8. När stjernorna häftigt tindra och tyckas likasom skulle de falla af himmelen, blir stort oväder.\n\nDag 2027-08-06 (6 augusti, Sixtus)\n1. [la] In Sixti festo venti validi memor esto, Si sit nulla quies, farra valere scies. || På Sixtus fest kom ihåg starka vindar; råder ingen stillhet, ska du veta att spannmålen trivs.\n2. [es] San Transfiguratio qual es el dia tal es el año || Kristi förklaring, som dagen är, så är året\n3. Vindarne äro ganska föränderliga, samt åsk- och regnväder vanligt.\n4. [en] Observe on what day in August the first heavy fog occurs, and you may expect a hard frost on the same day in October. || Iaktta vilken dag i augusti den första tjocka dimman kommer, så kan du vänta en hård frost samma dag i oktober.\n5. [de] Vor Augustkoth und Maistaub behüte uns Gott. || För augustismuts och majdamm bevare oss Gud.\n6. [en] Lightning in the North in summer is a sign of heat. || Blixt i norr om sommaren är ett tecken på hetta.\n7. Om katten vill hålla sig i spisen å är lung å sömnig, så väntar han oväder.\n8. Likaså när trollhätte strömmar hördes.\n\nDag 2027-08-07 (7 augusti, Donatus)\n1. [it] L'acqui di san Gaitanu Arrifrescanu lu chianu : L'acqui di l'Assunzioni (August 15) Pigghiatili ca su boni. || S:t Cajetanus regn svalkar slätten: regnet på Marie himmelsfärd (15 augusti), ta emot det, för det är gott.\n2. om det är mycke varmt några dagar då, så säger man Larsmässevärme. (hör till 10 augusti, Larsmäss)\n3. [is] Klárt veður á Laurentiusmessu (10. Jul.) merkir kaldan vetur; en ef þykkviðri er, boöar þaö vetur votsaman. || Klart väder på Laurentiusmässan (10 juli) betyder kall vinter; men om det är mulet, förebådar det en våt vinter. (hör till 10 augusti, Larsmäss)\n4. [de] Ist der Lorenz gut und fein, wird es auch die Traube sein. || Är Lars god och fin, blir druvan det också. (hör till 10 augusti, Larsmäss)\n5. [de] Laurensi, suchs Pelsi. || Lars, leta fram pälsen. (hör till 10 augusti, Larsmäss)\n6. [en] Two currents of clouds indicate approaching rain, and in summer thunder. || Två molnströmmar tyder på annalkande regn, och om sommaren åska.\n7. Om han mitt vthi swart är Tå få wij wist itt smuckt Wädr.\n8. Deremot under våtår blev det mjöldrygor och dessa kunde ställa till mycket obehag\n\nDag 2027-08-08 (8 augusti)\n1. Så talar de om Larsmäss torken. (hör till 10 augusti, Larsmäss)\n2. Om vintergatan var klumpig på L. skulle det bli sträng vinter, var den slätt och jämn blivinter. (hör till 10 augusti, Larsmäss)\n3. [de] wenn am Laurentiustage auf vorhergegangenen Sonnenschein Regen folgt, es vielen und guten Wein gebe. || om det på Laurentiusdagen följer regn på föregående solsken, blir det mycket och gott vin. (hör till 10 augusti, Larsmäss)\n4. [fr] S'il pleut à la Saint Laurent, La pluie est encore à temps : Mais à la Saint Barthélemy Tout le monde en fait fi. || Om det regnar på S:t Lars, kommer regnet ännu i tid: men på S:t Bartolomeus fnyser alla åt det. (hör till 10 augusti, Larsmäss)\n5. [de] Der August ist der Kochmonat. || Augusti är kokmånaden.\n6. [de] Won en sich af't Hîwt trit. || När man trampar sig på huvudet.\n7. Skijner han bleek skalt tu förstå Tå skole wij wist myckit Regn få.\n8. Men språng de i lä för regnet troddes att de förutsåg snart blivande vackert väder.\n\nDag 2027-08-09 (9 augusti, Romanus)\n1. Den 9—10, 10—11 och 11—12 äro jernnätter, (frostnätter).\n2. Kall Larsmessa, god höst, och tvärt om. (hör till 10 augusti, Larsmäss)\n3. Efter Larsmessa växa träden ej mera. (hör till 10 augusti, Larsmäss)\n4. [de] Sankt Loarenz will a G'wenz1, hat e koa's (keins), aft (so) macht er oa's (eins). || S:t Lars vill ha ett väderombyte; har han inget, så gör han ett. (hör till 10 augusti, Larsmäss)\n5. [eu] Jaun done Laurenti Escu bate-an-euria, beste-an-ilinti || Efter S:t Laurentius ena dagen regn, nästa dag mjöldagg (hör till 10 augusti, Larsmäss)\n6. [de] Gut Wetter, das kommt über Nacht, hat's im Sommer nie weit gebracht. || Vackert väder som kommer över natten har aldrig kommit långt om sommaren.\n7. om vid räfsandet hände att två räfsor fastnade i varandra, skulle det bli regnväder\n8. Haren skriker då det blir ombyte på väder.\n\nDag 2027-08-10 (10 augusti, Larsmäss)\n1. Men om det var vackert på sjusovare och regnigt på Larsmässan så sade de att det skulle regna ända till Agapetus\n2. Efter larsmäss skulle de titta efter torken i nol. Före larsmäss skulle de titta i väster.\n3. Syns då en molnvägg före Larsmäss, säger den vind, efter Larsmäss ger klara vind.\n4. [nl] Wanneer Sint Lourens het hoofd goed staat, zal het wij mooi weêr houden. (Zie HOOFD.) || När Sankt Lars är vid gott lynne ska vi få behålla vackert väder. (Se HOOFD.)\n5. [de] Sanct Lorenz (10. August) erster Herbsttag || S:t Lars (10 augusti), första höstdagen\n6. [en] mammillate cumulus from the southeast indicate thunderstorms || mammatusformade stackmoln från sydost tyder på åskväder\n7. Om det hördes en stark susning i telegraf o telefontrådar blev det snart nederbörd.\n8. farmor hade känt i sina ben, att det snart blir regn.\n\nDag 2027-08-11 (11 augusti, Susanna)\n1. Laurentius vacker betyder god höst. (hör till 10 augusti, Larsmäss)\n2. Var det regn Larsmässodagen dugde ej blåbären sedan. (hör till 10 augusti, Larsmäss)\n3. Efter Larsmässdagen skulle man ej bada i öppna sjön, \"ty den dagen kastade Lars sten i vattnet.\" (hör till 10 augusti, Larsmäss)\n4. [nl] Sint Lourens hangt den regen op de haag. (Zie HAAG.) || Sankt Lars hänger upp regnet på häcken. (Se HAAG.) (hör till 10 augusti, Larsmäss)\n5. [de] Nô em Laurenzi schlîd et nimi än. || Efter Lars slår det inte längre ned. (hör till 10 augusti, Larsmäss)\n6. [en] In summer low cumulus clouds moving from the south in the morning are quite often followed by showers in the afternoon. || Om sommaren följs låga stackmoln som rör sig från söder på morgonen ganska ofta av skurar på eftermiddagen.\n7. 'Giktbrutna personer äro lefvande väderspåmän.'\n8. När nattskärran skriker, bådar hon regn.\n\nDag 2027-08-12 (12 augusti, Klara)\n1. Regnar det Klara, skall det länge vara '.\n2. Larsmäso efter den dagen skulle man se i Öster efter vackert väder. (hör till 10 augusti, Larsmäss)\n3. [de] Sanct Laurenz bringt eine Helle oder Spreng (Regen); || Sankt Lars bringar en uppklarning eller ett stänk (regn); (hör till 10 augusti, Larsmäss)\n4. [de] Findet man indessen am Laurentiustage (10. August) oder am Bartholomäustage (24. August) bereits reife Trauben, so rechnet man in allen deutschen Weinländern auf einen guten Herbst. || Finner man dock redan mogna druvor på Laurentiusdagen (10 augusti) eller på Bartolomeusdagen (24 augusti), så räknar man i alla tyska vinländer med en god höst. (hör till 10 augusti, Larsmäss)\n5. [it] El sù d'Agost L'ingana la massera el pret e l'ost || Augustisolen bedrar hushållerskan, prästen och värdshusvärden\n6. [de] Auf einen nassen Sommer fürwahr folget Theuerung im nächsten Jahr. || På en våt sommer följer sannerligen dyrtid nästa år.\n7. Rodnar det kring ett sår blir det gott väder.\n8. Gnistor ur skorstenen betyder att det blir omslag i väderleken."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-08-05\",\n      \"order\": [1, 4, 7, 8, 6, 2, 5, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-08-06\",\n      \"order\": [1, 2, 4, 6, 5, 7, 3, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-08-07\",\n      \"order\": [1, 6, 4, 5, 3, 2, 7, 8],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-08-08\",\n      \"order\": [4, 3, 1, 2, 5, 7, 8, 6],\n      \"unfit\": [6, 7, 8]\n    },\n    {\n      \"date\": \"2027-08-09\",\n      \"order\": [1, 2, 3, 4, 6, 8, 7, 5],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-08-10\",\n      \"order\": [1, 3, 2, 4, 5, 6, 7, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-08-11\",\n      \"order\": [1, 2, 3, 5, 8, 6, 4, 7],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-08-12\",\n      \"order\": [1, 2, 3, 6, 5, 8, 4, 7],\n      \"unfit\": []\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vn17fT4PiZMRvYmZIxIVP4xaCHCY4jmWxzqRsOmY38x0B7ahh3bKuVwvtwEV6qZ/CCIMkRwJgvjcjCvBeid/EnpeZh9Wsb8UslXdEsZdwmqgdKXaykllR/BrR/qRwxW2tIteLYVb+NCo9z6eUxzzIh0ovPNRYxAFn4BmW7nmSPCvBmCgyJ0QoaRbYTcFuhrem5vqlb3enfUpu0aNWis4ugJf9K4yI="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3066,
+   "candidatesTokenCount": 502,
+   "totalTokenCount": 3568,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3066
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "zFQwa6fVEfqDytMPuc7quQI"
+ }
+}

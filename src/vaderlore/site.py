@@ -694,6 +694,7 @@ class Site:
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
         body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}" + self.dl([
+            ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
             ("Dag", self.calendar_day(saying)),

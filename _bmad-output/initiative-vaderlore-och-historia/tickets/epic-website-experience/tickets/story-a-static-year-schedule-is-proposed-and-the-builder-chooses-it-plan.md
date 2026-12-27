@@ -3,14 +3,14 @@ title: 'A static year schedule is proposed and the builder chooses it'
 type: feature
 ticket: '2'
 created: '2026-12-26'
-status: in-progress
+status: built
 baseline_revision: '0943e3174eae956460ff72648c7ade5933c56379'
 route: full
 route_source: auto
 risk: medium
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-och-historia/project-brief.md
@@ -58,6 +58,8 @@ context:
 | FR-CNT-10 | Unscheduled day | lookup for a date with no slot | a fallback saying from the corpus, the same one each time for that date | No error expected |
 | NFR-UX-02 | One day only | lookup for a date | that date's items only | No error expected |
 
+**Decisions (owner, 2026-12-26, during the build):** the schedule is stored a month at a time, January first, and the check asks for every date of a stored month only (this replaces "365 slots" in NFR-OPS-01 until the last month is stored). In the same build: one saying removed, three parent motifs added and a comment on the sayings that count days from Christmas (this lifts "no change to saying or motif files" for these).
+
 </frozen-after-approval>
 
 ## Code Map
@@ -84,8 +86,8 @@ context:
 - [x] `src/vaderlore/check.py` -- a stored year has one slot for each of its dates; no group twice in a year.
 - [x] `src/vaderlore/schedule.py`, `pyproject.toml` -- command `vaderlore-schedule` with `candidates`, `rank` (Gemini, responses saved), `page` (local review page) and `store` (decision file to `graph/schedule/2027.ttl`; refuses undecided days and repeated groups).
 - [x] `tests/test_schedule.py`, `tests/conftest.py` -- every matrix row, with Gemini faked; the small graph drops `schedule/`.
-- [ ] Pilot: rank February; show the owner the result and the cost of a full run. HALT for approval.
-- [ ] Full run and review page. HALT while the owner approves the year; then `store`, check and site build.
+- [x] Pilot: rank February; show the owner the result and the cost of a full run. HALT for approval.
+- [ ] Full run and review page. HALT while the owner approves the year; then `store`, check and site build. (January done; February to December are story 7.7.)
 
 **Acceptance Criteria:**
 - NFR-OPS-01: WHEN the approved schedule is stored, `graph/schedule/2027.ttl` shall hold 365 slots, one per date.
@@ -103,11 +105,22 @@ context:
 - Gemini can also mark a candidate unfit, which puts it last; otherwise it orders only within equal fit, distance and language.
 - The page is a local server that saves each decision to `decisions.json`; it has a button that approves a month's remaining proposals.
 - February pilot: 28 days, 10,695 input and 1,947 output tokens, 0.015 USD; a year about 0.20 USD (0.40 from 2027-01-01).
-- `main` has moved (story 3.8, 134 new `:hasMotif` links to parent motifs, which the schedule will count as groups). To merge before the full run; the owner decides at the pilot.
+- Gemini is now told the own day of a borrowed saying. `main` (story 3.8) is merged; direct members of a parent motif count as a group. 411 tests pass.
+- Full year ranked: 149,202 input and 23,286 output tokens, 0.20 USD; no day's proposal is marked unfit. Waiting for the owner to approve the year on the page.
 
 ## Plan Change Log
 
+2026-12-26: owner's January review. Store per month; `#1d8c9e` removed; parent motifs for Petri stol, Vincentius and Pålsmäss; `:hasSayingComment` on 52 sayings. Saying codes and a warning for unsaved search text added to the review page. The rest of 2027 is approved later, in its own story.
+
 ## Review Triage Log
+
+| Finding | Verdict | Route and evidence |
+|---|---|---|
+| `rank` raised `KeyError` on a removed saying still in `candidates.json` | medium | patched: `Project.candidates` filters; tested |
+| A removed saying or event in a decision broke the whole review page | medium | patched: that day is undecided again; tested |
+| `--approver` could store another name than `agent:susanne` | low | patched: option removed |
+| Fallback saying can be tied to a month, season or movable feast | medium | deferred: the graph holds none of these; noted on story 7.3 |
+| A parent motif's direct member and a child motif's member do not clash | low | rejected: the owner was told only direct members group together |
 
 ## Design Notes
 

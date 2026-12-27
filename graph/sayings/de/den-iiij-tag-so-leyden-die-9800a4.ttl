@@ -21,6 +21,7 @@ saying:den-iiij-tag-so-leyden-die-9800a4
     :hasText "Den.iiij.tag so leyden die iungen die müelich seind"@de ;
     :swedishText "Den fjärde dagen: då lider de unga som har det mödosamt"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Fjärde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-10-24",
+  "2027-10-25",
+  "2027-10-26",
+  "2027-10-27",
+  "2027-10-28",
+  "2027-10-29",
+  "2027-10-30",
+  "2027-10-31"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-10-24 (24 oktober, Evergistus)\n1. Dymmel- veckan fruntimmers-- o frihetsveckan den 24 okt. är det mer ell. mindre ruskväder.\n2. Det skulle inte vara bra, det skulle bli ett dåligt år om göken gol ända fram i oktober månad. (sic!)\n3. [de] Viel Nebel im Herbst — viel Schnee im Winter, oder: ein langer Nachwinter. || Mycket dimma på hösten – mycket snö på vintern, eller: en lång eftervinter.\n4. [de] Ist der October kalt, macht er dem Raupenfrass (des nächsten Jahres) Halt. || Är oktober kall sätter han stopp för (nästa års) larvangrepp.\n5. [fi] Sateheksi syksyruskot, || Till regn höstrodnader,\n6. Om Giäß och änder/ wilde och tamde/ Myckit bada och sigh tilsamman samble Och monga sådana Foglar komma här Jtt wått Wäder förhanden är.\n7. Solregn, det betyder \"tråregn\" — det blir trått om regnet-skurvis, lite var dag en tid.\n8. Om det kommer snö i lövet, så blir det mycken snö på vintern.\n\nDag 2027-10-25 (25 oktober, Krispin)\n1. [fr] Saint Crepin la mort aux mouches. || S:t Crispinus, flugornas död.\n2. [de] Simon und Juda: Ist kein Wind und Regen da, Bringt ihn Sanct Cäcilia. || Simon och Judas: finns det ingen vind och inget regn, bringar Sankta Cecilia det. (hör till 28 oktober, Simon och Judas)\n3. [de] An St. Simeon ruht der Fächer, || På S:t Simeon vilar solfjädern, (hör till 28 oktober, Simon och Judas)\n4. [en] When deer are in gray coat in October, expect a severe winter. || När hjortarna har grå päls i oktober, vänta en sträng vinter.\n5. [fi] Suojaksi syksyiset tuulet, || Till blidväder höstliga vindar,\n6. Om det regnat hela veckan, så blir det åtminstone uppehåll på lördag, för då ska prästen ha torkat sin krage.\n7. När sjön 'bäckar sig', blir det oväder.\n8. liksom högt gående s.k. fjädermoln om sommaren betyder fortsatt vackert väder.\n\nDag 2027-10-26 (26 oktober)\n1. Faller löfvet denna tid, blir vintern tidig och slutar lindrigt. (hör till 28 oktober, Simon och Judas)\n2. [pl] Żółknie w polu wciąż trawa, dla bydełka chudo, nie wesołać to sprawa, idzie Szymon z Judą. || Gräset på fältet gulnar alltjämt, det är magert för boskapen, det är ingen glad sak, Simon och Judas kommer. (hör till 28 oktober, Simon och Judas)\n3. [pl] Na św. Szymona babskie lato kona. || På S:t Simon dör brittsommaren. (hör till 28 oktober, Simon och Judas)\n4. [de] Wenn das Rohr kurze Büschel macht, (Giebt's) viel Schnee und viel Eis. || Om vassen gör korta tofsar, (blir det) mycket snö och mycket is.\n5. [no] Hela høyrer Haustnatti til. || Töväder hör till höstnätterna.\n6. E ny sunna e inte bättre än e gammel nola.\n7. månens horn äro skarpa\n8. Starkt åskväder medför både regn och blåst; åskar det utan blixt, följer dermed blåst. Blixt under klart väder förebådar regn och storm.\n\nDag 2027-10-27 (27 oktober)\n1. Sådan väderleken är mellan Allhelgona och Simon Judas dag, så blir ock sommaren. (hör till 28 oktober, Simon och Judas)\n2. [de] Um Simon Judä Hebt die Peitschen auf, Sucht die Handschuhe hervor, || Kring Simon och Judas, lägg undan piskorna, leta fram handskarna, (hör till 28 oktober, Simon och Judas)\n3. [de] An St. Simon und Juda die Schiffe vor Anker, || På S:t Simon och Judas skeppen för ankar, (hör till 28 oktober, Simon och Judas)\n4. [de] Bezüglich der Schafe behauptet man in Oberösterreich, daß sie, wenn sie sich im October nicht gern eintreiben lassen, viel Schnee verkünden sollen. || Vad gäller fåren påstår man i Oberösterreich att de, om de inte gärna låter sig drivas in i oktober, ska förebåda mycket snö.\n5. [fi] kesällä ei kerkiä, syksyllä on suuret tuulet, || om sommaren hinner man inte, om hösten blåser stora vindar,\n6. När Gröten mon brännas vid, Och Barnet är ej roligt Nattetid, Betyder Rägn' Stormväder och Il.\n7. Sedan hör man hästen springa uppe på land med slamrande stigbyglar och ruska sig, närhelst det stundar sådant väder, som rådde då.\n8. Middagsvilan tröt sist Om åskan gick då och hon stannade i norr så blev vinter.\n\nDag 2027-10-28 (28 oktober, Simon och Judas)\n1. Lindrig köld gör sträng köld i slutet af november.\n2. [en] This day was anciently accounted as certain to be rainy. On St. Jude's Day The oxen may play. || Denna dag ansågs förr säkert bli regnig. På S:t Judas dag kan oxarna leka.\n3. [de] Wenn Simon Judä schaut, so pflanze Bäume, schneide Kraut. || När Simon och Judas tittar på, så plantera träd och skär kål.\n4. [de] Ist October naß und kühl, Milder Winter werden will. || Är oktober våt och sval, vill det bli mild vinter.\n5. [da] Regn i Høst er saa kjær som Vand i et nyt Skib. V. S. O. || Regn om hösten är lika kärt som vatten i ett nytt skepp. V. S. O.\n6. Måndags bleg är hele veggas sveg.\n7. Sådant väder, som på sista torsdagen i fullmånaden (?), sådant hela följande nyet igenom.\n8. Och faller varmt vatten ur sjön, så det blir lågvatten, är de säkra om östanvind.\n\nDag 2027-10-29 (29 oktober)\n1. [de] An Simon Judä fürchtet das Pferd die (gefrornen) Schollen. || På Simon och Judas fruktar hästen de (frusna) jordkokorna. (hör till 28 oktober, Simon och Judas)\n2. [pl] Jak już dzień przyjdzie świętego Szymona i Judy, już to żegnać należy z pól bydło do budy. || När S:t Simon och Judas dag har kommit, då skall boskapen föras från fälten till ladugården. (hör till 28 oktober, Simon och Judas)\n3. [de] Auf St. Simmen (28. Oct.) die Nespeln kimmen. || På S:t Simon (28 okt.) kommer mispeln. (hör till 28 oktober, Simon och Judas)\n4. [de] Fließt Birkensaft um Allerheiligen, Wartet der Winter noch ein Weilchen. || Flödar björksaven kring alla helgons dag, väntar vintern ännu en liten stund. (hör till 1 november, Allhelgonadagen)\n5. [pl] Wszyscy Święci przyniosą albo kobiałkę ciepła albo kobiałkę zimna. || Allhelgona för med sig antingen en korg värme eller en korg kyla. (hör till 1 november, Allhelgonadagen)\n6. Fredag är en herre, allte bättre eller värre.\n7. När Saltsjön är stilla och synes svart i Solgången, följer Storm och Rägn.\n8. Regnar det, när någon begraves, tror man, att han varit elak mot kattor.\n\nDag 2027-10-30 (30 oktober)\n1. Allhelgonadag, Heljemäss, om gott väder då, så ett skriande oväder på Mårtensmäss. (hör till 1 november, Allhelgonadagen)\n2. en bemärkelsedag, för man sade att vinter, med snö, ' stark kyla vid Helgomäss betydde ett besvärligt år det-följande. (hör till 1 november, Allhelgonadagen)\n3. [fr] Tel Toussaint—tel Noel. || Som allhelgona—så jul. (hör till 1 november, Allhelgonadagen)\n4. [de] Kommt vor Allerheiligen Frost, so kommt ein weisser Winter zur Post. || Kommer frost före allhelgona, så kommer en vit vinter med posten. (hör till 1 november, Allhelgonadagen)\n5. [de] Die Nebel gedeihen bei den Heiligen und die Heiligen im Nebel. || Dimmorna trivs vid helgonen och helgonen i dimman. (hör till 1 november, Allhelgonadagen)\n6. När the röde Skyiar på Himmelen stå Om Afftonen när Solen nedergår Then nästa Dagh blifwer gerna skiön Thet gifwer oß Afftonrädna til Löön.\n7. Lite huvudvärk före åska\n8. 'Då harfven ryker och dyngevagnen dryper, så blir den åkerns gröda god.'\n\nDag 2027-10-31 (31 oktober, Qvintinus)\n1. [fr] Le vent soufflera les trois quarts de l'année comme il souffle la veille de la Toussaint. || Vinden kommer att blåsa tre fjärdedelar av året som den blåser på allhelgonaaftonen.\n2. \"När solen skiner på Häljamässedagen (1.nov.) så skall det bli klaris den dagen.\" (hör till 1 november, Allhelgonadagen)\n3. [en] If on All Saints' Day the beechnut is dry we shall have a hard winter; but if the nut be wet and not light, we may expect a wet winter. || Om bokollonet är torrt på Allhelgonadagen får vi en hård vinter; men om ollonet är vått och inte lätt, kan vi vänta en våt vinter. (hör till 1 november, Allhelgonadagen)\n4. [de] Allerheiligen klar und helle, sitzt der Winter auf der Schwelle. || Allhelgona klart och ljust, sitter vintern på tröskeln. (hör till 1 november, Allhelgonadagen)\n5. [pl] Wszyscy Święci niezgodą wiatry z śniegiem nawiodą. || Allhelgona för med sig vindar och snö i osämja. (hör till 1 november, Allhelgonadagen)\n6. 'När röken ej ur skorstenen vill, Så ligger regnet till.'\n7. När skogen gifver 'hellt' och klart genljud, blir vackert väder.\n8. När solen skiner genom 'flor' (cirro-stratus), blir regn."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-10-24\",\n      \"order\": [1, 8, 4, 3, 6, 7, 2, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-10-25\",\n      \"order\": [1, 4, 7, 6, 2, 3, 5, 8],\n      \"unfit\": [2, 3, 5, 8]\n    },\n    {\n      \"date\": \"2027-10-26\",\n      \"order\": [1, 4, 8, 2, 3, 5, 6, 7],\n      \"unfit\": [3, 7]\n    },\n    {\n      \"date\": \"2027-10-27\",\n      \"order\": [1, 2, 3, 4, 6, 5, 7, 8],\n      \"unfit\": [5, 7, 8]\n    },\n    {\n      \"date\": \"2027-10-28\",\n      \"order\": [3, 2, 1, 4, 5, 8, 6, 7],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-10-29\",\n      \"order\": [4, 7, 6, 1, 2, 3, 5, 8],\n      \"unfit\": [1, 2, 8]\n    },\n    {\n      \"date\": \"2027-10-30\",\n      \"order\": [4, 6, 1, 3, 5, 2, 8, 7],\n      \"unfit\": [2, 7, 8]\n    },\n    {\n      \"date\": \"2027-10-31\",\n      \"order\": [1, 6, 7, 8, 4, 5, 2, 3],\n      \"unfit\": [2]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3ueFUpIcJoXBGZCMe+gP6CfyyREah39k9ZUuMxAEh4giMcuyWG4j5umPFTSiIsKhOoFrtVUdaSkl+6YPYzk6vbdqINGfeSUez6s2MvnLLv2dE9HNj+/zdOTQHH7fOgUywp/YfJK6ZS1szCGt9mXK3cBGO8XgYkSORPKyY4YAYlOrCJw01Ael93mIMC/83GK7fS1ZWxV4MHep9If10rgsOZ2tK6orK8="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3113,
+   "candidatesTokenCount": 528,
+   "totalTokenCount": 3641,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3113
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "8lQwa5LRIPys5NoP6OXS2Qo"
+ }
+}

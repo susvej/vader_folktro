@@ -18,6 +18,7 @@ saying:stormar-det-den-tolfte-natten-da-670376
     a :Saying ;
     :hasID "stormar-det-den-tolfte-natten-da-670376"^^xsd:token ;
     :hasText "Stormar det den tolfte natten, då varda kejsare, konungar och stora herrar slagne i strid."@sv ;
+    :hasSayingComment "Tolfte natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

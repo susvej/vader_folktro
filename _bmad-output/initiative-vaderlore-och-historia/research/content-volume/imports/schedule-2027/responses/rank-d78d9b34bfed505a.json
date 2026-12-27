@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-02-26",
+  "2027-02-27",
+  "2027-02-28",
+  "2027-03-01",
+  "2027-03-02",
+  "2027-03-03",
+  "2027-03-04",
+  "2027-03-05"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-02-26 (26 februari, Nestor)\n1. [de] So lange die Frösche vor Vollpracht quaken und reigen, So lange müssen sie nach Vollpracht sitzen und schweigen. || Så länge grodorna kväker och dansar före Vollpracht, så länge måste de sitta och tiga efter Vollpracht.\n2. [en] After Matthew’s no fox will run over the ice. || Efter Mattias springer ingen räv över isen. (hör till 25 februari, Victorianus)\n3. Starkt urväder betecknar god vårand. (hör till 24 februari, Mattias)\n4. [de] Schließt Petrus auf und Matthias zu, So friert das Kalb noch in der Kuh. || Låser Petrus upp och Mattias igen, så fryser kalven ännu i kon. (hör till 24 februari, Mattias)\n5. [fr] Saint Mathias, le replâtreur, sans neige ne pourrait faire. || S:t Mattias, ommuraren, kan inte arbeta utan snö. (hör till 24 februari, Mattias)\n6. [de] Februar nicht naß, Ueberall Gras. || Februari inte våt, gräs överallt.\n7. [pl] Czasem luty tak się rozklei, że się wół napije z kolei. || Ibland töar februari så att oxen i sin tur får dricka.\n8. [nl] Eéne bonte kraai maakt geen' harden winter. || En gråkråka gör ingen hård vinter.\n\nDag 2027-02-27 (27 februari)\n1. [en] Wherever the wind is on St Eudoxia's day, there it will remain during the spring and summer. || Varifrån vinden än kommer på S:ta Eudoxias dag, där stannar den under våren och sommaren. (hör till 1 mars, Albin)\n2. [en] First comes David, then comes Chad, And then comes Winneral as though he was mad. White or black, Or old house thack. || Först kommer David, sedan kommer Chad, och sedan kommer Winneral som om han vore galen. Vitt eller svart, eller gammalt hustak. (hör till 1 mars, Albin)\n3. Droppar det från taken före denna dag, så blir det länge kallt. (hör till 24 februari, Mattias)\n4. [de] Schneit's an Sanct Mathis, so schneit's an sieben e dreissg. || Snöar det på S:t Mattias snöar det trettiosju gånger till. (hör till 24 februari, Mattias)\n5. [pl] Skoro po Macieju drzewa się ogrzeją, pobiegnij do sadu, oczyść go z owadu. || Så snart träden blir varma efter Mattias, spring till fruktträdgården och rensa den från insekter. (hör till 24 februari, Mattias)\n6. [en] A fog in February indicates a frost in the following May. || En dimma i februari tyder på frost följande maj.\n7. [de] Für den Februar heb' Holz auf, || Spara ved till februari,\n8. [en] White mist in winter indicates frost. || Vit dimma om vintern tyder på frost.\n\nDag 2027-02-28 (28 februari, Maria)\n1. [de] Romanus hell und klar, Bedeut't ein gutes Jahr, || Romanus ljus och klar betyder ett gott år,\n2. [de] St. Eudokia schneit den Hund bis an die Ohren ein, || S:ta Eudokia snöar in hunden ända upp till öronen, (hör till 1 mars, Albin)\n3. Kommer Toordöön i thenna Månaden/ thet täcknar stoor Plåga/ och döör mäst rijka Män.\n4. Går åskan i februari, blir det ett gott skördeår.\n5. [no] Torre Tøyr: froset Korn og rotet Høy. || Töväder i torre: frusen säd och ruttet hö.\n6. [de] Im Februar steckt jedes Gräslein seinen Schnabel heraus, (frl., v.) || I februari sticker varje litet grässtrå ut sin näbb, (friul., v.)\n7. [de] Der Februar muss seine Pflicht thun. || Februari måste göra sin plikt.\n8. [de] Sitzen die Birnen fest am Stiel, Bringt der Winter Kälte viel. || Sitter päronen fast på skaftet, för vintern med sig mycket kyla.\n\nDag 2027-03-01 (1 mars, Albin)\n1. Mars Om åskan hördes gå den 1 mars, så kunde det bli sträng och långvarig vinter och snö i maj.\n2. [fr] Quand il pleut pour la Saint Aubin, Il n'y a ni paille ni foin.—Charente. || När det regnar på S:t Aubin, blir det varken halm eller hö.—Charente.\n3. [en] St. David and Chad, Sow pease good or bad. || S:t David och S:t Chad, så ärter, goda eller dåliga.\n4. På en torr mars följer vanligen en vacker vår.\n5. Den vind som blåser vid vårdagjämningen, står sig i huvudsak till midsommar.\n6. [is] Svo margir þokuhríngar sem verða í Martius, svo mörg ofanföll verða á árinu, og svo margar hríngdaggir sem verða í Martius, svo margar verða þær eptir páska með hreggi. || Så många dimringar som det blir i mars, så många snöfall blir det under året, och så många ringdaggar [?] som det blir i mars, så många blir det efter påsk med regnstorm.\n7. [de] Ein zanksüchtiger Geistlicher, eine Jungfrau ohne Scham, und eine Blume im März nehmen ein schmutziges Ende, || En grälsjuk präst, en jungfru utan skam och en blomma i mars får ett smutsigt slut,\n8. [de] Der März will seine Streiche spielen; (b., v.) || Mars vill spela sina spratt; (b., v.)\n\nDag 2027-03-02 (2 mars)\n1. [de] Ist St. Eudokia gnädig, ist sie kothig. || Är S:ta Eudokia nådig, är hon smutsig. (hör till 1 mars, Albin)\n2. [de] Wenn am 3. März der Wind geht, Vierzig Tage lang er weht. (m., v.) || Om vinden går den 3 mars, blåser den i fyrtio dagar. (m., v.) (hör till 3 mars, Kunigunda)\n3. Toordöön i Marsmånat betyder Storm/ godh Frucht och Örligh.\n4. Klara nätter åtföljas af våta dagar eller dagar med snö och köld, som dock icke blifver långvarig.\n5. Bygger storken och kommer vildgåsen till landet i mars, så är att hoppas en vacker vår.\n6. [de] So viel Schnee im März, so viel Gewitter im Sommer. || Så mycket snö i mars, så många åskväder på sommaren.\n7. [de] Die Märzsonne drückt ihr Zeichen auf, (sa.) || Marssolen trycker på sitt märke, (sa.)\n8. [de] März färbt, April malt, Mai macht die Frauen schön. (t.) || Mars färgar, april målar, maj gör kvinnorna vackra. (t.)\n\nDag 2027-03-03 (3 mars, Kunigunda)\n1. [de] Wenn's donnert um Kunigund und Cyprian (8. März), Mußt oft die Handschuh noch ziehen an. || Om det åskar kring Kunigunda och Cyprianus (8 mars), måste du ofta ännu dra på dig handskarna.\n2. [de] Wenn es Kunigunde friert, so friert es noch vierzig Nächte. || Om det fryser på Kunigunda, så fryser det ännu i fyrtio nätter.\n3. [de] Kunigund (3. März) Macht warm von unt'. || Kunigunda (3 mars) värmer nerifrån.\n4. När mars kommer med ny i nordanvind, blir ej varmt förr än vid Eskilsmässe (12 juni), men bådar godt år utan frost.\n5. När detta första gången tändes, går bonden ut på gården med ett brinnande ljus i handen. Detta gör han, även om nyet tändes mitt i natten eller framåt morgonsidan. Han går så långt ut, att han står fullt fri för byggnaderna, så att dessa icke kunna inverka på vindens riktning. När bonden kommit till lämplig plats, stannar han och håller ljuset stilla och ger akt på lågan. Det gäller att noga få reda på vindriktningen i det ögonblick då nyet tändes. Ty den vinden blir den förhärskande under hela den följande sommaren.\n6. [de] So viel Nebel im März, so viel Frost im Mai. || Så mycket dimma i mars, så mycket frost i maj.\n7. [de] März, Märzel, Du willst krepiren machen die Zickel- und die Schäfel! (b.) || Mars, lilla mars, du vill låta killingarna och lammen krepera! (b.)\n8. [de] Der Märzwind bringt die Alte in's Grab, (sa.) || Marsvinden för gumman i graven, (sa.)\n\nDag 2027-03-04 (4 mars, Adrian)\n1. Dessa dagars väderlek bestämma vädret för hela den följande veckoflocken; är 'tamperdagen' torr, bli alla de 12 eller 13 veckorna torra\n2. [pl] Na św. Kazimierza wyjdzie skowronek z pod pierza. || På S:t Kasimir kommer lärkan fram ur fjädrarna.\n3. Så myckin Dagg som i Marsmånat mon falla Så myckit Rijmfrost effter Påska medh alla /\n4. Det sades att \" den lärkan som sjunger i mars, skall få snö på sig sju gånger, innan våren kommer \".\n5. 010 Årsväxten och väderleken motsågs med stor spänning, Om det blåste mycket i Mars månad, sade man: \" När Masse blåser i sitt horn, blir bondens lada full av korn \".\n6. [en] So many frosts in March, so many in May. || Så många frostnätter i mars, så många i maj.\n7. [fr] Si foët de l'hernu en mars, Os pouvons dire: hélas! || Om det blir åskväder i mars, kan vi säga: ack!\n8. [de] März, April und Mai, Sind sie trocken und kalt alle drei, Und der Juni bringt dann warmen Regen, Das bedeutet einen großen Gottessegen. || Mars, april och maj, är de torra och kalla alla tre, och juni sedan bringar varmt regn, det betyder en stor Guds välsignelse.\n\nDag 2027-03-05 (5 mars, Konon)\n1. [es] San Matías, Marzo al quinto dia, Entra el sol por las umbrias Y calienta las aguas frias || S:t Mattias, den femte dagen i mars, tränger solen in i skuggorna och värmer de kalla vattnen\n2. [pl] Na św. Kazimierz już nie zmarzniesz. || På S:t Kasimir fryser du inte längre. (hör till 4 mars, Adrian)\n3. Om thet warder myckin Dimba i thenna Månaden/ betyder itt wååtachtigt Åhr och stoort Regn.\n4. Följande, \"Som Vaffernyet gör jag tre, sa finnen\", bådar tidig eller sen vår.\n5. ; vi får snö i vårt hår ty \" kråknedanet återstår \" vilket sades om vädret var vårligt och vackert i slutet av mars, därmed, förstås att kråknedanet inföll i April.\n6. [nl] Zoo menige vorst in Maart, zoo menige dauw in April. || Så mången frost i mars, så mången dagg i april.\n7. [de] Auf Märzenregen bleibt der Sommer trocken und die Aehre hocken. || På marsregn förblir sommaren torr och axen sitter hukande.\n8. [de] März Pake (Thau), April Nate (Nässe, Regen), Mai von beiden giwt gudde Hau (Hut, Viehweide) un Weiden. || Mars torr, april våt, maj med båda ger gott bete och vidjor."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-02-26\",\n      \"order\": [3, 6, 2, 8, 7, 4, 5, 1],\n      \"unfit\": [1]\n    },\n    {\n      \"date\": \"2027-02-27\",\n      \"order\": [6, 8, 5, 4, 7, 3, 2, 1],\n      \"unfit\": [3, 2, 1]\n    },\n    {\n      \"date\": \"2027-02-28\",\n      \"order\": [4, 1, 5, 3, 6, 7, 2, 8],\n      \"unfit\": [2, 8]\n    },\n    {\n      \"date\": \"2027-03-01\",\n      \"order\": [1, 2, 4, 3, 6, 5, 8, 7],\n      \"unfit\": [5, 7]\n    },\n    {\n      \"date\": \"2027-03-02\",\n      \"order\": [3, 5, 6, 4, 8, 7, 2, 1],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-03-03\",\n      \"order\": [2, 3, 1, 4, 6, 8, 7, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-03-04\",\n      \"order\": [2, 3, 4, 6, 8, 7, 1, 5],\n      \"unfit\": [1, 5]\n    },\n    {\n      \"date\": \"2027-03-05\",\n      \"order\": [1, 3, 6, 7, 8, 2, 4, 5],\n      \"unfit\": [4, 5]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uNXj8saeQmSWX2FFXgzbqXxPlqxg50/j4wjErz2EH8AOU19Plq2AOwF5qXNDqUx3D+uOH6/f26aYomabor7F2CJe1K/5postL5ZsMkNZCAZNlgr1PA5K6AO9fSLL11l/O9f8f3jZhUUoOsd/ZuJYQWCpkdzvEFkzay9Rgn8i+lCwNkVpGSb3RV7KrBdWG+4mSseYMszjWYgkuZo1LHKwYqpR+mGa8="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3371,
+   "candidatesTokenCount": 518,
+   "totalTokenCount": 3889,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3371
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "flQwa-fDOPmrytMP_Z240AM"
+ }
+}

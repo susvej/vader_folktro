@@ -21,6 +21,7 @@ saying:tiundu-nott-teikna-stormar-tjon-a-b5969e
     :hasText "tíundu nótt teikna stormar, tjón á gripum ár það formar;"@is ;
     :swedishText "den tionde natten tecknar stormar, förlust på boskapen formar det året;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tionde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

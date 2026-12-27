@@ -18,6 +18,7 @@ saying:ottonde-natt-helsoot-ta-medh-the-f96478
     a :Saying ;
     :hasID "ottonde-natt-helsoot-ta-medh-the-f96478"^^xsd:token ;
     :hasText "Ottonde Natt. Helsoot tå medh the Gambla handla wil De Vnge motte ock medh i thetta Spel."@sv ;
+    :hasSayingComment "Åttonde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "wind"@en ;
     :observable true ;

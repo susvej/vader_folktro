@@ -18,6 +18,7 @@ saying:stormar-det-pa-nionde-natten-dor-439922
     a :Saying ;
     :hasID "stormar-det-pa-nionde-natten-dor-439922"^^xsd:token ;
     :hasText "Stormar det på nionde natten, dör mycket gammalt och af ålderdomssvaghet och bräcklighet utlefvadt folk på det året."@sv ;
+    :hasSayingComment "Nionde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

@@ -4,7 +4,7 @@
   uv run vaderlore-schedule candidates             about 8 candidates per day, by rule
   uv run vaderlore-schedule rank --month 2         Gemini ranks one month (all months without --month)
   uv run vaderlore-schedule page                   the local review page where the owner approves
-  uv run vaderlore-schedule store                  approved decisions to graph/schedule/<year>.ttl
+  uv run vaderlore-schedule store --month 1        approved decisions to graph/schedule/<year>.ttl
 
 Every command takes ``--year`` (default 2027). Work files (candidates, ranking, saved
 Gemini responses, the decision file) are kept in
@@ -254,6 +254,13 @@ def fit_of(saying: Saying, on: date) -> tuple[str, int]:
     return "any", 0
 
 
+def short_id(sid: str) -> str:
+    """The code the review page shows for a saying: the last part of an imported saying's ID
+    (six characters, shared by very few), or the whole ID of a hand-written one."""
+    tail = sid.rsplit("-", 1)[-1]
+    return tail if re.fullmatch(r"[0-9a-f]{6}", tail) else sid
+
+
 def quality(saying: Saying) -> tuple:
     """Which of the sayings of one step the script offers first: observable, of a readable
     length, widely attested; then a fixed scramble, so one source does not fill a month."""
@@ -461,6 +468,9 @@ class Project:
         found = read_json(self.work / "candidates.json")
         if found is None:
             raise SystemExit("no candidates yet: run `vaderlore-schedule candidates` first")
+        sayings = self.data()[1]
+        for day in found.values():  # a saying may have been removed since
+            day["sayings"] = [c for c in day["sayings"] if c["id"] in sayings]
         return found
 
     def make_candidates(self) -> dict:
@@ -626,7 +636,10 @@ class Review:
         self.candidates = project.candidates()
         self.ranking = read_json(project.work / "ranking.json", {})
         self.path = project.work / "decisions.json"
-        self.decisions: dict[str, dict] = read_json(self.path, {})
+        # A day whose saying or event has been removed since is undecided again.
+        self.decisions: dict[str, dict] = {
+            on: d for on, d in read_json(self.path, {}).items()
+            if d["saying"] in self.sayings and (not d.get("event") or d["event"] in self.events)}
 
     def options(self, on: str) -> list[dict]:
         return ordered(self.candidates[on]["sayings"], self.sayings, self.ranking.get(on))
@@ -681,7 +694,7 @@ class Review:
     def describe(self, saying: str, on: str) -> dict:
         s = self.sayings[saying]
         step, gap = fit_of(s, date.fromisoformat(on))
-        return {"id": saying, "lang": s.lang, "text": s.text, "swedish": s.swedish if s.lang != "sv" else "",
+        return {"id": saying, "code": short_id(saying), "lang": s.lang, "text": s.text, "swedish": s.swedish if s.lang != "sv" else "",
                 "fit": step, "distance": gap}
 
     def month(self, month: int) -> dict:
@@ -714,11 +727,13 @@ class Review:
                 "approved": len(self.decisions), "total": len(self.candidates)}
 
     def search(self, query: str, on: str, limit: int = 40) -> list[dict]:
+        """The sayings with the ID or code ``query``; otherwise those holding all its words."""
         words = query.casefold().split()
         if not words:
             return []
-        found = [s for s in self.sayings.values()
-                 if all(w in f"{s.text} {s.swedish}".casefold() for w in words)]
+        code = query.strip().lstrip("#").casefold()
+        found = [s for s in self.sayings.values() if code in (s.id.casefold(), short_id(s.id).casefold())] or [
+            s for s in self.sayings.values() if all(w in f"{s.text} {s.swedish}".casefold() for w in words)]
         holders = self.holders()
         found.sort(key=lambda s: (STEPS.index(fit_of(s, date.fromisoformat(on))[0]), s.tier, quality(s)))
         return [{**self.describe(s.id, on), "clashes": self.clashes(on, s.id, holders)} for s in found[:limit]]
@@ -728,27 +743,28 @@ class StoreError(Exception):
     pass
 
 
-def turtle_for(project: Project) -> str:
-    """The Turtle of the approved year. Refuses unless every date has the owner's decision
-    and no variant group appears twice."""
+def stored_months(project: Project) -> set[int]:
+    path = project.graph_dir / "schedule" / f"{project.year}.ttl"
+    if not path.exists():
+        return set()
+    return {int(m) for m in re.findall(r':scheduledOn "\d{4}-(\d\d)-\d\d"', path.read_text(encoding="utf-8"))}
+
+
+def turtle_for(project: Project, month: int | None = None) -> str:
+    """The Turtle of the approved year, or with ``month`` of that month and the months stored
+    before. Refuses unless every such date has the owner's decision and no variant group
+    appears twice."""
     review = Review(project)
-    wanted = [d.isoformat() for d in dates_of(project.year)]
+    months = stored_months(project) | {month} if month else set(range(1, 13))
+    wanted = [d.isoformat() for d in dates_of(project.year) if d.month in months]
     missing = [d for d in wanted if d not in review.decisions or not review.decisions[d].get("approved_by")]
     if missing:
         raise StoreError(f"{len(missing)} undecided day(s), nothing stored: {', '.join(missing)}")
-    problems = []
+    by_group: dict[str, list[str]] = {}
     for on in wanted:
-        saying, event = review.decisions[on]["saying"], review.decisions[on].get("event")
-        if saying not in review.sayings:
-            problems.append(f"{on}: unknown saying {saying}")
-        if event and event not in review.events:
-            problems.append(f"{on}: unknown event {event}")
-    if not problems:
-        by_group: dict[str, list[str]] = {}
-        for on in wanted:
-            for group in review.sayings[review.decisions[on]["saying"]].groups:
-                by_group.setdefault(group, []).append(on)
-        problems = [f"variant group {g} on {' and '.join(days)}" for g, days in sorted(by_group.items()) if len(days) > 1]
+        for group in review.sayings[review.decisions[on]["saying"]].groups:
+            by_group.setdefault(group, []).append(on)
+    problems = [f"variant group {g} on {' and '.join(days)}" for g, days in sorted(by_group.items()) if len(days) > 1]
     if problems:
         raise StoreError("nothing stored: " + "; ".join(problems))
     lines = [
@@ -773,8 +789,8 @@ def turtle_for(project: Project) -> str:
     return "\n".join(lines) + "\n"
 
 
-def store(project: Project) -> Path:
-    text = turtle_for(project)
+def store(project: Project, month: int | None = None) -> Path:
+    text = turtle_for(project, month)
     path = project.graph_dir / "schedule" / f"{project.year}.ttl"
     path.parent.mkdir(exist_ok=True)
     path.write_text(text, encoding="utf-8", newline="\n")
@@ -806,7 +822,7 @@ async function api(url,body){const r=await fetch(url,body?{method:"POST",headers
   if(!r.ok){alert(await r.text());throw new Error(r.status)}return r.json()}
 function option(day,o){
   const input=el("input",{type:"radio",name:"s"+day.date,value:o.id,checked:o.id===day.saying});
-  const meta=`${o.lang} · ${FIT[o.fit]}${o.distance?" ("+o.distance+" d)":""}`;
+  const meta=`#${o.code} · ${o.lang} · ${FIT[o.fit]}${o.distance?" ("+o.distance+" d)":""}`;
   const row=el("label",{},input," ",o.text," ",el("small",{},meta));
   if(o.swedish)row.append(el("br"),el("small",{},"Översättning: "+o.swedish));
   if(o.clashes&&o.clashes.length)row.append(el("br"),el("span",{className:"warn"},"Samma variantgrupp som "+o.clashes.join(", ")));
@@ -819,11 +835,14 @@ function card(day){
   if(day.events.length){event=el("select",{},el("option",{value:""},"Ingen historiehändelse"),
       ...day.events.map(e=>el("option",{value:e.id},e.label)));event.value=day.event||"";box.append(el("label",{},"Historia: ",event))}
   if(day.clashes.length)box.append(el("div",{className:"warn"},"Variantgruppen används också "+day.clashes.join(", ")));
-  const found=el("div");const q=el("input",{type:"search",placeholder:"Sök ett annat ordspråk (Enter)"});
+  const found=el("div");const q=el("input",{type:"search",placeholder:"Sök ord eller #kod i samlingen (Enter)",size:40});
   q.onkeydown=async e=>{if(e.key!=="Enter")return;const hits=await api(`/search?date=${day.date}&q=${encodeURIComponent(q.value)}`);
-    found.replaceChildren(...(hits.length?hits.map(o=>option(day,o)):["Inga träffar"]))};
+    found.replaceChildren(...(hits.length?hits.map(o=>option(day,o)):["Inga träffar"]));
+    const code=q.value.trim().replace(/^#/,"");
+    if(hits.length===1&&(hits[0].code===code||hits[0].id===code))found.querySelector("input").checked=true};
   const ok=el("button",{textContent:day.approved?"Spara ändring":"Godkänn"});
   ok.onclick=async()=>{const pick=box.querySelector("input[type=radio]:checked");if(!pick)return alert("Välj ett ordspråk");
+    if(q.value.trim()&&!found.contains(pick)&&!confirm(`Texten i sökrutan sparas inte: den söker bara bland samlingens ordspråk. Tryck Enter och markera en träff för att välja den.\n\nSpara i stället det markerade: "${pick.parentElement.textContent}"?`))return;
     const r=await api("/decide",{date:day.date,saying:pick.value,event:event?event.value:day.event});
     if(r.clashes.length)alert("Samma variantgrupp används redan "+r.clashes.join(", "));show()};
   box.append(q,found,ok);
@@ -907,9 +926,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="vaderlore-schedule", description=__doc__.splitlines()[0])
     parser.add_argument("command", choices=("candidates", "rank", "page", "store"))
     parser.add_argument("--year", type=int, default=YEAR)
-    parser.add_argument("--month", type=int, choices=range(1, 13), help="rank: only this month")
+    parser.add_argument("--month", type=int, choices=range(1, 13), help="rank, store: only this month (store keeps the months stored before)")
     parser.add_argument("--port", type=int, default=8765, help="page: the local port")
-    parser.add_argument("--approver", default=APPROVER, help="page: the agent who approves")
     args = parser.parse_args(argv)
     project = Project(args.year)
 
@@ -930,7 +948,7 @@ def main(argv: list[str] | None = None) -> int:
             print(f"  not ranked (no usable answer): {', '.join(tokens['unranked'])}")
             return 1
     elif args.command == "page":
-        review = Review(project, args.approver)
+        review = Review(project)
         server = ThreadingHTTPServer(("127.0.0.1", args.port), handler_for(review))
         address = f"http://127.0.0.1:{args.port}/"
         print(f"the review page is at {address} (Ctrl+C to stop); decisions are saved in {review.path}", flush=True)
@@ -941,7 +959,7 @@ def main(argv: list[str] | None = None) -> int:
             pass
     else:
         try:
-            path = store(project)
+            path = store(project, args.month)
         except StoreError as error:
             print(f"FAIL {error}")
             return 1

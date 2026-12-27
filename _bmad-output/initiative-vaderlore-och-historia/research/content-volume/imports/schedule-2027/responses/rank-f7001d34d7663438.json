@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-07-04",
+  "2027-07-05",
+  "2027-07-06",
+  "2027-07-07",
+  "2027-07-08",
+  "2027-07-09",
+  "2027-07-10",
+  "2027-07-11"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-07-04 (4 juli, Ulrika)\n1. [en] If Bullion's Day be dry, there will be a good harvest. || Är Bullions dag torr blir det en god skörd.\n2. [en] Bullion's Day, gif ye be fair, For forty days 'twill rain nae mair. || Bullions dag, är du vacker, regnar det inte mer på fyrtio dagar.\n3. [fr] Deux jours alors que Marie L'on visite, s'il fait pluye, Asseurez-vous que les filles Cueilleront bien peu de noisilles. || Två dagar sedan Maria / har blivit besökt, om det regnar, / var säkra på att flickorna / plockar mycket få hasselnötter. (hör till 2 juli, Marie besökelse)\n4. [en] If in the beginning of July the ants are enlarging and building up their piles, an early and cold winter is at hand. || Om myrorna i början av juli bygger ut och bygger upp sina stackar, är en tidig och kall vinter nära.\n5. [de] Wird der Juli trocken sein, Kannst Du hoffen auf guten Wein. || Blir juli torr, kan du hoppas på gott vin.\n6. [en] In summer, if the wind changes to the east, expect cooler weather. || Om vinden om sommaren slår om till östlig, vänta svalare väder.\n7. Tändes han uti det Elementet väder, då blifver han blåsande och våt.\n8. Tappar man en smörgås med den bredda sidan blir det vackert väder dagen efter men tappade man den med smöret ner blir det fult väder.\n\nDag 2027-07-05 (5 juli, Melker)\n1. Regn den 5 juli betydde god höst.\n2. [fr] S'il pleut le jour de la Saint Martin bouillant, Il pleut six semaines durant. || Om det regnar på den sjudande Mårtensdagen, regnar det sex veckor i sträck. (hör till 4 juli, Ulrika)\n3. [de] Wenn's zu Maria Heimsuchung regnet, so regnet es lauter Flachs und wenn man ihn auf Stein erbauet hätte. || Om det regnar till Marie besökelse, så regnar det idel lin, även om man hade odlat det på sten. (hör till 2 juli, Marie besökelse)\n4. [en] When the months of July, August, and September are unusually hot, January will be the coldest month. || När juli, augusti och september är ovanligt heta blir januari den kallaste månaden.\n5. [it] Sul de Luí, el fa per dú || Julisolen gör det för två\n6. [en] During summer a heavy dew is sometimes followed by a southerly wind in the afternoon. || Om sommaren följs kraftig dagg ibland av sydlig vind på eftermiddagen.\n7. Fredags kväll gör lördags vär (väder).\n8. Lördagsny är sällan gott, hette det, det bådar kyla och rusk för hela nyet.\n\nDag 2027-07-06 (6 juli, Esaias)\n1. [de] In Flandern fürchtet man den Regen am 6. Juli, dem Tage der heiligen Godelieve. || I Flandern fruktar man regnet den 6 juli, den heliga Godelievas dag.\n2. [de] Wenn's am Ulrichstage donnert, so fallen die Nüsse vom Baume, || Om det åskar på Ulriksdagen, så faller nötterna från trädet, (hör till 4 juli, Ulrika)\n3. Höres Toordöön/ thet täcknar godt Korn Åhr/ och stoor Fää dödh.\n4. [en] When the sun enters “Leo” the greatest heat will then arise. || När solen går in i ”Lejonet” kommer den största hettan.\n5. [de] Juli trocken, August haß, (heiß) Füllt dem Bauer Scheune und Faß, || Juli torr, augusti het, fyller bondens lada och fat,\n6. [en] The cowslip stalks being short are said to foreshow a dry summer. || Korta stjälkar på gullvivan sägs förebåda en torr sommar.\n7. \"Många stjärnor och snö[?], ä det inte surna[?], så ska vi få\"\n8. Om röken gick pil rakt upp i luften blev det vackert väder.\n\nDag 2027-07-07 (7 juli, Klas)\n1. Så skulle det även bli om det regnade den 7 juli.\n2. [fr] S'il pleut le jour de Saint Benoît, Il pleuvra trente sept jours plus trois. || Om det regnar på S:t Benedikts dag, regnar det trettiosju dagar plus tre.\n3. Regn i andra hälften af juli är gerna ihållande.\n4. [de] Ein trockner Sawun, ein dürrer B'hadun (Aug.-Sept.). || En torr sawun, en förtorkad b'hadun (aug.–sept.).\n5. [de] Im Juli zieh' die Kleider aus, im Dezember leg' die wärmsten an, || I juli, ta av kläderna, i december, ta på de varmaste,\n6. [en] Generally a moist and cool summer portends a hard winter.—Bacon. || I allmänhet förebådar en fuktig och sval sommar en hård vinter. – Bacon.\n7. När daggen faller ymnigt på kvällen, så bli det torrt väder följande dag.\n8. När solen vid dess upp- och nedgång synes större än vanligt och luften är mörk, så betecknar det regn, särdeles vid dagjämningstiderna.\n\nDag 2027-07-08 (8 juli, Kilian)\n1. Det ansågs, att det regn, som föll efter Kanutus-dagen eller Knut-dagen den åttonde juli, hade stråsädesgrönskan ingen nytta av.\n2. [de] Sanct Kilian Stellt Schnitter an, || Sankt Kilian anställer skördemän,\n3. Juli motsvarar januari, som juni december.\n4. [de] Wenn die Sonne in den Löwen tritt, so läßt sie's, wie sie's. gefunden, || När solen träder in i Lejonet, så lämnar den det som den har funnit det,\n5. [de] Wie Juli und August sein, so gerathet der Wein. || Som juli och augusti är, så blir vinet.\n6. [fr] Quand en esté le haut coq boit La pluye soudain vient et paroist. || När tuppen dricker om sommaren / kommer regnet plötsligt och visar sig.\n7. I fru Karlssons hem i Morlanda ha de ett bord, som är så beskaffat, att då det knarrar i det, så blir det nordanvind.\n8. smäller i gärdesgårdsstafvar eller träväggar\n\nDag 2027-07-09 (9 juli)\n1. Rådde stark torka vid midsommar, så hette det: \"Fau vi inte regn fåre den auttonde juli, så slåå Kanutus knut pau växten (det blir missväxt\". (hör till 8 juli, Kilian)\n2. När rötmånaden (23/7) går in våt, så går den ut torr.\n3. Hvad juli och augusti icke koka, kan september icke steka.\n4. [de] Wenn Donner kommt im Julius, viel Regen man erwarten muss. || När det åskar i juli måste man vänta mycket regn.\n5. [en] In July Some reap rye; In August, If one will not, the other must. || I juli skär somliga råg; i augusti, om den ene inte vill, måste den andre.\n6. [de] Weiße Schwalben, kalter Sommer || Vita svalor, kall sommar\n7. Stod den på kant blev dä gott väder om sommar'n om vintern blev dä frost å oppehållsväder.\n8. När skyarna gå fort, medföra de vanligen blåst.\n\nDag 2027-07-10 (10 juli, Canutus)\n1. 'Canut kör bonden med lian ut.'\n2. [de] Sieben-Brüder-Regen Bringt weder Nutzen noch Segen. || Sjubrödersregn bringar varken nytta eller välsignelse.\n3. Vånligen var det vackert och mycketthett under dessaLdagar.\n4. [de] Wenn es im Juli bei Sonnenschein regnet, man viel giftigem Mehlthau begegnet. || När det regnar i solsken i juli stöter man på mycket giftig mjöldagg.\n5. [de] Juli Sonnenbrand, gut für Leut und Land. || Julisolens hetta, bra för folk och land.\n6. [en] Oak, smoke [summer hot]. Ash, squash [summer wet]. || Ek, rök [het sommar]. Ask, plask [våt sommar].\n7. När lommen skriker, blir det regn.\n8. Hålla flugorna sig på gräset eller golvet kommer snart regn.\n\nDag 2027-07-11 (11 juli)\n1. [de] Wie das Wetter am Sieben-Brüder-Tag, so bleibt es sieben Wochen lang. || Som vädret är på sjubrödersdagen, så förblir det i sju veckor. (hör till 10 juli, Canutus)\n2. [de] Margarethen's Regen bring wenig Segen. || Margaretas regn ger lite välsignelse. (hör till 13 juli, Joel)\n3. [fi] silloin halla heinäkuussa, || då blir det frost i juli,\n4. [de] Wenn Juli fängt mit Tröpfeln an, wird man lange Regen han. || När juli börjar med duggregn får man långvarigt regn.\n5. [en] July, God send thee calm and fayre, That happy harvest we may see. || Juli, Gud sände dig lugn och fager, så att vi får se en lycklig skörd.\n6. [en] New moon on its back indicates wind; standing on its point indicates rain in summer and snow in winter. (Dr. John Menual.) || Nymåne på rygg tyder på vind; stående på spetsen tyder den på regn om sommaren och snö om vintern. (Dr John Menual.)\n7. Om 'ravesa'[?] skrek i skogen, så blev det ont vär.\n8. När sydostvind stillnar af om aftonen, plägar den återkomma följande dagen."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-07-04\",\n      \"order\": [1, 2, 4, 3, 5, 6, 8, 7],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-07-05\",\n      \"order\": [1, 4, 5, 2, 3, 6, 7, 8],\n      \"unfit\": [2, 3, 7, 8]\n    },\n    {\n      \"date\": \"2027-07-06\",\n      \"order\": [1, 5, 4, 8, 2, 3, 6, 7],\n      \"unfit\": [2, 3, 6, 7]\n    },\n    {\n      \"date\": \"2027-07-07\",\n      \"order\": [2, 7, 6, 5, 3, 8, 1, 4],\n      \"unfit\": [1, 4]\n    },\n    {\n      \"date\": \"2027-07-08\",\n      \"order\": [1, 2, 5, 3, 4, 6, 7, 8],\n      \"unfit\": [4, 7, 8]\n    },\n    {\n      \"date\": \"2027-07-09\",\n      \"order\": [3, 4, 2, 5, 8, 6, 1, 7],\n      \"unfit\": [1, 6, 7]\n    },\n    {\n      \"date\": \"2027-07-10\",\n      \"order\": [1, 2, 5, 4, 7, 8, 6, 3],\n      \"unfit\": [6, 3]\n    },\n    {\n      \"date\": \"2027-07-11\",\n      \"order\": [5, 4, 6, 8, 1, 2, 3, 7],\n      \"unfit\": [1, 2, 3, 7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3s5BtoxQZ/YuNUAdVXdhtXPUNncR3SZFwDggTRNyTgYubfeqF+paIP70avqLQZMKXSJz56faEYqZ/M8MBz27+JLX1sVDqyMDEbcGg+VHifR50intxJAf6lG8zuNFtGDq/RNdnBTvWYPAFD8hrwxfdG6tFi1zxcO8HIMKi/ugTYJgYmhNAy/pdF7aBe2kdokMPJu0sbijUkDXd1cTTS7FSvRORA5h/w="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2896,
+   "candidatesTokenCount": 548,
+   "totalTokenCount": 3444,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2896
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "vFQwa5__Epq6wbUPha3h6Q0"
+ }
+}

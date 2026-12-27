@@ -256,6 +256,17 @@ def test_an_unapproved_slot_fails_the_shape(real_graph):
     assert any(o == v.approvedBy for o in results.objects(None, URIRef("http://www.w3.org/ns/shacl#resultPath")))
 
 
+def test_a_month_can_be_stored_alone_and_the_next_one_keeps_it(project):
+    review = Review(project)
+    review.approve_month(1)
+    assert store(project, 1).read_text(encoding="utf-8").count("a :ScheduleSlot") == 31
+    with pytest.raises(StoreError, match=r"28 undecided day\(s\)"):
+        store(project, 2)
+    review = Review(project)
+    review.approve_month(2)
+    assert store(project, 2).read_text(encoding="utf-8").count("a :ScheduleSlot") == 59
+
+
 def test_check_names_both_slots_of_a_repeated_group_and_the_missing_dates():
     v, base = vocab(PLACEHOLDER_BASE), PLACEHOLDER_BASE
     graph = Graph()
@@ -268,7 +279,7 @@ def test_check_names_both_slots_of_a_repeated_group_and_the_missing_dates():
         graph.add((chosen, v.hasMotif, motif))
     problems = {p.rule: p.message for p in schedule_problems(graph, base)}
     assert "2027-01-01" in problems["schedule-group"] and "2027-01-02" in problems["schedule-group"]
-    assert problems["schedule-days"].startswith("363 date(s)")
+    assert problems["schedule-days"].startswith("29 date(s)")
 
 
 def test_replacing_with_a_used_group_warns_names_the_day_and_is_refused_at_store(project):
@@ -280,6 +291,30 @@ def test_replacing_with_a_used_group_warns_names_the_day_and_is_refused_at_store
     assert "2027-02-02" in hit["clashes"]
     with pytest.raises(StoreError, match="2027-02-02 and 2027-03-01"):
         store(project)
+
+
+def test_a_saying_is_found_by_the_code_the_page_shows(project):
+    review = Review(project)
+    wanted = review.options("2027-02-18")[0]["id"]
+    code = schedule.short_id(wanted)
+    assert len(code) == 6 and review.describe(wanted, "2027-02-18")["code"] == code
+    for query in (code, f"#{code}", wanted):
+        assert wanted in [h["id"] for h in review.search(query, "2027-01-05")]
+    assert schedule.short_id("the-sky-is-red-matt-16") == "the-sky-is-red-matt-16"
+
+
+def test_a_removed_saying_leaves_its_day_undecided_and_is_not_ranked(project):
+    review = Review(project)
+    review.decide("2027-02-03", review.options("2027-02-03")[0]["id"], None)
+    decisions = schedule.read_json(review.path)
+    decisions["2027-02-03"]["saying"] = "removed-since"
+    schedule.write_json(review.path, decisions)
+    candidates = schedule.read_json(project.work / "candidates.json")
+    candidates["2027-02-03"]["sayings"].append({"id": "removed-since", "fit": "any", "distance": 0})
+    schedule.write_json(project.work / "candidates.json", candidates)
+    reopened = Review(project)
+    assert "2027-02-03" not in reopened.decisions and not reopened.month(2)["days"][2]["approved"]
+    assert schedule.rank(project, 2, ask=fake_gemini)["unranked"] == []
 
 
 def test_decisions_remain_after_the_page_is_reopened(project):

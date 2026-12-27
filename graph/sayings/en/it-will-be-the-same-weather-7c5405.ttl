@@ -21,6 +21,7 @@ saying:it-will-be-the-same-weather-7c5405
     :hasText "It will be the same weather for nine weeks as it is on the ninth day after Christmas."@en ;
     :swedishText "Det blir samma väder i nio veckor som det är på nionde dagen efter jul."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Nionde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "weather signs"@en ;
     :observable true ;

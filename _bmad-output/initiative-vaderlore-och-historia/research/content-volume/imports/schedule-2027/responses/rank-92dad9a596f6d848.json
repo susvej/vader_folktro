@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-05-09",
+  "2027-05-10",
+  "2027-05-11",
+  "2027-05-12",
+  "2027-05-13",
+  "2027-05-14",
+  "2027-05-15",
+  "2027-05-16"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-05-09 (9 maj)\n1. [de] Stanislaus Rollen die Kartoffeln raus. || Stanislaus rullar potatisen ut. (hör till 8 maj, Akatius)\n2. [de] Ist des hl. Märtyrers Mokij Tag feucht, wird der ganze Sommer feucht sein, || Är den helige martyren Mokijs dag fuktig, blir hela sommaren fuktig, (hör till 11 maj, Mamertus)\n3. [de] Wenn es aber schön ist so ist es glücklich schmaltz wolfayl . || Men är det vackert, så är det lyckosamt, ister billigt. (hör till 6 maj, Kristi himmelsfärdsdag)\n4. [fr] Klein Jan peut accorder six beaux jours aux paysannes. || Lille Johannes kan skänka bondkvinnorna sex vackra dagar. (hör till 6 maj, Sigismund)\n5. [is] Liggi þoka til leingdar yfir sjónum í þessum mánuöi, er góðsviti. || Ligger dimman länge över havet i denna månad, är det ett gott tecken.\n6. [de] Mai bewölkt und das Haus durchwärmt, dann bleibt die Magd gesund. || Maj mulen och huset genomvärmt, då förblir pigan frisk.\n7. [de] Wenn der Mai den Maien (Birken) bringt, Ist's besser als wenn er ihn find't. || Om maj bringar majgrönskan (björkarna), är det bättre än om han finner den.\n8. [de] Lass den Mai zu Ende kommen, willst du wissen des Weines Frommen. || Låt maj gå till ända, vill du veta hur vinet ska lyckas.\n\nDag 2027-05-10 (10 maj, Esbjörn)\n1. (vilket, om detta töade bort ansågs betyda att det skulle komma regn den 10 maj nästa år, eller, som det sades, lika långt före eller efter Julen som rimfrostet är och töar bort, lika långt före eller efter Midsommar skulle regnet komma.)\n2. [en] St. Mamertius, St. Pancras, and St. Gervais do not pass without a frost. || S:t Mamertus, S:t Pankratius och S:t Gervais går inte förbi utan frost. (hör till 11 maj, Mamertus)\n3. [de] Rückfälle der Kälte in May || Återfall av kyla i maj (hör till 12 maj, Charlotta)\n4. Utaf 'maj-nida-regn' går torkan lika långt i jorden, som regnet gick.\n5. [no] Mai Møy kjem aldri so seint, ho ei treng ein Neve Høy. || Majmö kommer aldrig så sent att man inte behöver en näve hö.\n6. [de] Häufige Gewitter im Mai zerstreuen den Bauern die Sorgen. || Täta åskväder i maj skingrar böndernas bekymmer.\n7. [de] Wenn der Mai ein Gärtner ist, ist er auch ein Bauer. || När maj är trädgårdsmästare, är han också bonde.\n8. [en] May and June are twin sisters. || Maj och juni är tvillingsystrar.\n\nDag 2027-05-11 (11 maj, Mamertus)\n1. [fr] S'il pleut le jour saint Gengoul, Les porcs auront de glans leur soul. || Om det regnar på S:t Gengulfs dag / får svinen äta sig mätta på ollon.\n2. [fr] Quand il pleut le jour de Saint Maieul Le cerises tombent par la queue. || När det regnar på S:t Maiolus dag, faller körsbären av vid stjälken.\n3. [de] Pan Serboni verbrennt die Bäume, || Pan Serboni bränner träden, (hör till 12 maj, Charlotta)\n4. [de] Pankratius holt seine Tuffeln (Pantoffeln) wieder. || Pankratius hämtar sina tofflor igen. (hör till 12 maj, Charlotta)\n5. [da] Majmaaneds Regn er Mere værd, end Kongens Krone. F. F. || Majmånads regn är mer värt än kungens krona. F. F.\n6. [de] Trockner Mai, Juni nass, ist die Regel, merk dir das. || Torr maj, juni våt, är regeln, kom ihåg det.\n7. [de] Der Mai kühl, der Brachmonat nicht naß Füllet dem Landmann Speicher, Keller, Kasten und Faß. || Maj sval, juni inte våt, fyller lantmannens förråd, källare, kista och fat.\n8. [en] For an east wind in May 'tis your duty to pray. || Om en östanvind i maj är det din plikt att be.\n\nDag 2027-05-12 (12 maj, Charlotta)\n1. Nedanet före den 12 maj kallas 'kråknedanet', och då står växtligheten stilla.\n2. [de] Pankraz und Urban (25. Mai) ohne Regen Folgt ein großer Weinsegen. || Pankratius och Urban (25 maj) utan regn, så följer en stor vinvälsignelse.\n3. [de] Wenn's an Pankratius regnet, so fallen die Birnen herunter und wären sie mit Draht an den Baum gebunden. || Om det regnar på Pankratius, så faller päronen ner även om de vore fastbundna vid trädet med ståltråd.\n4. [de] Was der Pankraz übrig lässt, nimmt der Servaz weg. || Vad Pankratius lämnar kvar tar Servatius bort.\n5. [is] Ef gróðasamt er í Maius, er góösviti. || Om det är god växtlighet i maj, är det ett gott tecken.\n6. [en] The more thunder in May, the less in August and September. || Ju mer åska i maj, desto mindre i augusti och september.\n7. [de] Mai, lieber Mai, Dir deine Rosen, aber mir den Pelz! || Maj, kära maj, dig dina rosor, men mig pälsen!\n8. [de] Im Mai wächst Brot und Heu. || I maj växer bröd och hö.\n\nDag 2027-05-13 (13 maj, Servatius)\n1. Efter Servatius får man hvarken snö eller frost.\n2. [de] Ein guter Servatius (13. Mai) macht einen guten Bonifatius. || En god Servatius (13 maj) gör en god Bonifatius.\n3. [de] Der Servatius gehört zu den drei Herren, welche die Frühlingsblüten und Saaten zu verderben pflegen. Wenn er dies nicht thut, kann man auf eine gute Obst- und Weinernte rechnen. || Servatius hör till de tre herrar som brukar fördärva vårens blommor och sådd. Om han inte gör det, kan man räkna med en god frukt- och vinskörd.\n4. [de] Pfingstregen Reicher Weinsegen || Pingstregn, rik vinvälsignelse (hör till 16 maj, Pingstdagen)\n5. [de] wenn am Pfingsttage, so regnet's sieben (aufeinanderfolgende) Sonntage; || om på pingstdagen, så regnar det sju (på varandra följande) söndagar; (hör till 16 maj, Pingstdagen)\n6. [de] Der Mai — nach anderer Version der April — sei noch so gut, Er macht dem Schäfer einen weißen Hut. || Maj – enligt en annan version april – må vara hur god som helst, han ger ändå fåraherden en vit hatt.\n7. [en] Mist in May and heat in June Makes the harvest right soon. || Dimma i maj och hetta i juni / ger skörden alldeles snart.\n8. [en] A leaking May and a warm June Bring on the harvest very soon. || En läckande maj och en varm juni för skörden mycket snart.\n\nDag 2027-05-14 (14 maj, Korona)\n1. Regn på korndagen (Corona!) bådar våt sommar.\n2. [de] Ist Isidor vorbei, sind die Nordwinde vorbei, || När Isidor är förbi, är nordanvindarna förbi,\n3. [de] Wer sein Schaf scheert vor Servaz, Dem ist die Wolle lieber als das Schaf. || Den som klipper sitt får före Servatius, honom är ullen kärare än fåret. (hör till 13 maj, Servatius)\n4. [de] Wenn's zu Pfingsten regnet, Wird keine Frucht gesegnet, || Om det regnar på pingst, blir ingen gröda välsignad, (hör till 16 maj, Pingstdagen)\n5. [de] Bis Pfingsten laß den Pelz nicht fahren; Nach Pfingsten ist's gut, ihn zu bewahren. || Släpp inte pälsen före pingst; efter pingst är det bra att lägga undan den. (hör till 16 maj, Pingstdagen)\n6. [de] Mai nicht zu kalt und nicht zu nass füllt die Scheuer und das Fass. || Maj, inte för kall och inte för våt, fyller ladan och fatet.\n7. [de] Wer einen guten Klotz hat, hebe ihn auf für den Mai, || Den som har en bra kubb, spara den till maj,\n8. [en] In May begins the gowk to gail (cuckoo to cry). || I maj börjar göken gala.\n\nDag 2027-05-15 (15 maj, Sofia, Pingstafton)\n1. [no] Hallvardsoko-dag (15 Mai) er beste Saadagen; saar ein ikkje daa, kann ein venta Aartrot. || Hallvardsvakodagen (15 maj) är bästa sådagen; sår man inte då, kan man vänta missväxt.\n2. [pl] Św. Zofija ciepło rozwija. || S:ta Sofia vecklar ut värmen.\n3. [de] Kalte Sophie sät Lein zu gutem Gedeihn. || Kalla Sofia sår lin till god växt.\n4. [en] Whit Sunday bright and clear Will bring a fertile year. || Pingstdag ljus och klar ger ett fruktbart år. (hör till 16 maj, Pingstdagen)\n5. [fr] Diou nous gardé dé las calous de Pentacousta Et das aïgaches (rosées) de Saint Jan.—Hérault. || Gud bevare oss för pingstens hetta och för Johannes döparens daggfall (daggfall).—Hérault. (hör till 16 maj, Pingstdagen)\n6. [pl] Jak pszczółki na wiosnę z ula wcześnie wylatują, to pewnie mróz na drzewa w maju nam zwiastują. || När bina tidigt om våren flyger ut ur kupan, så förebådar de oss nog frost på träden i maj.\n7. [en] Be it weal or be it woe, Beans must blow ere May doth go. || Må det gå väl eller må det gå ve, / bönorna ska blomma innan maj är förbi.\n8. [en] A red gay May, best in any year ; February full of snow is to the ground most dear ; A whistling March, that makes the ploughman blithe ; A moisty April, that fits him for the scythe. || En röd och glad maj, bäst i alla år; en februari full av snö är jorden kärast; en visslande mars, som gör plöjaren glad; en fuktig april, som gör honom redo för lien.\n\nDag 2027-05-16 (16 maj, Pingstdagen)\n1. Pingsta regn gör sällan gott.\n2. Så djupt pingstdagsregnet tränger ned, så djupt går torkan vid midsommar.\n3. Om det blir vackert andradagen då blir bra väder te skörden.\n4. Regnar detpingstdagen _ blir det mälta.\n5. [en] If fair weather from Easter to Whitsuntide, the butter will be cheap. || Är det vackert väder från påsk till pingst blir smöret billigt.\n6. [de] Wenn's im Mai hagelt, so hagelt's jeden Monat. || Om det haglar i maj haglar det varje månad.\n7. [en] The haddocks are good When dipped in May flood. || Koljorna är goda när de doppats i majfloden.\n8. När han skriker i åsarna på våren så blir det mildväder."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\"date\": \"2027-05-09\", \"order\": [5, 6, 7, 8, 2, 1, 4, 3], \"unfit\": [3]},\n    {\"date\": \"2027-05-10\", \"order\": [4, 6, 2, 5, 7, 8, 3, 1], \"unfit\": [3, 1]},\n    {\"date\": \"2027-05-11\", \"order\": [5, 7, 6, 1, 2, 8, 4, 3], \"unfit\": []},\n    {\"date\": \"2027-05-12\", \"order\": [1, 2, 3, 4, 6, 7, 5, 8], \"unfit\": []},\n    {\"date\": \"2027-05-13\", \"order\": [1, 2, 3, 7, 8, 6, 4, 5], \"unfit\": [5]},\n    {\"date\": \"2027-05-14\", \"order\": [1, 2, 6, 8, 7, 3, 4, 5], \"unfit\": []},\n    {\"date\": \"2027-05-15\", \"order\": [2, 3, 1, 7, 6, 4, 5, 8], \"unfit\": []},\n    {\"date\": \"2027-05-16\", \"order\": [1, 2, 4, 5, 3, 6, 8, 7], \"unfit\": [8]}\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3ulPQlBI9GOZDrxnnUJOYnqoCWtBNMES/O+pxdfDWJKR1OJgmgCLQr85a7qtxw8o23mg2a38R4wdL/8PLHsQfgPUadT5q8tNWrSXkw2bDrOn6HBqfabRnBKzO4cR6TIhinaIKzx3TocbSEgSgSYR1RI3pRxcJgzOowQW3MM3ZnB6TF0qvqyKqyuZz1J6T1qMdgngVJWOjvkJcK1uR7eeBTFWb93D4Y="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3363,
+   "candidatesTokenCount": 419,
+   "totalTokenCount": 3782,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3363
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "oVQwa7i5L9rhytMP7YPcyAU"
+ }
+}

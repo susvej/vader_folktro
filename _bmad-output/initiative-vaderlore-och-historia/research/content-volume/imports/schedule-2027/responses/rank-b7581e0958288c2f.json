@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-08-21",
+  "2027-08-22",
+  "2027-08-23",
+  "2027-08-24",
+  "2027-08-25",
+  "2027-08-26",
+  "2027-08-27",
+  "2027-08-28"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-08-21 (21 augusti)\n1. [pl] Na świętego Bartłomieja mroźnej zimy jest nadzieja. || På S:t Bartolomeus finns hopp om en frostig vinter. (hör till 20 augusti, Samuel)\n2. [pl] Jak Bartłomiej nie zasieje, nie pokropi Idzi, to się zboża, to się żyta, mało w polu widzi. || Om Bartolomeus inte sår och Egidius inte stänker, så ser man lite säd och lite råg på åkern. (hör till 20 augusti, Samuel)\n3. [oc] Sé ploou per Sé-Berthoumiou, Sé t'én moques, noun fooù pas iou || Om det regnar på S:t Bartolomeus, om du skrattar åt det, så gör inte jag (hör till 24 augusti, Bartelsmässa)\n4. [de] An St. Bartholomä zieht die Schwalbe mit Gott. || På S:t Bartolomeus drar svalan bort med Gud. (hör till 24 augusti, Bartelsmässa)\n5. Är det rägnigt väder under rågblommningen bliva axen delvis tomma.\n6. [de] Wenn die Sonne sticht, der Bauer spricht: die Kühe beissen und brommen, es wird ein Regen kommen. || När solen sticker, säger bonden: korna biter och brummar, det kommer ett regn.\n7. Thet blir wacker Wåder/ om Månan skyn hwijt.\n8. om det börjar regna före _ kl 7 på morgonen, så blir det ej långvarig regn, men om det börjar efter kl 7 kan den räcka hela dan\n\nDag 2027-08-22 (22 augusti, Henrietta)\n1. 3. Hösten Simphorius Dagh wij få S. Clement wil hans ände stå.\n2. [de] Bleiben die Störche noch nach Bartholomae So kommt ein Winter, der thut nicht weh. || Stannar storkarna ännu efter Bartolomeus, så kommer en vinter som inte gör ont. (hör till 24 augusti, Bartelsmässa)\n3. [de] Wenn 's an Bartholomûi regnet auf den Hut, so gerathen die Kartoffeln gut. || Om det regnar på hatten vid Bartolomeus, så lyckas potatisen väl. (hör till 24 augusti, Bartelsmässa)\n4. [de] St. Bartholomä kürzt die Nachmittagszeit, || S:t Bartolomeus förkortar eftermiddagen, (hör till 24 augusti, Bartelsmässa)\n5. Mycken kärrdun, betydde en regnig sommar\n6. [de] Was dem Sommer an Wärme fehlt, hat der Winter an Kälte. || Vad sommaren saknar i värme, har vintern i kyla.\n7. Västan står aldrig over tredje dan med frost.\n8. I mina barnaår betydde norrsken, dels att det skulle bli kallt väder,\n\nDag 2027-08-23 (23 augusti, Zakeus)\n1. När inte Bartolomeus får huden ###, så får inte bonden sin nek torr. (hör till 24 augusti, Bartelsmässa)\n2. [de] Wie sich das Wetter um Bartholomay stellt ein, So soll's den ganzen Herbstmonat (September) sein. || Som vädret ställer sig in kring Bartolomeus, så ska det vara hela höstmånaden (september). (hör till 24 augusti, Bartelsmässa)\n3. [de] Wann't up Bartelmei döer en siyden Hiemt reagent, dann giet et en drügen Summer. || Om det på Bartolomeus regnar genom en sidenskjorta blir det en torr sommar. (hör till 24 augusti, Bartelsmässa)\n4. [de] Zu Bartlmei füert man 's Groa 'a mahd afs Heu; und wer z' Micheli nu (noch) a Groamed hat z' heiga (zu heuen) muess sö ön Bachof'n hoaza. || Vid Bartolomeus kör man efterslåttern som hö; och den som vid Mikaelsdagen ännu har efterslåtter att bärga måste elda i bakugnen. (hör till 24 augusti, Bartelsmässa)\n5. Mycket blåst om sommaren och mycket rönnbär bådar våt och blåsig höst.\n6. [en] A hot and dry summer and autumn, especially if the heat and drought extend far into September, portend an open beginning of winter, and cold to succeed toward the latter part of the winter and beginning of spring.—Bacon. || En varm och torr sommar och höst, särskilt om värmen och torkan sträcker sig långt in i september, förebådar en öppen vinterbörjan och kyla som följer mot senare delen av vintern och början av våren. – Bacon.\n7. När Tunhems kyrkklockor hördes till socknens norra del blev det snart töväder.\n8. ansågo de gamle som goda förebud, då stundade verme, och mindre fara för frost.\n\nDag 2027-08-24 (24 augusti, Bartelsmässa)\n1. Bartelsmässotorken, den är först i augusti, då skulle det bli torrk, om det hade regnat mycket förut.\n2. Bartolomeus324 aug, var en av höstens viktigaste märkesdagan och vädret den.dagen torde av många ännu i dag uppmärksammas. Blev det regn då, blev skörden förstörd.\n3. [de] Gewitter nach Bartholomäus Bringen Schaden und keinen Genuß. || Åskväder efter Bartolomeus bringar skada och ingen njutning.\n4. [de] Bartholomäi schreit d' Vögel ach und wä ih. || På Bartolomeus skriker fåglarna ack och ve.\n5. [et] nael heina, kiwi kaewu || En spik i höet, en sten i brunnen.\n6. [en] If there be long points, tails, or feathers hanging from thunder or rain clouds, five or six or more degrees above the horizon, with little wind in summer, thunder may be expected, but storm will be of short duration. || Om det hänger långa spetsar, svansar eller fjädrar från åsk- eller regnmoln fem, sex eller fler grader över horisonten, med svag vind om sommaren, kan åska väntas, men ovädret blir kortvarigt.\n7. Men så finns det ett annat slags ny som ligger mera på kant och inte har några horn (#); det skall ha med sig mulen och regnig väderlek.\n8. Ä gror” (solen lyser svagt och grumligt genom molnen). ”ä wänter uvobår” (=nederbörd).\n\nDag 2027-08-25 (25 augusti, Lovisa)\n1. Om det visade sig kallt Lovisa dagen Kall=Lovisa, då borde man för att hinna berga skörden ofrusen, kasta handskäran och springa efter lien\n2. [fi] Ei halla haosta lähde, … päiwän Perttulin perästä. || Frosten lämnar inte snåren / förrän dagen efter Bartolomeus. (hör till 24 augusti, Bartelsmässa)\n3. [de] Liegt Reif um Bartholomäi offen, so ist ein warmer Herbst zu hoffen. || Ligger rimfrost öppet kring Bartolomeus, så kan man hoppas på en varm höst. (hör till 24 augusti, Bartelsmässa)\n4. [de] Bartholomäus hat's Wasser parat für den Herbst bis zur Saat. || Bartolomeus har vattnet redo för hösten fram till sådden. (hör till 24 augusti, Bartelsmässa)\n5. När flugorna om sommaren plötsligt upphöra att svärma omkring och sätta sig stilla i taken, blir långvarigt regn.\n6. [en] In summer, when the barometer falls suddenly, expect a thunderstorm; and if it does not rise again when the storm ceases, there will be several days of unsettled weather.—C. L. Prince. || Om sommaren, när barometern faller plötsligt, vänta åskväder; och om den inte stiger igen när ovädret upphör, blir det flera dagar med ostadigt väder. – C. L. Prince.\n7. När räfven skäller, så väntar han regn.\n8. När skogen mörknar, blir det mildväder.\n\nDag 2027-08-26 (26 augusti, Zephyrinus)\n1. [it] San Lissander daquaröl, O che'l piöv o che'l se döl. || S:t Alexander vattenbäraren, antingen regnar det eller så sörjer han.\n2. Att man var glad åt att få snes rusk är vist, ty då fick man säden fort torr, ett ordspråk på orten är, \"Bartimes skäker i snes\". (hör till 24 augusti, Bartelsmässa)\n3. [en] If this day be misty, the morning beginning with a hoar-frost, the cold weather will soon come, and a hard winter. || Är denna dag dimmig, och morgonen börjar med rimfrost, kommer det kalla vädret snart, och en hård vinter. (hör till 24 augusti, Bartelsmässa)\n4. [de] Bartholomäus zieht den Flor über den Flachs. || Bartolomeus drar floret över linet. (hör till 24 augusti, Bartelsmässa)\n5. Dessa 411 blixstrar trodde man ej hörra af åskan.\n6. [en] During the warm season before a thunderstorm which occurs in the following late afternoon, evening, or night banks of cirro-stratus clouds gener-/ally extending upward only a few degrees are almost invariably noticed along the southwest and western horizons in the morning. || Under den varma årstiden, före ett åskväder som inträffar följande sena eftermiddag, kväll eller natt, märks nästan alltid på morgonen bankar av cirrostratusmoln, som i allmänhet bara når några grader upp, längs de sydvästra och västra horisonterna.\n7. När 'Sjunnafallet' i Emmån, höres lång väg, blir det regn.\n8. Åskan första gången från norr bådade torka.\n\nDag 2027-08-27 (27 augusti)\n1. - Bartolomeus utmärkes stundom - ej varje år - av stark blåst eller t.o.m. storm. (hör till 24 augusti, Bartelsmässa)\n2. [no] Barsoko-Frost gjerer mange matlause. || Frost vid Bartolomeusvakan gör många matlösa. (hör till 24 augusti, Bartelsmässa)\n3. [de] Wenn die drei Tage nach Bartholomäus schön sind, kommt schönes Wetter für's Bergmahd; || Om de tre dagarna efter Bartolomeus är vackra, kommer vackert väder för bergsslåttern; (hör till 24 augusti, Bartelsmässa)\n4. [de] Bartholomä verbietet die weißen Hosen, || Bartolomeus förbjuder de vita byxorna, (hör till 24 augusti, Bartelsmässa)\n5. I rötmånaden medförer sydvinden stark torka, men nordanvinden regn i synnerhet om den drar sig öfver åt vestlig. (?)\n6. [en] In summer or harvest, when the wind has been south for two or three days, and it grows very hot, and you see clouds rise with great white tops like towers, as if one were upon the top of another, and joined together with black on the nether side, there will be thunder and rain suddenly. If two such clouds arise, one on either hand, it is time to make haste to shelter. || På sommaren eller under skörden, när vinden har legat i söder två eller tre dagar och det blir mycket varmt, och man ser moln stiga upp med stora vita toppar som torn, som om det ena låg ovanpå det andra, och sammanfogade med svart på undersidan, då kommer åska och regn plötsligt. Om två sådana moln stiger upp, ett på vardera sidan, är det dags att skynda sig i skydd.\n7. salt och saltad mat vätskas\n8. När myrhonorna svärma en vacker solskensdag,\n\nDag 2027-08-28 (28 augusti, Augustinus)\n1. [de] An St. Augustin setz' den Flick auf. || På S:t Augustinus, sätt på lappen.\n2. Kommer Toordöön tå kommer och myckin Siukdom både öfwer Söder och Menniskior.\n3. [de] Ist's in der ersten Woche heiß, So bleibt der Winter lange weiß; || Är det hett den första veckan, så förblir vintern länge vit;\n4. [de] Den schönen Tag im August erkennt man schon am Morgen, || Den vackra dagen i augusti känner man igen redan på morgonen,\n5. Å öm röten (= rötmånaden) går torr in, så går han våt ut, sa allti di gamle.\n6. [en] In summer cirrus clouds from the southwest sometimes precede showers two to six hours. In other seasons cirrus clouds appear moving from west or southwest, but the definite relation that may exist || Om sommaren föregår cirrusmoln från sydväst ibland skurar med två till sex timmar. Under andra årstider ses cirrusmoln röra sig från väst eller sydväst, men det bestämda samband som kan finnas\n7. Vil Solen om morgonen ljus och klar blifva, Det Tecken vil Rägn och Oväder betyda,\n8. Somlige tuppar ha vana att gala om kvällame ; de äro då antingen väderhanar, som blott spå väderskifte,"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\"date\": \"2027-08-21\", \"order\": [7, 8, 6, 4, 3, 1, 2, 5], \"unfit\": [5]},\n    {\"date\": \"2027-08-22\", \"order\": [1, 2, 3, 7, 6, 4, 5, 8], \"unfit\": [4, 5, 8]},\n    {\"date\": \"2027-08-23\", \"order\": [2, 5, 4, 3, 6, 7, 1, 8], \"unfit\": [1, 7, 8]},\n    {\"date\": \"2027-08-24\", \"order\": [1, 3, 2, 4, 6, 8, 7, 5], \"unfit\": [5]},\n    {\"date\": \"2027-08-25\", \"order\": [1, 5, 7, 3, 4, 2, 6, 8], \"unfit\": [8]},\n    {\"date\": \"2027-08-26\", \"order\": [1, 2, 7, 8, 4, 3, 6, 5], \"unfit\": [3, 5, 6]},\n    {\"date\": \"2027-08-27\", \"order\": [3, 2, 5, 6, 1, 4, 7, 8], \"unfit\": [4, 7, 8]},\n    {\"date\": \"2027-08-28\", \"order\": [1, 5, 7, 4, 3, 2, 6, 8], \"unfit\": [2, 6, 8]}\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3sdjHuK/R9Bpu53GFIHNK4l3rVswE9FxGNfwze4hamDawHv1kkOSsavHErxYay2IBGjFNBqiJdCcA3v8Ws1r/Wah23+dQJgV/K5ihVcb3yFep7xpGM47zDPg1AWNu80+QZfMy12SIpA+vc40D9r2OWa8bziiL168K7LZwMnPGuk+0Jx4msyFe4X+trO+9OAQb3cK7ufM4rIkA/KPaZDqXbpdb940Dc="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3675,
+   "candidatesTokenCount": 450,
+   "totalTokenCount": 4125,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3675
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "1FQwa63QGeGLiLMPgYq6uQs"
+ }
+}

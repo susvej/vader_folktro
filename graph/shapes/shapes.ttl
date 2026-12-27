@@ -938,3 +938,14 @@ shape:ScheduleSlotShape
         sh:class prov:Person ;
         sh:message "A stored slot names the person who approved it in :approvedBy (FR-CNT-10)."@en
     ] .
+
+shape:SayingCommentShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :hasSayingComment ;
+    sh:property [
+        sh:path :hasSayingComment ;
+        sh:maxCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A :hasSayingComment is one Swedish text tagged @sv."@en
+    ] .

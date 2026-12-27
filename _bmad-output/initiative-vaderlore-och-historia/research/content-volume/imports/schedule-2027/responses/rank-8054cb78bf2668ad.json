@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-01-09",
+  "2027-01-10",
+  "2027-01-11",
+  "2027-01-12",
+  "2027-01-13",
+  "2027-01-14",
+  "2027-01-15",
+  "2027-01-16"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-01-09 (9 januari, Julianus)\n1. [en] Jan. 10. This day sheweth the nature of October before noone, and after noone the nature of September. || 10 jan. Denna dag visar oktobers art före middagen och efter middagen septembers art. (hör till 10 januari, Nikanor)\n2. Trettendags tö ä bätter än trettan skrinner hö, sade man. (hör till 6 januari, Trettondedag jul)\n3. och var vädret fint om trettondedagen, så fick en fin bergning på havren. (hör till 6 januari, Trettondedag jul)\n4. Blir det skorpa på snön vid trettondedagshälgen, betyder det att hälften av snön, redan fallit. (hör till 6 januari, Trettondedag jul)\n5. Lika många dagar, som förflyta från trettondedagen till första mildväder, lika många veckor förflyta från detta mildväder innan såningstiden inträffar. (hör till 6 januari, Trettondedag jul)\n6. [de] Ist dieser Tag nämlich trocken, so ist das Erstere der Fall; ist er feucht, das Letztere. || Är denna dag nämligen torr, så gäller det förra; är den fuktig, det senare. (hör till 6 januari, Trettondedag jul)\n7. [de] Wenn im Januar der Südwind brüllt, werden die Kirchhöfe schnell gefüllt. || När sunnanvinden ryter i januari fylls kyrkogårdarna snabbt.\n8. [pl] Styczeń dla gości lodem Wisłę mości. || Januari belägger Wisła med is åt gästerna.\n\nDag 2027-01-10 (10 januari, Nikanor)\n1. [de] Am zehnten Jänner Sonnenschein bringt viel Korn und Wein. || Solsken den tionde januari ger mycket säd och vin.\n2. Vinter blifver sällan stadig förän Tjugonde-Dag Jul. (hör till 13 januari, Tjugondedag jul)\n3. Om Tore är våter, då mången man gråter,\n4. Äro månadens början och slut vackra, så kan man hoppas godt år.\n5. Di skulle ta vara på, hur det första nyt och det första nedan vor, för då skulle di andre elva bli likadana.\n6. [fr] Quand le jour croist aussi fait le froid. || När dagen växer, växer också kylan.\n7. [fr] Neplos de Janbie, mourtello malaoutio—Lozère : || Dimmor i januari, dödlig sjukdom—Lozère:\n8. [de] Januar hat lange Zähne, || Januari har långa tänder,\n\nDag 2027-01-11 (11 januari, Hyginus)\n1. [en] Jan. 11. Before noone, this day declareth the nature of December, and after noone the nature of November. || 11 jan. Före middagen förkunnar denna dag decembers art och efter middagen novembers art.\n2. [no] Tjugandedag er Vetteren halvgjengen; men det verste stend atter. || På tjugondedagen är vintern halvgången; men det värsta står kvar. (hör till 13 januari, Tjugondedag jul)\n3. Höres Toordöön i then Månan/ thet räcknas för fruchtsampt Åhr/ Orligh och myckin Storm.\n4. Sådant väder det var under nyårsnyet, skulle det bli tre ny i rad.\n5. [is] Eins og viðrar næsta dag fyrir og eptir, og alt eins næturnar fyrir og eptir að sól geingur í vatnsmannsmerki, svo mun viðra, eða líkt, mestan part sumars. || Såsom vädret är dagen före och efter, och likaså nätterna före och efter att solen går in i vattumannens tecken, så blir vädret, eller likt det, största delen av sommaren.\n6. [en] If grain grows in January there will be a year of great need. || Om säden växer i januari blir det ett år av stor nöd.\n7. [de] Schläft im Januar das Grün, Werden Feld und Wald bald blüh'n; || Sover det gröna i januari, blommar fält och skog snart;\n8. [de] Im Monat Januar ist die Alte dem Sterben nah'. || I januari månad är den gamla nära att dö.\n\nDag 2027-01-12 (12 januari, Arkadius)\n1. [en] If on January 12th the sun shine, it foreshows much wind. || Skiner solen den 12 januari förebådar det mycket vind.\n2. [en] Jan. 12. This day being the twelfe, doth foreshewe the nature and condition of the whole year, and doth confirme the eleven daies going before. || 12 jan. Denna dag, som är den tolfte, förebådar hela årets art och beskaffenhet och bekräftar de elva föregående dagarna.\n3. Om januarikölden mildras, kommer snö; men faller dagg och dimma, så kommer tö.\n4. Om aftonstjernan går före nyet, betecknar det god årsväxt, men går nyet före och stjernan efter, blir dyr tid.\n5. [de] Ist der Jänner hell und weiß, Wird der Sommer sicher heiß. || Är januari ljus och vit, blir sommaren säkert het.\n6. [en] When oak trees bend in January, good crops may be expected. || När ekarna böjer sig i januari kan man vänta goda skördar.\n7. [la] Luces crescentes faciunt decrescere sepes. || Växande dagar får häckarna att krympa.\n8. [de] Januar macht die Butter rar. || Januari gör smöret sällsynt.\n\nDag 2027-01-13 (13 januari, Tjugondedag jul)\n1. Om det frös på vid Knut och inte blev tö före Kyndelsmäss, så blev det frost till långt fram på våren.\n2. Kommer den där uren på själva tjugondagen, då blir det tjugo urar sen på vintern.\n3. Om myckin Dagg i Torßmånat sigh begifwer Myckit Regn i thetta Åhr ther effter blifwer.\n4. regn i januari bådar dåligt foderår.\n5. [de] Wenn der Frost nicht im Jänner kommen will, So kommt er im März oder April. || Om frosten inte vill komma i januari, så kommer den i mars eller april.\n6. [en] Have rivers much water in January, then the autumn will forsake them. But are they small in January, then brings the autumn surely much wine. || Har floderna mycket vatten i januari, så överger hösten dem. Men är de små i januari, så ger hösten säkert mycket vin.\n7. [de] Wenn im Jänner viele Nebel steigen, wird sich ein schönes Frühjahr zeigen. || Om många dimmor stiger i januari, visar sig en vacker vår.\n8. [pl] Styczeń dobrze mrozi, gospodarz drzewo rąbie i drwa z lasu wozi. || Januari fryser ordentligt, bonden hugger trä och kör ved från skogen.\n\nDag 2027-01-14 (14 januari, Felix)\n1. Är Felix våter, sitter akermannen å gråter.\n2. [en] January 14th, St. Hilary, The coldest day of the year. || Den 14 januari, S:t Hilarius, årets kallaste dag.\n3. [de] An St. Antonii verlängert sich der Tag um einen Teufelsschritt, (b., v.) || På S:t Antonius förlängs dagen med ett djävulssteg, (b., v.) (hör till 17 januari, Antonius)\n4. Dansa myggen, så blir ett svårt foderår.\n5. [de] Ist der Januar feucht und lau, Wird das Frühjahr trocken und rauh. || Är januari fuktig och ljum, blir våren torr och kärv.\n6. [de] Im Januar stell' dich auf einen Hügel: siehst du es grün werden, so fang' an zu weinen, und siehst du den bloßen Boden, so fang' an zu singen || I januari, ställ dig på en kulle: ser du det bli grönt, så börja gråta, och ser du den bara marken, så börja sjunga\n7. [de] Ein Jahr, das im Jänner zu donnern begann, Bringt viel Sturm und Regen heran! || Ett år som började åska i januari, bringar mycket storm och regn!\n8. [en] A January chicken is sold dearly or dies. || En januarikyckling säljs dyrt eller dör.\n\nDag 2027-01-15 (15 januari, Maurus)\n1. [de] Spielt die Mück um Habakuk, Der Bauer nach dem Futter guck'. || Leker myggen kring Habackuk, må bonden se efter fodret.\n2. [de] (Ist) am Tag des hl. Paul, des Eremiten, heiteres Wetter, (wird) ein gutes Jahr; ist aber Wind, folgt ein nasses, || (Är det) på den helige eremiten Paulus dag klart väder, (blir det) ett gott år; men är det blåsigt, följer ett vått,\n3. [de] Um Mitte Januar, halb Brod und halb Stroh, || Vid mitten av januari, hälften bröd och hälften halm,\n4. - Genväder räknades på så sätt, att väderleken för januari månad motsvarade väderleken i juni.\n5. [de] Wenn der Jänner viel Regen bringt, Werden die Gottesäcker gedüngt! || När januari bringar mycket regn, gödslas kyrkogårdarna!\n6. [de] Januar mit Gras, Jahr mit Koth. (m.) || Januari med gräs, år med smuts. (m.)\n7. [de] So kommt der Bauer (oder die Heerde) in große Gefahr. || Så kommer bonden (eller hjorden) i stor fara.\n8. [de] Oen Jana viel Tropfen, ön Moa vil Zopfen. || I januari många droppar, i maj många tofsar.\n\nDag 2027-01-16 (16 januari)\n1. [de] Wenn Antoni (17. Januar) die Luft ist klar, so gibt es ein trocknes Jahr. || Om luften är klar på Antonius (17 januari), så blir det ett torrt år. (hör till 17 januari, Antonius)\n2. [de] St. Antonius macht die Brücke, und St. Paulus (25. Jan.) zerbricht sie. || S:t Antonius bygger bron, och S:t Paulus (25 jan.) bryter den. (hör till 17 januari, Antonius)\n3. [pl] Na św. Pryska przebije lód pliska. || På S:ta Priska slår sädesärlan hål på isen. (hör till 18 januari, Prisca)\n4. Dimma i januari gifver en våt vår.\n5. [de] Wenn der Maulwurf wirft im Januar, So dauert der Winter bis Mai sogar || Om mullvaden kastar upp jord i januari, så varar vintern rent av till maj\n6. [de] Wer im Jänner wässert und im Mai, Der hat Wiesen ohne Heu. || Den som vattnar i januari och i maj, han har ängar utan hö.\n7. [en] If birds begin to whistle in January, frosts to come. || Börjar fåglarna vissla i januari, kommer det frost.\n8. [de] Wenn im Januar noch der Flegel klingt, dem Bauer das Geld in die Tasche springt. || Om slagan ännu klingar i januari, hoppar pengarna ner i bondens ficka."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-01-09\",\n      \"order\": [5, 4, 2, 3, 7, 8, 1, 6],\n      \"unfit\": [1, 6]\n    },\n    {\n      \"date\": \"2027-01-10\",\n      \"order\": [1, 3, 2, 4, 6, 5, 8, 7],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-01-11\",\n      \"order\": [1, 3, 4, 6, 7, 2, 5, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-01-12\",\n      \"order\": [1, 2, 3, 5, 6, 4, 7, 8],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-01-13\",\n      \"order\": [1, 2, 3, 4, 5, 7, 6, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-01-14\",\n      \"order\": [1, 2, 4, 5, 6, 7, 3, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-01-15\",\n      \"order\": [1, 2, 3, 4, 6, 8, 5, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-01-16\",\n      \"order\": [4, 5, 7, 6, 1, 2, 3, 8],\n      \"unfit\": [8]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3uJCA1JYWGPnmzVW5EUNs1JvzILAhAHVEB2tLNk8eetcb/6lVwDFXAqNC9qZMiD7fkOZ0nv95oWRhpXb6h15hgb0/iraOx3d67aEmbNmYFAyQCWutoesIAC7UVj8QlMHt08O50rdSiJyfZuHhvlGGB4zNW8YrISzDqXYXIc5uXdgWMuKsyHE14awX/gas7xSHsALToZsbaXw+3Vnt2bwQTX2NtazQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3209,
+   "candidatesTokenCount": 508,
+   "totalTokenCount": 3717,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3209
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "Z1Qwa7L7C5HhytMPi6SjoAo"
+ }
+}

@@ -455,6 +455,19 @@ def read_input(path: Path, digests: Path) -> list[dict]:
     return rows
 
 
+def read_comments(digests: Path, known_uids: set[str]) -> dict[str, str]:
+    """{unique_id: our Swedish comment on the saying} from ``digests/comments-*.jsonl``. Raises
+    on a saying that is not in the input, has two comments or has an empty one."""
+    out = {}
+    for file in sorted(digests.glob("comments-*.jsonl")):
+        for n, entry in enumerate(read_rows(file), 1):
+            uid, comment = entry.get("unique_id"), (entry.get("comment") or "").strip()
+            if uid not in known_uids or uid in out or not comment:
+                raise ValueError(f"{file.name}:{n}: {uid!r} is not in the input, is repeated, or has no comment")
+            out[uid] = comment
+    return out
+
+
 def taken(row: dict) -> bool:
     """A weather saying in any language: not excluded, strand ``saying``, not figurative."""
     return not row.get("excluded") and row.get("strand") == "saying" and not row.get("figurative")
@@ -626,7 +639,7 @@ def read_undated_grouping(digests: Path, groups: list[VariantGroup]) -> Grouping
     return out
 
 
-PARENT_BY = ("gemini", "claude")  # agents in graph/agents/agents.ttl
+PARENT_BY = ("gemini", "claude", "susanne")  # agents in graph/agents/agents.ttl
 _PARENT_ID = re.compile(r"^fam-[a-z0-9][a-z0-9-]{0,58}$")
 
 
@@ -784,6 +797,7 @@ class Saying:
     def groupable(self) -> bool:
         """On the variant-grouping work list: dated, or tied to a weekday (story 3.2)."""
         return self.precision in DATED
+    comment: str | None = None  # our comment on the saying (digests/comments-*.jsonl)
 
 
 def locator(row: dict, info: SourceInfo) -> str:
@@ -996,6 +1010,8 @@ def saying_turtle(s: Saying) -> str:
         if not s.swedish:
             raise ValueError(f"saying {s.id} is not Swedish and has no Swedish translation")
         pairs += [(":swedishText", lit(s.swedish)), (":translatedBy", "agent:claude")]
+    if s.comment:
+        pairs.append((":hasSayingComment", lit(s.comment)))
     pairs += [
         (":hasPrimarySource", f"source:{s.source}"),
         (":hasTopic", lit(s.topic, "en")),
@@ -1476,6 +1492,11 @@ def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: P
     rows = read_input(input_path, digests)
     result = resolve(rows, corpus)
     other = resolve_other(rows, read_translations(digests), corpus)
+    comments = read_comments(digests, {r.get("unique_id") for r in rows})
+    for s in result.sayings + other.sayings:
+        s.comment = comments.pop(s.unique_id, None)
+    if comments:
+        raise ValueError(f"comments on saying(s) that are not imported: {', '.join(sorted(comments))}")
     groups = read_variant_groups(digests)
     grouping = read_undated_grouping(digests, groups)
     if groups and grouping is None:

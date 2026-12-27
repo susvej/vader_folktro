@@ -18,6 +18,7 @@ saying:stormar-det-pa-den-attonde-natten-98ca75
     a :Saying ;
     :hasID "stormar-det-pa-den-attonde-natten-98ca75"^^xsd:token ;
     :hasText "Stormar det på den åttonde natten, då går mycken eld och stor förskräckelse öfver den i synd och elände nedsänkta verlden."@sv ;
+    :hasSayingComment "Åttonde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

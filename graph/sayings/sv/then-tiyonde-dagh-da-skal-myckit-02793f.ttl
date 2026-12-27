@@ -18,6 +18,7 @@ saying:then-tiyonde-dagh-da-skal-myckit-02793f
     a :Saying ;
     :hasID "then-tiyonde-dagh-da-skal-myckit-02793f"^^xsd:token ;
     :hasText "Then Tiyonde Dagh. Då skal myckit stoort Wäder warda Fruchta Gudh then stund tu än lefwer på Jorden."@sv ;
+    :hasSayingComment "Tionde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

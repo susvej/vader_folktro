@@ -21,6 +21,7 @@ saying:annan-dag-ef-eins-vill-ijoma-b877d7
     :hasText "annan dag ef eins vill Ijóma, árgróði mun heldur koma;"@is ;
     :swedishText "vill den andra dagen lysa likadant, så kommer årsväxten snarare;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Andra dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

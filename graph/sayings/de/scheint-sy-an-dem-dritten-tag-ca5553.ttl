@@ -21,6 +21,7 @@ saying:scheint-sy-an-dem-dritten-tag-ca5553
     :hasText "Scheint sy an dem dritten tag. So kriegen die bischof vñ die prelaten gern/ vñ wirt irrung vnd den pfaffen"@de ;
     :swedishText "Skiner hon på den tredje dagen, så krigar biskoparna och prelaterna gärna, och det blir villervalla också för prästerna"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tredje dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

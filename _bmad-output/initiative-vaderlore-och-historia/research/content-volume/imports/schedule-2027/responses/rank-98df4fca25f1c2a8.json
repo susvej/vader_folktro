@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-02-02",
+  "2027-02-03",
+  "2027-02-04",
+  "2027-02-05",
+  "2027-02-06",
+  "2027-02-07",
+  "2027-02-08",
+  "2027-02-09"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-02-02 (2 februari, Kyndelsmäss)\n1. 'Kyndelsmess' tö fruset korn och ruttet hö.'\n2. Om kyndelsmäss är lärkan så högt som oxen bär oket.\n3. Göas pelsverk (urväder) bebådar stark köld.\n4. Kyndelsmäss är halvliden vinter\n5. [en] When the wind is on Candlemas day There it will stick till the end of May. || Där vinden är på kyndelsmässodagen, där stannar den till slutet av maj.\n6. [de] Sind um Lichtmess die Vögel feist, so rechne auf Schnee und Kälte dreist. || Är fåglarna feta kring Kyndelsmäss, så räkna tryggt med snö och köld.\n7. [fr] Belle avoine de février Donne esperance au grenier. || Vacker havre i februari / ger hopp åt sädesloftet.\n8. [pl] Luty wdziej kożuch suty. — Spyta się luty pastucha, a gdzieś, bracie, podział kożucha. || Februari, ta på dig den tjocka fårskinnspälsen. — Februari frågar herden: var har du gjort av pälsen, broder?\n\nDag 2027-02-03 (3 februari, Blåsmässa)\n1. Är Blasius klar - då blir det en varm sommar.\n2. Blosi vinter stark, bråtar (broar) sjö och allan mark.\n3. Den 3 februari, Blasius, om det blåser mycket den dagen, så skall det bli blåsande år.\n4. [de] An St. Blasius wird die Erde bequem (zur Bearbeitung), (v.) || På S:t Blasius blir jorden lätt (att bearbeta), (v.)\n5. [de] Fällt auf Lichtmeß Sonnenschein Wird der Flachs sehr lang und fein. || Faller solsken på Kyndelsmäss, blir linet mycket långt och fint. (hör till 2 februari, Kyndelsmäss)\n6. [de] Wenn es am Lichtmesstag schneit, so schneit es Blattern. || Snöar det på kyndelsmässodagen, så snöar det smittkoppor. (hör till 2 februari, Kyndelsmäss)\n7. [de] Am Februar krachen de Schtîn, äm Mierz kracht det Eiss. || I februari spricker stenarna, i mars spricker isen.\n8. [de] Bei Thauwetter im Februar müssen die Weinschenken ihre Keller zustopfen, damit ihnen das Wasser nicht in die Fässer laufe. || Vid töväder i februari måste vinkrögarna täppa till sina källare, så att vattnet inte rinner in i deras fat.\n\nDag 2027-02-04 (4 februari, Ansgarius)\n1. Är Ansgarius regnfri, blir ett vackert år.\n2. [fr] Le lendemain saint Blaise Seuvent l'hiver s'appaise. || Dagen efter S:t Blasius / lugnar sig vintern ofta.\n3. [it] Per San Biag On gran slavag—Milan : || På S:t Blasius stor slask—Milano:\n4. [fr] A la sainte Agathe sème ton oignon fût-il dans la glace. || På S:t Agatas dag, så din lök, även om den skulle ligga i is. (hör till 5 februari, Agata)\n5. [en] If on the 2d of February the goose finds it wet, then the sheep will have grass on March 25th. || Om gåsen finner det vått den 2 februari, har fåren gräs den 25 mars. (hör till 2 februari, Kyndelsmäss)\n6. [pl] Na święto Gromnicy napije się bydlę na ulicy. || På kyndelsmässodagen dricker boskapen på gatan. (hör till 2 februari, Kyndelsmäss)\n7. [de] Wenn der Februar nicht februart, belagert (uns) der März, || Om februari inte februarar, belägrar mars (oss),\n8. [de] Oen He'nl vül Tröpfl, ön Moa vül Knöpfl. || I februari många droppar, i maj många knoppar.\n\nDag 2027-02-05 (5 februari, Agata)\n1. [pl] Na świętą Agatę wysuszysz na słońcu szmatę. || På S:ta Agata torkar du trasan i solen.\n2. [en] Rainy clouds on this day, say the Pyrenean peasants, foretell hailstorms in the summer ; whence they are called \"mäire des prigouls.\" || Regnmoln denna dag, säger bönderna i Pyrenéerna, förebådar hagelstormar på sommaren; därför kallas de ”mäire des prigouls”.\n3. [pl] W dzień św. Agaty, jeśli słonko przez okienko zajrzy do chaty, to wiosenka na świat pogląda z za zimowej kraty. || Om solen på S:ta Agatas dag kikar in genom fönstret i stugan, så blickar våren ut i världen bakom vinterns galler.\n4. [de] Die hl. Agathe ist reich an Schnee, (cz.) || Den heliga Agata är rik på snö, (tj.)\n5. [de] Der Fuchs ist weis': Nach Lichtmeß geht er nicht über's Eis, || Räven är vis: efter Kyndelsmäss går han inte över isen, (hör till 2 februari, Kyndelsmäss)\n6. [de] Wenn der Wind an Lichtmess während der Prozession die Lichter in der Kirche auslöscht, gibt's ein schlechtes Bienenjahr. || Om vinden på Kyndelsmäss släcker ljusen i kyrkan under processionen, blir det ett dåligt biår. (hör till 2 februari, Kyndelsmäss)\n7. [de] Wenn der Februar kalt. Wird der Winter nicht alt. || Om februari är kall. blir vintern inte gammal.\n8. [pl] Czasem w luty sposób gruty. || Ibland i februari bra med frusna kokor [?].\n\nDag 2027-02-06 (6 februari, Dorotea)\n1. Om det snöar Dorotheadan, blir det vinter.\n2. [pl] O świętej Dorocie pójdziesz po błocie. || Vid S:ta Dorotea går du i lera.\n3. [de] An Sankt Agathe rieselt das Wasser den Weg hinab, an Sankt Mathias (24. Februar) laß Deine Bienen heraus und zu Martini bringe die Kuh in den Stall. || På Sankta Agata porlar vattnet nedför vägen, på Sankt Mattias (24 februari) släpp ut dina bin och till Mårtensdagen för kon in i stallet. (hör till 5 februari, Agata)\n4. [fr] A Sante Agate, si l'aigue course dins la bèlierete Lou lach couale dins la chadierette—Basses Alpes : || På S:ta Agata, om vattnet rinner i bäcken, rinner mjölken i kitteln—Basses Alpes: (hör till 5 februari, Agata)\n5. [de] So viel Sterne in der Altfassnacht-Nacht, so viel Schnitter in der Ernte. || Så många stjärnor natten till gammelfastlagen, så många skördefolk i skörden. (hör till 9 februari, Fastlagen)\n6. [de] Gibt es an Fastnacht viel Sterne, legen die Hennen gerne. || Finns det många stjärnor på fastlagen värper hönsen gärna. (hör till 9 februari, Fastlagen)\n7. [en] It is accounted a most favourable prognostic for the ensuing year, that they should be as stormy as possible. || Det räknas som ett högst gynnsamt förebud för det kommande året att de ska vara så stormiga som möjligt.\n8. [pl] Kiedy luty puści, to marzec wypiecze. || När februari släpper, så bakar mars torrt.\n\nDag 2027-02-07 (7 februari)\n1. [pl] Po świętej Dorocie, wieszaj chusty na płocie. || Efter S:ta Dorotea, häng dukarna på gärdesgården. (hör till 6 februari, Dorotea)\n2. Klar och torr fastlag betyder godt spannmålsår. (hör till 9 februari, Fastlagen)\n3. [en] Thunder on Shrove Tuesday foretelleth wind, store of fruit, and plenty. || Åska på fettisdagen förebådar vind, rikligt med frukt och överflöd. (hör till 9 februari, Fastlagen)\n4. [en] If the wind blows on the night of Shrove Tuesday, there will be deaths among the learned, and many fish will die in the summer.—Brand. || Om det blåser natten till fettisdagen, blir det dödsfall bland de lärda, och mycket fisk dör på sommaren.—Brand. (hör till 9 februari, Fastlagen)\n5. [de] Wann die Fassnachten nass vnd dunckel, so wird eine nasse Erndte. || När fastlagen är våt och mörk blir det en våt skörd. (hör till 9 februari, Fastlagen)\n6. [de] Wenn im Februar tanzen die Mücken auf dem Mist, So verschließ Dein Futter in die Kist, || Om myggen dansar på gödselstacken i februari, så lås in ditt foder i kistan,\n7. [fr] La neige de février brusle le bled et l'allorcier. || Snön i februari bränner vetet och [?].\n8. [de] Da kommt der Februar, der uns das Schaf und den Hammel wegnimmt, || Där kommer februari, som tar fåret och gumsen ifrån oss,\n\nDag 2027-02-08 (8 februari, Malakias)\n1. Om Solen i Fastlaghen tijdeligen vpgår Tå wäxer thet wäl som först sääs thet Åhr. (hör till 9 februari, Fastlagen)\n2. \"Sommaren blir som fastlagssöndagen.\" (hör till 9 februari, Fastlagen)\n3. [de] Ist die Fastnacht klar und hell, Führt man den Pflug auf'n Acker schnell, || Är fastlagen klar och ljus, kör man snart ut plogen på åkern, (hör till 9 februari, Fastlagen)\n4. [de] Wenn an Fastnacht läuft das Wasser im Wagenreif (Gleis), so wächst der Flachs (lang) wie Pferdeschweif. || När vattnet rinner i hjulspåret på fastlagen växer linet (långt) som en hästsvans. (hör till 9 februari, Fastlagen)\n5. [fr] Quand au carnaval la neige couvre la terre, à Pâques celle-ci sera couverte de verdure.—Haut Rhin. || När snön täcker jorden vid karnevalen, blir den vid påsk täckt av grönska.—Haut Rhin. (hör till 9 februari, Fastlagen)\n6. [pl] Jaka pogoda jest w Zapustną niedzielę, taka będzie i na Wielkanoc. || Sådant väder som det är på fastlagssöndagen, sådant blir det också vid påsk. (hör till 9 februari, Fastlagen)\n7. [en] If bees get out in February, the next day will be windy and rainy. || Kommer bina ut i februari blir nästa dag blåsig och regnig.\n8. [de] De Häring schleit möt em Zagel op't Iis. || Februari slår med svansen på isen.\n\nDag 2027-02-09 (9 februari, Fastlagen)\n1. Så monga Tijmar som Solen skijner på Then finner hon all fastan igenom lijka så.\n2. Rörliga märkesdagar: Fastlagssöndagen: Det väder som råder på den dagen, plägar råda fastlagen ut.\n3. Om istapparne äro långa vid fastlagsnatten, blir linet långt.\n4. [fr] Quand il pleut pour le mardi gras, il y a de l'huile pour la salade. || När det regnar på fettisdagen, finns det olja till salladen.\n5. [fr] S'il pleut le jour de carnaval, la terre est altérée toute l'année.—Loire. || Om det regnar på karnevalsdagen, är jorden törstig hela året.—Loire.\n6. [fr] Lune quand tu verras Nouvelle le mardi gras, Force tonnerre tu entendras. || Måne, när du blir ny på fettisdagen, får du höra mycket åska.\n7. [en] When it rains in February, it will be temperate all the year. || När det regnar i februari blir det tempererat hela året.\n8. [de] Februar mit Koth, bringt Krankheit und Noth. || Februari med smuts för med sig sjukdom och nöd."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-02-02\",\n      \"order\": [1, 5, 6, 4, 2, 3, 7, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-02-03\",\n      \"order\": [1, 3, 2, 4, 7, 8, 5, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-02-04\",\n      \"order\": [1, 2, 8, 7, 3, 5, 6, 4],\n      \"unfit\": [5, 6]\n    },\n    {\n      \"date\": \"2027-02-05\",\n      \"order\": [1, 3, 4, 7, 5, 2, 6, 8],\n      \"unfit\": [2, 8]\n    },\n    {\n      \"date\": \"2027-02-06\",\n      \"order\": [1, 2, 8, 5, 6, 3, 4, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-02-07\",\n      \"order\": [1, 6, 2, 5, 3, 7, 8, 4],\n      \"unfit\": [4, 7]\n    },\n    {\n      \"date\": \"2027-02-08\",\n      \"order\": [2, 1, 3, 4, 6, 5, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-02-09\",\n      \"order\": [3, 1, 4, 5, 6, 7, 2, 8],\n      \"unfit\": [2, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3u9HBZ/LnzcV+FfrcTj2efvQ/JacvrCTV2tEP7Fwkx7RPM8SC9DYzIIlco+1g4cjXlBQjPHziYNUP+Z0ub/kcS0o25I+LAHjIgX6jpTx5tEynlZDfJLHkGq1Qzk9o5crcKUF0dCQJ2XD38jZytMq9SZ0Ser1j3QD+DrUZ/3lKnxzo4QNKLpyGo6WYcgNQof0nusgp9gLhlYl0kyG+CfbASLwrOacw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3403,
+   "candidatesTokenCount": 510,
+   "totalTokenCount": 3913,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3403
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "clQwa4_LPLvMxdIPraPe-Qk"
+ }
+}

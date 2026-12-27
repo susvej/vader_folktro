@@ -1,0 +1,102 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-12-27",
+  "2027-12-28",
+  "2027-12-29",
+  "2027-12-30",
+  "2027-12-31"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-12-27 (27 december, Johannes)\n1. FierdeNatt. Det Åhr skal stoor Hunger wara Derföre påkalla Gudh wår Herra.\n2. Vor det kallt och blåsigt tredje dagen, så skulle mars bli kall och blåsig\n3. Stormar det tredje natten, då tecknar det barne- eller qvinnodöd.\n4. SKijner Solen then tridie Dagh Tå skola Prælater och Papister föra stoort Klag Tå skulle the hafwa stoor bånge Munckar skola the beklaga monga /\n5. [is] aðra nótt ef verður vindur, vill gróður lítt gleðja kindur; || blir det vind den andra natten, gläder grönskan fåren föga; (hör till 26 december, Annandag jul)\n6. [de] Scheint am Stephanstag die Sonne, So geräth der Flachs zur Wonne; || Skiner solen på Staffansdagen, så trivs linet till glädje; (hör till 26 december, Annandag jul)\n7. Lika full som ån är vid julen, lika tom är hon vid midsommar. (hör till 25 december, Juldagen)\n8. [is] blási 7., veröur gott ár; || blåser det den 7:e, blir det ett gott år; (hör till 25 december, Juldagen)\n\nDag 2027-12-28 (28 december, Menlösa barns dag)\n1. FempteNatt. Då skulle döö monga höghlärde Män Som hafwa sin Flijt til Konsten wändt /\n2. Tå skal Unge Folk vara mycket skröpelig, The som först äro blefne myndig.\n3. [en] The \"Shepherd's Kalendar\" mentions that if it be lowering and wet on Childermas Day there will be scarcity; while if the day be fair it promises plenty. || ”Shepherd’s Kalendar” nämner att om det är mulet och vått på värnlösa barns dag blir det knapphet, medan dagen lovar överflöd om den är vacker.\n4. [de] Ist der Johannistag dunkel, so folgt ein gutes Jahr. || Är Johannesdagen mörk, så följer ett gott år. (hör till 27 december, Johannes)\n5. [is] annan dag ef eins vill Ijóma, árgróði mun heldur koma; || vill den andra dagen lysa likadant, så kommer årsväxten snarare; (hör till 26 december, Annandag jul)\n6. [en] If it rain much during the twelve days after Christmas, it will be a wet year. || Regnar det mycket under de tolv dagarna efter jul blir det ett vått år. (hör till 26 december, Annandag jul)\n7. En våt och fuktig jul ger tomma visthus och tomma fat. (hör till 25 december, Juldagen)\n8. KOmmer han och på een Tijsdagh nu Een kall Winter skal tu komma ihugh Medh myckin Sniö och Fuchtigheet Til itt blåsande Wäder tu tigh bereedh. Een wååt Sommar skal tu tå och få Ther effter een torr och heet Höst och så (hör till 25 december, Juldagen)\n\nDag 2027-12-29 (29 december, Tomas biskop)\n1. Siette Natt. Då skole wij både Wijn och Korn nogh få Och myckin Olia lijka så.\n2. Så skal Vinter-Säden hafva Gång god, Och hemma vuxen Fruckt skal blifva nog.\n3. [pl] Jeśli da śnieg Eugieni, to zima się przemieni. || Ger Eugenia snö, så förändras vintern. (hör till 30 december, David)\n4. Det var inte bra om det blåste på Sylvester. (hör till 31 december, Nyårsafton)\n5. [en] The Highlanders form a sort of almanac, or presage of the weather of the ensuing year ... They make observations on twelve days, beginning at the last of December; and hold as an infallible rule, that whatsoever weather happens on each of those days, the same will prove to agree on the corresponding months. || Högländarna gör ett slags almanacka eller förebud om vädret under det följande året ... De gör iakttagelser under tolv dagar med början den sista december; och håller som en ofelbar regel att vilket väder som än inträffar på var och en av dessa dagar, kommer detsamma att visa sig stämma för motsvarande månader. (hör till 31 december, Nyårsafton)\n6. Om skatan lägger första kvisten till sitt bo, om nyårsdagen, så blir det tidig vår. (hör till 1 januari, Nyårsdagen)\n7. [is] Svo sem viðrar til miðdegis á nýársdag, mun optast viðra í Januarius, en frá miðdegi skal Februarius marka. || Såsom vädret är fram till middag på nyårsdagen, så blir vädret oftast i januari, men från middag skall man se februari. (hör till 1 januari, Nyårsdagen)\n8. [is] Falli hann upp á mánudag, verður blandinn vetur og hvorkynlegur, gott vor, þurt sumar, veðrátta vindsöm, heyskapur torsóktur, heilsa manna ýmisleg, býflugur deya, tilburöir ske og sjást víða. || Infaller den på en måndag, blir vintern blandad och växlande, våren god, sommaren torr, vädret blåsigt, höbärgningen mödosam, människornas hälsa skiftande, bina dör, märkliga händelser sker och syns vida omkring. (hör till 1 januari, Nyårsdagen)\n\nDag 2027-12-30 (30 december, David)\n1. Siunde Natt. Då få wij hwarken Skada eller fromma Förty thet skal itt medelmottigt Åhr komma.\n2. Stormar det sjette natten, då går stor skam öfver verldena.\n3. Tå skal Fruchten väl mogen blifva. Och annat hvad sig af Jorden mon gifva.\n4. [en] In Belgium it is believed that a branch of elder, placed in a jug of water on this day, will foretell the weather of the ensuing summer and autumn. If the buds develop themselves and open freely, the summer will be fruitful; if the contrary happens, a bad harvest is expected. || I Belgien tror man att en fläderkvist, som denna dag sätts i en kanna vatten, förutsäger vädret under den följande sommaren och hösten. Om knopparna utvecklas och slår ut fritt, blir sommaren fruktbar; om motsatsen sker, väntas en dålig skörd.\n5. [en] If New Year’s Eve night wind blow from south, It betokeneth warmth and drouth; If west, much milk, and fish in sea; If north, much cold and storm there’ll be; If east, the trees will bear much fruit; If north, flee it man and beast. || Om vinden på nyårsnatten blåser från söder / bådar det värme och torka; / om från väster, mycket mjölk och fisk i havet; / om från norr, blir det mycket kyla och storm; / om från öster, bär träden mycket frukt; / om från norr, fly den, människa och djur. (hör till 31 december, Nyårsafton)\n6. Kallt nyår blev det goår. (hör till 1 januari, Nyårsdagen)\n7. [is] Fiskiafli næsta sumar fer eptir stjörnusýni á nýársnótt. || Fiskefångsten nästa sommar rättar sig efter hur stjärnorna syns på nyårsnatten. (hör till 1 januari, Nyårsdagen)\n8. [is] Á miðvikudag, verður vetur harður og óhollur, vorið þurt og vindasamt, sumar hagkvæmt, heyskapur mikill og erviður, ávöxtur jarðar góður, úngra manna dauði, erviðar sjóferðir. || På en onsdag blir vintern hård och osund, våren torr och blåsig, sommaren gynnsam, höskörden stor och mödosam, jordens gröda god, unga människors död, svåra sjöresor. (hör till 1 januari, Nyårsdagen)\n\nDag 2027-12-31 (31 december, Nyårsafton)\n1. Ottonde Natt. Helsoot tå medh the Gambla handla wil De Vnge motte ock medh i thetta Spel.\n2. Tå kommer hunger, och mycken Fisk men, Tå blifver dyrt både Korn och Vin,\n3. Stormar det på sjunde natten, så betyder det att många och mäktiga konungar strida oskadde.\n4. - dagsOm åren frysa, ihop (frost nyårsafton och nyårsnaften) blir: det sträng vinter.\n5. Regnar det nyårsafton, så blir höbergningen svår.\n6. [fr] Les premiers présagent de la pluie et un temps obscur pour le mois qui y correspond, ceux dont la braise dure annoncent pour leurs mois respectifs un temps serein et ensoleillé, et ceux qui continuent partiellement à brûler pronostiquent un temps variable. || De förra förebådar regn och mulet väder för den månad som de motsvarar, de vars glöd varar förebådar för sina respektive månader klart och soligt väder, och de som delvis fortsätter att brinna förutsäger växlande väder.\n7. Nyårsdagen mulen blir det9en bedrövlig, inter blåsig; vår, gamlw.menniskor dö i mengd, även husdjuren lida nöd och farligheter: Blåser det julotta. (hör till 1 januari, Nyårsdagen)\n8. [is] Falli hann á laugardag, verður vetur [..] svo að sauðfé farast þá deya gamlir menn . . . . || Infaller den på en lördag, blir vintern [..] så att fåren går förlorade, då dör gamla människor . . . . (hör till 1 januari, Nyårsdagen)"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\"date\": \"2027-12-27\", \"order\": [2, 3, 4, 1, 7, 5, 6, 8], \"unfit\": [6, 8]},\n    {\"date\": \"2027-12-28\", \"order\": [3, 6, 7, 4, 1, 2, 5, 8], \"unfit\": [4, 8]},\n    {\"date\": \"2027-12-29\", \"order\": [1, 2, 4, 3, 6, 5, 7, 8], \"unfit\": [3, 5, 7, 8]},\n    {\"date\": \"2027-12-30\", \"order\": [4, 1, 3, 2, 6, 5, 7, 8], \"unfit\": [5, 7, 8]},\n    {\"date\": \"2027-12-31\", \"order\": [5, 4, 1, 2, 3, 6, 7, 8], \"unfit\": [6, 7, 8]}\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3uykfoJh5Dfv5kL5kYIVATkozol9C1+UL/P6dlskYu2IN+JjFpyf+WWVQ/2/1UJoa7sMynF4tb+p9qzkDLoOeqydONx40O8jOppOb0usKvIPHwwV64hgq5pKsOk5b3VThg9U6g/xnVCUFNR1+QRuRFsW0pCcS7UBJE+4tN0228B/Ry7HH4ohY35/LkWhTT/pdxo+7S8L0YVEV/KIzAhjmDt3+0BPQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2824,
+   "candidatesTokenCount": 294,
+   "totalTokenCount": 3118,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2824
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "EVUwa8T4CebExdIP5aKW4Qk"
+ }
+}

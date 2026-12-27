@@ -18,6 +18,7 @@ saying:solsken-pa-tredje-dagen-klagan-och-cdaf93
     a :Saying ;
     :hasID "solsken-pa-tredje-dagen-klagan-och-cdaf93"^^xsd:token ;
     :hasText "Solsken på tredje dagen: klagan och tvedrägt mellan prelater; på 4:de dagen: ungt folk bli skröpliga; på 5:te: vintersäden och trädgårdsfrukten gå till; på 6:te: godt, fruktsamt år; på 7:de: hungersnöd, endast godt om fisk"@sv ;
+    :hasSayingComment "Dagarna räknas i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

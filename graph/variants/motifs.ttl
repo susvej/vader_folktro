@@ -16,9 +16,9 @@
 # a broader idea; each child motif points to its parent with :broaderMotif, and the sayings
 # linked to a parent with :hasMotif are the members in no child. Each family was proposed
 # by the agent it is attributed to and approved by the owner
-# (research/content-volume/digests/parent-motifs-*.jsonl): 82 parents, 158 child
-# motifs, 794 sayings in a family.
-# 2313 motifs (1249 from groups, 982 by Gemini, 82 parents), 9871 :hasMotif links.
+# (research/content-volume/digests/parent-motifs-*.jsonl): 85 parents, 162 child
+# motifs, 835 sayings in a family.
+# 2316 motifs (1249 from groups, 982 by Gemini, 85 parents), 9873 :hasMotif links.
 
 @prefix :            <https://example.org/vaderlore/> .
 @prefix saying:      <https://example.org/vaderlore/saying/> .
@@ -1323,6 +1323,12 @@ motif:fam-juldagen-mork-jul-ger-god-skord-ljus-jul-ger-dalig
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
+motif:fam-klar-palsmass-badar-gott
+    a :Motif ;
+    rdfs:label "Klar Pålsmäss bådar gott"@sv ;
+    :hasMotifKind motif-kind:prediction ;
+    prov:wasAttributedTo agent:susanne .
+
 motif:fam-kometer-forebadar-torka-och-missvaxt
     a :Motif ;
     rdfs:label "Kometer: förebådar torka och missväxt"@sv ;
@@ -1448,6 +1454,12 @@ motif:fam-overnaturliga-varsel-forebadar-samma-vader-som-nar
     rdfs:label "Övernaturliga varsel: förebådar samma väder som när olyckan skedde"@sv ;
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
+
+motif:fam-petri-stol-frost-och-is-haller-lange
+    a :Motif ;
+    rdfs:label "Petri stol: frost och is håller länge"@sv ;
+    :hasMotifKind motif-kind:prediction ;
+    prov:wasAttributedTo agent:susanne .
 
 motif:fam-regn-i-solsken-nagot-ovanligt-hander
     a :Motif ;
@@ -1586,6 +1598,12 @@ motif:fam-vattenfaglar-bygger-boet-hogre-infor-oversvamning
     rdfs:label "Vattenfåglar: bygger boet högre inför översvämning och högvatten"@sv ;
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
+
+motif:fam-vincentius-dag-avgor-vinskorden
+    a :Motif ;
+    rdfs:label "Vincentius dag avgör vinskörden"@sv ;
+    :hasMotifKind motif-kind:prediction ;
+    prov:wasAttributedTo agent:susanne .
 
 motif:fam-vind-blast-foljs-av-regn
     a :Motif ;
@@ -12721,7 +12739,11 @@ motif:jan-januari-dagen-vaxer-kolden-vaxer :broaderMotif motif:fam-vintern-nar-d
 motif:jan-januari-forsta-dagarna-visar-manaderna :broaderMotif motif:fam-tolv-dagar-forutsager-vadret-for-arets-tolv-manade .
 motif:jan-januari-langa-tander :broaderMotif motif:fam-vintern-har-tander-som-biter .
 motif:jan-krysostomus-julianus-bryter-isen :broaderMotif motif:fam-vinterhelgon-bryter-isen-eller-bygger-den .
+motif:jan-palsmass-klar-mork-kyndelsmass :broaderMotif motif:fam-klar-palsmass-badar-gott .
+motif:jan-palsmass-klart-gott-ar :broaderMotif motif:fam-klar-palsmass-badar-gott .
+motif:jan-prisca-petri-stol-fyrtio-dagar-is :broaderMotif motif:fam-petri-stol-frost-och-is-haller-lange .
 motif:jan-trettondag-bygger-eller-bryter-is :broaderMotif motif:fam-vinterhelgon-bryter-isen-eller-bygger-den .
+motif:jan-vincentius-sol-mycket-vin :broaderMotif motif:fam-vincentius-dag-avgor-vinskorden .
 motif:jul-swithun-regn-ger-fyrtio-dagars-regn :broaderMotif motif:fam-markesdagsregn-regn-pa-dagen-varar-i-fyrtio-dagar .
 motif:jun-gervasius-regn-fyrtio-dagar :broaderMotif motif:fam-markesdagsregn-regn-pa-dagen-varar-i-fyrtio-dagar .
 motif:maj-dig-rosorna-mig-palsen :broaderMotif motif:fam-maj-trots-varen-drojer-vinterns-kyla-kvar .
@@ -21956,6 +21978,7 @@ saying:wenn-s-donnert-im-april-so-3e0d83 :hasMotif motif:apr-april-aska-slut-pa-
 saying:wenn-s-donnert-regnet-es-gemeiniglich-3cbe7d :hasMotif motif:odat-pa-aska-foljer-regn .
 saying:wenn-s-dunderet-in-da14rre-wald-098018 :hasMotif motif:odat-aska-i-bar-skog .
 saying:wenn-s-friert-op-petri-stuhlfeier-4c1afe :hasMotif motif:feb-petter-katt-frost-fyrtio-natter .
+saying:wenn-s-friert-op-petri-stuhlfeier-a8be32 :hasMotif motif:fam-petri-stol-frost-och-is-haller-lange .
 saying:wenn-s-gebirge-sich-erhellt-i-ae14c9 :hasMotif motif:odat-nar-bergen-klarnar-kan-man-ga-ut-pa-faltet .
 saying:wenn-s-gebirge-sich-erhellt-i-ae14c9 :hasMotif motif:odat-nar-kusten-ser-klar-ut-bor-man-ga-inomhus-for-regn .
 saying:wenn-s-gebirge-sich-erhellt-iss-b1e555 :hasMotif motif:odat-nar-bergen-klarnar-kan-man-ga-ut-pa-faltet .
@@ -21978,6 +22001,7 @@ saying:wenn-s-nicht-vorwintert-so-wintert-4d18ab :hasMotif motif:vinter-ingen-fo
 saying:wenn-s-ostern-regnet-ist-die-a1b561 :hasMotif motif:odat-regn-gor-jorden-torstig .
 saying:wenn-s-regnet-am-johannistag-kommt-f1af00 :hasMotif motif:jun-midsommar-regn-skadar-skorden .
 saying:wenn-s-regnet-am-st-annentag-14c543 :hasMotif motif:jul-anna-regn-ger-langt-regn .
+saying:wenn-s-regnet-am-st-vincenztag-6df9c7 :hasMotif motif:fam-vincentius-dag-avgor-vinskorden .
 saying:wenn-s-regnet-an-der-auffahrt-74c676 :hasMotif motif:rorlig-himmelsfard-regn-fordarvar-grodan .
 saying:wenn-s-regnet-an-peter-und-8c0a1f :hasMotif motif:jun-petrus-regn-varar-lange .
 saying:wenn-s-regnet-auf-den-kirchenpfad-878c11 :hasMotif motif:rorlig-sondag-regn-i-oppen-bok-hela-veckan .

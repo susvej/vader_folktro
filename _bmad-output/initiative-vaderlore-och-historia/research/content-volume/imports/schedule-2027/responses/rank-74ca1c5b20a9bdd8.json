@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-05-17",
+  "2027-05-18",
+  "2027-05-19",
+  "2027-05-20",
+  "2027-05-21",
+  "2027-05-22",
+  "2027-05-23",
+  "2027-05-24"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-05-17 (17 maj, Annandag pingst)\n1. våt pingst gör fet jul (hör till 16 maj, Pingstdagen)\n2. Första dagen: om det regnar då blir det svårt att få in höet. (hör till 16 maj, Pingstdagen)\n3. Om pingst kommer sent, harma mi mor ättern Rasmus blir det sen vår, å dä va ett säkert märke (hör till 16 maj, Pingstdagen)\n4. [de] daß man am Rhein auf ein gutes Weinjahr rechnet, wenn man zu Pfingsten schon reife Walderdbeeren findet. || att man vid Rhen räknar med ett gott vinår om man redan vid pingst finner mogna smultron. (hör till 16 maj, Pingstdagen)\n5. [fr] A Penthecouste roses sont, A la saint Jehan s'en vont. || Vid pingst finns rosorna, / vid midsommar går de bort. (hör till 16 maj, Pingstdagen)\n6. [en] Easterly winds on May 19 to 21 (Old Style) indicate a dry summer. || Östliga vindar den 19 till 21 maj (gamla stilen) tyder på en torr sommar.\n7. [en] A dry May and a leaking June Make the farmer whistle a merry tune. || En torr maj och en läckande juni / får bonden att vissla en glad melodi.\n8. Om åskan började att mullra tidigt om våren, skulle det bli en varm sommar och ett gott skördeår.\n\nDag 2027-05-18 (18 maj, Eriksmässa)\n1. När Erik ger ax, ger Olof (29 juli) kaka.\n2. Regnar det i sjunde 'ugan', blir gräsväxten god.\n3. Erik (18 5) \" Ersmäss \" Var det kallt och tomt i ladorna på \" Ersmäss \", då blev.det ett dåligt år.\n4. Var pingstdagen varm skulle sommaren bli kall, trodde man. (hör till 16 maj, Pingstdagen)\n5. [de] Wenn's um Pfingsten regnet, verregnet es die Schnabelweide (d. h. Erdbeeren, Heidelbeeren, Kirschen u. dergl.), (Stockach.) || Om det regnar kring pingst, regnar näbbfödan bort (dvs. jordgubbar, blåbär, körsbär o. dyl.), (Stockach.) (hör till 16 maj, Pingstdagen)\n6. [de] Ein nasser Mai macht viel Geschrei und wenig Heu. || En våt maj ger mycket rop och lite hö.\n7. [en] A leaky May and a dry June Keep the poor man's head abune [above]. || En läckande maj och en torr juni håller den fattiges huvud ovanför [ovanför] vattnet.\n8. \"När rönnen lyser till bys, är såtiden inne,\" sade man.\n\nDag 2027-05-19 (19 maj, Potentia)\n1. Ärterna skulle sås den 19 maj, dock ej i nordanväder, \"ty då blevo de hårdkokta.\"\n2. [en] St. Dunstan was a great brewer, and sold himself to the devil, on condition that his Satanic Majesty should blight the apple-trees, and so stop the production of the rival drink—cider. It was, however, stipulated that the blight should be accomplished in three days, the 17th, 18th, and 19th of May, the latter being St. Dunstan's Day. Hence the cold blast which usually comes about this time. || S:t Dunstan var en stor bryggare och sålde sig åt djävulen på villkor att hans sataniska majestät skulle skada äppelträden med frost och så stoppa tillverkningen av den konkurrerande drycken — cider. Det var dock avtalat att frostskadan skulle utföras på tre dagar, den 17, 18 och 19 maj, den sistnämnda S:t Dunstans dag. Därav den kalla vindstöt som brukar komma kring denna tid.\n3. [de] Der Mai hat die Schwalben in der Hand und Erik (18. Mai) den Kukuk unter dem Arm. || Maj har svalorna i handen och Erik (18 maj) göken under armen. (hör till 18 maj, Eriksmässa)\n4. 'Pingste-nårda jär aldrig bårta'. (hör till 16 maj, Pingstdagen)\n5. [fr] Le vent reste six semaines où il se trouve la veille de la Pentecôte, pendant l'eau bénite.—Somme. || Vinden stannar i sex veckor där den står på pingstaftonen under vigvattnet.—Somme. (hör till 16 maj, Pingstdagen)\n6. [en] Much undulation in the air on a hot day in May or June foretells cold. || Mycket dallring i luften en varm dag i maj eller juni förebådar kyla.\n7. [en] Shear your sheep in May, And shear them all away. || Klipp dina får i maj, och klipp dem alla bort.\n8. Det var inte lönt börja med jordbruket förrän ett barn kunde gå över ängen utan att trampa i snö.\n\nDag 2027-05-20 (20 maj, Karolina)\n1. [de] Bei den Weinbauern und Landleuten am Rhein gilt dagegen der 20. Mai (s. Urbanstag) als das Ende der kalten Nächte. || Hos vinodlarna och lantfolket vid Rhen gäller däremot den 20 maj (se Urbansdagen) som slutet på de kalla nätterna.\n2. Ersmässgnällan vid Erik då brukade det vara kallt. (hör till 18 maj, Eriksmässa)\n3. Om Erik-dagen är kall likaså Eskil, blir sommaren värm. (hör till 18 maj, Eriksmässa)\n4. När ekarna hafva blad före maj, kan man vänta en vacker, fruktsam sommar.\n5. [de] Wenn die Laubfrösche knarren, Magst Du auf Regen harren. || När lövgrodorna knarrar, må du vänta regn.\n6. [de] Sonnenfinsterniß im Mai Führt trockenen Sommer hierbei. || Solförmörkelse i maj för med sig torr sommar.\n7. [en] The merry month of May. || Den glada månaden maj.\n8. När barn om våren mycket blåsa i videpipor, vänta de eller blåsa upp elakt väder.\n\nDag 2027-05-21 (21 maj)\n1. När det regnar trefaldighetssöndag regnar det mycket i bärgen. (hör till 23 maj, Trefaldighetssöndagen)\n2. Om det är vacker väder å torka på trefaldighetssön- dagen, så skall det bli 'skatörk' året efter, (hör till 23 maj, Trefaldighetssöndagen)\n3. [fr] Pluie de la Trinité Fait dépérir les blés Jusqu'au grenier.—Côte d'Or. || Regn på trefaldighet får vetet att tyna ända till sädesloftet.—Côte d'Or. (hör till 23 maj, Trefaldighetssöndagen)\n4. När majus är kall, blir varm, fruktbar sommar.\n5. [de] Maiwasser trinkt den Wein aus. || Majvatten dricker ur vinet.\n6. [de] Im Maien fällt der meiste und nach dem halben Mai der gesundeste Thau. || I maj faller den mesta daggen, och efter mitten av maj den hälsosammaste.\n7. [en] He who sows oats in May Gets little that way. || Den som sår havre i maj får lite på det viset.\n8. Då göken stammar, blir det snart regn.\n\nDag 2027-05-22 (22 maj)\n1. Trefaldighets dag, regnade det då, blev det ett bra år. (hör till 23 maj, Trefaldighetssöndagen)\n2. Var det skiftesam väderlek på Trefaldighetssöndagen, ömsom regn och ömsom solsken, så skulle det bli vackert väder. (hör till 23 maj, Trefaldighetssöndagen)\n3. [de] Danket Sanct Urban, dem Herrn, Er bringt dem Getreide den Kern. || Tacka Sankt Urban, herren, han bringar säden kärnan. (hör till 25 maj, Urbanus)\n4. [pl] Z Magdaleną knam kanikuła wschodzi, święty Bartłomiej onę precz odwodzi. || Med Magdalena stiger rötmånaden upp hos oss, S:t Bartolomeus för bort den. (hör till 25 maj, Urbanus)\n5. [de] Koth im Mai, Aehren im August, || Smuts i maj, ax i augusti,\n6. [en] Storms from the east or south-east, between 17th and 23rd of March (Old Style), indicate a wet summer. || Stormar från öster eller sydost mellan den 17 och 23 mars (gamla stilen) tyder på en våt sommar.\n7. [en] Blossoms in May Are not good, some say. || Blommor i maj är inte bra, säger somliga.\n8. Våren sista dagarna av April om vädret är mildt och jorden lämpligt torr, spindelnät äller daggmask, iakttages ej män björkens knoppning och grönska grönskas björken fort är luften mild, Sälgens blomning börjar tidigare\n\nDag 2027-05-23 (23 maj, Trefaldighetssöndagen)\n1. Om det regnar trefaldighetssöndagen blir det regn var söndag under sommaren.\n2. Sådant väder det är trefaldighetssöndag, sådant väder blir det i bärgningstiden.\n3. Trefaldighets rägn leger mången dräng.\n4. [de] Sanct Urban ist auch ein Weinheld. || Sankt Urban är också en vinhjälte. (hör till 25 maj, Urbanus)\n5. [de] An St. Urban, Was im Weinberg, gehört dem Bauern an, || På S:t Urban, det som är i vingården tillhör bonden, (hör till 25 maj, Urbanus)\n6. [de] Ist der May wohl bewindt, so gfellt es wol dem Bawern Gsind. || Är maj ordentligt blåsig, så behagar det bondens folk.\n7. [en] He who mows in May Will have neither fruit nor hay. || Den som slår i maj får varken frukt eller hö.\n8. Så var de ängelägna de folk som bodde vi sjöstränderna att ge akt vilken vind det var, då isen gick upp åt vilket håll isen dref om det var väst eller östlandet, Norr eller söder hörde jag alldrig, gick isen åt öster blef det god äring och bra skörd men dref den åt väster blef det ett dåligt år mäd torka och små skördar.\n\nDag 2027-05-24 (24 maj)\n1. Sådant vädret var Högasöndag (Trefaldighetssöndagen) sådan skulle sommarens väderlek bliva. (hör till 23 maj, Trefaldighetssöndagen)\n2. Regnar det trefaldighets söndag, så regnar det sedan i 7 veckor. (hör till 23 maj, Trefaldighetssöndagen)\n3. [fr] Urbinet, Le pire de tous quand il s'y met, Car il casse le robinet. || Lille Urban, den värste av alla när han sätter i gång, för han slår sönder kranen. (hör till 25 maj, Urbanus)\n4. [en] At St. Urban gather your walnuts. || På S:t Urban, samla dina valnötter. (hör till 25 maj, Urbanus)\n5. [en] Dry May brings nothing. || Torr maj ger ingenting.\n6. [de] Gibt's im Mai der Nebel viel, fehlt's an Aepfel und Birnen zum Spiel. || Blir det mycket dimma i maj saknas äpplen och päron till leken.\n7. [de] Den Maien — Zwischen zweien. || Maj — mittemellan.\n8. Tecken för vårsåddens början. Då torduveln börjar flyga på kvällen, då lönnen blommar, då svallis å vissa berg norrsidan lossnar och faller ned såfläck."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-05-17\",\n      \"order\": [1, 7, 8, 2, 4, 5, 6, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-05-18\",\n      \"order\": [1, 3, 2, 8, 4, 6, 7, 5],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-05-19\",\n      \"order\": [1, 4, 3, 6, 7, 5, 2, 8],\n      \"unfit\": [2, 8]\n    },\n    {\n      \"date\": \"2027-05-20\",\n      \"order\": [1, 2, 3, 5, 4, 8, 6, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-05-21\",\n      \"order\": [4, 8, 6, 7, 5, 1, 2, 3],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-05-22\",\n      \"order\": [1, 2, 5, 3, 7, 4, 6, 8],\n      \"unfit\": [4, 6, 8]\n    },\n    {\n      \"date\": \"2027-05-23\",\n      \"order\": [1, 2, 3, 6, 7, 5, 4, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-05-24\",\n      \"order\": [1, 2, 5, 6, 3, 4, 8, 7],\n      \"unfit\": [7]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3uLd9I67qumlGmUqXfgGZnWAOxZBwMzFHwIlgR2hQ47zsbz+BVX/I0+Lt5CJjXwCVFsoP9sjvbW36rBdrmmPFmd4ZfII1RbfXe3z8D8cWzH49WRCZuP/K0R3vCGk7gZowSd03YQmhC16aMF55DTyXYpFpIiVnbXao2hbQlp+Nfmpq7ynrruCIWqJFSvXAorBFsdYHERR6hubqOtVfBSUVya6wPhsA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3416,
+   "candidatesTokenCount": 505,
+   "totalTokenCount": 3921,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3416
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "pVQwa4GKD-GLiLMPgYq6uQs"
+ }
+}

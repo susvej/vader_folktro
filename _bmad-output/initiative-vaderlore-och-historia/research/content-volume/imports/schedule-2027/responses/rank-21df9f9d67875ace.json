@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-09-14",
+  "2027-09-15",
+  "2027-09-16",
+  "2027-09-17",
+  "2027-09-18",
+  "2027-09-19",
+  "2027-09-20",
+  "2027-09-21"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-09-14 (14 september, Korsmässa)\n1. [is] Svo sem viðrar frá krossmessu á haust (14. Sept.) til allra heilagra messu, svo mun viðra það eptir er það ár til enda. || Såsom vädret är från korsmässan om hösten (14 sept.) till allhelgonamässan, så blir vädret resten av året till dess slut.\n2. \"Ä blås torkvädrä\" säger man när det stormar i September, \"nu bi sädi torr\"\n3. [de] September-Regen Für Saat und Reben Dem Bauer gelegen, || Septemberregn passar bonden för sådd och vinrankor,\n4. [pl] Oto wrzesień, bliska jesień! || Se, september, hösten är nära!\n5. När orren spelar om hösten då blir det vackert väder i sju veckor.\n6. [en] Blackbirds flocking in the fall indicate a spell of cold weather. || Koltrastar som samlas i flock på hösten tyder på en period av kallt väder.\n7. Kan man under måltiden, äta rent upp, (tömma faten,) blir det grannt väder dagen efter.\n8. Torsda har sitt vär för sej själv.\n\nDag 2027-09-15 (15 september, Natanael och Gustava)\n1. [en] September 15 is said to be a fine day six years out of seven. || Den 15 september sägs vara en vacker dag sex år av sju.\n2. [en] On S. Nicetas the wild geese fly away (a sign of the approach of winter). || På S:t Niketas flyger vildgässen bort (ett tecken på att vintern närmar sig).\n3. [en] When a cold spell occurs in September and passes without a frost, a frost will not occur until the same time in October. || När en köldknäpp inträffar i september och går över utan frost kommer ingen frost förrän vid samma tid i oktober.\n4. Falla löfven tidigt från träden, så är att vänta en vacker efterhöst och mild väder.\n5. 3 st sjösprång skulle det varit innan det blef vinter\n6. [en] The approach of blue-fish to the Middle Atlantic coast is a true indication of a shift of wind to the north within twenty-four or thirty-six hours. The observer furnishing the above states that he has not known this saying to have failed once in the past twenty-five years, and assigns as a reason that in autumn all fish go south, and the blue-fish, it appears, is able to anticipate this change and approaches the coast, where it may strike the feed-fish on their way south. || Att blåfisken närmar sig kusten vid mellersta Atlanten är ett säkert tecken på att vinden slår om till nord inom tjugofyra eller trettiosex timmar. Den iakttagare som lämnat ovanstående uppger att han inte vetat detta talesätt slå fel en enda gång under de senaste tjugofem åren, och anger som skäl att all fisk drar söderut om hösten, och blåfisken förmår tydligen förutse denna förändring och närmar sig kusten, där den kan träffa på födofisken på dess väg söderut.\n7. hade \" snö i håret \", så skulle det bli en mycket sen vår.\n8. När elden brinner med blå låge, väntas köld.\n\nDag 2027-09-16 (16 september, Eufemia)\n1. [fr] Pluye de saint Michel, soit devant, soit derrière, elle ne demeure au ciel. || Regn vid Mikaelsdagen, vare sig före eller efter, stannar inte på himlen.\n2. Så myckin Dagg skal och i Höstmånan komma Thet blifwer oß til gagn och froma.\n3. [de] Wenn die Grille im September singt, so kaufe kein Korn zum verkaufen; || Om syrsan sjunger i september, så köp ingen säd för att sälja;\n4. När mygg mon Hästen bijta swåra Theß meer Regn skal tu taga wara.\n5. när tranorna börja farit har altid räknas 7 vickor till snö och när gässen flyttat har det varit 3 vickor, vilka ha brukat stämt in\n6. [en] If, during the autumn, the winds have been mainly from the south-east, or if the temperature has been lower than usual, it generally rains a great deal about the end of the year. || Har vindarna under hösten mest kommit från sydost, eller har temperaturen varit lägre än vanligt, regnar det i allmänhet mycket kring årets slut.\n7. Om det var en stor ”gåle” kring månen, så blev det oväder att vänta.\n8. Regnbågen, om det mulnar över den, blir det en regnperiod.\n\nDag 2027-09-17 (17 september, Lambert)\n1. [de] Sanct Lambert hell und klar, Bringt ein trocken Frühjahr. || Sankt Lambert ljus och klar bringar en torr vår.\n2. [fr] Saint Lambert pluvieux Neuf jours dangereux. || Regnig S:t Lambert, nio farliga dagar.\n3. [en] Is the autumn warm, bright, and clear, We may expect a fertile year. || Är hösten varm, ljus och klar / kan vi vänta ett fruktbart år.\n4. Många rönnbär båda vit höst.\n5. blid höst anses förebåda sträng vinter\n6. [en] When bounteous autumn crowns the circling year, And fields and groves his russet livery wear, If from the earth the numerous hornets rise, Sweeping a living whirlwind through the skies, Then close on autumn's steps will winter stern With blustering winds and chilling rains return. || När den givmilda hösten kröner det kretsande året och fält och lundar bär hans rödbruna dräkt, om då de talrika bålgetingarna stiger från jorden och sveper fram som en levande virvelvind genom luften, då återvänder strax i höstens spår den stränga vintern med blåsiga vindar och kyliga regn.\n7. 'Horrevindar' (hvirfvelvindar) båda regn.\n8. Om askan klimpar sig, som vore den våt, bebådas töväder.\n\nDag 2027-09-18 (18 september, Metodius)\n1. 4. ähro Himerdagar/ then 18. 19. 20. 21. Höres Tordöön/ thet täcknar fruchtsampt åhr och stoor Herre dödh.\n2. [en] A quiet week before the autumn equinox and after, the temperature will continue higher than usual into the winter. || En lugn vecka före höstdagjämningen och efter, så håller sig temperaturen högre än vanligt in i vintern. (hör till 21 september, Matteus)\n3. [en] St. Matthee, Shut up the bee. || S:t Matteus, stäng in biet. (hör till 21 september, Matteus)\n4. Det lär vara olika många ljusa och mörka fält i den. De mörka skulle då beteckna nederbörd och de ljusa uppehållsväder.\n5. Kommer snö förrän lövet fallit av så anser vi att vi. ha tö att vänta ty det gula lövet ska ner på bara marken.\n6. [en] When autumn's days are nearly passed away, And winter hastens to assume his sway, Mark if the kine and sheep at eventide Toss up their hornèd heads, with nostril wide Imbibe the northern breeze, and furious beat The echoing meadows with their cloven feet ; For tyrant winter comes with icy hand, || När höstens dagar nästan har gått, och vintern skyndar att ta makten, se efter om korna och fåren vid kvällen kastar upp sina hornade huvuden, med vida näsborrar insuper nordanbrisen och rasande slår de ekande ängarna med sina klövar; ty vintern, tyrannen, kommer med isig hand,\n7. Korpen – det blev alltid ont väder, om han \"slog på klonken\".\n8. Tredje dagen betyder något, fjerde intet, femte dagen bestämmer vädret.\n\nDag 2027-09-19 (19 september, Fredrika)\n1. [en] If on September 19th there is a storm from the south, a mild winter may be expected. || Kommer det den 19 september en storm från söder kan man vänta sig en mild vinter.\n2. [de] An St. Matthä ist das schöne Wetter vorüber, || På S:t Matteus är det vackra vädret förbi, (hör till 21 september, Matteus)\n3. [pl] Na św. Mateusz, jeśli mróz, jeszcze sanie do szopy włóż. || Är det frost på S:t Matteus, så ställ ännu in släden i skjulet. (hör till 21 september, Matteus)\n4. När vintergatan är mycket ljus och klar på hösten, blir det sträng vinter.\n5. De såg på arka - Det är när det står strimmor på himmelen om hösten eller föråret - de ser dem om kvällarna före solnedgången: står de från norr till söder, blir det tork, men står de från öster till väster, blir det vått.\n6. [de] daß wenn die alten Hähne die Federn zuerst am Schwanze verlieren, der Landmann mit der Roggensaat nicht zu eilen brauche, weil dann ein baldiger Winter nicht zu erwarten steht; verlieren jedoch die Hähne die Federn zuerst am Halse, so wird der Winter nicht säumen. || att om de gamla tupparna först fäller fjädrarna på stjärten, så behöver lantmannen inte brådska med rågsådden, eftersom en snar vinter då inte är att vänta; fäller tupparna däremot fjädrarna först på halsen, så dröjer vintern inte.\n7. Svalorna om morgonen flyga öfver vatten och slå med vingarna deri;\n8. Likaså när uven och gräsänden[?] skriker.\n\nDag 2027-09-20 (20 september, Fausta)\n1. [en] If the wind blows from the southeast during September 20th and 21st, the weather from the middle of February to the middle of March will be warm. || Om vinden blåser från sydost den 20 och 21 september blir vädret från mitten av februari till mitten av mars varmt.\n2. [en] The three days of September (20th, 21st, and 22d) rule the weather for October, November, and December. || Septembers tre dagar (den 20:e, 21:a och 22:a) styr vädret för oktober, november och december.\n3. [de] An Matthäi Die Mütze über die Ohren zieh'. || På Matteus, dra mössan över öronen. (hör till 21 september, Matteus)\n4. Sena blommor i trädgårdarna bådar vacker höst och lindrig vinter.\n5. Kornblixten var inte någott förebud för kornskörden, kornblixsten kom på hösten och på klar himmen och troddes bebåda efterföljande vinter blifva både torr och kall.\n6. [en] A long harvest, a little corn. || Lång skörd, lite säd.\n7. När katten (särskilt gammelkatta) leker mycket inne i stugan, \"river ho ner uvär\" (oväder) snö.\n8. När man förnimmer ett doft dånande i skogen om morgonen flere gånger å rad, bebådar det regn; men höres det häftigt, kommer hvinande storm.\n\nDag 2027-09-21 (21 september, Matteus)\n1. [de] Wenn Matthäus weint statt lacht, Er Essig aus dem Weine macht; || Om Matteus gråter i stället för att skratta, gör han ättika av vinet;\n2. [de] Tritt Matthäus (21. September) stürmisch ein, Wird's bis Ostern Winter sein. || Kommer Matteus (21 september) stormande, blir det vinter ända till påsk.\n3. [fr] Quand il pleut à la Saint Matthieu Fais coucher tes vaches et tes bœufs. || När det regnar på S:t Matteus, låt dina kor och oxar lägga sig.\n4. [de] Matthäus packt die Birnen ein. || Matteus packar in päronen.\n5. När östanvind blåser vid sädesskörden, tar hafsfrun kraften af fodret; blåser vestanvind får bonden sjelf allt gagn af fodret till sin boskap.\n6. [en] If the early autumn is mild, the sheep generally suffer from famine. || Är den tidiga hösten mild lider fåren i allmänhet av svält.\n7. När gässen titta mot himlen, blir det regn.\n8. När Dimban om morgonstunden väter mycket, eller Daggen faller starkt, blifver dagen klar;"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-09-14\",\n      \"order\": [1, 2, 3, 5, 6, 4, 8, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-09-15\",\n      \"order\": [1, 3, 4, 2, 5, 8, 7, 6],\n      \"unfit\": [7, 6]\n    },\n    {\n      \"date\": \"2027-09-16\",\n      \"order\": [2, 3, 5, 8, 4, 7, 6, 1],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-09-17\",\n      \"order\": [1, 2, 4, 5, 3, 7, 8, 6],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-09-18\",\n      \"order\": [1, 5, 7, 8, 2, 3, 6, 4],\n      \"unfit\": [3, 4]\n    },\n    {\n      \"date\": \"2027-09-19\",\n      \"order\": [1, 4, 5, 2, 3, 6, 7, 8],\n      \"unfit\": [2, 3, 7, 8]\n    },\n    {\n      \"date\": \"2027-09-20\",\n      \"order\": [1, 2, 4, 5, 8, 7, 6, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-09-21\",\n      \"order\": [2, 1, 3, 4, 8, 7, 5, 6],\n      \"unfit\": []\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uMyJaDyj3/7+dybn7Q/nc1fctFtVz5x8jU7dmesGn73+h1n3NBkDDhMeqyaeOkEkBwK7dEw4fRPGegluknMl8NP6c6XixfapBfLt6BCVoat7ePg9xAfUdH3tH09AFFf0Zx/KNU0VCK9KdnIm4m0usZzxEy1a1rmuy6l9lWJ8QxFi+ScxOyYK3okEJFrmzytk7NExB9Hs2YHKkOg+SMHau/Olz0Wp8="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3524,
+   "candidatesTokenCount": 509,
+   "totalTokenCount": 4033,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3524
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "31Qwa7ijNq_hytMPvcDsyQo"
+ }
+}

@@ -21,6 +21,7 @@ saying:rioja-dag-ef-aegt-vill-skina-515148
     :hasText "Þriöja dag ef þægt vill skína, þras og villur kristnir sýna."@is ;
     :swedishText "Vill den tredje dagen skina behagligt, visar de kristna träta och villfarelser."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tredje dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

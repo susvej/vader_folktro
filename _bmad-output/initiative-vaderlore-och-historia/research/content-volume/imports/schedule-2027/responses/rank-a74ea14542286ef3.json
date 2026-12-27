@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-11-01",
+  "2027-11-02",
+  "2027-11-03",
+  "2027-11-04",
+  "2027-11-05",
+  "2027-11-06",
+  "2027-11-07",
+  "2027-11-08"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-11-01 (1 november, Allhelgonadagen)\n1. väderleksmärke \", Helgomässvinter = Anders, mässtö = jul sommar å påsk snö, ock då skulle det bli sen vårsådd det året.\n2. Det fanns ett gammalt rim som sade at-K \" Vinterns väder är känt, det har:Allhelgonadagen bestämt \".\n3. WJltu weta hurudana Wintren warda må Så skal tu Allhelgona Dagh i Skogen gå Och skal tu ther een Böök vpleeta Hwar på tu skalt thet få at weta. Ther aff må tu een Spåån affskära Är han torr/ tå skal Wintren warm warda /\n4. [it] Se i Sant i troa 'l temp rot, lur i le giösta : Ma se i le troa bu, i le disgiösta || Om helgonen finner vädret i oordning, ställer de det till rätta: men om de finner det gott, ställer de det i oordning\n5. [en] On the 1st of November (All Saints' Day), if the weather hold clear, An end of wheat sowing do make for the year. || Den 1 november (Allhelgonadagen), om vädret håller sig klart, gör slut på årets vetesådd.\n6. När Hundens Buuk myckit Knurrar Äter myckit Grääs griner och murrar Tå wil thet gerna så tilgå At wij snart ther effter itt Regn få.\n7. Starck heta på slutet af långsam torka, lycktas ofta med Tordön.\n8. Stark svedje- eller torfrök hindrar nederbörden.\n\nDag 2027-11-02 (2 november, Tobias)\n1. [en] If it rain on this day the Dalmatians say, \"The dead are weeping.\" || Om det regnar denna dag, säger dalmatierna: ”De döda gråter.”\n2. \"Helgomässovinter skridande, kommer Anders med möda ridande.\" (hör till 1 november, Allhelgonadagen)\n3. [is] Ef gott er allra heilagra messu (1. Nov.), boðar góöan vetur. || Om det är gott väder på allhelgonamässan (1 nov.), förebådar det en god vinter. (hör till 1 november, Allhelgonadagen)\n4. [de] Allerheil'gen feucht, Wird der Schnee nicht leicht. || Allhelgona fuktig, blir snön inte lätt. (hör till 1 november, Allhelgonadagen)\n5. [de] Am Allerheiligen säe Weizen und sammle Disteln. || På allhelgonadagen så vete och samla tistlar. (hör till 1 november, Allhelgonadagen)\n6. Stående ny e liggande sjöman å liggande ny e stående sjöman.\n7. Tåga på ny ger skidda å dy (= Tjocka vid nymåne ger uselt väder och regn.)\n8. Vädersolar betyda alltid blåst.\n\nDag 2027-11-03 (3 november)\n1. Den första snön eller rimfrosten efter \" Hålnamåss \" (den 1:te november) ansågs utgöra ett pålitligt \" kornmärke \". (hör till 1 november, Allhelgonadagen)\n2. Till häljamäss brukar det bli ruskväder med snöblandat regn. Det kallas häljamässglöppe. (hör till 1 november, Allhelgonadagen)\n3. [de] An Allerheiligen Sonnenschein, Tritt der Nachsommer ein, || Solsken på alla helgons dag, så kommer eftersommaren, (hör till 1 november, Allhelgonadagen)\n4. [pl] We Wszystkich Świętych, jeśli ziemia skrzepła, cała zima będzie ciepła; a jeśli słotno, będzie o drzewo markotno. || Om jorden har frusit på allhelgona, så blir hela vintern varm; men är det regnväder, blir det bekymmer om veden. (hör till 1 november, Allhelgonadagen)\n5. [it] A Agnissanti Manicotto e guanti || Vid allhelgona muff och handskar (hör till 1 november, Allhelgonadagen)\n6. När katten tvättar sig så att han får tassen bakom öranen så bli det regn.\n7. Faller sotet af sig sjelft ned ur skorstenen, bådas regn.\n8. Norrskenet berodde på att solen sken på isberg. Det skulle bli grymt väder, när det visade sig.\n\nDag 2027-11-04 (4 november, Amatius)\n1. [pl] Na świętego Karola wyjrzy z pod śniegu rola. || På S:t Karl tittar åkern fram under snön.\n2. 'Allhelgona-natt Skall alla stumblar få hatt.' (Stubbar hafva snö.) (hör till 1 november, Allhelgonadagen)\n3. [no] Helgamess (1 Novb.) er Vetteren viss. || Vid allhelgonamäss (1 nov.) är vintern säker. (hör till 1 november, Allhelgonadagen)\n4. [en] If ducks do slide at Hollantide, At Christmas day they’ll swim; If ducks do swim at Hollantide, At Christmas day they’ll slide. || Om ankorna glider på is vid Allhelgona, så simmar de på juldagen; om ankorna simmar vid Allhelgona, så glider de på is på juldagen. (hör till 1 november, Allhelgonadagen)\n5. [de] Allerhilligen Dag Fressland wol beklagen mag. || Allhelgonadagen må Friesland väl beklaga. (hör till 1 november, Allhelgonadagen)\n6. Regnbåge om morgonen medför oväder, men regnbåge om aftonen vackert väder.\n7. När hundarna tjuta, blir det åska.\n8. Denna fogel ger ock förehåd om väderleken: när han höres parra, blir det tork-väder.\n\nDag 2027-11-05 (5 november)\n1. Höres tå Toordöön/ thet täcknar itt godt åhr.\n2. [de] Ist im November die Buche starr und fest, Sich große Kälte erwarten läßt. || Är boken i november stel och fast, kan man vänta sig stor kyla.\n3. [en] A heavy November snow will last until April. (New England.) || Ett kraftigt snöfall i november ligger kvar till april. (New England.)\n4. [de] wenn jedoch das Gewitter bei Vollmond eintritt, so soll das Getreide zwar im Gebirge gut, in der Ebene jedoch sehr schlecht gerathen. || men om åskvädret inträffar vid fullmåne, så ska säden visserligen lyckas väl i bergen, men mycket dåligt på slätten.\n5. [en] When wild geese fly to the southeast in the fall, in Kansas, expect a blizzard. || När vildgässen flyger mot sydost på hösten i Kansas, vänta en snöstorm (blizzard).\n6. När dä lyser ur marka, blir dä ombyte på vä'r.\n7. Men kommer vrålet ifrån ifrån Lövö Tå så blir det sörlig vind och \"uppslaw i värt\"\n8. Fick man ett gott regn den dagen, ansåg man sig få rik skörd, för då fick man även ett gott midsommarregn.\n\nDag 2027-11-06 (6 november)\n1. Om nov. nytänne är på en söndag och Karlavagnen går från nordöst till sydväst, då skall det frysa och töa 7 gånger före jul.\n2. [en] If the November goose bone be thick, So will the winter weather be; If the November goose bone be thin, So will the winter weather be. || Är novembergåsens ben tjockt, så blir också vintervädret; är novembergåsens ben tunt, så blir också vintervädret.\n3. [en] When in November the water rises, it will show itself the whole winter. || När vattnet stiger i november visar det sig hela vintern.\n4. [en] Thunder in November on the Northern lakes is taken as an indication that the lakes will remain open till at least the middle of December. || Åska i november på de nordliga sjöarna tas som ett tecken på att sjöarna förblir öppna åtminstone till mitten av december.\n5. [en] A moist autumn, with a mild winter, is followed by a cold and dry spring, retarding vegetation. || En fuktig höst med mild vinter följs av en kall och torr vår som håller tillbaka växtligheten.\n6. Om det rimmar möt, blir det sunnavind.\n7. Gårdar och kransar kring solen, månen och stjernorna betyda nederbörd och oväder.\n8. Skriker Domherren nära husen, blir svårt oväder.\n\nDag 2027-11-07 (7 november)\n1. När Mårten åker på släde, så rider Anders, och tvärtom. (hör till 10 november, Martin Luther)\n2. Men gick åskan på Mårtens dag, så skulle vädret bliva stadigt och det skulle bli ett gott år. (hör till 10 november, Martin Luther)\n3. Sådan väderleken är på \"mårtensnätterna\" (natten till och natten efter Mårten) sådan skall den bli under vintern. Är det då milt, så blir vintern mild, och tvärtom. (hör till 10 november, Martin Luther)\n4. [de] An Sanct-Martin scherzt der Winter nicht bald, Schnee und Frost kommen mit Gewalt. || På S:t Mårten skämtar vintern inte länge, snö och frost kommer med våld. (hör till 10 november, Martin Luther)\n5. [de] Von Martini bis zum Weihnachtsfest geht's allen armen Leuten schlecht. || Från Mårtensdagen till julen har alla fattiga det illa. (hör till 10 november, Martin Luther)\n6. Sånt värt e dan före nytänning, sånt blir nyt.\n7. När grågässen kommer snart, blir det snar sommar.\n8. När foglarna skocka sig då blir det regn.\n\nDag 2027-11-08 (8 november, Villehad)\n1. [en] If St Michael binds (with ice), St Nicholas (Dec. 6) will loose. || Om S:t Mikael binder (med is), löser S:t Nikolaus (6 dec.).\n2. Snö som faller denna dag är skadlig för höstsäden, om ej marken är tjälad= underfrusen. (hör till 10 november, Martin Luther)\n3. [de] Martensdag dunkel, werd de Bûer en Junker. || Mårtensdagen mörk, blir bonden en junker. (hör till 10 november, Martin Luther)\n4. [de] An Sanct-Martin lege Holz ins Kamin. || På S:t Mårten lägg ved i spisen. (hör till 10 november, Martin Luther)\n5. [et] Kui Märt ei mäetä, sis Kadri kaotas, Simmu sǟd silda || Om Mårten inte bringar röta, så förstör Katarina och bygger Simon bron. (hör till 10 november, Martin Luther)\n6. Vid nymåne och fullmåne kan ofta bli väderskifte.\n7. En myggsvärm i solnedgången har har alldeles samma betydelse.\n8. Om åskan slår i bar skog blir det frusen säd om hösten"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-11-01\",\n      \"order\": [2, 3, 1, 4, 5, 6, 7, 8],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-11-02\",\n      \"order\": [2, 4, 3, 7, 6, 8, 1, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-11-03\",\n      \"order\": [2, 4, 3, 1, 6, 7, 8, 5],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-11-04\",\n      \"order\": [2, 4, 3, 1, 6, 7, 8, 5],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-11-05\",\n      \"order\": [1, 2, 3, 6, 7, 4, 5, 8],\n      \"unfit\": [4, 5, 8]\n    },\n    {\n      \"date\": \"2027-11-06\",\n      \"order\": [1, 7, 8, 6, 2, 3, 4, 5],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-11-07\",\n      \"order\": [1, 3, 2, 4, 6, 8, 7, 5],\n      \"unfit\": [5, 7]\n    },\n    {\n      \"date\": \"2027-11-08\",\n      \"order\": [3, 4, 5, 6, 8, 1, 2, 7],\n      \"unfit\": [1, 2, 7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3tBect0fBL41dO2SCkCAkv9WrWbsxw97LaqWkOAJk9Pn+kY+mTiPDxXxeN9Plt53LIXMLbNp6mxP9+MtruHfxOVmS+mZJa6Yw3fTTa3mc8gFzsZUtuWa5C2hCWQi/O34uDTigfmgVZnrcT70llv//02qNe7VkNsN9qFc+BO0GHdc4ICtKYv/oZxj9t7Jy9nn8Rm7hOaDkI6pJcINPrV24QQAuqVx3Q="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3165,
+   "candidatesTokenCount": 522,
+   "totalTokenCount": 3687,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3165
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "9VQwa638K8G-xdIPoPzryA4"
+ }
+}
