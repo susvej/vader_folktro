@@ -2922,6 +2922,7 @@ saying:gar-askan-sent-blir-det-en-7e61a5 :noPriorWorkAsOf "2026-12-23"^^xsd:date
 saying:gar-askan-sent-pa-hosten-blir-5e4d00 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:gar-den-in-torr-sa-kommer-580d3d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:gar-rattorna-in-i-husen-massinvation-08fd7e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
+saying:gar-sjusovaredan-in-med-regn-gar-62d641 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:gar-solen-klart-upp-eller-ned-2c63be :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:gar-solen-klart-upp-utan-att-41bf69 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:gar-solen-ned-klar-torsdagskvallen-under-f3cd1a :noPriorWorkAsOf "2026-12-23"^^xsd:date .

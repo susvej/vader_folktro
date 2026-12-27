@@ -1,0 +1,166 @@
+# Own tests of weather sayings (story 4.4, FR-TST-07).
+# Written and committed BEFORE any result was computed (FR-TST-05, NFR-RIG-01). The script
+# (src/vaderlore/owntests.py) refuses to run when this file has uncommitted changes.
+# Do not change a threshold or a rule after seeing a result. If that is ever unavoidable,
+# add an entry to `changes` below; it is shown on every test page.
+
+changes = []
+
+# --- Rules shared by all tests -------------------------------------------------------------
+[rules]
+# Normal: the mean of the same quantity over the 30 surrounding years that have complete
+# data (15 before and 15 after, the year itself left out; at the ends of a series, the
+# nearest 30). "Warm / cold / wet / many rain days" means strictly above or below it.
+normal_years = 30
+# A year is left out, and counted, when any day of one of its windows is missing.
+rain_day_mm = 0.1
+# Measure: d = P(outcome | sign) - P(outcome | no sign), with a Newcombe 95 % interval
+# (two Wilson intervals), a two-sided Fisher exact test and a Holm correction over the
+# primary results of all tests in this file.
+alpha = 0.05
+# Verdict, checked in this order:
+#   stammer:        d >= min_effect and corrected p < alpha
+#   stammer-delvis: d > 0 and (corrected p < alpha, or uncorrected p < alpha)
+#   stammer-inte:   the interval's top is below max_top, or d < 0 with corrected p < alpha
+#   kan-ej-avgoras: otherwise
+min_effect = 0.10
+max_top = 0.15
+# Periods: years up to and including early_to against years from late_from. Difference of
+# the two d, tested with a two-sided z test (unpooled standard errors), Holm corrected over
+# all tests. A verdict carries a condition only if the corrected p is below alpha.
+early_to = 1900
+late_from = 1961
+
+# --- Series --------------------------------------------------------------------------------
+[series.uppsala]
+dataset = "uppsala-temperature"
+variable = "homogenised"      # corrected for the urban effect (column 5)
+place = "uppsala"
+label = "Uppsala, stadskorrigerad dygnsmedeltemperatur"
+
+[series.stockholm]
+dataset = "stockholm-temperature"
+variable = "homo"             # adjusted for the urban heat island
+place = "stockholm"
+label = "Stockholm, justerad dygnsmedeltemperatur"
+
+[series.uppsala-rain]
+dataset = "uppsala-precipitation-97520"
+variable = "precipitation"
+place = "uppsala"
+label = "Uppsala, dygnsnederbörd (station 97520)"
+
+# --- Tests ---------------------------------------------------------------------------------
+# A window is from..to, both inclusive, as MM-DD in the year being tested; when `from` is
+# later in the calendar than `to`, it starts in the year before. "02-29" as `to` means the
+# last day of February. kind: mean, total, rain_days (days with >= rain_day_mm) or
+# any_rain (at least one such day). direction: above or below the normal; any_rain has none.
+# A variant changes only what it names. Variants are shown, and never decide a verdict.
+
+[[test]]
+id = "februari-mars"
+saying = "om-februari-ar-mild-kan-man-3f64d8"
+title = "Mild februari, kall mars"
+literal_claim = "Om februari är mild, kan man vänta många frostnätter när våren kommer."
+testable_claim = "Efter en februari som är varmare än normalt är mars oftare kallare än normalt än efter andra februarimånader."
+note = "Ordspråket talar om frostnätter när våren kommer. Vi prövar påståendet om en kall mars."
+series = "uppsala"
+[test.sign]
+from = "02-01"
+to = "02-29"
+kind = "mean"
+direction = "above"
+sv = "februari var varmare än normalt"
+[test.outcome]
+from = "03-01"
+to = "03-31"
+kind = "mean"
+direction = "below"
+sv = "mars blev kallare än normalt"
+[[test.variant]]
+id = "stockholm"
+label = "Stockholm"
+series = "stockholm"
+[[test.variant]]
+id = "mars-maj"
+label = "Hela våren, mars–maj"
+outcome = { from = "03-01", to = "05-31" }
+
+[[test]]
+id = "sjusovare"
+saying = "som-vadret-ar-sjusofvaredagen-blir-det-eb1b41"
+title = "Regn på sjusovaredagen, regn i sju veckor"
+literal_claim = "Var det regn sjusovaredan, blev det regn sju veckor."
+testable_claim = "Om det regnar den 27 juli får de följande sju veckorna (28 juli–14 september) oftare fler regndagar än normalt än om det är uppehåll den 27 juli."
+series = "uppsala-rain"
+[test.sign]
+from = "07-27"
+to = "07-27"
+kind = "any_rain"
+sv = "det regnade den 27 juli"
+[test.outcome]
+from = "07-28"
+to = "09-14"
+kind = "rain_days"
+direction = "above"
+sv = "de sju följande veckorna fick fler regndagar än normalt"
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+[[test.variant]]
+id = "mangd"
+label = "Regnmängd i stället för antal regndagar"
+outcome = { kind = "total" }
+
+[[test]]
+id = "anders"
+saying = "om-anders-braskar-jul-slaskar-och-107557"
+title = "Braskar Anders, slaskar julen"
+literal_claim = "Om det är kallt på Andersdagen (30 november) blir det slaskigt och milt till jul."
+testable_claim = "Om den 30 november är kallare än normalt blir julen (24–26 december) oftare varmare än normalt än annars."
+series = "uppsala"
+[test.sign]
+from = "11-30"
+to = "11-30"
+kind = "mean"
+direction = "below"
+sv = "den 30 november var kallare än normalt"
+[test.outcome]
+from = "12-24"
+to = "12-26"
+kind = "mean"
+direction = "above"
+sv = "julen (24–26 december) blev varmare än normalt"
+[[test.variant]]
+id = "stockholm"
+label = "Stockholm"
+series = "stockholm"
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "kall-vinter"
+saying = "kalter-winter-heier-sommer-285536"
+title = "Kall vinter, varm sommar"
+literal_claim = "Efter en kall vinter kommer en het sommar."
+testable_claim = "Efter en vinter (december–februari) som är kallare än normalt blir sommaren (juni–augusti) oftare varmare än normalt än efter andra vintrar."
+series = "uppsala"
+[test.sign]
+from = "12-01"
+to = "02-29"
+kind = "mean"
+direction = "below"
+sv = "vintern var kallare än normalt"
+[test.outcome]
+from = "06-01"
+to = "08-31"
+kind = "mean"
+direction = "above"
+sv = "sommaren blev varmare än normalt"
+[[test.variant]]
+id = "stockholm"
+label = "Stockholm"
+series = "stockholm"

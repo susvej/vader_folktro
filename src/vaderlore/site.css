@@ -115,6 +115,10 @@ header nav a { margin-left: 0.75rem; }
 .reveal { background: var(--accent); padding: 0.5rem 1rem; }
 .reveal summary { cursor: pointer; font-weight: 600; padding: 0.35rem 0; }
 
+.table-scroll { overflow-x: auto; }
+table { border-collapse: collapse; font-size: 0.9rem; }
+th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
+
 /* The filter panel on "Alla ordspråk". */
 #sayings .translation { display: block; }
 #sayings li > a:first-child { vertical-align: top; }

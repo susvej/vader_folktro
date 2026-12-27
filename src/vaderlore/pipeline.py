@@ -569,7 +569,7 @@ def run_pipeline(
 
     if not graph_dir.is_dir():
         raise PipelineError(f"graph directory not found: {graph_dir}")
-    own_outputs = [graph_dir / RESULTS_SUBDIR, results_dir]
+    own_outputs = [graph_dir / RESULTS_SUBDIR / RESULTS_FILE, results_dir / RESULTS_FILE]
     descriptions = _graph_without(graph_dir, shapes_dir, own_outputs, None, base)
     shapes = _shapes(shapes_dir, base)
     computed: list[Computed] = []

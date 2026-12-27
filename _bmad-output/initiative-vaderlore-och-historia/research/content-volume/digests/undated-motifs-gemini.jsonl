@@ -1047,7 +1047,7 @@
 {"join": "jul-margareta-regn-forstor-notterna", "unique_ids": ["u08550"]}
 {"join": "jul-margareta-regn-ger-langt-regn", "unique_ids": ["u08549"]}
 {"join": "jul-rotmanad-vat-borjan-torrt-slut", "unique_ids": ["u06242", "u07883"]}
-{"join": "jul-sjusovare-regn-ger-sju-veckors-regn", "unique_ids": ["u06983"]}
+{"alone": "u06983"}
 {"join": "jun-eskil-regn-skadligt", "unique_ids": ["u07429"]}
 {"join": "jun-gervasius-regn-fyrtio-dagar", "unique_ids": ["u12091"]}
 {"join": "jun-juni-aska-ger-skord", "unique_ids": ["u07390"]}

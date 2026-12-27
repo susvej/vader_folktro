@@ -21,6 +21,7 @@ from vaderlore.testmethods import write as write_testmethods
 
 KYNDELSMASS = "kyndelsmess-to-fruset-korn-och-ruttet-e38f36"
 SJUSOVARE = "som-vadret-ar-sjusofvaredagen-blir-det-eb1b41"
+SAME_DAY = "gar-sjusovaredan-in-med-regn-gar-62d641"  # a recipe; SJUSOVARE has our own test instead
 KYNDELSMASS_WINTER = "kyndelsmassodagen-sages-alltid-vara-ett-vinterma-3695d1"
 SAME_TOPIC_EXTRA = 20  # Swedish sayings on Sjusovare's topic, more than RELATED_SAYINGS
 # Story 4.1: sayings with prior-work verdicts. Anders carries SMHI's data verdict
@@ -52,7 +53,7 @@ def make_small_graph(dest: Path) -> Path:
     for saying, motif in links:
         motifs_of.setdefault(saying, set()).add(motif)
         members.setdefault(motif, set()).add(saying)
-    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, ANDERS, RED_SKY, WOLF, FLAX_GOOD, FLAX_POOR, GROUNDHOG, SPIDERS}
+    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, ANDERS, RED_SKY, WOLF, FLAX_GOOD, FLAX_POOR, GROUNDHOG, SPIDERS, SAME_DAY}
     for anchor in (KYNDELSMASS, KYNDELSMASS_WINTER, ANDERS, WOLF, FLAX_GOOD, FLAX_POOR, GROUNDHOG, SPIDERS):
         for motif in motifs_of.get(anchor, ()):
             chosen |= members[motif]

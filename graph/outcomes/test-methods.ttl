@@ -1338,6 +1338,11 @@ method:recipe-0be4faf854
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
+method:recipe-0bf4b54737
+    a :TestMethod , :TestRecipe ;
+    :hasDescription "Dela upp så många år som möjligt efter om det regnade på morgonen den 27 juli (Sjusovaredagen) eller inte. Jämför sedan hur ofta det regnade på kvällen samma dag i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
+    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
+
 method:recipe-0c3fa1e978
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var milt eller varmt på sommaren eller inte. Jämför sedan åskan efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -15542,7 +15547,7 @@ saying:gar-askan-sent-pa-hosten-blir-5e4d00 :hasPossibleTestMethod method:recipe
 saying:gar-den-in-torr-sa-kommer-580d3d :hasPossibleTestMethod method:recipe-6a07bbf736 .
 saying:gar-rattorna-in-i-husen-massinvation-08fd7e :hasPossibleTestMethod method:recipe-18ff2a75b7 .
 saying:gar-roken-fran-skorstenen-nedat-blir-75dd72 :hasPossibleTestMethod method:protocol-cb4f468832 .
-saying:gar-sjusovaredan-in-med-regn-gar-62d641 :hasPossibleTestMethod method:recipe-4d6cd1802a .
+saying:gar-sjusovaredan-in-med-regn-gar-62d641 :hasPossibleTestMethod method:recipe-0bf4b54737 .
 saying:gar-solen-i-bank-blir-det-4896f2 :hasPossibleTestMethod method:protocol-b7a3570a43 .
 saying:gar-solen-klart-upp-eller-ned-2c63be :hasPossibleTestMethod method:protocol-0525960c40 .
 saying:gar-solen-klart-upp-utan-att-41bf69 :hasPossibleTestMethod method:protocol-0525960c40 .
@@ -17324,7 +17329,6 @@ saying:kalter-december-und-fruchtbar-jahr-sind-9c5f02 :hasPossibleTestMethod met
 saying:kalter-dezember-mit-vielem-schnee-verheiet-fa7372 :hasPossibleTestMethod method:recipe-060fedf449 .
 saying:kalter-februar-bringt-ein-gutes-jahr-06e3bd :hasPossibleTestMethod method:recipe-05587a5f98 .
 saying:kalter-juni-regen-bringt-wein-und-0a8b92 :hasPossibleTestMethod method:recipe-46f9f7cfba .
-saying:kalter-winter-heier-sommer-285536 :hasPossibleTestMethod method:recipe-66a835e95c .
 saying:kan-man-under-maltiden-ata-rent-7e743b :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:kanner-man-sig-tung-i-huvudet-a9cc59 :hasPossibleTestMethod method:protocol-1ad3f30af7 .
 saying:kattera-rifver-regn-3e3711 :hasPossibleTestMethod method:protocol-d4d2572a5f .
@@ -19193,7 +19197,6 @@ saying:om-aftonrodnaden-ar-stark-och-molnen-d1680b :hasPossibleTestMethod method
 saying:om-aftonstjernan-gar-fore-nyet-betecknar-569053 :hasPossibleTestMethod method:recipe-cc137c6cbd .
 saying:om-akerrattorna-tidigt-bege-sig-till-899e13 :hasPossibleTestMethod method:protocol-3b7527eb7b .
 saying:om-aldre-granar-falde-sitt-barr-2a2c91 :hasPossibleTestMethod method:protocol-4df97b13eb .
-saying:om-anders-braskar-jul-slaskar-och-107557 :hasPossibleTestMethod method:recipe-7446dc6f33 .
 saying:om-andetidens-vaderlek-tages-omdome-af-2a327e :hasPossibleTestMethod method:recipe-997022ba7c .
 saying:om-anen-flyger-upp-a-satter-c8f68c :hasPossibleTestMethod method:recipe-18ff2a75b7 .
 saying:om-anners-brasker-ska-jula-slaske-e5811b :hasPossibleTestMethod method:recipe-7446dc6f33 .
@@ -19445,7 +19448,6 @@ saying:om-faglarna-inte-kom-da-de-c7c803 :hasPossibleTestMethod method:protocol-
 saying:om-faglarna-kommer-fram-till-den-03df85 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:om-farena-hoppar-rakt-opp-i-70826a :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:om-fastlagen-solen-skiner-tidigt-upp-269810 :hasPossibleTestMethod method:recipe-06a1ae9b15 .
-saying:om-februari-ar-mild-kan-man-3f64d8 :hasPossibleTestMethod method:recipe-1c1faff845 .
 saying:om-fiskarna-som-man-far-fran-a58ff0 :hasPossibleTestMethod method:protocol-8af5363599 .
 saying:om-fladermoss-flyga-mycket-om-aftonen-5e8d5d :hasPossibleTestMethod method:protocol-60e8f46eb0 .
 saying:om-flottfoglera-ger-sig-ivag-tidigt-ceb906 :hasPossibleTestMethod method:recipe-653ef65a9a .
@@ -21199,7 +21201,6 @@ saying:som-nyarsnyet-var-skulle-tva-ny-371926 :hasPossibleTestMethod method:reci
 saying:som-snesvind-a-lofskaka-den-kommer-f9c80e :hasPossibleTestMethod method:recipe-f6a01a298a .
 saying:som-vaderleken-ar-3-veckor-fore-37b522 :hasPossibleTestMethod method:recipe-1e8f7f5266 .
 saying:som-vadret-ar-pa-ny-blir-3ac471 :hasPossibleTestMethod method:protocol-cb98c54080 .
-saying:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 :hasPossibleTestMethod method:recipe-4d6cd1802a .
 saying:som-vadret-var-om-trefaldigsondagen-sa-3bd40b :hasPossibleTestMethod method:recipe-b7d289c74f .
 saying:som-vadret-var-vid-nymane-blev-e186b5 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:some-mariners-call-it-st-herme-c61fdb :hasPossibleTestMethod method:protocol-2f173f591d .

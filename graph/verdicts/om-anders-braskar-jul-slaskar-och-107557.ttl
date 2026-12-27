@@ -16,25 +16,28 @@
 @prefix rdfs:        <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
 @prefix lang:        <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix result:      <https://example.org/vaderlore/result/> .
 
 saying:om-anders-braskar-jul-slaskar-och-107557
     :hasTruthVerdict verdict:om-anders-braskar-jul-slaskar-och-107557-vaderlore ,
         verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 ;
-    :literalClaim "Om det är kallt och vinterlikt på Andersdagen (30 november) blir det slaskigt och milt till jul, och tvärtom."@sv ;
-    :testableClaim "Är det kallt med snötäcke den 30 november blir julen (24–26 december) oftare mild och snöfri än de år då 30 november är mild, och omvänt."@sv .
+    :literalClaim "Om det är kallt på Andersdagen (30 november) blir det slaskigt och milt till jul."@sv ;
+    :testableClaim "Om den 30 november är kallare än normalt blir julen (24–26 december) oftare varmare än normalt än annars."@sv .
 
 
-# Our verdict, resting on the external verdicts below (FR-TST-03).
+# Our verdict, from our own test on a historical series (FR-TST-07).
 verdict:om-anders-braskar-jul-slaskar-och-107557-vaderlore
     a :Verdict ;
     :hasVerdictValue value:stammer-inte ;
-    :hasBasis basis:external-source ;
+    :hasBasis basis:own-test ;
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
-    dct:date "2026-12-25"^^xsd:date ;
-    :uncertainty "Rimligt säkert: en dataprövning som SMHI återger, men bara en station (Norrköping-Sörby) och 31 år, och prövningen gällde den spegelvända formuleringen."@sv ;
-    :hasTruthComment "Prövningen som SMHI återger, gjord av Anders Dagsten vid Norrköping-Sörby 1961–1991, gav ungefär lika många träffar som missar (11 mot 12, 8 oklara), alltså inget bättre än slumpen. Den prövade formen säger att slask på Andersdagen ger kall jul; vår formulering är spegelbilden av samma motsatsregel, och SMHI hänvisar till Alf Nyberg, som inte fann att den omvända formen klarar sig bättre. Vi landar därför på stämmer inte."@sv ;
-    prov:wasDerivedFrom verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 ;
+    dct:date "2026-12-27"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −25 till −3 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Gamla stilens datum (elva dagar senare)."@sv ;
+    :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När den 30 november var kallare än normalt (134 år) gällde det att julen (24–26 december) blev varmare än normalt i 49 procent av åren, annars i 64 procent. Skillnaden är −14 procentenheter (95 % intervall −25 till −3), p = 0,014, även efter korrektion för att vi har gjort flera test."@sv ;
+    prov:wasDerivedFrom verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 ,
+        result:own-test-anders ;
+    :supportedBy result:own-test-anders ;
     :agreesWith verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 .
 
 

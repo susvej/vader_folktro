@@ -58,7 +58,18 @@ def with_our_verdict():
     loaded.data.add((ours_agent, RDF.type, PROV.Agent))
     verdict = iri(loaded, "verdict/red-en-ours")
     loaded.data.add((verdict, PROV.wasAttributedTo, ours_agent))
+    # An own-test verdict of ours needs a derived result behind it; these tests are not about that.
+    loaded.data.set((verdict, v.hasBasis, iri(loaded, "basis/observation")))
     return loaded, v, verdict
+
+
+def test_our_own_test_verdict_without_a_derived_result_fails():
+    loaded, v, verdict = with_our_verdict()
+    loaded.data.add((verdict, v.uncertainty, Literal("Osäkert.", lang="sv")))
+    loaded.data.set((verdict, v.hasBasis, iri(loaded, "basis/own-test")))
+    problems = check_graph(loaded)
+    assert [p.node for p in problems] == ["verdict:red-en-ours"]
+    assert "supportedBy" in problems[0].message
 
 
 # --- NFR-RIG-01: our verdict without uncertainty or basis -----------------------------------
@@ -272,7 +283,7 @@ def test_every_verdict_has_exactly_one_scale_value(real_graph):
     g, v = real_graph.data, vocab(real_graph.base)
     scale = {iri(real_graph, f"verdict-value/{x}") for x in iv.VALUES}
     verdicts = set(g.subjects(RDF.type, v.Verdict))
-    records = mapped_records()
+    records = iv.apply_own_tests(mapped_records(), iv.read_own_tests(iv.DEFAULT_INPUT))
     externals = [r for r in records if r["kind"] == "external" and r["status"] == "ok"]
     ours = [r for r in records if r["kind"] == "ours" and r.get("status") not in iv.HELD_BACK]
     assert len(verdicts) == len(externals) + len(ours) + 3  # and the three hand-written ones
@@ -386,7 +397,7 @@ def test_importer_removes_its_stale_files_and_keeps_others(tmp_path):
 
 def test_importer_output_matches_the_graph(tmp_path):
     """The verdict and source files in graph/ are what the importer writes now."""
-    records = iv.read_records(iv.DEFAULT_INPUT)
+    records = iv.apply_own_tests(iv.read_records(iv.DEFAULT_INPUT), iv.read_own_tests(iv.DEFAULT_INPUT))
     plan = iv.build(records, iv.read_survey(iv.DEFAULT_SURVEY),
                     iv.known_sayings(GRAPH_DIR), iv.read_accessed(iv.DEFAULT_VERDICT_TABLE))
     plan.files.update(iv.build_stories(iv.read_records(iv.DEFAULT_STORIES), records, GRAPH_DIR))
