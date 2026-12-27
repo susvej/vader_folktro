@@ -26,7 +26,7 @@ saying:san-matias-marzo-al-quinto-dia-7d4354
     :observable true ;
     :calendarDay "--03-05"^^xsd:gMonthDay ;
     :dayName "Konon"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:san-matias-marzo-al-quinto-dia-7d4354-a12845 ,
         attestation:san-matias-marzo-al-quinto-dia-7d4354-a14192 ;

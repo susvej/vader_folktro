@@ -67,6 +67,7 @@ VALUES = {"stammer", "stammer-delvis", "stammer-inte", "kan-ej-avgoras"}
 AGREEMENT = {"agrees": ":agreesWith", "partly": ":partlyAgreesWith", "disagrees": ":disagreesWith"}
 WRITTEN_STATUSES = {"ok"}
 SKIPPED_STATUSES = {"golden", "class", "no-saying", "excluded"}
+HELD_BACK = {"proposed", "excluded"}
 
 PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 CNE = "http://rightsstatements.org/vocab/CNE/1.0/"
@@ -186,6 +187,41 @@ WORKS: dict[str, Work] = {
                "de", "de", year="2016", edition="Artikel av meteorologen Jan Eitel, 2016"),
 }
 
+# Works found by the search of the scheduled sayings (story 4.6). Each page read is a source of
+# its own: the record carries its "url", and its title is given here.
+_WETTER_DE = Agent("wetter-de", "Organization", "wetter.de")
+_DONNERWETTER = Agent("donnerwetter-de", "Organization", "Donnerwetter.de")
+_PAGE_EDITION = "Webbsida, läst 27 december 2026"
+WORKS |= {
+    "G8": Work(Agent("nabu", "Organization", "NABU (Naturschutzbund Deutschland)"), lang="de", title_lang="de",
+               year="2026", date="2026-03-31", edition="Pressmeddelande, 31 mars 2026"),
+    "G9": Work(_WETTER_DE, lang="de", title_lang="de", licence=INC, edition=_PAGE_EDITION),
+    "G10": Work(Agent("wetter-com", "Organization", "wetter.com"), lang="de", title_lang="de", licence=INC, year="2026",
+                date="2026-01-14", edition="Artikel av Bettina Harter, uppdaterad 14 januari 2026"),
+    "G11": Work(_DONNERWETTER, lang="de", title_lang="de", licence=INC, year="2026", edition="Webbsida, 2026"),
+    "G12": Work(Agent("daswetter", "Organization", "daswetter.com (Meteored)"), lang="de", title_lang="de", licence=INC,
+                year="2026", date="2026-12-22", edition="Artikel av Johannes Habermehl, 22 december 2026"),
+    "E22": Work(Agent("sparks-tryjanowski", "Person", "Tim Sparks och Piotr Tryjanowski"), licence=INC, year="2007",
+                date="2007-12-31", edition="Climate Research 35, s. 159–164"),
+    "E21": Work(Agent("irish-times", "Organization", "The Irish Times"), licence=INC, year="1996", date="1996-09-21",
+                edition="Krönika av Brendan McWilliams, 21 september 1996"),
+}
+# URL to (short name used in the source's IRI, the page's title).
+PAGES = {
+    "https://nora.nerc.ac.uk/id/eprint/1884/1/sandmartin.pdf": ("svalor", "Patterns of spring arrival dates differ in two hirundines"),
+    "https://www.nabu.de/presse/pressemitteilungen/die-schwalben-bringen-den-fruehling": ("schwalben", "Die Schwalben bringen den Frühling"),
+    "https://www.irishtimes.com/news/no-storm-blame-for-equinoxes-1.88103": ("equinoxes", "No storm blame for equinoxes"),
+    "https://www.wetter.de/bauernregeln/januar.html": ("januar", "Bauernregeln Januar"),
+    "https://www.wetter.de/bauernregeln/februar.html": ("februar", "Bauernregeln Februar"),
+    "https://www.wetter.de/bauernregeln/maerz.html": ("maerz", "Bauernregeln März"),
+    "https://www.wetter.com/magazin/bauernregeln-maerz-fakt-oder-fake_aid_5e50f2835d5be7069702c9ad.html": (
+        "maerz", "Bauernregeln März: Bestimmt den Monat den ganzen Frühling?"),
+    "https://www.donnerwetter.de/wetter-aktuell/februar-weiss-sommer-heiss_cid_114618.html": ("februar-weiss", "Februar weiß, Sommer heiß?"),
+    "https://www.donnerwetter.de/bauernregeln/bauernregeln-im-maerz_cid_5505.html": ("maerz", "Bauernregeln im März"),
+    "https://www.daswetter.com/nachrichten/vorhersage/diese-12-nachte-sollen-das-wetter-2027-verraten-fur-juni-und-juli-sieht-es-jetzt-schon-finster-aus.html": (
+        "zwoelf-naechte", "Diese 12 Nächte sollen das Wetter 2027 verraten"),
+}
+
 # Works that bundle several articles (SV1, SV2): one source per article used.
 ARTICLES = {
     "anders-slaskar-julen-braskar": ("Anders slaskar, julen braskar",
@@ -240,6 +276,13 @@ TIER_REASON_SV = {
     "G2": "Publikation från en nationell vädertjänst. Författarskapet (en praktikant) och siffrorna utan källa gör att siffrorna bör vägas som ”påstådda”.",
     "G3": "Skriven av DWD. Hänvisa till originalet på dwd.de, inte till spegelsidan.",
     "G5": "Nyhetsinslag från ett tv- och radiobolag.",
+    "G8": "En nationell naturvårdsorganisation som skriver om sitt eget område; ingen prövning av något ordspråk.",
+    "G9": "En populär vädersajt utan angiven författare, period eller station.",
+    "G10": "En populär vädersajt.",
+    "G11": "En kommersiell vädersajt.",
+    "G12": "En journalists analys på en populär vädersajt.",
+    "E21": "En tidningskrönika.",
+    "E22": "Fackgranskad forskning på författarnas egen dataserie.",
 }
 
 # The verdict table's basis column, said in Swedish at the end of each external finding
@@ -311,6 +354,10 @@ def read_records(path: Path) -> list[dict]:
 
 def source_id(work_id: str, record: dict) -> str:
     work = WORKS[work_id]
+    if url := record.get("url"):
+        if url not in PAGES:
+            raise ImportError_(f"{record['key']}: no title for the page {url} in the importer")
+        return f"{work_id.lower()}-{PAGES[url][0]}"
     if work.existing:
         return work.existing
     article = record.get("article")
@@ -335,6 +382,9 @@ def source_turtle(sid: str, work_id: str, record: dict, survey: SurveyRow, acces
     title, url = work.title, work.url or survey.url
     if work_id in ("SV1", "SV2"):
         title, url = ARTICLES[record["article"]]
+    elif record.get("url"):
+        title, url = PAGES[record["url"]][1], record["url"]
+    accessed = record.get("accessed", accessed)
     if not title or not url:
         raise ImportError_(f"{work_id}: no title or URL for the source")
     pairs = [
@@ -399,6 +449,7 @@ def verdict_local(saying: str, key: str) -> str:
 
 def external_turtle(record: dict, survey: SurveyRow, accessed: str) -> str:
     work = WORKS[record["work"]]
+    accessed = record.get("accessed", accessed)
     if not survey.confirmer:
         raise ImportError_(f"{record['key']}: no person confirmed the tier of {record['work']} in survey-table.md")
     if not isinstance(record.get("cites_data"), bool):
@@ -434,8 +485,10 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
     ours_iri = f"verdict:{saying}-vaderlore"
     out = [HEADER,
            f"# Verdicts on saying:{saying} from spike 1.1 (research/similar-work/verdicts-mapped.jsonl).",
-           "# Our verdict, Ordagrant and Testbart were drafted by Claude and are not yet reviewed by a person",
-           "# (no :reviewedBy). Tiers proposed by Claude and confirmed by the builder (survey-table.md).", "",
+           "# Our verdict, Ordagrant and Testbart were drafted by Claude"
+           + (" and reviewed by a person (:reviewedBy)." if ours and ours.get("reviewed_by")
+              else " and are not yet reviewed by a person"),
+           ("#" if ours and ours.get("reviewed_by") else "# (no :reviewedBy).") + " Tiers proposed by Claude and confirmed by the builder (survey-table.md).", "",
            PREFIXES]
     saying_pairs = [(":hasTruthVerdict", ([ours_iri] if ours else []) + ext_iris)]
     if ours:
@@ -444,6 +497,8 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
     out.append(statements(f"saying:{saying}", saying_pairs))
     agreement: dict[str, list[str]] = {}
     for r, ext in zip(externals, ext_iris):
+        if ours is None and r.get("confirmed_by"):
+            continue
         if r.get("agreement") not in AGREEMENT:
             raise ImportError_(f"{r['key']}: agreement {r.get('agreement')!r} must be one of {sorted(AGREEMENT)}")
         agreement.setdefault(AGREEMENT[r["agreement"]], []).append(ext)
@@ -459,11 +514,13 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
             (":hasBasis", "basis:external-source"),
             (":hasCondition", _conditions(ours)),
             ("prov:wasAttributedTo", ["agent:vaderlore", "agent:claude"]),
-            ("dct:date", f'"{DRAFTED_ON}"^^xsd:date'),
+            ("dct:date", f'"{ours.get('drafted', DRAFTED_ON)}"^^xsd:date'),
             (":uncertainty", _text(ours, "uncertainty")),
             (":hasTruthComment", _text(ours, "comment")),
             ("prov:wasDerivedFrom", ext_iris),
         ] + agree_pairs
+        if reviewer := ours.get("reviewed_by"):  # a person approved the draft on the review page
+            pairs.append((":reviewedBy", f"agent:{reviewer}"))
         out += ["", "# Our verdict, resting on the external verdicts below (FR-TST-03).",
                 statements(ours_iri, pairs)]
     elif agree_pairs:
@@ -527,7 +584,7 @@ def story_turtle(entry: dict) -> str:
 def build_stories(entries: list[dict], records: list[dict], graph_dir: Path) -> dict[str, str]:
     """The story files, after checking every entry (FR-CNT-08, INV-1). Run after :func:`build`,
     which has checked the records."""
-    ours = {r["saying"]: r["value"] for r in records if r.get("kind") == "ours"}
+    ours = {r["saying"]: r["value"] for r in records if r.get("kind") == "ours" and r.get("status") not in HELD_BACK}
     members = motif_members(graph_dir) if entries else {}
     files: dict[str, str] = {}
     for n, entry in enumerate(entries, 1):
@@ -572,6 +629,9 @@ def build(records: list[dict], survey: dict[str, SurveyRow], sayings: set[str], 
     ours: dict[str, dict] = {}
     counts = {"external verdicts": 0, "our verdicts": 0, "skipped rows": 0, "sources": 0, "sayings": 0}
     for r in records:
+        if r.get("status") in HELD_BACK:  # waiting on the review page, or refused there (story 4.6)
+            counts["skipped rows"] += 1
+            continue
         if r.get("kind") == "ours":
             sid = r.get("saying")
             if sid not in sayings:
@@ -604,7 +664,9 @@ def build(records: list[dict], survey: dict[str, SurveyRow], sayings: set[str], 
     sources: dict[str, str] = {}
     for sid in sorted(set(externals) | set(ours)):
         exts = sorted(externals.get(sid, []), key=lambda r: r["key"])
-        if sid not in ours and sid not in GOLDEN:
+        # Our verdicts are drafted for scheduled sayings only (story 4.6), so a match a person
+        # confirmed may stand without one.
+        if sid not in ours and sid not in GOLDEN and not all(r.get("confirmed_by") for r in exts):
             raise ImportError_(f"saying {sid} has external verdicts but no 'ours' record")
         if sid in ours and not exts:
             raise ImportError_(f"our verdict on {sid} rests on no external verdict")

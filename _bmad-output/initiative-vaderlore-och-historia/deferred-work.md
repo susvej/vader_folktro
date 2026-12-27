@@ -42,6 +42,13 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-website-experience/tickets/story-the-start-page-shows-dagens-ordsprak-with-click-to-reveal-and-the-daily-history-item-plan.md`
   summary: The start page's reveal does not show story 4.5's mark "Spritt överallt, men stämmer inte"; a marked variant says "Vi har inte prövat det här ännu" and only links to the assessed variant.
   evidence: `Site.answer` reads only the saying's own verdicts; `Site.stories_of` holds the mark and is used by saying pages alone. No January 2027 saying is marked; later months and fallback sayings may be.
+
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-every-saying-has-a-verdict-or-a-recorded-no-prior-work-outcome-plan.md`
+  summary: A tier changed on the 4.6 review page keeps the tier reason written for the proposed tier.
+  evidence: `review.apply` rewrites only the **Tn** label; `TIER_REASON_SV` and the survey row's text are published as written.
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-every-saying-has-a-verdict-or-a-recorded-no-prior-work-outcome-plan.md`
+  summary: A saying added after the first survey would get a no-prior-work record dated 2026-12-23.
+  evidence: `outcomes.turtle` falls back to SURVEY_DATE for any saying not in searched.jsonl; settle by checking whether new sayings are ever added without a search.
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-operations-privacy-compliance/tickets/story-the-site-passes-a-licence-attribution-and-privacy-audit-before-launch-plan.md`
   summary: Make "Samma ämne" useful, all three (owner, 2026-12-27): name the topic in the heading; choose the 12 shown by the same calendar day or shared words (script, or bge-m3 similarity); give sayings finer topics (such as loon, cuckoo, swallows) beside the broad ones.
   evidence: The section shows the first 12 by ID among all sayings with the topic ("animals" tags 1,795); only about 14 broad topics are in real use, only 2 sayings have more than one, and motifs have no topics. Example: saying det-bada-ocksa-styggt-vader-nar-b5adda, about a loon.

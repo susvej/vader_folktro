@@ -121,6 +121,11 @@ shape:SayingShape
         sh:maxCount 1 ;
         sh:message ":testableClaim (Testbart) is at most one Swedish text tagged @sv (FR-TST-05)."@en
     ] , [
+        sh:path :noPriorWorkAsOf ;
+        sh:maxCount 1 ;
+        sh:datatype xsd:date ;
+        sh:message "A saying has at most one :noPriorWorkAsOf, an xsd:date (FR-TST-01)."@en
+    ] , [
         sh:path :hasTruthVerdict ;
         sh:class :Verdict ;
         sh:message "A :hasTruthVerdict value must be a :Verdict (FR-KG-05)."@en

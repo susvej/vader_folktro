@@ -42,10 +42,11 @@ from pathlib import Path
 
 from pyshacl import validate
 from rdflib import RDF, XSD, Graph, Literal, Namespace, URIRef
-from rdflib.namespace import DCAT, PROV
+from rdflib.namespace import DCAT, OWL, PROV
 from rdflib.term import Node
 
-from vaderlore.graph import GRAPH_DIR, LoadedGraph, is_parent_motif, load, verdicts_of, vocab
+from vaderlore.graph import (GRAPH_DIR, LoadedGraph, assessed_by_motif, assessed_mates, is_parent_motif, load,
+                             verdicts_of, vocab)
 
 SH = Namespace("http://www.w3.org/ns/shacl#")
 SOSA = Namespace("http://www.w3.org/ns/sosa/")  # derived results (story 5.1)
@@ -342,6 +343,29 @@ def schedule_problems(data: Graph, base: str) -> list[Problem]:
     return problems
 
 
+def outcome_problems(data: Graph, base: str) -> list[Problem]:
+    """Every saying has a verdict, one reached through a variant, or a recorded no-prior-work
+    outcome, and no record stays once work is known (story 4.6). Applies to graphs whose
+    ontology declares :noPriorWorkAsOf, so that partial test graphs are not judged."""
+    v = vocab(base)
+    if (v.noPriorWorkAsOf, RDF.type, OWL.DatatypeProperty) not in data:
+        return []
+    by_motif = assessed_by_motif(data, base)
+    problems = []
+    for saying in set(data.subjects(RDF.type, v.Saying)):
+        worked = bool(verdicts_of(data, saying, base)) or bool(assessed_mates(data, saying, by_motif, base))
+        recorded = (saying, v.noPriorWorkAsOf, None) in data
+        if not worked and not recorded:
+            problems.append(Problem(_name(data, saying), "no-outcome",
+                                    "no verdict, none through a variant and no :noPriorWorkAsOf; "
+                                    "run vaderlore-outcomes (FR-TST-01)"))
+        elif worked and recorded:
+            problems.append(Problem(_name(data, saying), "stale-outcome",
+                                    ":noPriorWorkAsOf on a saying that is assessed, of its own or through a "
+                                    "variant; run vaderlore-outcomes (FR-TST-01)"))
+    return problems
+
+
 def file_problems(loaded: LoadedGraph) -> list[Problem]:
     return [
         Problem(str(path), "turtle-only", "only .ttl files are loaded; this file is never checked")
@@ -362,6 +386,7 @@ def check_graph(loaded: LoadedGraph) -> list[Problem]:
         + instrumental_problems(loaded.data, loaded.base)
         + story_problems(loaded.data, loaded.base)
         + schedule_problems(loaded.data, loaded.base)
+        + outcome_problems(loaded.data, loaded.base)
     )
     return sorted(set(problems))
 

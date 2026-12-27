@@ -455,6 +455,19 @@ def read_input(path: Path, digests: Path) -> list[dict]:
     return rows
 
 
+def read_not_testable(digests: Path, known_uids: set[str]) -> set[str]:
+    """The sayings a person or the first pass of story 4.6 found to forecast nothing
+    (``digests/not-testable-*.jsonl``: ``unique_id``, ``reason``)."""
+    found = set()
+    for file in sorted(digests.glob("not-testable-*.jsonl")):
+        for n, entry in enumerate(read_rows(file), 1):
+            uid = entry.get("unique_id")
+            if uid not in known_uids or not (entry.get("reason") or "").strip():
+                raise ValueError(f"{file.name}:{n}: {uid!r} is not in the input, or has no reason")
+            found.add(uid)
+    return found
+
+
 def read_comments(digests: Path, known_uids: set[str]) -> dict[str, str]:
     """{unique_id: our Swedish comment on the saying} from ``digests/comments-*.jsonl``. Raises
     on a saying that is not in the input, has two comments or has an empty one."""
@@ -1493,8 +1506,11 @@ def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: P
     result = resolve(rows, corpus)
     other = resolve_other(rows, read_translations(digests), corpus)
     comments = read_comments(digests, {r.get("unique_id") for r in rows})
+    not_testable = read_not_testable(digests, {r.get("unique_id") for r in rows})
     for s in result.sayings + other.sayings:
         s.comment = comments.pop(s.unique_id, None)
+        if s.unique_id in not_testable:  # a date alone does not make a forecast
+            s.testability = TESTABILITY["none"]
     if comments:
         raise ValueError(f"comments on saying(s) that are not imported: {', '.join(sorted(comments))}")
     groups = read_variant_groups(digests)

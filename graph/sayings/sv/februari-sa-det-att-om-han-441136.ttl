@@ -21,7 +21,7 @@ saying:februari-sa-det-att-om-han-441136
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:februari-sa-det-att-om-han-441136-a18640 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
