@@ -61,3 +61,7 @@
 - source_plan: `tickets/epic-testing-and-verdicts/tickets/story-testable-sayings-carry-a-test-recipe-or-an-observation-protocol-plan.md`
   summary: A saying with two signs, such as the red sky at evening and morning (Matt 16), gets a protocol for only one of them.
   evidence: Both Matthew red-sky files are coded evening_sky only, so the morning half has no protocol (quick review, 2026-12-27).
+
+- source_plan: tickets/epic-testing-and-verdicts/tickets/story-a-handful-of-sayings-are-tested-on-historical-series-with-method-and-provenance-plan.md
+  summary: Own tests of the 17 testable January sayings (research/own-tests/january-test-design.md), as a story of their own.
+  evidence: Owner decision 2026-12-27; two to three times the size of story 4.4, needs German and English series, and should wait until an expert has read the method.

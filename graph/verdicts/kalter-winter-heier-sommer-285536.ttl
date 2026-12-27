@@ -16,27 +16,30 @@
 @prefix rdfs:        <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
 @prefix lang:        <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix result:      <https://example.org/vaderlore/result/> .
 
 saying:kalter-winter-heier-sommer-285536
     :hasTruthVerdict verdict:kalter-winter-heier-sommer-285536-vaderlore ,
         verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
         verdict:kalter-winter-heier-sommer-285536-d4-sv3 ;
-    :literalClaim "En kall vinter följs av en het sommar."@sv ;
-    :testableClaim "Efter vintrar (december–februari) som är kallare än normalt är den följande sommaren (juni–augusti) varmare än normalt oftare än efter milda vintrar."@sv .
+    :literalClaim "Efter en kall vinter kommer en het sommar."@sv ;
+    :testableClaim "Efter en vinter (december–februari) som är kallare än normalt blir sommaren (juni–augusti) oftare varmare än normalt än efter andra vintrar."@sv .
 
 
-# Our verdict, resting on the external verdicts below (FR-TST-03).
+# Our verdict, from our own test on a historical series (FR-TST-07).
 verdict:kalter-winter-heier-sommer-285536-vaderlore
     a :Verdict ;
     :hasVerdictValue value:stammer-inte ;
-    :hasBasis basis:external-source ;
+    :hasBasis basis:own-test ;
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
-    dct:date "2026-12-25"^^xsd:date ;
-    :uncertainty "Säkert: SMHI har prövat regeln på flera stationer och på Stockholmsserien på över 250 år, och SVT:s meteorolog instämmer."@sv ;
-    :hasTruthComment "SMHI:s långa serier ger inget stöd för regeln; det svaga samband som finns går tvärtom, med i genomsnitt omkring 1,2 °C svalare sommarhalvår efter de kallaste vintrarna. SVT:s meteorolog avfärdar regeln på samma grund. Båda källorna pekar åt samma håll, så vi bedömer att den inte stämmer."@sv ;
+    dct:date "2026-12-27"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −11 till +11 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
+    :hasTruthComment "Vi räknade 303 år (1723–2025, Uppsala). När vintern var kallare än normalt (138 år) gällde det att sommaren blev varmare än normalt i 50 procent av åren, annars i 50 procent. Skillnaden är 0 procentenheter (95 % intervall −11 till +11), p = 1,000, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
-        verdict:kalter-winter-heier-sommer-285536-d4-sv3 ;
+        verdict:kalter-winter-heier-sommer-285536-d4-sv3 ,
+        result:own-test-kall-vinter ;
+    :supportedBy result:own-test-kall-vinter ;
     :agreesWith verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
         verdict:kalter-winter-heier-sommer-285536-d4-sv3 .
 

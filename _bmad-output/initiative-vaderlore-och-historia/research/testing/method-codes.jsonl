@@ -1805,7 +1805,7 @@
 {"id": "gar-askan-sent-pa-hosten-blir-5e4d00", "uid": "u06395", "cls": "historical-data", "sign": "thunder", "outcome": "temperature"}
 {"id": "gar-den-in-torr-sa-kommer-580d3d", "uid": "u06242", "cls": "historical-data", "sign": "dry", "outcome": "rain"}
 {"id": "gar-rattorna-in-i-husen-massinvation-08fd7e", "uid": "u13998", "cls": "historical-data", "sign": "animals_plants", "outcome": "temperature"}
-{"id": "gar-sjusovaredan-in-med-regn-gar-62d641", "uid": "u06983", "cls": "historical-data", "sign": "rain", "outcome": "rain"}
+{"id": "gar-sjusovaredan-in-med-regn-gar-62d641", "uid": "u06983", "cls": "historical-data", "sign": "rain", "outcome": "rain_same_day"}
 {"id": "gar-solen-ned-klar-torsdagskvallen-under-f3cd1a", "uid": "u06698", "cls": "historical-data", "sign": "clear", "outcome": "weather"}
 {"id": "gar-solen-upp-klart-vafferdan-och-04eccd", "uid": "u06630", "cls": "historical-data", "sign": "clear", "outcome": "rain"}
 {"id": "gardrud-snitt-den-rugen-hafer-ut-9bae2f", "uid": "u14085", "cls": "historical-data", "sign": "date_only", "outcome": "harvest", "rechecked": true}

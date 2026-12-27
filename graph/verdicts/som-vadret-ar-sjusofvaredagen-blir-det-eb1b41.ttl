@@ -16,12 +16,42 @@
 @prefix rdfs:        <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd:         <http://www.w3.org/2001/XMLSchema#> .
 @prefix lang:        <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix result:      <https://example.org/vaderlore/result/> .
 
 saying:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41
-    :hasTruthVerdict verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b1-g1-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+    :hasTruthVerdict verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-vaderlore ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b1-g1-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
         verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b2-g2-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
         verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b3-g3-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
         verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b4-g5-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-d6-n3-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-d7-n7-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ;
+    :literalClaim "Var det regn sjusovaredan, blev det regn sju veckor."@sv ;
+    :testableClaim "Om det regnar den 27 juli får de följande sju veckorna (28 juli–14 september) oftare fler regndagar än normalt än om det är uppehåll den 27 juli."@sv .
+
+
+# Our verdict, from our own test on a historical series (FR-TST-07).
+verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-vaderlore
+    a :Verdict ;
+    :hasVerdictValue value:stammer ;
+    :hasBasis basis:own-test ;
+    prov:wasAttributedTo agent:vaderlore ,
+        agent:claude ;
+    dct:date "2026-12-27"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är +9 till +36 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Regnmängd i stället för antal regndagar."@sv ;
+    :hasTruthComment "Vi räknade 190 år (1836–2025, Uppsala). När det regnade den 27 juli (79 år) gällde det att de sju följande veckorna fick fler regndagar än normalt i 66 procent av åren, annars i 42 procent. Skillnaden är +23 procentenheter (95 % intervall +9 till +36), p = 0,002, även efter korrektion för att vi har gjort flera test."@sv ;
+    prov:wasDerivedFrom verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b1-g1-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b2-g2-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b3-g3-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b4-g5-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-d6-n3-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-d7-n7-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        result:own-test-sjusovare ;
+    :supportedBy result:own-test-sjusovare ;
+    :partlyAgreesWith verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b1-g1-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b2-g2-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
+        verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b4-g5-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ;
+    :disagreesWith verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-b3-g3-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
         verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-d6-n3-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 ,
         verdict:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41-d7-n7-m-som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 .
 

@@ -10,7 +10,7 @@
 # other motifs are not reviewed by a person.
 # Story 3.5: Gemini (gemini-3.8-flash) grouped the sayings that were in no group, dated or
 # not, into the motifs that say prov:wasAttributedTo agent:gemini, wrote their labels and
-# kinds, joined some sayings to Claude's motifs (523 links) and gave those motifs the
+# kinds, joined some sayings to Claude's motifs (522 links) and gave those motifs the
 # kinds they lacked (research/content-volume/digests/undated-motifs-*.jsonl).
 # Story 3.8: parent motifs (ids fam-*) gather motifs and sayings in no such motif that share
 # a broader idea; each child motif points to its parent with :broaderMotif, and the sayings
@@ -18,7 +18,7 @@
 # by the agent it is attributed to and approved by the owner
 # (research/content-volume/digests/parent-motifs-*.jsonl): 85 parents, 162 child
 # motifs, 835 sayings in a family.
-# 2316 motifs (1249 from groups, 982 by Gemini, 85 parents), 9873 :hasMotif links.
+# 2316 motifs (1249 from groups, 982 by Gemini, 85 parents), 9872 :hasMotif links.
 
 @prefix :            <https://example.org/vaderlore/> .
 @prefix saying:      <https://example.org/vaderlore/saying/> .
@@ -15547,7 +15547,6 @@ saying:gar-rattorna-in-i-husen-massinvation-08fd7e :hasMotif motif:vinter-djur-s
 saying:gar-roken-fran-skorstenen-nedat-blir-75dd72 :hasMotif motif:odat-rok-som-slar-ner-mot-marken-badar-regn-eller-ovade .
 saying:gar-roken-fran-skorstenen-nedat-blir-75dd72 :hasMotif motif:odat-rok-som-stiger-ger-vackert-vader-rok-som-slar-ner .
 saying:gar-roken-fran-skorstenen-nedat-blir-75dd72 :hasMotif motif:odat-rok-som-stiger-rakt-upp-badar-vackert-vader .
-saying:gar-sjusovaredan-in-med-regn-gar-62d641 :hasMotif motif:jul-sjusovare-regn-ger-sju-veckors-regn .
 saying:gar-solen-i-bank-blir-det-4896f2 :hasMotif motif:odat-solen-gar-ner-i-moln-badar-regn .
 saying:gar-solen-klart-upp-eller-ned-2c63be :hasMotif motif:odat-klar-solnedgang-badar-vackert-vader-nasta-dag .
 saying:gar-solen-klart-upp-eller-ned-2c63be :hasMotif motif:odat-klar-soluppgang-ger-vackert-och-klart-vader .
