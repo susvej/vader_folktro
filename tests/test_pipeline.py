@@ -492,7 +492,10 @@ def test_real_graph_has_full_provenance_on_every_observation(real_graph, small_g
     assert list(loaded.data.query(DATASETS_WITHOUT_LICENCE)) == []
     rows = list(loaded.data.query(OBSERVATIONS_WITH_PROVENANCE % {"base": loaded.base}))
     observations = {str(r.obs) for r in rows}
-    assert observations == {
+    # Our own tests (story 4.4): 4 tests, each with its main result, variants and two periods.
+    own_tests = {o for o in observations if o.startswith(loaded.base + "result/own-test-")}
+    assert len(own_tests) == 19
+    assert observations - own_tests == {
         loaded.base + "result/uppsala-temperature-observed-mean-0202",
         loaded.base + "result/stockholm-temperature-raw-mean-0202",
         loaded.base + "result/uppsala-precipitation-97520-mean-0727",
