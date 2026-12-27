@@ -201,11 +201,14 @@ WORKS |= {
     "G11": Work(_DONNERWETTER, lang="de", title_lang="de", licence=INC, year="2026", edition="Webbsida, 2026"),
     "G12": Work(Agent("daswetter", "Organization", "daswetter.com (Meteored)"), lang="de", title_lang="de", licence=INC,
                 year="2026", date="2026-12-22", edition="Artikel av Johannes Habermehl, 22 december 2026"),
+    "E22": Work(Agent("sparks-tryjanowski", "Person", "Tim Sparks och Piotr Tryjanowski"), licence=INC, year="2007",
+                date="2007-12-31", edition="Climate Research 35, s. 159–164"),
     "E21": Work(Agent("irish-times", "Organization", "The Irish Times"), licence=INC, year="1996", date="1996-09-21",
                 edition="Krönika av Brendan McWilliams, 21 september 1996"),
 }
 # URL to (short name used in the source's IRI, the page's title).
 PAGES = {
+    "https://nora.nerc.ac.uk/id/eprint/1884/1/sandmartin.pdf": ("svalor", "Patterns of spring arrival dates differ in two hirundines"),
     "https://www.nabu.de/presse/pressemitteilungen/die-schwalben-bringen-den-fruehling": ("schwalben", "Die Schwalben bringen den Frühling"),
     "https://www.irishtimes.com/news/no-storm-blame-for-equinoxes-1.88103": ("equinoxes", "No storm blame for equinoxes"),
     "https://www.wetter.de/bauernregeln/januar.html": ("januar", "Bauernregeln Januar"),
@@ -279,6 +282,7 @@ TIER_REASON_SV = {
     "G11": "En kommersiell vädersajt.",
     "G12": "En journalists analys på en populär vädersajt.",
     "E21": "En tidningskrönika.",
+    "E22": "Fackgranskad forskning på författarnas egen dataserie.",
 }
 
 # The verdict table's basis column, said in Swedish at the end of each external finding

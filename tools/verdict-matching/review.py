@@ -26,7 +26,7 @@ DECISIONS = RESEARCH / "review-decisions.json"
 CONFIRMER = "Susanne"
 PORT = 8766
 READ_ON = "2026-12-27"  # when the search's pages were read
-NEW_WORKS = ("G8", "G9", "G10", "G11", "G12", "E21")
+NEW_WORKS = ("G8", "G9", "G10", "G11", "G12", "E21", "E22")
 VALUE_SV = {"stammer": "Stämmer", "stammer-delvis": "Stämmer delvis", "stammer-inte": "Stämmer inte",
             "kan-ej-avgoras": "Kan ej avgöras"}
 
