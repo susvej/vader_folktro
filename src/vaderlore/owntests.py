@@ -147,15 +147,15 @@ class Row:
 
 
 def per_year(sign_window: dict, outcome_window: dict, daily: dict[date, float], rules: dict, shift: int = 0
-             ) -> tuple[list[Row], int]:
-    """The per-year table and the number of years left out for a missing day."""
+             ) -> tuple[list[Row], set[int]]:
+    """The per-year table and the years left out for a missing day."""
     signs, gaps_a = yearly_values(daily, sign_window, rules["rain_day_mm"], shift)
     outs, gaps_b = yearly_values(daily, outcome_window, rules["rain_day_mm"], shift)
     s = occurred(sign_window, signs, rules["normal_years"])
     o = occurred(outcome_window, outs, rules["normal_years"])
     rows = [Row(y, *s[y], *o[y]) for y in sorted(s.keys() & o.keys())]
     left_out = {y for y in gaps_a if y in outs or y in gaps_b} | {y for y in gaps_b if y in signs or y in gaps_a}
-    return rows, len(left_out)
+    return rows, left_out
 
 
 # --- Statistics ----------------------------------------------------------------------------
@@ -293,10 +293,14 @@ def run_tests(definitions: dict, daily: dict[str, dict[date, float]]) -> list[Te
         variants = variants_of_test(test)
         for v in variants:
             v.rows, left_out = per_year(v.sign, v.outcome, daily[v.series], rules, v.shift)
-            v.summary = summarise(v.rows, left_out)
+            v.summary = summarise(v.rows, len(left_out))
+            if v.id == "main":
+                gaps = left_out
         rows = variants[0].rows
-        early = summarise([r for r in rows if r.year <= rules["early_to"]], 0)
-        late = summarise([r for r in rows if r.year >= rules["late_from"]], 0)
+        early = summarise([r for r in rows if r.year <= rules["early_to"]],
+                          sum(1 for y in gaps if y <= rules["early_to"]))
+        late = summarise([r for r in rows if r.year >= rules["late_from"]],
+                         sum(1 for y in gaps if y >= rules["late_from"]))
         runs.append(TestRun(test, variants, early, late))
     for run, p in zip(runs, holm([r.main.summary.p for r in runs])):
         run.p_corrected = p

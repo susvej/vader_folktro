@@ -40,7 +40,7 @@ def test_missing_day_leaves_the_year_out_and_is_counted():
     values = daily(1900, 1950, lambda d: float(d.year % 7 + d.month % 2))
     del values[date(1920, 2, 10)]
     rows, left_out = o.per_year(FEB, MAR, values, RULES)
-    assert left_out == 1 and 1920 not in [r.year for r in rows]
+    assert left_out == {1920} and 1920 not in [r.year for r in rows]
     assert len(rows) == 50
 
 
@@ -191,3 +191,17 @@ def test_the_method_text_shows_the_note_and_any_change_of_rules():
     assert "Ändrat" not in plain and "Holms metod" in plain
     text = o.method_text(RULES, 4, "Vi prövar mars.", ["Gränsen ändrades."])
     assert text.startswith("Vi prövar mars. ") and text.endswith("bestämdes: Gränsen ändrades.")
+
+
+def test_a_period_counts_its_own_left_out_years():
+    values = daily(1800, 2020, lambda d: float(d.year % 7 + d.month % 2))
+    del values[date(1850, 3, 3)], values[date(1990, 2, 3)], values[date(1991, 2, 3)]
+    [run] = o.run_tests(definitions(), {"s": values})
+    assert (run.main.summary.left_out, run.early.left_out, run.late.left_out) == (3, 1, 2)
+
+
+def test_a_story_resting_on_our_test_alone_has_no_empty_source_list(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    saying = site.tested()["februari-mars"][2]
+    block = site.widespread(saying)
+    assert 'href="/test/februari-mars"' in block and "Källor till bedömningen" not in block

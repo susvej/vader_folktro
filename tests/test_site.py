@@ -241,11 +241,13 @@ def test_every_page_has_the_corrections_link(site):
 # --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------
 
 def test_no_scripts_or_third_party_resources(site):
-    """The only script is the site's own ``today.js``, on the start page (story 7.3)."""
-    own = '<script src="/today.js" defer></script>'
+    """The only scripts are the site's own: ``today.js`` on the start page (story 7.3) and
+    ``filter.js`` on "Alla ordspråk"."""
+    scripts = {site / "index.html": "today.js", site / "alla" / "index.html": "filter.js"}
     for page in html_pages(site):
         content = read(page)
-        if page == site / "index.html":
+        if page in scripts:
+            own = f'<script src="/{scripts[page]}" defer></script>'
             assert content.count(own) == 1
             content = content.replace(own, "")
         assert "<script" not in content.lower(), page

@@ -99,3 +99,13 @@ The sayings behind A speak of spring frost; the owner's claim says March. The pa
 
 **Manual checks (if no CLI):**
 - Test A page and the seven-weeks Sjusovare page show Testbart, method, result with interval, provenance.
+
+## Review Triage Log
+
+| Finding | Verdict | Evidence | Route |
+|---|---|---|---|
+| Period rows show 0 years left out | medium | run_tests passed 0 to summarise for both periods | patch |
+| Widespread block shows a sources heading with no sources | low | the February test verdict has no external verdict; heading was unconditional | patch |
+| reviewed_by on a tested saying is dropped | low | apply_own_tests replaces the ours record; no such approval exists today | defer |
+| when-in-february-it-is-mild keeps stammer-delvis | false | its testable claim is frost damage to early growth, which the test does not test; owner was told before asking for the merge | rejected |
+| February verdict cites no external verdict | false | that saying has none of its own; external verdicts are kept where they exist | rejected |
