@@ -3,7 +3,7 @@ title: 'Every saying has a verdict or a recorded no-prior-work outcome'
 type: feature
 ticket: '6'
 created: '2026-12-26'
-status: in-review
+status: built
 baseline_revision: 'e0e44c9c9e613e19dfd811ef28422c88f033eae3'
 route: full
 route_source: auto
