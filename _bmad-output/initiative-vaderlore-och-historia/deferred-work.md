@@ -61,3 +61,9 @@
 - source_plan: `tickets/epic-testing-and-verdicts/tickets/story-testable-sayings-carry-a-test-recipe-or-an-observation-protocol-plan.md`
   summary: A saying with two signs, such as the red sky at evening and morning (Matt 16), gets a protocol for only one of them.
   evidence: Both Matthew red-sky files are coded evening_sky only, so the morning half has no protocol (quick review, 2026-12-27).
+- source_plan: none
+  summary: Show the saint a saying itself names beside the Swedish day name, such as "Ferdinand (i källan: Rosamunde), 3 april" (owner, 2026-12-27; not needed before 2027-01-01).
+  evidence: The site gives every saying on a date the Swedish day name. bringt-rosamunde-sturm-und-wind-so-db6562 names Rosamunde, and Reinsberg 1864 puts it on 3 April (scan checked). The import data already has the feast name ("feast" in sayings.jsonl).
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-operations-privacy-compliance/tickets/story-the-site-passes-a-licence-attribution-and-privacy-audit-before-launch-plan.md`
+  summary: Correct the Reinsberg 1864 page numbers, which follow the scan's image numbering, not the printed page (owner, 2026-12-27; not needed before 2027-01-01).
+  evidence: The attestation of bringt-rosamunde-sturm-und-wind-so-db6562 says "s. 130 (bild 131)"; the scan shows printed page 118. 1,467 saying files cite source:reinsberg-1864; only this page is checked. The scan link leads to the right page. The audit checks that a locator exists, not that it is right.
