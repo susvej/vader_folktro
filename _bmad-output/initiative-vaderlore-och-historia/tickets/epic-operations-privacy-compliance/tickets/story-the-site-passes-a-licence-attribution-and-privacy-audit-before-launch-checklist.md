@@ -25,7 +25,11 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 | Start page showed no source or licence | 124 places | Source and licence inside every "Visa svaret"; each history item has its sources under "Källor" |
 | External verdict in the reveal without its source | (only when we have no verdict of our own) | Source and licence shown; "källa:" only when there is a source |
 | CC BY 2.5 SE shown as a bare address | 1,115 pages | Label "CC BY 2.5 Sverige" |
+| Verdicts "Via motivet" (story 4.6) showed no licence | 5,281 places | Each block lists its sources with licences |
 | Källor listed no datasets | 6 datasets | Section "Datasamlingar" with licence, publisher, credit and processing statement |
+
+Rerun on 2026-12-27 with story 4.6 merged: 135 sources, 0 findings after the fix above. The
+copy check read 2,080 of our texts against 84 source copies: the same one hit and 12 unread.
 
 ## Judgements
 

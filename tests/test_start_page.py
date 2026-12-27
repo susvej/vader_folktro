@@ -107,6 +107,16 @@ def test_every_daily_block_credits_its_texts_behind_a_click(home):
             assert "<cite>" in history and "<dt>Licens</dt><dd><a " in history
 
 
+def test_a_verdict_via_the_motif_lists_its_source_with_licence(site_of):
+    # INV-2 for the verdicts reached through a motif (stories 4.6 and 8.2)
+    for saying in site_of.sayings:
+        if not verdicts_of(site_of.g, saying, site_of.base) and "källa:" in (shown := site_of.via_motif(saying)):
+            sources = shown.split("Källor till bedömningarna:", 1)[1]
+            assert "<cite>" in sources and "<dt>Licens</dt><dd><a " in sources
+            return
+    pytest.fail("no saying shows an external verdict through its motif")
+
+
 def test_each_daily_item_is_bite_sized_before_a_click(home):
     for part in re.findall(r'<article class="daily"[^>]*>(.*?)</article>', home, re.S):
         for item in part.split('<div class="history">'):

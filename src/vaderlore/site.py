@@ -293,7 +293,7 @@ class Site:
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
             "</head>\n<body>\n"
             f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
-            '<nav><a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
+            '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
@@ -575,6 +575,7 @@ class Site:
         "via motivet" and never merged, since variants may disagree (story 4.6)."""
         g, v = self.g, self.v
         items = []
+        cited: set[Node] = set()
         for mate in sorted(assessed_mates(g, saying, self.assessed_by_motif, self.base), key=self._variant_key):
             lines = []
             for verdict in sorted(verdicts_of(g, mate, self.base), key=self._verdict_order):
@@ -587,6 +588,7 @@ class Site:
                     continue
                 sources = []
                 for source in _sorted_nodes(g.objects(verdict, v.verdictSource)):
+                    cited.add(source)
                     title_lit = _pick(g, source, v.hasTitle)
                     title = text(title_lit) if title_lit is not None else self.label(source)
                     copies = _sorted_nodes(g.objects(source, DCTERMS.source))
@@ -597,6 +599,8 @@ class Site:
                 trust = f" (källans trovärdighet: {self.label(tier)})" if tier is not None else ""
                 lines.append(f"<strong>{value_html}</strong>" + (f" – källa: {who}" if who else "") + trust + only_if)
             items.append(f"<p>Via motivet, från {self.link(mate)}:</p>\n" + self.ul(lines))
+        if cited:  # each source once, with its licence (INV-2, story 8.2)
+            items.append('<p class="meta">Källor till bedömningarna:</p>\n' + self.sources_list(cited))
         return f'<div class="via-motif">\n{"".join(items)}</div>\n' if items else ""
 
     def no_prior_work(self, saying: Node) -> str:
