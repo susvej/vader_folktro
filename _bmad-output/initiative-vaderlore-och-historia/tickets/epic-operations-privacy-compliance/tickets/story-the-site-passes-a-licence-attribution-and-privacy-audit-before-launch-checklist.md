@@ -29,7 +29,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 | Källor listed no datasets | 6 datasets | Section "Datasamlingar" with licence, publisher, credit and processing statement |
 
 Rerun on 2026-12-27 with story 4.6 merged: 135 sources, 0 findings after the fix above. The
-copy check was not rerun, so it does not cover 4.6's new texts.
+copy check read 2,080 of our texts against 84 source copies: the same one hit and 12 unread.
 
 ## Judgements
 
