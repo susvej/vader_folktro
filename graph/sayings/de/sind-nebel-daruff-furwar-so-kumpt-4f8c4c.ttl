@@ -26,7 +26,7 @@ saying:sind-nebel-daruff-furwar-so-kumpt-4f8c4c
     :observable true ;
     :calendarDay "--01-25"^^xsd:gMonthDay ;
     :dayName "Pålsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sind-nebel-daruff-furwar-so-kumpt-4f8c4c-a04101 ,
         attestation:sind-nebel-daruff-furwar-so-kumpt-4f8c4c-a04153 ,

@@ -21,7 +21,7 @@ saying:sommaren-foder-vintern-oder-b6f912
     :hasPrimarySource source:ordspraksboken-1865 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sommaren-foder-vintern-oder-b6f912-a11950 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

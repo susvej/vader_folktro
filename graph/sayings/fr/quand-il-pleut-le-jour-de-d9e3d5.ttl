@@ -26,7 +26,7 @@ saying:quand-il-pleut-le-jour-de-d9e3d5
     :observable true ;
     :calendarDay "--05-31"^^xsd:gMonthDay ;
     :dayName "Petronella"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:quand-il-pleut-le-jour-de-d9e3d5-a14536 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

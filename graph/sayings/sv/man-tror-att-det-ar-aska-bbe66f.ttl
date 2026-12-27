@@ -21,7 +21,7 @@ saying:man-tror-att-det-ar-aska-bbe66f
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:man-tror-att-det-ar-aska-bbe66f-a19374 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

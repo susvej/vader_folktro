@@ -24,7 +24,7 @@ saying:als-het-regent-en-de-zon-0fa23c
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:als-het-regent-en-de-zon-0fa23c-a03688 ,
         attestation:als-het-regent-en-de-zon-0fa23c-a04044 ;

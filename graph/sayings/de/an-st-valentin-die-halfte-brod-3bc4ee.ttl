@@ -26,7 +26,7 @@ saying:an-st-valentin-die-halfte-brod-3bc4ee
     :observable false ;
     :calendarDay "--02-14"^^xsd:gMonthDay ;
     :dayName "Valentin"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-st-valentin-die-halfte-brod-3bc4ee-a12614 ,
         attestation:an-st-valentin-die-halfte-brod-3bc4ee-a12615 ;

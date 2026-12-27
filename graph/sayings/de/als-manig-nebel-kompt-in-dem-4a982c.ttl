@@ -24,7 +24,7 @@ saying:als-manig-nebel-kompt-in-dem-4a982c
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:als-manig-nebel-kompt-in-dem-4a982c-a04160 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

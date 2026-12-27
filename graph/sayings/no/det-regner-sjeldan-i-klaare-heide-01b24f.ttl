@@ -24,7 +24,7 @@ saying:det-regner-sjeldan-i-klaare-heide-01b24f
     :hasPrimarySource source:aasen-1881 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-regner-sjeldan-i-klaare-heide-01b24f-a00025 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

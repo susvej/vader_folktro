@@ -26,7 +26,7 @@ saying:at-twelfth-day-the-days-are-e86941
     :observable false ;
     :calendarDay "--01-06"^^xsd:gMonthDay ;
     :dayName "Trettondedag jul"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:at-twelfth-day-the-days-are-e86941-a00088 ,
         attestation:at-twelfth-day-the-days-are-e86941-a05494 ;

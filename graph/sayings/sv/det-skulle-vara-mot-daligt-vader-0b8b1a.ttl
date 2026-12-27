@@ -21,7 +21,7 @@ saying:det-skulle-vara-mot-daligt-vader-0b8b1a
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-skulle-vara-mot-daligt-vader-0b8b1a-a08944 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

@@ -564,6 +564,20 @@ class Site:
         return (f'<p class="assessed-variant">{"En variant" if one else "Varianter"} av det här ordspråket '
                 f'har bedömts: {links}.</p>\n')
 
+    def test_methods(self, saying: Node) -> str:
+        """The test recipe or observation protocol (FR-TST-06, FR-TST-08): the method, then
+        the data for a recipe, or season and age for a protocol."""
+        out = ""
+        for m in _sorted_nodes(self.g.objects(saying, self.v.hasPossibleTestMethod)):
+            out += "".join(f"<p>{text(d)}</p>\n" for d in _swedish(self.g, m, self.v.hasDescription))
+            rows = [(heading, " ".join(text(o) for o in _swedish(self.g, m, pred)))
+                    for heading, pred in (("Data", self.v.hasDataDescription),
+                                          ("Årstid", self.v.hasSeasonFeasibility),
+                                          ("För barn", self.v.hasChildFeasibility))]
+            rows = [(heading, value) for heading, value in rows if value]
+            out += self.dl(rows) if rows else ""
+        return out
+
     def verdicts_section(self, saying: Node) -> str:
         """Our analysis first, then each external verdict cited and linked with whether we
         agree (FR-TST-11, FR-TST-12), Ordagrant and Testbart (FR-TST-05), and a line on
@@ -833,10 +847,7 @@ class Site:
         body += self.widespread(saying)
         body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
         body += self.verdicts_section(saying)
-        methods = []
-        for m in _sorted_nodes(g.objects(saying, v.hasPossibleTestMethod)):
-            methods.extend(text(d) for d in _swedish(g, m, v.hasDescription))
-        body += self.section("Hur det kan testas", self.ul(methods))
+        body += self.section("Hur det kan testas", self.test_methods(saying))
         body += self.section("Belägg", self.ul([self.attestation_html(a) for a in self.attestations_by_date(saying)]))
         body += self.climate_contexts(saying)
         body += self.variants(saying)

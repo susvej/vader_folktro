@@ -24,7 +24,7 @@ saying:wenn-im-marz-der-hahn-kraht-8d45ed
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-im-marz-der-hahn-kraht-8d45ed-a18060 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

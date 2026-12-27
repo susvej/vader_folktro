@@ -24,7 +24,7 @@ saying:wir-haben-die-monate-schlecht-berechnet-cf2cb8
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wir-haben-die-monate-schlecht-berechnet-cf2cb8-a13155 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

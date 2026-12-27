@@ -24,7 +24,7 @@ saying:der-frost-vereinigt-alle-lappen-d69581
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-frost-vereinigt-alle-lappen-d69581-a12116 ,
         attestation:der-frost-vereinigt-alle-lappen-d69581-a19604 ;

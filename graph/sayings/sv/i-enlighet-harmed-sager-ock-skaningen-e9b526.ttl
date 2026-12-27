@@ -21,7 +21,7 @@ saying:i-enlighet-harmed-sager-ock-skaningen-e9b526
     :hasPrimarySource source:hylten-cavallius-1921 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:i-enlighet-harmed-sager-ock-skaningen-e9b526-a05276 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

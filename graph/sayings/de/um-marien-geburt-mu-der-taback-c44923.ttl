@@ -26,7 +26,7 @@ saying:um-marien-geburt-mu-der-taback-c44923
     :observable false ;
     :calendarDay "--09-08"^^xsd:gMonthDay ;
     :dayName "Mormässa"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:um-marien-geburt-mu-der-taback-c44923-a11324 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

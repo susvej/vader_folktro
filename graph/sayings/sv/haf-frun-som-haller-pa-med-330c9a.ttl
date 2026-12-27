@@ -21,7 +21,7 @@ saying:haf-frun-som-haller-pa-med-330c9a
     :hasPrimarySource source:hylten-cavallius-1921 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:haf-frun-som-haller-pa-med-330c9a-a05269 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

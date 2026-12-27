@@ -23,7 +23,7 @@ saying:gregorius-sa-i-min-tid-dag-1584ed
     :observable false ;
     :calendarDay "--03-12"^^xsd:gMonthDay ;
     :dayName "Viktoria"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gregorius-sa-i-min-tid-dag-1584ed-a09087 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

@@ -24,7 +24,7 @@ saying:de-eerste-regen-van-den-oogst-50010a
     :hasPrimarySource source:harrebomee-2 ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:de-eerste-regen-van-den-oogst-50010a-a03845 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:when-the-oak-puts-on-his-81ec3e
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:when-the-oak-puts-on-his-81ec3e-a02516 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

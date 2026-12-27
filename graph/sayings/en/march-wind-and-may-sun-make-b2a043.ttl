@@ -24,7 +24,7 @@ saying:march-wind-and-may-sun-make-b2a043
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "wind"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:march-wind-and-may-sun-make-b2a043-a02656 ,
         attestation:march-wind-and-may-sun-make-b2a043-a05674 ,

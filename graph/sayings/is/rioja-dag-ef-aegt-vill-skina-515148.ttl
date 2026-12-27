@@ -27,7 +27,7 @@ saying:rioja-dag-ef-aegt-vill-skina-515148
     :observable true ;
     :calendarDay "--12-27"^^xsd:gMonthDay ;
     :dayName "Johannes"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:rioja-dag-ef-aegt-vill-skina-515148-a00910 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

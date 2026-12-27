@@ -21,7 +21,7 @@ saying:arter-skulle-sas-i-nedan-vid-ee8980
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:arter-skulle-sas-i-nedan-vid-ee8980-a19305 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

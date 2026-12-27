@@ -24,7 +24,7 @@ saying:d-er-best-hava-vinter-naar-8f32a8
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:d-er-best-hava-vinter-naar-8f32a8-a04231 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

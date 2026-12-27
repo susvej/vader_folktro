@@ -24,7 +24,7 @@ saying:skijner-solen-then-tridie-dagh-ta-61ac4a
     :observable true ;
     :calendarDay "--12-27"^^xsd:gMonthDay ;
     :dayName "Johannes"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:skijner-solen-then-tridie-dagh-ta-61ac4a-a01051 ,
         attestation:skijner-solen-then-tridie-dagh-ta-61ac4a-a01209 ;

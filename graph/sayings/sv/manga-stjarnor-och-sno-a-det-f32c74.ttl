@@ -21,7 +21,7 @@ saying:manga-stjarnor-och-sno-a-det-f32c74
     :hasPrimarySource source:isof-ifgh-forms ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:manga-stjarnor-och-sno-a-det-f32c74-a09260 ,
         attestation:manga-stjarnor-och-sno-a-det-f32c74-a09336 ;

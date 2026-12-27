@@ -24,7 +24,7 @@ saying:a-hemmel-hing-hat-un-an-f4f38b
     :hasPrimarySource source:wander-1870-v2 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:a-hemmel-hing-hat-un-an-f4f38b-a19685 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

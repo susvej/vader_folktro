@@ -26,7 +26,7 @@ saying:juz-sw-jan-ochrzci-wody-to-16c984
     :observable false ;
     :calendarDay "--06-24"^^xsd:gMonthDay ;
     :dayName "Midsommardagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:juz-sw-jan-ochrzci-wody-to-16c984-a00738 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

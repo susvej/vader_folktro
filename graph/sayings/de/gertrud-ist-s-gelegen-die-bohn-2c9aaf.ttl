@@ -26,7 +26,7 @@ saying:gertrud-ist-s-gelegen-die-bohn-2c9aaf
     :observable false ;
     :calendarDay "--03-17"^^xsd:gMonthDay ;
     :dayName "Gertrud"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gertrud-ist-s-gelegen-die-bohn-2c9aaf-a10965 ,
         attestation:gertrud-ist-s-gelegen-die-bohn-2c9aaf-a19657 ;

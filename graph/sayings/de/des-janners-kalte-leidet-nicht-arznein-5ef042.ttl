@@ -24,7 +24,7 @@ saying:des-janners-kalte-leidet-nicht-arznein-5ef042
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:des-janners-kalte-leidet-nicht-arznein-5ef042-a20662 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

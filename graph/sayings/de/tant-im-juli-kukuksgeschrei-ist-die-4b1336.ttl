@@ -24,7 +24,7 @@ saying:tant-im-juli-kukuksgeschrei-ist-die-4b1336
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:tant-im-juli-kukuksgeschrei-ist-die-4b1336-a17995 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

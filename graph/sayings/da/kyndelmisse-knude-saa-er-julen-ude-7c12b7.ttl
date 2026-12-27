@@ -26,7 +26,7 @@ saying:kyndelmisse-knude-saa-er-julen-ude-7c12b7
     :observable true ;
     :calendarDay "--02-02"^^xsd:gMonthDay ;
     :dayName "Kyndelsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kyndelmisse-knude-saa-er-julen-ude-7c12b7-a10499 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

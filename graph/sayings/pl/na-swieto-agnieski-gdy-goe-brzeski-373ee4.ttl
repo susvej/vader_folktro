@@ -26,7 +26,7 @@ saying:na-swieto-agnieski-gdy-goe-brzeski-373ee4
     :observable true ;
     :calendarDay "--01-21"^^xsd:gMonthDay ;
     :dayName "Agnes, Agneta och Agnetis"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:na-swieto-agnieski-gdy-goe-brzeski-373ee4-a00141 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

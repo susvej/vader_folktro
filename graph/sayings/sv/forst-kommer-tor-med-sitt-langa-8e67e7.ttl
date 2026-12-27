@@ -21,7 +21,7 @@ saying:forst-kommer-tor-med-sitt-langa-8e67e7
     :hasPrimarySource source:isof-ifgh-forms ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:forst-kommer-tor-med-sitt-langa-8e67e7-a09131 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

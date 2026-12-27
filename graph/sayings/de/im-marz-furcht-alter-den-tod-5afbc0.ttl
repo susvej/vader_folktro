@@ -24,7 +24,7 @@ saying:im-marz-furcht-alter-den-tod-5afbc0
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:im-marz-furcht-alter-den-tod-5afbc0-a12924 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

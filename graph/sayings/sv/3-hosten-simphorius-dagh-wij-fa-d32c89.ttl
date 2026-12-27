@@ -23,7 +23,7 @@ saying:3-hosten-simphorius-dagh-wij-fa-d32c89
     :observable false ;
     :calendarDay "--08-22"^^xsd:gMonthDay ;
     :dayName "Henrietta"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:3-hosten-simphorius-dagh-wij-fa-d32c89-a01072 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

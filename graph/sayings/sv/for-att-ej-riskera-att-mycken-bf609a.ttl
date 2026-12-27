@@ -21,7 +21,7 @@ saying:for-att-ej-riskera-att-mycken-bf609a
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:for-att-ej-riskera-att-mycken-bf609a-a19397 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

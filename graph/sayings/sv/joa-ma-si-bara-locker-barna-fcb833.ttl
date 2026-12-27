@@ -21,7 +21,7 @@ saying:joa-ma-si-bara-locker-barna-fcb833
     :hasPrimarySource source:isof-ifgh-forms ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:joa-ma-si-bara-locker-barna-fcb833-a09316 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

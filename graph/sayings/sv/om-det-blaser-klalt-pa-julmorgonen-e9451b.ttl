@@ -23,7 +23,7 @@ saying:om-det-blaser-klalt-pa-julmorgonen-e9451b
     :observable true ;
     :calendarDay "--12-25"^^xsd:gMonthDay ;
     :dayName "Juldagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-det-blaser-klalt-pa-julmorgonen-e9451b-a08149 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

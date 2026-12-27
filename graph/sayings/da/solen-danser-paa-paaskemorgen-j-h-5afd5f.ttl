@@ -25,7 +25,7 @@ saying:solen-danser-paa-paaskemorgen-j-h-5afd5f
     :hasTopic "calendar days"@en ;
     :observable true ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:solen-danser-paa-paaskemorgen-j-h-5afd5f-a10585 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

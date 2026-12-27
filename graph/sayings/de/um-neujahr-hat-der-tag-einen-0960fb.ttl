@@ -26,7 +26,7 @@ saying:um-neujahr-hat-der-tag-einen-0960fb
     :observable false ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:um-neujahr-hat-der-tag-einen-0960fb-a12592 ,
         attestation:um-neujahr-hat-der-tag-einen-0960fb-a14022 ;

@@ -25,7 +25,7 @@ saying:il-n-y-a-pas-de-8e63a4
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
     :dayName "Lördag"@sv ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:il-n-y-a-pas-de-8e63a4-a14956 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

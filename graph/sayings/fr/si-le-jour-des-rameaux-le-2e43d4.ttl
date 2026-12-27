@@ -25,7 +25,7 @@ saying:si-le-jour-des-rameaux-le-2e43d4
     :hasTopic "wind"@en ;
     :observable true ;
     :dayName "Palmsöndagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:si-le-jour-des-rameaux-le-2e43d4-a14307 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

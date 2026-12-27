@@ -24,7 +24,7 @@ saying:fruhlingsregen-dampft-herbstregen-macht-na-f97191
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "rain"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:fruhlingsregen-dampft-herbstregen-macht-na-f97191-a12044 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

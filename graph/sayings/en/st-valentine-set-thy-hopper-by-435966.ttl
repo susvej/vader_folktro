@@ -26,7 +26,7 @@ saying:st-valentine-set-thy-hopper-by-435966
     :observable false ;
     :calendarDay "--02-14"^^xsd:gMonthDay ;
     :dayName "Valentin"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:st-valentine-set-thy-hopper-by-435966-a05606 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

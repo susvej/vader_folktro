@@ -47,6 +47,7 @@ from rdflib.term import Node
 
 from vaderlore.graph import (GRAPH_DIR, LoadedGraph, assessed_by_motif, assessed_mates, is_parent_motif, load,
                              verdicts_of, vocab)
+from vaderlore.testmethods import own_test
 
 SH = Namespace("http://www.w3.org/ns/shacl#")
 SOSA = Namespace("http://www.w3.org/ns/sosa/")  # derived results (story 5.1)
@@ -366,6 +367,31 @@ def outcome_problems(data: Graph, base: str) -> list[Problem]:
     return problems
 
 
+def method_problems(data: Graph, base: str) -> list[Problem]:
+    """Each class-1 saying without our own test has a test recipe, each class-2 saying an
+    observation protocol, and no other saying has either (story 4.2). Applies to graphs whose
+    ontology declares :hasChildFeasibility, so that partial test graphs are not judged."""
+    v = vocab(base)
+    if (v.hasChildFeasibility, RDF.type, OWL.DatatypeProperty) not in data:
+        return []
+    wanted = {URIRef(base + "testability/historical-data"): v.TestRecipe,
+              URIRef(base + "testability/observation"): v.ObservationProtocol}
+    problems = []
+    for saying in set(data.subjects(RDF.type, v.Saying)):
+        kind = wanted.get(data.value(saying, v.hasTestabilityClass))
+        has = {k for m in data.objects(saying, v.hasPossibleTestMethod) for k in wanted.values()
+               if (m, RDF.type, k) in data}
+        tested = kind == v.TestRecipe and own_test(data, saying, base)  # a recipe is then optional
+        if kind is not None and not tested and kind not in has:
+            problems.append(Problem(_name(data, saying), "no-method",
+                                    f"no {str(kind)[len(base):]}; run vaderlore-testmethods (FR-TST-08)"))
+        if has - {kind}:
+            problems.append(Problem(_name(data, saying), "wrong-method",
+                                    "a method that does not fit its testability class; "
+                                    "run vaderlore-testmethods (FR-TST-08)"))
+    return problems
+
+
 def file_problems(loaded: LoadedGraph) -> list[Problem]:
     return [
         Problem(str(path), "turtle-only", "only .ttl files are loaded; this file is never checked")
@@ -387,6 +413,7 @@ def check_graph(loaded: LoadedGraph) -> list[Problem]:
         + story_problems(loaded.data, loaded.base)
         + schedule_problems(loaded.data, loaded.base)
         + outcome_problems(loaded.data, loaded.base)
+        + method_problems(loaded.data, loaded.base)
     )
     return sorted(set(problems))
 

@@ -22,7 +22,7 @@ saying:paskdagens-morgon-dansar-solen-av-gladje-1bace2
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:paskdagens-morgon-dansar-solen-av-gladje-1bace2-a18652 ;
     dct:license <https://creativecommons.org/licenses/by/2.5/se/> .

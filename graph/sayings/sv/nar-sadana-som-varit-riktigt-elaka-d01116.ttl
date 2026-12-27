@@ -21,7 +21,7 @@ saying:nar-sadana-som-varit-riktigt-elaka-d01116
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-sadana-som-varit-riktigt-elaka-d01116-a18694 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

@@ -24,7 +24,7 @@ saying:cold-weather-in-spring-makes-the-9b7bcb
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:cold-weather-in-spring-makes-the-9b7bcb-a13916 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

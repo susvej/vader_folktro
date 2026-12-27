@@ -26,7 +26,7 @@ saying:um-mitte-januar-halb-brod-und-560023
     :observable false ;
     :calendarDay "--01-15"^^xsd:gMonthDay ;
     :dayName "Maurus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:um-mitte-januar-halb-brod-und-560023-a12607 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -21,7 +21,7 @@ saying:en-varm-maj-goder-kyrkogarden-1054da
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "drought"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:en-varm-maj-goder-kyrkogarden-1054da-a04351 ,
         attestation:en-varm-maj-goder-kyrkogarden-1054da-a13824 ;

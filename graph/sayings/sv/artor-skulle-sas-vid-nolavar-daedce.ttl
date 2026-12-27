@@ -21,7 +21,7 @@ saying:artor-skulle-sas-vid-nolavar-daedce
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:artor-skulle-sas-vid-nolavar-daedce-a18712 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

@@ -24,7 +24,7 @@ saying:januar-heftig-verkundet-allen-alten-den-9bc4ae
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:januar-heftig-verkundet-allen-alten-den-9bc4ae-a12581 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

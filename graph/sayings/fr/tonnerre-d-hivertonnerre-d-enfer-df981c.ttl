@@ -24,7 +24,7 @@ saying:tonnerre-d-hivertonnerre-d-enfer-df981c
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "thunder"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:tonnerre-d-hivertonnerre-d-enfer-df981c-a13890 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

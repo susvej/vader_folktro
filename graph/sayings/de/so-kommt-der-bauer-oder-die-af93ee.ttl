@@ -24,7 +24,7 @@ saying:so-kommt-der-bauer-oder-die-af93ee
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:so-kommt-der-bauer-oder-die-af93ee-a10741 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

@@ -21,7 +21,7 @@ saying:nar-mycken-frost-och-tocken-faller-dc52d4
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-mycken-frost-och-tocken-faller-dc52d4-a04286 ,
         attestation:nar-mycken-frost-och-tocken-faller-dc52d4-a19041 ;

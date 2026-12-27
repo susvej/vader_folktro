@@ -24,7 +24,7 @@ saying:wenn-die-sonne-den-nebel-zurucklat-e12853
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-die-sonne-den-nebel-zurucklat-e12853-a12382 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

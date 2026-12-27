@@ -23,7 +23,7 @@ saying:ar-tiburtius-klar-och-skar-skall-ca367b
     :observable true ;
     :calendarDay "--04-14"^^xsd:gMonthDay ;
     :dayName "Tiburtiusdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ar-tiburtius-klar-och-skar-skall-ca367b-a04469 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

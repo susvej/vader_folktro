@@ -26,7 +26,7 @@ saying:sanct-gregor-und-das-kreuze-14-b53437
     :observable false ;
     :calendarDay "--03-12"^^xsd:gMonthDay ;
     :dayName "Viktoria"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sanct-gregor-und-das-kreuze-14-b53437-a10953 ,
         attestation:sanct-gregor-und-das-kreuze-14-b53437-a12966 ,

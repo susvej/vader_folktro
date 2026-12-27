@@ -26,7 +26,7 @@ saying:nach-johanni-mu-man-nicht-um-486e51
     :observable false ;
     :calendarDay "--06-24"^^xsd:gMonthDay ;
     :dayName "Midsommardagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nach-johanni-mu-man-nicht-um-486e51-a11189 ,
         attestation:nach-johanni-mu-man-nicht-um-486e51-a13347 ,

@@ -23,7 +23,7 @@ saying:tridienatt-det-ahr-skal-monga-kongar-0a6d21
     :observable true ;
     :calendarDay "--12-26"^^xsd:gMonthDay ;
     :dayName "Annandag jul"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:tridienatt-det-ahr-skal-monga-kongar-0a6d21-a01060 ,
         attestation:tridienatt-det-ahr-skal-monga-kongar-0a6d21-a01221 ;

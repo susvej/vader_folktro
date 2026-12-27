@@ -24,7 +24,7 @@ saying:februarlein-kurz-und-verdammt-t-523451
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:februarlein-kurz-und-verdammt-t-523451-a12681 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

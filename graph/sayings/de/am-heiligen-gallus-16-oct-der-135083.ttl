@@ -26,7 +26,7 @@ saying:am-heiligen-gallus-16-oct-der-135083
     :observable false ;
     :calendarDay "--10-16"^^xsd:gMonthDay ;
     :dayName "Gallus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:am-heiligen-gallus-16-oct-der-135083-a19623 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

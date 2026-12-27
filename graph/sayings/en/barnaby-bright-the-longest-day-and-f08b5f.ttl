@@ -26,7 +26,7 @@ saying:barnaby-bright-the-longest-day-and-f08b5f
     :observable false ;
     :calendarDay "--06-11"^^xsd:gMonthDay ;
     :dayName "Barnabas"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:barnaby-bright-the-longest-day-and-f08b5f-a05874 ,
         attestation:barnaby-bright-the-longest-day-and-f08b5f-a13304 ,

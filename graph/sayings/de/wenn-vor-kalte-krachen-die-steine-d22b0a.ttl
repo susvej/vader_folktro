@@ -24,7 +24,7 @@ saying:wenn-vor-kalte-krachen-die-steine-d22b0a
     :hasPrimarySource source:wander-1870-v2 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-vor-kalte-krachen-die-steine-d22b0a-a16180 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:hat-der-october-viel-regen-gebracht-320c75
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:hat-der-october-viel-regen-gebracht-320c75-a11374 ,
         attestation:hat-der-october-viel-regen-gebracht-320c75-a16735 ;

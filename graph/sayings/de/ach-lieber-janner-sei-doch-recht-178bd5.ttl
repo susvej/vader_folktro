@@ -24,7 +24,7 @@ saying:ach-lieber-janner-sei-doch-recht-178bd5
     :hasPrimarySource source:wander-1870-v2 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ach-lieber-janner-sei-doch-recht-178bd5-a16062 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

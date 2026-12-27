@@ -25,7 +25,7 @@ saying:in-flandern-wunscht-man-zu-ostern-5f2bf1
     :hasTopic "wind"@en ;
     :observable false ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:in-flandern-wunscht-man-zu-ostern-5f2bf1-a11755 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

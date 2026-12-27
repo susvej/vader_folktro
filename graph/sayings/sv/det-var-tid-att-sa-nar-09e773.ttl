@@ -21,7 +21,7 @@ saying:det-var-tid-att-sa-nar-09e773
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-var-tid-att-sa-nar-09e773-a19345 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

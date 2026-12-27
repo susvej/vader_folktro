@@ -1,7 +1,8 @@
 # Launch audit checklist (story 8.2)
 
 Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`).
-**Status: not closed. 1 item is open and 1 is deferred**, listed at the end.
+**Status: closed on 2026-12-27.** The owner's spot-check passed; the consent question is deferred.
+Stories 4.2 and 4.4 were merged afterwards and are not covered: run the checks again before 8.3.
 
 ## Results
 
@@ -62,7 +63,7 @@ Deployed as `ad794e54`: the 12,535 live files match the build and the start page
    Yes: her answer and its date go in `consent-record.md` in the epic folder (beside `tickets/`).
    No: remove her name from `README.md`, `graph/ontology/vaderlore.ttl` and the
    planning files that `scan.py` lists, including this checklist and the plan.
-2. **Spot-check** (owner). On each page: is every saying or event text followed by a source and
+2. **Spot-check passed** (owner, 2026-12-27). On each page: is every saying or event text followed by a source and
    licence that fit it? The fixes are live.
    - <https://vader.vejdemo.se/>
    - <https://vader.vejdemo.se/kallor>

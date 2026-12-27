@@ -26,7 +26,7 @@ saying:naar-sante-klemet-kjem-23-novb-0e4247
     :observable false ;
     :calendarDay "--11-23"^^xsd:gMonthDay ;
     :dayName "Klemens"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:naar-sante-klemet-kjem-23-novb-0e4247-a00122 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

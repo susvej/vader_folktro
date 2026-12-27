@@ -24,7 +24,7 @@ saying:wenn-s-donnert-schiebt-der-herrgott-d8d062
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-donnert-schiebt-der-herrgott-d8d062-a17934 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

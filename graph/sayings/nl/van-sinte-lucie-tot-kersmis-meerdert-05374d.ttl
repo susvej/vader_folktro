@@ -26,7 +26,7 @@ saying:van-sinte-lucie-tot-kersmis-meerdert-05374d
     :observable true ;
     :calendarDay "--12-13"^^xsd:gMonthDay ;
     :dayName "Lucia"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:van-sinte-lucie-tot-kersmis-meerdert-05374d-a03646 ,
         attestation:van-sinte-lucie-tot-kersmis-meerdert-05374d-a03678 ,

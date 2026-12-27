@@ -26,7 +26,7 @@ saying:sunte-luzigge-gait-dai-tage-to-856ef9
     :observable false ;
     :calendarDay "--12-13"^^xsd:gMonthDay ;
     :dayName "Lucia"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sunte-luzigge-gait-dai-tage-to-856ef9-a11464 ,
         attestation:sunte-luzigge-gait-dai-tage-to-856ef9-a13690 ;

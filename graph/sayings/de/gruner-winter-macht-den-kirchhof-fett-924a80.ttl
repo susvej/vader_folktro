@@ -24,7 +24,7 @@ saying:gruner-winter-macht-den-kirchhof-fett-924a80
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gruner-winter-macht-den-kirchhof-fett-924a80-a13889 ,
         attestation:gruner-winter-macht-den-kirchhof-fett-924a80-a17698 ;

@@ -21,7 +21,7 @@ saying:men-de-hade-likval-sina-markesdagar-57dd8c
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:men-de-hade-likval-sina-markesdagar-57dd8c-a19424 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

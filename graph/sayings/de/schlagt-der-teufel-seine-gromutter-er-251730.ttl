@@ -24,7 +24,7 @@ saying:schlagt-der-teufel-seine-gromutter-er-251730
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:schlagt-der-teufel-seine-gromutter-er-251730-a11843 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

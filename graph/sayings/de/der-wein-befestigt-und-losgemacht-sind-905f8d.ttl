@@ -24,7 +24,7 @@ saying:der-wein-befestigt-und-losgemacht-sind-905f8d
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "plants"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-wein-befestigt-und-losgemacht-sind-905f8d-a12028 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

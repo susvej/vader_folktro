@@ -24,7 +24,7 @@ saying:im-februar-such-schuhwerk-var-61ff22
     :hasPrimarySource source:wander-1867-v1 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:im-februar-such-schuhwerk-var-61ff22-a19595 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

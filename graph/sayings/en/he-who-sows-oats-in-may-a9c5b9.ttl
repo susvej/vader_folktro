@@ -24,7 +24,7 @@ saying:he-who-sows-oats-in-may-a9c5b9
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:he-who-sows-oats-in-may-a9c5b9-a05828 ,
         attestation:he-who-sows-oats-in-may-a9c5b9-a14477 ;

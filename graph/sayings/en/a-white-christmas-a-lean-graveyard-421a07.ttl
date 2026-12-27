@@ -26,7 +26,7 @@ saying:a-white-christmas-a-lean-graveyard-421a07
     :observable false ;
     :calendarDay "--12-25"^^xsd:gMonthDay ;
     :dayName "Juldagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:a-white-christmas-a-lean-graveyard-421a07-a02289 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

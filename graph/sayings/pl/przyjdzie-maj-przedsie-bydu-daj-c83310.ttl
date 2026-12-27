@@ -24,7 +24,7 @@ saying:przyjdzie-maj-przedsie-bydu-daj-c83310
     :hasPrimarySource source:adalberg ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:przyjdzie-maj-przedsie-bydu-daj-c83310-a00449 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

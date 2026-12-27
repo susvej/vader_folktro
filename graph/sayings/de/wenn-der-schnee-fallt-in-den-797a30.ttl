@@ -24,7 +24,7 @@ saying:wenn-der-schnee-fallt-in-den-797a30
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "snow"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-der-schnee-fallt-in-den-797a30-a17140 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

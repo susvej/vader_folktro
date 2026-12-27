@@ -24,7 +24,7 @@ saying:de-wind-blaset-ut-en-kold-b1b9f6
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:de-wind-blaset-ut-en-kold-b1b9f6-a20439 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

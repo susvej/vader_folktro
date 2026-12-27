@@ -21,7 +21,7 @@ saying:om-han-hores-i-februari-det-6a491b
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-han-hores-i-februari-det-6a491b-a04745 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

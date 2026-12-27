@@ -24,7 +24,7 @@ saying:quitte-serain-fuis-les-brouillards-neige-0b9e2c
     :hasPrimarySource source:leroux-1859-v1 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:quitte-serain-fuis-les-brouillards-neige-0b9e2c-a10137 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

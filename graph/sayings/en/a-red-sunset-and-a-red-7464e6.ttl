@@ -24,7 +24,7 @@ saying:a-red-sunset-and-a-red-7464e6
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:a-red-sunset-and-a-red-7464e6-a15001 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

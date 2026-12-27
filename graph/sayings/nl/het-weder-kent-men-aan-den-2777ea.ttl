@@ -24,7 +24,7 @@ saying:het-weder-kent-men-aan-den-2777ea
     :hasPrimarySource source:harrebomee-2 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:het-weder-kent-men-aan-den-2777ea-a03946 ,
         attestation:het-weder-kent-men-aan-den-2777ea-a03989 ;

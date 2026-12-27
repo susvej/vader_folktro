@@ -22,7 +22,7 @@ saying:solen-dansar-paskdagen-bade-vid-uppoch-a179f6
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:solen-dansar-paskdagen-bade-vid-uppoch-a179f6-a18676 ;
     dct:license <https://creativecommons.org/licenses/by/2.5/se/> .

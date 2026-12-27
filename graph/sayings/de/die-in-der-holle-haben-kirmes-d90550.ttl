@@ -24,7 +24,7 @@ saying:die-in-der-holle-haben-kirmes-d90550
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:die-in-der-holle-haben-kirmes-d90550-a12424 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

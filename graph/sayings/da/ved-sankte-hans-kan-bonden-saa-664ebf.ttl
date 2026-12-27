@@ -26,7 +26,7 @@ saying:ved-sankte-hans-kan-bonden-saa-664ebf
     :observable false ;
     :calendarDay "--06-24"^^xsd:gMonthDay ;
     :dayName "Midsommardagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ved-sankte-hans-kan-bonden-saa-664ebf-a10463 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

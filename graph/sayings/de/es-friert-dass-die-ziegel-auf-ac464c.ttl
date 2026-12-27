@@ -24,7 +24,7 @@ saying:es-friert-dass-die-ziegel-auf-ac464c
     :hasPrimarySource source:wander-1867-v1 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:es-friert-dass-die-ziegel-auf-ac464c-a19600 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

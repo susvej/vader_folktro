@@ -24,7 +24,7 @@ saying:heier-mai-macht-den-kirchhof-fett-692b30
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "drought"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:heier-mai-macht-den-kirchhof-fett-692b30-a13203 ,
         attestation:heier-mai-macht-den-kirchhof-fett-692b30-a14454 ,

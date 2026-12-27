@@ -23,7 +23,7 @@ saying:storm-krig-3a449a
     :observable true ;
     :calendarDay "--01-25"^^xsd:gMonthDay ;
     :dayName "Pålsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:storm-krig-3a449a-a01253 ,
         attestation:storm-krig-3a449a-a04400 ;

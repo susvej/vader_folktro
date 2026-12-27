@@ -26,7 +26,7 @@ saying:sanct-knud-treibt-die-bauern-mit-bc3928
     :observable false ;
     :calendarDay "--07-10"^^xsd:gMonthDay ;
     :dayName "Canutus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sanct-knud-treibt-die-bauern-mit-bc3928-a11236 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

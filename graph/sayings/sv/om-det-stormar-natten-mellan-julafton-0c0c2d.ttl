@@ -23,7 +23,7 @@ saying:om-det-stormar-natten-mellan-julafton-0c0c2d
     :observable true ;
     :calendarDay "--12-24"^^xsd:gMonthDay ;
     :dayName "Julafton"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-det-stormar-natten-mellan-julafton-0c0c2d-a08644 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

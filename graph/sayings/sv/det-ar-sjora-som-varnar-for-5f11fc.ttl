@@ -21,7 +21,7 @@ saying:det-ar-sjora-som-varnar-for-5f11fc
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-ar-sjora-som-varnar-for-5f11fc-a18503 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

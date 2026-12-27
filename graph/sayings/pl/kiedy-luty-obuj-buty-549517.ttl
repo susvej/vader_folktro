@@ -24,7 +24,7 @@ saying:kiedy-luty-obuj-buty-549517
     :hasPrimarySource source:adalberg ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kiedy-luty-obuj-buty-549517-a00409 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

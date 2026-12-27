@@ -24,7 +24,7 @@ saying:der-marzwind-bringt-die-alte-in-9c89c7
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-marzwind-bringt-die-alte-in-9c89c7-a12921 ,
         attestation:der-marzwind-bringt-die-alte-in-9c89c7-a19893 ;

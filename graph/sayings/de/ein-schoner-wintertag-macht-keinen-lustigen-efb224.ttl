@@ -24,7 +24,7 @@ saying:ein-schoner-wintertag-macht-keinen-lustigen-efb224
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ein-schoner-wintertag-macht-keinen-lustigen-efb224-a12110 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

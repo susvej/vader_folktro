@@ -23,7 +23,7 @@ saying:4-clement-begynner-winterens-tijdh-s-7aa59f
     :observable false ;
     :calendarDay "--11-23"^^xsd:gMonthDay ;
     :dayName "Klemens"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:4-clement-begynner-winterens-tijdh-s-7aa59f-a01073 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

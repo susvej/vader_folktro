@@ -24,7 +24,7 @@ saying:wenn-der-mond-am-mittwoch-neu-c663ea
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-der-mond-am-mittwoch-neu-c663ea-a19942 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

@@ -26,7 +26,7 @@ saying:von-ezechiel-bis-jurgen-23-april-022900
     :observable false ;
     :calendarDay "--04-10"^^xsd:gMonthDay ;
     :dayName "Hezekiel"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:von-ezechiel-bis-jurgen-23-april-022900-a11035 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

@@ -26,7 +26,7 @@ saying:st-george-cries-goe-st-mark-0cf04f
     :observable false ;
     :calendarDay "--04-23"^^xsd:gMonthDay ;
     :dayName "Georgius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:st-george-cries-goe-st-mark-0cf04f-a05779 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

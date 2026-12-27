@@ -26,7 +26,7 @@ saying:on-candlemas-day-you-must-have-7361bc
     :observable false ;
     :calendarDay "--02-02"^^xsd:gMonthDay ;
     :dayName "Kyndelsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:on-candlemas-day-you-must-have-7361bc-a00092 ,
         attestation:on-candlemas-day-you-must-have-7361bc-a02820 ,

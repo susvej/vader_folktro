@@ -21,7 +21,7 @@ saying:kommer-toordoon-ta-kommer-och-myckin-9ec393
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kommer-toordoon-ta-kommer-och-myckin-9ec393-a01120 ,
         attestation:kommer-toordoon-ta-kommer-och-myckin-9ec393-a01375 ,

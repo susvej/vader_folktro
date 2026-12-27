@@ -24,7 +24,7 @@ saying:weicher-winter-und-sommerga14sse-bringen-armuth-dcd062
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:weicher-winter-und-sommerga14sse-bringen-armuth-dcd062-a17722 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

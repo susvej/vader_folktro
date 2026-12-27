@@ -24,7 +24,7 @@ saying:im-juni-greif-zur-sichel-71c31d
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:im-juni-greif-zur-sichel-71c31d-a11161 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

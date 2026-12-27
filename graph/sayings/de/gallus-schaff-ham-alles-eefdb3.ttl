@@ -26,7 +26,7 @@ saying:gallus-schaff-ham-alles-eefdb3
     :observable false ;
     :calendarDay "--10-16"^^xsd:gMonthDay ;
     :dayName "Gallus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gallus-schaff-ham-alles-eefdb3-a11384 ,
         attestation:gallus-schaff-ham-alles-eefdb3-a19626 ;

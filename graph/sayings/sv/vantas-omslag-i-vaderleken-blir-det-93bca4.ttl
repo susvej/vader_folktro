@@ -21,7 +21,7 @@ saying:vantas-omslag-i-vaderleken-blir-det-93bca4
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:vantas-omslag-i-vaderleken-blir-det-93bca4-a19504 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .
