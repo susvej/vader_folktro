@@ -1,7 +1,7 @@
 # Launch audit checklist (story 8.2)
 
 Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`).
-**Status: not closed. 3 items are open and 1 is deferred**, listed at the end.
+**Status: not closed. 1 item is open and 1 is deferred**, listed at the end.
 
 ## Results
 
@@ -11,12 +11,12 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 | FR-WEB-08 Källor complete | `scan.py`: 125 sources and 6 datasets in the graph against the Källor page | Passed after fixes: 0 missing |
 | NFR-LIC-03 SMHI credit | `scan.py`: credit and processing statement of each SMHI dataset on Källor; no page uses a derived result | Passed after fixes |
 | NFR-LIC-04 cleared editions | `scan.py`: 18,004 attestations, each with a source that has a licence, the copy consulted and a locator | Passed: 0 findings |
-| NFR-LIC-02 nothing copied | `tools/audit/copy_check.py`: 877 of our texts against 74 source copies | 1 hit, not copying; 12 sources not read (open item 3) |
+| NFR-LIC-02 nothing copied | `tools/audit/copy_check.py`: 877 of our texts against 74 source copies | 1 hit, not copying; 12 sources not read (accepted by the owner) |
 | NFR-LIC-02 no photos | `scan.py`: no image, frame or embed on any page | Passed |
 | NFR-PRIV-01 no tracking | `scan.py` on all pages; `tools/audit/network_check.py` on the start page, built and live, on a scheduled and a fallback day | Passed: own origin only, no cookies, no browser storage |
 | NFR-PRIV-02 consent | `scan.py`: tracked files naming Kerstin | Deferred by the owner (item 1) |
 | FR-EXP-02 unnamed without consent | `scan.py`: no built page names her | Passed |
-| Live site is the build | `tools/audit/live_check.py`: 12,534 files of a `main` build against the live site | Identical (before this branch is deployed) |
+| Live site is the build | `tools/audit/live_check.py`: 12,534 files of a `main` build against the live site | Identical, before and after the fixes were deployed (`abfa5782`) |
 
 ## Findings and fixes
 
@@ -58,14 +58,14 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
    No: remove her name from `README.md`, `graph/ontology/vaderlore.ttl` and the
    planning files that `scan.py` lists, including this checklist and the plan.
 2. **Spot-check** (owner). On each page: is every saying or event text followed by a source and
-   licence that fit it? The pages show the new fixes only after the deploy, or in a local build.
+   licence that fit it? The fixes are live.
    - <https://vader.vejdemo.se/>
-   - <https://vader.vejdemo.se/om-sajten>
+   - <https://vader.vejdemo.se/kallor>
    - <https://vader.vejdemo.se/event/1695-1697-stora-svalten>
    - <https://vader.vejdemo.se/saying/smoke-falling-to-the-ground-indicates-8e9ff6>
    - <https://vader.vejdemo.se/saying/det-bada-ocksa-styggt-vader-nar-b5adda>
-3. **12 sources the copy check could not read** (refused, unavailable or a scanned image). The
-   owner accepts this or names ones to check by hand. Only Sveriges Radio's is in Swedish.
+3. **Accepted by the owner, 2026-12-27:** 12 sources the copy check could not read (refused,
+   unavailable or a scanned image). Only Sveriges Radio's is in Swedish.
    - webarchive.library.unt.edu (NOAA Weather Proverbs Sheet, scanned image)
    - gml.noaa.gov/grad/about/redsky
    - noaa.gov/heritage/stories/grading-groundhogs
@@ -75,5 +75,5 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
      10.1175/1520-0477(1978)059<1432:GHETWS>2.0.CO;2, 10.1111/ehr.13095
    - loc.gov Everyday Mysteries (red sky)
    - sverigesradio.se/artikel/20-ar-sedan-snokanonen-lamslog-gavle
-4. **After an approved push:** run `live_check.py` on a build of `main` and
-   `network_check.py --live` again.
+4. **Done, 2026-12-27:** after the push of `abfa5782`, `live_check.py` found 0 differences in
+   12,534 files and `network_check.py --live` 0 findings.

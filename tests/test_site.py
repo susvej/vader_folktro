@@ -185,7 +185,7 @@ agent:new a prov:Agent ; rdfs:label "Ny upphovsperson"@sv .
     )
     out = tmp_path / "site"
     assert build(out, graph_dir) == 0
-    about = read(out / "om-sajten" / "index.html")
+    about = read(out / "kallor" / "index.html")
     block = about.split("En alldeles ny källa", 1)[1].split("</li>", 1)[0]
     assert 'href="https://creativecommons.org/licenses/by/4.0/"' in block
     assert ">CC BY 4.0</a>" in block
@@ -193,7 +193,7 @@ agent:new a prov:Agent ; rdfs:label "Ny upphovsperson"@sv .
 
 
 def test_about_page_lists_every_real_source_and_smhi(site, small_graph):
-    about = read(site / "om-sajten" / "index.html")
+    about = read(site / "kallor" / "index.html")
     loaded = load(small_graph, small_graph / "shapes")  # holds every real source file (test_small_graph_holds_what_the_site_tests_need)
     vb = vocab(loaded.base)
     sources = set(loaded.data.subjects(RDF.type, vb.Source))
@@ -201,13 +201,13 @@ def test_about_page_lists_every_real_source_and_smhi(site, small_graph):
         for url in loaded.data.objects(source, DCTERMS.source):
             assert f'href="{str(url)}"' in about, source
     assert f'href="{SMHI_KURIOSA}"' in about
-    precedent = about.split("<h2>Förebild</h2>", 1)[1].split("</section>", 1)[0]
+    precedent = read(site / "om-sajten" / "index.html").split("<h2>Förebild</h2>", 1)[1].split("</section>", 1)[0]
     assert f'href="{SMHI_KURIOSA}"' in precedent and "Kuriosa om väder" in precedent
     assert 'href="http://rightsstatements.org/vocab/CNE/1.0/"' in precedent  # its licence, from the graph
 
 
 def test_about_page_lists_every_dataset_with_licence_and_credit(site, small_graph):
-    about = read(site / "om-sajten" / "index.html")
+    about = read(site / "kallor" / "index.html")
     shown = about.split("<h2>Datasamlingar</h2>", 1)[1].split("</section>", 1)[0]
     loaded = load(small_graph, small_graph / "shapes")
     vb = vocab(loaded.base)
@@ -278,7 +278,8 @@ def test_every_page_is_swedish(site):
     for page in html_pages(site):
         content = read(page)
         assert content.startswith('<!DOCTYPE html>\n<html lang="sv">'), page
-        assert "Om sajten / Källor" in content and "Skicka en rättelse" in content, page
+        assert '<a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a>' in content, page
+        assert "Skicka en rättelse" in content, page
 
 
 def test_content_in_another_language_is_tagged(site):

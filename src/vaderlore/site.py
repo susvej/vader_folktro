@@ -5,8 +5,8 @@ fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
 
 * ``saying/<id>/index.html`` and ``event/<id>/index.html``, at the path of the node's
   IRI minus the base, so the IRI opens its page (FR-WEB-03);
-* ``om-sajten/index.html``, the "Om sajten / Källor" page listing every source and
-  dataset with its licence (FR-WEB-08);
+* ``om-sajten/index.html``, the "Om sajten" page, and ``kallor/index.html``, the
+  "Källor" page listing every source and dataset with its licence (FR-WEB-08);
 * ``index.html``, the start page: Dagens ordspråk and the day's history item (FR-WEB-01,
   FR-WEB-02), with ``today.js``, the one script, which shows the visitor's date;
 * ``alla/index.html``, every saying and event;
@@ -300,12 +300,12 @@ class Site:
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
             "</head>\n<body>\n"
             f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
-            '<nav><a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten / Källor</a></nav></header>\n'
+            '<nav><a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
             f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
-            '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten och källorna</a>.</p>\n'
+            '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
             "</footer>\n</body>\n</html>\n"
         )
 
@@ -945,8 +945,8 @@ class Site:
 
     def about_page(self) -> str:
         body = (
-            "<h1>Om sajten / Källor</h1>\n"
-            "<section>\n<h2>Om sajten</h2>\n"
+            "<h1>Om sajten</h1>\n"
+            "<section>\n"
             f"<p>{e(SITE_NAME)} samlar väderspråk på svenska och andra språk, prövar dem mot "
             "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
             "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
@@ -960,14 +960,21 @@ class Site:
             f'<p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{e(self.config.email)}">'
             f"{e(self.config.email)}</a>.</p>\n</section>\n"
             + self.precedent()
-            + "<section>\n<h2>Källor</h2>\n"
+        )
+        return self.page("om-sajten", f"Om sajten – {SITE_NAME}", body)
+
+    def sources_page(self) -> str:
+        """Every source and dataset in the graph with its licence (FR-WEB-08)."""
+        body = (
+            "<h1>Källor</h1>\n"
+            "<section>\n<h2>Verk och webbsidor</h2>\n"
             "<p>Alla källor som sajten bygger på, med licens. Texter som inte är fria länkar vi "
             "till och citerar bara kort, med källa.</p>\n"
             + self.ul([self.source_html(s, uses=True) for s in self.sorted_sources(self.sources)])
             + "</section>\n"
             + self.datasets()
         )
-        return self.page("om-sajten", f"Om sajten / Källor – {SITE_NAME}", body)
+        return self.page("kallor", f"Källor – {SITE_NAME}", body)
 
     def datasets(self) -> str:
         """Every dataset in the graph with its publisher, licences, credit and what we did
@@ -1019,6 +1026,7 @@ class Site:
             "index.html": self.home_page(),
             "alla/index.html": self.all_page(),
             "om-sajten/index.html": self.about_page(),
+            "kallor/index.html": self.sources_page(),
             "404.html": self.not_found_page(),
         }
         for s in self.sayings:

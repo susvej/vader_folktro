@@ -227,7 +227,8 @@ HTML with one script of its own and no third-party resources:
 | `alla/index.html` | Links to every saying and event |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
 | `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
-| `om-sajten/index.html` | Om sajten / Källor: every source with its licence, and SMHI's *Kuriosa om väder* as precedent |
+| `om-sajten/index.html` | Om sajten, with SMHI's *Kuriosa om väder* as precedent |
+| `kallor/index.html` | Källor: every source and dataset with its licence |
 | `404.html`, `site.css` | The not-found page and the one stylesheet |
 
 Every page is `lang="sv"` and links to the corrections address,
