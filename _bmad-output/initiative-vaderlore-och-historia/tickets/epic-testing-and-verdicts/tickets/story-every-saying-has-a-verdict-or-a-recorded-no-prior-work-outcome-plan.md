@@ -72,7 +72,7 @@ context:
 - [x] `graph/ontology/vaderlore.ttl`, `shapes/shapes.ttl` -- `:noPriorWorkAsOf` (xsd:date) on a saying, additions only
 - [x] `src/vaderlore/outcomes.py` (`uv run vaderlore-outcomes`) -- writes `graph/outcomes/no-prior-work.ttl` for sayings neither assessed nor reached; date 2026-12-23 (spike 1.1), or the search date for the 64; prints per-language counts of own, via motif, no prior work
 - [x] `check.py`, `site.py` -- missing and stale outcome rules; the no-prior-work line on the page
-- [ ] `tools/verdict-matching/` -- `bge-m3` proposals for the mapped and `no-saying` external findings against sayings not yet assessed; Gemini judges; pilot on known mappings first and report found and missed
+- [x] `tools/verdict-matching/` -- `bge-m3` proposals for the mapped and `no-saying` external findings against sayings not yet assessed; Gemini judges; pilot on known mappings first and report found and missed
 - [x] `research/similar-work/search-pilot.md` -- about 10 assessed sayings, searched blind by Gemini (Google search) and by Claude; report known sources found, new ones, unsupported citations; the owner chooses the searcher
 - [ ] `research/similar-work/` -- search the 64; new works into `survey-table.md` with proposed tier; findings, and our verdict with Ordagrant, Testbart, uncertainty, into `verdicts-mapped.jsonl`
 - [ ] `tools/verdict-matching/review.py` -- owner page to confirm matches and tiers; only confirmed rows go to the importer
@@ -87,6 +87,8 @@ context:
 ## Implementation Notes
 
 - Search pilot run before approval at the owner's request (2026-12-26): Gemini 8 of 32 citations verified, Claude 30 of 30; see `research/similar-work/search-pilot.md`. The owner chose Claude.
+
+- Matching (2026-12-27): pilot on 86 known claim-saying pairs: bge-m3 top 60 found 66, Gemini kept 55 of them; catch-all rows (E3, E4, E5, E9, E21, F14, F21, F23, F24, F25, F27) left out. 188 proposals on 157 sayings in `research/similar-work/match-proposals.jsonl`, for the owner to confirm.
 
 ## Plan Change Log
 
