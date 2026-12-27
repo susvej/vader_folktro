@@ -290,7 +290,8 @@ def test_every_ours_record_rests_on_its_external_verdicts_with_agreement(real_gr
     g, v = real_graph.data, vocab(real_graph.base)
     agreement = {"agrees": v.agreesWith, "partly": v.partlyAgreesWith, "disagrees": v.disagreesWith}
     externals = {r["key"]: r for r in mapped_records() if r["kind"] == "external"}
-    for r in (r for r in mapped_records() if r["kind"] == "ours"):
+    # "proposed" rows wait for a person on the review page and are not in the graph (story 4.6).
+    for r in (r for r in mapped_records() if r["kind"] == "ours" and r.get("status") != "proposed"):
         ours = iri(real_graph, f"verdict/{r['saying']}-vaderlore")
         assert g.value(ours, v.uncertainty) is not None
         assert (ours, PROV.wasAttributedTo, iri(real_graph, "agent/claude")) in g

@@ -77,7 +77,7 @@ context:
 - [x] `research/similar-work/` -- search the 64; new works into `survey-table.md` with proposed tier; findings, and our verdict with Ordagrant, Testbart, uncertainty, into `verdicts-mapped.jsonl`
 - [x] `tools/verdict-matching/review.py` -- owner page to confirm matches and tiers; only confirmed rows go to the importer
 - [x] first-pass group A -- class `not-testable` through the saying importer
-- [ ] `tests/` -- matrix rows
+- [x] `tests/` -- matrix rows
 
 **Acceptance Criteria:**
 - FR-TST-01: WHEN the graph is built, the system shall report 0 sayings without a verdict, a motif assessment or a no-prior-work record.
