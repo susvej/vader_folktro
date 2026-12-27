@@ -561,6 +561,7 @@ class Site:
         "via motivet" and never merged, since variants may disagree (story 4.6)."""
         g, v = self.g, self.v
         items = []
+        cited: set[Node] = set()
         for mate in sorted(assessed_mates(g, saying, self.assessed_by_motif, self.base), key=self._variant_key):
             lines = []
             for verdict in sorted(verdicts_of(g, mate, self.base), key=self._verdict_order):
@@ -573,6 +574,7 @@ class Site:
                     continue
                 sources = []
                 for source in _sorted_nodes(g.objects(verdict, v.verdictSource)):
+                    cited.add(source)
                     title_lit = _pick(g, source, v.hasTitle)
                     title = text(title_lit) if title_lit is not None else self.label(source)
                     copies = _sorted_nodes(g.objects(source, DCTERMS.source))
@@ -583,6 +585,8 @@ class Site:
                 trust = f" (källans trovärdighet: {self.label(tier)})" if tier is not None else ""
                 lines.append(f"<strong>{value_html}</strong>" + (f" – källa: {who}" if who else "") + trust + only_if)
             items.append(f"<p>Via motivet, från {self.link(mate)}:</p>\n" + self.ul(lines))
+        if cited:  # each source once, with its licence (INV-2, story 8.2)
+            items.append('<p class="meta">Källor till bedömningarna:</p>\n' + self.sources_list(cited))
         return f'<div class="via-motif">\n{"".join(items)}</div>\n' if items else ""
 
     def no_prior_work(self, saying: Node) -> str:

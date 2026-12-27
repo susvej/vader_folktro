@@ -56,9 +56,18 @@ def check_saying(page: str) -> list[str]:
     for quote in page.split("<blockquote>")[1:]:
         if "<cite>" not in quote:
             out.append("a quoted attestation without its source")
-    for verdict in page.split("</strong> – källa: ")[1:]:
-        if "<cite>" not in verdict:
-            out.append("an external verdict without its source")
+    verdicts = section(page, "Bedömningar")
+    # Verdicts reached through a motif list their sources once, under the block (story 4.6).
+    if via := re.search(r'<div class="via-motif">\n(.*?)</div>\n', verdicts, re.S):
+        verdicts = verdicts.replace(via[0], "")
+        lines, _, listed = via[1].partition("Källor till bedömningarna:")
+        for line in lines.split("</strong> – källa: ")[1:]:
+            links = re.findall(r'href="([^"]+)" rel="noreferrer"', line.partition("</li>")[0])
+            if not cites_are_licensed(listed) or any(f'href="{url}"' not in listed for url in links):
+                out.append("a verdict via the motif without its source and licence")
+    for verdict in verdicts.split("</strong> – källa: ")[1:]:
+        if not cites_are_licensed(verdict):
+            out.append("an external verdict without its source and licence")
     return out
 
 
@@ -70,8 +79,9 @@ def check_start(page: str) -> list[str]:
         reveal = saying.partition('<details class="reveal">')[2]
         if not cites_are_licensed(reveal) or "<dt>Licens för texten</dt>" not in reveal:
             out.append(f"{name}: the saying has no source and licence in its reveal")
-        for verdict in reveal.split("</strong> – källa: ")[1:]:
-            if "<cite>" not in verdict.split("</dl>")[0]:
+        answer = reveal.partition('<p class="meta">Källa till ordspråket:</p>')[0]
+        for verdict in answer.split("</strong> – källa: ")[1:]:
+            if not cites_are_licensed(verdict):
                 out.append(f"{name}: an external verdict in the reveal without its source")
         if history and not cites_are_licensed(history):
             out.append(f"{name}: the history item has no source and licence")
