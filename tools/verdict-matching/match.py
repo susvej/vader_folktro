@@ -77,7 +77,8 @@ def claims() -> list[dict]:
     texts = claim_texts(iv.DEFAULT_VERDICT_TABLE)
     rows: dict[str, dict] = {}
     for r in iv.read_records(iv.DEFAULT_INPUT):
-        if r.get("kind") != "external" or r.get("status") not in ("ok", "no-saying") or r["row"] in CATEGORY_ROWS:
+        if r.get("kind") != "external" or r.get("status") not in ("ok", "no-saying") or r["row"] in CATEGORY_ROWS \
+                or r["row"] not in texts or r.get("confirmed_by"):  # the search's rows, and matches already made
             continue
         row = rows.setdefault(texts[r["row"]], {"row": r["row"], "claim": texts[r["row"]], "keys": [], "known": set()})
         row["keys"].append(r["key"])
@@ -140,7 +141,10 @@ def wordings(todo: list[dict]) -> dict[str, list[str]]:
                              "thinkingConfig": {"thinkingLevel": THINKING}},
     })
     answer = json.loads("".join(p.get("text", "") for p in response["candidates"][0]["content"]["parts"]))
-    return {row_id(c["claim"]): c["wordings"] for c in answer["claims"]}
+    said = {row_id(c["claim"]): c["wordings"] for c in answer["claims"]}
+    if missing := [c["row"] for c in todo if c["row"] not in said]:
+        raise SystemExit(f"Gemini gave no wordings for claims {missing}; run again")
+    return said
 
 
 def row_id(text: str) -> str:

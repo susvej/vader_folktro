@@ -75,3 +75,20 @@ def test_the_first_pass_group_a_sayings_are_not_testable(real_graph):
     v = vocab(real_graph.base)
     saying = URIRef(real_graph.base + "saying/marsblom-ar-ej-bra-aprilblom-ar-3beb80")
     assert str(real_graph.data.value(saying, v.hasTestabilityClass)).endswith("/not-testable")
+
+
+def test_refusing_leaves_the_importer_working(tmp_path):
+    for d in (answers(findings={"x": "no"}), answers(tiers={"G9": "no"}, findings={"x": "yes"})):
+        records, survey, _ = review.apply(proposed(), [], SURVEY, d)
+        assert "**NO**" not in survey
+        assert build(records, survey, tmp_path).files == {}
+
+
+def test_a_changed_answer_undoes_an_earlier_apply(tmp_path):
+    proposals = [{"row": "S46", "saying": OTHER, "keys": ["S46-x-G9"]}]
+    yes = answers(tiers={"G9": "t3"}, findings={"x": "yes"}, matches={f"S46|{OTHER}": "yes"})
+    records, survey, _ = review.apply(proposed(), proposals, SURVEY, yes)
+    no = answers(tiers={"G9": "t3"}, findings={"x": "no"}, matches={f"S46|{OTHER}": "no"})
+    records, survey, _ = review.apply(records, proposals, survey, no)
+    assert [r["saying"] for r in records] == ["x", "x"]
+    assert build(records, survey, tmp_path).files == {}

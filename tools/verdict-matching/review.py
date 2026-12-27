@@ -16,7 +16,7 @@ import json
 import re
 import sys
 from datetime import date
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from http.server import BaseHTTPRequestHandler, HTTPServer
 
 from vaderlore import import_verdicts as iv
 from vaderlore.graph import load, vocab
@@ -147,19 +147,41 @@ def serve() -> None:
             pass
 
     print(f"http://127.0.0.1:{PORT}  (Ctrl+C stops)")
-    ThreadingHTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
+    # One request at a time, so two quick clicks cannot overwrite each other's answer.
+    HTTPServer(("127.0.0.1", PORT), Handler).serve_forever()
 
 
 # --- applying ---------------------------------------------------------------------------------
 
+def unapplied(records: list[dict]) -> list[dict]:
+    """The records as they were before any ``apply``: the matches it added are gone and the
+    search's findings and our drafts on them are waiting again."""
+    added = {r["key"] for r in records if r.get("kind") == "external" and r.get("confirmed_by") and r["row"] != "S46"
+             or "-m-" in r.get("key", "")}
+    records = [r for r in records if r.get("key") not in added]
+    for r in records:
+        if r.get("kind") == "external" and r["row"] == "S46":
+            r["status"] = "proposed"
+            r.pop("confirmed_by", None)
+        elif r.get("kind") == "ours":
+            found = [x["key"] for x in records if x.get("saying") == r["saying"] and x.get("row") == "S46"]
+            if found:
+                r |= {"status": "proposed", "rests_on": found}
+            else:
+                r["rests_on"] = [k for k in r["rests_on"] if k not in added]
+    return records
+
+
 def apply(records: list[dict], proposals: list[dict], survey_text: str, d: dict) -> tuple[list[dict], str, dict]:
     """The records and survey table with only the confirmed decisions written in."""
-    counts = {"tiers": 0, "findings": 0, "matches": 0, "waiting for a tier": 0}
+    counts = {"tiers": 0, "findings": 0, "matches": 0, "waiting for a tier": 0, "already shown by the same source": 0}
     today = date.today().isoformat()
+    records = unapplied(records)
     for sid, tier in d["tiers"].items():
         def confirm(m: re.Match) -> str:
             cells = m.group(0).split("|")
-            cells[7] = re.sub(r"\*\*T[123]\*\*", f"**{tier.upper()}**", cells[7])
+            if tier != "no":
+                cells[7] = re.sub(r"\*\*T[123]\*\*", f"**{tier.upper()}**", cells[7])
             cells[8] = f" {CONFIRMER}, {today} " if tier != "no" else " not confirmed "
             return "|".join(cells)
 
@@ -197,7 +219,10 @@ def apply(records: list[dict], proposals: list[dict], survey_text: str, d: dict)
             # One verdict per work and article on a saying, however many claim rows matched it.
             shown = {(r["work"], r.get("article")) for r in records
                      if r.get("saying") == p["saying"] and r.get("status") == "ok" and r.get("kind") == "external"}
-            if key in by_key or (by_key[source]["work"], by_key[source].get("article")) in shown:
+            if key in by_key:
+                continue
+            if (by_key[source]["work"], by_key[source].get("article")) in shown:
+                counts["already shown by the same source"] += 1
                 continue
             record = {k: v for k, v in by_key[source].items() if k != "match_note"}
             record |= {"key": key, "saying": p["saying"], "status": "ok", "agreement": None, "confirmed_by": "susanne"}
@@ -205,13 +230,14 @@ def apply(records: list[dict], proposals: list[dict], survey_text: str, d: dict)
             by_key[key] = record
             counts["matches"] += 1
     # A saying that already has our verdict rests on every source it shows.
-    for ours in [r for r in records if r.get("kind") == "ours" and r.get("status") != "proposed"]:
+    for ours in [r for r in records if r.get("kind") == "ours" and r.get("status") not in iv.HELD_BACK]:
         added = [r["key"] for r in records if r.get("saying") == ours["saying"] and r.get("confirmed_by")
                  and r.get("status") == "ok" and r["key"] not in ours["rests_on"]]
         ours["rests_on"] += added
         for r in records:
             if r.get("key") in added:
-                r["agreement"] = "agrees" if r["value"] == ours["value"] else "disagrees"
+                r["agreement"] = ("agrees" if r["value"] == ours["value"] else
+                                  "partly" if "stammer-delvis" in (r["value"], ours["value"]) else "disagrees")
     return records, survey_text, counts
 
 

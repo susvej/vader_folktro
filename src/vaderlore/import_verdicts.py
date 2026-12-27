@@ -67,6 +67,7 @@ VALUES = {"stammer", "stammer-delvis", "stammer-inte", "kan-ej-avgoras"}
 AGREEMENT = {"agrees": ":agreesWith", "partly": ":partlyAgreesWith", "disagrees": ":disagreesWith"}
 WRITTEN_STATUSES = {"ok"}
 SKIPPED_STATUSES = {"golden", "class", "no-saying", "excluded"}
+HELD_BACK = {"proposed", "excluded"}
 
 PD = "https://creativecommons.org/publicdomain/mark/1.0/"
 CNE = "http://rightsstatements.org/vocab/CNE/1.0/"
@@ -575,7 +576,7 @@ def story_turtle(entry: dict) -> str:
 def build_stories(entries: list[dict], records: list[dict], graph_dir: Path) -> dict[str, str]:
     """The story files, after checking every entry (FR-CNT-08, INV-1). Run after :func:`build`,
     which has checked the records."""
-    ours = {r["saying"]: r["value"] for r in records if r.get("kind") == "ours" and r.get("status") != "proposed"}
+    ours = {r["saying"]: r["value"] for r in records if r.get("kind") == "ours" and r.get("status") not in HELD_BACK}
     members = motif_members(graph_dir) if entries else {}
     files: dict[str, str] = {}
     for n, entry in enumerate(entries, 1):
@@ -620,7 +621,7 @@ def build(records: list[dict], survey: dict[str, SurveyRow], sayings: set[str], 
     ours: dict[str, dict] = {}
     counts = {"external verdicts": 0, "our verdicts": 0, "skipped rows": 0, "sources": 0, "sayings": 0}
     for r in records:
-        if r.get("status") == "proposed":  # waits for a person on the review page (story 4.6)
+        if r.get("status") in HELD_BACK:  # waiting on the review page, or refused there (story 4.6)
             counts["skipped rows"] += 1
             continue
         if r.get("kind") == "ours":

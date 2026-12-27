@@ -563,8 +563,10 @@ class Site:
             for verdict in sorted(verdicts_of(g, mate, self.base), key=self._verdict_order):
                 value = g.value(verdict, v.hasVerdictValue)
                 value_html = self.label(value) if value is not None else "Bedömning"
+                conditions = " ".join(text(c) for c in _swedish(g, verdict, v.hasCondition))
+                only_if = f" – villkor: {conditions}" if conditions else ""
                 if self.is_ours(verdict):
-                    lines.append(f"Vår bedömning: <strong>{value_html}</strong> ({self.review_status(verdict)})")
+                    lines.append(f"Vår bedömning: <strong>{value_html}</strong> ({self.review_status(verdict)}){only_if}")
                     continue
                 sources = []
                 for source in _sorted_nodes(g.objects(verdict, v.verdictSource)):
@@ -574,7 +576,9 @@ class Site:
                     sources.append(external_link(copies[0], title) if copies else title)
                 by = self.agents(verdict, PROV.wasAttributedTo)
                 who = ", ".join(x for x in (by, *sources) if x)
-                lines.append(f"<strong>{value_html}</strong>" + (f" – källa: {who}" if who else ""))
+                tier = g.value(verdict, v.hasTier)
+                trust = f" (källans trovärdighet: {self.label(tier)})" if tier is not None else ""
+                lines.append(f"<strong>{value_html}</strong>" + (f" – källa: {who}" if who else "") + trust + only_if)
             items.append(f"<p>Via motivet, från {self.link(mate)}:</p>\n" + self.ul(lines))
         return f'<div class="via-motif">\n{"".join(items)}</div>\n' if items else ""
 

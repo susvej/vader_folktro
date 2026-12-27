@@ -257,7 +257,7 @@ def mapped_records() -> list[dict]:
 def test_every_used_verdict_table_row_is_an_external_verdict_with_its_fields(real_graph):
     g, v = real_graph.data, vocab(real_graph.base)
     used = [r for r in mapped_records() if r["kind"] == "external" and r["status"] == "ok"]
-    assert len(used) == 135
+    assert len(used) >= 135  # story 4.1's; rows a person confirms on the review page add to them
     for r in used:
         verdict = iri(real_graph, f"verdict/{r['saying']}-{r['key'].lower()}")
         assert (iri(real_graph, f"saying/{r['saying']}"), v.hasTruthVerdict, verdict) in g, r["key"]
@@ -272,7 +272,10 @@ def test_every_verdict_has_exactly_one_scale_value(real_graph):
     g, v = real_graph.data, vocab(real_graph.base)
     scale = {iri(real_graph, f"verdict-value/{x}") for x in iv.VALUES}
     verdicts = set(g.subjects(RDF.type, v.Verdict))
-    assert len(verdicts) == 216
+    records = mapped_records()
+    externals = [r for r in records if r["kind"] == "external" and r["status"] == "ok"]
+    ours = [r for r in records if r["kind"] == "ours" and r.get("status") not in iv.HELD_BACK]
+    assert len(verdicts) == len(externals) + len(ours) + 3  # and the three hand-written ones
     for verdict in verdicts:
         values = list(g.objects(verdict, v.hasVerdictValue))
         assert len(values) == 1 and values[0] in scale
@@ -291,7 +294,7 @@ def test_every_ours_record_rests_on_its_external_verdicts_with_agreement(real_gr
     agreement = {"agrees": v.agreesWith, "partly": v.partlyAgreesWith, "disagrees": v.disagreesWith}
     externals = {r["key"]: r for r in mapped_records() if r["kind"] == "external"}
     # "proposed" rows wait for a person on the review page and are not in the graph (story 4.6).
-    for r in (r for r in mapped_records() if r["kind"] == "ours" and r.get("status") != "proposed"):
+    for r in (r for r in mapped_records() if r["kind"] == "ours" and r.get("status") not in iv.HELD_BACK):
         ours = iri(real_graph, f"verdict/{r['saying']}-vaderlore")
         assert g.value(ours, v.uncertainty) is not None
         assert (ours, PROV.wasAttributedTo, iri(real_graph, "agent/claude")) in g
@@ -389,7 +392,9 @@ def test_importer_output_matches_the_graph(tmp_path):
     assert {f for f in plan.files if f.startswith("stories/")} == {f"stories/{p.name}" for p in (GRAPH_DIR / "stories").glob("*.ttl")}
     for rel, content in plan.files.items():
         assert (GRAPH_DIR / rel).read_text(encoding="utf-8") == content.rstrip("\n") + "\n", rel
-    assert len([f for f in plan.files if f.startswith("verdicts/")]) == 78
+    sayings = {r["saying"] for r in records
+               if r.get("status") not in iv.HELD_BACK and (r["kind"] == "ours" or r["status"] == "ok")}
+    assert len([f for f in plan.files if f.startswith("verdicts/")]) == len(sayings)
 
 
 @pytest.mark.parametrize("through_child", [True, False])

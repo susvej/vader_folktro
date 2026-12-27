@@ -3,14 +3,14 @@ title: 'Every saying has a verdict or a recorded no-prior-work outcome'
 type: feature
 ticket: '6'
 created: '2026-12-26'
-status: in-progress
+status: in-review
 baseline_revision: 'e0e44c9c9e613e19dfd811ef28422c88f033eae3'
 route: full
 route_source: auto
 risk: high
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick, edge-case-hunter]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-each-saying-shows-its-prior-work-verdicts-and-our-verdict-with-ordagrant-and-testbart-plan.md
@@ -92,9 +92,32 @@ context:
 
 - Search of the 64 (2026-12-27): 13 have prior work, 51 none; results in `research/similar-work/searched.jsonl`. Searched by theme, not one query per saying. The findings and our drafts are in `verdicts-mapped.jsonl` with status `proposed`, which the importer skips until a person confirms them on the review page; six new works are in `survey-table.md` with unconfirmed tiers.
 
+- Spot check, the widest motif ("morgonrodnad bådar regn och oväder", 114 sayings, 6 assessed): `alba-rossao-vent-o-gossa-06bdb9`, `nar-morgonroa-drar-se-at-norr-693963`, `the-skie-being-red-at-evening-1d0f06`, `roujhe-de-mati-bagno-soun-versi-2a3ef9`, `abends-roth-ist-morgens-gut-morgens-e2bd51`, `evening-red-and-weather-fine-morning-e3bc55`, `aftonrodnad-gor-morgon-sot-och-morgonrodnad-d59ba6`, `morgenroth-mit-regen-droht-7e53ff`. For the owner.
+
 ## Plan Change Log
 
 ## Review Triage Log
+
+Quick and Edge Case Hunter, 2026-12-27, on code and tests only.
+
+| Finding | Verdict | Route and evidence |
+|---|---|---|
+| A refused finding ("Nej", or every source refused) stops the importer | high | patch: held-back rows include "excluded" |
+| "Använd inte" on a tier writes **NO** into the survey table | high | patch: the label is kept, only the confirmation withheld |
+| `match.py` fails on the search's rows after apply | medium | patch: they are skipped |
+| A changed answer does not undo an earlier apply | medium | patch: apply starts from the unapplied records |
+| Verdicts via a motif lack trust level and conditions | medium | patch: both shown |
+| Tests hard-code the verdict counts | medium | patch: counted from the records |
+| A partly matching source is marked as disagreeing | low | patch |
+| A duplicate source match is dropped silently | low | patch: counted and printed |
+| Two quick clicks can lose an answer | low | patch: one request at a time |
+| Missing Gemini wordings pass silently | low | patch: stops |
+| The motif spot-check sample is not in the plan | low | patch: in Implementation Notes |
+| 13 searched sayings with unconfirmed findings read "no prior work" | medium | open: the owner decides; goes away when they answer the review page |
+| A changed tier keeps the reason written for the proposed one | low | defer |
+| A saying added later is dated to the first survey | maybe-false (medium if true) | defer |
+| A finding on an already confirmed work waits forever | false | all six works of the findings are on the review page |
+| A not-testable row that is not imported is ignored | low | reject: all five are imported; a guard adds code for no present case |
 
 ## Design Notes
 

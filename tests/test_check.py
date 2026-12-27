@@ -236,8 +236,8 @@ def test_real_graph_passes(capsys):
     assert m, out
     # story 3.1 had 2,646 sayings and 3,585 attestations; story 3.4 and later only add
     assert int(m[1]) >= 2646 and int(m[2]) >= 3585
-    # 3 hand-written verdicts (Matt. 16) plus story 4.1: 135 external verdicts and 78 of ours
-    assert ", 216 verdicts, 17 events, 2 climate periods" in out
+    # 3 hand-written verdicts (Matt. 16) plus at least story 4.1's 135 external ones and 78 of ours
+    assert int(re.search(r", (\d+) verdicts, 17 events, 2 climate periods", out)[1]) >= 216
 
 
 def test_real_graph_variants_are_symmetric(real_graph):
@@ -627,7 +627,7 @@ def test_only_sayings_with_our_verdict_carry_ordagrant_and_testbart(real_graph):
     g, v = loaded.data, vocab(loaded.base)
     ours_agent = iri(loaded, "agent/vaderlore")
     with_ours = {s for s, vd in g.subject_objects(v.hasTruthVerdict) if (vd, PROV.wasAttributedTo, ours_agent) in g}
-    assert len(with_ours) == 80  # 78 from story 4.1 and the Matt. 16 pair
+    assert len(with_ours) >= 80  # 78 from story 4.1 and the Matt. 16 pair
     assert set(g.subjects(v.literalClaim)) == with_ours
     assert set(g.subjects(v.testableClaim)) == with_ours
     for s in with_ours:
