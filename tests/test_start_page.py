@@ -79,6 +79,9 @@ def test_without_our_verdict_each_external_one_has_its_source_and_trust(real_gra
     answer = site_of.answer(saying)
     assert tiered and answer.count("Källans trovärdighet") == len(tiered)
     assert answer.count("källa:") >= len(tiered)
+    # each external verdict is followed by its source and licence (INV-2)
+    for part in answer.split("</strong> – källa: ")[1:]:
+        assert "<cite>" in part and "<dt>Licens</dt><dd><a " in part
 
 
 def test_our_comment_is_shown_with_the_saying(real_graph, site_of):
@@ -91,6 +94,17 @@ def test_the_history_item_has_its_date_at_its_precision(home):
     assert "8 januari 2005" in block(home, "2027-01-08")
     assert "vintern 1708–1709" in block(home, "2027-01-01")
     assert "Väderhistoria" not in block(home, "2027-01-02")
+
+
+def test_every_daily_block_credits_its_texts_behind_a_click(home):
+    """Source and licence in every reveal and on every history item (NFR-LIC-01, story 8.2)."""
+    for part in re.findall(r'<article class="daily"[^>]*>(.*?)</article>', home, re.S):
+        saying, _, history = part.partition('<div class="history">')
+        reveal = saying.partition('<details class="reveal">')[2]
+        assert "<cite>" in reveal and "<dt>Licens för texten</dt>" in reveal
+        assert "<cite>" not in before_click(part)
+        if history:
+            assert "<cite>" in history and "<dt>Licens</dt><dd><a " in history
 
 
 def test_each_daily_item_is_bite_sized_before_a_click(home):

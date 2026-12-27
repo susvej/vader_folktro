@@ -14,7 +14,7 @@ import shutil
 from pathlib import Path
 
 import pytest
-from rdflib import RDF, Literal
+from rdflib import RDF, Literal, URIRef
 from rdflib.namespace import DCTERMS
 
 from vaderlore.graph import GRAPH_DIR, configured_base, load, vocab
@@ -204,6 +204,29 @@ def test_about_page_lists_every_real_source_and_smhi(site, small_graph):
     precedent = about.split("<h2>Förebild</h2>", 1)[1].split("</section>", 1)[0]
     assert f'href="{SMHI_KURIOSA}"' in precedent and "Kuriosa om väder" in precedent
     assert 'href="http://rightsstatements.org/vocab/CNE/1.0/"' in precedent  # its licence, from the graph
+
+
+def test_about_page_lists_every_dataset_with_licence_and_credit(site, small_graph):
+    about = read(site / "om-sajten" / "index.html")
+    shown = about.split("<h2>Datasamlingar</h2>", 1)[1].split("</section>", 1)[0]
+    loaded = load(small_graph, small_graph / "shapes")
+    vb = vocab(loaded.base)
+    datasets = set(loaded.data.subjects(RDF.type, URIRef("http://www.w3.org/ns/dcat#Dataset")))
+    assert len(datasets) >= 6 and shown.count("<cite>") == len(datasets)
+    for data in datasets:
+        for licence in loaded.data.objects(data, DCTERMS.license):
+            assert f'href="{licence}"' in shown, data
+        for predicate in (vb.creditText, vb.processingNote):  # NFR-LIC-03
+            for note in loaded.data.objects(data, predicate):
+                if note.language == "sv":
+                    assert site_module.e(note) in shown, data
+    assert ">ODC-BY 1.0</a>" in shown
+
+
+def test_a_licence_in_use_is_never_shown_as_a_bare_address(site):
+    for page in html_pages(site):
+        assert re.search(r'rel="noreferrer">https?://(creativecommons|rightsstatements|opendatacommons)',
+                         read(page)) is None, page
 
 
 # --- FR-WEB-09: corrections link on every page --------------------------------------------
