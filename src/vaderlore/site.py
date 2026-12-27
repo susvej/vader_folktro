@@ -39,7 +39,8 @@ from rdflib.term import Node
 
 from vaderlore.check import check_graph
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
-                             sharing_topic, variants_of, verdicts_of, vocab)
+                             sharing_topic, variants_of, verdicts_of, vocab,
+                             assessed_by_motif, assessed_mates)
 from vaderlore.schedule import fallback_sayings
 
 # The Swedish name: "folktro" replaces "lore" in Swedish (builder, 2026-12-24).
@@ -89,6 +90,7 @@ RELATED_SAYINGS = 12
 # The guesses offered on the start page: the verdict scale without "Kan ej avgöras".
 GUESSES = ("Stämmer", "Stämmer delvis", "Stämmer inte")
 UNTESTED = "Vi har inte prövat det här ännu."
+NO_PRIOR_WORK = "Inget tidigare arbete funnet i vår genomgång"
 
 SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 
@@ -233,18 +235,9 @@ class Site:
         self.saying_set, self.event_set = set(self.sayings), set(self.events)
         self.ours_agent = URIRef(self.base + "agent/vaderlore")
         self.claude = URIRef(self.base + "agent/claude")
-        # Sayings with at least one verdict, and by motif, for the "a variant has been
-        # assessed" line on the other sayings of the motif (story 4.1). Sayings that share
-        # only an image or advice may predict something else, so those motifs do not count
-        # (story 3.6); nor do parent motifs, whose families share an idea, not a claim (story 3.8).
-        not_predictions = {URIRef(self.base + f"motif-kind/{k}") for k in ("image", "advice")}
-        self.assessed = {s for s in self.sayings if verdicts_of(self.g, s, self.base)}
-        self.assessed_by_motif: dict[Node, set[Node]] = {}
-        for s in self.assessed:
-            for m in self.g.objects(s, self.v.hasMotif):
-                if self.g.value(m, self.v.hasMotifKind) in not_predictions or is_parent_motif(m):
-                    continue
-                self.assessed_by_motif.setdefault(m, set()).add(s)
+        # Sayings with a verdict of their own, and by motif, for the verdicts reached through
+        # a motif and the "a variant has been assessed" line (stories 4.1 and 4.6).
+        self.assessed_by_motif = assessed_by_motif(self.g, self.base)
         # "Spread everywhere, yet not true" (story 4.5): the stories each saying is marked by.
         self.stories_of: dict[Node, list[Node]] = {}
         for story in _sorted_nodes(self.g.subjects(RDF.type, self.v.WidespreadStory)):
@@ -542,11 +535,7 @@ class Site:
     def assessed_variants(self, saying: Node) -> str:
         """A line linking to the variants (same motif, or :variantOf) that have been
         assessed, since each finding sits on its best-matching saying only (story 4.1)."""
-        found: set[Node] = set()
-        for m in self.g.objects(saying, self.v.hasMotif):
-            found |= self.assessed_by_motif.get(m, set())
-        found |= variants_of(self.g, saying, self.base) & self.assessed
-        found.discard(saying)
+        found = assessed_mates(self.g, saying, self.assessed_by_motif, self.base)
         if not found:
             return ""
         links = ", ".join(self.link(x) for x in sorted(found, key=self._variant_key))
@@ -560,7 +549,41 @@ class Site:
         assessed variants."""
         verdicts = sorted(verdicts_of(self.g, saying, self.base), key=self._verdict_order)
         inner = self.claims(saying) + self.ul([self.verdict_html(x) for x in verdicts]) + self.assessed_variants(saying)
+        if not verdicts:
+            inner += self.via_motif(saying) or self.no_prior_work(saying)
         return self.section("Bedömningar", inner)
+
+    def via_motif(self, saying: Node) -> str:
+        """The verdicts of the assessed variants as prior work, each with its saying, marked
+        "via motivet" and never merged, since variants may disagree (story 4.6)."""
+        g, v = self.g, self.v
+        items = []
+        for mate in sorted(assessed_mates(g, saying, self.assessed_by_motif, self.base), key=self._variant_key):
+            lines = []
+            for verdict in sorted(verdicts_of(g, mate, self.base), key=self._verdict_order):
+                value = g.value(verdict, v.hasVerdictValue)
+                value_html = self.label(value) if value is not None else "Bedömning"
+                if self.is_ours(verdict):
+                    lines.append(f"Vår bedömning: <strong>{value_html}</strong> ({self.review_status(verdict)})")
+                    continue
+                sources = []
+                for source in _sorted_nodes(g.objects(verdict, v.verdictSource)):
+                    title_lit = _pick(g, source, v.hasTitle)
+                    title = text(title_lit) if title_lit is not None else self.label(source)
+                    copies = _sorted_nodes(g.objects(source, DCTERMS.source))
+                    sources.append(external_link(copies[0], title) if copies else title)
+                by = self.agents(verdict, PROV.wasAttributedTo)
+                who = ", ".join(x for x in (by, *sources) if x)
+                lines.append(f"<strong>{value_html}</strong>" + (f" – källa: {who}" if who else ""))
+            items.append(f"<p>Via motivet, från {self.link(mate)}:</p>\n" + self.ul(lines))
+        return f'<div class="via-motif">\n{"".join(items)}</div>\n' if items else ""
+
+    def no_prior_work(self, saying: Node) -> str:
+        """The recorded outcome of a saying with no verdict, of its own or through a motif."""
+        on = self.g.value(saying, self.v.noPriorWorkAsOf)
+        if on is None:
+            return ""
+        return f'<p class="no-prior-work">{e(NO_PRIOR_WORK)} ({e(swedish_date(str(on)))}).</p>\n'
 
     def widespread(self, saying: Node) -> str:
         """The mark "spread everywhere, yet not true" (FR-CNT-08), one block per tested saying

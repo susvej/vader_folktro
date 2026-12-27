@@ -167,3 +167,38 @@ def sharing_topic(graph: Graph, node: URIRef, base: str | None = None) -> set[UR
             if isinstance(other, URIRef) and other != node and kinds & set(graph.objects(other, RDF.type)):
                 found.add(other)
     return found
+
+
+# Sayings that share only an image or a piece of advice may predict something else (story 3.6).
+NOT_PREDICTION_KINDS = ("image", "advice")
+
+
+def assessed_by_motif(graph: Graph, base: str | None = None) -> dict[URIRef, set[URIRef]]:
+    """For each motif that carries a verdict, its sayings with a verdict of their own. A
+    verdict carries over a prediction motif only: not over image or advice motifs, nor over
+    parent motifs, whose families share an idea, not a claim (stories 3.6 and 3.8)."""
+    v = vocab(base)
+    ns = str(v)
+    skipped = {URIRef(f"{ns}motif-kind/{kind}") for kind in NOT_PREDICTION_KINDS}
+    found: dict[URIRef, set[URIRef]] = {}
+    for saying in set(graph.subjects(v.hasTruthVerdict, None)):
+        if not verdicts_of(graph, saying, base):
+            continue
+        for motif in graph.objects(saying, v.hasMotif):
+            if graph.value(motif, v.hasMotifKind) in skipped or is_parent_motif(motif):
+                continue
+            found.setdefault(motif, set()).add(saying)
+    return found
+
+
+def assessed_mates(graph: Graph, saying: URIRef, by_motif: dict[URIRef, set[URIRef]],
+                   base: str | None = None) -> set[URIRef]:
+    """The other sayings with a verdict of their own that are variants of ``saying``: of the
+    same prediction motif (``by_motif`` from :func:`assessed_by_motif`) or ``:variantOf`` it.
+    Nothing is written to the graph; the reach is worked out each time (story 4.6)."""
+    found: set[URIRef] = set()
+    for motif in graph.objects(saying, vocab(base).hasMotif):
+        found |= by_motif.get(motif, set())
+    found |= {s for s in variants_of(graph, saying, base) if verdicts_of(graph, s, base)}
+    found.discard(saying)
+    return found

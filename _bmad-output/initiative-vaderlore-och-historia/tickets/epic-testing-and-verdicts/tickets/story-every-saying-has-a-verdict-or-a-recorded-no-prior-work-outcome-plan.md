@@ -3,8 +3,8 @@ title: 'Every saying has a verdict or a recorded no-prior-work outcome'
 type: feature
 ticket: '6'
 created: '2026-12-26'
-status: ready-for-dev
-baseline_revision: ''
+status: in-progress
+baseline_revision: 'e0e44c9c9e613e19dfd811ef28422c88f033eae3'
 route: full
 route_source: auto
 risk: high
@@ -68,7 +68,7 @@ context:
 ## Tasks & Acceptance
 
 **Execution** (in order):
-- [ ] `src/vaderlore/graph.py`, `site.py` -- one "assessed through motif" rule; the saying page shows mates' verdicts marked as such
+- [x] `src/vaderlore/graph.py`, `site.py` -- one "assessed through motif" rule; the saying page shows mates' verdicts marked as such
 - [ ] `graph/ontology/vaderlore.ttl`, `shapes/shapes.ttl` -- `:noPriorWorkAsOf` (xsd:date) on a saying, additions only
 - [ ] `src/vaderlore/outcomes.py` (`uv run vaderlore-outcomes`) -- writes `graph/outcomes/no-prior-work.ttl` for sayings neither assessed nor reached; date 2026-12-23 (spike 1.1), or the search date for the 64; prints per-language counts of own, via motif, no prior work
 - [ ] `check.py`, `site.py` -- missing and stale outcome rules; the no-prior-work line on the page
