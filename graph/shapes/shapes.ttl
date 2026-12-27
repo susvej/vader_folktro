@@ -334,6 +334,12 @@ shape:TranslatorShape
 shape:VerdictShape
     a sh:NodeShape ;
     sh:targetClass :Verdict ;
+    sh:or (
+        [ sh:not [ sh:property [ sh:path :hasBasis ; sh:hasValue basis:own-test ] ,
+            [ sh:path prov:wasAttributedTo ; sh:hasValue agent:vaderlore ] ] ]
+        [ sh:property [ sh:path :supportedBy ; sh:minCount 1 ] ]
+    ) ;
+    sh:message "A verdict from our own test needs :supportedBy the derived result of its series (FR-TST-07, INV-1)."@en ;
     sh:property [
         sh:path [ sh:inversePath :hasTruthVerdict ] ;
         sh:minCount 1 ;

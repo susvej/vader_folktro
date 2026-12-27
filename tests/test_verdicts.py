@@ -58,7 +58,18 @@ def with_our_verdict():
     loaded.data.add((ours_agent, RDF.type, PROV.Agent))
     verdict = iri(loaded, "verdict/red-en-ours")
     loaded.data.add((verdict, PROV.wasAttributedTo, ours_agent))
+    # An own-test verdict of ours needs a derived result behind it; these tests are not about that.
+    loaded.data.set((verdict, v.hasBasis, iri(loaded, "basis/observation")))
     return loaded, v, verdict
+
+
+def test_our_own_test_verdict_without_a_derived_result_fails():
+    loaded, v, verdict = with_our_verdict()
+    loaded.data.add((verdict, v.uncertainty, Literal("Osäkert.", lang="sv")))
+    loaded.data.set((verdict, v.hasBasis, iri(loaded, "basis/own-test")))
+    problems = check_graph(loaded)
+    assert [p.node for p in problems] == ["verdict:red-en-ours"]
+    assert "supportedBy" in problems[0].message
 
 
 # --- NFR-RIG-01: our verdict without uncertainty or basis -----------------------------------

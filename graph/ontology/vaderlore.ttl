@@ -336,6 +336,97 @@
     rdfs:label "urvalsstorlek"@sv , "sample size"@en ;
     rdfs:comment "How many values (for example years with a value) a derived result is based on."@en .
 
+:testId
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:token ;
+    rdfs:label "test-id"@sv , "test id"@en ;
+    rdfs:comment "Which own test (research/own-tests/tests.toml) a derived result belongs to. Story 4.4."@en .
+
+:testVariant
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:token ;
+    rdfs:label "variant"@sv , "test variant"@en ;
+    rdfs:comment "main, a variant shown beside it, or one of the two periods. Story 4.4."@en .
+
+:signYears
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:integer ;
+    rdfs:label "år med tecknet"@sv , "years with the sign"@en ;
+    rdfs:comment "Years in which the sign occurred. Story 4.4."@en .
+
+:yearsLeftOut
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:integer ;
+    rdfs:label "utelämnade år"@sv , "years left out"@en ;
+    rdfs:comment "Years left out because a day was missing (FR-TST-07). Story 4.4."@en .
+
+:rateWithSign
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "andel med tecknet"@sv , "rate with the sign"@en ;
+    rdfs:comment "Percent of the sign years in which the outcome followed. Story 4.4."@en .
+
+:rateWithoutSign
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "andel utan tecknet"@sv , "rate without the sign"@en ;
+    rdfs:comment "Percent of the other years in which the outcome followed. Story 4.4."@en .
+
+:intervalLow
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "intervallets nedre gräns"@sv , "interval, lower end"@en ;
+    rdfs:comment "Lower end of the 95 % interval of the difference, in percentage points (NFR-RIG-01). Story 4.4."@en .
+
+:intervalHigh
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "intervallets övre gräns"@sv , "interval, upper end"@en ;
+    rdfs:comment "Upper end of the 95 % interval of the difference, in percentage points. Story 4.4."@en .
+
+:pValue
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "p-värde"@sv , "p value"@en ;
+    rdfs:comment "Two-sided Fisher exact test. Story 4.4."@en .
+
+:correctedPValue
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "korrigerat p-värde"@sv , "corrected p value"@en ;
+    rdfs:comment "Holm correction over all own tests. Story 4.4."@en .
+
+:periodPValue
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "p-värde för periodskillnaden"@sv , "p value of the period difference"@en ;
+    rdfs:comment "Difference between the two periods, z test. Story 4.4."@en .
+
+:correctedPeriodPValue
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:decimal ;
+    rdfs:label "korrigerat p-värde för periodskillnaden"@sv , "corrected p value of the period difference"@en ;
+    rdfs:comment "Holm correction over all own tests. Story 4.4."@en .
+
+:testsRun
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:range xsd:integer ;
+    rdfs:label "antal test"@sv , "tests run"@en ;
+    rdfs:comment "How many own tests were run together (NFR-RIG-01). Story 4.4."@en .
+
 :supportedBy
     a owl:ObjectProperty ;
     rdfs:range sosa:Observation ;
