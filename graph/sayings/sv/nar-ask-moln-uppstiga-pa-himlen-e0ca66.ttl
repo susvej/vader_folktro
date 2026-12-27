@@ -21,7 +21,7 @@ saying:nar-ask-moln-uppstiga-pa-himlen-e0ca66
     :hasPrimarySource source:hylten-cavallius-1921 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-ask-moln-uppstiga-pa-himlen-e0ca66-a05265 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

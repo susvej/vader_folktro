@@ -24,7 +24,7 @@ saying:na-wiosne-ceber-deszczu-yzka-bota-dd6362
     :hasPrimarySource source:adalberg ;
     :hasTopic "rain"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:na-wiosne-ceber-deszczu-yzka-bota-dd6362-a00652 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

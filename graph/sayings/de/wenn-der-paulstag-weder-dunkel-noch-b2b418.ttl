@@ -26,7 +26,7 @@ saying:wenn-der-paulstag-weder-dunkel-noch-b2b418
     :observable true ;
     :calendarDay "--01-25"^^xsd:gMonthDay ;
     :dayName "Pålsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-der-paulstag-weder-dunkel-noch-b2b418-a10704 ,
         attestation:wenn-der-paulstag-weder-dunkel-noch-b2b418-a10705 ,

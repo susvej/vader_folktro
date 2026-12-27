@@ -24,7 +24,7 @@ saying:nijonde-natt-da-skal-myckit-folck-0923d0
     :observable true ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nijonde-natt-da-skal-myckit-folck-0923d0-a01066 ,
         attestation:nijonde-natt-da-skal-myckit-folck-0923d0-a01227 ;

@@ -24,7 +24,7 @@ saying:t-regent-un-de-sunn-schint-d6da27
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:t-regent-un-de-sunn-schint-d6da27-a17029 ,
         attestation:t-regent-un-de-sunn-schint-d6da27-a17278 ;

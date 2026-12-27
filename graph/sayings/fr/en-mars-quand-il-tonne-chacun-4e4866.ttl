@@ -24,7 +24,7 @@ saying:en-mars-quand-il-tonne-chacun-4e4866
     :hasPrimarySource source:leroux-1859-v1 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:en-mars-quand-il-tonne-chacun-4e4866-a10239 ,
         attestation:en-mars-quand-il-tonne-chacun-4e4866-a14225 ;

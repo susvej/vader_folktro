@@ -21,7 +21,7 @@ saying:ju-morkare-natt-desto-angenamare-dag-dac93c
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ju-morkare-natt-desto-angenamare-dag-dac93c-a04783 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

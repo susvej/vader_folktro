@@ -24,7 +24,7 @@ saying:he-that-would-have-a-bad-b26af9
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:he-that-would-have-a-bad-b26af9-a01890 ,
         attestation:he-that-would-have-a-bad-b26af9-a07226 ,

@@ -24,7 +24,7 @@ saying:marz-kriegt-ole-lude-by-m-a6ad66
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "calendar days"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:marz-kriegt-ole-lude-by-m-a6ad66-a10924 ,
         attestation:marz-kriegt-ole-lude-by-m-a6ad66-a12922 ;

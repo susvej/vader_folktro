@@ -24,7 +24,7 @@ saying:das-fruhjahr-schon-der-sommer-plagezeit-ac15c3
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:das-fruhjahr-schon-der-sommer-plagezeit-ac15c3-a12039 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

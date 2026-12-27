@@ -21,7 +21,7 @@ saying:det-var-inte-lont-borja-med-5a5f7c
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-var-inte-lont-borja-med-5a5f7c-a19349 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

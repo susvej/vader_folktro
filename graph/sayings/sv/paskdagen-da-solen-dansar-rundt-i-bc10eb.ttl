@@ -22,7 +22,7 @@ saying:paskdagen-da-solen-dansar-rundt-i-bc10eb
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:paskdagen-da-solen-dansar-rundt-i-bc10eb-a18339 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -26,7 +26,7 @@ saying:an-maria-verkundigung-25-marz-legt-ff720e
     :observable false ;
     :calendarDay "--03-25"^^xsd:gMonthDay ;
     :dayName "Vårfrudagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-maria-verkundigung-25-marz-legt-ff720e-a20672 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

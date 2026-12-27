@@ -24,7 +24,7 @@ saying:het-is-zoo-heet-dat-de-445ff1
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "drought"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:het-is-zoo-heet-dat-de-445ff1-a03755 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

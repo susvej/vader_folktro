@@ -23,7 +23,7 @@ saying:bennt-kom-till-gertrud-att-fria-732802
     :observable false ;
     :calendarDay "--03-17"^^xsd:gMonthDay ;
     :dayName "Gertrud"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:bennt-kom-till-gertrud-att-fria-732802-a18542 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

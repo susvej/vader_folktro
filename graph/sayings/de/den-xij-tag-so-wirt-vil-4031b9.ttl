@@ -27,7 +27,7 @@ saying:den-xij-tag-so-wirt-vil-4031b9
     :observable true ;
     :calendarDay "--01-05"^^xsd:gMonthDay ;
     :dayName "Simeon"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:den-xij-tag-so-wirt-vil-4031b9-a04144 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

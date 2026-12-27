@@ -24,7 +24,7 @@ saying:w-czerwcu-goracego-lata-zdrowa-wiec-0fe47d
     :hasPrimarySource source:adalberg-ws ;
     :hasTopic "drought"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:w-czerwcu-goracego-lata-zdrowa-wiec-0fe47d-a00225 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

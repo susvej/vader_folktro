@@ -26,7 +26,7 @@ saying:matthaus-macht-tag-und-nacht-gleich-e3bf06
     :observable false ;
     :calendarDay "--09-21"^^xsd:gMonthDay ;
     :dayName "Matteus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:matthaus-macht-tag-und-nacht-gleich-e3bf06-a11333 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

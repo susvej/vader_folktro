@@ -26,7 +26,7 @@ saying:wenn-ostern-auf-georgi-23-april-e4057f
     :observable false ;
     :calendarDay "--04-23"^^xsd:gMonthDay ;
     :dayName "Georgius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-ostern-auf-georgi-23-april-e4057f-a18093 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

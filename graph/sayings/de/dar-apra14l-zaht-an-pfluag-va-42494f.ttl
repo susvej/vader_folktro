@@ -24,7 +24,7 @@ saying:dar-apra14l-zaht-an-pfluag-va-42494f
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:dar-apra14l-zaht-an-pfluag-va-42494f-a17849 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

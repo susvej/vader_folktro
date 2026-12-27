@@ -549,6 +549,31 @@ shape:TestMethodShape
         sh:message "A test method needs a :hasDescription in Swedish, tagged @sv (FR-TST-08)."@en
     ] .
 
+shape:TestRecipeShape
+    a sh:NodeShape ;
+    sh:targetClass :TestRecipe ;
+    sh:property [
+        sh:path :hasDataDescription ;
+        sh:minCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A test recipe names its data in Swedish (FR-TST-08)."@en
+    ] .
+
+shape:ObservationProtocolShape
+    a sh:NodeShape ;
+    sh:targetClass :ObservationProtocol ;
+    sh:property [
+        sh:path :hasSeasonFeasibility ;
+        sh:minCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A protocol states its season feasibility in Swedish (FR-TST-08)."@en
+    ] , [
+        sh:path :hasChildFeasibility ;
+        sh:minCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A protocol states in Swedish whether children can carry it out (FR-TST-08)."@en
+    ] .
+
 # ---------------------------------------------------------------------------------------
 # Weather-related event (story 2.4: FR-HIS-02, FR-HIS-06, FR-KG-04, INV-1; story 6.2:
 # the event text, FR-HIS-01, INV-4, and the years and decade precisions)

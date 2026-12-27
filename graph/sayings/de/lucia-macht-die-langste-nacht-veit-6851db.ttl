@@ -26,7 +26,7 @@ saying:lucia-macht-die-langste-nacht-veit-6851db
     :observable false ;
     :calendarDay "--12-13"^^xsd:gMonthDay ;
     :dayName "Lucia"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:lucia-macht-die-langste-nacht-veit-6851db-a11465 ,
         attestation:lucia-macht-die-langste-nacht-veit-6851db-a13694 ;

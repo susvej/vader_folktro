@@ -26,7 +26,7 @@ saying:auf-sanct-gall-bleibt-das-kalb-335227
     :observable false ;
     :calendarDay "--10-16"^^xsd:gMonthDay ;
     :dayName "Gallus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:auf-sanct-gall-bleibt-das-kalb-335227-a11383 ,
         attestation:auf-sanct-gall-bleibt-das-kalb-335227-a13568 ,

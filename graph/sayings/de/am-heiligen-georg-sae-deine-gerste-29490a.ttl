@@ -26,7 +26,7 @@ saying:am-heiligen-georg-sae-deine-gerste-29490a
     :observable false ;
     :calendarDay "--04-23"^^xsd:gMonthDay ;
     :dayName "Georgius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:am-heiligen-georg-sae-deine-gerste-29490a-a11053 ,
         attestation:am-heiligen-georg-sae-deine-gerste-29490a-a19635 ;

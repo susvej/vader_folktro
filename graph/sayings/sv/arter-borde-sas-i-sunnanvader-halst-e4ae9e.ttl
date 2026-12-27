@@ -21,7 +21,7 @@ saying:arter-borde-sas-i-sunnanvader-halst-e4ae9e
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:arter-borde-sas-i-sunnanvader-halst-e4ae9e-a19322 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

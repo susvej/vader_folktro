@@ -24,7 +24,7 @@ saying:worse-than-the-sun-in-march-36c87c
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:worse-than-the-sun-in-march-36c87c-a05645 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

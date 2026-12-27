@@ -26,7 +26,7 @@ saying:met-nieuwjaar-zijn-de-dagen-een-95dbc0
     :observable true ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:met-nieuwjaar-zijn-de-dagen-een-95dbc0-a00086 ,
         attestation:met-nieuwjaar-zijn-de-dagen-een-95dbc0-a03645 ,

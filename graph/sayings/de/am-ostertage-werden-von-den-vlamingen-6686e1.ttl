@@ -25,7 +25,7 @@ saying:am-ostertage-werden-von-den-vlamingen-6686e1
     :hasTopic "wind"@en ;
     :observable true ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:am-ostertage-werden-von-den-vlamingen-6686e1-a13105 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

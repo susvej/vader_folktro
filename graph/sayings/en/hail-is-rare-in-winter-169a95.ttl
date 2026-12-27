@@ -24,7 +24,7 @@ saying:hail-is-rare-in-winter-169a95
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "snow"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:hail-is-rare-in-winter-169a95-a07236 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

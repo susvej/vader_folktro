@@ -24,7 +24,7 @@ saying:jetzt-haben-sie-gewiss-irgendwo-einen-49af81
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:jetzt-haben-sie-gewiss-irgendwo-einen-49af81-a20455 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

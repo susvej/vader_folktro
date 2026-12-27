@@ -24,7 +24,7 @@ saying:wie-der-wind-weht-so-die-154d58
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wie-der-wind-weht-so-die-154d58-a12289 ,
         attestation:wie-der-wind-weht-so-die-154d58-a17632 ;

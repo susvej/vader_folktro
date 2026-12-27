@@ -26,7 +26,7 @@ saying:auf-sanct-jurgen-soll-man-die-dbd05d
     :observable false ;
     :calendarDay "--04-23"^^xsd:gMonthDay ;
     :dayName "Georgius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:auf-sanct-jurgen-soll-man-die-dbd05d-a11050 ,
         attestation:auf-sanct-jurgen-soll-man-die-dbd05d-a13151 ,

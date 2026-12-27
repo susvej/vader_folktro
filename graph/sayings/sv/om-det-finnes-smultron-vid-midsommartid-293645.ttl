@@ -23,7 +23,7 @@ saying:om-det-finnes-smultron-vid-midsommartid-293645
     :observable true ;
     :calendarDay "--06-24"^^xsd:gMonthDay ;
     :dayName "Midsommardagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-det-finnes-smultron-vid-midsommartid-293645-a03600 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

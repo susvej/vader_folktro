@@ -24,7 +24,7 @@ saying:wenn-das-eis-einen-handschuh-tragt-e3be46
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-das-eis-einen-handschuh-tragt-e3be46-a20647 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

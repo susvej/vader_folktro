@@ -24,7 +24,7 @@ saying:snailie-snailie-shoot-out-your-horn-7e5188
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:snailie-snailie-shoot-out-your-horn-7e5188-a07594 ,
         attestation:snailie-snailie-shoot-out-your-horn-7e5188-a15529 ;

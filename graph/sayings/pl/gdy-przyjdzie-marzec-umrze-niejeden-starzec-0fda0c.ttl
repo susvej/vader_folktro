@@ -24,7 +24,7 @@ saying:gdy-przyjdzie-marzec-umrze-niejeden-starzec-0fda0c
     :hasPrimarySource source:adalberg ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gdy-przyjdzie-marzec-umrze-niejeden-starzec-0fda0c-a00479 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

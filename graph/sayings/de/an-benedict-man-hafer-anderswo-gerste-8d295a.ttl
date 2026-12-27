@@ -26,7 +26,7 @@ saying:an-benedict-man-hafer-anderswo-gerste-8d295a
     :observable false ;
     :calendarDay "--03-21"^^xsd:gMonthDay ;
     :dayName "Benedictus och Bengt"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-benedict-man-hafer-anderswo-gerste-8d295a-a10972 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

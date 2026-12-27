@@ -24,7 +24,7 @@ saying:a-march-wisher-is-not-a-997bc5
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:a-march-wisher-is-not-a-997bc5-a02657 ,
         attestation:a-march-wisher-is-not-a-997bc5-a05653 ;

@@ -26,7 +26,7 @@ saying:wenn-sanct-urban-kein-gut-wetter-e5c1ac
     :observable true ;
     :calendarDay "--05-25"^^xsd:gMonthDay ;
     :dayName "Urbanus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-sanct-urban-kein-gut-wetter-e5c1ac-a11142 ,
         attestation:wenn-sanct-urban-kein-gut-wetter-e5c1ac-a13266 ,

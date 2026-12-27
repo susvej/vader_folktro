@@ -21,7 +21,7 @@ saying:helst-saddes-saden-i-torrt-och-13fa29
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:helst-saddes-saden-i-torrt-och-13fa29-a19297 ,
         attestation:helst-saddes-saden-i-torrt-och-13fa29-a19318 ;

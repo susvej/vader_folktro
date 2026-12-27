@@ -24,7 +24,7 @@ saying:these-little-showers-are-exceedingly-common-7e4d0e
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:these-little-showers-are-exceedingly-common-7e4d0e-a07134 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

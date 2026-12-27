@@ -27,7 +27,7 @@ saying:den-iiij-tag-so-leyden-die-9800a4
     :observable true ;
     :calendarDay "--12-28"^^xsd:gMonthDay ;
     :dayName "Menlösa barns dag"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:den-iiij-tag-so-leyden-die-9800a4-a04136 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

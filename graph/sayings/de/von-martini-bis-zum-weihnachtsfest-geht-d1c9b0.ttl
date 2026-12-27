@@ -26,7 +26,7 @@ saying:von-martini-bis-zum-weihnachtsfest-geht-d1c9b0
     :observable false ;
     :calendarDay "--11-11"^^xsd:gMonthDay ;
     :dayName "Mårten biskop"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:von-martini-bis-zum-weihnachtsfest-geht-d1c9b0-a13629 ,
         attestation:von-martini-bis-zum-weihnachtsfest-geht-d1c9b0-a13630 ;

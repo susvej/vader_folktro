@@ -26,7 +26,7 @@ saying:stanislaus-rollen-die-kartoffeln-raus-f15397
     :observable false ;
     :calendarDay "--05-08"^^xsd:gMonthDay ;
     :dayName "Akatius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:stanislaus-rollen-die-kartoffeln-raus-f15397-a11122 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

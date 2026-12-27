@@ -26,7 +26,7 @@ saying:am-dreikonigstage-sind-die-tage-um-4f468d
     :observable false ;
     :calendarDay "--01-06"^^xsd:gMonthDay ;
     :dayName "Trettondedag jul"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:am-dreikonigstage-sind-die-tage-um-4f468d-a12591 ,
         attestation:am-dreikonigstage-sind-die-tage-um-4f468d-a12594 ;

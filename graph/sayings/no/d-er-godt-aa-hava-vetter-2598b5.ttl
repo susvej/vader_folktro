@@ -24,7 +24,7 @@ saying:d-er-godt-aa-hava-vetter-2598b5
     :hasPrimarySource source:aasen-1881 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:d-er-godt-aa-hava-vetter-2598b5-a00067 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

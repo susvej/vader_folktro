@@ -27,7 +27,7 @@ saying:attundu-nott-ef-geingur-gola-gamalmenni-d6c5bd
     :observable true ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:attundu-nott-ef-geingur-gola-gamalmenni-d6c5bd-a00929 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

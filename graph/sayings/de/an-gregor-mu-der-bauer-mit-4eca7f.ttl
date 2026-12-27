@@ -26,7 +26,7 @@ saying:an-gregor-mu-der-bauer-mit-4eca7f
     :observable false ;
     :calendarDay "--03-12"^^xsd:gMonthDay ;
     :dayName "Viktoria"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-gregor-mu-der-bauer-mit-4eca7f-a10956 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

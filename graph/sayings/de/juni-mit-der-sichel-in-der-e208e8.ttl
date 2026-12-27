@@ -24,7 +24,7 @@ saying:juni-mit-der-sichel-in-der-e208e8
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:juni-mit-der-sichel-in-der-e208e8-a13278 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

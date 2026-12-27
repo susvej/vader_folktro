@@ -24,7 +24,7 @@ saying:februar-spricht-zum-januar-hatt-ich-a11d61
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:februar-spricht-zum-januar-hatt-ich-a11d61-a10800 ,
         attestation:februar-spricht-zum-januar-hatt-ich-a11d61-a15825 ,

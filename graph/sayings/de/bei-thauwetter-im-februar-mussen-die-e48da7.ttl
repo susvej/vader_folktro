@@ -24,7 +24,7 @@ saying:bei-thauwetter-im-februar-mussen-die-e48da7
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "snow"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:bei-thauwetter-im-februar-mussen-die-e48da7-a17357 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

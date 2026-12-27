@@ -26,7 +26,7 @@ saying:st-luzzen-macht-den-tag-stutzen-fcfe80
     :observable false ;
     :calendarDay "--12-13"^^xsd:gMonthDay ;
     :dayName "Lucia"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:st-luzzen-macht-den-tag-stutzen-fcfe80-a04226 ,
         attestation:st-luzzen-macht-den-tag-stutzen-fcfe80-a11463 ,

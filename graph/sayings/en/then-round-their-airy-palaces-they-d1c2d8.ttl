@@ -24,7 +24,7 @@ saying:then-round-their-airy-palaces-they-d1c2d8
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:then-round-their-airy-palaces-they-d1c2d8-a08010 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

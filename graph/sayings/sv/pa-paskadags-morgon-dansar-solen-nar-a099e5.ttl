@@ -22,7 +22,7 @@ saying:pa-paskadags-morgon-dansar-solen-nar-a099e5
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:pa-paskadags-morgon-dansar-solen-nar-a099e5-a05279 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

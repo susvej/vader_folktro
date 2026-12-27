@@ -26,7 +26,7 @@ saying:gertrud-maut-de-hamel-un-de-0fcbc2
     :observable false ;
     :calendarDay "--03-17"^^xsd:gMonthDay ;
     :dayName "Gertrud"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gertrud-maut-de-hamel-un-de-0fcbc2-a19658 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

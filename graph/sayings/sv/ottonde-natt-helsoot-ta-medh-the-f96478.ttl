@@ -24,7 +24,7 @@ saying:ottonde-natt-helsoot-ta-medh-the-f96478
     :observable true ;
     :calendarDay "--12-31"^^xsd:gMonthDay ;
     :dayName "Nyårsafton"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ottonde-natt-helsoot-ta-medh-the-f96478-a01065 ,
         attestation:ottonde-natt-helsoot-ta-medh-the-f96478-a01226 ;

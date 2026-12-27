@@ -21,7 +21,7 @@ saying:bra-att-skorda-kornet-vid-daggig-934329
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:bra-att-skorda-kornet-vid-daggig-934329-a19427 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

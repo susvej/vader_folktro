@@ -24,7 +24,7 @@ saying:d-hanen-katten-en-de-honden-cc89a5
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:d-hanen-katten-en-de-honden-cc89a5-a15391 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

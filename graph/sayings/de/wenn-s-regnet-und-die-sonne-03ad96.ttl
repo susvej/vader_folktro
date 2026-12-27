@@ -24,7 +24,7 @@ saying:wenn-s-regnet-und-die-sonne-03ad96
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-regnet-und-die-sonne-03ad96-a12426 ,
         attestation:wenn-s-regnet-und-die-sonne-03ad96-a17051 ,

@@ -21,7 +21,7 @@ saying:kommer-toordoon-i-thenna-manaden-thet-2dbca7
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kommer-toordoon-i-thenna-manaden-thet-2dbca7-a01138 ,
         attestation:kommer-toordoon-i-thenna-manaden-thet-2dbca7-a01351 ;

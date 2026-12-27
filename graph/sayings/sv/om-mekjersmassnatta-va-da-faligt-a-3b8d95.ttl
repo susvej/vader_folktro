@@ -23,7 +23,7 @@ saying:om-mekjersmassnatta-va-da-faligt-a-3b8d95
     :observable false ;
     :calendarDay "--09-29"^^xsd:gMonthDay ;
     :dayName "Mickelsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-mekjersmassnatta-va-da-faligt-a-3b8d95-a19216 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

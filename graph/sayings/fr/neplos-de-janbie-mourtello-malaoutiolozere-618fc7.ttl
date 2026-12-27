@@ -24,7 +24,7 @@ saying:neplos-de-janbie-mourtello-malaoutiolozere-618fc7
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:neplos-de-janbie-mourtello-malaoutiolozere-618fc7-a13993 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:dagen-er-ved-juletid-kun-to-8d43a2
     :hasPrimarySource source:mau-1879-v1 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:dagen-er-ved-juletid-kun-to-8d43a2-a10445 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

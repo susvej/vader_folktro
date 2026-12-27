@@ -23,7 +23,7 @@ saying:gregori-gang-natt-och-dag-lika-450a9f
     :observable false ;
     :calendarDay "--03-12"^^xsd:gMonthDay ;
     :dayName "Viktoria"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:gregori-gang-natt-och-dag-lika-450a9f-a08778 ;
     dct:license <https://creativecommons.org/licenses/by/2.5/se/> .

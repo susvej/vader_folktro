@@ -21,7 +21,7 @@ saying:om-hostetiden-fjaderfan-blifva-feta-388757
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "animals"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-hostetiden-fjaderfan-blifva-feta-388757-a04904 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

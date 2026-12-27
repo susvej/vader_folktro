@@ -21,7 +21,7 @@ saying:det-troddes-vara-askvader-langt-utanfor-a5b89b
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-troddes-vara-askvader-langt-utanfor-a5b89b-a19408 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

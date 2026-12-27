@@ -24,7 +24,7 @@ saying:wasta-aika-sataa-kun-heinat-ladossa-e9f214
     :hasPrimarySource source:lonnrot-1842 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wasta-aika-sataa-kun-heinat-ladossa-e9f214-a10254 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

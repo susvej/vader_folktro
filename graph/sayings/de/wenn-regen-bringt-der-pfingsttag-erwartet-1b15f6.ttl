@@ -25,7 +25,7 @@ saying:wenn-regen-bringt-der-pfingsttag-erwartet-1b15f6
     :hasTopic "rain"@en ;
     :observable true ;
     :dayName "Pingstdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-regen-bringt-der-pfingsttag-erwartet-1b15f6-a16910 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

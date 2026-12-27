@@ -24,7 +24,7 @@ saying:wenn-s-regnet-bei-sonnenschein-so-9ea4bc
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-regnet-bei-sonnenschein-so-9ea4bc-a12421 ,
         attestation:wenn-s-regnet-bei-sonnenschein-so-9ea4bc-a16939 ,

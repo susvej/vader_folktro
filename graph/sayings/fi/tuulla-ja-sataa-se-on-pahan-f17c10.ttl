@@ -24,7 +24,7 @@ saying:tuulla-ja-sataa-se-on-pahan-f17c10
     :hasPrimarySource source:lonnrot-1842 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:tuulla-ja-sataa-se-on-pahan-f17c10-a10405 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

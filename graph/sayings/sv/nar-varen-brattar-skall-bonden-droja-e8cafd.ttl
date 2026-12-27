@@ -21,7 +21,7 @@ saying:nar-varen-brattar-skall-bonden-droja-e8cafd
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-varen-brattar-skall-bonden-droja-e8cafd-a18625 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

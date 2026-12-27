@@ -24,7 +24,7 @@ saying:das-feuer-ist-die-frucht-des-e91131
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:das-feuer-ist-die-frucht-des-e91131-a12115 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

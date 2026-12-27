@@ -26,7 +26,7 @@ saying:hat-aber-der-wind-von-austro-9f0a36
     :observable true ;
     :calendarDay "--12-24"^^xsd:gMonthDay ;
     :dayName "Julafton"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:hat-aber-der-wind-von-austro-9f0a36-a04124 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

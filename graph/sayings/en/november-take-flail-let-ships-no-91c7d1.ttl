@@ -24,7 +24,7 @@ saying:november-take-flail-let-ships-no-91c7d1
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:november-take-flail-let-ships-no-91c7d1-a02769 ,
         attestation:november-take-flail-let-ships-no-91c7d1-a06002 ;

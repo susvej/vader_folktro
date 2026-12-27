@@ -23,7 +23,7 @@ saying:om-honan-drack-sej-otorstig-belaten-1fd87c
     :observable true ;
     :calendarDay "--02-24"^^xsd:gMonthDay ;
     :dayName "Mattias"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-honan-drack-sej-otorstig-belaten-1fd87c-a19137 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

@@ -26,7 +26,7 @@ saying:wenn-michel-das-wetter-ist-gut-051d8e
     :observable true ;
     :calendarDay "--09-29"^^xsd:gMonthDay ;
     :dayName "Mickelsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-michel-das-wetter-ist-gut-051d8e-a16625 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

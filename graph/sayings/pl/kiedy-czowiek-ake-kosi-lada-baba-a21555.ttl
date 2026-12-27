@@ -24,7 +24,7 @@ saying:kiedy-czowiek-ake-kosi-lada-baba-a21555
     :hasPrimarySource source:adalberg-ws ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kiedy-czowiek-ake-kosi-lada-baba-a21555-a00399 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

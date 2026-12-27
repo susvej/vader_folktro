@@ -24,7 +24,7 @@ saying:stormar-det-pa-nionde-natten-dor-439922
     :observable true ;
     :calendarDay "--01-02"^^xsd:gMonthDay ;
     :dayName "Abel och Set"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:stormar-det-pa-nionde-natten-dor-439922-a04640 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

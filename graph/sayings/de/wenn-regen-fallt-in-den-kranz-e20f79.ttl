@@ -24,7 +24,7 @@ saying:wenn-regen-fallt-in-den-kranz-e20f79
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-regen-fallt-in-den-kranz-e20f79-a16911 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

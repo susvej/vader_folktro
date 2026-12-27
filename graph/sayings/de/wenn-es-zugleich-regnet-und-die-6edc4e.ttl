@@ -24,7 +24,7 @@ saying:wenn-es-zugleich-regnet-und-die-6edc4e
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-es-zugleich-regnet-und-die-6edc4e-a17054 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

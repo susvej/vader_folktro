@@ -27,7 +27,7 @@ saying:riju-nott-ef-veur-ylja-a-7334d4
     :observable true ;
     :calendarDay "--12-27"^^xsd:gMonthDay ;
     :dayName "Johannes"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:riju-nott-ef-veur-ylja-a-7334d4-a00924 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

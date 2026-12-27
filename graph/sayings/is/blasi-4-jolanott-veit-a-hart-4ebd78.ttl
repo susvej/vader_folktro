@@ -26,7 +26,7 @@ saying:blasi-4-jolanott-veit-a-hart-4ebd78
     :observable true ;
     :calendarDay "--12-25"^^xsd:gMonthDay ;
     :dayName "Juldagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:blasi-4-jolanott-veit-a-hart-4ebd78-a00899 ,
         attestation:blasi-4-jolanott-veit-a-hart-4ebd78-a00900 ,

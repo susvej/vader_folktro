@@ -24,7 +24,7 @@ saying:au-mois-d-avril-ne-quitte-b786a6
     :hasPrimarySource source:leroux-1859-v1 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:au-mois-d-avril-ne-quitte-b786a6-a10045 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

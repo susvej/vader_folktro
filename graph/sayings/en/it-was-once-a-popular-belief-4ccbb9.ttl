@@ -25,7 +25,7 @@ saying:it-was-once-a-popular-belief-4ccbb9
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;
     :dayName "Påskdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:it-was-once-a-popular-belief-4ccbb9-a06087 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

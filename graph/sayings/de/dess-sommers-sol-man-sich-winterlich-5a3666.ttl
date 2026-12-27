@@ -24,7 +24,7 @@ saying:dess-sommers-sol-man-sich-winterlich-5a3666
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:dess-sommers-sol-man-sich-winterlich-5a3666-a20139 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

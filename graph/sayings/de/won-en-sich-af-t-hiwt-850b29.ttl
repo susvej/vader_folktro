@@ -24,7 +24,7 @@ saying:won-en-sich-af-t-hiwt-850b29
     :hasPrimarySource source:wander-1870-v2 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:won-en-sich-af-t-hiwt-850b29-a19740 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

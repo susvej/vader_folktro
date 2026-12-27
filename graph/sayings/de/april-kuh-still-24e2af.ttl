@@ -24,7 +24,7 @@ saying:april-kuh-still-24e2af
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "calendar days"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:april-kuh-still-24e2af-a11018 ,
         attestation:april-kuh-still-24e2af-a19566 ;

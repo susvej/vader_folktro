@@ -21,7 +21,7 @@ saying:det-bruka-en-allt-saga-att-9e8d68
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-bruka-en-allt-saga-att-9e8d68-a08771 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

@@ -24,7 +24,7 @@ saying:in-winter-a-fire-is-better-07b6b8
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:in-winter-a-fire-is-better-07b6b8-a02579 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

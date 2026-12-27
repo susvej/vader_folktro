@@ -24,7 +24,7 @@ saying:de-sik-wahrt-vor-marzens-sunn-b66558
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:de-sik-wahrt-vor-marzens-sunn-b66558-a16477 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

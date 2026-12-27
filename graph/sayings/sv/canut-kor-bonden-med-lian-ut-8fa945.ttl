@@ -23,7 +23,7 @@ saying:canut-kor-bonden-med-lian-ut-8fa945
     :observable false ;
     :calendarDay "--07-10"^^xsd:gMonthDay ;
     :dayName "Canutus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:canut-kor-bonden-med-lian-ut-8fa945-a04512 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

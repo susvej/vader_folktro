@@ -24,7 +24,7 @@ saying:march-water-and-may-sun-makes-f5e178
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "rain"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:march-water-and-may-sun-makes-f5e178-a05679 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

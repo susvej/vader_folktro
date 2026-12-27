@@ -24,7 +24,7 @@ saying:skoro-marzec-w-strachu-starzec-chocby-e1b05b
     :hasPrimarySource source:adalberg ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:skoro-marzec-w-strachu-starzec-chocby-e1b05b-a00779 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

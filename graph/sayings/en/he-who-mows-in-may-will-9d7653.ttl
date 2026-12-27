@@ -24,7 +24,7 @@ saying:he-who-mows-in-may-will-9d7653
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:he-who-mows-in-may-will-9d7653-a05827 ,
         attestation:he-who-mows-in-may-will-9d7653-a14476 ;

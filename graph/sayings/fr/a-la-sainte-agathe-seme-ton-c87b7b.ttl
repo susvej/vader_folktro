@@ -26,7 +26,7 @@ saying:a-la-sainte-agathe-seme-ton-c87b7b
     :observable false ;
     :calendarDay "--02-05"^^xsd:gMonthDay ;
     :dayName "Agata"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:a-la-sainte-agathe-seme-ton-c87b7b-a10184 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

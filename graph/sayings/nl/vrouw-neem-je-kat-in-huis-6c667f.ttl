@@ -24,7 +24,7 @@ saying:vrouw-neem-je-kat-in-huis-6c667f
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:vrouw-neem-je-kat-in-huis-6c667f-a03666 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

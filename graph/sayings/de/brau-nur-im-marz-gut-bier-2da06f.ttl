@@ -24,7 +24,7 @@ saying:brau-nur-im-marz-gut-bier-2da06f
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "calendar days"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:brau-nur-im-marz-gut-bier-2da06f-a10947 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

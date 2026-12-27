@@ -24,7 +24,7 @@ saying:styczen-kaze-do-kozucha-trunkiem-nie-ea0df6
     :hasPrimarySource source:adalberg ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:styczen-kaze-do-kozucha-trunkiem-nie-ea0df6-a00600 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -26,7 +26,7 @@ saying:uemme-nijoar-hed-de-dage-en-18de3f
     :observable false ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:uemme-nijoar-hed-de-dage-en-18de3f-a16707 ,
         attestation:uemme-nijoar-hed-de-dage-en-18de3f-a16708 ,

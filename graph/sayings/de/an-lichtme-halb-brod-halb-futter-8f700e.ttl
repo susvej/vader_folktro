@@ -26,7 +26,7 @@ saying:an-lichtme-halb-brod-halb-futter-8f700e
     :observable false ;
     :calendarDay "--02-02"^^xsd:gMonthDay ;
     :dayName "Kyndelsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-lichtme-halb-brod-halb-futter-8f700e-a12611 ,
         attestation:an-lichtme-halb-brod-halb-futter-8f700e-a16226 ;

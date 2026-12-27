@@ -21,7 +21,7 @@ saying:det-skriket-efter-barnet-horde-vi-62a4d9
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-skriket-efter-barnet-horde-vi-62a4d9-a18421 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

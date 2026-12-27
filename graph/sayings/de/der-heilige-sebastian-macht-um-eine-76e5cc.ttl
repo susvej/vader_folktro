@@ -26,7 +26,7 @@ saying:der-heilige-sebastian-macht-um-eine-76e5cc
     :observable false ;
     :calendarDay "--01-20"^^xsd:gMonthDay ;
     :dayName "Fabianus och Sebastian"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-heilige-sebastian-macht-um-eine-76e5cc-a20686 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

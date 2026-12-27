@@ -23,7 +23,7 @@ saying:sadant-vader-det-ar-1-sept-0a09c2
     :observable true ;
     :calendarDay "--09-01"^^xsd:gMonthDay ;
     :dayName "Egidius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sadant-vader-det-ar-1-sept-0a09c2-a19223 ,
         attestation:sadant-vader-det-ar-1-sept-0a09c2-a19226 ;

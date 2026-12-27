@@ -21,7 +21,7 @@ saying:da-solen-skiner-och-det-regnar-fafca7
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:da-solen-skiner-och-det-regnar-fafca7-a08571 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

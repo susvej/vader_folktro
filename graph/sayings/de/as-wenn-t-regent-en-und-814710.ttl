@@ -24,7 +24,7 @@ saying:as-wenn-t-regent-en-und-814710
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:as-wenn-t-regent-en-und-814710-a16936 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

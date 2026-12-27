@@ -23,7 +23,7 @@ saying:sammaledes-ock-nar-det-ar-stor-7ddb55
     :observable true ;
     :calendarDay "--01-25"^^xsd:gMonthDay ;
     :dayName "Pålsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sammaledes-ock-nar-det-ar-stor-7ddb55-a01347 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

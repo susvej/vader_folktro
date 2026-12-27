@@ -24,7 +24,7 @@ saying:mai-bewolkt-und-das-haus-durchwarmt-1cb541
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:mai-bewolkt-und-das-haus-durchwarmt-1cb541-a13204 ,
         attestation:mai-bewolkt-und-das-haus-durchwarmt-1cb541-a19813 ;

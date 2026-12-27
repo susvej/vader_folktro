@@ -27,7 +27,7 @@ saying:fimtu-nott-ef-fram-hljop-ytur-32dd33
     :observable true ;
     :calendarDay "--12-29"^^xsd:gMonthDay ;
     :dayName "Tomas biskop"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:fimtu-nott-ef-fram-hljop-ytur-32dd33-a00926 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

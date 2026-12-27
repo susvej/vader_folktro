@@ -26,7 +26,7 @@ saying:an-st-antonii-eine-gute-stunde-14f1c2
     :observable false ;
     :calendarDay "--01-17"^^xsd:gMonthDay ;
     :dayName "Antonius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-st-antonii-eine-gute-stunde-14f1c2-a12596 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

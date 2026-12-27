@@ -21,7 +21,7 @@ saying:nar-askmolna-borja-synas-vid-horisonten-005a69
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-askmolna-borja-synas-vid-horisonten-005a69-a19213 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

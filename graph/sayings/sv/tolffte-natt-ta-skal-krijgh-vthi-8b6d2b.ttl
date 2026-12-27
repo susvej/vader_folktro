@@ -23,7 +23,7 @@ saying:tolffte-natt-ta-skal-krijgh-vthi-8b6d2b
     :observable true ;
     :calendarDay "--01-04"^^xsd:gMonthDay ;
     :dayName "Titus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:tolffte-natt-ta-skal-krijgh-vthi-8b6d2b-a01069 ,
         attestation:tolffte-natt-ta-skal-krijgh-vthi-8b6d2b-a01230 ;

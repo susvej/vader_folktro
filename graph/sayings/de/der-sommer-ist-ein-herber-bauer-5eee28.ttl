@@ -24,7 +24,7 @@ saying:der-sommer-ist-ein-herber-bauer-5eee28
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "drought"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-sommer-ist-ein-herber-bauer-5eee28-a20132 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

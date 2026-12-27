@@ -26,7 +26,7 @@ saying:st-matthew-get-candlesticks-new-cf2225
     :observable false ;
     :calendarDay "--09-21"^^xsd:gMonthDay ;
     :dayName "Matteus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:st-matthew-get-candlesticks-new-cf2225-a14736 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

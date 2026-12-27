@@ -23,7 +23,7 @@ saying:om-det-ar-dimmigt-fran-jul-b89299
     :observable true ;
     :calendarDay "--01-06"^^xsd:gMonthDay ;
     :dayName "Trettondedag jul"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:om-det-ar-dimmigt-fran-jul-b89299-a04297 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:shear-your-sheep-in-may-and-13b1c4
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "drought"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:shear-your-sheep-in-may-and-13b1c4-a05816 ,
         attestation:shear-your-sheep-in-may-and-13b1c4-a14479 ;

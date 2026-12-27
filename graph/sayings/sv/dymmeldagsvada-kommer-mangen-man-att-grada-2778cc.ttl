@@ -21,7 +21,7 @@ saying:dymmeldagsvada-kommer-mangen-man-att-grada-2778cc
     :hasPrimarySource source:wigstrom-1880 ;
     :hasTopic "calendar days"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:dymmeldagsvada-kommer-mangen-man-att-grada-2778cc-a18353 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

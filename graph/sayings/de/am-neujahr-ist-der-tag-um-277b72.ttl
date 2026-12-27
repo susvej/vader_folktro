@@ -26,7 +26,7 @@ saying:am-neujahr-ist-der-tag-um-277b72
     :observable false ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:am-neujahr-ist-der-tag-um-277b72-a10773 ,
         attestation:am-neujahr-ist-der-tag-um-277b72-a12587 ,

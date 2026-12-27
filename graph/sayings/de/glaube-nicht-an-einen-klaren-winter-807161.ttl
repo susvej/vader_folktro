@@ -24,7 +24,7 @@ saying:glaube-nicht-an-einen-klaren-winter-807161
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:glaube-nicht-an-einen-klaren-winter-807161-a12112 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

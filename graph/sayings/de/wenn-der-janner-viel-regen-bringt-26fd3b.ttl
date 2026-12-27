@@ -24,7 +24,7 @@ saying:wenn-der-janner-viel-regen-bringt-26fd3b
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-der-janner-viel-regen-bringt-26fd3b-a10749 ,
         attestation:wenn-der-janner-viel-regen-bringt-26fd3b-a12531 ,

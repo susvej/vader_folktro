@@ -24,7 +24,7 @@ saying:in-a-south-wind-the-sea-05328b
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:in-a-south-wind-the-sea-05328b-a06628 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

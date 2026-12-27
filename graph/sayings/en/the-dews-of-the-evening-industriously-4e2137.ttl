@@ -24,7 +24,7 @@ saying:the-dews-of-the-evening-industriously-4e2137
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:the-dews-of-the-evening-industriously-4e2137-a06989 ,
         attestation:the-dews-of-the-evening-industriously-4e2137-a15119 ;

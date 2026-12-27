@@ -24,7 +24,7 @@ saying:skoro-przyjdzie-marzec-nie-wytrzyma-starzec-fef47f
     :hasPrimarySource source:adalberg ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:skoro-przyjdzie-marzec-nie-wytrzyma-starzec-fef47f-a00494 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:abendroth-und-morgenroth-ist-nicht-dasselbe-7a59ed
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:abendroth-und-morgenroth-ist-nicht-dasselbe-7a59ed-a12187 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

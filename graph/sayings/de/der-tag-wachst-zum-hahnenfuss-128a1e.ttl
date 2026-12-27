@@ -24,7 +24,7 @@ saying:der-tag-wachst-zum-hahnenfuss-128a1e
     :hasPrimarySource source:wander-1867-v1 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-tag-wachst-zum-hahnenfuss-128a1e-a19579 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

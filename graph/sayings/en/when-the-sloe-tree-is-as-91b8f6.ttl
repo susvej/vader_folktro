@@ -24,7 +24,7 @@ saying:when-the-sloe-tree-is-as-91b8f6
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:when-the-sloe-tree-is-as-91b8f6-a02522 ,
         attestation:when-the-sloe-tree-is-as-91b8f6-a07747 ;

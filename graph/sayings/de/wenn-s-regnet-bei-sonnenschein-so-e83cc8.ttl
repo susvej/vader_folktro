@@ -24,7 +24,7 @@ saying:wenn-s-regnet-bei-sonnenschein-so-e83cc8
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-regnet-bei-sonnenschein-so-e83cc8-a17066 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

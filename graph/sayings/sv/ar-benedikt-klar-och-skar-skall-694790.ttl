@@ -23,7 +23,7 @@ saying:ar-benedikt-klar-och-skar-skall-694790
     :observable true ;
     :calendarDay "--03-21"^^xsd:gMonthDay ;
     :dayName "Benedictus och Bengt"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ar-benedikt-klar-och-skar-skall-694790-a04445 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

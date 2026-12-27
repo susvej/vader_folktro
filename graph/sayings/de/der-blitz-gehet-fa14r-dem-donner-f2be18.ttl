@@ -24,7 +24,7 @@ saying:der-blitz-gehet-fa14r-dem-donner-f2be18
     :hasPrimarySource source:wander-1867-v1 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-blitz-gehet-fa14r-dem-donner-f2be18-a15725 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

@@ -23,7 +23,7 @@ saying:2-urbanus-wil-o-somaren-sanda-420329
     :observable false ;
     :calendarDay "--05-25"^^xsd:gMonthDay ;
     :dayName "Urbanus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:2-urbanus-wil-o-somaren-sanda-420329-a01071 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

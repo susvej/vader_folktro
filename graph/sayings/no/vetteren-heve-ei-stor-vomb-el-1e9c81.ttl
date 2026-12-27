@@ -24,7 +24,7 @@ saying:vetteren-heve-ei-stor-vomb-el-1e9c81
     :hasPrimarySource source:aasen-1881 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:vetteren-heve-ei-stor-vomb-el-1e9c81-a00069 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:alle-wolken-regnen-nicht-84a906
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:alle-wolken-regnen-nicht-84a906-a12353 ,
         attestation:alle-wolken-regnen-nicht-84a906-a16947 ,

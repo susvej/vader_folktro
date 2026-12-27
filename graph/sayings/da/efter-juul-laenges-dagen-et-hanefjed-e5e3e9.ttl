@@ -26,7 +26,7 @@ saying:efter-juul-laenges-dagen-et-hanefjed-e5e3e9
     :observable false ;
     :calendarDay "--12-25"^^xsd:gMonthDay ;
     :dayName "Juldagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:efter-juul-laenges-dagen-et-hanefjed-e5e3e9-a00085 ,
         attestation:efter-juul-laenges-dagen-et-hanefjed-e5e3e9-a10451 ;

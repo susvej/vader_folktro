@@ -23,7 +23,7 @@ saying:regnade-det-saradagen-brukade-man-da-a9cb7c
     :observable true ;
     :calendarDay "--07-19"^^xsd:gMonthDay ;
     :dayName "Sara"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:regnade-det-saradagen-brukade-man-da-a9cb7c-a19085 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

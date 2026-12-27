@@ -26,7 +26,7 @@ saying:an-sanct-lucia-ist-der-abend-9de29c
     :observable false ;
     :calendarDay "--12-13"^^xsd:gMonthDay ;
     :dayName "Lucia"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-sanct-lucia-ist-der-abend-9de29c-a20669 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

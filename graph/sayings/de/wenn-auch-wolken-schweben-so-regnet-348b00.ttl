@@ -24,7 +24,7 @@ saying:wenn-auch-wolken-schweben-so-regnet-348b00
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-auch-wolken-schweben-so-regnet-348b00-a17784 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

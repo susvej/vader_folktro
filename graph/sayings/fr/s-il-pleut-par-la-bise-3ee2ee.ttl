@@ -24,7 +24,7 @@ saying:s-il-pleut-par-la-bise-3ee2ee
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:s-il-pleut-par-la-bise-3ee2ee-a15289 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

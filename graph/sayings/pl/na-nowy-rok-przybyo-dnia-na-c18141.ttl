@@ -26,7 +26,7 @@ saying:na-nowy-rok-przybyo-dnia-na-c18141
     :observable false ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:na-nowy-rok-przybyo-dnia-na-c18141-a00538 ,
         attestation:na-nowy-rok-przybyo-dnia-na-c18141-a00539 ;

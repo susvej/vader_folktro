@@ -24,7 +24,7 @@ saying:es-hat-noch-kein-wolf-einen-32e7f4
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:es-hat-noch-kein-wolf-einen-32e7f4-a12113 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

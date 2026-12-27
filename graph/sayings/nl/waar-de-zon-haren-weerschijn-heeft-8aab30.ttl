@@ -24,7 +24,7 @@ saying:waar-de-zon-haren-weerschijn-heeft-8aab30
     :hasPrimarySource source:harrebomee-2 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:waar-de-zon-haren-weerschijn-heeft-8aab30-a03885 ,
         attestation:waar-de-zon-haren-weerschijn-heeft-8aab30-a04067 ;

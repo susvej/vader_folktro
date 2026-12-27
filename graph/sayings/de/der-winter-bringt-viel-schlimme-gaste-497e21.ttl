@@ -24,7 +24,7 @@ saying:der-winter-bringt-viel-schlimme-gaste-497e21
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:der-winter-bringt-viel-schlimme-gaste-497e21-a17664 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .
