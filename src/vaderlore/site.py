@@ -6,7 +6,7 @@ fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
 * ``saying/<id>/index.html`` and ``event/<id>/index.html``, at the path of the node's
   IRI minus the base, so the IRI opens its page (FR-WEB-03);
 * ``om-sajten/index.html``, the "Om sajten / Källor" page listing every source and
-  its licence (FR-WEB-08);
+  dataset with its licence (FR-WEB-08);
 * ``index.html``, the start page: Dagens ordspråk and the day's history item (FR-WEB-01,
   FR-WEB-02), with ``today.js``, the one script, which shows the visitor's date;
 * ``alla/index.html``, every saying and event;
@@ -67,6 +67,8 @@ LICENCE_LABELS = {
     "creativecommons.org/licenses/by-sa/4.0": "CC BY-SA 4.0",
     "creativecommons.org/licenses/by-nc/4.0": "CC BY-NC 4.0",
     "creativecommons.org/licenses/by-nc-nd/4.0": "CC BY-NC-ND 4.0",
+    "creativecommons.org/licenses/by/2.5/se": "CC BY 2.5 Sverige",
+    "opendatacommons.org/licenses/by/1-0": "ODC-BY 1.0",
     "www.nationalarchives.gov.uk/doc/open-government-licence/version/3": "Open Government Licence 3.0 (brittisk, Crown Copyright)",
     "rightsstatements.org/vocab/CNE/1.0": "Upphovsrätten ej utredd – vi länkar och citerar kort",
     "rightsstatements.org/vocab/InC/1.0": "Upphovsrättsskyddad – vi länkar och citerar kort",
@@ -96,6 +98,7 @@ SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 # name of the agreement property on our verdict.
 AGREEMENT_LABELS = {"agreesWith": "vi håller med", "partlyAgreesWith": "vi håller delvis med",
                     "disagreesWith": "vi håller inte med"}
+_DCAT = "http://www.w3.org/ns/dcat#"
 # Story 4.5: the story type "spread everywhere, yet not true" (FR-CNT-08).
 WIDESPREAD_LABEL = "Spritt överallt, men stämmer inte"
 NO_OWN_TEST = "Vi har inte gjort något eget test; bedömningen bygger på andras arbete."
@@ -847,8 +850,10 @@ class Site:
             else:
                 by = self.agents(verdict, PROV.wasAttributedTo)
                 tier = g.value(verdict, v.hasTier)
-                lines.append(f"<p><strong>{value_html}</strong>" + (f" – källa: {by}" if by else "") + "</p>\n"
-                             + self.dl(conditions + [("Källans trovärdighet", self.label(tier) if tier is not None else "")]))
+                sources = _sorted_nodes(g.objects(verdict, v.verdictSource))
+                lines.append(f"<p><strong>{value_html}</strong>" + (f" – källa: {by}" if sources and by else "") + "</p>\n"
+                             + self.dl(conditions + [("Källans trovärdighet", self.label(tier) if tier is not None else "")])
+                             + "".join(self.source_html(s) for s in sources))
         claims = _swedish(g, saying, v.literalClaim) + _swedish(g, saying, v.testableClaim)
         link = (f'<a href="{href}#ordagrant">Ordagrant och Testbart</a>' if claims
                 else f'<a href="{href}">Mer om ordspråket och källan</a>')
@@ -869,7 +874,14 @@ class Site:
         choices = "".join(f'<label><input type="radio" name="gissning-{e(key)}" autocomplete="off"> {e(x)}</label>\n'
                           for x in GUESSES)
         return (out + f'<fieldset class="guess">\n<legend>Vad tror du?</legend>\n{choices}</fieldset>\n'
-                + f'<details class="reveal">\n<summary>Visa svaret</summary>\n{self.answer(saying)}</details>\n')
+                + f'<details class="reveal">\n<summary>Visa svaret</summary>\n{self.answer(saying)}'
+                + self.saying_credit(saying) + "</details>\n")
+
+    def saying_credit(self, saying: Node) -> str:
+        """The wording's source and licence, for the start page (NFR-LIC-01, story 8.2)."""
+        return ('<p class="meta">Källa till ordspråket:</p>\n'
+                + self.sources_list(self.g.objects(saying, self.v.hasPrimarySource))
+                + self.dl([("Licens för texten", self.licences(saying))]))
 
     def daily_event(self, event: Node) -> str:
         """The history item, with its date at its own precision (FR-WEB-02)."""
@@ -879,7 +891,9 @@ class Site:
         dates = ", ".join(e(event_date(d, local)) for d in sorted(str(d) for d in g.objects(event, v.hasDate)))
         story = "".join(f"<p>{text(t)}</p>\n" for t in _swedish(g, event, v.hasText))
         return ('<div class="history">\n<h2>Väderhistoria</h2>\n'
-                f'<p>{self.link(event)} <span class="meta">({dates})</span></p>\n{story}</div>\n')
+                f'<p>{self.link(event)} <span class="meta">({dates})</span></p>\n{story}'
+                + '<details class="sources">\n<summary>Källor</summary>\n'
+                + self.sources_list(g.objects(event, DCTERMS.source)) + "</details>\n</div>\n")
 
     def scheduled_days(self) -> list[tuple[str, Node, Node | None]]:
         """(date, saying, event) of every stored slot, by date."""
@@ -951,8 +965,31 @@ class Site:
             "till och citerar bara kort, med källa.</p>\n"
             + self.ul([self.source_html(s, uses=True) for s in self.sorted_sources(self.sources)])
             + "</section>\n"
+            + self.datasets()
         )
         return self.page("om-sajten", f"Om sajten / Källor – {SITE_NAME}", body)
+
+    def datasets(self) -> str:
+        """Every dataset in the graph with its publisher, licences, credit and what we did
+        with it (FR-WEB-08, NFR-LIC-03)."""
+        g, v = self.g, self.v
+        found = _sorted_nodes(g.subjects(RDF.type, URIRef(_DCAT + "Dataset")))
+        items = []
+        for node in sorted(found, key=lambda n: (str(_pick(g, n, DCTERMS.title) or n).casefold(), str(n))):
+            title = _pick(g, node, DCTERMS.title)
+            heading = text(title) if title is not None else self.label(node)
+            # A derived table's landing page is its own IRI, which has no page: no link.
+            pages = [p for p in _sorted_nodes(g.objects(node, URIRef(_DCAT + "landingPage")))
+                     if not str(p).startswith(self.base)]
+            if pages:
+                heading = external_link(pages[0], heading)
+            items.append(f"<p><cite>{heading}</cite></p>\n" + self.dl([
+                ("Licens", self.licences(node) or "<strong>Licens saknas</strong>"),
+                ("Utgivare", self.agents(node, DCTERMS.publisher)),
+                ("Erkännande", " ".join(text(c) for c in _swedish(g, node, v.creditText))),
+                ("Bearbetning", " ".join(text(n) for n in _swedish(g, node, v.processingNote))),
+            ]))
+        return self.section("Datasamlingar", self.ul(items))
 
     def precedent(self) -> str:
         """The acknowledgement of SMHI's Kuriosa om väder (FR-WEB-08). The citation, link
