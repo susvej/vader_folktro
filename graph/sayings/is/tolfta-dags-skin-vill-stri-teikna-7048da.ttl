@@ -21,6 +21,7 @@ saying:tolfta-dags-skin-vill-stri-teikna-7048da
     :hasText "tólfta dags skin vill stríð teikna, tökur og rán vinnst reikna."@is ;
     :swedishText "den tolfte dagens sken vill teckna krig, beslag och rån kan man räkna med."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tolfte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

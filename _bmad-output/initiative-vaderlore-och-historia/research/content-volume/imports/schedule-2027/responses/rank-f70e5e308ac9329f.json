@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-09-30",
+  "2027-10-01",
+  "2027-10-02",
+  "2027-10-03",
+  "2027-10-04",
+  "2027-10-05",
+  "2027-10-06",
+  "2027-10-07"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-09-30 (30 september, Hieronymus)\n1. Om vid Michaeli-tiden ekollonen äro tomma och våta, så inträffar en mild vinter. (hör till 29 september, Mickelsmäss)\n2. 410 September) Föra:Mikaels dag kommer alltid snön. (hör till 29 september, Mickelsmäss)\n3. Om flyttfoglarna resa före Mikaeli, antyder sådant lindrigt väder, åtminstone till jul. (hör till 29 september, Mickelsmäss)\n4. Mickelsmäss hade gubbarna tröjorna på sina armar, det brukade vara så vackert väder så sent. (hör till 29 september, Mickelsmäss)\n5. [de] Regen am Michaelstag — früher Winter, Regen danach — milder Winter. || Regn på Mikaelsdagen – tidig vinter, regn därefter – mild vinter. (hör till 29 september, Mickelsmäss)\n6. [de] Wenn Michael de Wind stieg, sau wet de Roggen düer. || Om Mikael höjer vinden blir rågen dyr. (hör till 29 september, Mickelsmäss)\n7. [de] Stehn zu Michelis die Fische hoch, kommt viel schönes Wetter noch. || Står fiskarna högt vid Mikaelsdagen, kommer ännu mycket vackert väder. (hör till 29 september, Mickelsmäss)\n8. [de] Auch glaubt man aus den Winden, welche an diesem Tage von sechs Uhr Morgens bis sechs Uhr Abends wehen, die Winde des ganzen folgenden Jahres vorausbestimmen zu können, indem jede Stunde einen Monat bedeuten soll || Man tror också att man av de vindar som blåser denna dag från klockan sex på morgonen till klockan sex på kvällen kan förutsäga vindarna för hela det följande året, i det att varje timme ska betyda en månad (hör till 29 september, Mickelsmäss)\n\nDag 2027-10-01 (1 oktober, Remigius)\n1. [de] (Am) Schuß der Gottesgebärerin die ersten Fröste, || (På) Guds moders beskydd de första frosterna,\n2. [de] Wenn am Schußtag der Wind aus Morgen weht, da wird der Winter sehr kalt werden, || Om vinden blåser från öster på beskyddsdagen, då blir vintern mycket kall,\n3. En \"dolk\" betydde nederbörd; var den på nordsidan, bådade den snö, var den på sydsidan, bådade den regn. (hör till 29 september, Mickelsmäss)\n4. Äre Eeke äplerne monga och tijdeligen komma Tå see hwad Wintren wil göra skada eller froma Medh myckin Sniö något för Jwl Ther effter må tu förwenta stoor Kiöld. (hör till 29 september, Mickelsmäss)\n5. [de] Wenn Michaelis der Wind von Norden und Osten weht, Ein harter Winter zu erwarten steht. || Om vinden blåser från norr och öster på Mikaelsdagen, står en hård vinter att vänta. (hör till 29 september, Mickelsmäss)\n6. [de] Auf nassen Michaelistag Nasser Herbst folgen mag. || På en våt Mikaelsdag må en våt höst följa. (hör till 29 september, Mickelsmäss)\n7. [pl] Ptaszki przed Michałem odleciały, będzie ostry grudzień cały. || Har fåglarna flugit bort före Mikael, blir hela december sträng. (hör till 29 september, Mickelsmäss)\n8. [en] The Michaelmas moon Rises nine nights alike soon. || Mikaelsmånen går upp lika tidigt nio nätter. (hör till 29 september, Mickelsmäss)\n\nDag 2027-10-02 (2 oktober, Ludvig)\n1. [de] Fällt das Laub auf Leodogar, So ist das nächst' ein fruchtbar Jahr. || Faller lövet på Leodegar, så blir nästa ett fruktbart år.\n2. Regnar det åter så tyder det på ett torrt nyår. (hör till 29 september, Mickelsmäss)\n3. Blåser det nordan på Mickelsmesso-dagen, så äro Haf-fruns svin med all säkerhet att vänta. (hör till 29 september, Mickelsmäss)\n4. Om det är \"nolavär\" vid \"Meckelsmäss\" så blir det en god vinter. Om det regnar den dagen, så blir det regn på nyår och är dagen torr så blir nyåret vackert. (hör till 29 september, Mickelsmäss)\n5. [de] Von Michel bis Hieronymus Mach' auf das Weihnachtswetter den Schluß || Från Mikael till Hieronymus dra din slutsats om julvädret (hör till 29 september, Mickelsmäss)\n6. [de] Wenn um Michael Gewitter sind, so deutet dies auf grossen Wind. || När det är åskväder kring Mikaelsdagen tyder det på stark blåst. (hör till 29 september, Mickelsmäss)\n7. [pl] Jak grzmot po św. Michale, to siej żyto na skale. || Om det åskar efter S:t Mikael, så så råg på berget. (hör till 29 september, Mickelsmäss)\n8. [de] Nass vor Michaeli (29. Sept.), kalt vor Christtag. || Vått före Mikaelsdagen (29 sept.), kallt före juldagen. (hör till 29 september, Mickelsmäss)\n\nDag 2027-10-03 (3 oktober)\n1. [pl] Na św. Franciszka zielenią się łany i ze swego zimowiska wracają bociany. || På S:t Franciskus grönskar fälten och storkarna återvänder från sitt vinterkvarter. (hör till 4 oktober, Frans)\n2. mycket frost och snö i oktober bådar mild januari\n3. ryggfenan.på aborrarne i oktober äro svarta blir det en 411 kall vinter.\n4. [de] Wenn die Füchse viel bellen, so rufen sie großen Schnee herbei. || När rävarna skäller mycket, så kallar de på stor snö.\n5. [de] Oder aber hinauß so komen vil raupen auf den baumen. || Eller också, därutöver, kommer det många larver på träden.\n6. [en] Hurricanes occur when winds conflict with each other, principally in late autumn, and next in spring. || Orkaner uppstår när vindar strider mot varandra, främst sent på hösten och därnäst om våren.\n7. Vissa xäderförståsejpåare kan förutse morgondagens väder på en solnedgång.\n8. hurudant.vädrat ty om det regnade.denna dag, så skulle det bli regn i sju vemkor (. '\n\nDag 2027-10-04 (4 oktober, Frans)\n1. [pl] Na świętego Franciszka przylatuje pliszka. || På S:t Franciskus kommer sädesärlan flygande.\n2. Om Löfwen aff Trään icke gerna wille falla Tå få wij een kald Winter för alla /\n3. Och Väderleken uti Octobris Månad, skal merendels förhålla sig tvärt emot then väderlek som är emellan Matthei och Michaelis dagar.\n4. [en] If we don’t get our Indian summer in October or November we will get it in winter. || Om vi inte får vår indiansommar i oktober eller november får vi den på vintern.\n5. [en] Plenty of rain in October and November on the North Pacific coast indicates a mild winter; little rain in these months will be followed by a severe winter. || Mycket regn i oktober och november vid norra Stillahavskusten förebådar en mild vinter; lite regn under dessa månader följs av en sträng vinter.\n6. [en] A severe autumn denotes a windy summer; A windy winter a rainy spring; A rainy spring a severe summer; A severe summer a windy autumn; So that the air in balance is Seldom debtor unto itself. || En sträng höst betyder en blåsig sommar; / en blåsig vinter en regnig vår; / en regnig vår en sträng sommar; / en sträng sommar en blåsig höst; / så att luften i jämvikt / sällan står i skuld till sig själv.\n7. Moln under solen, när hon går ned, betyder att en snart får regn.\n8. När solen framsänder brännande strålar mellan stora och tjocka moln, är regn i antågande.\n\nDag 2027-10-05 (5 oktober, Placidus)\n1. Starka stormar vanliga.\n2. Oväder i oktober bådar ostadig vinter, derföre icke önskvärdt.\n3. Flyger inteJvildgässen före October blir, det fint väder till Jul.\n4. [en] As the weather in October, so will it be in the next March. || Som vädret i oktober, så blir det nästa mars.\n5. [de] Der October muß zwölf schöne Tage haben, wie der März. || Oktober måste ha tolv vackra dagar, liksom mars.\n6. [en] When Roses flourish in Autumn, it is an evill signe of an insuing plague the year following, or some pestiferous disease : for much heat in this season corrupteth the blood. || När rosor blommar på hösten är det ett ont tecken på en kommande pest året därpå eller någon smittsam sjukdom, ty mycket värme under den årstiden fördärvar blodet.\n7. Blir det gnistor på ugnsluckan bådar det storm\n8. När katten river med klorna på ett träd eller en vägg sägs det att katten river ner regn.\n\nDag 2027-10-06 (6 oktober)\n1. Om det var soligt och vackert väder vid Brittmässtiden / så kallades det för brittsommar. (hör till 7 oktober, Birgitta)\n2. kōmer Toordöön i then Månaden/ thet täcknar hårdt åhr och stoor Storm.\n3. Var det dimmigt vid mitten av oktober, så skulle vintern komma med mycket snö.\n4. [it] Molte nosele, molta neve || Många hasselnötter, mycket snö\n5. [de] Wie's im October wittert, so im nächsten April. || Som vädret är i oktober, så i nästa april.\n6. Regn på söndag, så regn hela veckan.\n7. Då norrskenet går söderut, då är det ett godårsmärke.\n8. Om det före kl 12 på dagen är en så stor blå fläck på himlen, att det räcker att s.12 sy ett par sjömansbyxor\n\nDag 2027-10-07 (7 oktober, Birgitta)\n1. Regn denna dag medför en veckas regn.\n2. [fr] Regarde bien auparavant Et après saint Denis les jours, Car si tu vois qu'il gèle blanc, Les vieux assurent que toujours Le semblable temps tu revois Avant et après sainte Croix. || Ge noga akt på dagarna före / och efter S:t Dionysius, / för om du ser att det är vit frost / försäkrar de gamla att du alltid / ser samma väder igen / före och efter Korsmässan. (hör till 9 oktober, Dionysius)\n3. Men de gamla sade, \"att var första hälften av okt; Vacker var bäst å bärja havre å päran.potater, för ble dä frost 3 nätter å ra i \"Lövfällninga\" så var starkt rusk och regn att vänta.\"\n4. [de] Gewitter im Oktober lassen einen unbeständigen Winter erwarten, || Åskväder i oktober låter en vänta en ombytlig vinter,\n5. [en] A good October and a good blast, So blow the hog-acorn and the mast. || En god oktober och en god blåst, / så blåser svinollonen och ollonen ner.\n6. Östanvind börjar med storm och slutar med väta.\n7. Aftonrodnan bådade morgondags töväder.\n8. Men synas the stora och låga, eller lika som dufna i klar Sky, kommer snart Nederbörd."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-09-30\",\n      \"order\": [5, 1, 3, 4, 7, 6, 8, 2],\n      \"unfit\": [8, 2]\n    },\n    {\n      \"date\": \"2027-10-01\",\n      \"order\": [2, 1, 6, 5, 7, 8, 4, 3],\n      \"unfit\": [4, 3]\n    },\n    {\n      \"date\": \"2027-10-02\",\n      \"order\": [1, 5, 4, 7, 6, 3, 8, 2],\n      \"unfit\": [8, 2]\n    },\n    {\n      \"date\": \"2027-10-03\",\n      \"order\": [2, 4, 1, 3, 6, 7, 5, 8],\n      \"unfit\": [1, 3, 6, 7, 5, 8]\n    },\n    {\n      \"date\": \"2027-10-04\",\n      \"order\": [2, 3, 7, 8, 1, 4, 6, 5],\n      \"unfit\": [1, 5]\n    },\n    {\n      \"date\": \"2027-10-05\",\n      \"order\": [2, 4, 5, 3, 8, 7, 1, 6],\n      \"unfit\": [1, 6]\n    },\n    {\n      \"date\": \"2027-10-06\",\n      \"order\": [2, 5, 4, 3, 7, 1, 6, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-10-07\",\n      \"order\": [1, 4, 6, 3, 5, 7, 2, 8],\n      \"unfit\": [2, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uzASSoXpW7jUU/IDD2+OZE47BQiG1+b5wKf8p4VTWM5EbPzpBZ5B+yO+TxtLqjFi34K4UiBOcM1NqRRisHQMNDnnVRZvtPvlaV8gGa+s2s2l9faq0bkBpkC4ldTNO673vyYhbvG5tSXuFmuhWE/7huurp6xYBtPGh2ouI9S06o0glK9tjw48NtHsNVesImDKAriOf+H06q7G7OizVT8Ce6ihuN8pk="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3280,
+   "candidatesTokenCount": 533,
+   "totalTokenCount": 3813,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3280
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "51Qwa-C8GtngytMPlcDS2AM"
+ }
+}

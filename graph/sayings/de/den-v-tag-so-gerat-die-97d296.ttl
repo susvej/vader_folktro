@@ -21,6 +21,7 @@ saying:den-v-tag-so-gerat-die-97d296
     :hasText "Den.v.tag/so gerat die winter frucht vnd die garten"@de ;
     :swedishText "Den femte dagen: då trivs vintersäden och trädgårdarna"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Femte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

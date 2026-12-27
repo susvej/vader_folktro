@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-03-22",
+  "2027-03-23",
+  "2027-03-24",
+  "2027-03-25",
+  "2027-03-26",
+  "2027-03-27",
+  "2027-03-28",
+  "2027-03-29"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-03-22 (22 mars, Viktor, Dymmelveckan)\n1. Om dymmeldagarna är våta, må hela världen gråta; men när de är kalla växer gräs på halla !\n2. Klart väder ger torrt år.\n3. Om S. Bengtz Dagh är wååt/ så blifwer Wåren wååt / (hör till 21 mars, Benedictus och Bengt)\n4. Om det fryser den 21 mars, så blir våren regnig och ruskig. (hör till 21 mars, Benedictus och Bengt)\n5. [de] Wenn's regnet auf Palmtag, dann säe man den Flachs in den Bach. || Om det regnar på palmsöndagen, då må man så linet i bäcken. (hör till 21 mars, Palmsöndagen)\n6. [fr] Si le jour des Rameaux Le vent vient du Levant, On dit qu'il vient des quatre boisseaux.—Marne. || Om vinden på palmsöndagen kommer från öster, säger man att den kommer från de fyra skäpporna.—Marne. (hör till 21 mars, Palmsöndagen)\n7. [en] If the wind is northeast at vernal equinox, it will be a good season for wheat and a poor one for corn; but if south or southwest, it will be good for corn and bad for wheat. || Om vinden är nordostlig vid vårdagjämningen blir det en god säsong för vete och en dålig för majs; men om den är sydlig eller sydvästlig blir den god för majs och dålig för vete. (hör till 21 mars, Benedictus och Bengt)\n8. [pl] Jaki dzień Zwiastowania N. Panny, taki dzień pierwszy Wielkiejnocy. || Sådan dag som jungfru Marie bebådelsedag är, sådan blir första påskdagen. (hör till 25 mars, Vårfrudagen)\n\nDag 2027-03-23 (23 mars)\n1. Nordanväder i dymmelveckan betyder missväxt. (hör till 22 mars, Dymmelveckan)\n2. Fryser det de båda frostnätterna (till dessa dagar), så kommer ej frost att skada det årets skörd. (hör till 24 mars, Gabriel)\n3. Den 24 maraJoch natten efter, alltså \"vårfrudagsnatten\", tog man märke på, ty var det frost den natten, så skulle det bli frost och kallt i fyrtio nätter därefter. (hör till 24 mars, Gabriel)\n4. Sådan som denna dag var, sådan skulle sommaren i det stora hela bli. (hör till 25 mars, Vårfrudagen)\n5. Går solen upp klart Vafferdan och påskadan, då blir det torkår. Detsamma gäller långfredag. (hör till 25 mars, Vårfrudagen)\n6. Item är achtandes om Wårfrw-dagh i Faston, om thet är Nordan Wäder, så blifwer Fiskieleeken föge för sig, och effter som Giädde-leeken är, så ställer sig all annan Fiskieleek. (hör till 25 mars, Vårfrudagen)\n7. [no] Marimess Tid (25 Marts) er Vaaren ventande. || Vid Marie bebådelse (25 mars) är våren att vänta. (hör till 25 mars, Vårfrudagen)\n8. [fr] S'il pleut le jour de la Bonne Dame, il pleut à toutes ses fêtes.—Allier. || Om det regnar på Vårfrudagen, regnar det på alla hennes högtider.—Allier. (hör till 25 mars, Vårfrudagen)\n\nDag 2027-03-24 (24 mars, Gabriel, Dymmelonsdagen)\n1. Dymmelonsdagen bestämmer väderleken under vår och sommar.\n2. Om tranan sägs det att den 24 mars trär tranan sin tå på Skånes jord och ut med rocken och in med våren.\n3. Regnade det den natten skulle sommaren bli lång.\n4. Om det blev stark frost på vårfrunatten så blev det dålig skörd. (hör till 25 mars, Vårfrudagen)\n5. Wafferdan regnar det då så blir det gott mjölkår. (hör till 25 mars, Vårfrudagen)\n6. Om det kommer en tö före Vårfrumäss blir det vår till Eriksmäss 18 maj. (hör till 25 mars, Vårfrudagen)\n7. [fi] silloin maariana kukko janoon kuolee. || då dör tuppen av törst på Vårfrudagen. (hör till 25 mars, Vårfrudagen)\n8. [de] Maria zieht die bedeckten Reben auf Und nimmt den leichten Frost in Kauf. || Maria drar upp de täckta vinrankorna och tar den lätta frosten på köpet. (hör till 25 mars, Vårfrudagen)\n\nDag 2027-03-25 (25 mars, Vårfrudagen, Skärtorsdagen)\n1. Så långt lärkan spelar före \"våffern\" (vårfrudagen), så länge skall hon så tiga efter den dagen.\n2. Så mycket snö som finnes på taken den 25 mars, så mycket snö är det på marken 1 maj.\n3. Är Wårfrudagh then 25. Martij rätt klaar tijdeligen om morgonen och nogot in på Dagen/ betyder itt godt Åhr.\n4. Sådan som onsdagen varit före \"vafferda'n\", sådan har onsdagen före midsommar varit.\n5. Om solen Vårfrudagen skiner klar, faller mera snö sedan än förut.\n6. Om det regnarMarie Bebådelsedag blir det regn flera dagar i rad.\n7. Var det mycken snö, så väntade en \"vafferlen.\n8. [de] An Mariä Verkündigung Kommen die Schwalben wiederumb. || På Marie bebådelse kommer svalorna tillbaka.\n\nDag 2027-03-26 (26 mars, Långfredagen)\n1. Rägn på långfredag bådade en torr sommar.\n2. Man sade nämligen att \"så mycken snö som det blev på långfredag, så mycke- Vev åt\" blev det på sommaren.\n3. Om det regnar eller snöar Långfredagen så skall det bli ett dåligt skördeår.\n4. Kallt väder på Långfredagen bådar dåligt år.\n5. Sådant väder som det är Långfredagen, sådant blir det ända till pingst.\n6. Är det vackert väder på Långfredag blir det bra\n7. 9 april, ock för den dagen gålde regeln, som för andra fredagar \"att 010 fredagsväder är söndagsväder\", så blev det regn på Långfredag, så blev det lika Påskdagen.\n8. [pl] Kiedy we Wielki Piątek rosa, to nasiej gospodarzu dużo prosa. || När det är dagg på långfredagen, så så mycket hirs, bonde.\n\nDag 2027-03-27 (27 mars, Rupert, Påskafton)\n1. [de] St. Matrona die Frostbringerin. || S:ta Matrona, frostbringerskan.\n2. [de] Ist an Rupertus der Himmel rein, So wird er's auch im Juli sein. || Är himlen klar på Rupertus, så blir den det också i juli.\n3. [de] Rupert kommt munter Und wirst die Raupenbrut herunter, || Rupert kommer pigg och kastar ner larvkullen,\n4. Blåser nordanväder Långfredagen, får man ingen nytta av gödseln det året (hör till 26 mars, Långfredagen)\n5. Om det regnar långfredagen, blir det lika många maskar i ärterna som regnstänk. (hör till 26 mars, Långfredagen)\n6. Om det var molnfläckar på himlen den dagen, så skulle en få ett gott ärtår. Men om himlen var klar, så blev det dåligt. (hör till 26 mars, Långfredagen)\n7. [en] Rain on Good Friday forebodes a fruitful year. || Regn på långfredagen bådar ett fruktbart år. (hör till 26 mars, Långfredagen)\n8. [en] It is good, say the Belgians, to have an east wind on this day, better still a north-east ; but a wind from the south-east brings bad luck. || Det är bra, säger belgarna, att ha östanvind denna dag, ännu bättre nordostlig; men en vind från sydost bringar otur. (hör till 26 mars, Långfredagen)\n\nDag 2027-03-28 (28 mars, Påskdagen)\n1. OM thet Påskadagh litet regna wil Litet Foder blifwer thet åhret til.\n2. Regna det Påskada blev det ett dåligt år.\n3. Vackert väder söndag efter påsk betyder tidig vår.\n4. Men de gamla sade, att det var sällsynt med vacker Påskhelg, för det vart mest ruskväder, å kulna dagar.\n5. [de] Wenn es regnet am Ostertag, So geräth's dürre Futter, so heißt die Sag'. || Om det regnar på påskdagen, så lyckas torrfodret, så lyder sägnen.\n6. [de] Ostern komme wann es wolle, Es kommt (b.: stets) mit Laub und Blättern. (v., l.) || Påsken må komma när den vill, den kommer (b.: alltid) med löv och blad. (v., l.)\n7. [de] Wenn Ostern der Wind aus Norden kommt, so gehen die Kühe vor Mittsommer nicht durch. || När vinden kommer från norr på påsk rymmer korna inte före midsommar.\n8. [en] Easter come early, or Easter come late, Is sure to make the old cow quake. || Vare sig påsken kommer tidigt eller påsken kommer sent får den säkert den gamla kon att darra.\n\nDag 2027-03-29 (29 mars, Jonas och Jon, Annandag påsk)\n1. Vackert väder annandag påsk betydde vackert väder i höanna, och vackert väder om tredjedag påsk visa vackert för skörden.\n2. [en] The warst blast comes on the Borrowing Days.—Scotland. || Den värsta stormen kommer på lånedagarna.—Skottland.\n3. Första och andra söndagen efter påsk visa, hur sommarens väderlek blir. (hör till 28 mars, Påskdagen)\n4. [de] Ostern im März verheißt ein gutes Brodjahr, || Påsk i mars utlovar ett gott brödår, (hör till 28 mars, Påskdagen)\n5. [de] Regnet es am Tag vor Ostern, giebt es viel Regen zwischen Ostern und Pfingsten. (d.-b.) || Regnar det dagen före påsk, blir det mycket regn mellan påsk och pingst. (ty.-b.) (hör till 28 mars, Påskdagen)\n6. [de] Regnet's in die Ostern hinein, wird zu Wasser auch der Wein. || Regnar det in i påsken, blir också vinet till vatten. (hör till 28 mars, Påskdagen)\n7. [en] Past the Easter frost and fruit is safe. || Förbi påskfrosten, och frukten är säker. (hör till 28 mars, Påskdagen)\n8. [fr] Le vent qui souffle le Vendredi Saint durera toute l'année. || Den vind som blåser på långfredagen varar hela året. (hör till 26 mars, Långfredagen)"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-03-22\",\n      \"order\": [1, 2, 4, 3, 5, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-03-23\",\n      \"order\": [1, 2, 8, 6, 7, 5, 3, 4],\n      \"unfit\": [3, 4]\n    },\n    {\n      \"date\": \"2027-03-24\",\n      \"order\": [1, 2, 6, 4, 5, 8, 3, 7],\n      \"unfit\": [3, 7]\n    },\n    {\n      \"date\": \"2027-03-25\",\n      \"order\": [3, 2, 1, 5, 4, 6, 8, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-03-26\",\n      \"order\": [1, 3, 4, 5, 8, 2, 6, 7],\n      \"unfit\": [2, 6, 7]\n    },\n    {\n      \"date\": \"2027-03-27\",\n      \"order\": [2, 1, 3, 5, 4, 7, 6, 8],\n      \"unfit\": [6, 8]\n    },\n    {\n      \"date\": \"2027-03-28\",\n      \"order\": [1, 2, 5, 3, 4, 6, 8, 7],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-03-29\",\n      \"order\": [1, 4, 3, 2, 6, 7, 5, 8],\n      \"unfit\": [5, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vz94sIXwixrgv+KiFmMgVAVhpoUlg+1DJRta8Xo+qUy/ZJ2tgAsGPAn/uj82StB+3FkNICpIyGQ+81F77pkFELecs8uIw7aEjmX+QvgUBvn2hLGoa5SVRKINdf+eID9tlxlyTsSji5My5hsMalB6MGSWDH1IZ0IM++CeSfm0BgEHor2TamidaqV3LctDkXO/l3xyPiEr2KcctJzI6+GLZzEjX9tEk="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3213,
+   "candidatesTokenCount": 516,
+   "totalTokenCount": 3729,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3213
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "ilQwa_TkJ_yswbUP_OLPyAQ"
+ }
+}

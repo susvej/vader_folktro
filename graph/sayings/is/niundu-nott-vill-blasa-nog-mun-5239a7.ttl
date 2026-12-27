@@ -21,6 +21,7 @@ saying:niundu-nott-vill-blasa-nog-mun-5239a7
     :hasText "Níundu nótt vill blása nóg mun landfarsótt rása;"@is ;
     :swedishText "vill det blåsa den nionde natten, kommer mycket farsot att gå fram över landet;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Nionde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

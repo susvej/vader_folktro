@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-07-20",
+  "2027-07-21",
+  "2027-07-22",
+  "2027-07-23",
+  "2027-07-24",
+  "2027-07-25",
+  "2027-07-26",
+  "2027-07-27"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-07-20 (20 juli, Margareta)\n1. Wil Regn S. Margaretæ Natt begifwa sigh Tå torff tu ingalunda wenta tigh Thet åhr monga Nötter at bijta Ty the icke lyckas i the tijder.\n2. Om det regnar på Margareta, så får en svårt bergningsväder.\n3. sig på alla dessa, buskar, men om det regnade bra, så skulle detta regna bort. ; regnade allenast litet; då, så kunde det inte bli tillräckligt; att skölja bort, allt.\n4. [de] Bis zum Eliastag trocknet es unter dem Gebüsch, und nach dem Eliastag nicht einmal auf dem Gebüsch, || Till Eliasdagen torkar det under buskarna, och efter Eliasdagen inte ens på buskarna,\n5. Om gaddarna på furorna bli röda om sommaren, blir det sträng vinter.\n6. [de] und schließt, wenn er die Eicheln innerlich gesund und schön findet, auf einen heißen, umgekehrt auf einen nassen Sommer. || och sluter sig, om han finner ekollonen friska och fina inuti, till en het, i motsatt fall till en våt sommar.\n7. Den riktning stjärnan har vid ett stjärnfall, har vinden nästa dag.\n8. Mulnade det i \" Annas hål \", en djup försänkning i horisontlinjen, kunde han med stor säkerhet säja att det ble åska innan kvällen.\n\nDag 2027-07-21 (21 juli, Johanna)\n1. [en] In Belgium rain on this day is considered to prognosticate fair weather. || I Belgien anses regn denna dag förutsäga vackert väder.\n2. [oc] Si plueu lou tyourt de Saint Victor La récolto n'es pas d'or. || Om det regnar på S:t Victors dag, är skörden inte av guld.\n3. [de] Ist's vor Maria Magdalein trocken mit wenig Sonnenschein, so wird das Korn recht wichtig sein. || Är det torrt med lite solsken före Maria Magdalena blir säden riktigt tung. (hör till 22 juli, Magdalena)\n4. [de] So viel Mal die Wachtel vom Juli an schlägt: „Sechs Paar Weck, sechs Paar Weck!“ so viel Gulden kostet der Scheffel Dinkel, oder „so viel Kreuzer der Laib Brot.“ || Så många gånger som vakteln från juli slår: ”Sex par småfranska, sex par småfranska!” så många gulden kostar skäppan spelt, eller ”så många kreuzer limpan.”\n5. Skydd mot nattfrost När det var mycket dimma på sidländ mark och man hade rågstycke där, var man på för sommaren rädd för nattfrost.\n6. [en] If the wind becomes fixed in the east for the space of forty-eight hours, expect steady and continuous rain, with driving winds in the southwest during summer. || Om vinden fastnar i öster under fyrtioåtta timmar, vänta stadigt och ihållande regn, med piskande vindar i sydväst under sommaren.\n7. När Helgasjön susar, blir det regn.\n8. \"Regnbogen\" gick upp när det skulle sluta att regna. En fick fint väder efter.\n\nDag 2027-07-22 (22 juli, Magdalena)\n1. [nds] Sanct Magdalene Frißt die Nüsse allene. || Sankta Magdalena äter nötterna alldeles själv.\n2. [de] Regnet's am Marien-Magdalenen-Tag, Dann folgt gewiß mehr Regen nach. || Regnar det på Maria Magdalenas dag, då följer säkert mer regn efter.\n3. [pl] Na Magdalenę pogoda, to dla pszczółek wygoda; gdy zaś słota, to lichota. || Vackert väder på Magdalena, det är bra för bina; men är det regnväder, så är det uselt.\n4. vackert väder för Solens upgång om Jacobs Dag, ger tecken til god tid. (hör till 25 juli, Jakobsmässa)\n5. [da] „Jakob Vaadhat“ gjør Kornet Skade (ɔ: hvis det regner den 25de Juli, tager Sæden paa Markerne Skade). J. H. Smidth. (ogsaa: „Jakob Vandhat“). || \"Jakob Våthatt\" gör säden skada (dvs. om det regnar den 25 juli tar säden på åkrarna skada). J. H. Smidth. (också: \"Jakob Vattenhatt\"). (hör till 25 juli, Jakobsmässa)\n6. [de] Wenn Jakob, der Apostel, weint, gibt es Eicheln in Fülle. || När aposteln Jakob gråter, blir det ollon i överflöd. (hör till 25 juli, Jakobsmässa)\n7. [de] Sanct Jakob bringt de Schnite, das Wetter wüthe wie es wüthe. || S:t Jakob för med sig skörden, må vädret rasa hur det vill. (hör till 25 juli, Jakobsmässa)\n8. Om det det dryper så mycket av taket på 'vaffer' att en höna kan 'duve' (dricka) så blir det en god mjölksommar.\n\nDag 2027-07-23 (23 juli, Emma)\n1. Emma klar och varm, ej qvalmig, lofvar godt år.\n2. Rötmånaden som började den 23 juli och fortsätte till den 24 Augusti sade man att det var dålig tork i vädret och att sår hade svårt för att läka sig.\n3. [de] Marie Magdalene setzt dem Hopfen Spulen auf. || Maria Magdalena sätter spolar på humlen. (hör till 22 juli, Magdalena)\n4. 'Lopp-Jakob' bestämmer väderleken under skördemånaden, beräknad till den 25 augusti. (hör till 25 juli, Jakobsmässa)\n5. [de] Der Schnee blüht für nächsten Winter. || Snön blommar för nästa vinter. (hör till 25 juli, Jakobsmässa)\n6. [de] Was bis Jacobi Mittag abblühet, reift bis Galli (16. October). || Det som blommat ut till Jakobsdagens middag mognar till Gallus (16 oktober). (hör till 25 juli, Jakobsmässa)\n7. Fjädermoln på klar himmel, spridda och vågiga, båda oväder.\n8. Denne fogels läte bådar regn.\n\nDag 2027-07-24 (24 juli, Kristina)\n1. Kristina piss i hatten at n̥‿Jacke. Då det regnar Kristinadagen (24/7) blir det regn även på Jakobsdagen (25/7).\n2. Juli) Kristina väntades alltid med regn.\n3. Regn denna dag bådar långvarigt regn. (hör till 25 juli, Jakobsmässa)\n4. Och har det verkligen regnat alla dagarna, så blir det etter värre på Jakob. (hör till 25 juli, Jakobsmässa)\n5. [is] Regn og dimmviöri merkir ótíð. || Regn och mörkt väder betyder ont år. (hör till 25 juli, Jakobsmässa)\n6. [de] Jakobi Regen verderft Beeren, Schope un Summerbroke. || Regn på Jakob fördärvar bär, får och sommarträda. (hör till 25 juli, Jakobsmässa)\n7. [en] Till St. James's Day be come and gone, You may have hops and you may have none. || Tills S:t Jakobs dag har kommit och gått kan du få humle och du kan få ingen. (hör till 25 juli, Jakobsmässa)\n8. När ormarna börjar söka sig till vatten, så blir det regn.\n\nDag 2027-07-25 (25 juli, Jakobsmässa)\n1. Jakobsdagen varm och klar bådar kall jul.\n2. ARe tree Sondagar för S. Jacobs Dagh klaar Tå blifwer myckit Korn thet samma åhr.\n3. \" Om det regnar Jakobsdagen blir det ingen humle \".\n4. Skijner Solen medh Regn betyder ingen Frucht Förty sådant betyder ringa Wäder Som oß lärde the gambla Förfäder.\n5. S. Jacobs Dagh för Middagh gifwer tilkenna Hwad tijdh wij för Jwl skole hafwa för Händer Effter middagh efter Jwl then tijdh oß mon täckna Här aff kan tu effter Wädret räckna.\n6. [de] Wenn's um Jacobi regnet, Werden wir nicht mit Eicheln gesegnet. || Om det regnar kring Jakob, blir vi inte välsignade med ollon.\n7. [de] Mit fleiss betracht S. Jacobs Fest, dann er vil Geheimbnuss hinderläst. || Betrakta flitigt S:t Jakobs fest, ty han lämnar många hemligheter efter sig.\n8. Då det kommer mycket flygmyror, blir det snart regn.\n\nDag 2027-07-26 (26 juli, Martha)\n1. Regn på Martha bådar långvarigt regn.\n2. Frost föregående natt är farlig.\n3. Regn på Martha ger god humleskörd.\n4. [de] wenn am Annentage die Ameisen Haufen aufwerfen, es einen strengen Winter giebt. || om myrorna kastar upp stackar på Annadagen, blir det en sträng vinter.\n5. [de] Von Sancta Anna an kühle Morgen. || Från Sankta Anna kyliga morgnar.\n6. [de] Regnet's am Jacobitag, Kommt der schlechte Flachs noch nach; || Regnar det på Jakobsdagen, kommer det dåliga linet efter; (hör till 25 juli, Jakobsmässa)\n7. [pl] Leje, jak na Jakóbówkę. || Det öser, som på Jakobsdagen. (hör till 25 juli, Jakobsmässa)\n8. När hönsen går långt ifrån husen, då är regnet inte långt borte. Kommer det inte förr, så kommer det tredje dagen.\n\nDag 2027-07-27 (27 juli, Sjusovaredagen)\n1. Var det regn sjusovaredan, blev det regn sju veckor.\n2. Om det sjusovaredagen inte är uppehållsväder längre än en ryttare sadlar sin häst, är det likaväl ett gott tecken.\n3. Om det regnar 7 sovardagen då kommer säden att mätta sig på ängen.\n4. [pl] Od świętej Anny nie doczeka południa deszcz poranny. || Från S:ta Anna varar morgonregnet inte till middag. (hör till 26 juli, Martha)\n5. Den 25 7: började rötmånaden då det blev rått väder, då skulle höt vara _ bärgat. (hör till 25 juli, Jakobsmässa)\n6. [de] Fällt vor Jakobi die Blüte vom Kartoffelkraut, so werden keine guten Knollen gebaut. || Faller blomman från potatisblasten före Jakob blir det inga goda knölar. (hör till 25 juli, Jakobsmässa)\n7. [de] Wenn Sanct Jakob machet Frunt, wächst dem Frosche zu der Mund. || När S:t Jakob surar växer grodans mun igen. (hör till 25 juli, Jakobsmässa)\n8. Syntes inget spetsigt, bådade detta kyla, var det mera trubbigt i ändarna, bådade det blidväder."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-07-20\",\n      \"order\": [2, 1, 4, 8, 7, 5, 6, 3],\n      \"unfit\": [6, 3]\n    },\n    {\n      \"date\": \"2027-07-21\",\n      \"order\": [2, 3, 1, 7, 8, 6, 4, 5],\n      \"unfit\": [4, 5]\n    },\n    {\n      \"date\": \"2027-07-22\",\n      \"order\": [2, 3, 1, 4, 5, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-07-23\",\n      \"order\": [1, 2, 7, 4, 6, 3, 5, 8],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-07-24\",\n      \"order\": [1, 2, 8, 6, 7, 4, 5, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-07-25\",\n      \"order\": [1, 3, 2, 5, 6, 4, 8, 7],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-07-26\",\n      \"order\": [1, 3, 4, 5, 8, 2, 6, 7],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-07-27\",\n      \"order\": [1, 2, 3, 4, 6, 7, 5, 8],\n      \"unfit\": [5, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3ujADHfxQggOMRRFaTXxdeiOsJxjtcJH9CVqc3+7HIylXiFt6DJOyryBU+pNPwuv8dohR0Fbk1Z5R1aPuz3DG73gXDlxYER2IR06nyYU7XHVsmBL73qWKoNGUHRQQpjNBI9nSBo7PppnIVqKWW9tK/f4K1lDQ/NkPVqeK+Nod6q+BgeFIbN3Ub2TBHxMguHPnpOne+vgM3FmXU7MpokikkdnTHEWow="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3171,
+   "candidatesTokenCount": 510,
+   "totalTokenCount": 3681,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3171
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "xFQwa6_GHLWiytMPzaessAk"
+ }
+}

@@ -21,6 +21,7 @@ saying:niunda-dags-ljominn-ljosa-ljaer-ijarheill-159c9c
     :hasText "Níunda dags ljóminn ljósa ljær íjárheill, svo margir hrósa;"@is ;
     :swedishText "Den nionde dagens ljusa glans ger lycka med boskapen, så som många prisar;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Nionde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

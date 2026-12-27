@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-08-13",
+  "2027-08-14",
+  "2027-08-15",
+  "2027-08-16",
+  "2027-08-17",
+  "2027-08-18",
+  "2027-08-19",
+  "2027-08-20"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-08-13 (13 augusti, Hippolitus)\n1. [en] St. Margeret's flood is proverbial, and it is considered to be well for the harvest in England. (August 1, old style; August 13, new style.) || Sankta Margaretas flod är ordspråksmässig, och den anses vara bra för skörden i England. (1 augusti, gamla stilen; 13 augusti, nya stilen.)\n2. [de] Wenn Laurenzi- und der große Frauen-Tag schön ist, werden wir eine schöne und angenehme Weinlese haben. || Om Laurentius- och den stora Vårfrudagen är vackra, kommer vi att få en vacker och behaglig vinskörd. (hör till 15 augusti, Vårfrudag)\n3. [de] Regnet's an Laurentii Tag, giebt es viele Mäuse. || Regnar det på Laurentius dag, blir det många möss. (hör till 10 augusti, Larsmäss)\n4. [de] Laurentt schön vnd Mariae Himmelfahrt, gute Hoffnung macht der Regen Art. || Lars vacker och Marie himmelsfärd, regnets art ger gott hopp. (hör till 10 augusti, Larsmäss)\n5. [de] August soll sein ein Augentrost, macht zeitig Korn und Most. || Augusti ska vara en fröjd för ögat, mognar säd och must i tid.\n6. [de] Trockener Sommer, nasser Winter – umgekehrt, da ist's nicht minder. || Torr sommar, våt vinter – och omvänt är det inte mindre så.\n7. När det röar när solen går ner, blir det snart regn.\n8. Därmed menade man ” att om det var snö på stubbarna då, så skulle vintern bli långvarig.\n\nDag 2027-08-14 (14 augusti)\n1. Om solen skiner klart denna dag, så blifver den påföljande veckan regnfri. (hör till 15 augusti, Vårfrudag)\n2. Emellan begge Vårfrudagar (den 15 aug. och 8 sept.) äro örterna kraftigast, derföre tjenliga att skördas. (hör till 15 augusti, Vårfrudag)\n3. I de flesta fall brukar det ju vara vackert torkväder under augusti, och detta litade man på alla år, men så kunde något år inträffa katastrof.\n4. [de] Beim ersten Regen im August hat sich die Hitze gelegt, || Vid första regnet i augusti har hettan lagt sig,\n5. [en] August is as much warmer than March, as Asia is better than Africa. || Augusti är så mycket varmare än mars som Asien är bättre än Afrika.\n6. [en] A summer thunderstorm which does not much depress the barometer will be very local and of slight consequence.—C. L. Prince. || Ett sommaråskväder som inte trycker ner barometern särskilt mycket blir mycket lokalt och av ringa betydelse. – C. L. Prince.\n7. Fanns det många \" nockasnar \" (= spindelnät) på marken om morgonen, blev det en vacker dag.\n8. Vinden ifrån solens nedgång är regnets uppgång, men vind ifrån solens uppgång är regnets nedgång.\n\nDag 2027-08-15 (15 augusti, Vårfrudag)\n1. 15 8, Vårfrudag, \" Marie himmelsfärd \": Lugnt och klart väder bebådar tjänligt och godt skördeväder.\n2. OM Solen skijner klaar effter sin Art På Wårfrudagh Himmelsfärd Thet låter sigh för itt godt Tekn lyda Förty thet wil myckit godt Wijn betyda.\n3. [nds] Krutwigge bringet det Salz in die Appeln. || Örtvigningen bringar saltet in i äpplena.\n4. [pl] W sierpniu gdy zagrzmi strony północnemi, ryb klęska i co czołga się po ziemi. || När det åskar i norr i augusti, blir det olycka för fiskarna och för det som kryper på jorden.\n5. [fr] Tonnerre au mois d'Août, Abondance de grappes et bon moût. || Åska i augusti månad, överflöd av klasar och god must.\n6. [de] Won der Heangd de Zeang hê lêt. || När hunden låter tungan hänga.\n7. Om lövskogen har rikt med löv, så blir det ett gott skördeår.\n8. Om strömmen är hård, så blir det storm. Vinden kommer alltid då från samma håll som strömmen.\n\nDag 2027-08-16 (16 augusti)\n1. Om thet rägnar Vårfrudag om Sommaren den 15 Augusti, så skal Rägnet continuera hela then veckan. (hör till 15 augusti, Vårfrudag)\n2. [de] An der Madonna ist's noch gut, An St. Rochus ist's noch etwas. || På madonnan är det ännu bra, på S:t Rochus är det ännu något. (hör till 15 augusti, Vårfrudag)\n3. [is] það veit á góðan vetur, ef þrysvar snjóar á fjöll fyrir lok Augustmánaðar, þeir snjóar heita „vetrarkálfar\". || Det betyder en god vinter, om det snöar på fjällen tre gånger före slutet av augusti månad; de snöfallen kallas ”vinterkalvar”.\n4. [de] Ist's im August recht klar und heiss, so lacht der Bauer im vollen Schweiss. || Är augusti riktigt klar och het, så skrattar bonden i full svett.\n5. [de] Thau im August ist ungesund, Drum wisch die Frucht hübsch vor dem Mund. || Dagg i augusti är ohälsosam, torka därför frukten väl innan den förs till munnen.\n6. [de] Was der Sommer nit thuet, das thut der Winter. || Vad sommaren inte gör, det gör vintern.\n7. År Skynn om morgonen mörck och swart mårck Tå få wij then Dagh Nordan Wåder wål starckt.\n8. När baggarna vilja slåss, blir fult väder.\n\nDag 2027-08-17 (17 augusti, Verner)\n1. [pl] Jeżeli w dzień św. Jacka deszcz nie pada, będzie jesień sucha. || Om det inte regnar på S:t Hyacints dag, blir hösten torr.\n2. [de] spinnen, wenn es auf Krautweihe regnet, die Spinnen den Bienen die Heide zu, || spinner, om det regnar på örtvigningen, spindlarna igen heden för bina, (hör till 15 augusti, Vårfrudag)\n3. [pl] Na św. Bartłomiej już z ręką na płomień. || På S:t Bartolomeus redan med handen mot lågan. (hör till 20 augusti, Samuel)\n4. [en] When in August the sun shines warm, moon and stars are bright; it is good for grapes, because they then ripen well. || När solen i augusti skiner varmt och månen och stjärnorna är klara är det bra för druvorna, för då mognar de väl.\n5. [de] Der Thau ist dem August so noth, als jedermann sein täglich Brot. || Daggen är lika nödvändig för augusti som var mans dagliga bröd.\n6. [de] Wenn die Seeschwalben auf Sandbänke bauen, Kann man auf einen trocknen Sommer trauen. || Om tärnorna bygger på sandbankar, kan man lita på en torr sommar.\n7. 'Mandags blika gär skitna vika.'\n8. när hönslorten är len\n\nDag 2027-08-18 (18 augusti)\n1. 'Magnus och Sammel, de så med gammel (säd), men Barthel och Lovisa de så med ny.' (hör till 19 augusti, Magnus)\n2. [de] Wenn es an Sebaldus regnet, so giebt es theure Zeit und wenn gleich die vollen Fuder schon vor der Thür stehen. || Om det regnar på Sebaldus, så blir det dyr tid, även om de fulla lassen redan står framför dörren. (hör till 19 augusti, Magnus)\n3. [de] Wenn's regnet im August, regnet's Honig oder Most, || Om det regnar i augusti, regnar det honung eller must,\n4. [de] Im August riägent alle düstern Wolken nitt. || I augusti regnar inte alla mörka moln.\n5. [de] Beim ersten Regen im August erkenn' ich dich, armes Menschenkind! || Vid första regnet i augusti känner jag dig, stackars människobarn!\n6. [de] Im Sommer kalt, im Winter warm, gibt eine Ernte, dass Gott erbarm. || Kall om sommaren, varm om vintern, ger en skörd så att Gud sig förbarme.\n7. När månen hang möcke ble dä nederbörd.\n8. Efter ett skaryCnorrsken har man inom 3 dyng (dygn) oväder.\n\nDag 2027-08-19 (19 augusti, Magnus)\n1. Måns (19 Aug.) blif hemma med din såg och din skrofhöfvel — Annars blir du våt både om tröja och om stöfvel\n2. [de] Um den Ludwigstag pflegt warmes Sommerwetter gern in Regen umzuschlagen, der an acht Tage dauert. || Kring Ludvigs dag brukar varmt sommarväder gärna slå om i regn, som varar i åtta dagar.\n3. [pl] Na Bartłomieja jeleń w wodę wskoczy. || På Bartolomeus hoppar hjorten i vattnet. (hör till 20 augusti, Samuel)\n4. [de] Wenn's im August ohne Regen abgeht, das Pferd mager vor der Krippe steht. || Om augusti går utan regn, står hästen mager vid krubban.\n5. [de] August, die Kälte im Gesicht. || Augusti, kölden i ansiktet.\n6. [en] In the summer, when the sun burns more than usual, expect thunderstorms. || Om sommaren, när solen bränner mer än vanligt, vänta åskväder.\n7. Om vinden följer med solen, så får en vackert väder.\n8. När tu får see Månan på Himmelen tå märck är han bleek tå wil thet regna.\n\nDag 2027-08-20 (20 augusti, Samuel)\n1. [pl] Bartłomieja świętego dzień w jakiej zostaje porze, taką jesień bez ochyby daje. || Sådant väder som S:t Bartolomeus dag har, sådan höst ger den utan fel.\n2. [pl] Gdy na św. Bernarda ziemia twarda, zima będzie harda. || När jorden är hård på S:t Bernhard, blir vintern sträng.\n3. [pl] Po świętym Bartłomieju z łyżki deszczu ceber błota. || Efter S:t Bartolomeus blir en sked regn ett ämbar lera.\n4. [de] Am Augusto die zween letzten Tag, vnd ersten zween September betracht. Dann so die schön und fein gespürt, wird Bachus mit Trauben geziert. || Betrakta de två sista dagarna i augusti och de två första i september. Om de då märks vackra och fina, blir Backus smyckad med druvor.\n5. Men om den var slät och grå och där inte syntes till några fläckar, då blev det torka hela sommaren.\n6. [en] Lightning in summer indicates good healthy weather. || Blixt om sommaren förebådar gott, hälsosamt väder.\n7. Thet är förvthan Bedrägerij wist och sant At när Swalorne flyga på Watn Och medh sina Wingar ther vthi slå Jtt stoort Regn wij wisseligh få.\n8. Är hafvet mycket blått, blifver det sydvind; är det åter mycket mörkt, kan man vänta en brusande nordvind."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-08-13\",\n      \"order\": [7, 5, 6, 2, 3, 4, 1, 8],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-08-14\",\n      \"order\": [7, 8, 2, 6, 1, 5, 4, 3],\n      \"unfit\": [1, 4, 3]\n    },\n    {\n      \"date\": \"2027-08-15\",\n      \"order\": [1, 2, 5, 4, 3, 7, 8, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-08-16\",\n      \"order\": [8, 7, 4, 3, 5, 6, 1, 2],\n      \"unfit\": [1]\n    },\n    {\n      \"date\": \"2027-08-17\",\n      \"order\": [1, 7, 5, 4, 6, 2, 3, 8],\n      \"unfit\": [2, 8]\n    },\n    {\n      \"date\": \"2027-08-18\",\n      \"order\": [1, 7, 3, 4, 6, 8, 2, 5],\n      \"unfit\": [8, 5]\n    },\n    {\n      \"date\": \"2027-08-19\",\n      \"order\": [1, 7, 8, 2, 4, 6, 3, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-08-20\",\n      \"order\": [2, 1, 3, 7, 8, 6, 4, 5],\n      \"unfit\": [5]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3uUlcOOfOVahUP3R3c+A51MUu1tS2NVmR0et0mh1/xisjmIag9YimSKFFg0y4IFk839gZ2qmRocPTl9S0rj6Uo27Saz2T4iHK/8u4NW5/KI4E8myb0Ds4TvZ5Ms5vlZI6c5v8mNF9oysDQnLDR5C8srIhhclZ5ioOjPu3epBB8gB2U4JUsLgw93Tr818GRbUA8rFaaH3ROp6arb8M5xfaixbYpQ9Q=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3317,
+   "candidatesTokenCount": 515,
+   "totalTokenCount": 3832,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3317
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "0FQwa7qKDoviytMP8PiT-AE"
+ }
+}

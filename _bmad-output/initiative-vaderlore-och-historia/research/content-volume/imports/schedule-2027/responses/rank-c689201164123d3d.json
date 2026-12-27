@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-05-25",
+  "2027-05-26",
+  "2027-05-27",
+  "2027-05-28",
+  "2027-05-29",
+  "2027-05-30",
+  "2027-05-31",
+  "2027-06-01"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-05-25 (25 maj, Urbanus)\n1. OM Solen S. Urbani Dagh klaar skyn Tå blifwer thet Åhr noghsampt Wijn /\n2. På denna dag väntas storm och oväder.\n3. En del påstod att \" Gökdagen \" =Urbanusdagen var den tidpunkt då sådden borde vara undanstökat, ty inan Göken låtit höra sig fans ingen värme i gjorden och att så i kall jord ansågs ju vara mindre förmånligt.\n4. [de] Sanct Urban thut seine Mutter vom Ofen hocken. || Sankt Urban jagar sin mor från platsen på ugnen.\n5. [fr] Saint Urbain, Dernier marchand de vin. || S:t Urban, den siste vinhandlaren.\n6. [de] Der Mai nicht zu trocken bringt Korn und Wein, der Mai aber feucht bringt der Frauen Lein. || Maj inte för torr ger säd och vin, men maj fuktig ger kvinnornas lin.\n7. [de] In der Mitte des Mai Ist der Winter vorbei. || I mitten av maj är vintern förbi.\n8. Här: på gården finnes en håla i marken, som de gamla, sedan.. urminnes: tider \" spått \" sen, eller tidig: vår samt torr eller våt sommår. en halv; meter djup och ett par meter i diameterl är utan vatten blir det regnig väderlek, är den däremot full blir det torka.\n\nDag 2027-05-26 (26 maj, Vilhelmina)\n1. [de] Wenn es regnet am Philippitag (26. Mai), der Arme den Reichen entbehren mag. || Om det regnar på Filips dag (26 maj), kan den fattige klara sig utan den rike.\n2. Obs: Den 25te maj bär namnet \" Urban \" Då börjar 6te \" veke \"; så kornet, det tvåradiga, såddes först i 5te \" veke \". Var våren kall; så brukade de gamla säga \" Urban sist kommer sommaren visst \". (hör till 25 maj, Urbanus)\n3. [de] Wenn Urbanus gut Wetter und Vitus (15. Juni) viel Regen, So bringt's im Feld viel Segen. || Om Urbanus har gott väder och Vitus (15 juni) mycket regn, så bringar det mycket välsignelse på fältet. (hör till 25 maj, Urbanus)\n4. [de] An Urban und Pankratius der Winzer die Ernte bemessen muss. || Vid Urban och Pankratius måste vinodlaren beräkna skörden. (hör till 25 maj, Urbanus)\n5. [de] Mai kalt macht Niemand reich, || Maj kall gör ingen rik,\n6. [de] Mai warm und trocken, schad't weder Weizen noch Roggen. || Maj varm och torr skadar varken vete eller råg.\n7. [en] In May an east-lying field is worth wain and oxen ; in June, the oxen and the yoke. || I maj är en östlänt åker värd vagn och oxar; i juni oxarna och oket.\n8. 'Är det kalflekeflod, blir det rågstubbeflod', d. v. s. är det stark vårflod när Caltha palustris blommar, blir det ymnig nederbörd då rågen är skuren.\n\nDag 2027-05-27 (27 maj, Kristi lekamens dag)\n1. Bestämmer sommarens väderlek. (hör till 25 maj, Urbanus)\n2. Om ej all höstråg är i ax, så väntas hårdt år. (hör till 25 maj, Urbanus)\n3. [is] (á) Urbanus ef sól Ijómar, eikur prýða ber og blómar. || Lyser solen (på) Urbanus, bär ekarna prakt och blommar. (hör till 25 maj, Urbanus)\n4. [de] Auf Sanct Urban Ist das Korn weder gerathen, noch verdurben. || På Sankt Urban är säden varken lyckad eller fördärvad. (hör till 25 maj, Urbanus)\n5. [de] An Urban der Hirse gut gerathen kann. || På Urban kan hirsen lyckas väl. (hör till 25 maj, Urbanus)\n6. [de] Monat Mai sucht Feuer als Tausch für Brod. (ba.) || Maj månad söker eld i byte mot bröd. (ba.)\n7. [de] Der Mai – ein halbes Winterei. || Maj – ett halvt vinterägg.\n8. långa pinnar i myrstackarna så snart myrorna på våren börjat springa på stackens yta, en pinne för varje andtid; sprang myrorna kvickt till toppen av en viss pinne, blev det vackert väder den andtid som den pinnen var avsedd för.\n\nDag 2027-05-28 (28 maj)\n1. När Urbani tid är godt väder, så blir fruktbart år. (hör till 25 maj, Urbanus)\n2. Fick man bara ett gott regn Urbanus dagen var vårsädesväxten tryggad. (hör till 25 maj, Urbanus)\n3. [de] Wenn's am Urbanstage regnet, so verliert jede Aehre ein Korn. || Om det regnar på Urbansdagen, så förlorar varje ax ett korn. (hör till 25 maj, Urbanus)\n4. [de] Der Urbânus stecht mät seinje siwe Pielze vum Uven erouw und gîd iepere Kluwen. || Urbanus kliver ned från kakelugnen i sina sju pälsar och [?]. (hör till 25 maj, Urbanus)\n5. [de] Donnert's im Mai, Führt's großen Wind herbei. || Åskar det i maj, för det med sig stark vind.\n6. [de] Regen im Anfang Maien thut den Reben (Früchten) dräuen. || Regn i början av maj hotar vinrankorna (frukterna).\n7. [fr] En Mai Blé et vin naist. || I maj föds vete och vin.\n8. Fåren släpptes först på bete, de kördes ut så snart det var så stora bara fläckar, att ett får kunde stå på en sådan med alla fyra benen utan att trampa i snö.\n\nDag 2027-05-29 (29 maj)\n1. [fr] S'il pleut à la Sainte Pétronille, Les raisins deviennent grappiles, Ou tombent en guenilles. || Om det regnar på S:ta Petronilla, blir druvorna små klasar, eller faller i trasor. (hör till 31 maj, Petronella)\n2. Maj månads snö är så godt som fåragö (gödsel).\n3. På en våt maj följer en torr juni.\n4. Dagg och kyla om aftnarna bringa ett godt foderår.\n5. [de] Mai trocken, Getreide überall, || Maj torr, säd överallt,\n6. [de] Wer im Mai die Saat sieht an, kehrt heim als ein betrübter Mann; wer im Juni geht hinaus, kehrt vergnügt nach Haus. || Den som ser på säden i maj vänder hem som en bedrövad man; den som går ut i juni vänder förnöjd hem.\n7. [de] Rîf und Schnee, d' Bûaba n'im See, zîtig Chirsa n'n blüjeda Wî, isch alls einisch i eim Meja gsî. || Rimfrost och snö, pojkarna i sjön, tidiga körsbär och blommande vin, allt har en gång varit i en enda maj.\n8. Kornet var mest ömtåligt av alla sädesslag, men om det på våren hann växa till, så att det, när frosten kom, enligt de gamlas beräkning, \"stod i tre blad\", höll det vanligen stånd.\n\nDag 2027-05-30 (30 maj, Basilius)\n1. [de] Bis zum 30. Mai lege deine Winterkleider nicht ab. || Lägg inte av dina vinterkläder förrän den 30 maj.\n2. Höres Toordöön/ tecknar härdt Åhr.\n3. Åska i Maj lossar gräsroten så det, veAkr fort.\n4. Det var en viss natt på våren, som de var så rädda för frost. Frös det då skulle säden bli förstörd. Det var någon natt i maj, men jag minns inte vilken.\n5. [en] If May will be a gardener, he will not fill the granaries. || Om maj vill vara trädgårdsmästare fyller han inte sädesmagasinen.\n6. [de] Eine Maiflut That nie gut. || En majflod har aldrig gjort gott.\n7. [it] L'è chi Mag con longi dent, Pover paisan senza forment—Milan : || Här är maj med långa tänder, stackars bonde utan vete—Milano:\n8. Första stor gäddan man får på våren, skall man ta ut levern och se om det blir regnig vår eller höstsommar om huvudändan är tjock blir det mycke regn på vårsidan, men om andra är också tjock och smalt i mitten blir torr mitt sommar om den är jämn hela vägen blir hela sommaren torr.\n\nDag 2027-05-31 (31 maj, Petronella)\n1. [pl] Marja Magdalena rada płacze. || Maria Magdalena gråter gärna.\n2. Sidst i Maymånat knoppas Säden tå fulkompnas tå Knoppen/ thet är itt godt Tåkn/ betyder myckin Ollon /\n3. 7 eller 8 maj kommer göken. Om han gal på bar kvist blir det dålig gröda.\n4. En varm maj göder kyrkogården.\n5. [en] Wet May, dry July. || Våt maj, torr juli.\n6. [de] Mai warm füllt dem Jahre den Darm. || Varm maj fyller årets tarm.\n7. [it] Tempesta de Mag la ruina afface: || Oväder i maj för med sig förödelse:\n8. Får man bara med af det första åskregnet på våren, så behöfver man sedan ej frukta för torka, ty då får man med af ytterligare åskregn under sommaren.\n\nDag 2027-06-01 (1 juni, Nikodemus)\n1. Om det åskade den 1 juni, så skulle det bli ettt gott år men sommaren.skulle bli regnig och kall.\n2. Om nordlig vind blåser ofta, kan man hoppas godt år.\n3. Kommer regn i Juni blir det motsvarande snö nästa Januari.\n4. [en] If June be sunny, harvest comes early. || Är juni solig kommer skörden tidigt.\n5. [de] Bringt der Juni trockne Glut, dann geräth der Wein uns gut. || För juni med sig torr glöd, då lyckas vinet väl för oss.\n6. Om mulloxen har ljus för kropp blir det torka på försommaren men är han mörk blir det mycket regn och rusk.\n7. [en] In summer and winter there is usually an increase in relative humidity three to six hours before rain. Increasing moisture in summer indicates showery conditions and precipitation in adjacent localities. || Sommar och vinter ökar den relativa luftfuktigheten vanligen tre till sex timmar före regn. Ökande fukt på sommaren tyder på skuraktigt väder och nederbörd på närliggande orter.\n8. Ligga molnen högt, bebådar det storm;"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-05-25\",\n      \"order\": [1, 2, 4, 3, 5, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-05-26\",\n      \"order\": [1, 8, 6, 5, 7, 2, 3, 4],\n      \"unfit\": [2, 3, 4]\n    },\n    {\n      \"date\": \"2027-05-27\",\n      \"order\": [7, 6, 3, 4, 5, 1, 2, 8],\n      \"unfit\": [1, 2, 8]\n    },\n    {\n      \"date\": \"2027-05-28\",\n      \"order\": [5, 7, 6, 1, 2, 3, 4, 8],\n      \"unfit\": [1, 2, 3, 4, 8]\n    },\n    {\n      \"date\": \"2027-05-29\",\n      \"order\": [3, 2, 4, 6, 5, 7, 1, 8],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-05-30\",\n      \"order\": [1, 3, 2, 6, 5, 7, 4, 8],\n      \"unfit\": [4, 8]\n    },\n    {\n      \"date\": \"2027-05-31\",\n      \"order\": [2, 4, 5, 6, 7, 8, 1, 3],\n      \"unfit\": [1, 3]\n    },\n    {\n      \"date\": \"2027-06-01\",\n      \"order\": [1, 3, 2, 4, 5, 8, 6, 7],\n      \"unfit\": [7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3tqCXwyfUhaYAnYH3yQKPZHLkCtLXLBVTebkO0o6er4IPhCGK1Et5OZDEFIjgWF2JQ3ADjZgfrKxxcfijuEQVjUqCV0WM+NP18NRu62AD4JAXGkZOt3H6+UTjAfy+NETBjAiq8cWVuU18d/FTzVTMsnF4iYFDCCSlqBxKz63W18WYZXbdyKWwRJqOvIYnZkTNFUUkdgQTobKishFEfKhfKp6f3Db2k="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3151,
+   "candidatesTokenCount": 533,
+   "totalTokenCount": 3684,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3151
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "qVQwa9vSFO_gytMPn-CkgAY"
+ }
+}

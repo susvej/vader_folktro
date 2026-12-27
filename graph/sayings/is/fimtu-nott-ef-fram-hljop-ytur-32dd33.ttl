@@ -21,6 +21,7 @@ saying:fimtu-nott-ef-fram-hljop-ytur-32dd33
     :hasText "Fimtu nótt ef fram hljóp þytur, fram sté margur í mentum vitur;"@is ;
     :swedishText "For ett sus fram den femte natten, trädde mången fram som var vis i lärdom;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Femte natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

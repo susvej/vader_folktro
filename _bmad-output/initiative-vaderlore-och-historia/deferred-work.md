@@ -31,3 +31,7 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-sayings-corpus/tickets/story-undated-sayings-are-grouped-into-motifs-across-languages-plan.md`
   summary: A story about comments on sayings (none exists yet): explain old words and context, starting with trängeny (u06189), the root ends of the sheaves (u13910) and mouron (u11296). Also a verdict proposal for u11296 and eight sayings whose wording needs context.
   evidence: Owner's notes on the 3.5 pilot, 2026-12-26, kept in research/content-volume/owner-notes-2026-12-26.md.
+
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-website-experience/tickets/story-a-static-year-schedule-is-proposed-and-the-builder-chooses-it-plan.md`
+  summary: The lookup's fallback saying can be tied to a month, season or movable feast, not undated.
+  evidence: `fallback_sayings` sees only `:calendarDay` and `:dayName`; about 600 of the observable Swedish sayings it can pick are month, season or movable in unique-sayings.jsonl.

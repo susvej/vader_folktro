@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-11-09",
+  "2027-11-10",
+  "2027-11-11",
+  "2027-11-12",
+  "2027-11-13",
+  "2027-11-14",
+  "2027-11-15",
+  "2027-11-16"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-11-09 (9 november, Teodor)\n1. Grön Mårtensafton, hvit julafton; hvit Mårtensafton, grön julafton.\n2. \"Martin\" är det oväder. \"Brynolf\", \"Verner\" och \"Stella\" är det vinternätter. (hör till 10 november, Martin Luther)\n3. [pl] Wiatr od południa w wigilję świętego Marcina, pewnie będzie lekka zima. || Vind från söder på S:t Mårtens afton, så blir vintern säkert lätt. (hör till 10 november, Martin Luther)\n4. [de] Am Tage Allerheiligen kleiden sich die Grossen warm, an Sanct-Martin thut es Gross und Klein. || På allhelgonadagen klär sig de stora varmt, på S:t Mårten gör det stora och små. (hör till 10 november, Martin Luther)\n5. [en] Many gnats in spring indicate that the autumn will be warm. || Mycket mygg om våren tyder på att hösten blir varm.\n6. Ôm dä röner i björkera blir dä strax govär.\n7. När hunden tjuter, så blir det oväder.\n8. När kråkorna sitta i mängd på gärdesgårdarna och se sömniga ut, så blir det mycket regn.\n\nDag 2027-11-10 (10 november, Martin Luther)\n1. bröstbenet i Mårten gås är brunt, så betyder det mer snö än köld, är det åter vitt - mer köld än snö.\n2. Om tre sandkorn frysa tillhopa natten mellan Mårtensdagarne, blir det sträng vinter.\n3. Är unggåsens bröstben i steken den dagen hvitt, blir vintern len med litet snö, men om det är rödt, blir vintern sträng med mycket köld och snö.\n4. [de] Wenn am Martinstage die Sonne hinter Wolken untergeht, verkaufe das Brot und behalte die Kuh; wenn sie aber klar untergeht, so verkaufe die Kuh und behalte das Heu. || Går solen på Mårtensdagen ned bakom moln, sälj brödet och behåll kon; men går hon ned klar, så sälj kon och behåll höet.\n5. [et] Märt matab, Kadri katab, Andres arutab, Nigulas nēdab || Mårten täcker över, Katarina täcker, Andreas sprättar upp, Nikolaus nitar.\n6. När hon kom upp, så blev det något styggt väder.\n7. När solen 'dofvar' efter regn, kommer mera.\n8. När lommen flyger mot Vettern, blir det torka.\n\nDag 2027-11-11 (11 november, Mårten biskop)\n1. Är dagen klar, så blir vintern sträng.\n2. [da] Vinteren siger: „Hellemisse (ɔ: Allehelgens Dag, 1ste Novbr.) maa du mig vente; Mortensmisse (ɔ: Mortens Dag, 11te November), om jeg tør; kommer jeg end ikke før, saa kommer jeg St. Karens (egl. Katrines) Dag, (25de November), og lægger mig for din Dør. 2, 6. || Vintern säger: ”Helgonmäss (d.v.s. alla helgons dag, 1 november) får du vänta mig; Mårtensmäss (d.v.s. Mårtensdagen, 11 november), om jag vågar; kommer jag ändå inte förr, så kommer jag S:t Karins (egentligen Katarinas) dag (25 november), och lägger mig för din dörr. 2, 6.\n3. [en] If it is at Martin (November 11th) fair, dry, and cold, the cold in winter will not last long. || Om det på Mårtensdagen (11 november) är vackert, torrt och kallt varar inte kylan länge på vintern.\n4. [de] Wenn am Martinitage die Wagengeleise vom Wasser überlaufen, so laufen im Herbst die Zuber von Wein über || Om hjulspåren svämmar över av vatten på Mårtensdagen, så svämmar karen över av vin om hösten\n5. [de] Der St. Martinssommer dauert drei Tage und ein Bischen, || S:t Mårtens sommar varar tre dagar och en liten bit,\n6. Om man ser likasom en eldpelare i närheten av solen – de gamle kalla den för solulv – blir en lång torkperiod.\n7. \"Pålarna\" rustar – då blir det dåligt väder en bra tid.\n8. Det är bättre, att det regnar första veckan, ty då växer gräset längre, och säden växer duktigare hemma och giver mycket foder.\n\nDag 2027-11-12 (12 november)\n1. [is] Ef rignir þann tíma, sem sjöstjörnur gánga undir morguninn um Marteinsmessu (11. Nov.), kemur vor seint. En rigni ekki, veit á gróöursamt og gott vor. || Om det regnar vid den tid då sjustjärnan går ned på morgonen kring Mårtensmässan (11 nov.), kommer våren sent. Men regnar det inte, betyder det en grönskande och god vår. (hör till 11 november, Mårten biskop)\n2. [de] Ist's um Martini trüb, Wird der Winter auch nicht lieb; || Är det mulet kring Mårtensdagen, blir vintern inte heller ljuv; (hör till 11 november, Mårten biskop)\n3. [pl] Gdy św. Marcin na białym koniu przyjedzie, zima będzie lekka, a jeżeli na czarnym, to ostra. || När S:t Mårten kommer på en vit häst, blir vintern lätt, men kommer han på en svart, blir den sträng. (hör till 11 november, Mårten biskop)\n4. [en] Wind north-west at Martinmas, severe winter to come. || Nordvästlig vind på Mårtensdagen, sträng vinter att vänta. (hör till 11 november, Mårten biskop)\n5. [en] Fall-bugs begin to chirp six weeks before a frost in the fall. || Höstsyrsorna börjar spela sex veckor före frosten om hösten.\n6. Täta Stjernskott betyder altid blåst.\n7. himlen öfverdrages med lätta moln\n8. Blåste det i tre dagar, blev det regn.\n\nDag 2027-11-13 (13 november, Kristian)\n1. [it] 'A Sant Omobù Töc i strass i sa de bu || På S:t Homobonus är alla trasor bra\n2. [en] If the wind is in the southwest at Martinmas, it keeps there until Candlemas. (French.) || Om vinden är sydvästlig på Mårtensdagen håller den sig där till Kyndelsmäss. (Franskt.) (hör till 11 november, Mårten biskop)\n3. [de] Wenn Martini Regen fällt, Ist's mit dem Weizen schlecht bestellt; || Faller regn på Mårtensdagen, är det illa ställt med vetet; (hör till 11 november, Mårten biskop)\n4. [fr] La pleine lune à la Saint Martin donne abondance de neige. || Fullmåne på Mårtensdagen ger överflöd av snö. (hör till 11 november, Mårten biskop)\n5. [pl] Liście padają, drogę ścielają dla Marcina, wiatr je ścina. || Löven faller, de bäddar vägen för Mårten, vinden fäller dem. (hör till 11 november, Mårten biskop)\n6. Går solen ned röd, blir det storm följande dag.\n7. Snösparfven bådar stark köld och ymnig snö.\n8. Sådan väderleken är tre dagar efter det en solring synts, sådan blir den i tre veckor.\n\nDag 2027-11-14 (14 november)\n1. Thet hafwer och the Gamble i stoor acht At när S. Martens Dagh kommer på een Fredagh. Thet samma åhr skal Fodret litet förslå. (hör till 11 november, Mårten biskop)\n2. [de] Giebt's vor Martini starken Frost, so wird der Winter gelind; || Blir det sträng frost före Mårtensdagen, så blir vintern mild; (hör till 11 november, Mårten biskop)\n3. [en] If the leaves of the trees and grape vines do not fall before Martin's Day, a cold winter may be expected. || Om löven på träden och vinrankorna inte fallit före Mårtensdagen kan man vänta en kall vinter. (hör till 11 november, Mårten biskop)\n4. [de] Ist's Brustbein der Martinsgans braun, So wirst du viel Kälte schauen Ist es aber weiß, Viel Schnee und Eis. || Är bröstbenet på mårtensgåsen brunt, så får du se mycket kyla; men är det vitt, mycket snö och is. (hör till 11 november, Mårten biskop)\n5. [en] 'Tween Martinmas and Yule Water's wine in every pool. || Mellan Mårtensdagen och jul är vattnet vin i varje pöl. (hör till 11 november, Mårten biskop)\n6. bäddar under sig vid nedgången\n7. När göken tyr sig till husen, blir det regn.\n8. \"Det blir annat väder\", sa' pappa, \"för sjöjungfrun har varit ute i dag\".\n\nDag 2027-11-15 (15 november)\n1. Om november har torr väderlek utan frost, så betyder det mera snö än köld under vintern.\n2. [en] If there's ice in November that will bear a duck, There'll be nothing after but sludge and muck. || Om det i november är is som bär en anka, / blir det sedan inget annat än slask och smuts.\n3. [en] Flowers in bloom late in autumn indicate a bad winter. || Blommor i blom sent på hösten förebådar en dålig vinter.\n4. [de] Je mehr Schnee im November fällt, um so fruchtbringender wird das Feld. || Ju mer snö som faller i november, desto mer fruktbärande blir fältet.\n5. [de] Viel Gewitter im Herbst bringen viel Schnee im März und ein gutes Kornjahr; || Många åskväder på hösten för med sig mycket snö i mars och ett gott sädesår;\n6. Många stjärnor och små, sydeli vind det skolen I få.\n7. om renbågen efter kl: 6. på kvällen stod högre än solen, så blev det regn påföljande dag.\n8. Gå stjernorna mörka neder, betyder det blid vinter och 'slagg', men gå de klara neder, blifver en klar och kall vinter.\n\nDag 2027-11-16 (16 november, Edmund)\n1. Om det snöar på Gallusdagen som är den 16 november blir det frostår.\n2. [en] As November, so the following March. || Som november, så den följande mars.\n3. [de] Wenn der November regnet und frostet, Dies der Saat das Leben kostet; || Om det regnar och fryser i november, kostar det sådden livet;\n4. [fr] Quand en Novembre il a tonné L'hiver est avorté. || När det har åskat i november, är vintern avbruten i förtid.\n5. [en] A wet fall indicates a cold and early winter. || En våt höst förebådar en kall och tidig vinter.\n6. Svarta vågar i sjön likaså [bådar regn]\n7. Smet di iväg utan att kackla då blev det ett svårt och dåligt år, med torka och missväxt på maderna.\n8. Att det blir fint väder när svalorna flyger högt"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-11-09\",\n      \"order\": [1, 3, 4, 2, 7, 8, 6, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-11-10\",\n      \"order\": [3, 1, 2, 4, 5, 7, 8, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-11-11\",\n      \"order\": [1, 3, 2, 4, 5, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-11-12\",\n      \"order\": [2, 4, 3, 1, 6, 8, 5, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-11-13\",\n      \"order\": [6, 7, 8, 2, 4, 3, 1, 5],\n      \"unfit\": [1, 5]\n    },\n    {\n      \"date\": \"2027-11-14\",\n      \"order\": [4, 5, 1, 2, 3, 7, 8, 6],\n      \"unfit\": [2, 3, 6, 7, 8]\n    },\n    {\n      \"date\": \"2027-11-15\",\n      \"order\": [1, 2, 4, 8, 6, 3, 5, 7],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-11-16\",\n      \"order\": [1, 2, 3, 4, 5, 6, 8, 7],\n      \"unfit\": [6, 7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vdLDB+0SPUUrppf0kQt+awsSpDabqUaYEZ3rlUPS5xwuzgxN5GxofJvdZF4Uh+aJ3o4s8KMHkD+cVAtCDVBT/Pwpln+wAqCrp6xiEH8vNqyjkQyM5jLbBdTUDz09AKgXyXuuXVcHfIh7rTYBqxKc4TmtBmPsp0yfj+EqpjvqNb25vzVx7RPzJ7LqXoUNaCtLYqDyvykvBf8MKI2k0PcgsNxVAbdtk="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3257,
+   "candidatesTokenCount": 516,
+   "totalTokenCount": 3773,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3257
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "-VQwa_WlKrak5NoPvYCCyQU"
+ }
+}

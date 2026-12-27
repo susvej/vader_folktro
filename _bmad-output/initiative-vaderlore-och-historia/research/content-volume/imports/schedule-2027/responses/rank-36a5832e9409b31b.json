@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-08-29",
+  "2027-08-30",
+  "2027-08-31",
+  "2027-09-01",
+  "2027-09-02",
+  "2027-09-03",
+  "2027-09-04",
+  "2027-09-05"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-08-29 (29 augusti)\n1. [de] Das Wetter vom Egidientag Hält bis zu Sanct Michaelis (29. September) nach; || Vädret från Egidiusdagen håller i sig till Sankt Mikael (29 september); (hör till 1 september, Egidius)\n2. Nordanvinden i denna månad medför stadig väderlek.\n3. [en] As August, so the next February. || Som augusti, så nästa februari.\n4. [de] Der erste Regen im August trägt einen Sack mit Flöhen und einen Sack mit Mücken davon, || Det första regnet i augusti bär bort en säck med loppor och en säck med mygg,\n5. Solrök om sommaren bådar sträng vinter.\n6. [en] When the Great Bear is on this side of the North Pole, the summer is dry ; if he gets on the other side, the summer is wet, especially if he be then in conjunction with Venus and Jupiter. || När Stora björnen står på denna sida om nordpolen blir sommaren torr; kommer han på andra sidan blir sommaren våt, särskilt om han då står i konjunktion med Venus och Jupiter.\n7. Om det blev en svart ring kring glöden i spisen blev det len.\n8. Trindsnö måste antingen höljas eller sköljas. (D. v. s. har med sig mera nederbörd.)\n\nDag 2027-08-30 (30 augusti)\n1. [no] Er Yrjansdagen turr, verd det vandt um Kvernavatn. || Är Görans dag torr, blir det knappt med kvarnvatten. (hör till 1 september, Egidius)\n2. som alltid förutspådde vinterns väderlek efter vintergatans utseende i augusti.\n3. [en] In the Mississippi Valley, when fogs occur in August, expect fever and ague in the following fall. || När det är dimmor i augusti i Mississippidalen, vänta feber och frossa följande höst.\n4. [de] Wenn es im August regnet, lege dein Geld nicht in Most an. || Om det regnar i augusti, sätt inte dina pengar i must.\n5. När ålarna icke gå eller ock gå högst obetydligt till om våren, vänta de en flod efter midsommar, d. v. s. våt sommar.\n6. [en] On a summer evening, though the weather may be in an unsettled and rainy state, he (the robin) sometimes takes his stand on the topmost twig or on the housetop singing cheerfully and sweetly. When this is observed, it is an unerring promise of succeeding fine days. Sometimes, though the atmosphere is dry and warm, he may be seen melancholy, chirping and brooding in a bush, or low in a hedge : this promises the reverse of his merry lay and exalted station. || En sommarkväll, fast vädret kan vara ostadigt och regnigt, ställer han (rödhaken) sig ibland på den översta kvisten eller på hustaket och sjunger glatt och ljuvt. När man ser detta är det ett osvikligt löfte om att vackra dagar följer. Ibland, fast luften är torr och varm, kan man se honom dyster, kvittrande och grubblande i en buske eller lågt i en häck: detta lovar motsatsen till hans glada visa och upphöjda plats.\n7. Om björklövet blev som skilling stort, innan mörten lekt, då lekte han på djupt vatten, och då hade man att vänta kall sommar.\n8. Om katten lägger sig att sova på huvudet så blir det oväder.\n\nDag 2027-08-31 (31 augusti)\n1. [de] Wie der Hirsch zu Aegidi in die Brunst tritt, so tritt er (zu Michaeli) wieder heraus; || Som hjorten går in i brunsten till Egidius, så går han ut ur den igen (till Mikaelsdagen); (hör till 1 september, Egidius)\n2. Den visar sig hälst i Aug: under vackra Kvällar ö nätter, och Fenomenet varslar om för stunden varande godt åker väder.\n3. [en] The number of August fogs indicate the number of winter mists. || Antalet dimmor i augusti visar antalet dimmor under vintern.\n4. [en] Late in August, however, after a period of frequent thunderstorms, cirro-stratus and alto-stratus appear in advance of approaching tropical storms and can usually be relied upon as forerunners of rain. || Sent i augusti, däremot, efter en period med täta åskväder, visar sig cirrostratus och altostratus före annalkande tropiska stormar och kan vanligen litas på som förelöpare till regn.\n5. \"Gal göken från bar kvist, så blir sommaren torr förvisst.\"\n6. [en] In summer we apprehend a future storm when we see little black, loose clouds lower than the rest, wandering to and fro when at sunrise we see several clouds gather in the west; and, on the other hand, if these clouds disperse, it speaks fair weather. || På sommaren befarar vi en kommande storm när vi ser små svarta, lösa moln lägre än de övriga, som vandrar hit och dit, när vi vid soluppgången ser flera moln samlas i väster; och om dessa moln å andra sidan skingras, betyder det vackert väder.\n7. Då 'äjeln' vinner på löfven kommer frost att skada grödan; men då löfven vinna, blir godt år.\n8. Den dag man får se fyra åskor, en i hvarje väderstreck på himmelen, är det den yttersta dagen.\n\nDag 2027-09-01 (1 september, Egidius)\n1. Sådant väder det är 1 sept.\n2. [en] The Russians calls this day \"The carrier-away of summer.\" || Ryssarna kallar denna dag ”Den som bär bort sommaren”.\n3. September:höstmånad en vacker höst en underlig vinter.\n4. [de] Viel Eicheln im September, Viel Schnee im December; || Mycket ollon i september, mycket snö i december;\n5. Om äppelträden fick blommor på hösten väntade man ingen köld före jul.\n6. [fr] Brouillard qui s'élève en automne présage le beau temps : Brouillard qui remonte en été annonce la pluie. || Dimma som stiger om hösten bådar vackert väder: dimma som stiger om sommaren bådar regn.\n7. Följer kråkan i hack och häl efter skördemännen, spår hon regn.\n8. När 'Buuns oxe' går till Vettern och dricker, blir det vackert väder.\n\nDag 2027-09-02 (2 september)\n1. Klart och torrt väder ger godt väder i fyra veckor. (hör till 1 september, Egidius)\n2. [de] Wenn Sanct Aegidius bläst in's Horn, So heißt es: Bauer, säe dein Korn. || När Sankt Egidius blåser i hornet, så heter det: bonde, så din säd. (hör till 1 september, Egidius)\n3. Våt september gör torr oktober.\n4. [de] Was der September nicht kocht und brät, dann an der Traube nicht geräth. || Vad september inte kokar och steker, det lyckas inte på druvan.\n5. Om haren skafver barken högt på träd om hösten, item om han gör vissa vägar tidigt, så faller mycken snö.\n6. [en] in autumn low, moderately or fast moving stratus, dark colored, and of dense texture, forerun rain. || om hösten är låg, måttligt eller snabbt rörlig stratus, mörkfärgad och av tät struktur, förelöpare till regn.\n7. Dröjde det att få säden skuren, måste, för att i möjligaste mån riskera spillsäd, söka skära säden vid fuktig väderlek.\n8. Stadig kyla och klart väder efter nyår bådade varmt och torrt efter midsommar.\n\nDag 2027-09-03 (3 september)\n1. Klart och torrt väder bådar god bergning. (hör till 1 september, Egidius)\n2. [de] Semintag, Altweibersommer, || Semjondagen, brittsommar, (hör till 1 september, Egidius)\n3. Min gumma kan se på ett ungefär på vintergatan hurdant vädret kommer att bli under vintern.\n4. [fr] Lorsque beaucoup d'étoiles filent en Septembre, Les tonneaux sont alors trop petits en Novembre. || När många stjärnor faller i september, blir tunnorna för små i november.\n5. Tidig fogelflyttning, tidig vinter.\n6. [de] Ebenso schließt man auf einen harten Winter, wenn die Mäuse im Herbst hoch aufwerfen, also tief graben || Likaså sluter man sig till en hård vinter om sorkarna kastar upp högt om hösten, alltså gräver djupt\n7. om det är ring kring månen blir det snö i morgon\n8. Om det har drypt av taken, har det sku blivit en vacker vår.\n\nDag 2027-09-04 (4 september)\n1. Innan första september skars dock säden för att undgå den förr tidigt ankommande frosten. (hör till 1 september, Egidius)\n2. Oväder i september betyder mycket snö i februari och mars samt ett godt sädesår.\n3. Brukade bli blåst och storm framåt mitten av september.\n4. [en] The first great aurora, after a long tract of fine weather in September or beginning of October, is followed on the second day, and not till the second day about one o'clock, on the east coast, and about eleven o'clock in Nithsdale, by a great storm ; the next day after the aurora is fine weather. || Det första stora norrskenet efter en lång period av vackert väder i september eller början av oktober följs på andra dagen, och inte förrän på andra dagen omkring klockan ett på östkusten och omkring klockan elva i Nithsdale, av en stor storm; dagen efter norrskenet är det vackert väder.\n5. Om ljungen börjar sin blomning i toppen, så blir tidig höst, hvarföre sådden bör påskyndas.\n6. [en] Early falling leaves indicate an early fall. || Tidigt fallande löv förebådar en tidig höst.\n7. Förmiddagsny är skarpa ny.\n8. Rik rimfrost spår rik gröda.\n\nDag 2027-09-05 (5 september)\n1. [nl] Op Maria's geboort Trekken de zwaluwen voort. || Vid Marie födelse drar svalorna bort. (hör till 8 september, Mormässa)\n2. [de] Wird Marien-Geburt gesäet, Ist's nicht zu früh und nicht zu spät. || Sås det på Marie födelse, är det varken för tidigt eller för sent. (hör till 8 september, Mormässa)\n3. Det var under havreskörden någon gång i september som de gamla trodde på vackert väder några dagar, (björntorkan) enligt gammal tro skulle då björnen torka mossan till sitt ide.\n4. [en] A pleasant autumn and a mild winter will cause the leaves to fall next September. || En behaglig höst och en mild vinter får löven att falla nästa september.\n5. På \"miltra\" /av svin/ spådde di väderleken. Om den var tjock över allt så skulle en få en sträng vinter.\n6. [de] giebt es besonders viel Disteln von der großköpfigen Sorte, so verheißt dies einen schönen Herbst || finns det särskilt många tistlar av den storhövdade sorten, så utlovar detta en vacker höst\n7. kommer hastigt moln på klar himmel, följer snart oväder.\n8. Väntas omslag i väderleken blir det också omslag i mitt känsloliv."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-08-29\",\n      \"order\": [2, 3, 4, 5, 1, 6, 7, 8],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-08-30\",\n      \"order\": [4, 8, 1, 6, 2, 3, 5, 7],\n      \"unfit\": [2, 3, 5, 7]\n    },\n    {\n      \"date\": \"2027-08-31\",\n      \"order\": [3, 4, 1, 6, 7, 2, 5, 8],\n      \"unfit\": [2, 5, 8]\n    },\n    {\n      \"date\": \"2027-09-01\",\n      \"order\": [4, 3, 5, 6, 7, 2, 8, 1],\n      \"unfit\": [8, 1]\n    },\n    {\n      \"date\": \"2027-09-02\",\n      \"order\": [3, 4, 5, 6, 1, 2, 7, 8],\n      \"unfit\": [7, 8]\n    },\n    {\n      \"date\": \"2027-09-03\",\n      \"order\": [5, 4, 6, 7, 1, 3, 2, 8],\n      \"unfit\": [3, 2, 8]\n    },\n    {\n      \"date\": \"2027-09-04\",\n      \"order\": [2, 5, 6, 8, 7, 3, 4, 1],\n      \"unfit\": [1]\n    },\n    {\n      \"date\": \"2027-09-05\",\n      \"order\": [6, 7, 3, 5, 4, 1, 2, 8],\n      \"unfit\": [8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3tvJIsA5nVZE/CT837tl6dLEDCKehIerGJQJ0sii/jbuzH4JTluUpQFjtIuc03u31gClvUWVWgLDg025/gNEbjKo/DJSFRsrGrAesqEUQvJGJhCzlwqHKW8+SERzGWj9KEG2Y9x+vxX6ZaJQoorvJHyfmVdw2JbPY0nS6WjmzEyfOzMtFc16KVgUHezEt7iDfQarRiIbJAMZHBvtLb4U0FBjW8EAq4="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3266,
+   "candidatesTokenCount": 530,
+   "totalTokenCount": 3796,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3266
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "2FQwa9irINvFxdIPrI3OoAQ"
+ }
+}

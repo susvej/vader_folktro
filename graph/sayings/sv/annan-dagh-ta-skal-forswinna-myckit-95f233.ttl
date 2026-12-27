@@ -18,6 +18,7 @@ saying:annan-dagh-ta-skal-forswinna-myckit-95f233
     a :Saying ;
     :hasID "annan-dagh-ta-skal-forswinna-myckit-95f233"^^xsd:token ;
     :hasText "Annan Dagh. Tå skal förswinna myckit Guld Och skal man blifwa Kornet huld."@sv ;
+    :hasSayingComment "Andra dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

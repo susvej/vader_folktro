@@ -21,6 +21,7 @@ saying:sjottu-nott-ef-sendist-bylur-saelu-eb68ab
     :hasText "sjöttu nótt ef sendist bylur, sælu gæða jörð ei hylur;"@is ;
     :swedishText "sänds ett snöoväder den sjätte natten, döljer jorden inte lyckans goda;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Sjätte natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "snow"@en ;
     :observable true ;

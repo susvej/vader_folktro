@@ -21,6 +21,7 @@ saying:den-xij-tag-so-wirt-vil-4031b9
     :hasText "Den.xij.tag/so wirt vil kriegs vnd streits"@de ;
     :swedishText "Den tolfte dagen: då blir det mycket krig och strid"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tolfte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

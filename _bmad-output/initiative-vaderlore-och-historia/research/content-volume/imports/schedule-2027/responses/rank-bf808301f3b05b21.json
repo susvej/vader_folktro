@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-09-06",
+  "2027-09-07",
+  "2027-09-08",
+  "2027-09-09",
+  "2027-09-10",
+  "2027-09-11",
+  "2027-09-12",
+  "2027-09-13"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-09-06 (6 september)\n1. [de] Wie es zu Mariä Geburt ist, so soll es noch acht Wochen sein. || Som det är på Marie födelse, så ska det vara ännu åtta veckor. (hör till 8 september, Mormässa)\n2. [de] für den Tag angesehen, an welchem die Lerchen fortziehen || ansedd som den dag då lärkorna drar bort (hör till 9 september, Augusta)\n3. [is] Ef skógarlauf falla seint í þessum mánuði, veit á hart. || Om skogslöven faller sent i denna månad, betyder det hårda tider.\n4. [fr] Septembre est le mai d'automne. || September är höstens maj.\n5. När åskan gick sent på hösten, påstod de gamle, att det skulle bli en mild vinter.\n6. [de] Wenn's friert, merkt auch der Esel, dass der Sommer zu Ende ist. || När det fryser märker också åsnan att sommaren är slut.\n7. Grät Spåstina bl det regn\n8. Men är den mulenJoch faller snö Så blir det hunger och mycken död.\n\nDag 2027-09-07 (7 september)\n1. [de] Acht Tage vor, acht Tage nach Mariä Geburt fängt der Herbst an. || Åtta dagar före, åtta dagar efter Marie födelse börjar hösten. (hör till 8 september, Mormässa)\n2. Dimma om aftonen betyder regn om natten.\n3. [is] Eins og viðrar þann dag, sem sól geingur fyrir metaskálum (Libra), og næsta dag og nótt eptir, svo mun optast viðra í Martius, Aprilis og Maius. || Såsom vädret är den dag då solen går in i vågskålarna (Vågen), och nästa dag och natt efter, så blir vädret oftast i mars, april och maj.\n4. [de] Was Juli und August nicht gerathen, Das läßt der September ungebraten. || Det som juli och augusti inte fått att lyckas, det lämnar september ostekt.\n5. Då orren först låter höra sig på eftersommaren derifrån får man räkna 7 veckor till första snön kommer\n6. [de] Zieh'n die wilden Gänse fort, ist auch der Altweibersommer zu Ende, || Drar vildgässen bort, är också brittsommaren slut,\n7. Sen igen om morgonen börjas med östlig vind, så blir det regn från väster\n8. När mycket nordanväder blåser, så blir året fruktbart.\n\nDag 2027-09-08 (8 september, Mormässa)\n1. [de] Wie das Wetter an Mariä Geburt, so soll es vier Wochen bleiben. || Som vädret är på Marie födelse, så ska det förbli i fyra veckor.\n2. [de] Um Marien-Geburt muß der Taback fort. || Kring Marie födelse måste tobaken bort.\n3. [is] Smátt og krínglótt hagl í þessum mánuði, merkir lángvaranlegan kulda; bleiki-hagl merkir lin. || Smått och runt hagel i denna månad betyder långvarig kyla; blekt hagel betyder mildväder.\n4. [de] September trägt die Brücken fort, oder trocknet die Brunnen ein. || September bär bort broarna eller torkar ut brunnarna.\n5. När orren spelar om efterhösten, väntar han väta, och likaså musvråken, om han flyger ned mellan buskarna.\n6. [de] Wenn der Storch die Erbsstoppel sieht, jagt er die Jungen vom Nest. || När storken ser ärtstubben, jagar han ungarna ur boet.\n7. Bin hålla sig inne när de pläga draga eller ej flyga långt från kupan;\n8. Moln kring om Jordbrynen lika åtskilliga bergklippor, gifva antingen blåst ur sig, eller i sig.\n\nDag 2027-09-09 (9 september, Augusta)\n1. [de] Regen am Sanct Gorgonstag, Den ganzen Herbst es regnen mag. || Regn på Sankt Gorgonius dag, hela hösten må det regna.\n2. [de] Ist Gorgon schön, So wird man vierzig schöne Tage sehen, || Är Gorgonius vacker, så får man se fyrtio vackra dagar,\n3. [de] Der Septembermond läßt sieben Monde errathen, || Septembermånen låter en gissa sju månader,\n4. [de] Im September lass mit Melonen und Leinwandhosen dich verschonen. || I september skona dig från meloner och linnebyxor.\n5. Är det mycket spindelväv på buskarna på hösten, så säger de att \"räven bryggt,\" då skall det bli vackert väder.\n6. [en] If in autumn the flies repair unto their winter quarters, it presages frosty mornings, cold storms, and the approach of winter. || Om flugorna på hösten drar sig till sina vinterkvarter förebådar det frostiga morgnar, kalla stormar och vinterns ankomst.\n7. mötes af moln, som dela sig i söder och norr om den\n8. Om man nattetid ror på sjön och månljuset tyckes gnistra mot årbladen, så är regn i antågande.\n\nDag 2027-09-10 (10 september)\n1. [it] Se piove da San Gorgon, Sete brentane e un brentanon || Om det regnar på S:t Gorgonius, sju översvämningar och en stor översvämning (hör till 9 september, Augusta)\n2. Oväder i septembers senare hälft påföljes nästan alltid af starka stormar.\n3. [en] Heavy September rains bring drought. || Kraftiga septemberregn för med sig torka.\n4. [en] September, blow soft, Till the fruit's in the loft. || September, blås milt, tills frukten är på loftet.\n5. Om vintergatan är glas på hösten, blir det liten nederbörd under vintern.\n6. [de] Herbstanfang deutet das Wetter für den ganzen Herbst an, || Höstens början anger vädret för hela hösten,\n7. Fredagen bestämmer kommande veckas väder.\n8. Sådant väder som det var då, sådant skulle det bli på juldagen.\n\nDag 2027-09-11 (11 september, Protus)\n1. [de] Regnet es am Paphnutiustage nicht, so folgt ein trockener Herbst. || Regnar det inte på Pafnutius dag, så följer en torr höst.\n2. Är det en regnig sommar har man ändå att beräkna en vacker september.\n3. [en] As September, so the coming March. || Som september, så den kommande mars.\n4. [en] When September has been rainy, the following May is generally dry; and when May is dry, the following September is apt to be wet. || När september har varit regnig blir följande maj i allmänhet torr; och när maj är torr blir följande september gärna våt.\n5. I Ede i allmänhet ingen frost på åkrarna förrän sjön frös, och detta e skedde ej förrän långt inpå hösten.\n6. [en] Sycamore tree peeling off white in the fall, indicates a cold winter. || Platan som flagnar vitt på hösten förebådar en kall vinter.\n7. stormen eller ovädret kommer från det håll, hvaråt ringen öppnar sig\n8. Niondedagens snö, ger nio veckors snö.\n\nDag 2027-09-12 (12 september)\n1. [de] Regnet's an Sanct Gorgonstag, Geht die Saat verloren bis auf den Sack. || Regnar det på Sankt Gorgonius dag, går sådden förlorad ända ner till säcken. (hör till 9 september, Augusta)\n2. [de] Regnet es an St. Gorgon, Ist der Oktober ein Dämon, || Regnar det på S:t Gorgonius, är oktober en demon, (hör till 9 september, Augusta)\n3. [en] If the storms in September clear off warm, all the storms of the following winter will be warm. || Om stormarna i september klarnar upp varmt blir alla stormar den följande vintern varma.\n4. [de] Wenn Septemberregen den Winzer trifft, So ist er schlecht wie Gift; || När septemberregn träffar vinodlaren, så är det dåligt som gift;\n5. När kornblikera (= kornblixt) böjer å syns om hösten, bruker haven å mognes fort.\n6. [de] Uff e länge milde Herbst chumt e länge ruche Früelig. || På en lång mild höst kommer en lång bister vår.\n7. andra duger inte att spå väder i.\n8. Kall nola betyder, att en får ruskväder.\n\nDag 2027-09-13 (13 september)\n1. [en] If dry be the buck’s horn On Holyroad morn, ’Tis worth a vest of gold; But if wet it be seen Ere Holyroad e’en, Bad harvest is foretold. || Är bockens horn torrt på korsmässomorgonen, är det värt en väst av guld; men ses det vått före korsmässoafton, förutsägs dålig skörd. (hör till 14 september, Korsmässa)\n2. September-Blir det mycke regn i septemberykomme=yeken snö i Februari följande år.\n3. [de] Wie das Wetter in der ersten Hälfte des September ist, so bleibt es gemeiniglich den ganzen Herbst; || Som vädret är under första hälften av september, så förblir det vanligen hela hösten;\n4. [pl] Wrześniowa słota: miarka deszczu, korzec błota. || Septemberregnväder: ett mått regn, en skäppa lera.\n5. fallde det snö första gången i lorten ofrusen mark, då blev det så hela vintern\n6. [de] Baumblüthen im Spätherbst deuten auf ein gutes Jahr || Trädblom på senhösten bådar ett gott år\n7. föregående dags iaktagelse på väderleksmärken iaktogs, såsom målnväggar uppskutande i oresonten … väntades regn.\n8. När ej all talgen smälter lika, utan det på en sida blir en pyramid, som krusar och kröker sig, så blir köld."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-09-06\",\n      \"order\": [3, 4, 5, 1, 2, 6, 7, 8],\n      \"unfit\": [6, 7, 8]\n    },\n    {\n      \"date\": \"2027-09-07\",\n      \"order\": [1, 2, 4, 5, 6, 3, 8, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-09-08\",\n      \"order\": [1, 2, 4, 3, 5, 6, 8, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-09-09\",\n      \"order\": [1, 2, 5, 3, 6, 8, 4, 7],\n      \"unfit\": [4, 7]\n    },\n    {\n      \"date\": \"2027-09-10\",\n      \"order\": [4, 3, 6, 5, 2, 7, 1, 8],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-09-11\",\n      \"order\": [1, 2, 3, 4, 6, 5, 7, 8],\n      \"unfit\": [5, 7, 8]\n    },\n    {\n      \"date\": \"2027-09-12\",\n      \"order\": [3, 5, 6, 4, 8, 1, 2, 7],\n      \"unfit\": [1, 2, 7]\n    },\n    {\n      \"date\": \"2027-09-13\",\n      \"order\": [1, 3, 4, 2, 6, 8, 5, 7],\n      \"unfit\": [5, 7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3unFkUkVFyzQvYdS8b8NGIX7WymgaMjKouGoq+GX6jMicKwBlZGpz2EILoEG/LSZ/JgWHYqSFxkvntmXjV0+0b63EfVZ+fnfVLV0yhRnz6u4hhabsAdJHnH/lFgF2ooY+ooEVU4HuP9vqODE9hNP1lFk9+jpdK3cY49FivsDO916a9IUICAXb1TOR6Kt/UpYujzBAG5SfE257gyqPh79ritNoNj7KM="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2902,
+   "candidatesTokenCount": 527,
+   "totalTokenCount": 3429,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2902
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "3FQwa6n3GrOrxdIP656P4Ak"
+ }
+}

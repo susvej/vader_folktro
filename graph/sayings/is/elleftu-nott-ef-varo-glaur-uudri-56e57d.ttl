@@ -21,6 +21,7 @@ saying:elleftu-nott-ef-varo-glaur-uudri-56e57d
     :hasText "elleftu nótt ef varö glaður, uudri niður deyr fénaður;"@is ;
     :swedishText "blev den elfte natten glad [?], dör boskapen ned [?];"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Elfte natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

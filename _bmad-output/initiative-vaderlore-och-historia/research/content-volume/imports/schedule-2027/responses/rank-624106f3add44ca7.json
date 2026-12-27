@@ -1,0 +1,101 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-02-25",
+  "2027-02-26",
+  "2027-02-27",
+  "2027-02-28"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-02-25 (25 februari, Victorianus)\n1. [en] St. Matthew breaks the ice; if he finds none he’ll make some. || S:t Mattias bryter isen; finner han ingen, så gör han någon.\n2. [en] If it freezes on Saint Matthew’s day, it will freeze for a month together. || Om det fryser på Matteus dag fryser det en hel månad i sträck.\n3. [de] St. Mathias schickt Saft in den Baum, || S:t Mattias skickar sav in i trädet,\n4. [de] Ist Matthias schön, so darf man alle Scherhaufen anbauen. || Är Mattias vacker får man odla upp alla mullvadshögar.\n5. Februari våda kommer mången man te o gråda\n6. [de] Februar regnerisch, glänzender Sommer, || Februari regnig, strålande sommar,\n7. [de] Was der Hornung nicht will, das nimmt der April. || Vad februari inte vill ha tar april.\n8. [no] Vetteren heve ei stor Vomb. El. ein hækjen Hals. || Vintern har en stor vom. Eller: en hungrig hals.\n\nDag 2027-02-26 (26 februari, Nestor)\n1. [de] So lange die Frösche vor Vollpracht quaken und reigen, So lange müssen sie nach Vollpracht sitzen und schweigen. || Så länge grodorna kväker och dansar före Vollpracht, så länge måste de sitta och tiga efter Vollpracht.\n2. [en] After Matthew’s no fox will run over the ice. || Efter Mattias springer ingen räv över isen.\n3. Starkt urväder betecknar god vårand.\n4. [de] Schließt Petrus auf und Matthias zu, So friert das Kalb noch in der Kuh. || Låser Petrus upp och Mattias igen, så fryser kalven ännu i kon.\n5. [fr] Saint Mathias, le replâtreur, sans neige ne pourrait faire. || S:t Mattias, ommuraren, kan inte arbeta utan snö.\n6. [fr] Jamais février n'a passé Sans voir le groseillier feuillé. || Aldrig har februari gått / utan att se krusbärsbusken lövad.\n7. [pl] Luty w lód okuty. || Februari skodd i is.\n8. [no] Torren med sitt Skjegg lokkar Borni under Sole-Vegg; Gjø'i med sitt Skinn lokkar Borni inn. || Torre med sitt skägg lockar barnen ut under solväggen; Göje med sitt skinn lockar barnen in.\n\nDag 2027-02-27 (27 februari)\n1. [en] Wherever the wind is on St Eudoxia's day, there it will remain during the spring and summer. || Varifrån vinden än kommer på S:ta Eudoxias dag, där stannar den under våren och sommaren.\n2. [en] First comes David, then comes Chad, And then comes Winneral as though he was mad. White or black, Or old house thack. || Först kommer David, sedan kommer Chad, och sedan kommer Winneral som om han vore galen. Vitt eller svart, eller gammalt hustak.\n3. Droppar det från taken före denna dag, så blir det länge kallt.\n4. [de] Schneit's an Sanct Mathis, so schneit's an sieben e dreissg. || Snöar det på S:t Mattias snöar det trettiosju gånger till.\n5. [pl] Skoro po Macieju drzewa się ogrzeją, pobiegnij do sadu, oczyść go z owadu. || Så snart träden blir varma efter Mattias, spring till fruktträdgården och rensa den från insekter.\n6. [de] Februar nicht naß, Ueberall Gras. || Februari inte våt, gräs överallt.\n7. [pl] Czasem luty tak się rozklei, że się wół napije z kolei. || Ibland töar februari så att oxen i sin tur får dricka.\n8. [en] A winter’s thunder Is a summer’s wonder. || En vinters åska / är en sommars under.\n\nDag 2027-02-28 (28 februari, Maria)\n1. [de] Romanus hell und klar, Bedeut't ein gutes Jahr, || Romanus ljus och klar betyder ett gott år,\n2. [de] St. Eudokia schneit den Hund bis an die Ohren ein, || S:ta Eudokia snöar in hunden ända upp till öronen,\n3. Kommer Toordöön i thenna Månaden/ thet täcknar stoor Plåga/ och döör mäst rijka Män.\n4. Var februari månad vacker, så ansågs det förträffligt att \"fa sa i fibru\".\n5. [is] Ef Februarius er heitur, þá verður kalt um páska. || Om februari är varm, så blir det kallt vid påsk.\n6. [en] A fog in February indicates a frost in the following May. || En dimma i februari tyder på frost följande maj.\n7. [de] Für den Februar heb' Holz auf, || Spara ved till februari,\n8. [nl] Eéne bonte kraai maakt geen' harden winter. || En gråkråka gör ingen hård vinter."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-02-25\",\n      \"order\": [5, 6, 7, 1, 2, 4, 3, 8],\n      \"unfit\": [3, 8]\n    },\n    {\n      \"date\": \"2027-02-26\",\n      \"order\": [3, 2, 4, 6, 8, 5, 7, 1],\n      \"unfit\": [1, 7]\n    },\n    {\n      \"date\": \"2027-02-27\",\n      \"order\": [3, 6, 8, 4, 5, 7, 1, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-02-28\",\n      \"order\": [1, 5, 6, 3, 2, 7, 4, 8],\n      \"unfit\": [4, 7, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vB0T98YHaHfGmQr1wpmT7CecsZoJdmF5Jsjs2YnGCS2bRfcqDzORfFvkgk6KYY65jkfYlc012GsyS14vgNQXw028nwfiYft70PxnU8eHRvTbmYRncxo+HzvuIIZwWRn22mOLn4JdijUkUJ4UV0LYgHBoBcqpkxS2uQ7XhK79goi+pUB7O9W7ZvnLgs6ojdJyUBkNZQS0VWgZzuk9JUmlUvgppUIWM="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 1526,
+   "candidatesTokenCount": 268,
+   "totalTokenCount": 1794,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1526
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "tkwwa_XqE-mFuMYPy-2cmQo"
+ }
+}

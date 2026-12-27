@@ -21,6 +21,7 @@ saying:tolftu-nott-hver-ter-me-kvia-232244
     :hasText "tólftu nótt hver tér með kvíða takist stríð í löndum víða."@is ;
     :swedishText "den tolfte natten, var och en säger med oro, börjar krig i många länder."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tolfte natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

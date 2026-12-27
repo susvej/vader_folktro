@@ -18,6 +18,7 @@ saying:stormar-det-pa-sjunde-natten-sa-63df2c
     a :Saying ;
     :hasID "stormar-det-pa-sjunde-natten-sa-63df2c"^^xsd:token ;
     :hasText "Stormar det på sjunde natten, så betyder det att många och mäktiga konungar strida oskadde."@sv ;
+    :hasSayingComment "Sjunde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

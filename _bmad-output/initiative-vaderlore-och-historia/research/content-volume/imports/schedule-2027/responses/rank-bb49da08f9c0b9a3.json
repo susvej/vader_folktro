@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-07-28",
+  "2027-07-29",
+  "2027-07-30",
+  "2027-07-31",
+  "2027-08-01",
+  "2027-08-02",
+  "2027-08-03",
+  "2027-08-04"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-07-28 (28 juli, Botwid)\n1. Bbtvid: Regnade det den dagen, fanns det ingen \" bot vid \" det.\n2. Om Sjusovare är regnig och Petri fäng är bättre, blir det bra väder. (hör till 27 juli, Sjusovaredagen)\n3. Om både Olssmäse och sjusovaredagen blevo regniga då blev årets gröda förstörd (hör till 27 juli, Sjusovaredagen)\n4. [de] Bringt die heilige Anna (26. Juli) Regen, so wird er zum Himmelssegen. || För heliga Anna (26 juli) med sig regn, så blir det till himmelens välsignelse. (hör till 26 juli, Martha)\n5. [is] Var þá sólskin varmt með skúrum, verður ekki þörf á stúrum, kemur þá kyrlátt veður; kendu oss svo forfeður. || Var det då varmt solsken med skurar, behövs ingen dysterhet, då kommer stilla väder; så lärde oss förfäderna. (hör till 25 juli, Jakobsmässa)\n6. [pl] Święty Jakób jasny, zima sucha. || Klar S:t Jakob, torr vinter. (hör till 25 juli, Jakobsmässa)\n7. [de] Wenn Jakobi tagt, werden die jungen Störche vom Neste gejagt. || När det dagas på Jakob jagas de unga storkarna ur boet. (hör till 25 juli, Jakobsmässa)\n8. Rôggnarka'. De sade, att det skulle bli ett farligt torkår, när han höll på att 'gnarka' hela natten.\n\nDag 2027-07-29 (29 juli, Olofsmässa)\n1. Om det regnade den dagen så blev det svag humleskörd, för \" Marta \" hade pinkat i humlen \".\n2. Om Marta inte feck sin bök törr, då får inte boen sin rök x/ tö ' r.\n3. Starkt solsken denna dag kallas olsmessesken och påskyndar sädens mognad.\n4. 'Olsmessehätta och Larsmessehatt, Då tål gräset båd' ett slag och en datt.'\n5. [pl] Święta Hanna, to już jesienna panna. || S:ta Anna är redan en höstens jungfru. (hör till 26 juli, Martha)\n6. [en] In summer, when many stars twinkle, clear weather is indicated. || Om sommaren förebådar många tindrande stjärnor klart väder.\n7. När Sigfrid och Juliana fryser ihop, skall man be Gud bevara sig.\n8. Om fårena hoppar rakt opp i luften blir det blåst\n\nDag 2027-07-30 (30 juli)\n1. Köld föregående natt ytterst farlig. (hör till 29 juli, Olofsmässa)\n2. men Olov dagen \"Olsmässa\" den 29/7 om den blev strålande vacker borttog den vad sjusovaredagen förstört (hör till 29 juli, Olofsmässa)\n3. För olsmässe sken bevare oss, milde herre Gud, sa de alltid. (hör till 29 juli, Olofsmässa)\n4. [de] Wechselt im Juli stets Regen und Sonnenschein, So wird im nächsten Jahre die Ernte reichlich sein. || Växlar det i juli ständigt mellan regn och solsken, så blir skörden nästa år riklig.\n5. Men det var ej bra att slå gräset, innan regn kommit, \"ty det var giftigt\", sade man.\n6. [en] Clouds without rain in summer indicate wind. || Moln utan regn på sommaren tyder på vind.\n7. Skyner han rödh/ tå kommer stoort Wåder hijt.\n8. Åska åt norr betyder hårt år.\n\nDag 2027-07-31 (31 juli)\n1. Persmäss regn efterlängtad och mycket välgörande för årsväxten. (hör till 1 augusti, Petri fängelse)\n2. [en] After Lammas corn ripens as much by night as by day. || Efter lammas mognar säden lika mycket om natten som om dagen. (hör till 1 augusti, Petri fängelse)\n3. Så efter Olsmässe, så fick man titta efter Torkväder i Öster (hör till 29 juli, Olofsmässa)\n4. [de] Die Sonne hat noch nie einen Bauern aus dem Lande geschienen. || Solen har ännu aldrig skinit en bonde ut ur landet.\n5. Detsamma gäller på eftersommaren, om det är mulet i norr.\n6. [en] If many meteors in summer, expect thunder. || Är det många meteorer om sommaren, vänta dig åska.\n7. Skijner han som Guld then fierde Dagh klaart Tå kommer itt starckt Wäder snart.\n8. En yska i almanackan medför omslag i vädret.\n\nDag 2027-08-01 (1 augusti, Petri fängelse)\n1. Regn första augusti betyder regn en lång tid.\n2. 'Petri Fäng' och Magnus (d. 1 och 19 aug.) i Vestergötland beryktade för ruskväder\n3. Om fullmåne denna dag, blir vintern hård. (hör till 29 juli, Olofsmässa)\n4. [no] Olsoko-Røyta er oftaste viss. || Olsmässoregnet är oftast säkert. (hör till 29 juli, Olofsmässa)\n5. [de] Was der August nicht kocht, das läßt der September ungebraten. || Det som augusti inte kokar, det lämnar september ostekt.\n6. [en] In summer cumulus clouds on the mountains early in the morning rapidly develop thunder-storm conditions if pressure distribution is favorable to northeast winds. || Om sommaren utvecklar stackmoln på bergen tidigt på morgonen snabbt åskväder om tryckfördelningen gynnar nordostliga vindar.\n7. At när Skogen svart mon skina, Snart Rägn där efter skal du finna.\n8. Om man får se två solulvar, säger man, att den solulv som är närmast solen ber av för den andre. Är det en solulv blir det regn.\n\nDag 2027-08-02 (2 augusti)\n1. det regner om Petri fäng så mälter så rôgen på äng. (hör till 1 augusti, Petri fängelse)\n2. [nl] Op Sint Pieters banden Trekken de ooijevaars der landen. (Zie BAND.) || På Sankt Petri bojor drar storkarna ur landen. (Se BAND.) (hör till 1 augusti, Petri fängelse)\n3. Mörka nätter i augusti ge våt höst.\n4. [it] La prima acqua d' Agost La rinfresca 'l bosc || Det första regnet i augusti svalkar skogen\n5. [en] A wet August never brings dearth. || En våt augusti för aldrig med sig dyrtid.\n6. [en] In summer small, heavy-looking cumulus clouds usually precede rain; in winter stratus and strato-cumulus prevail, and there are but few clear days. || Om sommaren föregås regn vanligen av små, tunga stackmoln; om vintern råder stratus och stratocumulus, och det finns bara få klara dagar.\n7. När röken slår ned i marken från skor-stenarna, så betyder det 'lenvär'.\n8. Om det visar sig två solar på himmelen, så blir det nederbörd.\n\nDag 2027-08-03 (3 augusti)\n1. Dagen var en märkesdag rörande väderleken, Som vädret var 1 aug. (hör till 1 augusti, Petri fängelse)\n2. [de] Erster Augusttag, erster Wintertag, || Första augustidagen, första vinterdagen, (hör till 1 augusti, Petri fängelse)\n3. Även hörde jag sägas att vid ett vackert månsken i Augusti månad mognade havren lika fort om nätterna som om dagen\n4. [en] A fog in August indicates a severe winter and plenty of snow. || En dimma i augusti tyder på en sträng vinter och mycket snö.\n5. [de] August giebt (dem Obste, dem Wein) den Gust. || Augusti ger (frukten, vinet) smaken.\n6. [fr] Quand en été on voit des champignons sur le fumier c'est signe de pluie. || När man på sommaren ser svampar på gödselstacken är det tecken på regn.\n7. När myggen dansar öfver vatten, blir det regn.\n8. När hunnarna hörs på lann, blir de allti lannvinn.\n\nDag 2027-08-04 (4 augusti, Aristarchus)\n1. [de] Wenn's heiß ist am Dominicus (4. August), Ein strenger Winter folgen muß. || Om det är hett på Dominicus (4 augusti), måste en sträng vinter följa.\n2. [en] In Albania the country people believe that the first twelve days of August foretell the character of the weather during the ensuing twelve months. || I Albanien tror lantbefolkningen att augustis tolv första dagar förutsäger vädrets art under de följande tolv månaderna. (hör till 1 augusti, Petri fängelse)\n3. Om det är dimma i augusti månad så blir hela september vacker.\n4. [de] Stellen sich im Anfang Gewitter ein, Wird's bis zu Ende so beschaffen sein; || Infinner sig åskväder i början, blir det så beskaffat till slutet;\n5. [de] August reift, September erntet, || Augusti mognar, september skördar,\n6. [pl] Gdy mgła o Babią górę podczas żniw zaczepi, uciekajmy z zbożem, bo się wszystko zlepi. || När dimman fastnar på Babia góra under skörden, så skynda vi oss med säden, för allt kommer att klibba ihop.\n7. \"Lörda ä en vrne[?], blir det inte bättre, så blir det värre.\"\n8. om hästen gäspar blir det töväder"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-07-28\",\n      \"order\": [1, 3, 2, 8, 4, 6, 5, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-07-29\",\n      \"order\": [3, 4, 1, 8, 2, 6, 5, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-07-30\",\n      \"order\": [4, 8, 2, 3, 6, 7, 5, 1],\n      \"unfit\": [1, 5]\n    },\n    {\n      \"date\": \"2027-07-31\",\n      \"order\": [1, 2, 3, 4, 6, 5, 8, 7],\n      \"unfit\": [5, 7, 8]\n    },\n    {\n      \"date\": \"2027-08-01\",\n      \"order\": [1, 2, 5, 8, 7, 4, 6, 3],\n      \"unfit\": [3, 6]\n    },\n    {\n      \"date\": \"2027-08-02\",\n      \"order\": [3, 1, 4, 5, 8, 7, 2, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-08-03\",\n      \"order\": [3, 4, 7, 8, 5, 6, 2, 1],\n      \"unfit\": [1]\n    },\n    {\n      \"date\": \"2027-08-04\",\n      \"order\": [1, 3, 4, 5, 2, 6, 8, 7],\n      \"unfit\": [7, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3sLcj7zkCZkDOUVtuW98D3umLxJO8kIHyf7Dwt9lnaTsvNhNT7O8oFI6AUAIKIqtRVgyZLsRtAbvoExv0aEIoHzHpHikKk7OcMpOLn1rhxHi9KbHp/0oBcn/PvkEursSvAvRewb8ZGq8OzwX2rJUObud2chyVqt5bwBGVanYmeYLuPuI5GvzBcXKrErde/ERwMzugJga5L8zKdx4XEAlM0Toxj1Mb0="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2857,
+   "candidatesTokenCount": 515,
+   "totalTokenCount": 3372,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2857
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "yFQwa-D0GbCD1sgP5pb-qAE"
+ }
+}

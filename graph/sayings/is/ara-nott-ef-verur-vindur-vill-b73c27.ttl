@@ -21,6 +21,7 @@ saying:ara-nott-ef-verur-vindur-vill-b73c27
     :hasText "aðra nótt ef verður vindur, vill gróður lítt gleðja kindur;"@is ;
     :swedishText "blir det vind den andra natten, gläder grönskan fåren föga;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Andra natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

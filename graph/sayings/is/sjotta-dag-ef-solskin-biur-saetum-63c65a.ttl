@@ -21,6 +21,7 @@ saying:sjotta-dag-ef-solskin-biur-saetum-63c65a
     :hasText "Sjötta dag ef sólskin bíður, sætum gróður fagnar lýður;"@is ;
     :swedishText "Väntar solsken den sjätte dagen, gläds folket åt ljuv grönska;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Sjätte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

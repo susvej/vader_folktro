@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-06-02",
+  "2027-06-03",
+  "2027-06-04",
+  "2027-06-05",
+  "2027-06-06",
+  "2027-06-07",
+  "2027-06-08",
+  "2027-06-09"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-06-02 (2 juni)\n1. [de] Schönes Wetter am ersten Junitag verheisst ein gesegnet's Jahr. || Vackert väder på första junidagen utlovar ett välsignat år. (hör till 1 juni, Nikodemus)\n2. Följer på en våt maj en våt juni, så kommer sannolikt en våt sommar.\n3. Om det blir regn i stånddygnen (#########), så kommer det rost på kornet (säden).\n4. [de] Juni und Juli regnerisch, füllen die Tasche, || Juni och juli regniga fyller fickan,\n5. [de] Regen im Juni des Müllers Ruin, || Regn i juni, mjölnarens ruin,\n6. Många midsommarblomster båda stark vinter.\n7. [nl] Eén schoone dag maakt geen' zomer. || En vacker dag gör ingen sommar.\n8. Man spådde den närmaste väderleken efter nymånen. Sådant vädret var vid månskiftet skulle det fortfara en tid framåt.\n\nDag 2027-06-03 (3 juni)\n1. [de] Regen am Petronellentag, der Hafer sich dann legen mag. || Regn på Petronellas dag, då lägger sig havren gärna. (hör till 31 maj, Petronella)\n2. Som Nötterna sigh skicka och mogna/ så plägar och Kornet sigh gemeenligen skicka.\n3. man ville ej gärna klippa ett får innan sjunde veckan var över, ty då brukade det alltid vara så ruskigt väder (sjunde veckan är första veckan i Juni.)\n4. [de] Brachmonat warm, naß, kühl und trocken, Giebt was in die Milch zu brocken. (d.) || Juni varm, våt, sval och torr ger något att smula i mjölken. (d.)\n5. [de] Wind aus Nord im Junius ist des Regens Weihekuss. || Nordlig vind i juni är regnets vigselkyss.\n6. Om bäcken rann bräddfull dag efter dag i den starkaste sommarhetta(?) eller regn(?), så kom också torkperioden att bli lika långvarig.\n7. [de] Heiße Sommer und kalte Winter bringen keine böse Zeit. || Heta somrar och kalla vintrar bringar ingen ond tid.\n8. Ett moln i väster tyder på att så alldeles säkert för regn är det inte.\n\nDag 2027-06-04 (4 juni)\n1. [fr] Les bains qui prend St Norbert inondent la terre. || De bad som S:t Norbert tar översvämmar jorden. (hör till 6 juni, Gustav)\n2. Juni motsvarar, vad väderleken beträffar i allmänhet december.\n3. [no] Etter Mai Møy kjem Gro Grøda, som skal Kui føda. || Efter Majmö kommer Gro Gröda, som skall föda kon.\n4. [en] There will be as many frosts in June as there are fogs in February. || Det blir lika många frostnätter i juni som det är dimmor i februari.\n5. [pl] Czerwiec gdy zagrzmi, gdzie zorze zachodzą, ryby się znacznie i obficie zrodzą. || Åskar det i juni där aftonrodnaden går ned, så föds fisken i stor mängd.\n6. När vinden om sommaren blåser tungt, luften synes mycket låg och kåror stryka öfver vattenytan, följer stark torka.\n7. [en] Frosty nights and hot summer days Set the cornfields all in a blaze. || Frostiga nätter och heta sommardagar / sätter majsfälten i full brand.\n8. Sådant som vädret var då, sådant skulle det bli de närmaste veckorna.\n\nDag 2027-06-05 (5 juni, Bonifatius)\n1. [de] Bonifacius (5. Juni) man keine Gerste säen muss. || På Bonifatius (5 juni) ska man inte så korn.\n2. [fr] Si le jour de Saint Médard il pleut sur les vaches, elles n'ont pas de lait de l'année. || Om det på S:t Medardus dag regnar på korna, har de ingen mjölk på hela året. (hör till 8 juni, Salomon)\n3. [de] Auf Medardus wird der Flachs wie ein Haar; || På Medardus blir linet som ett hårstrå; (hör till 8 juni, Salomon)\n4. [en] In haying season, when there is no dew, it indicates rain. || Under slåttern tyder det på regn när det inte är någon dagg.\n5. [en] Calm weather in June Sets corn in tune. || Stilla väder i juni / får säden att stämma.\n6. När det regnar mycket om sommaren och östan- samt nordanväder icke blåser mycket deremellan, blir sjukligt.\n7. [en] As the days begin to shorten, The heat begins to scorch them. || När dagarna börjar korta, / börjar hettan sveda dem.\n8. Om det var solsken då så skulle:det bli god skörd och en sträng vinter.\n\nDag 2027-06-06 (6 juni, Gustav)\n1. liksom på våren äro ej järnnätterna över förr än den 6, te juni\n2. [de] Wenn auf Medardus Regen schiessen, die Trauben im Rhein hinunterfliessen. || När regnet störtar ner på Medardus flyter druvorna nerför Rhen. (hör till 8 juni, Salomon)\n3. [de] Wer auf Medard baut, erhält viel Flachs und Kraut. || Den som odlar på Medardus får mycket lin och kål. (hör till 8 juni, Salomon)\n4. [de] Juni kalt und nass, lässt leer Scheuer und Fass. || Juni kall och våt lämnar lada och fat tomma.\n5. [de] Ist Brachmonat warm und naß, Füllt sich die Scheune und das Faß, || Är juni varm och våt, fylls ladan och fatet,\n6. Hela sommaren har varitt kylig, som kan förstås derav att Åskan knappast hörts någon gång.\n7. [de] Kühler Sommer, kalter Herbst. || Sval sommar, kall höst.\n8. Om frosten svedde lövträden på dess knopp om våren, blev det ett dåligt skördeår.\n\nDag 2027-06-07 (7 juni)\n1. Om Andetidens väderlek tages omdöme af thet väder som är Medardi dag. (hör till 8 juni, Salomon)\n2. [de] Medardus Gairste kompt alltît in Huses Fairste. || Medardus korn kommer alltid in under husets gavel [?]. (hör till 8 juni, Salomon)\n3. [de] Der Medardus pischt än de Bâch. || Medardus pinkar i bäcken. (hör till 8 juni, Salomon)\n4. [de] Im neuen hellen Brachmondschein Soll gerathen Frucht und Wein. || I det nya klara junimånskenet ska frukt och vin lyckas.\n5. [en] A wet June makes a dry September. || En våt juni ger en torr september.\n6. Om stillastående vatten under sommaren hastigt blir varmt, så kommer regn.\n7. [de] Die gefährlichsten Sommer sind auch die fruchtbarsten; || De farligaste somrarna är också de fruktbaraste;\n8. Min farmor spådde i Karlavagnen månen och solen vädret Hon kunde på ljusstyrkan säga hurudant nästa dag väder skulle bli.\n\nDag 2027-06-08 (8 juni, Salomon)\n1. Den 8 juni4 Salomonsdagen, skulle det vara vackert väden annars blev det inget gott år.\n2. [is] Eins og viörar Medardusdag (8. Jun.), vill viöra 4 víkur. || Såsom vädret är på Medardusdagen (8 juni), så vill vädret vara i 4 veckor.\n3. [de] Medard bringt keinen Frost mehr, Der dem Weinstock gefährlich wär', || Medardus bringar ingen mer frost som skulle vara farlig för vinstocken,\n4. [de] St. Barnabas macht wieder gut, was verdorben ist. || S:t Barnabas gör åter gott det som är fördärvat. (hör till 11 juni, Barnabas)\n5. [fr] La pluie pendant le mois de Juin Donne belle avoine et chétif foin. || Regnet under juni månad ger vacker havre och klent hö.\n6. När kattor äta gräs och svinen bära pinnar i munnen blir snart rägn sommar tid.\n7. [de] Früher Sommer, schlechte Ernte; || Tidig sommar, dålig skörd;\n8. När talgoxen hackar på fönstret, blir nederbörd.\n\nDag 2027-06-09 (9 juni, Primus)\n1. [en] St Faustus said to St Medard : \"Barnabas and Vitus are my neighbours, and together we will give the country folk a good washing till Frederick the Hollander (July 18) comes and closes the doors of heaven.\" || S:t Faustus sa till S:t Medardus: ”Barnabas och Vitus är mina grannar, och tillsammans ska vi ge lantfolket en ordentlig tvagning tills Fredrik holländaren (18 juli) kommer och stänger himmelens dörrar.”\n2. [en] The period of heavy summer rains sets in about June 10 of each year. || Perioden med kraftiga sommarregn börjar omkring den 10 juni varje år. (hör till 10 juni, Svante)\n3. [de] An St. Barnabas kommt die Traube und geht die Blüthe fort || På S:t Barnabas kommer druvan och blomningen går bort (hör till 11 juni, Barnabas)\n4. [de] Im Brachmonnt albe-n einisch Rêge, bidütet ryhe Säge. || I juni ett regn då och då betyder rik välsignelse.\n5. [pl] W czerwcu gorącego lata, zdrowa więc bywa sałata; wina jeśli być nie może, piwo chłodne pij nieboże. || I juni under het sommar är salladen nyttig; kan det inte bli vin, så drick kallt öl, stackare.\n6. När svalan kommer är det sommar - enl. de gamles tro.\n7. [de] Sommerregen, glücklich die (Felder), die ihn bekommen! || Sommarregn, lyckliga de (fält) som får det!\n8. doftar ovanligt kraftigt, blir det regn."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-06-02\",\n      \"order\": [2, 6, 8, 5, 4, 1, 7, 3],\n      \"unfit\": [1, 7, 3]\n    },\n    {\n      \"date\": \"2027-06-03\",\n      \"order\": [3, 2, 5, 4, 8, 7, 6, 1],\n      \"unfit\": [1]\n    },\n    {\n      \"date\": \"2027-06-04\",\n      \"order\": [2, 6, 4, 5, 3, 7, 8, 1],\n      \"unfit\": [8, 1]\n    },\n    {\n      \"date\": \"2027-06-05\",\n      \"order\": [1, 5, 6, 4, 7, 2, 3, 8],\n      \"unfit\": [2, 3, 8]\n    },\n    {\n      \"date\": \"2027-06-06\",\n      \"order\": [1, 4, 5, 7, 2, 3, 6, 8],\n      \"unfit\": [2, 3, 6, 8]\n    },\n    {\n      \"date\": \"2027-06-07\",\n      \"order\": [5, 6, 4, 7, 1, 2, 3, 8],\n      \"unfit\": [1, 2, 3, 8]\n    },\n    {\n      \"date\": \"2027-06-08\",\n      \"order\": [1, 2, 3, 6, 5, 7, 8, 4],\n      \"unfit\": [4]\n    },\n    {\n      \"date\": \"2027-06-09\",\n      \"order\": [1, 4, 2, 7, 6, 5, 3, 8],\n      \"unfit\": [5, 3, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3tejhAWSC0L34i+o5nRe44Sv1sr2DMXAPesf5jcTSkC9CaGTjqfY3bpu57AadCWFlWQYNdh85L75mopjullhvDclNR7AAyDyBLKz46iBc7JvqbQAmEzroZgvZ7C6r2Xw/9W460AmpiT+gGdpp2K+hC/PFuaytU5pJAikXn4ULr0f+YApdKbA2fe2BlxY3HFoqqT5zWqtXg6ezqM6cU4s9hXc5mCZHg="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2946,
+   "candidatesTokenCount": 539,
+   "totalTokenCount": 3485,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2946
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "rVQwa-ebFfTNxdIP1ubB0AY"
+ }
+}

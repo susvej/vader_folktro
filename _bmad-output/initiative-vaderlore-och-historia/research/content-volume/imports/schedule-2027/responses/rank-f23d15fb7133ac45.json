@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-12-19",
+  "2027-12-20",
+  "2027-12-21",
+  "2027-12-22",
+  "2027-12-23",
+  "2027-12-24",
+  "2027-12-25",
+  "2027-12-26"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-12-19 (19 december)\n1. Torka bådar godt år. (hör till 21 december, Tomasmäss)\n2. [de] Gefriert es am kürzesten Tage, fällt das Korn im Preise; ist es gelindes Wetter, steigt der Preis. || Fryser det på den kortaste dagen, faller säden i pris; är det milt väder, stiger priset. (hör till 21 december, Tomasmäss)\n3. [pl] Suchy grudzień — sucha wiosna i suche lato. || Torr december — torr vår och torr sommar.\n4. Ôm dä smäller i knutera å gärsgårsstörera på vintern, blir dä govär.\n5. Att träden blomma ännu en gång är tecken till lindrig vinter.\n6. Om det töar med nordan vintertid har man att motse mycket snö.\n7. [da] Naar Dagen begynder at længes, begynder Vinteren at strænges. K. 1435. || När dagen börjar längas, börjar vintern strängas. K. 1435.\n8. [en] A warm winter and cold summer never brought a good harvest.—French. || En varm vinter och kall sommar har aldrig gett en god skörd. – Franskt.\n\nDag 2027-12-20 (20 december)\n1. [fi] Wanhan lumen surma se on: sanoi akka, kun Tuomaan päiwänä lunta satoi. || Det är den gamla snöns död, sa gumman när det snöade på Tomasdagen. (hör till 21 december, Tomasmäss)\n2. [is] Aldrei er svo mikill gaddur um vetrarsólstöður, að ekki verði frostlaust sólstöðustundina. || Aldrig är kölden så sträng vid vintersolståndet att det inte blir frostfritt i solståndsstunden.\n3. [de] Wie der December, so der Frühling, || Som december, så våren,\n4. 'På snö-år Följer rikt år.'\n5. Är det rimfrost fjärde veckan före jul blir det kommande året ett gott kornår\n6. Om inte Valtarn är vit när den första kölden kommer, då blir det en sträng barvinter.\n7. [is] þegar mikið sést dökt í jökulhúfunni á Herðubreið, veit á vondau vetur, og gagnstætt. || När man ser mycket mörkt i jökelmössan på Herðubreið, betyder det en dålig vinter, och tvärtom.\n8. [de] Fällt der erste Schnee in'n Dreck, Wird der Winter ein Geck || Faller den första snön i smutsen, blir vintern en narr\n\nDag 2027-12-21 (21 december, Tomasmäss)\n1. Om Thomås, strax före jul, så har dem sagt, att så vädret var då skulle det bli vid Kyndelsmäss.\n2. [de] Is Sünt Thomas Eis up'm Grawen, is Sünt Peter nor nig drawe. || Är det is på diket på S:t Thomas, så töar det ännu inte på S:t Petrus.\n3. \"Om det 'môrker' och kommer ner något på julnatten, så blir det ett gott år.\" (hör till 24 december, Julafton)\n4. [de] Wie's Adam und Eva spend't, Bleibt's bis an's End. || Som Adam och Eva ger, så blir det till slutet. (hör till 24 december, Julafton)\n5. [de] Wintert's in der Christnacht aufs Dach, So wintert's im Frühjahr nach, || Vintrar det på taket på julnatten, så vintrar det efter på våren, (hör till 24 december, Julafton)\n6. [de] Schnee in der Christnacht bringt gute Hopfenernte. || Snö på julnatten ger god humleskörd. (hör till 24 december, Julafton)\n7. [is] þegar fönnina tekur alveg upp úr Sellandafjalli (við Mývatn), er von á fellivetri. || När snön smälter helt bort från Sellandafjall (vid Mývatn), kan man vänta en vinter då boskapen dör.\n8. [en] When bears lay up food in the fall, it indicates a cold winter. || När björnar samlar föda på hösten, tyder det på en kall vinter.\n\nDag 2027-12-22 (22 december)\n1. [en] Look at the weathercock on Saint Thomas day, at 12 o’clock, and see which way the wind is, for there it will stick for the next quarter. || Titta på vindflöjeln på Tomasdagen klockan tolv och se åt vilket håll vinden ligger, för där fastnar den under nästa kvartal. (hör till 21 december, Tomasmäss)\n2. JwleNatt. Om thet Jwlenatt blåst hardt Då skola monga Förstar döö medh een fart. (hör till 24 december, Julafton)\n3. Men kommer thet oß ifrån Wästan Blifwer Siukdom Kongars och Förstars Gäst. Döden skal taga många aff them och så Som borttager alla både stoora och små. (hör till 24 december, Julafton)\n4. [pl] Gdy w dzień Adama i Ewy mróz i pięknie, zima wcześnie pęknie. || Är det frost och vackert på Adam och Evas dag, brister vintern tidigt. (hör till 24 december, Julafton)\n5. [de] Schneller Frost auf starken Regen kommt am Christabend (den Saaten) ungelegen. || Snabb frost efter kraftigt regn kommer på julafton olägligt (för sådden). (hör till 24 december, Julafton)\n6. hvilken vecka, dag, hvarpå juldagen infaller (hör till 25 december, Juldagen)\n7. Om det blåser klalt på julmorgonen så skall det bli mycket död bland både människor och djur. (hör till 25 december, Juldagen)\n8. Ett annat ordspråk att när juldag är på Onsdag blir tö om jul.- Ordspråket, om att juldagens infallande på de särskilda veckodagarn - e hade sin betydelse på det kommande årets händelser, har jag här ej hört vara utbredt. (hör till 25 december, Juldagen)\n\nDag 2027-12-23 (23 december)\n1. Kommer Wädret aff Nordan tå glädh tu tigh Ty ther effter fölier itt godt Åhr wisserligh. (hör till 24 december, Julafton)\n2. Om det var klart och fint väder om julafton och julnatten så skulle det bli ett gott säsår. (hör till 24 december, Julafton)\n3. THet hafwa the Gambla hafft i stoor acht At om thet skeer på Jwlenatt. At Wädret i Lufften myckit blåsa kan Ther om säya the strax på staan: Thet Åhr skal blifwa fruchtsammeligh The troo thet fast och wisseligh / (hör till 24 december, Julafton)\n4. [de] Nebel in der heiligen Nacht einen heitern Carneval macht. || Dimma under den heliga natten ger ett klart karneval. (hör till 24 december, Julafton)\n5. [de] Am nächsten Morgen zieht man aus der Beschaffenheit des Salzes Schlüsse auf die Witterung des Monats; ist es geschmolzen, so bedeutet es einen nassen Monat u. s. w. || Nästa morgon drar man av saltets beskaffenhet slutsatser om månadens väderlek; har det smält betyder det en våt månad, osv. (hör till 24 december, Julafton)\n6. Sådan väderleken är under månskiftena från juldagen till 20:de dag jul, sådan blir den hela året om under motsvarande månskiften. (hör till 25 december, Juldagen)\n7. Om julen braska, men det var len (tö) på sten, så blev det vinter om jul. (hör till 25 december, Juldagen)\n8. WIl Jwledagh sigh på een Måndagh begifwa Så skal Wintren både warm och kalt blifwa. Ett motteligit Wäder finner tu här Wåren godh Sommaren Owäder. Stoor Storm förwist thet Åhr skal komma (hör till 25 december, Juldagen)\n\nDag 2027-12-24 (24 december, Julafton)\n1. Kommer Wädret från Östan hijt Tå döör Qwägh och Diur i thenna Tijdh.\n2. Men om thet kommer aff Sönnan ther näst Thet betijder daghligh Siukdom wist.\n3. Om det var stilla väder julafton gick man ut och skakade träden.\n4. [is] þegar hreinviðri er og regnlaust aðfángadag jóla og jólanótt, ætla menn það boði frostasamt ár; en viðri öðruvísi, veit á betra. || När det är klart och regnfritt väder på julafton och julnatten, tror man att det förebådar ett frostrikt år; men är vädret annorlunda, betyder det bättre.\n5. [en] When on Christmas even at midnight, the wind waxeth still, it betokeneth a fruitful year || När vinden mojnar på julaftonen vid midnatt, betyder det ett fruktbart år\n6. [de] Finstere hl. Nacht, lichte Heustädl; mondlichte hl. Nacht, dunkle Heustädl. || Mörk julnatt, ljusa hölador; månljus julnatt, mörka hölador.\n7. Grön jul, hvit påsk. (hör till 25 december, Juldagen)\n8. KOmmer han på een Freedagh och så Tå skal Wintren fast och stadigh stå Wåren godh een ostadigh Sommar Een skiön och godh Höst ther effter kommer. (hör till 25 december, Juldagen)\n\nDag 2027-12-25 (25 december, Juldagen)\n1. Om Juledag på en torsdag komma vill då kommer en god vinter och regn därtill.\n2. Skijn Solen Jwledagh fullkomligh klaar Thet betyder wist itt godt fruchtsamt Åhr.\n3. OM Jwledagh i Nyet må komma Tå få wij itt godt åhr oß til fromma Jw närmare Nymånat jw bättre åhr /\n4. Är vädret vid jul mildt, så varar vanligtvis kölden inpå våren.\n5. Storm på julnatten bådar krig.\n6. Han trodde på det att som vädret var då skulle det bli under andtiderna.\n7. Januari har vanligen samma väder som juldagen.\n8. NÄr han på een Lögerdagh är Kommer een Daggvren Winter medh Köld Ostadigh och så medh myckin Sniö/ (och wädr Och een ondt blåsande Wåår skaltu få see. Sommaren blifwer godh och Hösten torr\n\nDag 2027-12-26 (26 december, Annandag jul)\n1. Annan Dagh. Tå skal förswinna myckit Guld Och skal man blifwa Kornet huld.\n2. TridieNatt. Det Åhr skal monga Kongar döö Och ey lefwa länge på thenna Öö.\n3. Stormar det andra natten derefter, då förderfvas alla vinbär (!)\n4. Om det frös natten till Sten, så blev det frost och kallt hela vintern, milt väder: mild vinter.\n5. Var Sten torr kunde det dock ändra sig så, att det blev en vinterknäpp på julmorgonen.\n6. [de] Bläst der Wind am Stephanitag recht, Wird der Wein auf's Jahr schlecht. || Blåser vinden ordentligt på Staffansdagen, blir vinet dåligt nästa år.\n7. Man trodde att väderleken vid jultiden stod i samband med väderleken vid Midsommartiden. Snöade det vid Jul; regnade det vid Midsommar. (hör till 25 december, Juldagen)\n8. OM Jwledagh på een Söndagh mon falla Få wij een warm Winter medh alla. Och wil sigh starckt Wäder begifwa Aff Owäder märck och wäl tillijka. Wåren blifwer warm och lijn på Jorden Sommaren skal hett och torr warda. Hösten skal kåld och Winteren blifwa (hör till 25 december, Juldagen)"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-12-19\",\n      \"order\": [4, 6, 7, 3, 5, 8, 1, 2],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-12-20\",\n      \"order\": [5, 2, 4, 3, 1, 6, 8, 7],\n      \"unfit\": [6, 8, 7]\n    },\n    {\n      \"date\": \"2027-12-21\",\n      \"order\": [1, 2, 3, 5, 4, 6, 8, 7],\n      \"unfit\": [8, 7]\n    },\n    {\n      \"date\": \"2027-12-22\",\n      \"order\": [4, 5, 2, 3, 1, 7, 8, 6],\n      \"unfit\": [6, 8]\n    },\n    {\n      \"date\": \"2027-12-23\",\n      \"order\": [2, 1, 3, 7, 6, 4, 8, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-12-24\",\n      \"order\": [7, 5, 6, 4, 1, 2, 3, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-12-25\",\n      \"order\": [2, 4, 7, 5, 3, 1, 8, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-12-26\",\n      \"order\": [4, 6, 7, 5, 1, 3, 2, 8],\n      \"unfit\": [5, 2]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3tOTcogSn0UEFh+1K1eiT4++OD3JHSxymWjre16UVLppA8n5MauWHZEU4I18goVRATjIZLSyxBfgAGCsJIfqRcqwp+siVWzWycJATIG3irll4xJ7mkhY25rhtsyHrE7IPb5AtBHLRYD9jWpnNglVXHD7O4H3vScmvAneU8NAwBRiyevbcgjSqnpWaO1Oh5QkyUj14/E092clrCyRlgF0zb4R4V+D74="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3421,
+   "candidatesTokenCount": 516,
+   "totalTokenCount": 3937,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3421
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "DVUwa4qyF8fhytMP0eCSoQE"
+ }
+}

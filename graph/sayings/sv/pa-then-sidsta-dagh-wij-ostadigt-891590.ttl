@@ -18,6 +18,7 @@ saying:pa-then-sidsta-dagh-wij-ostadigt-891590
     a :Saying ;
     :hasID "pa-then-sidsta-dagh-wij-ostadigt-891590"^^xsd:token ;
     :hasText "På then sidsta Dagh wij ostadigt Wäder få Förty Månaderne genom hwar andre gå."@sv ;
+    :hasSayingComment "Tolfte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "calendar days"@en ;
     :observable true ;

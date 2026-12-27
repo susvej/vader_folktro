@@ -21,6 +21,7 @@ saying:fjoru-nott-ef-fram-gys-andi-0c4ae4
     :hasText "fjórðu nótt ef fram gýs andi, ferlegt húngur varö í landi."@is ;
     :swedishText "blåser en vind fram den fjärde natten, blev det förfärlig hunger i landet."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Fjärde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

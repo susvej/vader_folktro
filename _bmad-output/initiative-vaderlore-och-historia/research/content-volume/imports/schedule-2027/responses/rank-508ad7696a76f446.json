@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-05-01",
+  "2027-05-02",
+  "2027-05-03",
+  "2027-05-04",
+  "2027-05-05",
+  "2027-05-06",
+  "2027-05-07",
+  "2027-05-08"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-05-01 (1 maj, Filippus)\n1. Tre dagar före och tre dagar efter 1 maj äro luddredagar, hvilkas väder ger motsatt väder under sommaren.\n2. Om det ruskar bra på Luddenätterna (3 dagar före och 3 dagar efter 1 maj) så blir det ett bra skördeår.\n3. Samma väderlek som fanns 1 Maj höll sig till midsommar, t.ex. kallt och nordöstlig vind gav utan avbrott samma kyla och vind till midsommar.\n4. Men därmed icke sagt, utan att de hade sina häntydningar om ett och annat Sålunda var man säker om, att det som såddes den första maj, ej skulle frysa bort eller taga någon skada av frosten.\n5. [fr] S'il pleut le premier jour de may, Les coins madame sont cueillis. || Om det regnar första maj / är frun kvitten plockade.\n6. [de] Maitag ein Rabe, Johannis ein Knabe. || Majdagen en korp, midsommar en pojke.\n7. [fr] Si Jacques l'apôtre pleure Bien peu de glans il meure. || Om aposteln Jakob gråter / mognar mycket få ollon.\n8. [de] Ei, ei, Herr Mai, warm, aber hungrig! || Aj, aj, herr Maj, varm men hungrig!\n\nDag 2027-05-02 (2 maj, Athanasius, Bönsöndagen)\n1. Om det regnar Bönsöndagen får Istorpeborna hänga upp sina harvar i tre veckor.\n2. Regn Bönesöndag - det blir ett gott år.\n3. Om det var vinter böndesöndag, så skulle det bli vinter i fyrtio nätter.\n4. Regn på bönsöndagen är skadligt.\n5. Samma väder som är på årets första bönedag plägar ock vara på de öfriga. Merendels är det ondt väder på bönedagarna.\n6. Om det regnar bönasöndag skulle här bli ett torkår.\n7. [de] Philipp flickt das Getreide aus. || Filippus lappar säden. (hör till 1 maj, Filippus)\n8. [de] In 'n Mai verdröögt (vertrocknet) nischt. || I maj torkar ingenting ut.\n\nDag 2027-05-03 (3 maj, Korsmässa)\n1. Man hade inget gott väder att vänta innan korsmesse veckorna voro slut. d,v.s medio av maj.\n2. Det var ett gammalt tal, att det skulle alltid var kallt Korsmässedagen, den 3:dje maj.\n3. Korsmässe kom alli ovalera[?].\n4. N:o 432. Korsmässa, då skall bönan ha blad.\n5. Regn är för växterna som etter, om ej nytt regn kommer snart.\n6. [en] If the hart and the hind meet dry and part dry on Rood Day fair, For sax weeks, of rain there'll be nae mair. || Om hjorten och hinden möts torra och skils torra på en vacker korsmässodag, blir det inget mer regn på sex veckor.\n7. [de] Donnert's im Mai, ist der April vorbei. || Åskar det i maj, är april förbi.\n8. [fr] Frais may épaisse tourte, mais peu de vin dans la coupe. || Sval maj, tjock limpa, men lite vin i bägaren.\n\nDag 2027-05-04 (4 maj, Monika)\n1. [pl] Deszcz w św. Florjana, skrzynia groszem napchana. || Regn på S:t Florian, kistan full av pengar.\n2. [fr] Si la lune est pleine ou nouvelle Le jour que Sainte Croix suivra, Et s'il avient que lors il gèle, Le plus grant part des fruits mourra. || Om månen är full eller ny den dag som följer på korsmässan, och om det då händer att det fryser, dör den största delen av frukten.\n3. [fr] Regarde bien, si tu me crois, Le lendemain de sainte Croix Si nous avons le temps serain, Car on assure pour certain Que quand cela vient, Dieu nous donne L'année premièrement bonne; Mais si le temps est pluvieux, Nous aurons l'an infructueux. || Ge noga akt, om du tror mig, / på dagen efter Korsmässan, / om vi har klart väder, / för man försäkrar för visst / att när det sker ger Gud oss / först och främst ett gott år; / men om vädret är regnigt / får vi ett ofruktbart år.\n4. Slog åskan före Korsmäss (3.:dj maj) blev det en kall sommar. (hör till 3 maj, Korsmässa)\n5. [it] So piöv a Santa Crus, No fa cünt sora i tò nus || Om det regnar på heliga korsets dag, räkna inte med dina nötter (hör till 3 maj, Korsmässa)\n6. [de] So viele Tage vor Maitag das Buchenlaub grünt, so viele Tage wird vor Jacobi die Ernte kommen, || Så många dagar före majdagen som boklövet grönskar, så många dagar före Jakob kommer skörden, (hör till 1 maj, Filippus)\n7. [de] Ende Mai noch dürres Korn lässt Theuerung erwarten. || Ännu torr säd i slutet av maj låter en vänta dyrtid.\n8. [en] Trust not a day Ere birth of May. || Lita inte på en dag innan maj är född.\n\nDag 2027-05-05 (5 maj, Gotthard)\n1. [fr] Lorsqu'il pleut le 5 Mai Il n'y a point de noix || När det regnar den 5 maj, blir det inga nötter\n2. [de] Wie das Wetter am Himmelfahrtstag, So auch der ganze Herbst sein mag; || Som vädret på Kristi himmelsfärds dag, så må också hela hösten bli; (hör till 6 maj, Kristi himmelsfärdsdag)\n3. [en] Fine on Holy Thursday, wet on Whit-Monday; fine on Whit-Monday, wet on Holy Thursday. || Vackert på Kristi himmelsfärdsdag, vått på annandag pingst; vackert på annandag pingst, vått på Kristi himmelsfärdsdag. (hör till 6 maj, Kristi himmelsfärdsdag)\n4. Om Rya rajner (i Förlanda) var gröna om korsmäss , så var de röda om messummer . (hör till 3 maj, Korsmässa)\n5. Regn ger ondt väder i åtta dagar, men då också godt år. (hör till 3 maj, Korsmässa)\n6. [pl] Choć dziś Atanazy, pal w piecu dwa razy. || Fast det i dag är Atanasius, elda i kakelugnen två gånger. (hör till 2 maj, Athanasius)\n7. [en] An abnormal warm May brings a wet June. || En onormalt varm maj ger en våt juni.\n8. [de] Im Mai füttere die Pferde und beeile dich hinter dem Ofen. || I maj, fodra hästarna och skynda dig bakom ugnen.\n\nDag 2027-05-06 (6 maj, Sigismund, Kristi himmelsfärdsdag)\n1. Regn på Kristihimmelsfärdsdag, blef dålig höskörd.\n2. EU 26931 Det ansåg vara ett gott märke om det var kallt på Kristihimmelsfärd-dagen.\n3. [de] Wenn es am Himmelfahrtstage regnet, hört es 40 Tage lang nicht auf, || Om det regnar på Kristi himmelsfärds dag, upphör det inte på 40 dagar,\n4. [de] Der Bauer von der alten Art Trägt den Pelz bis Himmelfahrt, Und thut ihm dann der Bauch noch weh, So trägt er ihn bis Bartelme. || Bonden av den gamla sorten bär pälsen till Kristi himmelsfärd, och gör magen ännu ont på honom, så bär han den till Bartolomeus.\n5. Är dagen blåsig, blir blåst under sommaren. (hör till 3 maj, Korsmässa)\n6. [de] Georg (24/4), Marks (25/4), Jakob (1/5) und Kreuzlein (3/5), Diese Vier machen den Markt vom Wein, || Göran (24/4), Markus (25/4), Jakob (1/5) och lilla korset (3/5), dessa fyra gör vinmarknaden, (hör till 3 maj, Korsmässa)\n7. [en] Be it early or be it late, May will bring the corn quake. || Vare sig det är tidigt eller sent / får maj säden att darra.\n8. [fr] Fleur de Mai il faut s'y fier. || På majs blomning kan man lita.\n\nDag 2027-05-07 (7 maj, Stanislaus)\n1. [de] Der siebente Mai ist eine Schlange. || Sjunde maj är en orm.\n2. [pl] Domicela święta zimy nie pamięta. || S:ta Domicela minns inte vintern.\n3. [de] —, wird viel Stroh und wenig Samen; (v.) || —, blir det mycket halm och lite frö; (v.) (hör till 6 maj, Kristi himmelsfärdsdag)\n4. [fr] S'il pleut le jour de la Saint Jean chaude, Les biens de la terre dépérissent jusqu'à l'autre || Om det regnar på den varma Johannesdagen, tynar jordens gröda fram till den andra (hör till 6 maj, Sigismund)\n5. En bisvärm i maj är likaså mycket värd som ett lass hö.\n6. [de] Koth im Mai, Staub im August. (Pic.) || Smuts i maj, damm i augusti. (Pic.)\n7. [de] Nasser Mai, volles Heu. || Våt maj, fullt med hö.\n8. [pl] W maju kwarta deszczu, kropla błota. || I maj ett stop regn, en droppe lera.\n\nDag 2027-05-08 (8 maj, Akatius)\n1. [en] If on the 8th of May it rain, It fortells a wet harvest, men sain.—T. Fuller. || Om det regnar den 8 maj förebådar det en våt skörd, säger folk. – T. Fuller.\n2. Kristi Himmelfärdsdag sa de var den första sommardagen. (hör till 6 maj, Kristi himmelsfärdsdag)\n3. [it] Se'l piöv ol de del Assenziü Töt l'e bel e gnent l'e bu—Bergamo: || Om det regnar på Kristi himmelsfärdsdag, är allt vackert och ingenting gott—Bergamo: (hör till 6 maj, Kristi himmelsfärdsdag)\n4. [nl] Klein Jan voor het waelsche porten, Sint Jans in d'olie || Lille Jan före den latinska porten, S:t Johannes i oljan (hör till 6 maj, Sigismund)\n5. \" Majsnö gör frukten ve \", hette det efter gammalt, dels blir de späda blomknopparna kanske iblandförfrusna, dels går den våta tunga snön illa åt trädens grenar och kvistar.\n6. [de] Kühler Mai und warmer Juni geben gutes Brod und guten Wein; || Sval maj och varm juni ger gott bröd och gott vin;\n7. [en] Who doffs his coat on a winter's day Will gladly put it on in May. || Den som tar av sig rocken en vinterdag / tar gärna på sig den i maj.\n8. [de] Der Mai is ön Habarn sei' Winda. || Maj är havrens vinter."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\"date\": \"2027-05-01\", \"order\": [1, 2, 3, 5, 4, 7, 6, 8], \"unfit\": [6, 8]},\n    {\"date\": \"2027-05-02\", \"order\": [2, 4, 1, 3, 6, 5, 8, 7], \"unfit\": [7]},\n    {\"date\": \"2027-05-03\", \"order\": [2, 1, 6, 4, 8, 7, 5, 3], \"unfit\": [3]},\n    {\"date\": \"2027-05-04\", \"order\": [3, 2, 1, 4, 5, 6, 8, 7], \"unfit\": [8]},\n    {\"date\": \"2027-05-05\", \"order\": [1, 7, 5, 4, 2, 3, 8, 6], \"unfit\": [6]},\n    {\"date\": \"2027-05-06\", \"order\": [1, 2, 3, 4, 8, 7, 5, 6], \"unfit\": [5]},\n    {\"date\": \"2027-05-07\", \"order\": [5, 7, 1, 6, 8, 4, 2, 3], \"unfit\": [3]},\n    {\"date\": \"2027-05-08\", \"order\": [1, 6, 5, 8, 7, 2, 3, 4], \"unfit\": [4]}\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3twOGUIrp9l4P7zI90a8cKNImhhC99ozlxIQg69dF8v6RnrnE2UnwgqzWijFn2AxKWh0/TuqE9/OEVUwH801psvg73xxL+oO+Rq7VZ69nsikyF/VKrUmAs3etN90jYkBBa1UhlzxLV73qgzDordDjLuKpFTXLyXFm35c0vV6XX6b0y+LP/q5tRkzXQHZwwKyVi3AiM7WGT/f33g8J6ZvpV/J2EH+3c="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3204,
+   "candidatesTokenCount": 424,
+   "totalTokenCount": 3628,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3204
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "nVQwa6qFL8buiLMPqf-FqAQ"
+ }
+}

@@ -21,6 +21,7 @@ saying:attunda-dag-ef-sol-birtir-aflanaeg-efd71e
     :hasText "áttunda dag ef sól birtir, aflanægð ei kvíða þyrftir."@is ;
     :swedishText "lyser solen den åttonde dagen, behöver du inte oroa dig för fångsten."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Åttonde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

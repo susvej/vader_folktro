@@ -18,6 +18,7 @@ saying:nijonde-natt-da-skal-myckit-folck-0923d0
     a :Saying ;
     :hasID "nijonde-natt-da-skal-myckit-folck-0923d0"^^xsd:token ;
     :hasText "Nijonde Natt. Då skal myckit Folck siukt blifwa Helsoot skal sigh tå til monga gifwa."@sv ;
+    :hasSayingComment "Nionde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "wind"@en ;
     :observable true ;

@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-03-06",
+  "2027-03-07",
+  "2027-03-08",
+  "2027-03-09",
+  "2027-03-10",
+  "2027-03-11",
+  "2027-03-12",
+  "2027-03-13"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-03-06 (6 mars, Ebba)\n1. Om det inte blir frost den 6 mars, så skulle det bli fyra \"göknätter\" vid midsommartiden.\n2. Om björken den dagen blommar skall det bliva en god rågskörd, om alen visar samma, skall det bliva ett gott kornår och om aspen gör sammaledes skall det bli gott havreår. (hör till 7 mars, Perpetua)\n3. [pl] Męczennicy jeśli psocą, będzie dżysto wielką nocą; a gdy kropla dżdżu nie spadnie, przez sześć niedziel będzie ładnie. || Om Martyrerna ställer till spratt, blir det regnigt vid påsk; men faller inte en droppe regn, blir det vackert i sex veckor. (hör till 9 mars, Fyrtio martyrer)\n4. Regnar det i mars, så har man äfven att vänta regn i juni.\n5. Med \" genväder \" menas dels om det t.ex. är varmt och gott väder i mars månad, så brukar man säga att \" det får vi igen i nästa månad d.v.s. vinter och rusk.\n6. [de] Der März, hack' ihn, kommt an wie ein Löwe, und geht fort wie ein Lamm. (nrd. engl.) || Mars, hacka honom [?], kommer in som ett lejon och går ut som ett lamm. (nordeng.)\n7. [de] Wenn im März ist Mückenspiel, Sterben der Schafe viel. || Om det är mygglek i mars, dör många får.\n8. [de] Wenn's im März donnern thut, wird's dem Schnee nicht gut. || Om det åskar i mars, går det inte väl för snön.\n\nDag 2027-03-07 (7 mars, Perpetua)\n1. Perpetua d. 7 mars ... göra isarne osäkra\n2. 'Om Perpetua sig visar grön, Blir våren tidig och den blir skön. Om Perpetua har snö i håren, Så dröjer det mycket länge med våren, Och om Perpetua har is på sjö, Så kommer säkert april med snö.'\n3. [de] Wie die Vierzig, so Peterstag. || Som de fyrtio, så Petrus dag. (hör till 9 mars, Fyrtio martyrer)\n4. Marsagroen kommer sällan åt laa .\n5. Mars torr, April våt, och Majus kall, Fyller Bondens Hus och Lador all.\n6. [de] Wie der März den Wald findet, so verläßt er ihn. || Som mars finner skogen, så lämnar han den.\n7. [de] Wenn man im März in einem Siebe Schnee über die Saaten trägt, so sieht man es in der Ernte noch, || Om man i mars bär snö i ett såll över sådden, så syns det ännu vid skörden,\n8. [de] März, dar du Schnee rausschlärzt, un de April tutt a noch wosser will. || Mars, där du släpar ut snön, och april vill ändå ha vatten.\n\nDag 2027-03-08 (8 mars, Filemon)\n1. Om det var frost natten till den 8:de 1110 mars (fyratio martyrer), skulle det från den dagen räknat bli fyratio frostnätter under våren.\n2. Sjöisarne lossna. (hör till 9 mars, Fyrtio martyrer)\n3. [de] Mit Beginn der Woche, in die Georgi fällt, enden die vierzig kalten Tage der vierzig Märtyrer. || Med början av den vecka då S:t Göran infaller slutar de fyrtio martyrernas fyrtio kalla dagar. (hör till 9 mars, Fyrtio martyrer)\n4. Vår vädret vackert och klart då så skulle det bli ett mycket gott år med god skörd.\n5. Mars snö gör frukten ve.\n6. [de] März Der Lämmer Scherz; April Treibt sie wieder in die Still'. || Mars är lammens skämt; april driver dem tillbaka in i stillheten.\n7. [de] Im März weht der Wind aus der Birke, (cz.) || I mars blåser vinden ur björken, (tj.)\n8. [de] Wenn's im März schneit, so sitzt der Senne auf der Horst ob und isst Weissbrot. || Om det snöar i mars sitter sennen uppe på fäboden och äter vitt bröd.\n\nDag 2027-03-09 (9 mars, Fyrtio martyrer)\n1. 40 martyrer, den 9 mars, var också av betydelse för väderleken.\n2. Tjällossningen börjar.\n3. den 9 mars var de 40 Matyrer då det nästan Altid var kallt.\n4. [de] An Gregorii einen Regenguß auf das Haupt, die Hacke auf dem Buchweizenfeld, (slov.) || På Gregorius en regnskur över huvudet, hackan på bovetefältet, (slov.) (hör till 12 mars, Viktoria)\n5. [de] Von Gregori, wo der Bär das erstemal aus dem Loche geht, sind etwas mehr als vierzig Tage bis Georgi, wo er keinesfalls mehr im Loche bleibt. || Från Gregorius, då björnen första gången går ur idet, är det något mer än fyrtio dagar till S:t Göran, då han inte i något fall stannar kvar i idet. (hör till 12 mars, Viktoria)\n6. [de] März in der Blum' und Sommer ohne Thau, Des wird man am Ende nicht frauh, || Mars i blom och sommar utan dagg, det blir man till slut inte glad över,\n7. [en] As much dew as shown in March so much fog rises in August. || Så mycket dagg som visar sig i mars, så mycket dimma stiger i augusti.\n8. [it] Se Marz no l'incodega, Mag no sega, || Om mars inte sätter an (grönskan), skär maj inte; (l.)\n\nDag 2027-03-10 (10 mars, Apollonius)\n1. [de] Wie das Wetter auf Vierzig Ritter ist, so bleibt es vierzig Tage lang; || Som vädret är på de fyrtio riddarnas dag, så förblir det i fyrtio dagar;\n2. [en] Mists or hoar-frosts on this day betoken a plentiful year, but not without some diseases. || Dimma eller rimfrost denna dag betyder ett rikt år, men inte utan vissa sjukdomar.\n3. [de] Friert es nicht an diesem Tage, so erwarten die Deutschen ein fruchtbares Jahr, || Fryser det inte denna dag, så väntar sig tyskarna ett fruktbart år,\n4. [de] An Gregori öffnet der Frosch das Maul, || På Gregorius öppnar grodan munnen, (hör till 12 mars, Viktoria)\n5. Hvad mars ej vill, kommer efter i april.\n6. [de] Wenn März und April zu trocken und licht, So geräth das Futter nicht; || Om mars och april är för torra och ljusa, så blir fodret inte bra;\n7. [de] Auf einen freundlichen März folgt ein freundlicher April. || På en vänlig mars följer en vänlig april.\n8. [de] Wenn im März der Hahn kräht auf dem Mist, ändert sich das Wetter oder es bleibt wie es ist. || Om tuppen gal på gödselstacken i mars, ändrar sig vädret eller så förblir det som det är.\n\nDag 2027-03-11 (11 mars, Vindicianus)\n1. om det blåste nordan och var kallt de två första dagarna men på tredje dagen kastade om och blev milt, så var detta utslaget; \"tredje dagen bryter\n2. [de] Regen, den die vierzig Märtyrer (11. März) senden, wird nach vierzig Tagen erst enden. || Regn som de fyrtio martyrerna (11 mars) sänder upphör först efter fyrtio dagar.\n3. Beträffande dessa märken gäller, att \"Gregorius bryter av.\" (hör till 12 mars, Viktoria)\n4. [de] Z' Drijöring1 muess da Wida schwör'n, dass a seinö Schefl ön Feld kan danörn. || Vid Gregorius måste vädret svära att han kan torka sina kärvar på fältet. (hör till 12 mars, Viktoria)\n5. Göja lånade elva dar av mars te frysa ihjäl en bock på.\n6. [de] Im März viel Nebel, viel Gewitter im Sommer, || Mycket dimma i mars, många åskväder på sommaren,\n7. [de] Innehaltender März ist Gold werth. || Återhållsam mars är guld värd.\n8. [de] Im März muß man eine Kopflerche auf dem Grunde eines Saatfeldes sehen können, || I mars måste man kunna se en tofslärka på botten av ett sädesfält,\n\nDag 2027-03-12 (12 mars, Viktoria)\n1. Om dåligt väder inträffar, så kommer ingen frost mer på marken.\n2. Bestämmer vädret för 40 dagar.\n3. Är denna dag klar, så blir skörden god.\n4. [pl] Na świętego Grzegorza idą rzeki do morza. || På S:t Gregorius går floderna till havet.\n5. [pl] Na świętego Grzegorza szuka kawka łoża. || På S:t Gregorius söker kajan bo.\n6. [de] Trockener März füllt den Keller. || Torr mars fyller källaren.\n7. [fr] En mars quand il tonne Chacun s'en étonne; || När det åskar i mars / förvånas alla;\n8. [de] Wenn der März nicht das Seine thut, ist der Juni nicht wohlgemuth. || Om mars inte gör sitt, är juni inte vid gott mod.\n\nDag 2027-03-13 (13 mars)\n1. Den 12 mars brukade en fågel, som kallades \"käll\" komma till ett skär utanför Bagviken[?], och då blev det kallt en tag (hör till 12 mars, Viktoria)\n2. Gregorius tö ä bätter än äångå lass hö. (hör till 12 mars, Viktoria)\n3. Sådant vädret är på \"Gregorius\" sådan blir försommaren. (hör till 12 mars, Viktoria)\n4. [de] Gregori legt die wilde Ente das erste Ei. || På Gregorius lägger vildanden sitt första ägg. (hör till 12 mars, Viktoria)\n5. [de] Noh Gregori bringt d' Byse d' Frucht i's Land und thuet's Heu d'rus. || Efter Gregorius för nordanvinden in säden i landet och tar ut höet. (hör till 12 mars, Viktoria)\n6. [de] März nicht zu trocken und nicht zu naß, Füllt dem Bauer Scheuer und Faß; || Mars inte för torr och inte för våt fyller bondens lada och fat;\n7. [de] Wenn der März nicht märzt, denkt der April arg, (v.) || Om mars inte marsar, tänker april ont, (v.)\n8. [de] März windig, April regnerisch, wird aus gutem Bienenhaus ein schlechtes. || Mars blåsig, april regnig, blir av ett gott bistock ett dåligt."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-03-06\",\n      \"order\": [1, 4, 8, 7, 6, 2, 3, 5],\n      \"unfit\": [2, 3, 5]\n    },\n    {\n      \"date\": \"2027-03-07\",\n      \"order\": [2, 5, 4, 6, 1, 3, 7, 8],\n      \"unfit\": [1, 3, 7, 8]\n    },\n    {\n      \"date\": \"2027-03-08\",\n      \"order\": [1, 5, 6, 8, 2, 3, 4, 7],\n      \"unfit\": [2, 3, 4, 7]\n    },\n    {\n      \"date\": \"2027-03-09\",\n      \"order\": [3, 2, 7, 8, 6, 1, 4, 5],\n      \"unfit\": [1, 4, 5]\n    },\n    {\n      \"date\": \"2027-03-10\",\n      \"order\": [1, 3, 2, 5, 6, 7, 4, 8],\n      \"unfit\": [4, 8]\n    },\n    {\n      \"date\": \"2027-03-11\",\n      \"order\": [2, 5, 6, 7, 1, 3, 4, 8],\n      \"unfit\": [1, 3, 4, 8]\n    },\n    {\n      \"date\": \"2027-03-12\",\n      \"order\": [3, 1, 4, 5, 6, 7, 8, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-03-13\",\n      \"order\": [6, 8, 7, 2, 3, 5, 1, 4],\n      \"unfit\": [1, 4]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3v5ZBQ8F3gq/+ALEfwqPu5iFl2eWqXjYIGJ4/evTsgi1TMNrruUm0HBGtk1/ocQ1AyrPDgTC5L0DdcUmu8ZLKJwptyViXeiqDaSNfat/KvVT/gtUVZdClkFXHj06VBXZrjp3iBEE8cTQozpGTwLPGWBSJHhRKqqFZ5pPVwWtfgupt3Ji4Z9BZTZrbPfn+G3QkUm4mqMm53CYKAOjQA5K9+snVZSsw=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3107,
+   "candidatesTokenCount": 545,
+   "totalTokenCount": 3652,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3107
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "g1Qwa47RDb2jo_UPx8Kq-AM"
+ }
+}

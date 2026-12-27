@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-06-26",
+  "2027-06-27",
+  "2027-06-28",
+  "2027-06-29",
+  "2027-06-30",
+  "2027-07-01",
+  "2027-07-02",
+  "2027-07-03"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-06-26 (26 juni)\n1. [is] Eins og viörar sjö sofenda dag (27. Jun.), eins viðrar næstu sjö vikur. || Såsom vädret är på sjusovaredagen (27 juni), så blir vädret de närmaste sju veckorna. (hör till 27 juni, Crescens)\n2. [fr] Les sept dormans Remettent le temps. || Sjusovarna ställer om vädret. (hör till 27 juni, Crescens)\n3. [de] Wenn der Kukuk nach Johanni singt, Einen nassen Herbst er uns bringt. || Om göken sjunger efter midsommar, bringar han oss en våt höst. (hör till 24 juni, Midsommardagen)\n4. [de] Wieviel Tage nach Johanni der Kukuk schreit, soviel Tage nach Michaeli keine Kälte kommt. || Så många dagar som göken ropar efter midsommar, så många dagar efter Mikaelsdagen kommer ingen köld. (hör till 24 juni, Midsommardagen)\n5. [de] Am Johannistag muss man einen borsdorfer Apfel im Flachs verstecken können, wenn er gerathen soll. || På midsommardagen måste man kunna gömma ett borsdorferäpple i linet om det ska lyckas. (hör till 24 juni, Midsommardagen)\n6. [fr] Orages avant la Saint Jean Ne sont pas dangereux, Après ils sont violents. || Oväder före midsommar är inte farliga, efteråt är de våldsamma. (hör till 24 juni, Midsommardagen)\n7. [pl] Jana Chrzciela, już kwiecia wiela. || Vid Johannes döparen finns redan många blommor. (hör till 24 juni, Midsommardagen)\n8. När det om sommaren regnar, medan solen tillika skiner klar, heter det nemligen, att «{ daff är det stort gästahud i htmmelen.»\n\nDag 2027-06-27 (27 juni, Crescens)\n1. [da] Naar det regner paa Syvsoverdagen (27de Juni), saa skal det regne syv Uger efter. K. 1593. || När det regnar på sjusovaredagen (27 juni) ska det regna sju veckor efter. K. 1593.\n2. [de] Sind die Schläfertage nass Nicht gut fur Scheuer und Fass. || Är sjusovardagarna våta, är det inte bra för lada och tunna.\n3. [de] Regen von St. Peter regnet mit der Pfanne, || Regn från S:t Petrus regnar med pannan, (hör till 29 juni, Petrus)\n4. [fr] Saint Pierre et Saint Paul Lavent les rues de Saint Martial. || S:t Petrus och S:t Paulus tvättar gatorna åt S:t Martialis. (hör till 29 juni, Petrus)\n5. [de] Vor Johannis trecket de Gewitters windaf (oder: mit dem Winde)', nâ Johannis windan (oder: gegen den Wind). || Före midsommar drar åskvädren med vinden, efter midsommar mot vinden. (hör till 24 juni, Midsommardagen)\n6. [de] Johanni gibt dem Obst das Salz, Jakobi (25. Juli) das Schmalz. || Johannes ger frukten saltet, Jakob (25 juli) flottet. (hör till 24 juni, Midsommardagen)\n7. [pl] Już św. Jan ochrzcił wody, to się kąpać dla ochłody. || Nu har S:t Johannes döpt vattnen, så bada för att svalka dig. (hör till 24 juni, Midsommardagen)\n8. När tunna moln synes på himlavalvet, liksom små vågor. Då bygger Noak sin ark\n\nDag 2027-06-28 (28 juni, Leo)\n1. [fr] S'il pleut à la veille saint Pierre La vigne est réduite au tiers. || Om det regnar kvällen före Petrus dag / minskas vinet till en tredjedel.\n2. När Göken gal till Petri Pauli dag, väntar han en varm höst. (hör till 29 juni, Petrus)\n3. [fr] On craint le coq de la Saint Pierre: lorsqu'il chante, il amene le mauvais temps. || Man fruktar S:t Petrus tupp: när den gal, för den med sig dåligt väder. (hör till 29 juni, Petrus)\n4. [en] If it rains on St. Peter’s day (29th) the bakers will have to carry double flour and single water; if dry, they will carry single flour and double water. || Om det regnar på Petrus dag (den 29:e) får bagarna bära dubbelt mjöl och enkelt vatten; om det är torrt bär de enkelt mjöl och dubbelt vatten. (hör till 29 juni, Petrus)\n5. [de] Hüt dich vor Hitz, meyd Arbeit gross' iss kalt, bad nit, dein Blut nicht lass. Misch den Wein mit ein Wassertrunk, wenig auch schlaff, das ist gesundt. Treib Schäfer dein beschornes Schaf, jetzt in den kühlen Schatten: und halte deinen Mittagsschlaf, das Gras kommt dir zu statten. || Akta dig för hetta, undvik stort arbete, ät kallt, bada inte, låt inte ditt blod. Blanda vinet med en vattendryck, sov också litet, det är sunt. Driv, herde, ditt klippta får nu in i den svala skuggan: och håll din middagssömn, gräset kommer dig till godo.\n6. [is] Aðrir segja, að ef snjói á fjöll í hverjum sumarmánuði, verði góður vetur. || Andra säger att om det snöar på fjällen i varje sommarmånad, blir det en god vinter.\n7. [en] If the spring and summer are dry, the early autumn, and the late autumn as well, are close and free from wind. || Är våren och sommaren torra, blir tidiga hösten, och sena hösten likaså, kvava och fria från vind.\n8. Vid långvarig torka bildades det ett klister på grässtråna och detta fastnade som beck på liens egg och då skar den inte gräset.\n\nDag 2027-06-29 (29 juni, Petrus)\n1. Är Petrusfiagen mycket varm, blir i dass ställe-; en sträng köld på juldagen.\n2. 29 6, Petrus, \" Persmäss \": \" Ett vackert persmässregn är mer värt.än Konungens alla skatter \".\n3. [de] Regen an Peter und Paul Wird die Weinlese faul. || Regn på Petrus och Paulus, blir vinskörden rutten.\n4. [de] wenn der 29. Juni schön und ohne heftigen Wind sei, den ganzen Herbst so angenehmes Wetter haben werden || om den 29 juni är vacker och utan häftig vind, ska man ha lika behagligt väder hela hösten\n5. När skatan reder högt i trädet, blir det våt sommar, men reder hon lågt, blir det torr sommar.\n6. [da] Sommeren er en Herre; da er (der) Kakkelovn under hver en Busk. 1, 3. || Sommaren är en herre; då finns det en kakelugn under varenda buske. 1, 3.\n7. [en] It is always windy in barley harvest ; it blows off the heads for the poor. || Det blåser alltid vid kornskörden; det blåser av axen åt de fattiga.\n8. rakt igenom ryMäen, blir det mera tö eller snö, men om dom håller sig vid horisonten helst i norr blir kalt och klart väder.\n\nDag 2027-06-30 (30 juni, Martialis)\n1. När det regnar Petri i tång så regnar dä sju veckor i tång (hör till 29 juni, Petrus)\n2. [de] Schön zu Sanct Paul Füllt Taschen und Maul. || Vackert till Sankt Paulus fyller fickor och mun. (hör till 29 juni, Petrus)\n3. [it] Aqua de San Peder Aqua senza meder. || Vatten på S:t Petrus, vatten utan skörd. (hör till 29 juni, Petrus)\n4. [de] Peter und Paul brechen (dem Roggen) den Halm ab, Nach vier Wochen schneiden wir ihn ganz ab. || Petrus och Paulus bryter av (rågens) strå, efter fyra veckor skär vi av det helt. (hör till 29 juni, Petrus)\n5. Så långa som tistlarna är på sommarn - så djup blir snön under vintern.\n6. [da] Naar Sigen (ɔ: side, sure, lave Steder) vinder, da taber Bonden (ɔ: i en tør Sommer, naar side Jorder give mest Korn; thi vaad Sommer er bedre, end tør). 1, 9. || När sänkan (d.v.s. låga, sura, sanka ställen) vinner, då förlorar bonden (d.v.s. i en torr sommar, när låglänta jordar ger mest säd; ty våt sommar är bättre än torr). 1, 9.\n7. Om det är mycket myggor på kvällen, så bli det däremot regn följande dag.\n8. En stor mångård betyder snö rikligt inom närmaste timmar, liten mångård litet snö.\n\nDag 2027-07-01 (1 juli, Aron)\n1. [da] hvis det regner 1ste Juli, vil det regne i 4 Uger. || om det regnar den 1 juli, kommer det att regna i 4 veckor.\n2. Regn denna dag bådar våt sommar följande år. (hör till 2 juli, Marie besökelse)\n3. [de] Gett die Marie tråke nü (über das Gebirge), ze gettse nåss rü; gettse nåss nü, ze gettse tråke rü. || Går Maria torr över (berget), så går hon våt tillbaka; går hon våt över, så går hon torr tillbaka. (hör till 2 juli, Marie besökelse)\n4. [de] An Peter und Pol Läuft der Haas in den Kohl. || På Petrus och Paulus springer haren in i kålen. (hör till 29 juni, Petrus)\n5. [en] No tempest, good July, Lest the corn look ruely. || Ingen storm, gode juli, så att säden inte ser bedrövlig ut.\n6. [en] Summer in winter and summer’s flood Never boded an Englishman good. || Sommar om vintern och sommarflod / har aldrig bådat en engelsman gott.\n7. När det molnar på eftermiddagen eller kvällen då blir det 'trå' väderlek.\n8. Förr i världen hade en alltid till märke att det skulle bli regn efter frostnätter som kom på hösten eller våren.\n\nDag 2027-07-02 (2 juli, Marie besökelse)\n1. Marie besökelsedag (troligen 2 dre -) Sådant vädret är på denna dagen, troddes detdungefär bli en hel månad derefter.\n2. Om det regnar MarieJbesökelsedag, (2:juli) blev dat regn.fle, ra dagar i rad.\n3. [is] „Ef aö Máríumessa er vot, sem miöju sumri er næsta, muntu hafa í nánd afnot nokkra daga hiö fæsta.\" || ”Om Mariamässan är våt, den som ligger närmast mitten av sommaren, så får du snart nytta av [vädret] några dagar som minst [?].”\n4. [en] Peter and Paul will rotten the roots of the rye. || Petrus och Paulus får rågens rötter att ruttna. (hör till 29 juni, Petrus)\n5. [en] Ne'er trust a July sky. || Lita aldrig på en julihimmel.\n6. [de] Früher Sommer, später Hunger. || Tidig sommar, sen hunger.\n7. Stark uppsjö bådar regnväder, motsatsen torka.\n8. Regnar det då så kommer det regn i sju Veckor framöver.\n\nDag 2027-07-03 (3 juli, Anatolius)\n1. [en] Dog days bright and clear Indicate a good year; But when accompanied by rain, We hope for better times in vain. || Rötmånaden ljus och klar / förebådar ett gott år; / men när den åtföljs av regn / hoppas vi förgäves på bättre tider.\n2. [en] As the dog days commence so they end. || Som rötmånaden börjar, så slutar den.\n3. [is] Klárt veöur á þíngmáríuméssti (2. Jul.) merkir góða veöráttu fram úr. || Klart väder på Marie besökelsedag (2 juli) betyder gott väder framöver. (hör till 2 juli, Marie besökelse)\n4. [de] Wenn's im Juli bei Neumond donnert, so verdirbt der Roggen in den Thälern und die Gerste im Gebirge. || Om det åskar vid nymåne i juli, så fördärvas rågen i dalarna och kornet i bergen.\n5. [de] Fault im Heumonat eine Bürde Heu, so wächst eine Fahrt Trauben zu. || Ruttnar en börda hö i juli växer ett lass druvor till.\n6. [en] If woollen fleeces spread the heavenly way, Be sure no rain disturbs the summer day. || Om ulliga fårskinn breder ut sig över himlavägen, kan du vara säker på att inget regn stör sommardagen.\n7. när grisarna buro halmstrån i mun betydde det oväder strax4 En försenad vårdag, ansågs som fjorton sagor försenad skörd.\n8. När mycket solskensregn faller i sädesblommor och mycket ohyra och råttor finnas, så blir året ofruktbart."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-06-26\",\n      \"order\": [3, 4, 6, 1, 2, 5, 7, 8],\n      \"unfit\": [5, 7, 8]\n    },\n    {\n      \"date\": \"2027-06-27\",\n      \"order\": [1, 2, 5, 8, 4, 3, 6, 7],\n      \"unfit\": [3, 6, 7]\n    },\n    {\n      \"date\": \"2027-06-28\",\n      \"order\": [1, 2, 3, 4, 6, 7, 5, 8],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-06-29\",\n      \"order\": [2, 1, 3, 4, 5, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-06-30\",\n      \"order\": [1, 5, 7, 2, 4, 3, 6, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-07-01\",\n      \"order\": [1, 5, 7, 6, 3, 2, 4, 8],\n      \"unfit\": [2, 4, 8]\n    },\n    {\n      \"date\": \"2027-07-02\",\n      \"order\": [1, 2, 3, 5, 7, 6, 4, 8],\n      \"unfit\": [4, 8]\n    },\n    {\n      \"date\": \"2027-07-03\",\n      \"order\": [1, 2, 4, 5, 6, 8, 3, 7],\n      \"unfit\": [3, 7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vrhXu4h4Q6RnijeSC0Al4J7ZXSwIUAAMj0wbalEqHMT316DuiNk+OY2NVZCITS+VrFuGCGMKLQXbVQvcU6DG8v0byh2z+Usf7hlfxr/9CPo+2Ssq70vV6Ym9Tvqib+jNaWZkLb8O8JOA0PN17VyE6P3vUUmboSyf5uDEWHJpqXZ2vu3FK0FjKyTmWkJQcaR3EksZBdwX+RJYN3jLzHNjSj1GaEhFU="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3745,
+   "candidatesTokenCount": 527,
+   "totalTokenCount": 4272,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3745
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "uFQwa6rrK4CMytMPgfn9gAc"
+ }
+}

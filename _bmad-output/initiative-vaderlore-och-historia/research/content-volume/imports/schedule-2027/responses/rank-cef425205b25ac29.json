@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-04-23",
+  "2027-04-24",
+  "2027-04-25",
+  "2027-04-26",
+  "2027-04-27",
+  "2027-04-28",
+  "2027-04-29",
+  "2027-04-30"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-04-23 (23 april, Georgius)\n1. [da] Ni Dage før St. Jørgens Dag lader Gjøgen sig høre. || Nio dagar före S:t Görans dag låter göken höra sig.\n2. [de] Wenn die Reben um Sanct Georg noch blind, Soll sich freuen Mann, Weib und Kind, || Om vinrankorna ännu är blinda kring Sankt Göran, ska man, hustru och barn glädjas,\n3. [pl] Kiedy grzmi w święto Wojciecha, roście rolnikom pociecha. || När det åskar på S:t Adalberts dag, växer böndernas tröst.\n4. [de] Um Sanct Georg — kommt der Storch. || Kring Sankt Göran — kommer storken.\n5. [de] Es giebt keinen Sommer vor Georgi, und keinen Bruder, so lange die Mutter nicht niederkommt, || Det finns ingen sommar före Göran, och ingen bror så länge modern inte har fött,\n6. [de] Kalte regen, die vor St. Georgentag fallen, solt man mit Nadeln wieder auss der erden graben. || Kalla regn som faller före S:t Görans dag ska man gräva upp ur jorden igen med nålar.\n7. [de] St. Adalberti, Sommertrost! || S:t Adalbert, sommartröst!\n8. [de] St. Georg füttert die Kühe, Nikolaus die Pferde, der hl. Elias (20. Juli) beginnt den Schnitt, die allerreinste Mutter Gottes (8. Sept.) beendet ihn, und die Fürsprecherin Maria (1. Okt.) räumt das Feld. || S:t Göran utfodrar korna, Nikolaus hästarna, den helige Elias (20 juli) börjar skörden, den allra renaste Guds moder (8 sept.) avslutar den, och förebedjerskan Maria (1 okt.) röjer fältet.\n\nDag 2027-04-24 (24 april, Albertina)\n1. [sc] In sa vigilia de Sanctu Marcu si faghet abbitta, Abbundantia de figu cabidannitta. (sa.) || Duggar det på aftonen före S:t Markus, blir det överflöd på septemberfikon. (sa.)\n2. [pl] Kiedy Jerzy skryje wronę w życie, będzie zboża obficie. || När Göran gömmer kråkan i rågen, blir det säd i överflöd.\n3. [pl] Na święty Jerzy rosa, nie trzeba koniom owsa. || Dagg på S:t Göran, hästarna behöver ingen havre.\n4. [en] At St. Gorgen (24th) the meadow turns into hay. || På S:t Göran (den 24:e) blir ängen till hö.\n5. [de] Sanct-Georgi Pferd (24. April) tritt den Hafer in die Erd'. || S:t Görans häst (24 april) trampar havren ned i jorden.\n6. [fr] Georget, Marquet, Phalet (St Vitalis, April 28) Sont trois casseurs de gobelets—Aube : || Görel, Markus, Vitalis (S:t Vitalis, 28 april) är tre bägarkrossare—Aube: (hör till 23 april, Georgius)\n7. [de] Am heiligen Georg säe Deine Gerste. Sanct Mark's (25. April) ist's zu spät. || På helige Göran så ditt korn. Sankt Markus (25 april) är det för sent. (hör till 23 april, Georgius)\n8. Det var bra att så korn när det blåste nordan vind, av vad orsak är obekant.\n\nDag 2027-04-25 (25 april, Markus)\n1. Den 25 Markus är vanligen kall\n2. [da] Saa længe Frøerne kvække før St. Markus Dag (25. April), saa længe skal de tie efter. || Så länge grodorna kväker före Markusdagen (25 april), så länge ska de tiga efteråt.\n3. [de] Giebt's an Markus Sonnenschein So bekommt man guten Wein, || Blir det solsken på Markus, så får man gott vin,\n4. [de] Ist Markus kalt, ist auch die Bittwoch kalt. || Är Markus kall, är också gångveckan kall.\n5. [de] Wenn auf Markus eine Krähe sich ins Korn verbirgt, auf Maitag ein Wolf darin liegt, die Last des Korns die Scheuer biegt. || Om en kråka gömmer sig i säden på Markus och en varg ligger i den på majdagen, böjer säden ladan med sin tyngd.\n6. [pl] Świętego Marka buchnie ciepło jak z garnka. || På S:t Markus väller värmen ut som ur en gryta.\n7. [de] Auf Sanct Jürgen Soll man die Kuh von der Wiese schürgen, || På Sankt Göran ska man driva kon från ängen, (hör till 23 april, Georgius)\n8. De gula sädesärlorna visade sig även vid rätt såtid, men om de förekommo sparsamt, blev det en \"kinkig\" plogand.\n\nDag 2027-04-26 (26 april)\n1. Duggnätter. Natten till den 25:te bestämmer vårens, till d. 26:te sommarens och till d. 27:de höstens väderlek. Fryser det dessa nätter och fryser det ej ut inom 40 nätter, blir kall höst. (hör till 25 april, Markus)\n2. [de] Ist's vor Markus warm, Friert man nachher bis in den Darm, || Är det varmt före Markus, fryser man efteråt ända in i tarmen, (hör till 25 april, Markus)\n3. [pl] Deszcz w św. Marek, to ziemia jak skwarek. || Regn på S:t Markus, då blir jorden som en stekt fläsktärning. (hör till 25 april, Markus)\n4. [de] Wenn an Markus die dritten Buchen grünen, so will er mit einem guten Jahr dienen. || När den tredje boken grönskar på Markus vill han bjuda på ett gott år. (hör till 25 april, Markus)\n5. [de] Sanct Markus Kornähren bringen muss. || S:t Markus måste ge ax. (hör till 25 april, Markus)\n6. [de] Wenn Ostern auf Sanct-Markus fällt, Sanct- Anton sich an Pfingsten hält, Johann sich auf den Leichnam stellt, so schreiet Weh die ganze Welt. || Om påsk infaller på S:t Markus, S:t Antonius håller sig till pingst och Johannes ställer sig på Kristi lekamens dag, så skriker hela världen ve. (hör till 25 april, Markus)\n7. [pl] Na święty Jury, jak będą z nieba leciały wióry. || På S:t Göran, då kommer spån att flyga från himlen. (hör till 23 april, Georgius)\n8. Isen sjunker efter första dundret om våren.\n\nDag 2027-04-27 (27 april)\n1. \"Luddrer\" kallas de tre sista nätterna i april och de tre första i maj. De återkommer fjorton dar efter, 14, 15 och 16 maj, som är de sista \"luddrera\". (hör till 28 april, Ture)\n2. [fr] Quand il pleut le jour saint Marc, Il ne faut ni pouque ni sac. || När det regnar på Markusdagen / behövs varken pung eller säck. (hör till 25 april, Markus)\n3. [de] Wenn's in der Nacht vom 24. zum 25. April nicht friert, wird das Sommerkorn noch vor den Herbstfrösten reifen. || Om det inte fryser natten mellan den 24 och 25 april, mognar vårsäden redan före höstfrosterna. (hör till 25 april, Markus)\n4. [pl] Jeśli na św. Marek dyse idzie, to i na kamieniu łowies zéjdzie. || Om det regnar på S:t Markus, så gror havren också på sten. (hör till 25 april, Markus)\n5. [en] If from April 25th to 28th the full moon come with serene nights and no wind (at which times the dew commonly falls in great plenty), the ancients, from long experience, held it certain that the crops of grain would suffer. || Kommer fullmånen mellan den 25 och 28 april med klara nätter och ingen vind (då daggen vanligen faller mycket rikligt), ansåg de gamla av lång erfarenhet att det var säkert att sädesskörden skulle ta skada. (hör till 25 april, Markus)\n6. [fr] Les chevaliers de la lune rousse, hélas ! Saint Marc, Saint Eutrope (April 30), Saint Philippe (May 1), Saint Nicolas (May 9) Nous ménent de vie à trépas : Mais le chevalier S. Loup (Sept. 1) Gobe tout.—Vienne. || Den röda månens riddare, ack! S:t Markus, S:t Eutropius (30 april), S:t Filip (1 maj), S:t Nikolaus (9 maj) för oss från livet till döden: men riddaren S:t Lupus (1 sept.) slukar allt.—Vienne. (hör till 25 april, Markus)\n7. [de] Aprell ist auch ein Winterg'sell. || April är också en vinterns gesäll.\n8. När skatorna på våren bygga sina bon högt, blir det en torr sommar. Bygga de lågt, blir sommaren regnig.\n\nDag 2027-04-28 (28 april, Ture)\n1. Om det är varmt på korsmäss blir det kall sommar, är det kallt, blir sommaren varm.\n2. [de] Friert's auf Sanct Vital, So friert's noch funfzehn Mal. || Fryser det på Sankt Vitalis, så fryser det ännu femton gånger.\n3. Höres då Tordön, det året blifver frucktsamt och godt år och tecknar stor Mannadö. (hör till 1 maj, Filippus)\n4. [de] Je später der Schlehenstrauch nach dem ersten Mai blüht, desto schlimmer steht es um Korn- und Heuernte. || Ju senare slånbusken blommar efter första maj, desto sämre står det till med säd- och höskörd. (hör till 1 maj, Filippus)\n5. [de] Wenn's am ersten Maitag regnet, giebt's Eicheln die Fülle. || Om det regnar på första majdagen, blir det ollon i överflöd. (hör till 1 maj, Filippus)\n6. [en] The later the blackthorn in bloom after May 1st, the better the rye and harvest. || Ju senare slånen blommar efter den 1 maj, desto bättre råg och skörd. (hör till 1 maj, Filippus)\n7. [la] Quando, Jacobe, dies tuus est et Sancte Philippe, Nil segeti duro frigore pejus erit. || När det är din dag, Jakob, och din, helige Filip, finns intet värre för grödan än sträng köld. (hör till 1 maj, Filippus)\n8. Ha de första tordyflarna sina löss under frambenen, får man tidig vår, utan nattfrost, och tvärtom, om de sitta under bakbenen.\n\nDag 2027-04-29 (29 april)\n1. Varma sommardagar före Valborg båda kalla dagar derefter. (hör till 30 april, Valborgsmässoafton)\n2. [de] obgleich man auch behauptet, daß, regnet es, der Boden nicht recht feucht halte und folglich das Futter nicht gedeihe. || fastän man också påstår att om det regnar, håller marken sig inte riktigt fuktig och följaktligen trivs inte fodret. (hör till 30 april, Valborgsmässoafton)\n3. [de] Wer am Maiabend setzt Bohnen, Dem wird's lohnen. || Den som sätter bönor på majaftonen, honom ska det löna sig. (hör till 30 april, Valborgsmässoafton)\n4. [da] Kommer Voldborg- (ell. Valborg-) Dag (1ste Maj) med Regn, da forslaar ingen Væde det Aar. Molb. S. 299. || Kommer Valborgsdagen (1 maj) med regn, då räcker ingen väta det året. Molb. S. 299. (hör till 1 maj, Filippus)\n5. [de] Auf Philipp und Jacobi Regen Folgt sicher großer Erntesegen. || På regn på Filip och Jakob följer säkert stor skördevälsignelse. (hör till 1 maj, Filippus)\n6. [de] Regnet's an Philippi Jacobi, so hält der Acker keine Frucht. || Regnar det på Filip och Jakob, så bär åkern ingen frukt. (hör till 1 maj, Filippus)\n7. [fr] S'il pleut le premier Mai Le bœuf gagne et le cochon perd || Om det regnar den första maj, vinner oxen och förlorar grisen (hör till 1 maj, Filippus)\n8. Såningsmannen skulle bärja sig i skjortärmarna, kunde han inte det var det för kallt att så.\n\nDag 2027-04-30 (30 april, Valborgsmässoafton)\n1. Köld om Valbormässa, skal betyda Dyr Tid.\n2. [da] Regn paa Voldborg Aften eller stærk Dugg om Natten betyder et godt Aar. J. H. Smidth. || Regn på valborgsafton eller stark dagg om natten betyder ett gott år. J. H. Smidth.\n3. [de] der Regen der Walpurgisnacht die Kirschen verderbe || regnet på valborgsnatten fördärvar körsbären\n4. [en] Hoar frost on the 1st of May indicates a good harvest. || Rimfrost den 1 maj förebådar en god skörd. (hör till 1 maj, Filippus)\n5. [de] Wenn der Bauer um Maitag den Weizen mit der Laterne suchen muß, dann kann er noch gut werden. || Om bonden kring majdagen måste leta efter vetet med lykta, då kan det ännu bli bra. (hör till 1 maj, Filippus)\n6. [de] Thau am Walpurgismorgen verheisst viel Butter. || Dagg på valborgsmorgonen lovar mycket smör. (hör till 1 maj, Filippus)\n7. [de] Vmb Philipp Jacobi seynd die grössten Wetter. || Kring Filip och Jakob kommer de största ovädren. (hör till 1 maj, Filippus)\n8. Visade sig våroxen bådade det varmare väderlek, jorden torkade upp, vårsådden kunde påbörjas."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-04-23\",\n      \"order\": [4, 1, 3, 2, 6, 5, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-04-24\",\n      \"order\": [5, 4, 1, 8, 2, 3, 7, 6],\n      \"unfit\": [7, 6]\n    },\n    {\n      \"date\": \"2027-04-25\",\n      \"order\": [1, 2, 4, 3, 6, 5, 8, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-04-26\",\n      \"order\": [1, 8, 2, 3, 4, 5, 7, 6],\n      \"unfit\": [7, 6]\n    },\n    {\n      \"date\": \"2027-04-27\",\n      \"order\": [8, 7, 1, 5, 3, 2, 4, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-04-28\",\n      \"order\": [2, 1, 8, 4, 6, 5, 7, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-04-29\",\n      \"order\": [1, 8, 3, 5, 6, 4, 7, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-04-30\",\n      \"order\": [1, 2, 8, 6, 3, 4, 5, 7],\n      \"unfit\": []\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3txQnHq+8gsTx2K7lnavpL+jx+tVfwuDRvf0BmB+868jO2FT9x/UmsALZa04LXQfPDlXOmjxgbSU4wINKylbvt4ho9o7H5aH9Yj9RkxEsBnn7M4ChO+jAxSk1F5/lz6CKRL0+QYr6t3w9aEho87a8D+PGXf35Ca6G9H38DRa8cigcfRcV+TNeBvxRH2i5rP+YXvbKnWlhogDA4pJ/0uBYiPygxwnA=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3959,
+   "candidatesTokenCount": 505,
+   "totalTokenCount": 4464,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3959
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "mlQwa_3IDMSt5NoPqNvf0AE"
+ }
+}
