@@ -3,13 +3,13 @@ title: 'A handful of sayings are tested on historical series, with method and pr
 type: feature
 ticket: '4'
 created: '2026-12-27'
-status: in-progress
+status: in-review
 baseline_revision: '4b4cdec5dbb5aaca6eb891bbadffa7aca89701b8'
 route: full
 route_source: auto
 risk: high
-review: ''
-review_source: ''
+review: quick
+review_source: pinned
 lenses_ran: []
 review_loop_iteration: 0
 context:
@@ -59,14 +59,14 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `research/own-tests/tests.toml` (under the initiative folder) -- definitions for the chosen tests; commit alone, first
-- [ ] `src/vaderlore/owntests.py`, `tests/test_owntests.py`, `pyproject.toml` -- engine (stdlib), tested on invented data with known answers before touching real series
-- [ ] `graph/results/own-tests.ttl`, `data/derived/own-tests/*.csv`, `graph/shapes/shapes.ttl`, ontology -- per-year table and summary per test, with dataset version and script commit
-- [ ] `src/vaderlore/import_verdicts.py`, jsonl records -- our verdict with `basis:own-test`, derived from the result, still citing external verdicts; other variants in the same motif whose verdict now conflicts are revised to match
-- [ ] `gar-sjusovaredan-in-med-regn-gar-62d641` (same day, not seven weeks; owner 2026-12-27) -- via importer inputs: remove it from the seven-weeks motif, remove the Yr and TV 2 verdicts that judge the seven-week rule, give it a recipe that fits the same day
-- [ ] `src/vaderlore/site.py`, `site.css` -- test page (claim, method, data, period, result, interval, credit, script version), linked from saying pages
-- [ ] `research/own-tests/method-february-march.md` -- expert sheet for test A: claim, every choice and why, formulas, numbers, weaknesses
-- [ ] `widespread-untrue.jsonl` -- add `feb-mild-kall-var` if A is "Stämmer inte"; rerun `vaderlore-testmethods`
+- [x] `research/own-tests/tests.toml` (under the initiative folder) -- definitions for the chosen tests; commit alone, first
+- [x] `src/vaderlore/owntests.py`, `tests/test_owntests.py`, `pyproject.toml` -- engine (stdlib), tested on invented data with known answers before touching real series
+- [x] `graph/results/own-tests.ttl`, `data/derived/own-tests/*.csv`, `graph/shapes/shapes.ttl`, ontology -- per-year table and summary per test, with dataset version and script commit
+- [x] `src/vaderlore/import_verdicts.py`, jsonl records -- our verdict with `basis:own-test`, derived from the result, still citing external verdicts; other variants in the same motif whose verdict now conflicts are revised to match
+- [x] `gar-sjusovaredan-in-med-regn-gar-62d641` (same day, not seven weeks; owner 2026-12-27) -- via importer inputs: remove it from the seven-weeks motif, remove the Yr and TV 2 verdicts that judge the seven-week rule, give it a recipe that fits the same day
+- [x] `src/vaderlore/site.py`, `site.css` -- test page (claim, method, data, period, result, interval, credit, script version), linked from saying pages
+- [x] `research/own-tests/method-february-march.md` -- expert sheet for test A: claim, every choice and why, formulas, numbers, weaknesses
+- [x] `widespread-untrue.jsonl` -- add `feb-mild-kall-var` if A is "Stämmer inte"; rerun `vaderlore-testmethods`
 
 **Acceptance Criteria:**
 - FR-TST-07: WHEN a test has a verdict, its page shall show method, data, period, result and links to the derived table, dataset version and script commit.
