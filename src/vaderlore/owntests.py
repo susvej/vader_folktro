@@ -330,11 +330,13 @@ def verdict_texts(run: TestRun, rules: dict, place: str, tests_run: int) -> dict
     significant = ("även efter korrektion för att vi har gjort flera test" if run.p_corrected < rules["alpha"]
                    else "men inte efter korrektion för att vi har gjort flera test" if s.p < rules["alpha"]
                    else "och skillnaden kan vara slump")
+    p_value = p_text(s.p)
+    p_value = f"p {p_value}" if p_value.startswith("under") else f"p = {p_value}"
     comment = (
         f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). När {t['sign']['sv']} "
         f"({s.sign_years} år) gällde det att {t['outcome']['sv']} i {percent(s.with_sign)} procent av åren, "
         f"annars i {percent(s.without_sign)} procent. Skillnaden är {points(s.d)} procentenheter "
-        f"(95 % intervall {points(s.low)} till {points(s.high)}), p = {p_text(s.p)}, {significant}."
+        f"(95 % intervall {points(s.low)} till {points(s.high)}), {p_value}, {significant}."
     )
     if run.value == "stammer-inte" and s.d > 0:
         comment += (f" Intervallets övre gräns ligger under {percent(rules['max_top'])} procentenheter, "
@@ -343,6 +345,12 @@ def verdict_texts(run: TestRun, rules: dict, place: str, tests_run: int) -> dict
         f"Intervallet för skillnaden är {points(s.low)} till {points(s.high)} procentenheter. "
         f"Ett test på en ort ({place}), med vår egen tolkning av ordspråket; {tests_run} test har gjorts."
     )
+    # A result that depends on a choice says so: variants whose interval reaches zero.
+    weaker = [v.label for v in run.variants
+              if v.id != "main" and (s.low > 0 or s.high < 0) and v.summary.low <= 0 <= v.summary.high]
+    if weaker:
+        uncertainty += (" Med andra val är skillnaden inte längre säker (intervallet innehåller noll): "
+                        + "; ".join(weaker) + ".")
     conditions = []
     if run.period_p_corrected < rules["alpha"]:
         conditions.append(

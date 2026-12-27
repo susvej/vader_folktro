@@ -6,7 +6,7 @@ from pathlib import Path
 import pytest
 from rdflib import RDF, URIRef
 
-from conftest import RED_SKY, SJUSOVARE
+from conftest import RED_SKY, SAME_DAY, SJUSOVARE
 from vaderlore import site as site_module, testmethods
 from vaderlore.check import method_problems
 from vaderlore.graph import load, vocab
@@ -34,7 +34,7 @@ def page_block(loaded, saying: URIRef) -> str:
     return site_module.Site(loaded, site_module.Config(loaded.base, "x@example.org")).test_methods(saying)
 
 
-@pytest.mark.parametrize("name, kind", [(SJUSOVARE, "TestRecipe"), (RED_SKY, "ObservationProtocol")])
+@pytest.mark.parametrize("name, kind", [(SAME_DAY, "TestRecipe"), (RED_SKY, "ObservationProtocol")])
 def test_a_saying_has_its_method_and_fails_the_check_without_it(graph, name, kind):
     saying = iri(graph, f"saying/{name}")
     v = vocab(graph.base)
@@ -58,7 +58,7 @@ def test_the_red_sky_page_says_summer_sunsets_are_too_late_for_children(graph):
 
 
 def test_a_recipe_page_names_data_and_the_date(graph):
-    html = page_block(graph, iri(graph, f"saying/{SJUSOVARE}"))
+    html = page_block(graph, iri(graph, f"saying/{SAME_DAY}"))
     assert "Data" in html and "27 juli" in html
 
 
@@ -95,3 +95,9 @@ def test_an_own_tested_saying_still_may_not_carry_a_protocol(graph):
     graph.data.add((verdict, v.hasBasis, iri(graph, "basis/own-test")))
     graph.data.set((saying, v.hasPossibleTestMethod, method_of(graph, iri(graph, f"saying/{RED_SKY}"))))
     assert rules(graph, saying) == {"wrong-method"}
+
+
+def test_a_same_day_saying_needs_morning_and_evening_observations():
+    method, data, datasets = testmethods.recipe("rain", "rain_same_day", "den 27 juli (Sjusovaredagen)")
+    assert "på morgonen den 27 juli" in method and "på kvällen samma dag" in method
+    assert data == testmethods.DATA[testmethods.SMHI] and datasets == []

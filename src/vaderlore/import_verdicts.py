@@ -5,6 +5,10 @@ verdict-table row and work, mapped to the graph saying it is about, plus our ver
 Ordagrant and Testbart per saying, drafted by Claude. Reads ``survey-table.md`` for each
 work's URL, tier, tier reason and the person who confirmed the tier.
 
+Also reads ``research/own-tests/results.json``, written by ``vaderlore-owntests`` (story 4.4).
+For a saying tested there, our verdict is the test's: basis own test, derived from the result
+on the series and from the external verdicts, which stay cited (FR-TST-07).
+
 Writes, deterministically:
 
 * ``graph/verdicts/<saying-id>.ttl`` per saying: its external verdicts (source, tier with
@@ -479,17 +483,51 @@ def external_turtle(record: dict, survey: SurveyRow, accessed: str) -> str:
     return note + statements(f"verdict:{verdict_local(record['saying'], record['key'])}", pairs)
 
 
+def read_own_tests(input_path: Path) -> list[dict]:
+    """The results of our own tests, in the folder beside the input's; none when there is no file."""
+    path = input_path.resolve().parent.parent / "own-tests" / "results.json"
+    if not path.exists():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))["tests"]
+
+
+def _agreement(ours: str, external: str) -> str:
+    if ours == external:
+        return "agrees"
+    return "disagrees" if {ours, external} == {"stammer", "stammer-inte"} else "partly"
+
+
+def apply_own_tests(records: list[dict], tests: list[dict]) -> list[dict]:
+    """The records with our verdict on each tested saying taken from its test. Its external
+    verdicts stay, and our agreement with them follows from the two values."""
+    by_saying = {t["saying"]: t for t in tests}
+    out: list[dict] = []
+    rests: dict[str, list[str]] = {sid: [] for sid in by_saying}
+    for r in records:
+        test = by_saying.get(r.get("saying"))
+        if test is None:
+            out.append(r)
+        elif r.get("kind") != "ours":
+            if r.get("status") in WRITTEN_STATUSES:
+                rests[r["saying"]].append(r["key"])
+                r = r | {"agreement": _agreement(test["value"], r.get("value"))}
+            out.append(r)
+    out += [test | {"kind": "ours", "rests_on": rests[sid]} for sid, test in by_saying.items()]
+    return out
+
+
 def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey: dict[str, SurveyRow],
                   accessed: str) -> str:
     ext_iris = [f"verdict:{verdict_local(saying, r['key'])}" for r in externals]
     ours_iri = f"verdict:{saying}-vaderlore"
+    result = ours.get("result") if ours else None
     out = [HEADER,
            f"# Verdicts on saying:{saying} from spike 1.1 (research/similar-work/verdicts-mapped.jsonl).",
            "# Our verdict, Ordagrant and Testbart were drafted by Claude"
            + (" and reviewed by a person (:reviewedBy)." if ours and ours.get("reviewed_by")
               else " and are not yet reviewed by a person"),
            ("#" if ours and ours.get("reviewed_by") else "# (no :reviewedBy).") + " Tiers proposed by Claude and confirmed by the builder (survey-table.md).", "",
-           PREFIXES]
+           PREFIXES + (f"@prefix result:      <{PLACEHOLDER_BASE}result/> .\n" if result else "")]
     saying_pairs = [(":hasTruthVerdict", ([ours_iri] if ours else []) + ext_iris)]
     if ours:
         saying_pairs += [(":literalClaim", _text(ours, "literal_claim")),
@@ -511,17 +549,18 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
         pairs = [
             ("a", ":Verdict"),
             (":hasVerdictValue", _value(ours)),
-            (":hasBasis", "basis:external-source"),
+            (":hasBasis", "basis:own-test" if result else "basis:external-source"),
             (":hasCondition", _conditions(ours)),
             ("prov:wasAttributedTo", ["agent:vaderlore", "agent:claude"]),
             ("dct:date", f'"{ours.get('drafted', DRAFTED_ON)}"^^xsd:date'),
             (":uncertainty", _text(ours, "uncertainty")),
             (":hasTruthComment", _text(ours, "comment")),
-            ("prov:wasDerivedFrom", ext_iris),
-        ] + agree_pairs
+            ("prov:wasDerivedFrom", ext_iris + ([f"result:{result}"] if result else [])),
+        ] + ([(":supportedBy", f"result:{result}")] if result else []) + agree_pairs
         if reviewer := ours.get("reviewed_by"):  # a person approved the draft on the review page
             pairs.append((":reviewedBy", f"agent:{reviewer}"))
-        out += ["", "# Our verdict, resting on the external verdicts below (FR-TST-03).",
+        out += ["", "# Our verdict, from our own test on a historical series (FR-TST-07)." if result
+                else "# Our verdict, resting on the external verdicts below (FR-TST-03).",
                 statements(ours_iri, pairs)]
     elif agree_pairs:
         out += ["", "# Agreement of our hand-written verdict with the external verdicts below.",
@@ -668,7 +707,7 @@ def build(records: list[dict], survey: dict[str, SurveyRow], sayings: set[str], 
         # confirmed may stand without one.
         if sid not in ours and sid not in GOLDEN and not all(r.get("confirmed_by") for r in exts):
             raise ImportError_(f"saying {sid} has external verdicts but no 'ours' record")
-        if sid in ours and not exts:
+        if sid in ours and not exts and not ours[sid].get("result"):
             raise ImportError_(f"our verdict on {sid} rests on no external verdict")
         files[f"verdicts/{sid}.ttl"] = saying_turtle(sid, exts, ours.get(sid), survey, accessed)
         for r in exts:
@@ -718,7 +757,7 @@ def write(plan: Plan, graph_dir: Path) -> dict[str, int]:
 def run(input_path: Path = DEFAULT_INPUT, survey_path: Path = DEFAULT_SURVEY,
         verdict_table: Path = DEFAULT_VERDICT_TABLE, graph_dir: Path = GRAPH_DIR,
         stories_path: Path = DEFAULT_STORIES) -> Plan:
-    records = read_records(input_path)
+    records = apply_own_tests(read_records(input_path), read_own_tests(input_path))
     plan = build(records, read_survey(survey_path), known_sayings(graph_dir), read_accessed(verdict_table))
     stories = build_stories(read_records(stories_path), records, graph_dir)
     plan.files.update(stories)

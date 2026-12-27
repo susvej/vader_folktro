@@ -87,6 +87,10 @@ BEFORE = "Bestäm före räkningen vad som ska räknas som att ordspråket slog 
 
 def recipe(sign: str, outcome: str, when: str) -> tuple[str, str, list[str]]:
     """(method, data, dataset slugs)."""
+    if outcome == "rain_same_day":  # "goes in with rain, goes out with rain": one day, morning and evening
+        method = (f"Dela upp så många år som möjligt efter om det regnade på morgonen {when} eller inte. Jämför sedan "
+                  f"hur ofta det regnade på kvällen samma dag i de två grupperna. {BEFORE}")
+        return method, DATA[SMHI], []
     measure, needs = OUTCOMES[outcome]
     if sign == "date_only" and outcome == "harvest":  # one harvest a year, not one a day
         method = (f"Skriv upp hur det som ordspråket beskriver var {when}, för så många år som möjligt, och jämför "

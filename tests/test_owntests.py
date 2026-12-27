@@ -1,5 +1,6 @@
 """The own-test engine (story 4.4) on invented data with known answers."""
 
+import dataclasses
 import json
 import math
 import tomllib
@@ -7,6 +8,7 @@ from datetime import date, timedelta
 
 import pytest
 
+from vaderlore import import_verdicts as iv
 from vaderlore import owntests as o
 
 RULES = {"normal_years": 30, "rain_day_mm": 0.1, "alpha": 0.05, "min_effect": 0.10, "max_top": 0.15,
@@ -123,3 +125,46 @@ def test_the_real_definitions_parse_and_name_four_tests():
         for v in o.variants_of_test(t):
             assert v.series in d["series"]
     assert math.isclose(d["rules"]["max_top"], 0.15)
+
+
+# --- our verdict from a test ------------------------------------------------------------------
+
+def external(value: str) -> dict:
+    return {"kind": "external", "key": "K1", "saying": "x", "work": "N3", "status": "ok", "value": value,
+            "agreement": None, "row": "1", "basis": "assertion", "cites_data": False, "finding": "F."}
+
+
+RESULT = {"id": "t", "saying": "x", "value": "stammer", "drafted": "2027-01-01", "literal_claim": "a",
+          "testable_claim": "b", "result": "own-test-t", "comment": "c", "uncertainty": "u", "conditions": []}
+
+
+def test_the_test_replaces_our_verdict_and_keeps_the_external_one():
+    old = {"kind": "ours", "saying": "x", "value": "stammer-inte"}
+    records = iv.apply_own_tests([external("stammer-inte"), old], [RESULT])
+    [ext, ours] = records
+    assert ext["agreement"] == "disagrees"
+    assert ours["value"] == "stammer" and ours["rests_on"] == ["K1"]
+    turtle = iv.saying_turtle("x", [ext], ours, iv.read_survey(iv.DEFAULT_SURVEY), "2027-01-01")
+    assert ":hasBasis basis:own-test" in turtle and ":supportedBy result:own-test-t" in turtle
+    assert "prov:wasDerivedFrom verdict:x-k1 ,\n        result:own-test-t" in turtle
+
+
+def test_a_saying_without_a_result_keeps_its_records():
+    """No series, no test: nothing about the saying changes, so it gets no verdict from us."""
+    records = [external("stammer")]
+    assert iv.apply_own_tests(records, []) == records
+    assert iv.apply_own_tests(records, [RESULT | {"saying": "y"}])[0] == records[0]
+
+
+def test_a_result_that_depends_on_a_choice_says_so():
+    """The link is between the sign day and the next; shifting the dates a day loses it."""
+    def value(d: date) -> float:
+        warm = d.year % 2 == 0
+        if d.month == 2:
+            return 2.0 if warm else -2.0
+        return -2.0 if warm and d.month == 3 else 2.0
+    [run] = o.run_tests(definitions(), {"s": daily(1800, 2020, value)})
+    assert "innehåller noll" not in o.verdict_texts(run, RULES, "Uppsala", 1)["uncertainty"]
+    weak = run.variants[1].summary
+    run.variants[1].summary = dataclasses.replace(weak, low=-0.1, high=0.1)
+    assert "innehåller noll): S." in o.verdict_texts(run, RULES, "Uppsala", 1)["uncertainty"]
