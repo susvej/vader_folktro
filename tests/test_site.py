@@ -278,7 +278,7 @@ def test_every_page_is_swedish(site):
     for page in html_pages(site):
         content = read(page)
         assert content.startswith('<!DOCTYPE html>\n<html lang="sv">'), page
-        assert '<a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a>' in content, page
+        assert '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav>' in content, page
         assert "Skicka en rättelse" in content, page
 
 
