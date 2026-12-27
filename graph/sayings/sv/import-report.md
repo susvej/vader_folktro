@@ -13,7 +13,7 @@ Input: `research/content-volume/sayings.jsonl`, 20707 rows. Taken: Swedish, not 
   - isof-folke-weather: 1122
   - isof-ifgh-forms: 340
 - Observable: 3056; not observable: 338
-- Testability class: historical-data 1717, not-testable 90, observation 1587
+- Testability class: historical-data 1714, not-testable 93, observation 1587
 - Sayings with a calendar day: 838, each named from the almanac table in `vaderlore.daynames`
 - Sayings tied to a movable feast: 245; fixed date by majority (named from the table) 20, feast or weekday recognised 179 (of them weekdays 28), unrecognised or several feasts (no day name) 28, no feast given 18
 

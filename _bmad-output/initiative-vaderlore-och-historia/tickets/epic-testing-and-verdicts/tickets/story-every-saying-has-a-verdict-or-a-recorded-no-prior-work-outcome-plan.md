@@ -76,7 +76,7 @@ context:
 - [x] `research/similar-work/search-pilot.md` -- about 10 assessed sayings, searched blind by Gemini (Google search) and by Claude; report known sources found, new ones, unsupported citations; the owner chooses the searcher
 - [x] `research/similar-work/` -- search the 64; new works into `survey-table.md` with proposed tier; findings, and our verdict with Ordagrant, Testbart, uncertainty, into `verdicts-mapped.jsonl`
 - [x] `tools/verdict-matching/review.py` -- owner page to confirm matches and tiers; only confirmed rows go to the importer
-- [ ] first-pass group A -- class `not-testable` through the saying importer
+- [x] first-pass group A -- class `not-testable` through the saying importer
 - [ ] `tests/` -- matrix rows
 
 **Acceptance Criteria:**
