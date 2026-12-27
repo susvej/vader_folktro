@@ -1,13 +1,16 @@
 """Build the static Swedish site from the graph: ``uv run vaderlore-site``.
 
 Reads the Turtle files under ``graph/`` (FR-KG-01), refuses to build when the graph
-fails ``vaderlore-check``, and writes plain HTML with no scripts (NFR-PRIV-01):
+fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
 
 * ``saying/<id>/index.html`` and ``event/<id>/index.html``, at the path of the node's
   IRI minus the base, so the IRI opens its page (FR-WEB-03);
 * ``om-sajten/index.html``, the "Om sajten / Källor" page listing every source and
   its licence (FR-WEB-08);
-* ``index.html``, ``404.html`` and ``site.css``.
+* ``index.html``, the start page: Dagens ordspråk and the day's history item (FR-WEB-01,
+  FR-WEB-02), with ``today.js``, the one script, which shows the visitor's date;
+* ``alla/index.html``, every saying and event;
+* ``404.html`` and ``site.css``.
 
 Every page is in Swedish (``<html lang="sv">``, NFR-LANG-01), shows its sources and
 their licences (NFR-LIC-01, INV-2) and carries the corrections ``mailto:`` link
@@ -37,17 +40,19 @@ from rdflib.term import Node
 from vaderlore.check import check_graph
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab)
+from vaderlore.schedule import fallback_sayings
 
 # The Swedish name: "folktro" replaces "lore" in Swedish (builder, 2026-12-24).
 SITE_NAME = "Väderfolktro & väderhistoria"
 DEFAULT_OUT = REPO_ROOT / "site"
 DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
+SCRIPT_FILE = Path(__file__).with_name("today.js")
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
-# No scripts, no third-party resources: the pages need only their own CSS.
+# No third-party resources: only the site's own CSS and, on the start page, its own script.
 # (frame-ancestors is ignored in a meta tag, so it is left out.)
-CSP = "default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
 PRECEDENT_SOURCE = "source/smhi-kuriosa-om-vader"
 
@@ -81,6 +86,9 @@ MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "august
           "september", "oktober", "november", "december"]
 # How many sayings on the same topic a page lists before it says how many more there are.
 RELATED_SAYINGS = 12
+# The guesses offered on the start page: the verdict scale without "Kan ej avgöras".
+GUESSES = ("Stämmer", "Stämmer delvis", "Stämmer inte")
+UNTESTED = "Vi har inte prövat det här ännu."
 
 SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 
@@ -209,7 +217,8 @@ def event_date(value: str, precision: str | None) -> str:
 # --- the site ----------------------------------------------------------------------------
 
 class Site:
-    def __init__(self, loaded: LoadedGraph, config: Config):
+    def __init__(self, loaded: LoadedGraph, config: Config, graph_dir: Path = GRAPH_DIR):
+        self.graph_dir = Path(graph_dir)
         self.g = loaded.data
         self.base = loaded.base
         self.config = config
@@ -279,7 +288,7 @@ class Site:
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
             "</head>\n<body>\n"
             f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
-            '<nav><a href="/om-sajten">Om sajten / Källor</a></nav></header>\n'
+            '<nav><a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten / Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
@@ -514,7 +523,7 @@ class Site:
         testable = " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))
         if not literal and not testable:
             return ""
-        return (f'<p class="not-literal">{e(NOT_WORD_FOR_WORD)}</p>\n'
+        return (f'<p class="not-literal" id="ordagrant">{e(NOT_WORD_FOR_WORD)}</p>\n'
                 + self.dl([("Ordagrant", literal), ("Testbart", testable)]))
 
     def assessed_variants(self, saying: Node) -> str:
@@ -743,9 +752,98 @@ class Site:
         plain = str(name[0]) if name else self.title_plain(event)
         return self.page(path, f"{plain} – {SITE_NAME}", body)
 
-    # home, about and 404
+    # the start page (story 7.3)
+
+    def answer(self, saying: Node) -> str:
+        """What the reveal shows, in one step: our verdict, else each external one with
+        its source and trust level (FR-TST-04), and the way to Ordagrant and Testbart (FR-TST-05). An untested
+        saying says so, with any assessed variant and any way it could be tested."""
+        g, v = self.g, self.v
+        href = "/" + e(self.page_path(saying))
+        verdicts = sorted(verdicts_of(g, saying, self.base), key=self._verdict_order)
+        if not verdicts:
+            methods = " ".join(text(d) for m in _sorted_nodes(g.objects(saying, v.hasPossibleTestMethod))
+                               for d in _swedish(g, m, v.hasDescription))
+            return (f"<p>{UNTESTED}</p>\n" + self.assessed_variants(saying)
+                    + (f"<p>Så kan det prövas: {methods}</p>\n" if methods else "")
+                    + f'<p><a href="{href}">Mer om ordspråket och källan</a></p>\n')
+        # Ours when we have one; the others are on the saying's page.
+        lines = []
+        for verdict in [x for x in verdicts if self.is_ours(x)] or verdicts:
+            value = g.value(verdict, v.hasVerdictValue)
+            value_html = self.label(value) if value is not None else "Bedömning"
+            conditions = [("Villkor", " ".join(text(c) for c in _swedish(g, verdict, v.hasCondition)))]
+            if self.is_ours(verdict):
+                lines.append(f"<p><strong>Vår bedömning: {value_html}</strong></p>\n" + self.dl(conditions + [
+                    ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
+                    ("Granskning", self.review_status(verdict)),
+                ]))
+            else:
+                by = self.agents(verdict, PROV.wasAttributedTo)
+                tier = g.value(verdict, v.hasTier)
+                lines.append(f"<p><strong>{value_html}</strong>" + (f" – källa: {by}" if by else "") + "</p>\n"
+                             + self.dl(conditions + [("Källans trovärdighet", self.label(tier) if tier is not None else "")]))
+        claims = _swedish(g, saying, v.literalClaim) + _swedish(g, saying, v.testableClaim)
+        link = (f'<a href="{href}#ordagrant">Ordagrant och Testbart</a>' if claims
+                else f'<a href="{href}">Mer om ordspråket och källan</a>')
+        return "".join(lines) + f"<p>{link}</p>\n"
+
+    def daily_saying(self, saying: Node, key: str) -> str:
+        """The saying, its translation and our comment, a guess that is kept nowhere
+        (NFR-PRIV-01), and the reveal."""
+        g, v = self.g, self.v
+        wordings = sorted((o for o in g.objects(saying, v.hasText) if isinstance(o, Literal)), key=str)
+        out = f'<p class="daily-saying">{"<br>".join(text(t) for t in wordings)}</p>\n'
+        if translations := _swedish(g, saying, v.swedishText):
+            languages = ", ".join(language_name(x) for x in sorted({t.language for t in wordings if t.language}))
+            note = "; ".join(x for x in (languages, self.translation_note(saying)) if x)
+            out += "".join(f'<p class="translation">{text(t)}</p>\n' for t in translations)
+            out += f'<p class="meta">({note})</p>\n'
+        out += "".join(f'<p class="comment">{text(c)}</p>\n' for c in _swedish(g, saying, v.hasSayingComment))
+        choices = "".join(f'<label><input type="radio" name="gissning-{e(key)}" autocomplete="off"> {e(x)}</label>\n'
+                          for x in GUESSES)
+        return (out + f'<fieldset class="guess">\n<legend>Vad tror du?</legend>\n{choices}</fieldset>\n'
+                + f'<details class="reveal">\n<summary>Visa svaret</summary>\n{self.answer(saying)}</details>\n')
+
+    def daily_event(self, event: Node) -> str:
+        """The history item, with its date at its own precision (FR-WEB-02)."""
+        g, v = self.g, self.v
+        precision = g.value(event, v.hasDatePrecision)
+        local = str(precision).rstrip("/").rsplit("/", 1)[-1] if precision is not None else None
+        dates = ", ".join(e(event_date(d, local)) for d in sorted(str(d) for d in g.objects(event, v.hasDate)))
+        story = "".join(f"<p>{text(t)}</p>\n" for t in _swedish(g, event, v.hasText))
+        return ('<div class="history">\n<h2>Väderhistoria</h2>\n'
+                f'<p>{self.link(event)} <span class="meta">({dates})</span></p>\n{story}</div>\n')
+
+    def scheduled_days(self) -> list[tuple[str, Node, Node | None]]:
+        """(date, saying, event) of every stored slot, by date."""
+        g, v = self.g, self.v
+        return sorted(((str(on), g.value(slot, v.scheduledSaying), g.value(slot, v.scheduledEvent))
+                       for slot, on in g.subject_objects(v.scheduledOn)), key=lambda x: x[0])
 
     def home_page(self) -> str:
+        """Every stored day and the fallback days, all hidden: ``today.js`` shows one. The
+        build never depends on today's date (NFR-DUR-01)."""
+        blocks = []
+        for on, saying, event in self.scheduled_days():
+            blocks.append(f'<article class="daily" data-day="{e(on)}" hidden>\n'
+                          f'<p class="kind">{e(swedish_date(on))}</p>\n' + self.daily_saying(saying, on)
+                          + (self.daily_event(event) if event is not None else "") + "</article>\n")
+        for number, saying in enumerate(fallback_sayings(self.g, self.base, self.graph_dir)):
+            blocks.append(f'<article class="daily" data-fallback="{number}" hidden>\n'
+                          + self.daily_saying(saying, f"reserv-{number}") + "</article>\n")
+        body = (
+            "<h1>Dagens ordspråk</h1>\n"
+            '<noscript><p>Dagens ordspråk väljs med ett litet skript, som är avstängt i din webbläsare. '
+            'Se <a href="/alla">alla ordspråk och händelser</a>.</p></noscript>\n'
+            + "".join(blocks)
+            + '<script src="/today.js" defer></script>\n'
+        )
+        return self.page("", SITE_NAME, body)
+
+    # everything, about and 404
+
+    def all_page(self) -> str:
         sayings = []
         for s in self.sayings:
             langs = sorted({t.language for t in self.g.objects(s, self.v.hasText) if isinstance(t, Literal) and t.language})
@@ -757,13 +855,13 @@ class Site:
             dates = sorted(str(d) for d in self.g.objects(ev, self.v.hasDate))
             events.append(self.link(ev) + (f" <span class=\"meta\">({e(event_date(dates[0], local))})</span>" if dates else ""))
         body = (
-            f"<h1>{e(SITE_NAME)}</h1>\n"
+            "<h1>Alla ordspråk och händelser</h1>\n"
             "<p>Väderspråk och bondepraktika prövade mot källor och mätningar, och väder som "
             "ändrade historien. Sajten byggs upp steg för steg.</p>\n"
             + self.section("Ordspråk", self.ul(sayings))
             + self.section("Händelser", self.ul(events))
         )
-        return self.page("", SITE_NAME, body)
+        return self.page("alla", f"Alla ordspråk och händelser – {SITE_NAME}", body)
 
     def about_page(self) -> str:
         body = (
@@ -772,7 +870,9 @@ class Site:
             f"<p>{e(SITE_NAME)} samlar väderspråk på svenska och andra språk, prövar dem mot "
             "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
             "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
-            "<p>Sajten är en vanlig webbplats utan inloggning, kakor, skript eller spårning. "
+            "<p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har "
+            "ett litet eget skript som bara läser dagens datum i din webbläsare för att visa dagens "
+            "ordspråk. Det sparar och skickar ingenting, och din gissning stannar på sidan. "
             "Den ligger på GitHub Pages: GitHub (USA) för vanliga serverloggar med besökarnas "
             "IP-adresser, som vi själva inte ser. Innehållet hålls som öppna filer i ett "
             'publikt git-arkiv, <a href="https://github.com/susvej/vader_folktro">'
@@ -814,6 +914,7 @@ class Site:
         """Every output file, by its path under the output directory."""
         out: dict[str, str] = {
             "index.html": self.home_page(),
+            "alla/index.html": self.all_page(),
             "om-sajten/index.html": self.about_page(),
             "404.html": self.not_found_page(),
         }
@@ -823,15 +924,16 @@ class Site:
             out[f"{self.page_path(ev)}/index.html"] = self.event_page(ev)
         files = {path: content.encode("utf-8") for path, content in out.items()}
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
         return dict(sorted(files.items()))
 
 
 # --- building ----------------------------------------------------------------------------
 
-def render(loaded: LoadedGraph, email: str | None = None) -> dict[str, bytes]:
+def render(loaded: LoadedGraph, email: str | None = None, graph_dir: Path = GRAPH_DIR) -> dict[str, bytes]:
     """The site for a graph that has already passed the check."""
-    return Site(loaded, Config(loaded.base, email or corrections_email())).pages()
+    return Site(loaded, Config(loaded.base, email or corrections_email()), graph_dir).pages()
 
 
 # Windows can refuse a rename for a moment while another program (a virus scanner, the
@@ -928,7 +1030,7 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{len(problems)} problem(s): the graph fails vaderlore-check, so no site was built")
         return 1
     try:
-        files = render(loaded)
+        files = render(loaded, graph_dir=Path(args.graph_dir))
         write(files, Path(args.out))
     except SiteError as exc:
         print(f"FAIL {exc}")

@@ -34,6 +34,7 @@ import urllib.request
 import webbrowser
 from dataclasses import dataclass, field
 from datetime import date, timedelta
+from functools import cache
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, urlparse
@@ -401,32 +402,81 @@ class DayItems:
     scheduled: bool  # False: a fallback saying, no slot is stored for the date
 
 
-def fallback_sayings(graph: Graph, base: str | None = None) -> list[URIRef]:
-    """The observable Swedish sayings tied to no day, in a fixed order."""
+# A fallback saying can turn up on any day, so its wording must not name a month, season,
+# feast or day, nor point back to something said before it. Strict on purpose: the pool has
+# many more sayings than it needs.
+_TIED = re.compile(
+    r"\b(januari|februari|mars|april|maj|juni|juli|augusti|september|oktober|november|december"
+    r"|jan|febr?|sept?|okt|nov|dec|jul\w*|påsk\w*|pingst\w*|advent\w*|midsom\w*|nyår\w*|fast(an|lag\w*)"
+    r"|vår\w*|\w*sommar\w*|\w*somr\w*|\w*höst\w*|\w*vinter\w*|\w*veck(a|an|or|orna)|äfven|även|också|nämligen|\w*mäss\w*|\w*mässan?|\w+dag(en|ar|arna|s)?"
+    r"|lucia|mårten|mickel\w*|mikael\w*|olof\w*|denna|dessa|detta|sådan\w*|samma dag|dagen)\b",
+    re.IGNORECASE)
+_LEADS_ON = ("Men ", "Och ", "Eller ", "Då ", "Också ", "Även ", "Likaså ", "Dock ", "Annars ", "Så ", "Ty ", "Å ", "Det var ", "Detsamma ", "Emot ")
+# Someone named only by a pronoun, or a contrast with something unsaid, needs what came before.
+_SOMEONE = re.compile(r"\b(han|hon|honom|henne|hans|hennes|de|di|dem|deras|jag|mig|vi|oss|däremot)\b", re.IGNORECASE)
+_NOT_PLAIN = re.compile(r'[\d()\[\]"”“:;=_*]')
+# It must also read as a sign, "when this, then that", which keeps out remarks, advice about
+# farm work and comments on the lore itself.
+_SIGN = re.compile(r"(När|Om|Ju|Blir|Är|Går|Regnar|Faller|Syns|Höres|Bygger|Flyger|Följer|Surrar|Skriker|Står"
+                   r"|Gal|Sjunger|Spärrar|Röd\w*|Stor\w*|Många)\b")
+FALLBACK_SIZE = 90
+FALLBACK_LENGTH = (25, 150)  # characters
+ROWS = CONTENT_VOLUME / "unique-sayings.jsonl"
+
+
+def plain_and_undated(wording: str) -> bool:
+    """Whether ``wording`` is a short whole sentence that stands on its own on any day."""
+    return (FALLBACK_LENGTH[0] <= len(wording) <= FALLBACK_LENGTH[1]
+            and bool(_SIGN.match(wording)) and wording[-1] in ".!"
+            and not wording.startswith(_LEADS_ON)
+            and not _NOT_PLAIN.search(wording) and not _TIED.search(wording) and not _SOMEONE.search(wording))
+
+
+@cache
+def _dated_ids(graph_dir: Path, rows: Path) -> frozenset[str]:
+    """The sayings that ``rows`` ties to a month, season, movable feast or day."""
+    by_uid = dating(rows)
+    return frozenset(sid for sid, uid in unique_ids(graph_dir).items()
+                     if (by_uid.get(uid, {}).get("precision") or "none") != "none")
+
+
+def fallback_sayings(graph: Graph, base: str | None = None, graph_dir: Path = GRAPH_DIR,
+                     rows: Path = ROWS) -> list[URIRef]:
+    """At most ``FALLBACK_SIZE`` observable Swedish sayings tied to no day, month, season or
+    feast, in a fixed order that does not follow the alphabet (story 7.3)."""
     v = vocab(base)
+    dated = _dated_ids(graph_dir, rows)
     out = []
     for node in graph.subjects(RDF.type, v.Saying):
         if str(graph.value(node, v.observable)) != "true" or graph.value(node, v.calendarDay):
             continue
-        if not any(getattr(t, "language", None) == "sv" for t in graph.objects(node, v.hasText)):
+        if str(node).rsplit("/", 1)[-1] in dated:
+            continue
+        if not any(t.language == "sv" and plain_and_undated(str(t)) for t in graph.objects(node, v.hasText)):
             continue
         if all(is_weekday(movable_feast(str(n))) for n in graph.objects(node, v.dayName)):
             out.append(node)
-    return sorted(out)
+    return sorted(out, key=lambda n: hashlib.sha1(str(n).encode()).hexdigest())[:FALLBACK_SIZE]
 
 
-def items_for(graph: Graph, on: date, base: str | None = None) -> DayItems:
+def fallback_number(on: date, size: int) -> int:
+    """Which of ``size`` fallback sayings ``on`` gets: days since 1970-01-01, so that
+    ``today.js`` picks the same one."""
+    return (on - date(1970, 1, 1)).days % size
+
+
+def items_for(graph: Graph, on: date, base: str | None = None, pool: list[URIRef] | None = None) -> DayItems:
     """The saying and history item of one date, from its stored slot; otherwise a fallback
     saying, the same one every time for that date (FR-CNT-10, NFR-UX-02)."""
     v = vocab(base)
     for slot in sorted(graph.subjects(v.scheduledOn, None)):
         if str(graph.value(slot, v.scheduledOn)) == on.isoformat():
             return DayItems(graph.value(slot, v.scheduledSaying), graph.value(slot, v.scheduledEvent), True)
-    pool = fallback_sayings(graph, base)
+    if pool is None:
+        pool = fallback_sayings(graph, base)
     if not pool:
         return DayItems(None, None, False)
-    number = int(hashlib.sha1(on.isoformat().encode()).hexdigest(), 16)
-    return DayItems(pool[number % len(pool)], None, False)
+    return DayItems(pool[fallback_number(on, len(pool))], None, False)
 
 
 # --- work files ----------------------------------------------------------------------------
