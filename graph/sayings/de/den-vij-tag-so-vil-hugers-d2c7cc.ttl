@@ -21,6 +21,7 @@ saying:den-vij-tag-so-vil-hugers-d2c7cc
     :hasText "Den.vij.tag so vil hūgers vnd gůte vischwaid vñ werden etwan teürung vnnd mangel an der speyß/ als wein vnd koren."@de ;
     :swedishText "Den sjunde dagen: då mycket hunger och gott fiske, och det blir kanske dyrtid och brist på föda, som vin och säd."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Sjunde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

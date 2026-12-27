@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-12-03",
+  "2027-12-04",
+  "2027-12-05",
+  "2027-12-06",
+  "2027-12-07",
+  "2027-12-08",
+  "2027-12-09",
+  "2027-12-10"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-12-03 (3 december)\n1. [de] Barbara brüht, Sara härtet und Nikola schmiedet zusammen, || Barbara skållar, Sara härdar och Nikolaus smider ihop, (hör till 4 december, Barbara)\n2. [de] Bei den Nordslaven ... steht der 4. Dezember in dem Rufe, die Kälte und den Schnee herbeizuführen. || Hos nordslaverna ... har den 4 december rykte om sig att föra med sig köld och snö. (hör till 4 december, Barbara)\n3. Klart väder om Andree Dag skal betyda en jämn; men Mulit, en ostadig vinter. (hör till 30 november, Andersmässa)\n4. Andersmessovinter. (hör till 30 november, Andersmässa)\n5. [en] If on St Andrew's day in the evening, much dew or wet remains on the grass, it betokens a wet season to follow : if dry, the contrary. || Om det på S:t Andreas dag om kvällen finns mycket dagg eller väta kvar på gräset, betyder det att en våt årstid följer: om torrt, motsatsen. (hör till 30 november, Andersmässa)\n6. [de] An St. Andreas ist's den ganzen Tag Nacht, || På S:t Andreas är det natt hela dagen, (hör till 30 november, Andersmässa)\n7. Dunder drifver vintern sin kos.\n8. [en] After a rainy winter follows a fruitful spring. || Efter en regnig vinter följer en fruktbar vår.\n\nDag 2027-12-04 (4 december, Barbara)\n1. [pl] Gdy w świętą Barbarę gęś chodzi po lodzie, to Boże Narodzenie będzie po wodzie. || När gåsen går på isen på S:ta Barbara, så blir julen på vatten.\n2. [pl] Kiedy na św. Barbarę błoto, będzie zima jak złoto. || När det är lera på S:ta Barbara, blir vintern som guld.\n3. [pl] W św. Barbárkę, włóż sanki na górkę. || På S:ta Barbara, lägg upp kälken på vinden.\n4. [de] Im December trocken und eingefroren, macht, daß der Weinstock mehr Kälte vertragen kann, als ein Fichtenstamm. || Torr och fastfrusen december gör att vinstocken tål mer kyla än en granstam.\n5. Var det ruskigt i Göja, så blev det gott väder i mars.\n6. Dimma om vintern vid östanvind och köld bådar töväder, — vid vestanvind köld.\n7. Är kölden stark och det smäller och brakar i skihag och uthus, heter det, nu bröt vintern halsen å säk.\n8. [en] If cranes appear early in the autumn, expect a severe winter. || Om tranorna visar sig tidigt på hösten, vänta en sträng vinter.\n\nDag 2027-12-05 (5 december)\n1. [fr] Si yver estoit oultre la mer si viendra il à saint Nicolas parler. || Om vintern så vore på andra sidan havet kommer den ändå och talar vid Nikolausdagen. (hör till 6 december, Nikolaus)\n2. [pl] Na św. Barbarę, jeżeli mróz i pogoda, zima będzie lekka i bez śniegu. || Är det frost och vackert väder på S:ta Barbara, blir vintern lätt och utan snö. (hör till 4 december, Barbara)\n3. [de] Dunkler December deutet auf ein gutes Jahr. || Mörk december tyder på ett gott år.\n4. [en] December's frost and January's flood Never boded the husbandman's good. || Decembers frost och januaris flod har aldrig bådat lantmannen gott.\n5. Om anen flyger upp å sätter sig i björkarna, så väntar hon stark vinter å mycken snö.\n6. När Stjernorna om vinteren synas små, och glittra klart, väntas klart Väder och skarp Kjöld.\n7. Snöar det fint och smått, så kan man vänta ihållande köld; falla åter stora flingor, så kommer måttlig köld.\n8. [en] One fair day in winter makes not birds merry. || En vacker dag om vintern gör inte fåglarna glada.\n\nDag 2027-12-06 (6 december, Nikolaus)\n1. och hela Decembris månad, skal rätta sig efter then väderlek, som är om Nicolai dag den 6 December.\n2. [de] St. Nikolaus spült die Ufer ab. || S:t Nikolaus sköljer av stränderna.\n3. [pl] W święto Barbarki zdejm z góry sanki. || På S:ta Barbaras dag, ta ned kälken från vinden. (hör till 4 december, Barbara)\n4. [it] Decembre davanti te scalda e dadrio t'incende oder t'offende || December framtill värmer dig och baktill bränner dig eller skadar dig\n5. Om talgoxen flyger på fönstren är det tecken till att det skall bli skarp vinter.\n6. Klar och jämn vinter betecknar godt följande Sommarväder, och tvärt om;\n7. Går åskan sent blir det en blid vinter.\n8. [nl] Sneeuw op slik Geeft ijs, dun of dik. (Zie IJS.) || Snö på dy ger is, tunn eller tjock. (Se IJS.)\n\nDag 2027-12-07 (7 december, Agaton)\n1. [de] Ambrosius schneit (oft) den Bauern auf den Fuss. || Ambrosius snöar (ofta) bonden på foten.\n2. [pl] Na św. Ambroży poprawią się mrozy. || På S:t Ambrosius blir frosten strängare.\n3. [pl] Św. Barbara ch<sup>u</sup>opa utopi, albo umrozi. || S:ta Barbara dränker bonden eller fryser ihjäl honom. (hör till 4 december, Barbara)\n4. [pl] Miesiąc grudzień wielki zmudzień i nie lada izb wystudzień. || December månad, stor möda, och kyler inte så få kamrar.\n5. Om det var många mörka fläckar i Vintergatan, blev det ostadigt väder.\n6. När det forssar från Norden om Aftonen i lungt väder, tecknar kalt om vinteren; Men från Söder til Rägn, och Tö om vinteren.\n7. Om det blir töväder eller regn efter den första snön, så blir det mild vinter, och lenväder efter alla yrvädren på vintern.\n8. [en] An early appearance of the woodcock indicates the approach of a severe winter. || Att morkullan visar sig tidigt tyder på att en sträng vinter närmar sig.\n\nDag 2027-12-08 (8 december, Marie avlelse)\n1. [oc] Nostro Damo des Abéns Plexos et béns, i.e. pluie et vents, Et bounetos sur les dens. || Vår Fru i advent, regn och vind, dvs. regn och vind, och mössor över tänderna.\n2. [de] Es schneit, es schneit, ass's Fetze schneit, der Samichlaus is nimme weit. || Det snöar, det snöar, så att det snöar i trasor, Sankt Nikolaus är inte långt borta. (hör till 6 december, Nikolaus)\n3. [de] Wenn Donner im December hausen, Im nächsten Jahr viel Winde sausen. || Om åskan härjar i december, susar många vindar nästa år.\n4. [fr] Dins l'Avints de Noué I'n peut trop pluvoir ni vinter. || I advent före jul kan det inte regna eller blåsa för mycket.\n5. När vinterkölden är tidig och jämn, samt medelmåttigt snö betäcker jorden, har man att förvänta ett fruktbart år.\n6. Om lefvern på löfgäddan är bred åt gallblåsan till, men framtill spetsig, så står en sträng vinter för dörren.\n7. Efter rik humleskörd, stark vinter, godt sädesår.\n8. [en] When beech-nuts are plenty, expect a mild winter. || När det finns gott om bokollon, vänta en mild vinter.\n\nDag 2027-12-09 (9 december, Anna)\n1. Tö på Anna ger tö hela vintern.\n2. [de] Georg (23. April) mit Futter, und Nikola mit der Brücke, || Göran (23 april) med foder, och Nikolaus med bron, (hör till 6 december, Nikolaus)\n3. [de] Wenn die Decembernächte hell und klar sind und namentlich die Milchstraße hell schimmert, so schließt man gleichfalls auf ein gutes Jahr. || Om decembernätterna är ljusa och klara och i synnerhet Vintergatan skimrar ljust, så sluter man sig likaledes till ett gott år.\n4. [et] Jōulu-kū ütles: ma olen külm küll, aga üks jalg lońkab || December sade: jag är visst kall, men en fot haltar.\n5. Kommer \"gråsparven\" fram till husen, så blir det töväder.\n6. Så högt möss göra bo i skylar, så hög snö kommer.\n7. När stenarna i bäckarna under vattnet först begynna isas och frysa till, blifver vintern icke stadig.\n8. [nl] Als de regen komt, is de sneeuw bedorven. || När regnet kommer är snön förstörd.\n\nDag 2027-12-10 (10 december)\n1. [de] Kommt die heilige Lucia, findet sie schon Kälte da. || När heliga Lucia kommer, finner hon redan kyla där. (hör till 13 december, Lucia)\n2. Åska i denna månad förebådar storm och regn.\n3. [de] December veränderlich und lind, Ist der ganze Winter ein Kind; || Är december ombytlig och mild, är hela vintern ett barn;\n4. [fr] Le mois de l'Avent Est de pluie et de vent. || Adventsmånaden är full av regn och vind.\n5. När ekorren om vintern biter granqvistar, blir det godt grödår.\n6. Gick röken rätt upp i slega[?] (vintertid), så blev det starka vintern dagarna efter.\n7. När Göja russla på rompen — det var det sista i Göja — så var det ruskigt och svårt väder. Russla hon inte så blev det ruskigt längre fram i stället.\n8. [de] Wenn die Bäume zweimal blühen, Wird sich der Winter bis Mai hinziehen. || Om träden blommar två gånger, kommer vintern att dra ut till maj."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-12-03\",\n      \"order\": [3, 7, 8, 5, 1, 4, 6, 2],\n      \"unfit\": [4, 6, 2]\n    },\n    {\n      \"date\": \"2027-12-04\",\n      \"order\": [1, 2, 3, 6, 7, 4, 8, 5],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-12-05\",\n      \"order\": [1, 2, 6, 7, 5, 3, 4, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-12-06\",\n      \"order\": [1, 2, 7, 5, 6, 3, 4, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-12-07\",\n      \"order\": [1, 2, 7, 5, 6, 3, 4, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-12-08\",\n      \"order\": [1, 4, 3, 5, 7, 6, 8, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-12-09\",\n      \"order\": [1, 3, 5, 7, 6, 4, 8, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-12-10\",\n      \"order\": [2, 3, 4, 5, 6, 1, 8, 7],\n      \"unfit\": [7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3sYtY79wP0lb6bVzhzh9rXS7PJ2zPVG492tzLK6Kc3/XoUunRsj883TNywtPAT/IHUX01ioDP0elt7WY1s7qOnwgqtP2UIJGDmhH4utyPhwsOy7S5ehOk3vcrjuAtodiTbRb/oTHG2sScE0JkK0pJkmdr9rp5YC1Ve+rdcPurJggWM+EzUjhAtdEU0dOYhRezTsj0b49bcwRlUsjUK5513xCNTYcnE="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2965,
+   "candidatesTokenCount": 505,
+   "totalTokenCount": 3470,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2965
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "BVUwa_r2J8fhytMPwo7ogAg"
+ }
+}

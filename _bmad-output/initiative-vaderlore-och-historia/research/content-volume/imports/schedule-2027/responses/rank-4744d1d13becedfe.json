@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-03-14",
+  "2027-03-15",
+  "2027-03-16",
+  "2027-03-17",
+  "2027-03-18",
+  "2027-03-19",
+  "2027-03-20",
+  "2027-03-21"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-03-14 (14 mars)\n1. [en] On March 15th come sun and swallow. || Den 15 mars kommer sol och svala. (hör till 15 mars, Kristofer)\n2. Gregorius: samma väder som dä va på den dan skulle dä vara te Georg. (hör till 12 mars, Viktoria)\n3. 'Gregorie-tid gör natt och dag lika vid'. (hör till 12 mars, Viktoria)\n4. [de] in Wälschtyrol steigt man am Gregoritag auf hohe Bäume und horcht, ob der Wind gehe. Ist es der Fall, muß man sich die Handschuhe flicken, weil es noch kalt wird. || i italienska Tyrolen klättrar man på Gregorius dag upp i höga träd och lyssnar om vinden går. Är så fallet, måste man laga sina handskar, eftersom det ännu blir kallt. (hör till 12 mars, Viktoria)\n5. 'Mars kåjrar tade' (mars kör gödsel = snön göder).\n6. [en] When March has April weather, April will have March weather. || När mars har aprilväder får april marsväder.\n7. [nl] Den eersten donder in Maart, Vat men de elft bij den staart. || Vid första åskan i mars griper man majfisken i stjärten.\n8. [de] Der Wein befestigt und losgemacht, Sind gleich einander Tag und Nacht || Vinet fastbundet och lossat, är dag och natt lika varandra\n\nDag 2027-03-15 (15 mars, Kristofer)\n1. [de] Fällt der Neumond vor Speciosus, Frühe Ernte folgen muß. || Infaller nymånen före Speciosus, måste tidig skörd följa.\n2. [de] Gertrud flügt de Swölke ût, da maut de Bûern med de Plauge 'rut. || På Gertrud flyger svalan ut, då måste bönderna ut med plogen. (hör till 17 mars, Gertrud)\n3. [en] Saint Patrick’s day the warm side of a stone turns up, and the broad-back goose begins to lay. || På Sankt Patricks dag vänds den varma sidan av stenen upp, och den bredryggade gåsen börjar värpa. (hör till 17 mars, Gertrud)\n4. [de] An Gregori fliegt der Storch über's Meer; || På Gregorius flyger storken över havet; (hör till 12 mars, Viktoria)\n5. Mot början eller slutet serverar mars sitt gift (?).\n6. [en] Dust in March brings grass and foliage. || Damm i mars ger gräs och lövverk.\n7. [de] März grün, Jungfrau kühn. (d.) || Mars grön, jungfru djärv. (d.)\n8. [de] Märzschnee währt nicht lange, (v.) || Marssnö varar inte länge, (v.)\n\nDag 2027-03-16 (16 mars)\n1. [de] Gertrude nützt dem Gärtner fein, Wenn sie sich zeigt mit Sonnenschein. || Gertrud gagnar trädgårdsmästaren fint, när hon visar sig med solsken. (hör till 17 mars, Gertrud)\n2. [de] An Alexej gießt das Wasser von den Bergen, || På Aleksej forsar vattnet från bergen, (hör till 17 mars, Gertrud)\n3. [de] Sünte Gärtrud Geit de eiste Görnerske iut. || Sankta Gertrud går ut som den första trädgårdsmästarinnan. (hör till 17 mars, Gertrud)\n4. [pl] Na św. Józef gdy płyną wody, na św. Wojciech rznij trawę dla trzody. || När vattnen flyter på S:t Josef, så skär gräs åt boskapen på S:t Adalbert. (hör till 19 mars, Josef)\n5. Marsblom är ej bra, aprilblom är hälften bra, majblom är alldeles bra.\n6. [de] Ein Loth Märzenstaub ist einen Ducaten werth. || Ett lod marsdamm är värt en dukat.\n7. [de] März nimmt die Kuh beim Schwanz. (dä.) || Mars tar kon i svansen. (da.)\n8. [de] Wenn März spülen läßt (d. h. so heiter und trocken ist, daß man die Frühjahrswäsche gut beenden kann), Getreide und Polenta. (v.) || Om mars låter en skölja (dvs. är så klar och torr att man väl kan avsluta vårtvätten), säd och polenta. (v.)\n\nDag 2027-03-17 (17 mars, Gertrud)\n1. Då bad Bännt om oväder; och det blef ock ett Herrans väder, så att Sanct Garrtru på fyra dagar ej kunde gå från honom: och derföre är det ännu alltid oväder emellan den 17:de och den 2I:sta Mars eller Sanct Gertruds- och Bengts-dagen hvarje år.\n2. [de] Friert's an Gertrud, der Winter sobald nicht ruht. || Fryser det på Gertrud, vilar vintern inte så snart.\n3. [de] Am Gertrud geht das Schaf mit dem Lamme hinaus. || På Gertrud går fåret ut med lammet.\n4. [de] Sanct Gertrud legt Ent' und Put'. || Sankta Gertrud värper and och kalkon.\n5. Mars väta Kommer mången att 'gräta'.\n6. [de] März, Märzchen, früh Hundegesicht und Nachmittag Sommer, || Mars, lilla mars, på morgonen hundansikte och på eftermiddagen sommar,\n7. [de] Wenn's im März friert, hol' Kufen und Schlägel; wenn's aber im April geschieht, stell' sie wieder an ihren Platz. (sp.) || Om det fryser i mars, hämta kar och klubba; men om det sker i april, ställ dem tillbaka på sin plats. (sp.)\n8. [de] Märznebel thut keinen Schaden, aber Aprilnebel nimmt's Brod || Marsdimma gör ingen skada, men aprildimma tar brödet\n\nDag 2027-03-18 (18 mars)\n1. [de] Geh'n die Kühe Sanct Gertraudi nicht im Klee, So gehen sie später noch im Schnee. || Går korna inte i klövern på Sankta Gertrud, så går de senare ännu i snön. (hör till 17 mars, Gertrud)\n2. [de] Wenn am Josephitage der Wind wehet, so weht er das ganze Jahr hindurch. || Om vinden blåser på Josefsdagen, så blåser den hela året igenom. (hör till 19 mars, Josef)\n3. [de] Hat Matthias seine Hacke verloren, Wird Joseph das Eis durchbohren. || Har Mattias tappat sin hacka, borrar Josef hål i isen. (hör till 19 mars, Josef)\n4. [pl] Na św. Józef chłop wołami pochęka, a żóraw sobie pokrzęka. || På S:t Josef manar bonden på oxarna, och tranan kraxar. (hör till 19 mars, Josef)\n5. [de] Schneit's am Palmsonntag in die Palmen, So schneit's später in die Garben. || Snöar det i palmerna på palmsöndagen, så snöar det senare i kärvarna. (hör till 21 mars, Palmsöndagen)\n6. [nl] Ik heb er wel honderdmaal op gelet, dat het op Palmzondag regende, zei de vrouw, en zij was veertig jaar oud. || Jag har säkert hundra gånger lagt märke till att det regnade på palmsöndagen, sa kvinnan, och hon var fyrtio år gammal. (hör till 21 mars, Palmsöndagen)\n7. [de] An St. Benedikt ist die Schwalbe auf dem Dach. (b., v.) || På S:t Benedikt är svalan på taket. (b., v.) (hör till 21 mars, Benedictus och Bengt)\n8. [de] Schöner März macht den Bauern Schmerz. || Vacker mars gör bönderna smärta.\n\nDag 2027-03-19 (19 mars, Josef)\n1. Josefsdagen klar och vacker ger fruktbart år.\n2. [pl] Na święty Józef czasem śniegu wózek. || På S:t Josef ibland en kärra snö.\n3. [pl] Gdy na św. Józef bociek przybędzie, to już śniegu nie będzie. || När storken kommer på S:t Josef, blir det ingen mer snö.\n4. [it] Da Sant Isepo Le sisile passa 'l teto: Passa o no passa, el fredo ne lassa || På S:t Josef flyger svalorna över taket: flyger de eller flyger de inte, kölden lämnar oss\n5. [pl] Po św. Jóźwie, to woda w bruźnie. || Efter S:t Josef är det vatten i fåran.\n6. [de] Wenn's schneit in die Palm, Schneit's Vieh aus der Alm. || Om det snöar i palmen, snöar det boskapen ut från fäbodbetet. (hör till 21 mars, Palmsöndagen)\n7. [fr] Si, pendant l'office du jour des Rameaux, le vent est bas, c'est signe que le beurre ne sera pas cher: s'il est haut, c'est signe que le prix en sera élevé.—Sarthe. || Om vinden är låg under palmsöndagens gudstjänst, är det tecken på att smöret inte blir dyrt: om den är hög, är det tecken på att priset blir högt.—Sarthe. (hör till 21 mars, Palmsöndagen)\n8. [en] Wind north-east or north at noon of the vernal equinox, no fine weather before midsummer. If westerly or south-westerly, fine weather till midsummer. || Nordostlig eller nordlig vind vid middagstid på vårdagjämningen: inget vackert väder före midsommar. Västlig eller sydvästlig: vackert väder till midsommar. (hör till 21 mars, Benedictus och Bengt)\n\nDag 2027-03-20 (20 mars, Joakim)\n1. Den väderlek, som under de första ny och nedan efter vårdagjämningen är rådande, plägar bli beståndande under hvarje ny och nedan intill höstdagjämningen.\n2. [pl] Od dnia dwudziestego marca zagrzewa niebo choć starca. || Från den tjugonde mars värmer himlen till och med en gubbe.\n3. Den vind som blåste palmsöndagen blev under somaren den vind, som gav.gottlfiske. (hör till 21 mars, Palmsöndagen)\n4. Bengts dag (21 mara) ektgav man om _ väderleken då var torr. (hör till 21 mars, Benedictus och Bengt)\n5. Dagarne omkring vårdagjämningen äro vanligen stormiga. (hör till 21 mars, Benedictus och Bengt)\n6. [de] Regnet's nicht bei der Oelzweigfeier, so regnet's auf die Ostereier. || Regnar det inte vid palmvigningen, så regnar det på påskäggen. (hör till 21 mars, Palmsöndagen)\n7. [de] An Palmarum kommt die Schwalbe, um Crucis (14. September) fliegt sie weg. || På palmsöndagen kommer svalan, kring korsmässan (14 september) flyger hon bort. (hör till 21 mars, Palmsöndagen)\n8. [de] Benedict macht die Möhren dick. || Benedikt gör morötterna tjocka. (hör till 21 mars, Benedictus och Bengt)\n\nDag 2027-03-21 (21 mars, Benedictus och Bengt, Palmsöndagen)\n1. Blifwer Wädret Palme-Sondagh klart Tå får Kornet godh wäxt thet samma Åhr.\n2. Om det är solsken på Palmsöndagen brukar sommaren bli fin.\n3. Bar asparna rikligt med palmer på Palmsöndag, var detta ett tecken på en vacker rågskörd.\n4. Är Bengt torr, skall åkern sås våt, och skiner solen, blir godt år.\n5. 'Bengt med oket.' 'Bengt med plogen.'\n6. [de] Wenn's am Palmsonntag regnet, so hält die Erde keine Feuchtigkeit, || Om det regnar på palmsöndagen, så håller jorden ingen fukt,\n7. [en] If on Palm Sunday there be rain, that betokeneth to goodness: if it thunder on that day, then it signifieth a merry year and death of great men.—Husbandman's Practice. || Om det regnar på palmsöndagen, betyder det gott: om det åskar den dagen, betyder det ett glatt år och död för stora män.—Husbandman's Practice.\n8. [en] When there has been no particular storm about the time of the spring equinox, if a storm arise from the east on or before that day, or if a storm from any point of the compass arise near a week after the equinox, then, in either of these cases, the succeeding summer is generally dry, four times in five; but if a storm arise from the S.W. or W.S.W. on or just before the spring equinox, then the summer following is generally wet, five times in six. || Har det inte varit någon särskild storm kring vårdagjämningen, och en storm kommer från öster på eller före den dagen, eller en storm från något väderstreck kommer ungefär en vecka efter dagjämningen, så blir i vart och ett av dessa fall den följande sommaren i allmänhet torr, fyra gånger av fem; men kommer en storm från SV eller VSV på eller strax före vårdagjämningen, blir den följande sommaren i allmänhet våt, fem gånger av sex."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\"date\": \"2027-03-14\", \"order\": [6, 5, 7, 3, 2, 8, 4, 1], \"unfit\": [1]},\n    {\"date\": \"2027-03-15\", \"order\": [6, 1, 8, 5, 7, 2, 3, 4], \"unfit\": [7, 4]},\n    {\"date\": \"2027-03-16\", \"order\": [5, 6, 8, 1, 3, 7, 2, 4], \"unfit\": []},\n    {\"date\": \"2027-03-17\", \"order\": [2, 1, 8, 3, 5, 4, 6, 7], \"unfit\": []},\n    {\"date\": \"2027-03-18\", \"order\": [8, 3, 2, 1, 4, 7, 5, 6], \"unfit\": [6]},\n    {\"date\": \"2027-03-19\", \"order\": [1, 3, 2, 4, 5, 8, 6, 7], \"unfit\": []},\n    {\"date\": \"2027-03-20\", \"order\": [2, 1, 5, 6, 7, 8, 3, 4], \"unfit\": [4]},\n    {\"date\": \"2027-03-21\", \"order\": [1, 2, 4, 3, 6, 7, 5, 8], \"unfit\": [8]}\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3sw+dmY8dxvvNRW1EhPpxjJh57MBM5v/HLCqqa8A9WtDmWWj8DgzT2iqHSJPjCUGV8DGb5nQRYRX6XFjXU73U7Xy9EMtT3g3MG6HTRiQP0zCj67SqMwMMhAz3nFfg+5XWofMcsgbljBZOBkGxGLsG3JKLuGBFx95hHwuRLCjkPRco+WAOgVvJJekM4ArHYyqynh1FDvnkuC4j/VIzg5PPltS0v55KE="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3734,
+   "candidatesTokenCount": 420,
+   "totalTokenCount": 4154,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3734
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "h1Qwa5bQFYCg5NoP_pWQ8AI"
+ }
+}

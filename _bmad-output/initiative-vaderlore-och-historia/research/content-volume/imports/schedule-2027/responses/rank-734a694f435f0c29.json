@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-01-17",
+  "2027-01-18",
+  "2027-01-19",
+  "2027-01-20",
+  "2027-01-21",
+  "2027-01-22",
+  "2027-01-23",
+  "2027-01-24"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-01-17 (17 januari, Antonius)\n1. [de] Zent Tönnies brengt Is, of brecht Is. || S:t Antonius bringar is eller bryter is.\n2. [de] Sankt Antonius mit dem weissen Bart, wenn er nicht regnet, er doch den Schnee nicht spart. || S:t Antonius med det vita skägget, om han inte regnar, så sparar han ändå inte på snön.\n3. [de] Am St. Antoniustage tritt der Brand in die Erde, || På S:t Antonius dag går branden ner i jorden,\n4. När gräset växer i januari, så växer det så mycket sämre, när det bör växa.\n5. [de] Wenn's im Jänner donnert über'm Feld (also warm ist), So kommt später große Kält. || Om det i januari åskar över fältet (alltså är varmt), så kommer senare stor köld.\n6. [en] January blossoms fill no man's cellar. || Januariblommor fyller ingens källare.\n7. [de] Ist im Jänner dick das Eis, gibt's im Mai ein üppig Reis. || Är isen tjock i januari, blir det i maj ett frodigt lövverk.\n8. [en] January fill dyke, February black and white. || Januari fyller diket, februari svart och vit.\n\nDag 2027-01-18 (18 januari, Prisca)\n1. [fr] A la sainct Pierre L'hiver s'en va ou il ressere. || Vid Petrus dag / går vintern bort eller drar åt igen.\n2. [de] Wenn's friert op Petri Stuhlfeier, Friert es noch vierzehnmal heuer.—Holstein. || Fryser det på Petri stol, fryser det fjorton gånger till i år.—Holstein.\n3. [la] In Petri Cathedrâ glacie si stringitur unda, Non perit ante dies hæc quater atque decem. || Om vattnet binds av is på Petri stol, försvinner den inte förrän fyra gånger tio dagar gått.\n4. [pl] W dzień św. Pryski mróz zaziera do miski. || På S:ta Priskas dag kikar frosten ned i skålen.\n5. [pl] Na święto Agniéski, gdy gołe brzéski, chowaj gospodarzu dla bydła ogryzki. || På S:ta Agnes dag, när backarna är bara, så spara, bonde, foderresterna åt boskapen. (hör till 21 januari, Agnes, Agneta och Agnetis)\n6. [pl] Świętej Agniészki, pół zimy końskiéj. || Vid S:ta Agnes, halva hästvintern. (hör till 21 januari, Agnes, Agneta och Agnetis)\n7. [de] Wenn der Januar trocken, so füllt sich der Speicher mit Roggen. || Om januari är torr, så fylls förrådet med råg.\n8. [de] Des Jänners Kälte leidet nicht Arznein, Aderlassen kann so gut nicht sein. Bade selten, Mittelspeiss iss, von Anis und Ingwer oft geniess. || Januaris kyla tål inga läkemedel, åderlåtning kan inte vara så god. Bada sällan, ät måttlig kost, njut ofta av anis och ingefära.\n\nDag 2027-01-19 (19 januari, Hindersmässa)\n1. Om Hindriksmässo är vackraste Vinterväder alla år.\n2. [de] An S. Bassano (19. Jan.) eine Stunde. || På S:t Bassanus (19 jan.) en timme.\n3. [de] Fabian, Sebastian (20. Januar) Fängt der rechte Winter an. || Fabian, Sebastian (20 januari), då börjar den riktiga vintern. (hör till 20 januari, Fabianus och Sebastian)\n4. [de] Scheint am Agnestag die Sonne, wird die Frucht wurmstichig; ist es bewölkt, wird gesunde Frucht. (slov.) || Skiner solen på Agnes dag, blir frukten maskstungen; är det mulet, blir frukten frisk. (slov.) (hör till 21 januari, Agnes, Agneta och Agnetis)\n5. [it] A Sant Agnes La löserta fò d' la ses—Bergamo : || På S:ta Agnes kommer ödlan ut ur häcken—Bergamo: (hör till 21 januari, Agnes, Agneta och Agnetis)\n6. [de] Viel Regen, wenig Schnee Thut Aeckern und Bäumen weh. || Mycket regn, lite snö gör åkrar och träd ont.\n7. [de] Grüner Januar macht das Bett zur Bahr'. || Grön januari gör sängen till bår.\n8. [de] Januars Fluten sind jedes Monats Fluten bis Johanni. || Januaris flöden är varje månads flöden fram till midsommar.\n\nDag 2027-01-20 (20 januari, Fabianus och Sebastian)\n1. [de] Sebastian fängt der Baum zu saften an. || Vid Sebastian börjar trädet att safta.\n2. [it] San Bastian co la viola in man, Viola o no viola, da l' inverno semo fora. (v.) || S:t Sebastian med violen i handen, viol eller inte viol, ur vintern är vi ute. (v.)\n3. [de] Der heilige Sebastian macht um eine Stunde kürzer die Nacht. || Helige Sebastian gör natten en timme kortare.\n4. [fr] A la Saint Sébastien L'hiver reprend ou se casse les dents.—Nord. || På S:t Sebastian tar vintern ny fart eller bryter tänderna av sig.—Nord.\n5. [pl] Jeśli na Agnieszkę pochmurno, to o len nie trudno; a jeśli jasno, to o len ciasno. || Är det mulet på Agnes, är det inte svårt med lin; men är det klart, är det knappt med lin. (hör till 21 januari, Agnes, Agneta och Agnetis)\n6. [pl] Od świętej Agniészki już sprzątaj z drzew liszki, a jesli mróz tęgi, szczep gonty i dęgi; radź o drzewie, o stodole, nawozy też wywóź w pole. || Från S:ta Agnes skall du rensa larver från träden, och är frosten hård, klyv takspån och tunnstavar; tänk på virket, på ladan, och kör ut gödseln på åkern. (hör till 21 januari, Agnes, Agneta och Agnetis)\n7. [de] Ist der Januar gelind, Lenz und Sommer fruchtbar sind. || Är januari mild, blir vår och sommar fruktbara.\n8. [it] Gennar el fa i pont e Febrar el ie romp—Bergamo : || Januari gör broarna och februari bryter dem—Bergamo:\n\nDag 2027-01-21 (21 januari, Agnes, Agneta och Agnetis)\n1. [pl] Agnieszka li łaskawa, wkrótce w polu zabawa; Agnieszka li nielusa, jeszcze zimie pokusa. || Är Agnes nådig, blir det snart lek på fälten; är Agnes ovänlig, frestar vintern ännu.\n2. [pl] Jak na św. Agnieszkę mróz, to wygryzki do nawozu włóż. || Är det frost på S:ta Agnes, så lägg foderresterna i gödseln.\n3. [pl] Kiedy przyjdzie Agniészka, skowronek zagrzewa kamyszka. || När Agnes kommer, värmer lärkan stenen.\n4. [pl] Po świętej Agnieszce napije się wół na ścieżce. || Efter S:ta Agnes dricker oxen på stigen.\n5. [pl] Świętej Agniészki wyschną na płocie kiszki. || Vid S:ta Agnes torkar korvarna på gärdesgården.\n6. [it] Sant Agnes El frèd l'e per i ges—Bergamo : || På S:ta Agnes kommer kölden genom springorna—Bergamo:\n7. [en] A wet January, a wet spring. || Våt januari, våt vår.\n8. [pl] Styczeń — do pieca się przyczyń. || Januari — håll dig till kakelugnen.\n\nDag 2027-01-22 (22 januari, Vincentius)\n1. Om Solen Vincentij Dagh (22. Jan.) klaar skyn Thet betijder thet Åhr wäxa myckit Wijn.\n2. [fr] A la saint Vincent L'hiver s'engrine si l'attens. || Vid S:t Vincentius dag / biter vintern till om du väntar på den.\n3. [de] An St. Vincenz ist jedes Wasser gefährlich, || På S:t Vincentius är allt vatten farligt,\n4. [de] Wenn's regnet am St. Vincenztag, Dann wird vorüber sein der Wein, Das heißt, es wird kalt Wetter sein. (v.) || Om det regnar på S:t Vincentius dag, då är det slut med vinet, det vill säga, det blir kallt väder. (v.)\n5. [de] An S. Vincenz große Kälte, An S. Lorenz große Hitze; Die eine wie die andere dauert wenig, || På S:t Vincentius stor köld, på S:t Lars stor hetta; den ena som den andra varar föga,\n6. [en] St. Vincent opens the seed. || S:t Vincentius öppnar fröet.\n7. [de] Wenn der Januar nicht januart, so läßt der Februar einen großen —, || Om januari inte januarar, så släpper februari en stor [?],\n8. [en] A January thaw is a sign for a July freshet. || Töväder i januari är ett tecken på flod i juli.\n\nDag 2027-01-23 (23 januari)\n1. Om Vincenti dag var klar och vacker betydde det ett gott år. (hör till 22 januari, Vincentius)\n2. [en] If the sun shine on January 22nd, there shall be much wind. || Skiner solen den 22 januari blir det mycket vind. (hör till 22 januari, Vincentius)\n3. [de] Erinnere dich am Vincentstag, Ob wohl die Sonne scheinen mag. (engl.) || Kom ihåg på Vincentius dag om solen månne skiner. (eng.) (hör till 22 januari, Vincentius)\n4. [en] On St. Vincent's Day the vine sap rises to the branch, but retires frightened if it find frost. || På S:t Vincentius dag stiger vinsaven upp i grenen, men drar sig skrämd tillbaka om den möter frost. (hör till 22 januari, Vincentius)\n5. [en] At St. Vincent all water is good as seed. || På S:t Vincentius är allt vatten bra som utsäde. (hör till 22 januari, Vincentius)\n6. [de] Ist im Januar die Frucht aufgelaufen, kann der Bauer ein Rittergut kaufen. || Har säden kommit upp i januari, kan bonden köpa ett gods.\n7. [en] Always expect a thaw in January. || Vänta alltid töväder i januari.\n8. [et] Nǟri-kū ütles: ma olen kõige külmem || Januari sade: jag är den kallaste.\n\nDag 2027-01-24 (24 januari)\n1. Om Pålsmässo-Dag, klart väder, skal betyda god årsväxt; (hör till 25 januari, Pålsmäss)\n2. Sammaledes ock när det är stor Tökn och Dimba, eller om det är stor Blåst, märker örlig och krig. (hör till 25 januari, Pålsmäss)\n3. [de] Wenn der Paulstag weder dunkel noch hell ist, Kümmere ich mich nicht ums Endegaro, || Om Paulusdagen varken är mörk eller ljus, bryr jag mig inte om Endegaro, (hör till 25 januari, Pålsmäss)\n4. [de] St. Paulstag klar, und Lichtmeß dunkel, Hat man keine Furcht vor dem Winter mehr, (m., v.) || S:t Paulus dag klar, och Kyndelsmäss mörk, då har man inte längre någon fruktan för vintern, (m., v.) (hör till 25 januari, Pålsmäss)\n5. [de] Pauli Bekehr, Gans, gieb dein Ei her. || Pauli omvändelse, gås, ge hit ditt ägg. (hör till 25 januari, Pålsmäss)\n6. [fr] Quand il tonne en Janvier, Il tonne tous les mois de l'année.—Vendée. || När det åskar i januari, åskar det årets alla månader.—Vendée.\n7. [de] Im Januar sieben Kapuzen und einen Schirm. (port.) || I januari sju kapuschonger och ett parasoll. (port.)\n8. [it] Genar e Febrar, In dii mesche van de par—Milan : || Januari och februari, två månader av samma slag—Milano:"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-01-17\",\n      \"order\": [1, 2, 4, 7, 5, 6, 8, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-01-18\",\n      \"order\": [4, 1, 2, 3, 7, 5, 6, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-01-19\",\n      \"order\": [1, 6, 7, 8, 3, 2, 4, 5],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-01-20\",\n      \"order\": [4, 2, 1, 3, 7, 8, 5, 6],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-01-21\",\n      \"order\": [1, 4, 3, 2, 6, 7, 8, 5],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-01-22\",\n      \"order\": [1, 2, 4, 5, 6, 8, 3, 7],\n      \"unfit\": [7]\n    },\n    {\n      \"date\": \"2027-01-23\",\n      \"order\": [6, 7, 1, 2, 3, 4, 5, 8],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-01-24\",\n      \"order\": [6, 8, 7, 1, 4, 3, 5, 2],\n      \"unfit\": [2]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3tiWTUduvaaKN+RKh9ELyl75EyJW2v6TjphGgtf6NXUi+MlNJQEGfchXS9ZgK/8CpmRTBJBXTknPNiS2Cr7KwudmnbUPPFsurmT6E/jcGr+78iRymRjenyl3wjaorAUgvBYy0/7mTda681OyAyB/dVv3Pz75ha0fxNkNkSx15ng8W/+/yT0vQGRLqxZRU2uAE1B9ka5hNW87234dltrogmsrric/g=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3471,
+   "candidatesTokenCount": 494,
+   "totalTokenCount": 3965,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3471
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "a1Qwa8Zn3KOj9Q_GksjwBQ"
+ }
+}

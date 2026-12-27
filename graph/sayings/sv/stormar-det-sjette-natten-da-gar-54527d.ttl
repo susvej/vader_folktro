@@ -18,6 +18,7 @@ saying:stormar-det-sjette-natten-da-gar-54527d
     a :Saying ;
     :hasID "stormar-det-sjette-natten-da-gar-54527d"^^xsd:token ;
     :hasText "Stormar det sjette natten, då går stor skam öfver verldena."@sv ;
+    :hasSayingComment "Sjätte natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

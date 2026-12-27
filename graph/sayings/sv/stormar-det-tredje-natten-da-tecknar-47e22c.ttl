@@ -18,6 +18,7 @@ saying:stormar-det-tredje-natten-da-tecknar-47e22c
     a :Saying ;
     :hasID "stormar-det-tredje-natten-da-tecknar-47e22c"^^xsd:token ;
     :hasText "Stormar det tredje natten, då tecknar det barne- eller qvinnodöd."@sv ;
+    :hasSayingComment "Tredje natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

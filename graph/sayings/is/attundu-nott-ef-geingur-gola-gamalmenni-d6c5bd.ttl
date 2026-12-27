@@ -21,6 +21,7 @@ saying:attundu-nott-ef-geingur-gola-gamalmenni-d6c5bd
     :hasText "áttundu nótt ef geingur gola, gamalmenni andlát þola;"@is ;
     :swedishText "går en bris den åttonde natten, får gamla människor lida döden;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Åttonde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

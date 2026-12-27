@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-10-16",
+  "2027-10-17",
+  "2027-10-18",
+  "2027-10-19",
+  "2027-10-20",
+  "2027-10-21",
+  "2027-10-22",
+  "2027-10-23"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-10-16 (16 oktober, Gallus)\n1. 'Regnar det på Galle, Växer det korn på knalle.' (Följande års gröda blir god.)\n2. 'Gallus-sommar'.\n3. Om fruktträden blommade på Gallus dag, så skulle det komma att bli en mild vinter.\n4. [de] Wenn Gallus den Butten trägt, so ist es ein schlechtes Zeichen für den Wein. || När Gallus bär bärkaret, så är det ett dåligt tecken för vinet.\n5. [de] Galle kommt der Dreck alle. || Vid Gallus kommer all smutsen.\n6. När hackspetten skriker, blir dä regn.\n7. Hänger nyet, blir det vått, står det rakt upp, blir det torka.\n8. Var vädret fromt och marken frostfri; då var en vacker vår att vänta.\n\nDag 2027-10-17 (17 oktober, Antoinetta)\n1. [fr] Le jour de st. Cerbonnet les prêtres prennent le camail et serrent le bonnet carré || På den helige Cerbonnets dag tar prästerna på sig axelslaget och drar åt den fyrkantiga mössan\n2. Men är denna dagen våt och mulen, så har man at vänta en våt och kall Sommare, och kinkigt Bärgningsväder. (hör till 16 oktober, Gallus)\n3. [de] Regnet's an Sanct-Gallentag (s. d.), ein nasser Frühling folgen mag. || Regnar det på S:t Gallus dag (se d.o.), kan en våt vår följa. (hör till 16 oktober, Gallus)\n4. [de] Mit Hedwig tritt der Saft aus den Rüben. || Med Hedvig träder saften ut ur betorna. (hör till 16 oktober, Gallus)\n5. Man bör se till att man får av säden innan frosten kommer ty \"en grön nek är bättre än en frusen nek\".\n6. Norrsken betyder att vi får annat väder.\n7. När vipan 'tjuter', blir det regn.\n8. När höga berg, torn eller träd ej gifva skugga i månsken, så betyder det att blåst är i antågande.\n\nDag 2027-10-18 (18 oktober, Lukas)\n1. [it] Da san Luca El ton va in zuca || På S:t Lukas går åskan in i pumporna\n2. [oc] Qu'on ploou per sén Luc à la sogno, L'aigo es néou soubré la montagno || När det regnar i dalen på S:t Lukas, är vattnet snö på berget\n3. [en] On St Luke's day The oxen may play. || På S:t Lukas dag får oxarna leka.\n4. [de] St. Gallen Läßt den Schnee fallen. || S:t Gallus låter snön falla. (hör till 16 oktober, Gallus)\n5. Då det i slutet på September Eller i början på Oktober storma och blåser som mest.\n6. När Paddorna om Morgonen myckit skrija Tå få wij itt stoort Regn wisserliga.\n7. Om det glödde på spisringarna, sa man hemma, att det skulle bli styggt väder dagen därpå.\n8. För öfrigt är det en känd sak, att trollen sällan bli synliga, utan när det är mulet och regnigt i luften.\n\nDag 2027-10-19 (19 oktober)\n1. [de] die Tage des heiligen Gallus und Lucas für nicht minder stürmisch und den Schiffen gefährlich, als den Tag des heiligen Simeon || den helige Gallus och Lukas dagar för inte mindre stormiga och farliga för skeppen än den helige Simeons dag (hör till 18 oktober, Lukas)\n2. [en] Up to St Luke's day put your hands where you like: after it, keep them in your pockets. || Fram till S:t Lukas dag håll händerna var du vill: efter den, håll dem i fickorna. (hör till 18 oktober, Lukas)\n3. Plocka ner äpplen före Gallusdan 162e Annersfår dom frost. (hör till 16 oktober, Gallus)\n4. [de] Gallus Schaff' häm Alles. || Gallus, få hem allt. (hör till 16 oktober, Gallus)\n5. Den tredje Tid är Hösten kall och torr,\n6. Torsdags qväll ger fredagens väder.\n7. Mareld bådar storm. Om havet lyser mycket i mörker, så blåser det alltid upp dan därpå.\n8. \" Då blir det vackert väder \" -- men detta tecken var icke vägledande för vårsådden.\n\nDag 2027-10-20 (20 oktober)\n1. [de] An Ursula muß das Kraut herein, Sonst schneien Simon und Jude (28. October) drein. || På Ursula måste kålen in, annars snöar Simon och Judas (28 oktober) på den. (hör till 21 oktober, Ursula)\n2. [de] Wer in Lucas-Woche Roggen streut, Es nicht in nächster Ernte bereut. || Den som strör råg i Lukasveckan, ångrar det inte vid nästa skörd. (hör till 18 oktober, Lukas)\n3. Väckertsoligt väder i October kallas för \" Brittsommar \".\n4. [de] Wenn's im October donnert, so kommt ein Sudelwinter; || Om det åskar i oktober, så kommer en slaskvinter;\n5. Höstanatta och barneröva ska en inte lita på.\n6. Sådan väderleken var den dagen blev den sedan i sju veckor efteråt.\n7. Det bådar äfven blåst och storm, när sotet glöder på grytbottnen eller kittelringen.\n8. Om det droppar från träden på kvällen, och man på morgonen finner frusna droppar på grenarna, så blir det lenväder.\n\nDag 2027-10-21 (21 oktober, Ursula)\n1. [de] an diesem Tage besonders auf den Wind ... Nordwind heitere Fastenzeit, Südostwind einen nassen Winter bringe. || på denna dag särskilt på vinden ... nordanvind bringar en klar fastetid, sydostvind en våt vinter.\n2. [de] Sanct Simon Jüd (18. Oct.) bringt den Winter unter die Lüd. || S:t Simon och Judas (18 okt.) för vintern in bland folket. (hör till 18 oktober, Lukas)\n3. Till följd av den fuktiga och råa väderlek som i allmänhet inträder i oktober, är det svårt att bärga säd vid den tiden\n4. [en] If wild geese go to the south in October, but return in great numbers in a few days, the ensuing winter will be mild. || Om vildgässen drar söderut i oktober men återvänder i stort antal efter några dagar, blir den följande vintern mild.\n5. Med tanke på frosten brukade man säga: \"Hä jär bätter ti kasan än ti hässja\".\n6. Mulen morgon gör ofta en klar dag.\n7. Rött omkring berga ger snar snö.\n8. Om det var frost under dessa.nätteni så skulle den efterföljande vintern bli mild.\n\nDag 2027-10-22 (22 oktober)\n1. [de] St. Ursula's Beginn, Zeigt auf den Winter hin, || S:ta Ursulas början pekar mot vintern, (hör till 21 oktober, Ursula)\n2. Var den ända i början åt öster, en stor vit fläck, då kunde man anta, att snön kom i oktober.\n3. Allt som räknades som jordbruksarbete borde vara undanstökat i mitten av oktober ty här på trakten fick man vara beredd på första snön vid den tiden och ej sällan låg denna snö kvar över vintren\n4. [de] Wenn's im October schneit, sagt jener kluge Mann, so ist vorbei die warme (schöne) Zeit. || Om det snöar i oktober, säger den kloke mannen, så är den varma (vackra) tiden förbi.\n5. [fi] Lämmintä sykysyrusko, || Värme, höstrodnad,\n6. Stor ring omkring månen varslar litet oväder, liten ring stort oväder.\n7. Hornufvens skrik bådar kall väderlek.\n8. Sådan som väderleken var denna dag, sådan skulle den överhuvudtaget bliva under loppet av hela sommaren nästföljande år.\n\nDag 2027-10-23 (23 oktober, Severin)\n1. [de] Sanct Severin wirft den kalten Stein in den Rhein; Sanct Gertrud (17. März) holt ihn wieder heraus. || Sankt Severin kastar den kalla stenen i Rhen; Sankta Gertrud (17 mars) hämtar upp den igen.\n2. snö medan överflöd av bokollon och nötter spår sträng kyla.\n3. [is] Svo margir dagar sem eru frá fyrsta snjó til næsta túnglkvartils, svo marga daga vill snjór koma á vetrinum. || Så många dagar som det är från första snön till nästa månkvarter, så många dagar vill snön komma under vintern.\n4. [de] Wenn das Laub im October zeitig von den Bäumen fällt, so erwartet man eine frühe Frühlingssaat, || Om lövet faller tidigt från träden i oktober, så väntar man sig en tidig vårsådd,\n5. [is] það þykir góðsviti, ef vötn og ár leggur á haustum, án þess að bólgna upp. || Det anses vara ett gott tecken, om sjöar och älvar lägger sig om hösten utan att svälla upp.\n6. När östansol skiner på vestan moln, blir det regn innan qvällen.\n7. »Då tåjla' (spillkråkan) tviar u spyttar, blejr dä rägn, men når ha turrar på trèbularna (trummar på trästammarna), blejr dä tårka.»\n8. Är regnbågen dubbel, blir det regn."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-10-16\",\n      \"order\": [1, 3, 7, 6, 8, 4, 5, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-10-17\",\n      \"order\": [6, 7, 8, 5, 3, 4, 1, 2],\n      \"unfit\": [2, 1]\n    },\n    {\n      \"date\": \"2027-10-18\",\n      \"order\": [6, 7, 2, 3, 1, 4, 5, 8],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-10-19\",\n      \"order\": [7, 6, 2, 1, 4, 3, 5, 8],\n      \"unfit\": [3, 5, 8]\n    },\n    {\n      \"date\": \"2027-10-20\",\n      \"order\": [7, 8, 4, 2, 5, 1, 3, 6],\n      \"unfit\": [1, 3, 6]\n    },\n    {\n      \"date\": \"2027-10-21\",\n      \"order\": [6, 7, 4, 1, 5, 3, 8, 2],\n      \"unfit\": [3, 8, 2]\n    },\n    {\n      \"date\": \"2027-10-22\",\n      \"order\": [6, 7, 4, 1, 3, 2, 5, 8],\n      \"unfit\": [3, 2, 5, 8]\n    },\n    {\n      \"date\": \"2027-10-23\",\n      \"order\": [6, 8, 7, 1, 4, 3, 5, 2],\n      \"unfit\": [2]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vTty9S8gUTQrt1X9xSpk1USxF8zxA8CA+kJJYObLzCSHbCmsOEOz80yicvQJxmhalXwzGnup+20Sc0GNDi+tnNSPIcNMN/rNCuv0uBd2/vn9p3gIphj71rl0dhRwODyrszXLMUEja11VhVxirHvwy+khe3ldorCcsUtlz9glCAdKiehduGEbA8F8Ta5zypR0sdSiPllfrLtyaxLnl5oG9ioQnOPmQ="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2830,
+   "candidatesTokenCount": 533,
+   "totalTokenCount": 3363,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2830
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "7lQwa_fKIP-FytMPjaPMwQY"
+ }
+}

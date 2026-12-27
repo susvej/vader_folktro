@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-04-15",
+  "2027-04-16",
+  "2027-04-17",
+  "2027-04-18",
+  "2027-04-19",
+  "2027-04-20",
+  "2027-04-21",
+  "2027-04-22"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-04-15 (15 april, Olympias)\n1. Om det ej fryser under \"sommarnätterna\", 15, 16, 17 april, så fryser ej säden på hösten. Men om nätterna frysa, kan det ändå ej frysa på hösten, om dessa nätter \"frysa ut\", d.v.s. om det förekommer frostnätter i förtio dygn efter de nämnda nätterna.\n2. [en] This day is called Swallow Day, because swallows ought to appear at this date. || Denna dag kallas svaldagen, eftersom svalorna bör visa sig detta datum.\n3. [de] Grüne Felder auf Tiburtiustag, Ziehen viel Getreide nach, || Gröna fält på Tiburtiusdagen drar mycket säd efter sig, (hör till 14 april, Tiburtiusdagen)\n4. [de] Regen zwischen April und Mai ist mehr werth, als die Ochsen mit dem Wagen. (it.) || Regn mellan april och maj är mer värt än oxarna med vagnen. (it.)\n5. [fr] Abril plabigna Mai ne cessa—Gironde: || Regnar april, upphör maj aldrig—Gironde:\n6. [nl] Een drooge Maart en natte April Is den boeren naar hunn' wil. || En torr mars och våt april är som bönderna vill.\n7. [de] Legst Du mich im April — Komm' ich, wenn ich will, Legst Du mich im Mai, — komm ich gleich, || Lägger du mig i april — kommer jag när jag vill, lägger du mig i maj — kommer jag genast,\n8. När den första dufvan om våren flyger högt, blir linet långt.\n\nDag 2027-04-16 (16 april, Patrik)\n1. [de] Regnet's stark zu Albinus Machts dem Bauer viel Verdruß. || Regnar det kraftigt på Albinus, vållar det bonden mycket förtret.\n2. På Tiburth (Tiburtus) dag sades det att björn jeek ur ide, att myggen börja dansa i solskenet, att imrorna feck å kom i farten, ock att ormarnaAcom framhöR9Weå värmde sej., om det 010 var solsken. (hör till 14 april, Tiburtiusdagen)\n3. [no] Kvina kjem aldri so seint, ho ei fær Greini til aa bogna, og Grisen til aa rina. || Kvina kommer aldrig så sent att hon inte får grenen att böjas och suggan att bli brunstig.\n4. [de] April mit Regen, Mai heiter und mit Wind Zeichen eines schönen und reichen Jahres sind. (frz.) || April med regn, maj klar och med vind är tecken på ett vackert och rikt år. (fr.)\n5. [de] Reif, im April füllt das Faß, || Rimfrost i april fyller tunnan,\n6. [en] In April Dove's flood is worth a king's good. || I april är floden i Dove värd en kungs gods.\n7. [de] Schnee im April darf lang nicht währen, soll er die Knospen nicht versehren. || Snö i april får inte vara länge, om den inte ska skada knopparna.\n8. \"Myggdanser\" tidigt på våren var inte bra märke för året.\n\nDag 2027-04-17 (17 april)\n1. [de] Am funfzehnten April der Kukuk singen soll Und müßt er singen aus einem Baum, der hohl. || Den femtonde april ska göken sjunga, och om han så måste sjunga ur ett ihåligt träd. (hör till 15 april, Olympias)\n2. Det nedan, som kommer efter första månadsnyet eller efter Tiburtius, kallas kråknedan, då är det godt att täcka hus, ty taken rifvas ej af storm. (hör till 14 april, Tiburtiusdagen)\n3. [da] Thormaaneds Grøde kan April øde. || Tormånadens gröda kan april ödelägga.\n4. [de] Schößling, der im April treibt, bringt wenig Wein in's Faß. (frz.) || Skott som skjuter i april ger lite vin i tunnan. (fr.)\n5. [de] Märzenschnee und Aprilenregen Bringen im Mai großen Segen, || Marssnö och aprilregn bringar stor välsignelse i maj,\n6. [en] A sharp April kills the pig. || En bister april dödar grisen.\n7. [en] April for me, May for my master. || April åt mig, maj åt min husbonde.\n8. Regn \" åttne \" veckan var inte bre..\n\nDag 2027-04-18 (18 april, Valerian)\n1. Då utgick Fyrtio martyrer, och sedan kunde man vänta mera ostadigt och nyckfullt väder.\n2. Men April torr och ren, är Bonden til stort men.\n3. [de] Der April sei noch so gut Er macht dem Ackermann (Schäfer) einen weißen Hut. || Hur god april än må vara, gör han åt åkermannen (fåraherden) en vit hatt.\n4. [de] Sieben Mal den Tag regnet's im April, Und dennoch wird der Mantel trocken (weil die Sonne schon mehr Macht hat). (m.) || Sju gånger om dagen regnar det i april, och ändå blir manteln torr. (m.)\n5. [de] April gemäßigt und Mai trocken, Getreide überall, || April måttlig och maj torr, säd överallt,\n6. [de] Der April soll dem Mai halb Laub und Gras geben. || April ska ge maj hälften av lövet och gräset.\n7. [en] Milk of April and May. || Mjölk i april och maj.\n8. De gamle bruka å gå ut under järnnätterna å titta på stjarne, vintergata. De spådde då om hurudant väder dä skulle bli dä året.\n\nDag 2027-04-19 (19 april)\n1. 'April snö är fåragö' (gödsel).\n2. Ja det berodde på hurudan april var.- för gott aprilregn ger majsnö\n3. [de] Ist der April kalt und naß — Dann wächst das Gras, || Är april kall och våt — då växer gräset,\n4. [de] Wenn es im April friert, geht die Rebe verloren, || Om det fryser i april, går vinrankan förlorad,\n5. [de] Apriller — Viehfüller. (Eif.) || April — boskapsfyllare. (Eif.)\n6. [de] April — Kuh still, || April — ko stilla,\n7. [de] De Pröll dröwt (treibt) de Su vom Föll (Feld). || April driver suggan från fältet.\n8. När trasten höres om våren, får man så om sju veckor.\n\nDag 2027-04-20 (20 april)\n1. [da] St. Jørgens Dag (23de April) er hvert Græsstraa saa godt som et Havrekorn. || På S:t Görans dag (23 april) är varje grässtrå lika bra som ett havrekorn. (hör till 23 april, Georgius)\n2. [de] ein vor Georgi gehörtes Gewitter für das Vorzeichen eines kühlen Sommers || ett åskväder som hörs före Göran är ett förebud om en sval sommar (hör till 23 april, Georgius)\n3. [de] Georg mit Wärme, Nikolaus (9. Mai) mit Futter, || Göran med värme, Nikolaus (9 maj) med foder, (hör till 23 april, Georgius)\n4. [de] Vor Georgi trocken, nach Georgi naß. || Före Göran torrt, efter Göran vått. (hör till 23 april, Georgius)\n5. [de] Wenn es an Georgi friert, giebt's auch unter den Gebüschen Hafer, || Om det fryser på Göran, blir det havre till och med under buskarna, (hör till 23 april, Georgius)\n6. [de] Sünte Gurres küemt de Fuorsk in't Water. || På S:t Göran kommer grodan i vattnet. (hör till 23 april, Georgius)\n7. [de] wenn am Georgstage die Sonne scheint, es viel Aepfel giebt || om solen skiner på Göransdagen, blir det mycket äpplen (hör till 23 april, Georgius)\n8. Kråkors och måsars skri båda lång vår.\n\nDag 2027-04-21 (21 april)\n1. [de] Sanct Georg und Sanct Marks Drohn noch viel Arg's. || Sankt Göran och Sankt Markus hotar ännu med mycket ont. (hör till 23 april, Georgius)\n2. [de] Was wir bis Georgi am Wein sehen, das lesen wir nicht an Sanct Gall, || Det vi ser på vinet till Göran, det skördar vi inte på Sankt Gallus, (hör till 23 april, Georgius)\n3. [it] Aqua de san Giorg, carestia de fich || Regn på Göran, brist på fikon (hör till 23 april, Georgius)\n4. [de] Georg bläst des Laubholzes Rinde los, || Göran blåser loss lövträdens bark, (hör till 23 april, Georgius)\n5. [de] An Georgi mit dem Korbe, aber an Nikola mit dem Wagen, || På Göran med korgen, men på Nikolaus med vagnen, (hör till 23 april, Georgius)\n6. [en] If on St. George's Day the birch leaf is the size of a farthing, on the feast of our Lady of Kazan you will have corn in the barn. || Är björklövet på S:t Görans dag stort som en farthing, har du på Vår Fru av Kazans fest säd i ladan. (hör till 23 april, Georgius)\n7. [fr] Quand il gêle les jours de Saint George, Saint Marc, et Saint Robert, c'est signe que la récolte sera mauvaise.—Corrèze. || När det fryser på S:t Görans, S:t Markus och S:t Roberts dagar, är det tecken på att skörden blir dålig.—Corrèze. (hör till 23 april, Georgius)\n8. Riklig förekomst av dansande mygg ansågs betyda en vacker vår.\n\nDag 2027-04-22 (22 april)\n1. [de] Ist Georgi warm und schön Wird man noch rauhes Wetter sehn, || Är Göran varm och vacker, får man ännu se kärvt väder, (hör till 23 april, Georgius)\n2. [de] Kommt Sanct Georg auf dem Schimmel geritten, (das heißt mit Schnee) So ist das Frühjahr wohl gelitten, || Kommer Sankt Göran ridande på den vita hästen (det vill säga med snö), så är våren väl omtyckt, (hör till 23 april, Georgius)\n3. [de] Armer Georg, reicher Jacob. || Fattig Göran, rik Jakob. (hör till 23 april, Georgius)\n4. [de] Auf Sanct Georg zeigt sich die Schwalbe einen Blick Und zieht sich dann wieder zurück. || På Sankt Göran visar sig svalan ett ögonblick och drar sig sedan tillbaka igen. (hör till 23 april, Georgius)\n5. [pl] Ile dni przed św. Wojciechem kukułka się odezwie, albo żaba zaskrzeczy, tyle dni po św. Wojciechu będzie zimno. || Så många dagar före S:t Adalbert som göken låter höra av sig eller grodan kväker, så många dagar blir det kallt efter S:t Adalbert. (hör till 23 april, Georgius)\n6. [de] Auff Sanct-Georgens güte stehn alle Bäum inn der blüte. || På den gode S:t Görans dag står alla träd i blom. (hör till 23 april, Georgius)\n7. [de] Hafer, den Georgus fährt Ist gewöhnlich nicht viel werth. || Havre som Georgius kör är vanligen inte mycket värd. (hör till 23 april, Georgius)\n8. Om Våren gifver Nordan-väder Torcka och Kjöld, men Sunnan tvärtom."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-04-15\",\n      \"order\": [1, 8, 6, 4, 7, 5, 2, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-04-16\",\n      \"order\": [7, 4, 8, 5, 1, 6, 3, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-04-17\",\n      \"order\": [3, 5, 2, 6, 4, 7, 1, 8],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-04-18\",\n      \"order\": [2, 3, 4, 5, 6, 8, 1, 7],\n      \"unfit\": [1, 7]\n    },\n    {\n      \"date\": \"2027-04-19\",\n      \"order\": [1, 8, 3, 2, 4, 5, 6, 7],\n      \"unfit\": [6, 7]\n    },\n    {\n      \"date\": \"2027-04-20\",\n      \"order\": [8, 4, 2, 5, 7, 3, 6, 1],\n      \"unfit\": [1]\n    },\n    {\n      \"date\": \"2027-04-21\",\n      \"order\": [8, 1, 4, 5, 2, 7, 6, 3],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-04-22\",\n      \"order\": [8, 5, 1, 2, 4, 6, 7, 3],\n      \"unfit\": []\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3smiCKvC1lF27hMOCquGyJx6thBUIl9IQ9hLQV9GUuRsrvLYfgjLYvZckiMkXD7/BIe2gTmF+B98UDL9NlxbPxqL4xLfnmZKZ2z7GqsK15Kr524UjPX9L5B8qat2HrQPLAZiPHox4zJ/xuGbV2h/A2qJx0M4BVUtKTnehU3+OMBZrsSyBkLTw5brG0lciKHJroOc3+A9FMSiDsLxJZPLh4S1I7bn5g="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3341,
+   "candidatesTokenCount": 505,
+   "totalTokenCount": 3846,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3341
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "llQwa5SlJN-fo_UPm9PasQo"
+ }
+}

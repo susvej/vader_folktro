@@ -21,6 +21,7 @@ saying:sjoundu-nott-me-gust-metur-meoalar-20ada3
     :hasText "sjöundu nótt með gust metur meöalár, . . . var ei betur;"@is ;
     :swedishText "den sjunde natten med vindstöt mäter ett medelår, . . . var inte bättre;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Sjunde natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

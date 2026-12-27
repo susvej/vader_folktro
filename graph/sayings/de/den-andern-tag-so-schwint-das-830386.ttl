@@ -21,6 +21,7 @@ saying:den-andern-tag-so-schwint-das-830386
     :hasText "Den andern tag So schwint das gold vnd das koren wirt lieb."@de ;
     :swedishText "Den andra dagen: då svinner guldet och säden blir dyr."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Andra dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

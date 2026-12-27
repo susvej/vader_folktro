@@ -34,3 +34,7 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-widespread-untrue-sayings-are-told-as-spread-everywhere-yet-not-true-plan.md`
   summary: The Sjusovare verdict (June 27) mentions German institutes' partial support without citing them, and its analysis speaks of Scandinavia while German variants carry the mark.
   evidence: verdicts-mapped.jsonl rests the verdict on naar-det-regner-paa-syvsoverdagen on the Yr and TV 2 sources only; fix in story 4.6 by adding the German sources or rewording the comment. Owner, 2026-12-26: acceptable as it is; optional.
+
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-website-experience/tickets/story-a-static-year-schedule-is-proposed-and-the-builder-chooses-it-plan.md`
+  summary: The lookup's fallback saying can be tied to a month, season or movable feast, not undated.
+  evidence: `fallback_sayings` sees only `:calendarDay` and `:dayName`; about 600 of the observable Swedish sayings it can pick are month, season or movable in unique-sayings.jsonl.

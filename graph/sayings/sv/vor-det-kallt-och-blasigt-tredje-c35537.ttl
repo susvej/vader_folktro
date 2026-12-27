@@ -18,6 +18,7 @@ saying:vor-det-kallt-och-blasigt-tredje-c35537
     a :Saying ;
     :hasID "vor-det-kallt-och-blasigt-tredje-c35537"^^xsd:token ;
     :hasText "Vor det kallt och blåsigt tredje dagen, så skulle mars bli kall och blåsig"@sv ;
+    :hasSayingComment "Tredje dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:isof-ifgh-forms ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -21,6 +21,7 @@ saying:den-viij-tag-so-wirt-ain-dfabf4
     :hasText "Den.viij.tag/so wirt ain vischreich jar."@de ;
     :swedishText "Den åttonde dagen: då blir det ett fiskrikt år."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Åttonde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

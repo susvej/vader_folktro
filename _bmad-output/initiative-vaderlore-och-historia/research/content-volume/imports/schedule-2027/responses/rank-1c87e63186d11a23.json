@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-04-07",
+  "2027-04-08",
+  "2027-04-09",
+  "2027-04-10",
+  "2027-04-11",
+  "2027-04-12",
+  "2027-04-13",
+  "2027-04-14"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-04-07 (7 april)\n1. [en] On Lady Day the latter The cold comes on the water. || På den senare Vårfrudagen kommer kylan på vattnet. (hör till 6 april, Vilhelm)\n2. [fr] J'ay entendu dire toujours Quand saint Ambroise fait neiger Que nous sommes en grand danger D'avoir du froid plus de huit jours. || Jag har alltid hört sägas / att när S:t Ambrosius låter det snöa / är vi i stor fara / att få kyla i mer än åtta dagar. (hör till 4 april, Ambrosius)\n3. Om grodrommen i april ligger i grundt vatten nära dikesbräddarna, blifver en våt sommar, men ligger den i djupt vatten, blir sommaren torr.\n4. [de] April holt die Alte aus dem Bett, || April hämtar gumman ur sängen,\n5. [en] As long as the cherries bloom in April it is said that the grape-vine will be in bloom. || Så länge körsbären blommar i april sägs vinrankan komma att stå i blom.\n6. [de] Der Aprilmonat bringt das Heu auf den Heuboden. || Aprilmånaden för höet upp på höskullen.\n7. [en] The dews of April and May Make August and September gay. || Aprils och majs dagg gör augusti och september glada.\n8. När bofinken om våren ofta ropar sitt: 'Lite hö! Lite hö!' blir det torr vår och sommar.\n\nDag 2027-04-08 (8 april, Perpetuus)\n1. [de] Bis zum achten April muss der Gügger schreien, und wäre ihn das Nest verfroren. || Till den åttonde april måste göken gala, även om boet vore fruset för honom.\n2. 'Om april blåser i sitt horn, så fås en god skörd af korn.'\n3. Inträffar varm och torr väderlek under första och andra tredjedelen af denna månad, så är nästan säkert, att kallt och regnigt väder herskar under den sista tredjedelen.\n4. [de] Im April Schauer, im Mai Thaue; (frz.) || I april skurar, i maj daggar; (fr.)\n5. [en] You must look for grass in April on the top of an oak. || Gräs i april får du leta efter i toppen av en ek.\n6. [de] Nimmt der März — Den Pflug beim Sterz, Hält April — Ihn wieder still. || Tar mars — plogen i stjärten, håller april — den stilla igen.\n7. [de] Der April kommt wie ein Reh, befreit das Wasser vom Eise und das Land vom Schnee. || April kommer som ett rådjur, befriar vattnet från isen och landet från snön.\n8. Ä dä så att tovera änne töckne hänger ut ôt sijera i sönre än, blir dä mön snö på vårń.\n\nDag 2027-04-09 (9 april)\n1. Duggnätterna efter hvilka kälden släpper. (hör till 12 april, Julius)\n2. Så djupt som regnet tränger ned i jorden, så djupt skall lackan gå i Hyllinge Ny, som infaller efter Kråknedanet.\n3. Kvinnorna fortsätter var att narra sitt arbete mäd vävning varandra bäst och spinning Vanligast man kunde husmodern i vävstolen, april så är och en flicka vid spolfåra göd, och rocken, däm större april våt å dotter eller piga vid maj kall, spinnrocken, män båd i fyller bondens vävstolen, och vid spinnhus och lador rocken skiftades om så all alla fick lära de olika göromålen\n4. [de] Kein April ohne Dorn. (frz.) || Ingen april utan tagg. (fr.)\n5. [en] In the month of Averil The gowk comes o'er the hill In a shower of rain. || I april månad kommer göken över kullen i en regnskur.\n6. [de] Wenn sich im April ein Rabe im Korn (Weizen) verbergen kann, gibt's viel Frucht. || Om en korp kan gömma sig i säden (vetet) i april, blir det mycket gröda.\n7. [en] The cuckoo in April, He opens his bill ; The cuckoo in May, He sings the whole day ; The cuckoo in June, He changeth his tune ; The cuckoo in July, Away he must fly. || Göken i april öppnar sin näbb; göken i maj sjunger hela dagen; göken i juni ändrar sin låt; göken i juli måste flyga bort.\n8. Såna som gövägarna är, såna blir hövägarna. Det vill säga är det torka när det våras då blir det torka i slåtten med, och tvärtom.\n\nDag 2027-04-10 (10 april, Hezekiel)\n1. [de] Von Ezechiel bis Jürgen (23. April) Soll man den Lein in die Erde würgen. || Från Hesekiel till Göran (23 april) ska man trycka ner linet i jorden.\n2. Efter sädesärlans hitkomst – någon av de första dagarna i april – skulle det bli en köldknäpp, och denna kallades för \"ärlevintern\"\n3. 'April varm, maj sval, juni våt är något att glädjas åt.'\n4. [de] Nasser April giebt blumigen Mai. || Våt april ger blomstrande maj.\n5. [de] April ohne tüchtig Graupeln zwingt oft, Rinden zu knaupeln. || April utan ordentligt snöblandat hagel tvingar ofta till att gnaga bark.\n6. [de] Gras, gewachsen im April, steht fest im Mai. || Gräs som vuxit i april står fast i maj.\n7. [de] 'N fruchtboarn April moakt 'n Aust (Augusternte) nich hill (eilig, rasch). || En fruktbar april gör inte skörden i augusti brådskande.\n8. Rensar Grässjön ordentligt, blir det bra höväder.\n\nDag 2027-04-11 (11 april)\n1. Regnar i kråknedanet, så växer ogräs. (hör till 14 april, Tiburtiusdagen)\n2. Tiburtii nätter frostiga ger frostiga nätter under sommaren på de nätter, som efter månans tid och lopp deremot svara. (hör till 14 april, Tiburtiusdagen)\n3. Den 14 april—25 maj är gemenligen ruskigt väder.\n4. [en] Fog in April foretells a failure of the wheat crop next year. (Alabama.) || Dimma i april förutsäger att vetet slår fel nästa år. (Alabama.)\n5. [de] April hat 30 Tage: wenn es 31 regnete, würde es Niemandem Schaden bringen, || April har 30 dagar: om det regnade 31 skulle det inte skada någon,\n6. [en] If the sun appears dead, not bright and clear in the early spring, expect poor crops and very little rain. This sign usually comes in April. Dry winds may also be expected. (Apache Indians.) || Om solen ser död ut, inte klar och ljus, tidigt på våren, vänta dåliga skördar och mycket lite regn. Detta tecken kommer vanligen i april. Man kan också vänta torra vindar. (Apacheindianer.)\n7. [en] April showers bring milk and meal. || Aprilskurar ger mjölk och mjöl.\n8. När Pehr i Gölingstorp, så kallas Gröngölingen, ropat: 'blidt, blidt, blidt', väntas förvisso våren.\n\nDag 2027-04-12 (12 april, Julius)\n1. Nätterna till d. 12, 13 o 14 april kallas \"järnnätterna\". Fryser det då, blir det en varm sommar, blir det inte frost då, kommer frostnätterna på sommarn i stället.\n2. [no] Sumarnæterna (14 April) koma visst; men naar Sumaren kjem er uvisst. || Sommarnätterna (14 april) kommer säkert; men när sommaren kommer är osäkert. (hör till 14 april, Tiburtiusdagen)\n3. Låndagar på våren: Aprilla, \" Prilla \" sa di, lånte vackert väder uttå Maja, å dä släppte di ut kona — =- (a57ltså vackra dagar i april;) dä kallar di gamla än i dag för Ilåndagart.)\n4. [de] April und Mai der Schlüssel vom ganzen Jahr, || April och maj, nyckeln till hela året,\n5. [en] Full moon in April brings frost. || Fullmåne i april för med sig frost.\n6. [de] April macht die Blumen, und der Mai hat die Ehre (m.: den Geruch) davon. || April gör blommorna, och maj får äran (m.: doften) av dem.\n7. [fr] Avril venteux Rend la laboureur joyeux.—Hautes Alpes. || Blåsig april gör plogkarlen glad.—Hautes Alpes.\n8. D.v.s. havre i solsken och korn i väta.\n\nDag 2027-04-13 (13 april, Justinus)\n1. Sommarmåla-dagarne. Sommaren börjar nu och får motsatt väder mot dessa dagar.\n2. [de] während man ihn in England und Böhmen am 14., in Deutschland am 15. erwartet. || medan man i England och Böhmen väntar honom den 14, i Tyskland den 15. (hör till 14 april, Tiburtiusdagen)\n3. [is] Ef veöur er hreint og klárt, er þaö góös árs viti. || Om vädret är rent och klart, är det tecken på ett gott år.\n4. [de] Regne es für mich im April und Mai, Und für dich das ganze Jahr, || Må det regna för mig i april och maj, och för dig hela året,\n5. [de] Der April borgt sich drei Tage vom März, und die sind schlimm. || April lånar tre dagar av mars, och de är dåliga.\n6. [en] The cuckoo sings in April ; The cuckoo sings in May ; The cuckoo sings at Midsummer, But not upon the day. || Göken sjunger i april; göken sjunger i maj; göken sjunger vid midsommar, men inte på själva dagen.\n7. [en] April and May between them make bread for all the year. || April och maj gör tillsammans bröd för hela året.\n8. På våren om kråkorna går på isen blir det kyla ännu\n\nDag 2027-04-14 (14 april, Tiburtiusdagen)\n1. Köld föregående natt gör våren kylig.\n2. 'Regnar det ymnigt i hyllinge ny, väntas förmonlig bergning i hvarje by.'\n3. [de] Wenn Maximus tritt in die Hall', So bringt er uns die Nachtigall. || När Maximus träder in i hallen, så bringar han oss näktergalen.\n4. [de] Viel Nebel im April und Höhenrauch im Mai Bringen oft Pest und Hungersnoth herbei, || Mycket dimma i april och torrdis i maj bringar ofta pest och hungersnöd,\n5. [it] April dal dolce dormir || April med den ljuva sömnen\n6. [nl] Wat Maart niet wil, Dat neemt April. || Vad mars inte vill, det tar april.\n7. [en] Who ploughs in April ought not to have been born ; who ploughs in May ought neither to have been born nor nursed. || Den som plöjer i april borde inte ha fötts; den som plöjer i maj borde varken ha fötts eller ammats.\n8. Och var det mycket dimmigt om våren så sades att det blev mycket regn följande höst."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-04-07\",\n      \"order\": [3, 8, 7, 5, 6, 2, 1, 4],\n      \"unfit\": [4]\n    },\n    {\n      \"date\": \"2027-04-08\",\n      \"order\": [1, 2, 3, 7, 6, 4, 5, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-04-09\",\n      \"order\": [8, 2, 7, 5, 6, 4, 1, 3],\n      \"unfit\": [1, 3]\n    },\n    {\n      \"date\": \"2027-04-10\",\n      \"order\": [1, 3, 2, 4, 6, 5, 7, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-04-11\",\n      \"order\": [8, 5, 7, 6, 4, 3, 1, 2],\n      \"unfit\": [3, 1, 2]\n    },\n    {\n      \"date\": \"2027-04-12\",\n      \"order\": [1, 6, 5, 7, 4, 2, 3, 8],\n      \"unfit\": [3, 8]\n    },\n    {\n      \"date\": \"2027-04-13\",\n      \"order\": [1, 8, 7, 5, 6, 4, 3, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-04-14\",\n      \"order\": [1, 2, 3, 8, 6, 4, 7, 5],\n      \"unfit\": [5]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3u6uQ5npWXSbSIdQz6cW1AC2UCdeNezxA7FBLB7ibfycIV1EgXM1zDInA6E45O2deTKwG1ZRMKPEqSPajl5cIKU9e41RlKmTN2yrPO46A6k/XaCozzcSR2/yMu3BQWytYutYEWgkYa3cpUw5d4T1g2P3nCBBzPK0cZnCJXnsRUfUTlbiCCYhWAq2IiBmMHiIzXpJ7I6st4eosGELqfyHdPgPZggaP4="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3241,
+   "candidatesTokenCount": 508,
+   "totalTokenCount": 3749,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3241
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "klQwa43LKKPeytMPqbiN2QM"
+ }
+}

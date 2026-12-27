@@ -21,6 +21,7 @@ saying:tiunda-dags-skini-skaera-skaeo-sterkviori-59d8aa
     :hasText "tíunda dags skinið skæra skæö sterkviöri opt mun færa;"@is ;
     :swedishText "den tionde dagens klara sken för ofta med sig svåra stormar;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tionde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

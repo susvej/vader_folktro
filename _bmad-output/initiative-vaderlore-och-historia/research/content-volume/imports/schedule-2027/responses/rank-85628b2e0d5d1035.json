@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-11-17",
+  "2027-11-18",
+  "2027-11-19",
+  "2027-11-20",
+  "2027-11-21",
+  "2027-11-22",
+  "2027-11-23",
+  "2027-11-24"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-11-17 (17 november)\n1. En sträng och långvarig vinter inträffar, om juli varit mycket varm och augusti samt oktober ovanligt kalla.\n2. [de] Hat im November die Buche noch ihren Saft, So wird der Regen stärker als der Sonne Kraft || Har boken i november ännu sin sav, så blir regnet starkare än solens kraft\n3. [de] Ein heller, kalter und trockener November giebt Regen und milde Luft im Januar. || En ljus, kall och torr november ger regn och mild luft i januari.\n4. [de] Im November Wässerung Ist der Wiesen Besserung; || Bevattning i november är ängarnas förbättring;\n5. [de] Neumond im hellen Kleid Macht schöne Weinleszeit. || Nymåne i ljus klädnad ger fin vinskördetid.\n6. [bådar regn] när solen drar vatten.\n7. När tuppar, som äro äkta väderhanar, gala om qvällarna, så blir det regn.\n8. Det fanns lyktegubbar härnere vid ån i stormigt väder. Dom var tecken på stormigt väder.\n\nDag 2027-11-18 (18 november)\n1. [de] Wenn an Mariä Opferung die Bienen fliegen, so ist das nächste Jahr ein Honigjahr; || Om bina flyger på Marie offringsdag, så blir nästa år ett honungsår; (hör till 21 november, Heliodorus)\n2. [de] Fällt im November das Laub sehr früh zu Erden Soll ein feiner Sommer werden; || Faller lövet till marken mycket tidigt i november, ska det bli en fin sommar;\n3. [en] As the wind is in the month of November, so will it be in the month of December. || Som vinden är i november, så blir den i december.\n4. [en] November, take flail; Let ships no more sail. || November, ta slagan; / låt skeppen inte segla mer.\n5. [en] Trees snapping and cracking in the fall indicates cold weather. || Träd som knäpper och knakar på hösten tyder på kallt väder.\n6. Sådan väderleken är detta ny blir den i två ny till, ell. till påsk.\n7. att det brakade och small i berget. Genast om samma natt redan före klockan tolv blev det en förfaslig storm\n8. När regnet ryker ur skogshöjder blir det också mera nederbörd.\n\nDag 2027-11-19 (19 november)\n1. Han gick och la sig tidigt i november. Det är ett säkert tecken på en envis vinter.\n2. [de] Sitzt im November noch fest das Laub, Kommt ein harter Winter, das glaub'; || Sitter lövet ännu fast i november, kommer en hård vinter, tro det;\n3. [de] November trocken und klar ist übel fürs nächste Jahr. || November torr och klar är illa för nästa år.\n4. [fr] Entre la Toussaint et Noël Ne peut trop pleuvoir ne venter. || Mellan allhelgona och jul / kan det inte regna eller blåsa för mycket.\n5. [de] Wie der erste Neumond nach Herbstanfang, so das Wetter bis Wintersanfang || Som den första nymånen efter höstens början, så vädret till vinterns början\n6. När den vanliga husflugan sticker så det svider, blir det snart rägn.\n7. Om det regnar, när solen skiner, då regnar det också nästa dag.\n8. När en krukväxt, som man kallade \"spåman\", hade vattendroppar på bladen, var det 010 regn att vänta.\n\nDag 2027-11-20 (20 november, Pontus)\n1. Är vädret denna dag kallt och ombytligt, blir det blåst.\n2. [en] If the snow remains on the trees in November, they will bring out but few buds in the spring. (German.) || Om snön ligger kvar på träden i november får de bara få knoppar om våren. (Tyskt.)\n3. [de] Viel Regen im Oktober und November macht viel Wind im Dezember, || Mycket regn i oktober och november ger mycket vind i december,\n4. \"Här blir sju vintrar före jul,\"\n5. [en] In fall and winter if the wind holds a day or more in the southwest, a severe storm is coming; in summer, same of northeast wind. || Om vinden på hösten och vintern håller sig en dag eller mer i sydväst kommer en svår storm; om sommaren gäller detsamma nordostlig vind.\n6. Om flugorna vill bitas så väntar de regn.\n7. Om det kliade på ryggen, så skulle det bli regn.\n8. om den uppgående solen mötes af moln\n\nDag 2027-11-21 (21 november, Heliodorus)\n1. Om Mariæ offerdag är våt, klar eller dimmig, så blir vintern också våt, klar eller dimmig.\n2. [de] An St. Clemens fällt sich der Winter einen Zahn aus, || På S:t Clemens slår vintern ut en tand, (hör till 23 november, Klemens)\n3. [de] Der Mai kommt gezogen, wie der November geflogen; || Maj kommer dragande så som november flög;\n4. Om höstetiden fjäderfän blifva feta;\n5. [en] Spider webs floating at autumn sunset, Bring a night frost, this you may bet. || Spindelväv som svävar vid höstens solnedgång för med sig nattfrost, det kan du slå vad om.\n6. Solskins Rägn vänder icke snart igen.\n7. Om det susar tungt i skogen så blir det ombyte på väder.\n8. När sparfvar och tättingar flyga undan korta stycken för vandrarn och snöskator skocka sig tillsammans blir urväder.\n\nDag 2027-11-22 (22 november)\n1. 'Klemmen' (Clemens) är första vinterdag. (hör till 23 november, Klemens)\n2. [it] Santa Catarina la porta el sach de la farina || S:ta Katarina bär säcken med mjöl (hör till 25 november, Katarina)\n3. [de] Catharinenwinter, Plackwinter. || Katarinavinter, plackvinter [?]. (hör till 25 november, Katarina)\n4. När mycken snö faller i rättan tid, blir fruktbart år.\n5. [de] Ist im Herbst das Wetter schön, Wird im Winter Sturmwind wehn; || Är vädret vackert på hösten, kommer stormvind att blåsa på vintern;\n6. När solen går klar ner, blir dä vackert väder dagen därpå.\n7. Om det visar sig bublor då det rägnar i åar ell. sjöar blir rägnet långsamt.\n8. När det är fläckar i solen, \"solvetar\", blir det storm.\n\nDag 2027-11-23 (23 november, Klemens)\n1. Men är det vitt blir det kallt av bara: dän Ihträffar en vinterknäpp som räcker både över Klemens 23 och 410 Katarina den 25 så säger man: \" I år slår Klämett o Katrina knutorna ihop, så blir dä radigt.gille\".\n2. [no] Naar Sante-Klemet kjem (23 Novb.), skal alle Skipi liggja i Hamn. || När S:t Klemens kommer (23 nov.), skall alla skepp ligga i hamn.\n3. [de] Catharina matt (mild) Giebt kein grünes Blatt. || Matt (mild) Katarina ger inget grönt blad. (hör till 25 november, Katarina)\n4. [et] Kadri kuzeb, Andres paneb pulga ette, kui Märt kapsib kazukaga, sis Kadri ripsib rīdega || Katarina pissar, Andreas sätter pluggen för; när Mårten går omkring i päls, stänker Katarina vatten ur kjolen. (hör till 25 november, Katarina)\n5. [de] Der Wind geht über die (Hafer-) Stoppeln. || Vinden går över (havre)stubben.\n6. Likadant när hästarna skakar sig. [bli det regn]\n7. \" Morgon rö, aftan snö \".\n8. om nymånen satt tämligen lodrät betydde det måttligt med nederbörd, men däremot stod han något sned ' betydde det dåligt väder.\n\nDag 2027-11-24 (24 november, Kristogonus)\n1. [grc] Δημόκριτος δὲ καὶ Ἀπουλήϊός φασι, τοιοῦτον χρὴ προσδοκᾷν ἔσεσθαι τὸν χειμῶνα, ὁποία ἔσται ἡ ἡμέρα τῆς ἑορτῆς, ἣν οἱ Ῥωμαῖοι Βροῦμα καλοῦσι, τουτέστιν ἡ τετάρτη εἰκὰς τοῦ Δίου μηνὸς ἤτοι Νοεμβρίου. || Demokritos och Apuleius säger att man ska vänta sig att vintern blir sådan som dagen för den högtid är, som romarna kallar Bruma, det vill säga den tjugofjärde i månaden Dios, eller november.\n2. [de] Wie Sanct Cathrein Wird's Neujahr sein; || Som S:ta Katarina, så blir nyåret; (hör till 25 november, Katarina)\n3. [de] Cathrinenregen erfriert der Kohl, || Katarinaregn fryser kålen, (hör till 25 november, Katarina)\n4. Om hösten kunde de se hur många snöyrer det skulle bli under vintern.\n5. [nl] Als er druiven zijn en vijgen, Moet men winterkleeders krijgen. || När det finns druvor och fikon, måste man skaffa vinterkläder.\n6. När dä loklar[?] Billing, blir dä regn.\n7. Samma är förhållandet, om dammet far omkring på vägarna.\n8. När regnet hastigt torkar upp, så kommer snart mera."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-11-17\",\n      \"order\": [3, 2, 1, 4, 7, 6, 8, 5],\n      \"unfit\": [5, 8]\n    },\n    {\n      \"date\": \"2027-11-18\",\n      \"order\": [3, 2, 4, 5, 8, 6, 1, 7],\n      \"unfit\": [1, 7]\n    },\n    {\n      \"date\": \"2027-11-19\",\n      \"order\": [2, 3, 4, 5, 7, 6, 1, 8],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-11-20\",\n      \"order\": [1, 3, 2, 5, 6, 7, 4, 8],\n      \"unfit\": [4, 8]\n    },\n    {\n      \"date\": \"2027-11-21\",\n      \"order\": [1, 3, 5, 6, 7, 8, 2, 4],\n      \"unfit\": [2, 4]\n    },\n    {\n      \"date\": \"2027-11-22\",\n      \"order\": [5, 4, 6, 7, 8, 1, 2, 3],\n      \"unfit\": [1, 2, 3]\n    },\n    {\n      \"date\": \"2027-11-23\",\n      \"order\": [2, 1, 7, 8, 6, 3, 4, 5],\n      \"unfit\": [3, 4, 5, 6]\n    },\n    {\n      \"date\": \"2027-11-24\",\n      \"order\": [1, 8, 5, 2, 3, 4, 6, 7],\n      \"unfit\": [2, 3, 4, 6, 7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uWUy7j1rM6AdFmnlrIq/rzAyJgI3TUaImz6FA3beCCh2e9IrYxhu+ryksOyw+ll+6b1jA/gCP44qSRmcWk2Pdenw5CRhWb54mj3jMjbgLtHp9u3SG5BrtNIttnXpVVwRbiofyq+Zj8jw5L5BilUAsj3ry0hMKYd4EH1NYiqtB+uvHVkz271Y1wg9n1S7S/a43ZNFVvmkhzx+tm/x9fMpOBFc76QlI="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2790,
+   "candidatesTokenCount": 542,
+   "totalTokenCount": 3332,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2790
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "_VQwa52hKp6QytMPzqW1wA8"
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-02-17",
+  "2027-02-18",
+  "2027-02-19",
+  "2027-02-20",
+  "2027-02-21",
+  "2027-02-22",
+  "2027-02-23",
+  "2027-02-24"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-02-17 (17 februari)\n1. Är Sigfrid vacker och klar, blir det godt år, men är det köld och snödref, blir året svagt.\n2. Sigfrid, Då marknad i Växjö, Sigfridsmässan, Sefrimässe vär (väder) alltid nästan snöyra och blåst.\n3. [pl] Św. Walenty gdy odmrozi pięty, na wyżywienie sprzedawaj sprzęty. || När S:t Valentin fryser hälarna, så sälj redskapen för att få föda.\n4. Om det är gott och milt vänder i februari så blir det en sträng \"eftervinter\".\n5. Äro foglarna i februari feta, faller mycken snö derefter.\n6. [en] February singing, Never stints stinging. || Sjunger det i februari, svider det alltid efteråt.\n7. [en] There is always one fine week in February. || Det finns alltid en vacker vecka i februari.\n8. [da] Taage i Ny drager Vinter til By. jysk. || Dimma vid nymåne drar vintern till byn. jylländskt.\n\nDag 2027-02-18 (18 februari)\n1. Sådant väder som det var påskdagen, sådant skulle det bli i sju veckor.\n2. Skulle rasken börja fräta före sigfrid betyder det kall vår.\n3. När fru Göja flitigt rister sina blår (mycket snö i februari), blir det ett godt år.\n4. Tö i vintertid, synnerligen i början af februari, bådar lång vår.\n5. I februari var det tre nätter, vilkas väderlek tillmättes.. stor betydelse: De kallades \" lådingsnätter! ' Frös dat alla dessa nätter blev det varmt för Erik och rågen som då \" skre \" (gick i ax) skadas ej av frost.\n6. [de] Regen im Februar Bringt flüssigen Dünger für's Jahr. || Regn i februari bringar flytande gödsel för året.\n7. [de] Kimt's He'nl mit Saus und Braus, Bauer, trag's Urás aus'n Haus; kimt's aba ganz stül, lass's drob nà t in da Dül. || Kommer februari med dån och brus, bonde, bär ut foderresterna ur huset; men kommer han helt stilla, lämna dem då inte uppe på skullen.\n8. [da] Gaar Regnorm dybt i Jorden, bliver Vinteren stræng. jysk. || Går daggmasken djupt ner i jorden, blir vintern sträng. jylländskt.\n\nDag 2027-02-19 (19 februari)\n1. Sånt väder var Petri Katt[?] skulle det vara te vårfernatt (25 mars)\n2. Dröp det en droppe från kyrktaket den dagen, skulle det bli tidig vår, gott år.\n3. En dag, efter vilken man tog \" märke \" eller förebud för kommande väderlek, årsväxt o.d. kallas \" spå-dag \" och om sådana dagar hade man spådomar och reglor m.m. t.ex. Om \" Petter \" Katt är klar, får man så så snart backen är bar.\n4. [en] If cold at St. Peter’s day (February 22d), it will last longer. || Om det är kallt på Petrusdagen (22 februari) håller det i sig längre.\n5. Februarinyet sades att.alltid vara kallt och snöigt.\n6. [de] Viel Nebel im Februar Bringen Regen oft im Jahr. || Mycket dimma i februari bringar ofta regn under året.\n7. [de] Der Hornung macht Dreck; Der März holt ihn weg. || Februari gör smuts; mars tar bort den.\n8. [is] það þykir sannreynt, að ís liggi á Svínavatni í Húnavatnssýslu heilt missiri, og eptir þvf, sem það leggur að haustinu eða vetrinum, má marka, hvenær muni taka upp af því að vorinu. || Det anses beprövat att isen ligger på Svínavatn i Húnavatnssýsla ett helt halvår, och efter när den lägger sig på hösten eller vintern kan man se när den kommer att gå upp på våren.\n\nDag 2027-02-20 (20 februari)\n1. Om thet fryß S. Påders Natt Tå må tu wänta ther effter brått. At thet skal frysa wäl härdeligh I Trettyio Nätter säger Bonden tigh.\n2. Om det är mulet och disigt väder på Peter Katt, så får en mycket korn i bingarna, men är den dagen klar då blir det ett dåligt år.\n3. Så stora som snödrivorna vid gärdesgårdarna Petter Katt, så stor blir kastan på logen.\n4. [de] Um Petri Stuhlfeier sucht der Storch sein Nest Und kommt von den Schwalben der Rest. || Kring Petri stol söker storken sitt bo och resten av svalorna kommer.\n5. [de] Sünte Peter sint de Imen un Schoape utefott. || På S:t Petrus är bina och fåren utsläppta.\n6. [de] Wenn der Februar nicht februart, macht der März grün, || Om februari inte februarar, gör mars grönt,\n7. [en] For every thunder with rain in February there will be a cold spell in May. || För varje åska med regn i februari blir det en köldknäpp i maj.\n8. [da] Vinter lægger Loft paa Vande; da er Broen bredest. 1, 3. || Vintern lägger tak på vattnen; då är bron bredast. 1, 3.\n\nDag 2027-02-21 (21 februari, Hilarius)\n1. [de] Felix Bischof zeiget an, Was wir vierzig Tage für Wetter han. || Biskop Felix visar vilket väder vi får i fyrtio dagar.\n2. Stiger vattnet i källorna, blir året vått.\n3. 'För Peter Katt lyfter vintern på sin hatt.'\n4. [de] Hats zu Sankt Peter nicht gefroren, Läßt uns der Frost dann ungeschoren. || Har det inte frusit till Sankt Peter, lämnar frosten oss sedan i fred.\n5. [pl] Na św. Maciej skowronek zapiej. || På S:t Mattias, lärka, sjung.\n6. [de] Wenn der Mistwagen im Februar stäubt, dann der Erndtewagen im August sickert. || Om gödselvagnen dammar i februari, så sipprar skördevagnen i augusti.\n7. [de] Es sagt der Bauer: Ein kurzer Hornung ist ein Lauer, || Bonden säger: En kort februari är en lurig,\n8. [da] Dagen er (ved Juletid) kun to stumpede Ender. || Dagen är (vid jultid) bara två stympade ändar.\n\nDag 2027-02-22 (22 februari, Peter Katt)\n1. Peter Katt kastar första heta sten i sjön.\n2. Peter Katt skulle det alltid vara kallt.\n3. Cathed) och Masse hatt frös ihop blef det en lång och kall vår.\n4. [de] Sünte Peiter Geut de Winter weiter. || Sankt Peter häller vintern vidare.\n5. [de] So mänge Tag vor Peter Stuelfyr d' Störche chöme, so mänge Batze schlot's Mäss Chärne-n-ab; so mänge Tag derno, so mänge Batze schlot's uf. || Så många dagar före Petri stolfest storkarna kommer, så många batzen faller mätet säd i pris; så många dagar därefter, så många batzen stiger det.\n6. [en] When the north wind does not blow in February, it will surely come in March. || När nordanvinden inte blåser i februari kommer den säkert i mars.\n7. [en] Double faced February. || Februari med två ansikten.\n8. [fi] Pakkainen talwen tawaksi, sydänkuille kunniaksi. || Kölden är vinterns sed, en ära åt midvintermånaderna.\n\nDag 2027-02-23 (23 februari)\n1. Regnar det Matsdagen, blir det fyratio veckors regn.\n2. Mattes med sitt blida skägg lockar barnen utom vägg och gjer dem ost och kaka eller Mattes med sitt kalla skinn föser barnen in\n3. 1. Den första är Wåren dragz til minne På S. Peders Dagh går hon ann Och ändas wist på S. Urban.\n4. [pl] Jeśli o świętym Piotrze w lutym ciepło płuży, do Wielkiejnocy zimno czasy swe przedłuży. || Om värmen håller i sig vid S:t Petrus i februari, så förlänger kölden sin tid ända till påsk.\n5. Februari sa det att om han hade den makta som januari så skulle hon frysa kalv i ko.\n6. [en] Whenever the latter part of February and beginning of March are dry, there will be a deficiency of rain up to Midsummer Day. || Närhelst slutet av februari och början av mars är torra blir det brist på regn fram till midsommardagen.\n7. [en] Februeer Doth cut and shear. || Februari skär och klipper.\n8. [is] Trú þú aldrei vetrarþoku, þó ekki sé nema ein nótt til sumars. || Lita aldrig på vinterdimma, även om det bara är en natt kvar till sommaren.\n\nDag 2027-02-24 (24 februari, Mattias)\n1. Storm på Mathiasdagen gör sjöarne rena.\n2. När Matteus har kastat panen[?] i sjön så tie dä båe[?] unner å på.\n3. Om hönan kan drickali takdroppet mattsmäsdag skall oxen drickaii bäcken v\n4. [de] Matthias schließt die Erde auf oder zu; || Mattias låser upp jorden eller låser den;\n5. [pl] Macieca—zniesie gęś pierwsze jejca. || Mattias — gåsen värper sina första ägg.\n6. [fr] S'il tonne en Février, Il faut jeter les fûtes sur le fumier.—Charente. || Om det åskar i februari, får man kasta tunnorna på gödselhögen.—Charente.\n7. [pl] Spyta cię luty: maszli buty? || Februari frågar dig: har du stövlar?\n8. [is] „Grimmur (góður) skyldi Góu dagurinn fyrsti, annar og hinn þriéji, þá mun hún Góa góð verða.\" || ”Grym (god) skall Góas första dag vara, den andra och den tredje, då blir Góa god.”"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-02-17\",\n      \"order\": [1, 4, 5, 2, 6, 7, 3, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-02-18\",\n      \"order\": [3, 4, 2, 5, 6, 7, 8, 1],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-02-19\",\n      \"order\": [1, 3, 2, 5, 4, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-02-20\",\n      \"order\": [2, 1, 3, 7, 6, 4, 5, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-02-21\",\n      \"order\": [3, 2, 6, 4, 1, 7, 5, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-02-22\",\n      \"order\": [1, 2, 4, 6, 5, 7, 8, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-02-23\",\n      \"order\": [2, 1, 5, 4, 6, 7, 3, 8],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-02-24\",\n      \"order\": [1, 4, 3, 2, 6, 5, 7, 8],\n      \"unfit\": [7]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3vcJBkt0TeHvpUTZjBpCR0zq+j48vrnlZ85lForPRhxCFU9aExMVvYJv+SEaK5BBea8VxOKhdDcpItQKe5WzqNWrO9I/Mdi/juK4IAiTh8fSHl0QEfZxxEjLIIoz61lB4yrYR7yhR4fCI78ZW0Zq6MDLDAQF3Gd9FHo0AqU1bI7s7bX0DQaRyN0HwNidJhAVzIK291r4Z6z2uaZI0AIZH1RBe8QkD8="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2887,
+   "candidatesTokenCount": 502,
+   "totalTokenCount": 3389,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2887
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "r0wwa5e6JrWqytMPlLWEsAI"
+ }
+}

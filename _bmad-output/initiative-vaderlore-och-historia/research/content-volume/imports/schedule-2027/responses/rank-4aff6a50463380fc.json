@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-03-30",
+  "2027-03-31",
+  "2027-04-01",
+  "2027-04-02",
+  "2027-04-03",
+  "2027-04-04",
+  "2027-04-05",
+  "2027-04-06"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-03-30 (30 mars)\n1. - Om det fryser annandags- och tredjedagsnatten påsk, får man ej vara säker för frost före pingst. (hör till 29 mars, Annandag påsk)\n2. Regnar det påskdagen och två följande söndagar, godt år. (hör till 28 mars, Påskdagen)\n3. och om solen sken Påskdagen, då kunde man vänta en god gröda. (hör till 28 mars, Påskdagen)\n4. [de] Regnet's am Ostertag, Regnet's alle Sonntag, || Regnar det på påskdagen, regnar det varje söndag, (hör till 28 mars, Påskdagen)\n5. [en] A good deal of rain upon Easter Day Gives a good crop of grass, but little good hay. || Rätt mycket regn på påskdagen ger en god gräsväxt men lite gott hö. (hör till 28 mars, Påskdagen)\n6. [en] The number of dews before Easter will indicate the number of hoar frosts to occur after Easter, and the number of dews to occur in August. || Antalet daggnätter före påsk visar antalet rimfroster som kommer efter påsk, och antalet daggnätter som kommer i augusti. (hör till 28 mars, Påskdagen)\n7. [de] Am Ostertage werden von den Vlamingen Ost- und Nordostwinde gern gesehen, wenn andere Winde nicht den Charfreitag verdorben haben || På påskdagen ser flamländarna gärna ostliga och nordostliga vindar, om andra vindar inte har förstört långfredagen (hör till 28 mars, Påskdagen)\n8. [en] Late Easter, long, cold spring. || Sen påsk, lång, kall vår. (hör till 28 mars, Påskdagen)\n\nDag 2027-03-31 (31 mars)\n1. regnar det annandagen blir vetet mältat (hör till 29 mars, Annandag påsk)\n2. Den vind som blåserpå:ska-dag, håller i till pingst-dag. (hör till 28 mars, Påskdagen)\n3. Solen dansar påskdagen både vid uppoch nedgången. (hör till 28 mars, Påskdagen)\n4. [de] Wenn auf Ostertag die Sonne hell scheint, Der Bauer bei seinem Korn auf dem Speicher weint; Ist Ostertag ähnlich der Nacht, Er in die Fäuste lacht. || Om solen skiner klart på påskdagen, gråter bonden vid sin säd på loftet; är påskdagen lik natten, skrattar han i mjugg. (hör till 28 mars, Påskdagen)\n5. [de] Drei Wochen vor Ostern da thaut der Schnee weg; || Tre veckor före påsk tinar snön bort; (hör till 28 mars, Påskdagen)\n6. [de] Gut sind Aermel, wenn Ostern vorbei ist; || Bra är ärmar när påsken är förbi; (hör till 28 mars, Påskdagen)\n7. [de] Komme Ostern, wann es will, So kommt es doch im April, || Må påsken komma när den vill, så kommer den ändå i april, (hör till 28 mars, Påskdagen)\n8. [it] Martu marzosu || Mars den skändlige\n\nDag 2027-04-01 (1 april, Harald)\n1. [en] If it thunders on All Fools' Day, It brings good crops of corn and hay. || Om det åskar den första april, ger det goda skördar av säd och hö.\n2. [de] Erbfen säe Ambrosius So kommen sie reich und geben gut Mus, || Så ärter på Ambrosius, så kommer de rikligt och ger gott mos, (hör till 4 april, Ambrosius)\n3. April mä si rännesketa lockar barnen te å inne seta.\n4. [de] So es im April donnert, hat man keine Reise mehr zu befürchten, (Pf.) || Om det åskar i april, har man ingen frost [?] mer att frukta, (Pf.)\n5. [de] April weint bald, bald lacht er. (it.) || April gråter snart, snart skrattar han. (it.)\n6. [de] Wächst der April, steht der Mai still. || Växer april, står maj stilla.\n7. [en] After warm April and October, a warm year next. || Efter varm april och oktober blir nästa år varmt.\n8. [de] Schnee im April mag kommen, wann he will. || Snö i april får komma när den vill.\n\nDag 2027-04-02 (2 april)\n1. [it] Tre aprilanti, Quaranta somiglianti || Som de första 3 aprildagarna, så 40 liknande (hör till 3 april, Ferdinand)\n2. [de] Wer an Christian säet Lein Bringt schönen Flachs in seinen Schrein. || Den som sår lin på Christian bringar vackert lin i sitt skrin. (hör till 3 april, Ferdinand)\n3. Klart månsken i april skadar fruktblommorna.\n4. [de] Warmer April-Regen — Großer Segen. || Varmt aprilregn — stor välsignelse.\n5. [de] Maithau und Aprilregen sind unschätzbar. || Majdagg och aprilregn är ovärderliga.\n6. [de] April regnet für die Menschen, Mai für die Thiere, || April regnar för människorna, maj för djuren,\n7. [fr] Avril entrant comme un agneau, S'en retourne comme un taureau.—Dise. || April som kommer in som ett lamm går ut som en tjur.—Dise.\n8. [en] An April shower and a May sun Will make cloth white and maids dun. || En aprilskur och en majsol gör tyget vitt och jungfrurna bruna.\n\nDag 2027-04-03 (3 april, Ferdinand)\n1. [de] Bringt Rosamunde Sturm und Wind So ist Sybille (29. April) uns gelind. || Bringar Rosamunda storm och vind, så är Sibylla (29 april) mild mot oss.\n2. [de] Am dretta Abarella mos der Gugger grüena Haber schnella. || Den tredje april måste göken nafsa grön havre.\n3. Tiburti Ny säges bestämma väderleken för 7 veckor framåt.\n4. [de] Je früher im April der Schlehdorn blüht, Je früher der Schnitter zur Ernte zieht. || Ju tidigare slånen blommar i april, desto tidigare drar skördemannen ut till skörden.\n5. [de] Wenn der März Wind bringt, Und der April Regen streut, Folgt ein Mai — Der 's Herz erfreut. || Om mars bringar vind och april strör regn, följer en maj — som gläder hjärtat.\n6. [de] April der sanste, wenn er bös wird, ist's der schlimmste von allen, (Pic.) || April, den milde, när han blir elak, är han den värsta av alla, (Pic.)\n7. [de] Im April wächst das Gras ganz still (die Füll). || I april växer gräset helt stilla (rikligt).\n8. [en] Plant your 'taturs when you will, They won't come up before April. || Sätt potatisen när du vill, den kommer inte upp före april.\n\nDag 2027-04-04 (4 april, Ambrosius, Vita söndag)\n1. Sådan väderleken var \" vita söndag \" (1:ta söndagen efter Påsk) sådan skulle väderleken bli under våren.\n2. Nu åtminstone slutar vintern.\n3. 'April groe (gräsbrodd), ingen man till goe.'\n4. [de] Der April — Frißt der Lämmer viel, || April — äter många lamm,\n5. [fr] Gelée d'avril ou de mai Misère nous prédit au vrai. || Frost i april eller maj / förutsäger oss sannerligen elände.\n6. [de] Wenn im April die Maikäfer fliegen, bleiben die meisten im Schmuze liegen. || När ollonborrarna flyger i april, blir de flesta liggande i smutsen.\n7. [de] De April fillt und füllt. || April flår och fyller.\n8. [de] Dar Aprül zöht ön Pfluag va da Dül. || April drar plogen från logen.\n\nDag 2027-04-05 (5 april, Irenes och Irene)\n1. Om dä frös varfenatta (5-6 april), så skulle det frysa i fyrtio nätter.\n2. [de] Theodul — hat den Frühlingswind angeblasen, || Theodulus — har blåst i gång vårvinden,\n3. April snö, krögarns mö hålla sig sällan över natten.\n4. [de] Aprilenfluth — Führt den Frosch weg mit seiner Brut. || Aprilflod — för bort grodan med hennes yngel.\n5. [de] Im Anfang oder zu Ende pflegt der April schlecht zu sein, (sp.). || I början eller i slutet brukar april vara dålig, (sp.).\n6. [de] Im April kehrt der Hund auf sein Lager zurück, || I april går hunden tillbaka till sin bädd,\n7. [de] Der Aprill sellet den Roggen, und der Mai den Waitzen. || April sätter rågen och maj vetet.\n8. [de] Aprilen ziert das Erdreich fein, Mit schönen Kraütern und Blümelein. Spatzier in Lufft, halt mässig dich, Jag, Impf, Säe, das Erdreich brich. Jetzt erhizt vnd mehrt sich das Blut, Drumb Aderlassen ist sehr gut. || April pryder jorden fint / med vackra örter och små blommor. / Promenera i luften, håll dig måttlig, / jaga, ympa, så, bryt jorden. / Nu hettas och ökar blodet, / därför är åderlåtning mycket god.\n\nDag 2027-04-06 (6 april, Vilhelm)\n1. Natten till sjätte april benämnes \"Gamla Vårfrunatten\" Viktigt för lantmannen att marken ej var frusen; utan milt väder rådde; det förespådde en vacker vår.\n2. [de] Sanct Ambrosius (4. April) man Zwiebel säen muss. || På S:t Ambrosius (4 april) måste man så lök. (hör till 4 april, Ambrosius)\n3. På en våt april följer en torr juni.\n4. [de] Ist der April recht schön und rein, Wird der Mai um so wilder sein. || Är april riktigt vacker och ren, blir maj desto vildare.\n5. [en] If the first three days in April be foggy, Rain in June will make the lanes boggy. || Är de tre första dagarna i april dimmiga gör regn i juni vägarna sumpiga.\n6. [de] April, Aprilchen, du wirst mir den Pelz nicht ablegen machen. (t.) || April, lilla april, du får mig inte att lägga av pälsen. (t.)\n7. [de] April's Gewalt wird nicht gar alt. || Aprils våldsamhet blir inte särskilt gammal.\n8. För all sådd var det bra, om vädret just då var kallt. \"Den som sår i pälsen, får skörde i skjorta\" sade man."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-03-30\",\n      \"order\": [\n        1,\n        2,\n        3,\n        5,\n        4,\n        8,\n        6,\n        7\n      ],\n      \"unfit\": []\n    },\n    {\n      \"date\": \"2027-03-31\",\n      \"order\": [\n        1,\n        2,\n        4,\n        7,\n        5,\n        3,\n        8,\n        6\n      ],\n      \"unfit\": [\n        8\n      ]\n    },\n    {\n      \"date\": \"2027-04-01\",\n      \"order\": [\n        1,\n        3,\n        8,\n        4,\n        6,\n        5,\n        7,\n        2\n      ],\n      \"unfit\": [\n        2\n      ]\n    },\n    {\n      \"date\": \"2027-04-02\",\n      \"order\": [\n        3,\n        4,\n        5,\n        1,\n        6,\n        7,\n        8,\n        2\n      ],\n      \"unfit\": [\n        2\n      ]\n    },\n    {\n      \"date\": \"2027-04-03\",\n      \"order\": [\n        2,\n        1,\n        4,\n        5,\n        7,\n        6,\n        8,\n        3\n      ],\n      \"unfit\": [\n        3\n      ]\n    },\n    {\n      \"date\": \"2027-04-04\",\n      \"order\": [\n        1,\n        3,\n        5,\n        4,\n        6,\n        7,\n        8,\n        2\n      ],\n      \"unfit\": [\n        2\n      ]\n    },\n    {\n      \"date\": \"2027-04-05\",\n      \"order\": [\n        1,\n        3,\n        2,\n        4,\n        7,\n        5,\n        6,\n        8\n      ],\n      \"unfit\": [\n        8\n      ]\n    },\n    {\n      \"date\": \"2027-04-06\",\n      \"order\": [\n        1,\n        3,\n        4,\n        5,\n        7,\n        6,\n        8,\n        2\n      ],\n      \"unfit\": [\n        2\n      ]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3sqIYiRN+8M695n1QjjncC0VWrmcPXxr3ZDbW0DyfnnO+s31nbNQXc/xl0NiLvRLfa2OpfEFAaxKh2J58uuk9yYonFCd1IJCjrJmtbaH7fsh7O7LZYpe2A9AIV73kGRcAaODjn89ZuWqphJGjC30Itm9mwcb14/Kalvr6R1Pp15aULQnCEWH0MzMw/YCeAvdiYdfiVTbV8tK6Slupf67cU5M2jKHMY="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3104,
+   "candidatesTokenCount": 614,
+   "totalTokenCount": 3718,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3104
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "jlQwa763GLb8wbUP8PTlkAQ"
+ }
+}

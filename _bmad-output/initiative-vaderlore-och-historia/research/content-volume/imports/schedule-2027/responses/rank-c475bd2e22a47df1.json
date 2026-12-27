@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-01-25",
+  "2027-01-26",
+  "2027-01-27",
+  "2027-01-28",
+  "2027-01-29",
+  "2027-01-30",
+  "2027-01-31",
+  "2027-02-01"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-01-25 (25 januari, Pålsmäss)\n1. Om solen skiner såpass på pålsmessdagen, så bonden hinner sadla sin häst, då blir det gott år.\n2. Om Pål kastar sten i \"nol\", så blir det kall sommar.\n3. Kring Paulus är det sträng och kall vinter. Den kallas påschmässvintern.\n4. [fr] Le jour saint Paul L'hiver se rompt le col. || På Pauli dag / bryter vintern nacken.\n5. [de] Pauli Bekehr Kriecht der Dachs aus der Höhl'. || Pauli omvändelse kryper grävlingen ur grytet.\n6. [pl] Św. Paweł nawrócił się do Boga, a dzień do nas. || S:t Paulus vände sig till Gud, och dagen till oss.\n7. [de] Im Januar eine kurze Zeit in der Sonne, die übrige am Rauchfang (d. h. am Herd); || I januari en kort stund i solen, resten vid rökfånget (dvs. vid härden);\n8. [da] Falder Løvet tidligere, end sædvanlig, kan man vente en stræng Vinter. || Faller löven tidigare än vanligt, kan man vänta en sträng vinter.\n\nDag 2027-01-26 (26 januari, Polykarpus)\n1. \"Är Polykarpus kall blir sommaren varm, men är han mild och våt blir sommaren kall och torr.\n2. Om polykarpusär ren.och skärd.v.s. fint väder råder /, får man så, såf ort åker; bär.\n3. Paulus (25 jan): \" om man då lägger en halmviska på en sten och den blir liggande, bör man väl taga vara på fodret, men blåser den bort kan man gärna låta den fara ty då får man sjufalt igen \". (hör till 25 januari, Pålsmäss)\n4. [de] Regnet es oder ist es schnees vol Bedůt thůrung ůberal || Regnar det eller är det fullt av snö, betyder det dyrtid överallt. (hör till 25 januari, Pålsmäss)\n5. [en] On the evening of this day a fierce contest takes place among the winds, and the wind which proves victorious at midnight will be the prevailing wind throughout the year. || På kvällen denna dag äger en våldsam kamp rum mellan vindarna, och den vind som visar sig segra vid midnatt blir den förhärskande vinden hela året. (hör till 25 januari, Pålsmäss)\n6. [de] Im Januar viel Donner, bringt einen trüben Sommer, || Mycket åska i januari för med sig en mulen sommar,\n7. [fr] Janvier et febvrier comblent ou vuident le grenier. || Januari och februari fyller eller tömmer sädesloftet.\n8. [da] Vinteren spytter i Hænderne og tager fat paa ny. nordsællandsk. || Vintern spottar i händerna och tar i på nytt. nordsjälländskt.\n\nDag 2027-01-27 (27 januari, Krysostomus)\n1. [fr] Saint Julien brise glace, S'il ne la brise il l'embrasse. || S:t Julianus bryter isen; / bryter han den inte, så omfamnar han den.\n2. Paulusdag då är det mitt i vintern då vänder björn på sig. (hör till 25 januari, Pålsmäss)\n3. [da] Naar Povl (25de Januar) lægger Bro, saa brækker Pér (22de Februar). || När Paulus (25 januari) lägger bro, så bryter Per (22 februari). (hör till 25 januari, Pålsmäss)\n4. [pl] Jeśli w św. Paweł śnieg albo deszcz pada, dobrych się urodzajów spodziewać wypada. || Om det faller snö eller regn på S:t Paulus, så kan man vänta goda skördar. (hör till 25 januari, Pålsmäss)\n5. [de] Zu Pauli Bekehr Kommt der Storch wieder her. || Till Pauli omvändelse kommer storken hit igen. (hör till 25 januari, Pålsmäss)\n6. [de] Jänner, je kälter und heller, Scheuern und Fass desto völler. || Januari, ju kallare och klarare, desto fullare lador och fat.\n7. [en] A kindly, good Janiveer Freezeth the pot by the fire. || En rätt och god januari fryser grytan vid elden.\n8. [is] það veit á haröan vetur, ef hestar liggja í liaga fyrir miöjan vetui\\. || Det betyder en hård vinter, om hästarna ligger ned i hagen före midvintern.\n\nDag 2027-01-28 (28 januari, Carolus Magnus och Karl)\n1. Det väder som var på Karl-dagen, skulle räcka i 7 veckor.\n2. Dä blir allt havre, om det blir regn på pålsmäss' (hör till 25 januari, Pålsmäss)\n3. Dimbugt väder, och Boskaps dö. (hör till 25 januari, Pålsmäss)\n4. [de] Pauli Bekehr Kehrt sich das Würzelchen um in der Erd. || Pauli omvändelse vänder sig den lilla roten i jorden. (hör till 25 januari, Pålsmäss)\n5. [de] Wenn (am 25. Jan.) das Geleis voll Wasser steht, Dann sparsam mit dem Futter umgeht. || Om (den 25 jan.) hjulspåret står fullt med vatten, så hushålla sparsamt med fodret. (hör till 25 januari, Pålsmäss)\n6. [pl] Pawła nawrócenie: ptaszki do Polski, koszula do skóry. || Pauli omvändelse: fåglarna till Polen, skjortan till skinnet. (hör till 25 januari, Pålsmäss)\n7. [en] The last twelve days of January rule the weather of the whole year. || Januaris tolv sista dagar styr vädret för hela året.\n8. [is] Spá skal áttum á vetrardag eptir því, í hverja átt kötturinn klórar tré. || Väderstrecket skall man spå på en vinterdag efter vilket håll katten klöser träd åt.\n\nDag 2027-01-29 (29 januari)\n1. Köld mellan denna dag och kyndelsmessan (2 febr.) betecknar, att det förblir vinter till påsk. (hör till 28 januari, Carolus Magnus och Karl)\n2. Torr januari bådar våt sommar.\n3. När jorden är bar och icke tillfrusen i januari och sunnanväder den tiden blåser, blir sjukligt och missväxt.\n4. Nordlind i januari blåser in s4d i landet.\n5. [de] Ist der Jänner von Anfang bis zu Ende gut, So hat das ganze Jahr einen guten Mut. || Är januari god från början till slut, så har hela året ett gott mod.\n6. [pl] W styczniu gdy niebo z grzmotem się ogłosi, na wschodzie ludzie śmierć w tym roku kosi. || Om himlen i januari låter höra av sig med åska, så mejar döden ned folk i öster det året.\n7. [en] A wet January is not so good for corn, but not so bad for cattle. || En våt januari är inte så bra för säden, men inte så dålig för boskapen.\n8. [is] Eptir úrfellum á Góu þykja jafnan fara úrfelli á sumrum. || Efter nederbörd i Góa anses det alltid följa nederbörd på somrarna.\n\nDag 2027-01-30 (30 januari)\n1. [en] As long as the sunbeam comes in on Bridget's feast-day, the snow comes before May Day. || Så länge solstrålen kommer in på Brigidas dag kommer snön före första maj. (hör till 1 februari, Maximiliana)\n2. Om det dryper af taket den dagen, blir godt ärtår. (hör till 2 februari, Kyndelsmäss)\n3. kom det ingen snö till jul då kom den Kyndelsmessa (hör till 2 februari, Kyndelsmäss)\n4. [da] Saa mange Taage-Dage mellem Jul og Kyndelmisse, saa mange Fog-Dage (ɔ: Dage, paa hvilke det fyger) efter Kyndelmisse (2. Febr.). || Så många dimdagar mellan jul och Kyndelsmäss, så många yrdagar (dvs. dagar då det yr snö) efter Kyndelsmäss (2 febr.). (hör till 2 februari, Kyndelsmäss)\n5. [de] Wenn Lichtmeß trüb' und windstill war, So giebs ein gutes Weinjahr. || Om Kyndelsmäss var mulen och vindstilla, så blir det ett gott vinår. (hör till 2 februari, Kyndelsmäss)\n6. [de] Wenn Lichtmess viel Schnee, so viel Heu, doch wenig Stroh und Faser. || Mycket snö på Kyndelsmäss, så mycket hö, men lite halm och fibrer. (hör till 2 februari, Kyndelsmäss)\n7. [en] Hoar frost and no snow is hurtful to fields, trees, and grain. || Rimfrost och ingen snö är skadligt för fält, träd och säd.\n8. [is] Köttur spáir hláku (góöu veöri), ef hann þvær sér aptur fyrir hægra eyrað á vetrardag. || Katten spår töväder (gott väder), om han tvättar sig bakom höger öra på en vinterdag.\n\nDag 2027-01-31 (31 januari)\n1. [en] Bridget's feast-day white, Every ditch full. || Är Brigidas dag vit blir varje dike fullt. (hör till 1 februari, Maximiliana)\n2. Kyndelsmässodagen säges alltid vara ett vintermärke. Då är det alltid kallt. (hör till 2 februari, Kyndelsmäss)\n3. Regnar det kyndelsmässonatteniskada det humlerötterna. (hör till 2 februari, Kyndelsmäss)\n4. [de] Scheint an Lichtmeß die Sonne, so gerathen die Bienen gut; || Skiner solen på Kyndelsmäss, så trivs bina väl; (hör till 2 februari, Kyndelsmäss)\n5. [de] Segnet man die Kerzen im Schnee, Weihet man die Palmen im Klee. (Eif.) || Välsignar man ljusen i snö, så vigs palmerna i klöver. (Eif.) (hör till 2 februari, Kyndelsmäss)\n6. [pl] Gdy w Gromnice pięknie wszędzie, tedy dobra wiosna będzie. || När det är vackert överallt på Kyndelsmäss, blir det en god vår. (hör till 2 februari, Kyndelsmäss)\n7. [en] The blackest month in all the year Is the month of Janiveer. || Den svartaste månaden på hela året är januari månad.\n8. [da] Taage i Ny drager Vinter til By. jysk. || Dimma vid nymåne drar vintern till byn. jylländskt.\n\nDag 2027-02-01 (1 februari, Maximiliana)\n1. [fr] La veille de la Chandeleur L'hiver se passe ou prend vigueur. || Dagen före Kyndelsmäss / går vintern över eller tar ny kraft.\n2. Snö denna dag betecknar snar sommar. (hör till 2 februari, Kyndelsmäss)\n3. Så länge lärkan sjunger före kyndelsmessodagen, så länge tiger hon efter den. (hör till 2 februari, Kyndelsmäss)\n4. [da] Mørk Kyndelmisse gjør Bonden til Herremand. Molb. S. 298. || Mörk Kyndelsmäss gör bonden till herreman. Molb. s. 298. (hör till 2 februari, Kyndelsmäss)\n5. [nl] Lichtmis vroeg de zon aan den toren, Dan gaat al het vlas verloren. || Kyndelsmäss tidigt solen vid tornet, då går allt linet förlorat. (hör till 2 februari, Kyndelsmäss)\n6. [de] Scheint Lichtmess die Sonn' wie ein Hut, dann wird der Wein gut; scheint sie wie eine Wann, o wie wird er dann? || Skiner solen på Kyndelsmäss som en hatt, då blir vinet gott; skiner den som en vanna, o hur blir det då? (hör till 2 februari, Kyndelsmäss)\n7. [de] Februar klein, Wenn du frierst, laß nicht erfrier'n die Kleinen mein! || Lilla februari, om du fryser, låt inte mina små frysa ihjäl!\n8. [de] Der Februar vertreibt den Schmied aus der Hütte. || Februari driver smeden ut ur smedjan."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-01-25\",\n      \"order\": [1, 3, 2, 4, 5, 6, 7, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-01-26\",\n      \"order\": [1, 6, 7, 2, 3, 4, 5, 8],\n      \"unfit\": [2, 5]\n    },\n    {\n      \"date\": \"2027-01-27\",\n      \"order\": [3, 2, 4, 6, 7, 1, 5, 8],\n      \"unfit\": [8]\n    },\n    {\n      \"date\": \"2027-01-28\",\n      \"order\": [1, 7, 2, 5, 4, 6, 3, 8],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-01-29\",\n      \"order\": [2, 3, 7, 5, 1, 4, 6, 8],\n      \"unfit\": [1, 4, 8]\n    },\n    {\n      \"date\": \"2027-01-30\",\n      \"order\": [4, 7, 5, 6, 3, 1, 8, 2],\n      \"unfit\": [2]\n    },\n    {\n      \"date\": \"2027-01-31\",\n      \"order\": [6, 4, 5, 2, 1, 7, 8, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-02-01\",\n      \"order\": [1, 3, 4, 5, 6, 7, 8, 2],\n      \"unfit\": [2]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3unNgSVgOzhjGv4YHSiCglEdEwt82ciqEOpiSQP+T65ihqYTRBQ0gFir9wCFhy82P0LY2cd1oDwSmov4znm1DRhaU2WFAF9KmqIu4UOiLMP7VZ8wM66xLZcj7tM46bQz1cE3BW6PPjkWQuZ2kZUsMmvPJaKBuPxQAg8yT6+QVdPAumiVFQyKc9iXkoOpwon7BndMpb/Y44MCIHYvyf6dSpfd7mgilc="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3482,
+   "candidatesTokenCount": 509,
+   "totalTokenCount": 3991,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3482
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "blQwa_b5KZXpiLMP8tjjgAg"
+ }
+}

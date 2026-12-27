@@ -18,6 +18,7 @@ saying:stormar-det-andra-natten-derefter-da-ced0d4
     a :Saying ;
     :hasID "stormar-det-andra-natten-derefter-da-ced0d4"^^xsd:token ;
     :hasText "Stormar det andra natten derefter, då förderfvas alla vinbär (!)"@sv ;
+    :hasSayingComment "Andra natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "wind"@en ;
     :observable true ;

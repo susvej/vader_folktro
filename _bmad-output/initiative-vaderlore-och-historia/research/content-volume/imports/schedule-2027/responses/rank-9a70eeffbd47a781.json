@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-01-01",
+  "2027-01-02",
+  "2027-01-03",
+  "2027-01-04",
+  "2027-01-05",
+  "2027-01-06",
+  "2027-01-07",
+  "2027-01-08"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-01-01 (1 januari, Nyårsdagen)\n1. Regnar det nyårsdagen och d. 2:dra januari, så blir sädesbergningen svår.\n2. Kall nyårsdag betyder vinter och tvärt om\n3. Blir nyet kallt, så kan vi vänta, att tredje nyet efter nyårsnyet också blir kallt.\n4. Then Ottonde Dagh. Då blifwer itt ganska rijkt Åhr medh Fisk Så hwar får noogh på sin disk.\n5. Om det rôar för sol på nyårsdagen blir det frusen säd om hösten\n6. Om det var fint väder om nyårsdagen så fick en fin bergning på rågen,\n7. Vid nytändning, i synnerhet nyårsny, kan man se, hurudan vintern blir. Står nyet rätt upp, blir det kall vinter; är det åter mera liggande, kan man vänta tö.\n8. [no] Etter Nyaaret lengjest Dagen eit Haneskrev. || Efter nyår längs dagen ett hanesteg.\n\nDag 2027-01-02 (2 januari, Abel och Set)\n1. Then Nyionde Dagh. Thet betyder godh lycko medh Fåår och lamb. Therföre giff them Foder i theras Gaam\n2. Tyionde Natt. Då skal myckit Fää blifwa siukt och döö Derföre behöfwer man icke myckit Höö.\n3. Stormar det på nionde natten, dör mycket gammalt och af ålderdomssvaghet och bräcklighet utlefvadt folk på det året.\n4. [de] Wie das Wetter am Macarius war, So wird's im September, trüb' oder klar. || Som vädret var på Macarius, så blir det i september, mulet eller klart.\n5. Skijn Solen Nyåhrs Dagh om morgonen klar så blifwer stoor Sorgh och Klagan Owäder och Krijgh. (hör till 1 januari, Nyårsdagen)\n6. Stormar det på den åttonde natten, då går mycken eld och stor förskräckelse öfver den i synd och elände nedsänkta verlden. (hör till 1 januari, Nyårsdagen)\n7. [is] áttundu nótt ef geingur gola, gamalmenni andlát þola; || går en bris den åttonde natten, får gamla människor lida döden; (hör till 1 januari, Nyårsdagen)\n8. [is] Ef fyrsti dagur Januarii fellur á sunnudag, þá verður spakur vetur staövindasamur, þurt sumar, heyskapur ríkulegur, vöxtur í nautum, kerlínga-dauði, nægð og friður. || Om första januari infaller på en söndag, så blir vintern stilla och med stadiga vindar, sommaren torr, höskörden riklig, tillväxt hos nötkreaturen, kärringdöd, överflöd och fred. (hör till 1 januari, Nyårsdagen)\n\nDag 2027-01-03 (3 januari, Enok)\n1. Stormar det på den 10:de natten, då skall mycken skog förgås, och nästan alla fruktträd taga skada på det året.\n2. Then Tiyonde Dagh. Då skal myckit stoort Wäder warda Fruchta Gudh then stund tu än lefwer på Jorden.\n3. [en] It will be the same weather for nine weeks as it is on the ninth day after Christmas. || Det blir samma väder i nio veckor som det är på nionde dagen efter jul.\n4. [fr] De Sainte Pharailde la chaleur, C'est sa colère et c'est not' malheur. || Värmen på S:ta Pharaildis dag, det är hennes vrede och det är vår olycka. (hör till 4 januari, Titus)\n5. Så många dagar nyårsnyet döljes af moln, så många dagar skall säden ligga i jorden innan den kommer upp. (hör till 1 januari, Nyårsdagen)\n6. Blifwer Himmelen rödh om morgonen Nyårs Dagh Tå blifwer thet Åhr stoor Sorg och Klagh. Stoor Krijgh thet Åhr wij wisseligh få Thet betyder myckit Owäder ock så. (hör till 1 januari, Nyårsdagen)\n7. [is] Á fimtudag, verður vetur breytilegur, vorið gott, sumar þurt, heyskapur í góðri vægð, höföíngjar og voldugir deya. || På en torsdag blir vintern växlande, våren god, sommaren torr, höskörden måttligt god, stormän och mäktiga dör. (hör till 1 januari, Nyårsdagen)\n8. [de] Sonnenschein dagegen läßt in der Altmark auf gute Flachsernte || Solsken däremot låter i Altmark [hoppas] på god linskörd (hör till 1 januari, Nyårsdagen)\n\nDag 2027-01-04 (4 januari, Titus)\n1. Then Elloffte Dagh. Myckin Dagg skal man tå spöria Och allmenneligh rychte om Heelsoot höra /\n2. Tolffte Natt. Tå skal Krijgh vthi mong Land blifwa Men wij wille thet vthi Gudz Hand gifwa.\n3. Stormar det på den ellofte natten, blifver mycken boskap samt andra kreatur döda på det året.\n4. [en] Jan. 4. This day doth shew the nature and state of November. || 4 jan. Denna dag visar novembers art och tillstånd.\n5. [en] When the sun on the twelfth day in the morning doth shine, that betokeneth foul weather. || När solen skiner på trettondagens morgon, betyder det ruskigt väder. (hör till 6 januari, Trettondedag jul)\n6. Om nyårsdagen var vacker skulle det bli vackert väder vid andtiderna. (hör till 1 januari, Nyårsdagen)\n7. [is] Ef morgunroði er á nýársdag, er gott merki. || Om det är morgonrodnad på nyårsdagen, är det ett gott tecken. (hör till 1 januari, Nyårsdagen)\n8. [is] A þriðjudag, þá verður vetur hríðviðrasamur, vorið regnasamt og stórviðrasamt, sumar þurt, grasávöxtur meiri, en í fyrstu sýndist áhorfast, krank(samt), höfðíngja dauði, skipskaðar. || På en tisdag, då blir vintern rik på snöstormar, våren regnig och stormig, sommaren torr, gräsväxten större än det först såg ut, sjukligt, stormäns död, skeppsförlister. (hör till 1 januari, Nyårsdagen)\n\nDag 2027-01-05 (5 januari, Simeon)\n1. Then Tolffte Dagh. Då skal wara Krijgh i monga Land Och öfwerwåld skal göras mongen Man.\n2. Men skijner Solen then samma Dagh klaar Tå få wij wist itt fruchtsammeligt åhr.\n3. På then sidsta Dagh wij ostadigt Wäder få Förty Månaderne genom hwar andre gå.\n4. När stjernorna 'de tre vise män' (Orions bälte?) trettondedagsaftonen synas midt på fästet, bör man så ärter på kullar, men synas de lägre, bör man så dem i dälder.\n5. [de] Die heiligen drei Könige bauen eine Brücke oder sie zerbrechen eine || De heliga tre konungarna bygger en bro eller bryter sönder en (hör till 6 januari, Trettondedag jul)\n6. [de] Wenn bis zu Drei Königen kein Winter ist, so kommt keiner || Om det inte är vinter till trettondagen, så kommer ingen (hör till 6 januari, Trettondedag jul)\n7. [it] Quando canta il pigozzo di Gennaio Tieni a mano il pagliaio—Venetia : || När hackspetten sjunger i januari, håll höstacken nära till hands—Venetien:\n8. [en] In January wane fell your timber. || Fäll ditt timmer i januari i nedan.\n\nDag 2027-01-06 (6 januari, Trettondedag jul)\n1. Trettonde-Dag Jul hafver merendels et Töväder i följe.\n2. Om det då var snöyra så väntade de tretton snöyror till under vintern.\n3. Det betydde att så mycket snö som fanns trettondagen lika mycket till skulle falla innan vintern var slut.\n4. Regnar det, så blir det mycket regn vid den tiden som höet skall bärgas.\n5. Men vad beträffar vädret, kunde det ofta bli ombytesvåder, från fint väder, till regn å rusk, på en del torsdagar, som an till ex. trettondån inföll på en torsdag.\n6. [de] Ebenso schliesst man in Albanien aus dem Winde an Epiphanias auf den Verlauf des Jahres. || Likaså sluter man sig i Albanien av vinden på trettondagen till hur året kommer att bli.\n7. [de] Regen im Januar Bringt gutes Wetter das ganze Jahr || Regn i januari ger bra väder hela året\n8. [de] Bis zum Januar (stirbt) kein Lamm, (wird) kein Eis; vom Januar an Kälte, Hunger und Theuerung, || Fram till januari (dör) inget lamm, (blir det) ingen is; från januari köld, hunger och dyrtid,\n\nDag 2027-01-07 (7 januari, August)\n1. [de] Die sechs tag nach dem obristen seind wider ließtag vnnd bestätten das erst Liessen also das an den sechs tagen yetlichem zwen monat liessent hinder sich/also der nechst tag nach dem obristn̄ liesset der Hornüg vor mittag vn̄ der Jenner nach mittag /vnd also liessen sy für vnd für. || De sex dagarna efter trettondagen är åter lottdagar och bekräftar den första lottningen, så att på de sex dagarna lottar var och en två månader bakåt; så lottar den närmaste dagen efter trettondagen februari före middag och januari efter middag, och så lottar de vidare.\n2. Blåser det mycket trettondedagen, så blir det oro i kungahuset. (hör till 6 januari, Trettondedag jul)\n3. om det var lenväder (govär), med blåst från sunnan denna dag, så blev det 13 govär före våren. (hör till 6 januari, Trettondedag jul)\n4. De gamle brukade ha det till märke, att om det var grant stjärnklart om natten till trettondagen, så skulle det bli ett gott år med mycken höskörd och årväg. (hör till 6 januari, Trettondedag jul)\n5. [no] No lengjest Dagjen eit Haneskrev || Nu längs dagen ett hanesteg. (hör till 6 januari, Trettondedag jul)\n6. [de] An dem obristen ist nymmer stetz wetter wann die monat liessent alle durch ainander denselben tag. Jstes aber schön den tag/ist glücklich. || På trettondagen är det aldrig stadigt väder, ty månaderna lottar alla om varandra samma dag. Men är det vackert den dagen, är det lyckosamt. (hör till 6 januari, Trettondedag jul)\n7. [de] Januarnebel bringt Märzenschnee. || Januaridimma bringar marssnö.\n8. [fr] Janvier le frileux Gele la merlesse sur ses œufs. || Januari den frusne / fryser koltrasthonan på äggen.\n\nDag 2027-01-08 (8 januari, Erhard)\n1. [en] Jan. 8. This day before noone declared the nature of June, and after noone the nature of May. || 8 jan. Denna dag förkunnade före middagen junis art och efter middagen majs art.\n2. Sådant väder är om trettonde dag jul, sådant skall det bli tretton veckor framåt. (hör till 6 januari, Trettondedag jul)\n3. Om det är dimmigt från jul till helige tre konungars dag, blir det mycket sjukligt under det året. (hör till 6 januari, Trettondedag jul)\n4. Min mormor sa alltid att så rika som träden voro på rimfrost i januari, så rika skulle de bliva på frukter till hösten, sådant väder det var vårfrudag och vårfrunatt skulle det bliva i 40 nätter, blev det regn sjusåvardagen blev skörden förstörd för då blev det regn i 7 veckor, trettondagstö betydde dålig sommar och surt hö. (hör till 6 januari, Trettondedag jul)\n5. Alla mina gamla sagesmän talte - om trettondås urn, ett svårt urrvår (yrväder), men mycken snö å sträng. (hör till 6 januari, Trettondedag jul)\n6. [en] when on the twelfth day afore day, it is somewhat windy, that betokeneth great plenty of oil. || när det på trettondagen före dagningen är något blåsigt, betyder det stort överflöd av olja. (hör till 6 januari, Trettondedag jul)\n7. [de] Januar Schnee zu Hauf, Bauer halt den Sack auf. || Januarisnö i mängd, bonde håll säcken öppen.\n8. [de] Im Jänner sieht man lieber einen Wolf als einen Mann ohne Jacke. || I januari ser man hellre en varg än en man utan jacka."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-01-01\",\n      \"order\": [1, 6, 5, 2, 7, 3, 8, 4],\n      \"unfit\": [4]\n    },\n    {\n      \"date\": \"2027-01-02\",\n      \"order\": [4, 1, 3, 2, 5, 6, 7, 8],\n      \"unfit\": [5, 6, 7, 8]\n    },\n    {\n      \"date\": \"2027-01-03\",\n      \"order\": [1, 2, 3, 5, 4, 6, 7, 8],\n      \"unfit\": [4, 5, 6, 7, 8]\n    },\n    {\n      \"date\": \"2027-01-04\",\n      \"order\": [4, 3, 1, 2, 5, 6, 7, 8],\n      \"unfit\": [5, 6, 7, 8]\n    },\n    {\n      \"date\": \"2027-01-05\",\n      \"order\": [4, 2, 3, 1, 7, 8, 5, 6],\n      \"unfit\": [5, 6]\n    },\n    {\n      \"date\": \"2027-01-06\",\n      \"order\": [1, 2, 3, 4, 6, 5, 7, 8],\n      \"unfit\": [5]\n    },\n    {\n      \"date\": \"2027-01-07\",\n      \"order\": [1, 7, 8, 3, 4, 2, 5, 6],\n      \"unfit\": [3, 4, 2, 5, 6]\n    },\n    {\n      \"date\": \"2027-01-08\",\n      \"order\": [1, 7, 8, 2, 3, 4, 5, 6],\n      \"unfit\": [2, 3, 4, 5, 6]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uDucFC00rPeaFBH+6TCaol3eabRHDw7WfaYkVtPS7EZmdNsmqN8OH3wveMPVaESBrKY6yhrzMGJ00cmaauG65hNMdGnhkoMC5+0qzq5KoFFwWPxK+KxIiuMnRHSPqWxzXCAEhrUchkMqMzCmj6mLU9+FUkTIrDQQvkJS75RitO9MWaME4h7lQvOoIeeT4uxJqHCsT9/ZAqBydK6onmz3d1qGG8YSU="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3697,
+   "candidatesTokenCount": 557,
+   "totalTokenCount": 4254,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3697
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "Y1Qwa_CGEMfjytMP2tLSuQI"
+ }
+}

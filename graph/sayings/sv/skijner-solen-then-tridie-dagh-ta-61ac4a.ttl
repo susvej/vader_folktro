@@ -18,6 +18,7 @@ saying:skijner-solen-then-tridie-dagh-ta-61ac4a
     a :Saying ;
     :hasID "skijner-solen-then-tridie-dagh-ta-61ac4a"^^xsd:token ;
     :hasText "SKijner Solen then tridie Dagh Tå skola Prælater och Papister föra stoort Klag Tå skulle the hafwa stoor bånge Munckar skola the beklaga monga /"@sv ;
+    :hasSayingComment "Tredje dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

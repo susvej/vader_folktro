@@ -19,7 +19,9 @@ cannot state without listing every property or parsing a literal:
 * every "spread everywhere, yet not true" story (story 4.5, FR-CNT-08) still holds: its
   motif is not a parent motif, each marked saying is still in it, the tested saying is
   marked and carries our verdict Stämmer inte, no marked saying has another verdict of
-  ours, and the marked sayings are in at least three languages.
+  ours, and the marked sayings are in at least three languages;
+* a stored month of the schedule has one slot for each of its dates, and no variant
+  group appears twice in a year (story 7.2).
 
 It also fails on any file under ``graph/`` that is not Turtle (``.ttl``), since such
 a file would never be loaded or checked (``.md`` notes are allowed).
@@ -35,7 +37,7 @@ import re
 import sys
 from collections import defaultdict
 from dataclasses import dataclass
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 from pyshacl import validate
@@ -297,6 +299,49 @@ def story_problems(data: Graph, base: str | None = None) -> list[Problem]:
     return problems
 
 
+def schedule_problems(data: Graph, base: str) -> list[Problem]:
+    """A stored month has one slot for each of its dates (NFR-OPS-01), and no variant group,
+    a saying's motifs or the saying itself, appears twice in a year (FR-CNT-10)."""
+    v = vocab(base)
+    by_date: dict[str, list] = defaultdict(list)
+    for slot in data.subjects(RDF.type, v.ScheduleSlot):
+        for value in data.objects(slot, v.scheduledOn):
+            by_date[str(value)].append(slot)
+    problems = []
+    months: set[tuple[int, int]] = set()
+    groups: dict[tuple[int, URIRef], set[str]] = defaultdict(set)
+    for on, slots in sorted(by_date.items()):
+        try:
+            day = date.fromisoformat(on)
+        except ValueError:
+            continue  # the shapes report it
+        year = day.year
+        months.add((year, day.month))
+        if len(slots) > 1:
+            names = " and ".join(sorted(_name(data, s) for s in slots))
+            problems.append(Problem(f"schedule {on}", "schedule-days", f"several slots for one date: {names}"))
+        for slot in slots:
+            for saying in data.objects(slot, v.scheduledSaying):
+                for group in set(data.objects(saying, v.hasMotif)) or {saying}:
+                    groups[year, group].add(_name(data, slot))
+    for year, month in sorted(months):
+        day, missing = date(year, month, 1), []
+        while day.month == month:
+            if day.isoformat() not in by_date:
+                missing.append(day.isoformat())
+            day += timedelta(days=1)
+        if missing:
+            problems.append(Problem(f"schedule {year}-{month:02}", "schedule-days",
+                                    f"{len(missing)} date(s) have no slot: {', '.join(missing[:10])}"
+                                    f"{' …' if len(missing) > 10 else ''}"))
+    for (year, group), slots in groups.items():
+        if len(slots) > 1:
+            names = " and ".join(sorted(slots))
+            problems.append(Problem(f"schedule {year}", "schedule-group",
+                                    f"variant group {_name(data, group)} is used twice, in {names}"))
+    return problems
+
+
 def file_problems(loaded: LoadedGraph) -> list[Problem]:
     return [
         Problem(str(path), "turtle-only", "only .ttl files are loaded; this file is never checked")
@@ -316,6 +361,7 @@ def check_graph(loaded: LoadedGraph) -> list[Problem]:
         + event_date_problems(loaded.data, loaded.base)
         + instrumental_problems(loaded.data, loaded.base)
         + story_problems(loaded.data, loaded.base)
+        + schedule_problems(loaded.data, loaded.base)
     )
     return sorted(set(problems))
 

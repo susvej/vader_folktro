@@ -21,6 +21,7 @@ saying:riju-nott-ef-veur-ylja-a-7334d4
     :hasText "þriðju nótt ef veður þylja, þá kóngar við heiminn skilja;"@is ;
     :swedishText "susar vädret den tredje natten, då skiljs kungar från världen;"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tredje natten i julen, med juldagen som första dagen."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;

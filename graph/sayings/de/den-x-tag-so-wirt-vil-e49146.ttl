@@ -21,6 +21,7 @@ saying:den-x-tag-so-wirt-vil-e49146
     :hasText "Den.x.tag/so wirt vil schweres wetter das jar"@de ;
     :swedishText "Den tionde dagen: då blir det mycket svårt väder det året"@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Tionde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

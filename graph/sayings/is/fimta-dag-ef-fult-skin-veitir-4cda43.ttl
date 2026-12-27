@@ -21,6 +21,7 @@ saying:fimta-dag-ef-fult-skin-veitir-4cda43
     :hasText "fimta dag ef fult skin veitir, frjóvgun þiggja víöa sveitir."@is ;
     :swedishText "ger den femte dagen fullt sken, får bygderna vida omkring fruktbarhet."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Femte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:arnason-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-10-08",
+  "2027-10-09",
+  "2027-10-10",
+  "2027-10-11",
+  "2027-10-12",
+  "2027-10-13",
+  "2027-10-14",
+  "2027-10-15"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-10-08 (8 oktober, Demetrius)\n1. [de] St. Simeon, Segelzerreißer. || S:t Simeon, segelslitaren.\n2. [fr] „l'été de la Saint-Denis\" (vom 9. Okt.) || »S:t Denis sommar« (från den 9 okt.) (hör till 9 oktober, Dionysius)\n3. Det vackraste vädret brukar inträffa 3.4.6. medan regn är att förvänta den 7 och 11.\n4. [en] When the cranes early (in October) fly southward, it indicates a cold winter. || När tranorna tidigt (i oktober) flyger söderut, tyder det på en kall vinter.\n5. [en] Full moon in October without frost, no frost till full moon in November. || Fullmåne i oktober utan frost, ingen frost förrän fullmånen i november.\n6. \"Lördas vär varar inte te söndas mässa.\"\n7. Stark östlig vind bådat sträng vinter.\n8. Då en stjärna blega (blinkar) blir det len (varmt) väder.\n\nDag 2027-10-09 (9 oktober, Dionysius)\n1. [de] Regnet's an Sanct Dionys, So regnet's den ganzen Winter gewiß. || Regnar det på Sankt Dionysius, så regnar det säkert hela vintern.\n2. [fr] Si le temps est clair le jour de Saint Denis, l'hiver sera rigoureux. || Om vädret är klart på S:t Dionysius dag, blir vintern sträng.\n3. Beträffande väderleken må framhållas att oktober liksom april är känd för tvära omkastningar.\n4. [en] If the first snow falls on moist, soft earth, it indicates a small harvest; but if upon hard, frozen soil, a good harvest. || Om den första snön faller på fuktig, mjuk jord förebådar det en liten skörd; men om den faller på hård, frusen mark en god skörd.\n5. [de] Hat der October viel Regen gebracht, So hat er die Gottesäcker bedacht. || Har oktober bringat mycket regn, så har han ihågkommit kyrkogårdarna.\n6. 'Är måndag krank, blir hela veckan blank.'\n7. Ropagåsagasten skrek emot krig och olika väder.\n8. Är det klart i öster vid soluppgången, blir vackert väder följande dag.\n\nDag 2027-10-10 (10 oktober)\n1. [fr] Où le vent couche à la Saint Denis, il y reste les trois quarts de l'année. || Där vinden lägger sig på S:t Dionysius, där stannar den tre fjärdedelar av året. (hör till 9 oktober, Dionysius)\n2. En varm oktober medför en kall februari.\n3. Den första snön kommer ofta under månadens sista dagar.\n4. [en] Gnats in October are a sign of long, fair weather. || Mygg i oktober är ett tecken på långvarigt vackert väder.\n5. [de] Octobers Ende reicht aller Heiligen die Hände. || Oktobers slut räcker allhelgona händerna.\n6. När katten äter gräs, blir dä regn.\n7. Var det lyhört från norr spådde man snar vinter om denna årstid nalkades, och var det då vinter spåade man kallt.\n8. Var det däremot blåsigt och kallt under dessa nätter, då blev det en kall och dålig sommar.\n\nDag 2027-10-11 (11 oktober, Probus)\n1. [pl] Na Emila babskie lato się przesila. || Vid Emil vänder brittsommaren.\n2. [fr] Le jour de Saint Denis Le vent se marie à minuit. || På S:t Dionysius dag gifter sig vinden vid midnatt. (hör till 9 oktober, Dionysius)\n3. Men Severin bryter av Gallus.\n4. [de] Halten die Krähen Convivium, Sieh nach der Feurung bald Dich um; || Håller kråkorna gästabud, se dig snart om efter bränsle;\n5. [de] Im Oktober schaff' Brod an und bedecke dich, || I oktober, skaffa bröd och täck dig,\n6. Aftonrodnad har intet att sätta, men morgonrodnad ger en våt hätta\n7. afträden, kloaker och dypölar lukta starkt\n8. Om stjernorna synas röda och liksom ludna, betyder sådant regn och sydvind.\n\nDag 2027-10-12 (12 oktober)\n1. [en] If St Calixtus's day be dry and windy, the winter will be wet: but if it be rainy and still, the harvest will be good. || Om S:t Calixtus dag är torr och blåsig, blir vintern våt: men om den är regnig och stilla, blir skörden god. (hör till 14 oktober, Calixtus)\n2. [it] L'estâ de Santa Teresa A tanti ròb el fa la spesa || S:ta Teresas sommar betalar för många saker (hör till 15 oktober, Hedvig)\n3. Man avvaktade inte särskild höstvind eller höststorm, men \"havrenolan\" (havrenordan), en storm i oktober, torkade havren bra.\n4. [en] When birds and badgers are fat in October, a cold winter is expected. || När fåglar och grävlingar är feta i oktober väntar man en kall vinter.\n5. Vi spå redan på hösten när lövet gulnar hur den kommande sommaren skall bli.Gulnar löven kollektivt och ramlar av samtidigt då är det ett gott märke.\n6. Likaså när svalorna flyger lågt. [blir det regn]\n7. Om våren var kall och sommaren regnig och tillika kall, så inträffade skördetiden senare för rågen.\n8. Blir spiseln röd, blir det lenväder.\n\nDag 2027-10-13 (13 oktober)\n1. [pl] W św. Jadwigę, jeśli deszcz nie pada, to do kapusty miodu Bóg dokłada. || Om det inte regnar på S:ta Hedvig, så lägger Gud honung till kålen. (hör till 15 oktober, Hedvig)\n2. Gallus spår väderlek. \"E Gallus törr, kan en så, där som har vart vatten förr\" (hör till 16 oktober, Gallus)\n3. Är det gott i väderleken på Gallus, blir det mild vinter. (hör till 16 oktober, Gallus)\n4. [de] Mit Hedwig und Galle, Sind die Vögel alle. || Med Hedvig och Gallus är fåglarna borta allihop. (hör till 16 oktober, Gallus)\n5. \"Snestorkan\" kallades den lämpliga, torra vinden då man skördade.\n6. Fredag har ett väder för sej själv.\n7. När det i skogarna immar från stenrös och klippor, är det skogsnufvan, som byker.\n8. När sjön kokar som en gamgryta, så blir det oväder.\n\nDag 2027-10-14 (14 oktober, Calixtus)\n1. [no] Naar Vetternæterna koma (14 Oktbr.), skal ein venta Vetteren med. || När vinternätterna kommer (14 okt.), skall man vänta vintern med.\n2. [pl] Na św. Teresę odziej się w bekiesę. || På S:ta Teresa, klä dig i pälsrocken. (hör till 15 oktober, Hedvig)\n3. Men om det är östan - eller nordanvind, blir det sträng vinter. (hör till 16 oktober, Gallus)\n4. [de] Auf Sanct Gall Bleibt das Kalb im Stall, Sonst jagt Simon Jude (28. October) Kalb und Kuh in die Bude; || På Sankt Gallus stannar kalven i stallet, annars jagar Simon och Judas (28 oktober) kalv och ko in i boden; (hör till 16 oktober, Gallus)\n5. Dock om det var bra riatorka höstvind som sög in i nekarna sades det att åtta dagars torka var bättre än fjorton dagars regn\n6. Om röken slör te backen, blir dä regn.\n7. Om åskan gick över säskornet medan det ännu låg i bingen på våren blev det ett hårt år.\n8. yrkar vidare om solen gick ned i regn den dagen sa.varslaen d s strang vinter.\n\nDag 2027-10-15 (15 oktober, Hedvig)\n1. Enligt gammal tro kom domherrarna den 15 oktober. De hade vinter och snö i släptåg. \"Nu har jag sett domherrar\", brukade man säga, \"så nu blir det snö\".\n2. [pl] Teresa, Jadwiga bydło z pola ściga. || Teresa och Hedvig driver boskapen från fältet.\n3. [de] Wenn es an St. Gall regnet, regnet's bis zu Weihnachten, || Om det regnar på S:t Gallus, regnar det ända till jul, (hör till 16 oktober, Gallus)\n4. [de] Sanct-Gall macht's mit dem Pfluge all. || S:t Gallus gör slut med plogen. (hör till 16 oktober, Gallus)\n5. Om hösten pinka alla himmelens änglar.\n6. Morgonkrans och käringdans vara aldrig till qvällen.\n7. När mässingdosan får matt färg å inte är blank, så spår hon regn.\n8. Då noaks ark synes på himlen bådar rägn eller torka."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-10-08\",\n      \"order\": [4, 5, 8, 7, 1, 6, 2, 3],\n      \"unfit\": [2, 3]\n    },\n    {\n      \"date\": \"2027-10-09\",\n      \"order\": [1, 2, 4, 8, 5, 3, 6, 7],\n      \"unfit\": [6, 7]\n    },\n    {\n      \"date\": \"2027-10-10\",\n      \"order\": [2, 4, 6, 3, 7, 5, 1, 8],\n      \"unfit\": [1, 8]\n    },\n    {\n      \"date\": \"2027-10-11\",\n      \"order\": [6, 8, 4, 1, 5, 3, 2, 7],\n      \"unfit\": [2, 7]\n    },\n    {\n      \"date\": \"2027-10-12\",\n      \"order\": [4, 8, 3, 5, 6, 1, 2, 7],\n      \"unfit\": [1, 2, 7]\n    },\n    {\n      \"date\": \"2027-10-13\",\n      \"order\": [8, 6, 5, 7, 1, 2, 3, 4],\n      \"unfit\": [1, 2, 3, 4]\n    },\n    {\n      \"date\": \"2027-10-14\",\n      \"order\": [1, 6, 2, 5, 3, 4, 7, 8],\n      \"unfit\": [3, 4, 7, 8]\n    },\n    {\n      \"date\": \"2027-10-15\",\n      \"order\": [1, 2, 7, 5, 8, 6, 3, 4],\n      \"unfit\": [3, 4]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uftHXYycrlBV6vIW4xOtkXtWz64rCr/37YTk3NElQnq9u1OlsWbqRGXTocKAyHKg8P2B2uQ8YlLRZAPdjpgMeSPN14HfgbHztRPTIqrpzLOTqPQOqF2XmvTlw9LZgENbgfP3tg4LjNANKvG0YfBt6dssMWtNheb51NPo7bPt+aYKFwOEhn0JGwOkK8XTWEkixV4g1QB15Nmzlw2SGriOWcNaK9WvE="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2726,
+   "candidatesTokenCount": 539,
+   "totalTokenCount": 3265,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2726
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "6lQwa-G6Ot38wbUPpLmKmQs"
+ }
+}

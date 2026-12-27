@@ -18,6 +18,7 @@ saying:then-ottonde-dagh-da-blifwer-itt-13c505
     a :Saying ;
     :hasID "then-ottonde-dagh-da-blifwer-itt-13c505"^^xsd:token ;
     :hasText "Then Ottonde Dagh. Då blifwer itt ganska rijkt Åhr medh Fisk Så hwar får noogh på sin disk."@sv ;
+    :hasSayingComment "Åttonde dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:bondepraktikan-1662 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

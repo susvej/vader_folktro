@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-11-25",
+  "2027-11-26",
+  "2027-11-27",
+  "2027-11-28",
+  "2027-11-29",
+  "2027-11-30",
+  "2027-12-01",
+  "2027-12-02"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-11-25 (25 november, Katarina)\n1. Om det var kallt Katarinadagen 25 n. blev det snart,, mildväden; \"Katarinavinter blir sällan långvarig\", sades det.\n2. [da] Naar det fryser paa Karens Dag (egl. Katrines D. ɔ: d. 25de Novbr.), skal det fryse atten Uger eftér. K. 1601. || När det fryser på Karins dag (egentligen Katarinas dag, dvs. den 25 november), ska det frysa arton veckor efter. K. 1601.\n3. [en] As at Catharine (25th) foul or fair, so will be the next February. || Som på Katarina (den 25:e) dåligt eller vackert, så blir nästa februari.\n4. [de] Wenn die hl. Kathe kommt, müssen die Schienbeine am Feuer braten. || När den heliga Kata kommer, måste smalbenen steka vid elden.\n5. [de] Wenn Kälte in der ersten Adventwoche kam, so hält sie zehn volle Wochen an. || Om kylan kommer den första adventsveckan håller den i sig tio hela veckor. (hör till 28 november, Advent)\n6. När tössorna 'ulker' i vattnet, då ska det vara fjorton dagar till våren, sa' di förr.\n7. Om råken slår ner, blir det regn inom tre dagar.\n8. Om nymånen låg \"vipen\" med spetsarna uppåt, skulle det bli mycket snö och stark köld.\n\nDag 2027-11-26 (26 november)\n1. Regn dessa dagar bebådar blid vinter. (hör till 25 november, Katarina)\n2. [de] Sinte Cathereine Laß nur die Sonne scheine Daß der Regen vorüber gehe ꝛc. || S:ta Katarina, låt bara solen skina, så att regnet går över osv. (hör till 25 november, Katarina)\n3. [oc] A Sante Catherine, fai ta farine, Sant André viendra, tapara lou vala || På S:ta Katarina gör ditt mjöl, S:t Andreas kommer och dämmer kanalen (hör till 25 november, Katarina)\n4. Storm i adventsveckorna, så att många träd fällas, bådar många dödsfall. (hör till 28 november, Advent)\n5. [de] Wenn Wind kommt im Advent und Regen, so wird er sich sobald nicht legen. || Om vind och regn kommer i advent, så lägger den sig inte så snart. (hör till 28 november, Advent)\n6. Åskeregn får man ej räkna på.\n7. Sökte den skydd t ex. under kospillning väntades regn\n8. När regnbågen klarnar bort, blir vackert, men mulnar hon bort, blir regn.\n\nDag 2027-11-27 (27 november)\n1. Om skogen är vit i advent så blir det mycken snö. (hör till 28 november, Advent)\n2. Rim i advent betydde regn före messummer. (hör till 28 november, Advent)\n3. Är det rusk i senare halvan, så blir det god sädskörd. (hör till 28 november, Advent)\n4. [de] Wenn Winde wehen im Advent, so wird uns vieles Obst gesendt. || När vindar blåser i advent, så sänds oss mycket frukt. (hör till 28 november, Advent)\n5. [pl] Miękko na Andrzeja, oj! nie dobra nadzieja. || Milt på Anders, oj, det är inget gott hopp. (hör till 30 november, Andersmässa)\n6. När skadda ligger över ackra bli dä ingen frost.\n7. Det fanns även de, som trodde,, att om det kommer regn på utsådd råg, innan man hunnit mylla den, så blir det ingen råg.\n8. Om fåglarna kommer fram till den, innan det är dager, så kan en vänta oväder inom ett dygn allra högst.\n\nDag 2027-11-28 (28 november)\n1. Så många solskensdagar i advent, så många yrvädersdagar i fastan.\n2. Mycket rimfrost i advent bådar godt år.\n3. Ju närmare Adventet, ju werre thet går /\n4. I forna tider brukade man alltid säga att sådant vädret var i \"adventa\" sådan skulle vintern bli.\n5. [de] Wenn im Advent das Wetter mild, und sich Morgen- und Abendroth zeigt, so missräth das Korn und bekommt im Mai die Röthe. || Om vädret i advent är milt och morgon- och aftonrodnad visar sig, så slår säden fel och får rosten i maj.\n6. [pl] Na świętego Andrzeja trza kożucha dobrodzieja. || På S:t Anders behövs fårskinnspälsen, välgöraren. (hör till 30 november, Andersmässa)\n7. 'Nårda blama (blå himmel) Sunna tåj (tö), Sunna blama, Nårda snåj (snö).'\n8. Är katten klådig i klorna, så faller oförtöfvadt regn.\n\nDag 2027-11-29 (29 november, Saturninus)\n1. men gifwer Watnet sigh nidh ofwan i Glaset/ tå warder thet åhret tort.\n2. Sådant väder som följde efter advent skulle det bli efter midsommar påföljande år: Detta skulle enligt _ äldre personer aldrig slå fel. (hör till 28 november, Advent)\n3. Blir det litet snö i advent så blir det dålig skörd året därpå. (hör till 28 november, Advent)\n4. Första söndagen i advent visade väder- / leken för vårandtiden; andra söndagen för slåttern; tredje söndagen för skårn; fjärde söndagen för hösten. (hör till 28 november, Advent)\n5. [de] Vor Advent den Donnerschlag, das Korn gar wohl vertragen mag. || Åskknall före advent tål säden mycket väl. (hör till 28 november, Advent)\n6. [it] A Sant Andrea ol frèd Al s'fa conoss a i lèt || På S:t Andreas låter kölden sig kännas i sängarna (hör till 30 november, Andersmässa)\n7. När blasten på potatis och grönsaker hänger slaka och vissna på dagen blir det snart rägn.\n8. 'Åskstolpar' — 'hvita, höga med mörka kanter' (cumulo-stratus) — bebåda åska.\n\nDag 2027-11-30 (30 november, Andersmässa)\n1. Om Anders braskar, så slaskar julen.\n2. Andreas-snö är skadlig för säden.\n3. Anders (Andreas), sådan väderleken var dessa dagar ansågs hava stor betydelse för hurdant väderet skulle bliva under den närmaste framtiden\n4. Regnar det Anders, då regnar det Anna och då regnar det alla vintermånaderna.\n5. [de] Andreas hell und klar, Bringt ein gutes Jahr; || Andreas ljus och klar för med sig ett gott år;\n6. [de] Nach Andris is der Winter gewiss. || Efter Andreas är vintern säker.\n7. om de gå mot öster\n8. solen går i bänk\n\nDag 2027-12-01 (1 december, Oskar)\n1. [pl] Gdy zamarznie pierwszego grudnia, wyschnie niejedna studnia. || När det fryser första december, torkar mången brunn ut.\n2. [en] In cold and early winters the chipmunk is very abundant on the south shore of Lake Superior, and are always housed for the winter in October. In short and mild winters they are seen until the 1st of December. || Under kalla och tidiga vintrar är jordekorren mycket talrik på Lake Superiors södra strand, och de har alltid gått i vinteride i oktober. Under korta och milda vintrar ses de ända till den 1 december.\n3. Om det på Andersdagen 30/11 \"rimar kring sten\" skulle det bli en god försventer (hör till 30 november, Andersmässa)\n4. [fi] Ei ole aina Antin tuulet, wielä on tuulet Tuomallaki, || Det är inte alltid Anders vindar, det blåser också vid Tomasmäss, (hör till 30 november, Andersmässa)\n5. [de] Sanct Andres macht das Eis, Sanct Georg (22. April) bricht das Eis. || S:t Andreas gör isen, S:t Göran (22 april) bryter isen. (hör till 30 november, Andersmässa)\n6. Sjukdommarna ansågs värst äfter mild vinter då kälen är tile masken ville då bli värst\n7. När vintern börjar med sunnanväder, och snön blifver liggande, kan man hafva hopp om stadigare vinter än annars.\n8. [en] Wild geese moving south indicates approaching cold weather, moving north, indicates that most of winter is over. || Vildgäss som drar söderut tyder på annalkande kallt väder; drar de norrut, tyder det på att det mesta av vintern är över.\n\nDag 2027-12-02 (2 december, Beata)\n1. [de] Wenn es regnet am Bibianitag (2. December), regnet's vierzig Tage und eine Woche darnach. || Om det regnar på Bibianas dag (2 december), regnar det fyrtio dagar och en vecka därefter.\n2. Till annersmäss blir det annersmässblien, (hör till 30 november, Andersmässa)\n3. När Andersmäss natt å stubben bär hatt då blir då vinter i ottan veker. (hör till 30 november, Andersmässa)\n4. Köld denna dag ger blid vinter och obehaglig vår. (hör till 30 november, Andersmässa)\n5. [de] Andree bringt Schnee. || Andreas för med sig snö. (hör till 30 november, Andersmässa)\n6. [nl] Sint Andries Staat op en vriest, En laat niet af Voor onze Lieve Vrouw Lichtmisdag. || Sankt Andreas står upp och fryser, och släpper inte före Vår Frus Kyndelsmässodag. (hör till 30 november, Andersmässa)\n7. \" Om det blir rimfrost på trädens grenar om vintern, blir det inte mera snö förrän rimfrosten har gått ur \".\n8. [en] Winter will not come till the swamps are full. (South.) || Vintern kommer inte förrän träskmarkerna är fulla. (Sydstaterna.)"
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-11-25\",\n      \"order\": [1, 2, 3, 4, 8, 7, 5, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-11-26\",\n      \"order\": [5, 8, 4, 1, 2, 3, 6, 7],\n      \"unfit\": [1, 2, 3, 6, 7]\n    },\n    {\n      \"date\": \"2027-11-27\",\n      \"order\": [1, 2, 4, 6, 5, 3, 7, 8],\n      \"unfit\": [3, 7, 8]\n    },\n    {\n      \"date\": \"2027-11-28\",\n      \"order\": [1, 2, 4, 5, 7, 8, 6, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-11-29\",\n      \"order\": [3, 4, 5, 2, 6, 8, 1, 7],\n      \"unfit\": [1, 7]\n    },\n    {\n      \"date\": \"2027-11-30\",\n      \"order\": [1, 4, 2, 5, 6, 3, 7, 8],\n      \"unfit\": [3, 7, 8]\n    },\n    {\n      \"date\": \"2027-12-01\",\n      \"order\": [1, 7, 5, 4, 8, 3, 2, 6],\n      \"unfit\": [2, 6]\n    },\n    {\n      \"date\": \"2027-12-02\",\n      \"order\": [1, 3, 5, 6, 2, 7, 8, 4],\n      \"unfit\": [4]\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3tGBLJKmQxRsowx8fVe5RSAjapyF6L14HYYeOmlkx6fdp7pOcswMKdt6qWhoah4Fo+CjSOUiiFNl0yZ6MUBEIC20CPoj469+cTTA+s3O+5kLoUR5bfyuEpZ8S5VrjEIJ4J5uOfLU6YFiNwed/w42LznEoHFpeHbLPiVmM3mUd3JN2NOWFPDuDLoBYoXmVXCi2k5Wz3GaGvBbJ+eBdTHnZDT8VfsXXM="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 2956,
+   "candidatesTokenCount": 530,
+   "totalTokenCount": 3486,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 2956
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "AVUwa874Kp6NytMP3siqyAQ"
+ }
+}

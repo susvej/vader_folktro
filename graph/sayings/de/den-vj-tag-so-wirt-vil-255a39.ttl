@@ -21,6 +21,7 @@ saying:den-vj-tag-so-wirt-vil-255a39
     :hasText "Den.vj.tag so wirt vil garten frucht vñ ander frücht genüg."@de ;
     :swedishText "Den sjätte dagen: då blir det mycket trädgårdsfrukt och annan frukt nog."@sv ;
     :translatedBy agent:claude ;
+    :hasSayingComment "Sjätte dagen i julen, med juldagen som första."@sv ;
     :hasPrimarySource source:hellmann-bauernpraktik-1508 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

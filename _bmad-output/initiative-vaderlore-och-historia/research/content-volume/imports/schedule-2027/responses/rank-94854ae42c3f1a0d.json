@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-02-10",
+  "2027-02-11",
+  "2027-02-12",
+  "2027-02-13",
+  "2027-02-14",
+  "2027-02-15",
+  "2027-02-16",
+  "2027-02-17"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-02-10 (10 februari, Eugenia, Askonsdagen, Fastan)\n1. Sådan väderleken är på askonsdagen, sådan anses den blifva hela fastan.\n2. Som fastan går in går den ut.\n3. [de] Wenn's an Aschermittwoch schneit, schneit es in demselben Jahr noch 40 Mal. (tyr.) || Om det snöar på askonsdagen, snöar det ytterligare 40 gånger samma år. (tyr.)\n4. [de] Wenn 't Aschermidwoch regent, hölt dat Land kên Frucht un wät Asch. || Om det regnar på askonsdagen, håller landet ingen gröda och blir aska.\n5. [en] Never come Lent, never come winter. || Kommer aldrig fastan, kommer aldrig vintern.\n6. [de] Wenn an Fastnacht die Sonne scheint, so kommt ein Winter nachgegreint. || När solen skiner på fastlagen kommer en vinter gnällande efter. (hör till 9 februari, Fastlagen)\n7. [de] Februar hat seine Mucken, baut von Eis oft feste Brucken. || Februari har sina nycker, bygger ofta fasta broar av is.\n8. [pl] Kiedy luty schodzi, człek po wodzie brodzi (chodzi). || När februari går mot sitt slut, vadar (går) man i vatten.\n\nDag 2027-02-11 (11 februari, Eufrosyne)\n1. [de] St. Blasius stößt dem Winter die Hörner ab, || S:t Blasius stöter av vintern hornen,\n2. [de] Trockene Fasten, gutes Jahr, || Torr fasta, gott år, (hör till 10 februari, Fastan)\n3. [pl] Gdy w wstępną środę deszcz pada, to rój gąsienic kapustę zjada. || När det regnar på askonsdagen, så äter en svärm larver upp kålen. (hör till 10 februari, Askonsdagen)\n4. [de] Wenn 't Aschermidwoch regent, verdrögt de Nett'l hinern Tûn. || Om det regnar på askonsdagen, torkar nässlan bakom gärdesgården. (hör till 10 februari, Askonsdagen)\n5. [de] Wenn an Fastnacht Schnee oder Regen fällt, werden die Hügel und Haiden voll. (slov.) || Om det faller snö eller regn på fastlagen, blir kullarna och hedarna fulla. (slov.) (hör till 9 februari, Fastlagen)\n6. [de] Ist der Februar kalt und trocken, so soll der August heiss werden. || Är februari kall och torr, så ska augusti bli het.\n7. [en] If the eighteen last days of February be wet, and the first ten of March, you'll see That the spring quarter, and the summer too, Will prove too wet, and danger to ensue. || Är de arton sista dagarna i februari våta, och de tio första i mars, får du se att vårkvartalet, och sommaren också, blir alltför våta och att fara följer.\n8. [de] Schnee im Februar ist vergängliche Waar'. || Snö i februari är förgänglig vara.\n\nDag 2027-02-12 (12 februari, Eulalia)\n1. [fr] Si le soleil rit le jour sainte Eulalie, Il y aura pomme et cidre à folie. || Om solen ler på S:ta Eulalias dag / blir det äpplen och cider i överflöd.\n2. [fr] Si le douxième de fevrier Le soleil apparaît entier, L'ors, estonné des a lumière, Se va remettre en sa tanière, Et l'homme menager prend soin De faire resserrer son foin ; Car l'hyver tout ainsi que l'ours Séjourne aussi quarante jours. || Om den andra februari / solen visar sig hel, / går björnen, förvånad över dess ljus, / tillbaka in i sitt ide, / och den sparsamme mannen ser till / att lägga undan sitt hö; / för vintern stannar precis som björnen / också fyrtio dagar.\n3. [pl] Na św. Ludwika na grudzie koń utyka. || På S:t Ludvig snubblar hästen på de frusna kokorna.\n4. [de] in manchen Gegenden ist man der Ansicht, daß sich aus dem Wetter der Aschermittwoch die Witterung des Frühlings, und aus dem der ihr folgenden drei Tage die der andern drei Jahreszeiten erkennen lasse. || i somliga trakter anser man att man av vädret på askonsdagen kan känna igen vårens väderlek, och av vädret de tre dagar som följer på den de tre andra årstidernas. (hör till 10 februari, Askonsdagen)\n5. [de] Wenn die Sonne an Fastnacht scheint, so behalte, Bauer, den Lein im Sack. || Om solen skiner vid fastlagen, så behåll, bonde, linfröet i säcken. (hör till 9 februari, Fastlagen)\n6. [de] Februar füllt die Gräben schwarz oder weiß, mit Thauwasser oder mit Schnee — aber weiß ist besser. || Februari fyller dikena svarta eller vita, med smältvatten eller med snö — men vitt är bättre.\n7. [en] Winter's back breaks about the middle of February. || Vinterns rygg bryts omkring mitten av februari.\n8. [de] Im Februar muss die Lerche auf die Heid', mag's ihr lieb sein oder leid. || I februari måste lärkan ut på heden, vare sig hon vill eller inte.\n\nDag 2027-02-13 (13 februari)\n1. [de] An St. Valentein Friert's Rad mitsammt der Mühle ein. || På S:t Valentin fryser hjulet fast tillsammans med kvarnen. (hör till 14 februari, Valentin)\n2. [de] An St. Valentin blüht der Schlehdorn, || På S:t Valentin blommar slånen, (hör till 14 februari, Valentin)\n3. [de] Sankt Valentins Eier Sind umsonst zu theuer, || Sankt Valentins ägg är för dyra även gratis, (hör till 14 februari, Valentin)\n4. [de] Wie am Aschermittwoch das Wetter war, so hält es sich das ganze Jahr. || Som vädret var på askonsdagen, så håller det sig hela året. (hör till 10 februari, Askonsdagen)\n5. [de] Schönes Wetter am Tage der hl. Scholastica deutet auf gute Bienen und schönes Frühjahr, || Vackert väder på den heliga Scholasticas dag tyder på goda bin och en vacker vår, (hör till 10 februari, Eugenia)\n6. [en] If February gives much snow A fine summer it doth foreshow. || Om februari ger mycket snö / förebådar det en vacker sommar.\n7. [en] The nights of the 20th and 28th are called in Sweden “steel nights,” on account of their cutting severity. || Nätterna den 20:e och 28:e kallas i Sverige ”stålnätter” på grund av sin bitande stränghet.\n8. [de] Februar, Verräther, || Februari, förrädare,\n\nDag 2027-02-14 (14 februari, Valentin)\n1. [de] An St. Valentin ist das Eis dünn, || På S:t Valentin är isen tunn,\n2. [pl] Gdy w św. Walek deszcz pada, drugą zimę zapowiada. || När det regnar på S:t Valentin, förebådar det en andra vinter.\n3. [de] An St. Valentinstag ist der Frühling nah', (all dialects) || På S:t Valentins dag är våren nära, (alla dialekter)\n4. \"Jöa må si bara locker barna in i gruva[?] mars må sitt skägg locker barna ut för vägg\"\n5. Starka nordanvindar i februari bebåda Guds välsignelse i bondens lador.\n6. [en] Thunder and lightning in February or March, poor sugar (maple) year. || Åska och blixt i februari eller mars: dåligt (lönn)sockerår.\n7. [de] Feber, Feber, Kurz und bitter, (v., l.) || Februari, februari, kort och bitter, (v., l.)\n8. [fr] Sé Fébrié non fébrijo Sé Mars non marséjo, Touté l'annado malaoutéjo—Ariège: || Om februari inte februarierar, om mars inte marsar, blir hela året sjukligt—Ariège:\n\nDag 2027-02-15 (15 februari, Sigfrid)\n1. Sigfrid - sånt väder blir det i sex veckor.\n2. Väderleken på Sigfridsdagen är bestämmande för väderleken under sommaren.\n3. [it] San Valentin girlanda (see S. Paul, January 25). Cinquanta di'l comanda—Venetia: || S:t Valentins krans (se S:t Paulus, 25 januari). Femtio dagar råder den över—Venetien: (hör till 14 februari, Valentin)\n4. Om det regnade på februari skulle det bli kort fram åt våren.\n5. Februari månad visade hur väderleken skulle bli under sommaren. Om feb. var torr, blev sommaren torr, och tvärt om.\n6. [de] Ein nasser Februar Bringt ein fruchtbar Jahr. || En våt februari bringar ett fruktbart år.\n7. [en] February rain is only good to fill ditches. || Februariregn är bara bra till att fylla diken.\n8. [en] In February o' a favoured year Nae paddock suld croot nor croon, But rampin' showers o' hail and sleet Come rakin' o'er the moon. || I februari ett gynnsamt år ska ingen groda kväka eller kurra, utan våldsamma skurar av hagel och snöblandat regn ska komma svepande över månen.\n\nDag 2027-02-16 (16 februari, Juliana)\n1. 16 2, Juliana: Är den dagen klart solsken, mognar ärterna, vadan det var utsikt till god äring; ty de.här på orten förr så vanliga gråärterna voro sena.\n2. Är det klart väder Sigfridsdagen (15 Febr.) går snön bort i solsken; är det mulet eller nederbörd, går han bort i regn. (hör till 15 februari, Sigfrid)\n3. [pl] Św. Walenty gdy odmrozi pięty, na wyżywienie sprzedawaj sprzęty. || När S:t Valentin fryser hälarna, så sälj redskapen för att få föda. (hör till 14 februari, Valentin)\n4. Om det är gott och milt vänder i februari så blir det en sträng \"eftervinter\".\n5. Äro foglarna i februari feta, faller mycken snö derefter.\n6. [en] February singing, Never stints stinging. || Sjunger det i februari, svider det alltid efteråt.\n7. [en] There is always one fine week in February. || Det finns alltid en vacker vecka i februari.\n8. [da] Gaar Regnorm dybt i Jorden, bliver Vinteren stræng. jysk. || Går daggmasken djupt ner i jorden, blir vintern sträng. jylländskt.\n\nDag 2027-02-17 (17 februari)\n1. Är Sigfrid vacker och klar, blir det godt år, men är det köld och snödref, blir året svagt. (hör till 15 februari, Sigfrid)\n2. Sigfrid, Då marknad i Växjö, Sigfridsmässan, Sefrimässe vär (väder) alltid nästan snöyra och blåst. (hör till 15 februari, Sigfrid)\n3. [de] An St. Valentin fang' an, den Garten zu besorgen, || På S:t Valentin, börja sköta trädgården, (hör till 14 februari, Valentin)\n4. Tö i vintertid, synnerligen i början af februari, bådar lång vår.\n5. I februari var det tre nätter, vilkas väderlek tillmättes.. stor betydelse: De kallades \" lådingsnätter! ' Frös dat alla dessa nätter blev det varmt för Erik och rågen som då \" skre \" (gick i ax) skadas ej av frost.\n6. [de] Regen im Februar Bringt flüssigen Dünger für's Jahr. || Regn i februari bringar flytande gödsel för året.\n7. [de] Kimt's He'nl mit Saus und Braus, Bauer, trag's Urás aus'n Haus; kimt's aba ganz stül, lass's drob nà t in da Dül. || Kommer februari med dån och brus, bonde, bär ut foderresterna ur huset; men kommer han helt stilla, lämna dem då inte uppe på skullen.\n8. [is] það þykir sannreynt, að ís liggi á Svínavatni í Húnavatnssýslu heilt missiri, og eptir þvf, sem það leggur að haustinu eða vetrinum, má marka, hvenær muni taka upp af því að vorinu. || Det anses beprövat att isen ligger på Svínavatn i Húnavatnssýsla ett helt halvår, och efter när den lägger sig på hösten eller vintern kan man se när den kommer att gå upp på våren."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-02-10\",\n      \"order\": [1, 2, 3, 4, 7, 5, 8, 6],\n      \"unfit\": [6]\n    },\n    {\n      \"date\": \"2027-02-11\",\n      \"order\": [6, 8, 7, 1, 2, 3, 4, 5],\n      \"unfit\": [1, 2, 3, 4, 5]\n    },\n    {\n      \"date\": \"2027-02-12\",\n      \"order\": [1, 7, 6, 8, 3, 2, 4, 5],\n      \"unfit\": [2, 4, 5]\n    },\n    {\n      \"date\": \"2027-02-13\",\n      \"order\": [6, 7, 8, 1, 2, 3, 4, 5],\n      \"unfit\": [1, 2, 3, 4, 5, 7, 8]\n    },\n    {\n      \"date\": \"2027-02-14\",\n      \"order\": [1, 3, 2, 5, 6, 8, 4, 7],\n      \"unfit\": [4, 7]\n    },\n    {\n      \"date\": \"2027-02-15\",\n      \"order\": [1, 2, 6, 5, 4, 7, 8, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-02-16\",\n      \"order\": [1, 4, 5, 6, 7, 2, 3, 8],\n      \"unfit\": [2, 3, 8]\n    },\n    {\n      \"date\": \"2027-02-17\",\n      \"order\": [6, 4, 7, 5, 1, 2, 3, 8],\n      \"unfit\": [1, 2, 3, 5, 8]\n    }\n  ]\n}",
+       "thoughtSignature": "EqwBCqkBAVjVB3vcaZ7Uzihb31u9/1+WlOiVRlo4T/J54fxMC6Ji9oCFVmy8pKtll8/SArYDlr1fK0EyKNSs4O9GFutH26JPbp+RYnNvubMnySOuzA5jCWgx2CSvsxYP9Wt+XU2fUBPIp2yqe1/4DcDCzbQAyWUhceqE6sshqIoxh7eo6DWLajwyoUfp/VmtmKnHrCFayTN0HD2LAyJDaGN9iZqoj8r/EvPaxnjYOQ=="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3598,
+   "candidatesTokenCount": 557,
+   "totalTokenCount": 4155,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3598
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "d1Qwa-uVBYSqytMP-cKSkQw"
+ }
+}

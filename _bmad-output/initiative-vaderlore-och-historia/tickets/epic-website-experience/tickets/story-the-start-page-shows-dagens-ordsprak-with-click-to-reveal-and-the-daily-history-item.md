@@ -56,3 +56,4 @@ Verify: On 27 July the start page shows the Sjusovardagen saying; a click reveal
 ## Notes
 
 - Open question: No UX design exists for the start page; the builder decides layout unless Sally (UX) is brought in.
+- From 7.2: items_for's fallback saying can be tied to a month, season or movable feast (about 600 of 2,160), because the graph holds none of these; decide before the start page shows unscheduled days.

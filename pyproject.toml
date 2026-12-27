@@ -26,6 +26,7 @@ vaderlore-check = "vaderlore.check:main"
 vaderlore-import = "vaderlore.import_sayings:main"
 vaderlore-import-verdicts = "vaderlore.import_verdicts:main"
 vaderlore-pipeline = "vaderlore.pipeline:main"
+vaderlore-schedule = "vaderlore.schedule:main"
 vaderlore-site = "vaderlore.site:main"
 
 [build-system]

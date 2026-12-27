@@ -1,0 +1,105 @@
+{
+ "model": "gemini-3.8-flash",
+ "days": [
+  "2027-09-22",
+  "2027-09-23",
+  "2027-09-24",
+  "2027-09-25",
+  "2027-09-26",
+  "2027-09-27",
+  "2027-09-28",
+  "2027-09-29"
+ ],
+ "request": {
+  "systemInstruction": {
+   "parts": [
+    {
+     "text": "Du väljer dagens ordspråk till en svensk webbplats om gamla väderordspråk. För varje dag får du numrerade kandidater. Ordna dagens kandidater från bäst till sämst.\n\nBäst är ett ordspråk som en läsare förstår direkt, som handlar om vädret eller ett tecken i naturen, som har en tydlig förutsägelse eller ett tydligt råd och som passar datumet. Ett kort, välformat ordspråk går före en lång anteckning.\n\nSätt i \"unfit\" de kandidater som inte bör visas alls: inte ett väderordspråk (livsvisdom, bildspråk om människor, ett modernt påstående), ett avbrutet eller obegripligt brottstycke, en lång utskrift ur ett frågesvar, eller ett ordspråk som uttryckligen gäller en annan årstid än dagens. Var sparsam: tveksamma fall hör inte dit.\n\nVissa kandidater är lånade från en närliggande dag. Då står det \"hör till\" och den dagen. Sätt en sådan i \"unfit\" om ordalydelsen inte fungerar på den dag som fylls, till exempel \"före Sigfrid\" eller \"i kväll\" efter den egna dagen, eller \"i dag\" och \"denna dag\" om en annan dag.\n\n\"order\" ska innehålla alla dagens nummer, även de i \"unfit\"."
+    }
+   ]
+  },
+  "contents": [
+   {
+    "role": "user",
+    "parts": [
+     {
+      "text": "Dag 2027-09-22 (22 september, Maurits)\n1. [de] Wenn am Mauritius das Wetter klar, Toben viel Stürme im nächsten Jahr || Om vädret är klart på Mauritius, rasar många stormar nästa år\n2. [en] If the wind blows from the south on the 21st of September, it indicates a warm autumn. || Om vinden blåser från söder den 21 september förebådar det en varm höst. (hör till 21 september, Matteus)\n3. [de] Matthäus macht die Trauben süß; || Matteus gör druvorna söta; (hör till 21 september, Matteus)\n4. När mycken frost och töcken faller om hösten och det icke regnar med sunnan- och vestanvind, blir sjukligt.\n5. snön som kom, lade sig i drivor, så skulle det bli hård vinter och mycket snö och frost, men lade sig snön jämt över markerna, så skulle den snart gå bort, och det skulle inte bli någon vidare vinter.\n6. [en] Dry vintage, good wine. || Torr vinskörd, gott vin.\n7. Om åskan går i oktober blir det ett gott år.\n8. Om det vrålar (susar kraftigt) uti från bön \"sua\" i Hakefjord, då blir det stark vinter\n\nDag 2027-09-23 (23 september, Tekla)\n1. Regnar det på Tekla, så blir det en regnperiod.\n2. [de] Hat Matthäus schön Wetter im Haus, So hält es noch vier Wochen aus; || Har Matteus vackert väder i huset, så håller det ännu i fyra veckor; (hör till 21 september, Matteus)\n3. [pl] Gdy św. Mateusz w śniegu przybieżał, będzie po pas całą zimę leżał. || När S:t Matteus kommer springande i snö, så ligger den till midjan hela vintern. (hör till 21 september, Matteus)\n4. [en] St Matthew, Get candlesticks new. || S:t Matteus, skaffa nya ljusstakar. (hör till 21 september, Matteus)\n5. Denna veckoräkning betjänade väderleksspåmän sig av, då de genom att sorgfälligt iakttaga vädret under höstens veckor trodde sig kunna förutsäga, hurudan värdtårleken under påföljande vår skulle bli.\n6. [pl] Babie lato: trzy dni deszczu, jeden dzień pogody. || Brittsommar: tre dagar regn, en dag vackert väder.\n7. Omadet blåser från nol den dagen, blir det.nola, vär2i 40 dygn.\n8. Vintergatan spådde en del efter. De stod och tittade på den och kunde säja, hurdant väder det skulle bli.\n\nDag 2027-09-24 (24 september)\n1. Dagjämningsstormar vid fullmåne. (hör till 23 september, Tekla)\n2. [de] Regen an St. Matthä (Macht) Schweine, Lese und Lämmer fett. || Regn på S:t Matteus (gör) svin, vinskörd och lamm feta. (hör till 21 september, Matteus)\n3. [de] Ist Matthäus hell und klar, gute Zeiten bringt's fürwahr. || Är Matteus ljus och klar för det sannerligen med sig goda tider. (hör till 21 september, Matteus)\n4. [de] Matthäus macht Tag und Nacht gleich; || Matteus gör dag och natt lika; (hör till 21 september, Matteus)\n5. Var himlen blå och hög och om aftnarna rådnad vid solnedgång i vester väntades blåst och torrväder och lövskaka påföljande dags morgon och daggfri natt som behöll säden torr under natten och inbärgning kunde då tidigare påbörjas för dagen, enär nattrånaden i annat fall först av dagsluftning upptorkås.\n6. [en] If the late autumn is unusually bright, the spring is cold as a general rule. || Är den sena hösten ovanligt klar blir våren som regel kall.\n7. När spätten sitter i gamla ekar, blir det regn.\n8. Dom trodde, att sådan väderleken var denna dag blef den hela månaden ut.\n\nDag 2027-09-25 (25 september, Kleofas)\n1. [de] Regnet's und nebelt's an Kleophas, So ist der ganze Winter naß. || Regnar det och är dimmigt på Kleofas, så blir hela vintern våt.\n2. September sades att den bestemmer _., hela månadens väder.\n3. [de] daß es viel Korn geben wird, wenn es im September warm und trocken ist || att det blir mycket säd om det är varmt och torrt i september\n4. Om hösttonglet börjar med regn, så vill det hänga i.\n5. Man rådfrågade ofta gamla mjölnare vid vattenkvarnar, som troddes på grund av vissa iakttagelser om vattnets förhållande under hösten, kunde förutsäga regn under våren och försommaren.\n6. [de] Den Herwest säget me: Fohrmann, föhr tau, morgen wêrd et schlimmer; dat Fröijohr säget me: Fohrmann, halt inne, morgen wêrd et better. || På hösten säger man: körkarl, kör på, i morgon blir det värre; på våren säger man: körkarl, håll inne, i morgon blir det bättre.\n7. Då ska vi skynda oss å köra in havren vår i morgon för dä blir ont här innan tre dar, det är säkert när ”dessa” ha vist sej in mot land.\n8. Om man drömde om döda blir det ombyte på väder.\n\nDag 2027-09-26 (26 september)\n1. [de] Mit dem Sergjew-Tage (25. Sept.) fängt die Kälte an, mit dem Marientag im Winter (9. Nov.) setzt sie sich fest. || Med Sergijdagen (25 sept.) börjar kölden, med Mariadagen om vintern (9 nov.) sätter den sig fast. (hör till 25 september, Kleofas)\n2. Östlig blåst gör fodret drygt. (hör till 29 september, Mickelsmäss)\n3. Vintergatan kallar gubbarna \"vägata\" och på den kände se, hur vädret skall bli. Vintergatan lyser klarast om Mickelsmäss. (hör till 29 september, Mickelsmäss)\n4. Nu är rätta tiden att plocka potatis, den 29 har vi Mikael= Mickelsmässeda ' n, och efter denna dag äro vi härnere i Småland inte säkra för snö och kyla (tjäle t.o.m) - Jag minns år 1902 när det den 29 Sept snöade ganska duktigt på våra potatis och dagen efter var det tjäle i jorden, därför är det skönt, att ha ' potatera uppe innan kylan sätter in. (hör till 29 september, Mickelsmäss)\n5. [en] So many days old the moon is on Michaelmas Day, so many floods after. || Så många dagar gammal som månen är på Mikaelsdagen, så många översvämningar efteråt. (hör till 29 september, Mickelsmäss)\n6. [de] Bringt Michel nicht Regen, so bringt ein gut Frühjahr uns Segen. || Ger Mikael inte regn ger en god vår oss välsignelse. (hör till 29 september, Mickelsmäss)\n7. [en] If Michaelmas-day be fine, the sun will shine much in the winter, though the wind at north-east will frequently reign long and be sharp and nipping. || Om Mikaelsdagen är vacker, skiner solen mycket under vintern, fast vinden i nordost ofta råder länge och är skarp och bitande. (hör till 29 september, Mickelsmäss)\n8. [de] Regnet's am St. Michaelstag, so folgt ein milder Herbst nach. || Regnar det på S:t Mikaels dag, så följer en mild höst. (hör till 29 september, Mickelsmäss)\n\nDag 2027-09-27 (27 september)\n1. [de] So viel Fröste vor Wenzel (28. Sept.) fallen, so viel fallen nach Philippi Jakobi (1. Mai) nächsten Jahres. || Så många frostnätter som faller före Wenzel (28 sept.), så många faller efter Filip och Jakob (1 maj) nästa år. (hör till 28 september, Leonard)\n2. Regnar det utan blåst, följer en mild vinter. (hör till 29 september, Mickelsmäss)\n3. På Meckelsmässnean tog man märken hur vintern skulle bli (hör till 29 september, Mickelsmäss)\n4. Om solen sken så mycket Mickelsmässdag att det droppade tre droppar från taket, skulle det bli ett gott år. (hör till 29 september, Mickelsmäss)\n5. [is] Ef frost eru mikil fyrir Mikaelismessu (29. Sept), munu þau koma eins mikil eptir hana. || Om frosten är stark före Mikaelsmässan (29 sept.), kommer den lika stark efter den. (hör till 29 september, Mickelsmäss)\n6. [de] An St. Michael sieh' gut zu, ob der Himmel heiter ist, || På S:t Mikael, se noga efter om himlen är klar, (hör till 29 september, Mickelsmäss)\n7. [fr] Quand le vent est au nord le jour de la Saint Michel, Le mois d'Octobre est sec. || När vinden står i norr på Mikaelsdagen, är oktober månad torr. (hör till 29 september, Mickelsmäss)\n8. [de] Zu Michaeli rauher Wind, wird der Winter nicht gelind. || Hård vind på Mikaelsdagen, blir vintern inte mild. (hör till 29 september, Mickelsmäss)\n\nDag 2027-09-28 (28 september, Leonard)\n1. [de] Die Fröste vor Wenzeslaus zählen sich nach Gallus aus. || Frostnätterna före Wenzel räknas av efter Gallus.\n2. [de] „St. Wenzelssommer,“ der gewöhnlich 14 Tage nach dem St. Wenzelstage (28. Sept.) eintritt || »S:t Wenzelssommar«, som vanligen inträffar 14 dagar efter S:t Wenzels dag (28 sept.)\n3. Flugor deri betyda medelmåttigt, men maskar godt år. (hör till 29 september, Mickelsmäss)\n4. Blåser nordan vind på Mickelsmesso-natten, så kjusa Lappkäringarne till sig skogs-fogeln. (hör till 29 september, Mickelsmäss)\n5. [da] Efter Mikkels-Nat (ɔ: den 29de September) duer Brombær ikke. („da har Fanden været ude og smurt sine Støvler i dem“). Molb. S. 300. (jysk). || Efter Mikaelsnatten (dvs. den 29 september) duger björnbären inte. (\"då har fan varit ute och smort sina stövlar i dem\"). Molb. S. 300. (jylländskt). (hör till 29 september, Mickelsmäss)\n6. [de] Netzt Michael die Flügel an, werden wir Regen bis Weihnacht han. || Väter Mikael vingarna, får vi regn till jul. (hör till 29 september, Mickelsmäss)\n7. [pl] Gdy noc jasna na Michała, to nastąpi zima trwała. || När natten är klar på Mikael, så följer en varaktig vinter. (hör till 29 september, Mickelsmäss)\n8. [pl] Jeśli w dzień św. Michała wiatr północny wieje, to na pogodę nie miejmy nadzieję. || Om nordanvinden blåser på S:t Mikaels dag, så må vi inte hoppas på vackert väder. (hör till 29 september, Mickelsmäss)\n\nDag 2027-09-29 (29 september, Mickelsmäss)\n1. Äre Eeke Äplene inwertes sköna Tå wil thet oss een godh Sommar röna Skönt Korn skal wäxa samma tijdh Som skal borttaga hungerens Strijdh.\n2. Blåser det denna dag, så blåser det till jul.\n3. Om på Michael blåser nordlig, vind eller ostlig, blir ej sträng vinter\n4. Som väderleken är 3 veckor före och 3 veckor efter mickelsmäss, så blir den under sommaren.\n5. om Mekjersmässnatta va dä faligt å ha hästne ute för de törde inte meekjersmäss rimmet, om de fick i sig detta så fick de omt i magen hela vintern.\n6. [de] Hat zu Michael die Sonne keinen Rand, so hat das Wetter vier Wochen Bestand. || Har solen ingen ring på Mikaelsdagen håller vädret i sig fyra veckor.\n7. [de] Wenn's in der Nacht vor Michaeli warm ist, so bedeutet's einen kalten Winter. || Om det är varmt natten före Mikaelsdagen, så betyder det en kall vinter.\n8. [de] Wenn Michel das Wetter ist gut, steckt der Schäfer 'ne goldene Feder an Hut. || När vädret är gott på Mikaelsdagen sätter herden en guldfjäder i hatten."
+     }
+    ]
+   }
+  ],
+  "generationConfig": {
+   "responseMimeType": "application/json",
+   "responseJsonSchema": {
+    "type": "object",
+    "required": [
+     "days"
+    ],
+    "properties": {
+     "days": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "date",
+        "order",
+        "unfit"
+       ],
+       "properties": {
+        "date": {
+         "type": "string"
+        },
+        "order": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        },
+        "unfit": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "thinkingConfig": {
+    "thinkingLevel": "low"
+   }
+  }
+ },
+ "response": {
+  "candidates": [
+   {
+    "content": {
+     "parts": [
+      {
+       "text": "{\n  \"days\": [\n    {\n      \"date\": \"2027-09-22\",\n      \"order\": [1, 4, 8, 2, 5, 3, 6, 7],\n      \"unfit\": [5, 6, 7]\n    },\n    {\n      \"date\": \"2027-09-23\",\n      \"order\": [1, 2, 3, 4, 6, 7, 5, 8],\n      \"unfit\": [5, 7, 8]\n    },\n    {\n      \"date\": \"2027-09-24\",\n      \"order\": [8, 1, 7, 3, 2, 6, 4, 5],\n      \"unfit\": [4, 5]\n    },\n    {\n      \"date\": \"2027-09-25\",\n      \"order\": [1, 4, 3, 7, 6, 2, 5, 8],\n      \"unfit\": [2, 5, 8]\n    },\n    {\n      \"date\": \"2027-09-26\",\n      \"order\": [1, 8, 6, 7, 5, 2, 3, 4],\n      \"unfit\": [4]\n    },\n    {\n      \"date\": \"2027-09-27\",\n      \"order\": [1, 5, 8, 7, 2, 4, 3, 6],\n      \"unfit\": [3, 6]\n    },\n    {\n      \"date\": \"2027-09-28\",\n      \"order\": [1, 2, 6, 7, 8, 5, 4, 3],\n      \"unfit\": [3]\n    },\n    {\n      \"date\": \"2027-09-29\",\n      \"order\": [2, 3, 4, 1, 6, 7, 8, 5],\n      \"unfit\": []\n    }\n  ]\n}",
+       "thoughtSignature": "Eq0BCqoBAVjVB3uPD5Z4t1YAkQHggLZJn0VIdehoq8Y84sSA7WabRBsj9vPkR1/ONp1Zxzp/XYWPxgMznya1Jiv8meXLSxmgG0yZbS5rC8BBctBFNwgn1ouQX5gwdOd6VlOCSZPbQtVfcFFLs+HtRTrMpHxSkS2Wvfe1NNYSRtwaMoQKL2mdrgXlByg7sFOeS4NyOCbDp7oJlEldawS77H5bQzpQ38kN+B1bsn7nMcQ="
+      }
+     ],
+     "role": "model"
+    },
+    "finishReason": "STOP",
+    "index": 0
+   }
+  ],
+  "usageMetadata": {
+   "promptTokenCount": 3604,
+   "candidatesTokenCount": 522,
+   "totalTokenCount": 4126,
+   "promptTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 3604
+    }
+   ],
+   "serviceTier": "standard"
+  },
+  "modelVersion": "gemini-3.8-flash",
+  "responseId": "41Qwa6LDHc7nwbUP6PPpwQU"
+ }
+}
