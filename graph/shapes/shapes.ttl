@@ -903,3 +903,38 @@ shape:ObservationShape
         sh:class dcat:Dataset ;
         sh:message "A derived result needs prov:wasDerivedFrom the dcat:Dataset it comes from (FR-DAT-01, INV-1)."@en
     ] .
+
+
+# ---------------------------------------------------------------------------------------
+# "Spread everywhere, yet not true" (story 4.5). That the mark still rests on our verdict,
+# its motif and three languages is checked in the build check (phase B).
+# ---------------------------------------------------------------------------------------
+
+shape:WidespreadStoryShape
+    a sh:NodeShape ;
+    sh:targetClass :WidespreadStory ;
+    sh:property [
+        sh:path :storyMotif ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :Motif ;
+        sh:message "A story has exactly one :storyMotif, a declared :Motif (FR-CNT-08)."@en
+    ] , [
+        sh:path :testedSaying ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :Saying ;
+        sh:message "A story has exactly one :testedSaying, a :Saying (INV-1)."@en
+    ] , [
+        sh:path :storyMember ;
+        sh:minCount 1 ;
+        sh:class :Saying ;
+        sh:message "A story marks at least one :Saying (FR-CNT-08)."@en
+    ] , [
+        sh:path :anecdote ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A story has exactly one :anecdote, in Swedish (FR-CNT-08)."@en
+    ] , [
+        sh:path prov:wasAttributedTo ;
+        sh:minCount 1 ;
+        sh:message "A story names who wrote it (prov:wasAttributedTo)."@en
+    ] .

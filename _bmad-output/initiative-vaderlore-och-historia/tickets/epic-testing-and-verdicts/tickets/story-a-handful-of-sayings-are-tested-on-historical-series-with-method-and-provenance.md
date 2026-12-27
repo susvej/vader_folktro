@@ -54,3 +54,4 @@ Verify: The Sjusovardagen saying page shows the Testbart claim, the method, the 
 
 - Open question: OQ-05 — which handful of sayings to test; answered by the builder's choice from the proposal.
 - High risk: an expert reader checks one test's method before publishing (beyond the criteria).
+- From 4.5 (owner, 2026-12-26): make 'mild February gives cold March' the first own test. Testbart, fixed before computing: after a February warmer than normal, March is colder than normal more often than after other Februaries (normal = the surrounding 30 years). If the result is Stämmer inte, add its motif to research/similar-work/widespread-untrue.jsonl so it gets the 'spread everywhere' mark.

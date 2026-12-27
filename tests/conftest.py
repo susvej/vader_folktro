@@ -5,7 +5,8 @@ checking it with SHACL most of a minute, and building the site from it minutes. 
 that only read the real graph share one load (``real_graph``; never change it). Tests that
 change a graph and check it, and most site tests, use ``small_graph``: every file of the
 real graph except the imported sayings, plus a selection of real imported sayings and the
-verdict files (graph/verdicts/, story 4.1) of the selected sayings only."""
+verdict files (graph/verdicts/, story 4.1) of the selected sayings only, and the stories
+(graph/stories/, story 4.5) whose marked sayings are all selected."""
 
 import re
 import shutil
@@ -27,6 +28,10 @@ RED_SKY = "sky-red-in-the-morning-is-0a2114"
 WOLF = "auf-lichtme-sieht-der-schafer-den-af567c"
 FLAX_GOOD = "fallt-auf-lichtme-sonnenschein-wird-der-9fa391"
 FLAX_POOR = "lichtmis-vroeg-de-zon-aan-den-f0b1e1"
+# Story 4.5: the tested sayings of "spread everywhere, yet not true". The ground-hog saying
+# is tested for two Candlemas motifs; the spider saying's sources are all low-trust.
+GROUNDHOG = "if-the-ground-hog-is-sunning-dcb62f"
+SPIDERS = "nar-spindlarna-vafva-flitigt-ute-blir-bc58bb"
 
 
 def make_small_graph(dest: Path) -> Path:
@@ -44,8 +49,8 @@ def make_small_graph(dest: Path) -> Path:
     for saying, motif in links:
         motifs_of.setdefault(saying, set()).add(motif)
         members.setdefault(motif, set()).add(saying)
-    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, ANDERS, RED_SKY, WOLF, FLAX_GOOD, FLAX_POOR}
-    for anchor in (KYNDELSMASS, KYNDELSMASS_WINTER, ANDERS, WOLF, FLAX_GOOD, FLAX_POOR):
+    chosen = {KYNDELSMASS, SJUSOVARE, KYNDELSMASS_WINTER, ANDERS, RED_SKY, WOLF, FLAX_GOOD, FLAX_POOR, GROUNDHOG, SPIDERS}
+    for anchor in (KYNDELSMASS, KYNDELSMASS_WINTER, ANDERS, WOLF, FLAX_GOOD, FLAX_POOR, GROUNDHOG, SPIDERS):
         for motif in motifs_of.get(anchor, ()):
             chosen |= members[motif]
     topic = re.search(r':hasTopic ("[^"]*"@en)', imported[SJUSOVARE].read_text(encoding="utf-8")).group(1)
@@ -53,11 +58,16 @@ def make_small_graph(dest: Path) -> Path:
             if path.parent.name == "sv" and f":hasTopic {topic}" in path.read_text(encoding="utf-8")]
     chosen |= set(same[:SAME_TOPIC_EXTRA])
     verdicts_dir = GRAPH_DIR / "verdicts"
+    stories_dir = GRAPH_DIR / "stories"
     shutil.copytree(GRAPH_DIR, dest, ignore=lambda d, names: [
         n for n in names
         if (Path(d) == sayings_dir and (sayings_dir / n).is_dir()) or (Path(d) == motifs_file.parent and n == motifs_file.name)
-        or Path(d) == verdicts_dir
+        or Path(d) in (verdicts_dir, stories_dir)
     ])
+    for path in sorted(stories_dir.glob("*.ttl")):
+        marked = set(re.findall(r"\bsaying:([a-z0-9-]+)", path.read_text(encoding="utf-8").split(":storyMember", 1)[1]))
+        if marked <= chosen:
+            shutil.copy2(path, dest / "stories" / path.name)
     for path in sorted(verdicts_dir.glob("*.ttl")):
         if path.stem in chosen:
             shutil.copy2(path, dest / "verdicts" / path.name)

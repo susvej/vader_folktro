@@ -22,7 +22,7 @@ saying:when-the-ash-is-out-before-df73f6
         verdict:when-the-ash-is-out-before-df73f6-c41-n1 ,
         verdict:when-the-ash-is-out-before-df73f6-c42-n5 ;
     :literalClaim "Slår asken ut före eken blir sommaren torr; slår eken ut före asken blir den regnig."@sv ;
-    :testableClaim "Somrar efter vårar då asken lövats före eken är inte torrare (mindre nederbörd juni–augusti) än somrar efter vårar då eken lövats först."@sv .
+    :testableClaim "Somrar efter vårar då asken lövats före eken är torrare (mindre nederbörd juni–augusti) än somrar efter vårar då eken lövats först."@sv .
 
 
 # Our verdict, resting on the external verdicts below (FR-TST-03).

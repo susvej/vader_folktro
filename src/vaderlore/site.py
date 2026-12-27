@@ -88,6 +88,10 @@ SEASONS = {"21": "våren", "22": "sommaren", "23": "hösten", "24": "vintern"}
 # name of the agreement property on our verdict.
 AGREEMENT_LABELS = {"agreesWith": "vi håller med", "partlyAgreesWith": "vi håller delvis med",
                     "disagreesWith": "vi håller inte med"}
+# Story 4.5: the story type "spread everywhere, yet not true" (FR-CNT-08).
+WIDESPREAD_LABEL = "Spritt överallt, men stämmer inte"
+NO_OWN_TEST = "Vi har inte gjort något eget test; bedömningen bygger på andras arbete."
+LOW_TRUST_ONLY = "Bygger bara på källor med låg trovärdighet."
 # Shown with Ordagrant and Testbart on every tested saying (FR-TST-05).
 NOT_WORD_FOR_WORD = ("Ordspråk prövas inte ord för ord. Vi skiljer på vad ordspråket säger ordagrant "
                      "och det testbara påstående som bedömningen gäller.")
@@ -232,6 +236,11 @@ class Site:
                 if self.g.value(m, self.v.hasMotifKind) in not_predictions or is_parent_motif(m):
                     continue
                 self.assessed_by_motif.setdefault(m, set()).add(s)
+        # "Spread everywhere, yet not true" (story 4.5): the stories each saying is marked by.
+        self.stories_of: dict[Node, list[Node]] = {}
+        for story in _sorted_nodes(self.g.subjects(RDF.type, self.v.WidespreadStory)):
+            for s in self.g.objects(story, self.v.storyMember):
+                self.stories_of.setdefault(s, []).append(story)
         self.page_set = self.saying_set | self.event_set
         for node in self.sayings + self.events:
             self.page_path(node)  # fail early on an IRI that cannot be a page
@@ -346,6 +355,10 @@ class Site:
             found |= set(g.subjects(v.hasTruthVerdict, verdict))
         for ctx in g.subjects(v.citedSource, source):
             found |= set(g.subjects(v.hasClimateContext, ctx))
+        for story, tested in g.subject_objects(v.testedSaying):  # the mark shows its verdict's sources
+            if any((d, v.verdictSource, source) in g for ours in verdicts_of(g, tested, self.base)
+                   if self.is_ours(ours) for d in g.objects(ours, PROV.wasDerivedFrom)):
+                found |= set(g.objects(story, v.storyMember))
         return sorted((n for n in found if n in self.page_set), key=str)
 
     def sources_list(self, sources: Iterable[Node]) -> str:
@@ -540,6 +553,58 @@ class Site:
         inner = self.claims(saying) + self.ul([self.verdict_html(x) for x in verdicts]) + self.assessed_variants(saying)
         return self.section("Bedömningar", inner)
 
+    def widespread(self, saying: Node) -> str:
+        """The mark "spread everywhere, yet not true" (FR-CNT-08), one block per tested saying
+        however many motifs rest on it: each motif's anecdote, the tested saying with our
+        verdict, its basis, uncertainty and sources, and the other marked variants. The
+        verdict stays on the tested saying; this page only links to it (INV-1)."""
+        g, v = self.g, self.v
+        by_tested: dict[Node, list[Node]] = {}
+        for story in self.stories_of.get(saying, []):
+            by_tested.setdefault(g.value(story, v.testedSaying), []).append(story)
+        return "".join(self.widespread_block(saying, tested, stories)
+                       for tested, stories in sorted(by_tested.items(), key=lambda i: str(i[0])))
+
+    def widespread_block(self, saying: Node, tested: Node, stories: list[Node]) -> str:
+        g, v = self.g, self.v
+        members = {m for story in stories for m in g.objects(story, v.storyMember)}
+        languages = {t.language.split("-")[0] for m in members for t in g.objects(m, v.hasText)
+                     if isinstance(t, Literal) and t.language}
+        motifs = sorted((g.value(story, v.storyMotif) for story in stories), key=lambda m: (self.label(m), str(m)))
+        inner = (f'<p>Ordspråk om {" och ".join("”" + self.label(m) + "”" for m in motifs)} finns på '
+                 f"{len(languages)} språk, men påståendet har fått vår bedömning <strong>Stämmer inte</strong>.</p>\n")
+        for story in sorted(stories, key=lambda x: (self.label(g.value(x, v.storyMotif)), str(x))):
+            inner += "".join(f'<p class="anecdote">{text(t)}</p>\n' for t in _swedish(g, story, v.anecdote))
+        writers = ", ".join(sorted({self.agents(story, PROV.wasAttributedTo) for story in stories}))
+        inner += f'<p class="meta">Anekdoten är skriven av {writers} och inte granskad av en person.</p>\n'
+        inner += self.widespread_basis(saying, tested)
+        others = sorted(members - {saying}, key=self._variant_key)
+        inner += (f"<details>\n<summary>Fler ordspråk med märkningen ({len(others)})</summary>\n"
+                  + self.ul([self.variant_html(x) for x in others]) + "</details>\n")
+        return f'<section class="widespread">\n<h2>{e(WIDESPREAD_LABEL)}</h2>\n{inner}</section>\n'
+
+    def widespread_basis(self, saying: Node, tested: Node) -> str:
+        """What the mark rests on: our verdict on the tested saying."""
+        g, v = self.g, self.v
+        ours = sorted((x for x in verdicts_of(g, tested, self.base) if self.is_ours(x)), key=str)[0]
+        externals = sorted((d for d in g.objects(ours, PROV.wasDerivedFrom) if (d, RDF.type, v.Verdict) in g),
+                           key=self._verdict_order)
+        sources = {s for d in externals for s in g.objects(d, v.verdictSource)}
+        which = ("Det är det här ordspråket vi har bedömt." if saying == tested
+                 else f"Märkningen bygger på vår bedömning av en annan variant: {self.link(tested)}.")
+        out = f"<p>{which}</p>\n" + self.dl([
+            ("Testbart", " ".join(text(x) for x in _swedish(g, tested, v.testableClaim))),
+            ("Vår analys", " ".join(text(c) for c in _swedish(g, ours, v.hasTruthComment))),
+            ("Osäkerhet", " ".join(text(u) for u in _swedish(g, ours, v.uncertainty))),
+            ("Grund", ", ".join(self.label(b) for b in _sorted_nodes(g.objects(ours, v.hasBasis)))),
+        ])
+        if (ours, v.hasBasis, URIRef(self.base + "basis/own-test")) not in g:
+            out += f"<p>{e(NO_OWN_TEST)}</p>\n"
+        tiers = {g.value(d, v.hasTier) for d in externals}
+        if tiers == {URIRef(self.base + "tier/t3")}:
+            out += f"<p><strong>{e(LOW_TRUST_ONLY)}</strong></p>\n"
+        return out + "<p>Källor till bedömningen:</p>\n" + self.sources_list(sources)
+
     def attestation_html(self, att: Node) -> str:
         g, v = self.g, self.v
         original = sorted((o for o in g.objects(att, v.originalText) if isinstance(o, Literal)), key=str)
@@ -703,6 +768,7 @@ class Site:
             ("Licens för texten", self.licences(saying)),
             ("Granskning", self.review(saying)),
         ])
+        body += self.widespread(saying)
         body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
         body += self.verdicts_section(saying)
         methods = []
