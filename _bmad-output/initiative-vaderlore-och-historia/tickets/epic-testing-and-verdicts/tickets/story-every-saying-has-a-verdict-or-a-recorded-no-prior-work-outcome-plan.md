@@ -70,7 +70,7 @@ context:
 **Execution** (in order):
 - [x] `src/vaderlore/graph.py`, `site.py` -- one "assessed through motif" rule; the saying page shows mates' verdicts marked as such
 - [x] `graph/ontology/vaderlore.ttl`, `shapes/shapes.ttl` -- `:noPriorWorkAsOf` (xsd:date) on a saying, additions only
-- [ ] `src/vaderlore/outcomes.py` (`uv run vaderlore-outcomes`) -- writes `graph/outcomes/no-prior-work.ttl` for sayings neither assessed nor reached; date 2026-12-23 (spike 1.1), or the search date for the 64; prints per-language counts of own, via motif, no prior work
+- [x] `src/vaderlore/outcomes.py` (`uv run vaderlore-outcomes`) -- writes `graph/outcomes/no-prior-work.ttl` for sayings neither assessed nor reached; date 2026-12-23 (spike 1.1), or the search date for the 64; prints per-language counts of own, via motif, no prior work
 - [ ] `check.py`, `site.py` -- missing and stale outcome rules; the no-prior-work line on the page
 - [ ] `tools/verdict-matching/` -- `bge-m3` proposals for the mapped and `no-saying` external findings against sayings not yet assessed; Gemini judges; pilot on known mappings first and report found and missed
 - [x] `research/similar-work/search-pilot.md` -- about 10 assessed sayings, searched blind by Gemini (Google search) and by Claude; report known sources found, new ones, unsupported citations; the owner chooses the searcher
