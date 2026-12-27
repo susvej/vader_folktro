@@ -30,6 +30,7 @@ Run on 2026-12-27 on branch `story/8-2-launch-audit` (from `main` at `28312603`)
 
 Rerun on 2026-12-27 with story 4.6 merged: 135 sources, 0 findings after the fix above. The
 copy check read 2,080 of our texts against 84 source copies: the same one hit and 12 unread.
+Deployed as `ad794e54`: the 12,535 live files match the build and the start page check has 0 findings.
 
 ## Judgements
 
