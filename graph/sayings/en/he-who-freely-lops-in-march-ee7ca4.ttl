@@ -24,7 +24,7 @@ saying:he-who-freely-lops-in-march-ee7ca4
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "plants"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:he-who-freely-lops-in-march-ee7ca4-a05666 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

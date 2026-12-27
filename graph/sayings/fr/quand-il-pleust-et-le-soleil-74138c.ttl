@@ -24,7 +24,7 @@ saying:quand-il-pleust-et-le-soleil-74138c
     :hasPrimarySource source:leroux-1859-v1 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:quand-il-pleust-et-le-soleil-74138c-a10163 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

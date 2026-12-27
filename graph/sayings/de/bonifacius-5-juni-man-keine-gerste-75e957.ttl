@@ -26,7 +26,7 @@ saying:bonifacius-5-juni-man-keine-gerste-75e957
     :observable false ;
     :calendarDay "--06-05"^^xsd:gMonthDay ;
     :dayName "Bonifatius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:bonifacius-5-juni-man-keine-gerste-75e957-a19574 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

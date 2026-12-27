@@ -24,7 +24,7 @@ saying:also-said-of-craigowl-and-collie-e9cb1a
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:also-said-of-craigowl-and-collie-e9cb1a-a06948 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

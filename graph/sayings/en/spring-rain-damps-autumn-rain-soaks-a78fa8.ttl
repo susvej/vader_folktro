@@ -24,7 +24,7 @@ saying:spring-rain-damps-autumn-rain-soaks-a78fa8
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "rain"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:spring-rain-damps-autumn-rain-soaks-a78fa8-a02534 ,
         attestation:spring-rain-damps-autumn-rain-soaks-a78fa8-a05349 ,

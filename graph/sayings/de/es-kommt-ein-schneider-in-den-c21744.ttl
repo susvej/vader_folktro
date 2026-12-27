@@ -24,7 +24,7 @@ saying:es-kommt-ein-schneider-in-den-c21744
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:es-kommt-ein-schneider-in-den-c21744-a11845 ,
         attestation:es-kommt-ein-schneider-in-den-c21744-a12423 ,

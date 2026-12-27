@@ -24,7 +24,7 @@ saying:march-dust-and-march-wind-bleaches-a5f975
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "wind"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:march-dust-and-march-wind-bleaches-a5f975-a02646 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

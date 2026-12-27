@@ -26,7 +26,7 @@ saying:barnabas-kehrt-uns-die-sonne-ab-84bb37
     :observable false ;
     :calendarDay "--06-11"^^xsd:gMonthDay ;
     :dayName "Barnabas"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:barnabas-kehrt-uns-die-sonne-ab-84bb37-a13305 ,
         attestation:barnabas-kehrt-uns-die-sonne-ab-84bb37-a17906 ;

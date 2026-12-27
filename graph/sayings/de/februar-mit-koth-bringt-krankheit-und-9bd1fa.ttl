@@ -24,7 +24,7 @@ saying:februar-mit-koth-bringt-krankheit-und-9bd1fa
     :hasPrimarySource source:wander-1867-v1 ;
     :hasTopic "weather signs"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:februar-mit-koth-bringt-krankheit-und-9bd1fa-a15828 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

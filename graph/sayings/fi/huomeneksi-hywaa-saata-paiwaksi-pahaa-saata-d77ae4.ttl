@@ -24,7 +24,7 @@ saying:huomeneksi-hywaa-saata-paiwaksi-pahaa-saata-d77ae4
     :hasPrimarySource source:lonnrot-1842 ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:huomeneksi-hywaa-saata-paiwaksi-pahaa-saata-d77ae4-a10408 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

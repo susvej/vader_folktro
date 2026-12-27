@@ -24,7 +24,7 @@ saying:wenn-es-bei-sonnenschein-regnet-so-f9b709
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-es-bei-sonnenschein-regnet-so-f9b709-a11844 ,
         attestation:wenn-es-bei-sonnenschein-regnet-so-f9b709-a12422 ,

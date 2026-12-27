@@ -24,7 +24,7 @@ saying:summer-in-winter-and-summers-flood-41ed61
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:summer-in-winter-and-summers-flood-41ed61-a02544 ,
         attestation:summer-in-winter-and-summers-flood-41ed61-a02576 ,

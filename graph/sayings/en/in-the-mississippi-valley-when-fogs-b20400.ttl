@@ -24,7 +24,7 @@ saying:in-the-mississippi-valley-when-fogs-b20400
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:in-the-mississippi-valley-when-fogs-b20400-a01880 ,
         attestation:in-the-mississippi-valley-when-fogs-b20400-a07004 ;

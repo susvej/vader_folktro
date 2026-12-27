@@ -24,7 +24,7 @@ saying:als-de-oude-wijven-op-het-130138
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:als-de-oude-wijven-op-het-130138-a03712 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

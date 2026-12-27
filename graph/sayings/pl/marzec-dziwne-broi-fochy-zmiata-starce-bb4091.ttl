@@ -24,7 +24,7 @@ saying:marzec-dziwne-broi-fochy-zmiata-starce-bb4091
     :hasPrimarySource source:adalberg ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:marzec-dziwne-broi-fochy-zmiata-starce-bb4091-a00486 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

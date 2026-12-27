@@ -22,7 +22,7 @@ saying:storm-i-adventsveckorna-sa-att-manga-af686b
     :hasTopic "wind"@en ;
     :observable true ;
     :dayName "Advent"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:storm-i-adventsveckorna-sa-att-manga-af686b-a04618 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:wenn-das-eiss-gebrochen-ist-gut-32dc4f
     :hasPrimarySource source:wander-1867-v1 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-das-eiss-gebrochen-ist-gut-32dc4f-a19588 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

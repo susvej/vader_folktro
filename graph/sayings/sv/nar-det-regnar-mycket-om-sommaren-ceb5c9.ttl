@@ -21,7 +21,7 @@ saying:nar-det-regnar-mycket-om-sommaren-ceb5c9
     :hasPrimarySource source:hildebrandsson-1883 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-det-regnar-mycket-om-sommaren-ceb5c9-a04283 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

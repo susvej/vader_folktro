@@ -24,7 +24,7 @@ saying:silloin-on-sadet-lasna-6eb41c
     :hasPrimarySource source:lonnrot-1842 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:silloin-on-sadet-lasna-6eb41c-a10330 ,
         attestation:silloin-on-sadet-lasna-6eb41c-a10331 ;

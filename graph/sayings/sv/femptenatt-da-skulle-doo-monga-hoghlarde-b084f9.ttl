@@ -23,7 +23,7 @@ saying:femptenatt-da-skulle-doo-monga-hoghlarde-b084f9
     :observable true ;
     :calendarDay "--12-28"^^xsd:gMonthDay ;
     :dayName "Menlösa barns dag"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:femptenatt-da-skulle-doo-monga-hoghlarde-b084f9-a01062 ,
         attestation:femptenatt-da-skulle-doo-monga-hoghlarde-b084f9-a01223 ;

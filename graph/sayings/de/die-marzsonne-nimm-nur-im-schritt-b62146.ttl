@@ -24,7 +24,7 @@ saying:die-marzsonne-nimm-nur-im-schritt-b62146
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:die-marzsonne-nimm-nur-im-schritt-b62146-a12926 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -26,7 +26,7 @@ saying:st-bartholoma-kurzt-die-nachmittagszeit-ab78e7
     :observable false ;
     :calendarDay "--08-24"^^xsd:gMonthDay ;
     :dayName "Bartelsmässa"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:st-bartholoma-kurzt-die-nachmittagszeit-ab78e7-a13468 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

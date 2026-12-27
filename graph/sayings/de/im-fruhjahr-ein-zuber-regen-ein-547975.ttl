@@ -24,7 +24,7 @@ saying:im-fruhjahr-ein-zuber-regen-ein-547975
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:im-fruhjahr-ein-zuber-regen-ein-547975-a11859 ,
         attestation:im-fruhjahr-ein-zuber-regen-ein-547975-a12046 ;

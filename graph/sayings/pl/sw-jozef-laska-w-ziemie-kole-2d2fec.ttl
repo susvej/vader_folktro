@@ -26,7 +26,7 @@ saying:sw-jozef-laska-w-ziemie-kole-2d2fec
     :observable false ;
     :calendarDay "--03-19"^^xsd:gMonthDay ;
     :dayName "Josef"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sw-jozef-laska-w-ziemie-kole-2d2fec-a00389 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

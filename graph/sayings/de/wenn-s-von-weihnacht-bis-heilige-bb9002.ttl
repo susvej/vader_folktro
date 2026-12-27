@@ -26,7 +26,7 @@ saying:wenn-s-von-weihnacht-bis-heilige-bb9002
     :observable true ;
     :calendarDay "--12-25"^^xsd:gMonthDay ;
     :dayName "Juldagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-von-weihnacht-bis-heilige-bb9002-a14893 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

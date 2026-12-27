@@ -24,7 +24,7 @@ saying:februar-klein-wenn-du-frierst-la-777548
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:februar-klein-wenn-du-frierst-la-777548-a12723 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

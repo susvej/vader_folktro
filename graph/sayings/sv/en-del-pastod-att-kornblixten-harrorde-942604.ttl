@@ -21,7 +21,7 @@ saying:en-del-pastod-att-kornblixten-harrorde-942604
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:en-del-pastod-att-kornblixten-harrorde-942604-a19430 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

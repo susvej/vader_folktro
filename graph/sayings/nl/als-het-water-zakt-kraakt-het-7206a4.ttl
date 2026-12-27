@@ -24,7 +24,7 @@ saying:als-het-water-zakt-kraakt-het-7206a4
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:als-het-water-zakt-kraakt-het-7206a4-a03714 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

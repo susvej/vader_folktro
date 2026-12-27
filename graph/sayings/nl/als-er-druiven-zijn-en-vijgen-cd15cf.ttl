@@ -24,7 +24,7 @@ saying:als-er-druiven-zijn-en-vijgen-cd15cf
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:als-er-druiven-zijn-en-vijgen-cd15cf-a03673 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

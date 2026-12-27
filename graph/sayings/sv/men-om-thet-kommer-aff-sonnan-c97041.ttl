@@ -23,7 +23,7 @@ saying:men-om-thet-kommer-aff-sonnan-c97041
     :observable true ;
     :calendarDay "--12-24"^^xsd:gMonthDay ;
     :dayName "Julafton"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:men-om-thet-kommer-aff-sonnan-c97041-a00975 ,
         attestation:men-om-thet-kommer-aff-sonnan-c97041-a01145 ,

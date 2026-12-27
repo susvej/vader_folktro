@@ -24,7 +24,7 @@ saying:ein-milder-winter-macht-den-kirchhof-f2f51c
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "seasons"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ein-milder-winter-macht-den-kirchhof-f2f51c-a17686 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

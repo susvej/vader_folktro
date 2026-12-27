@@ -24,7 +24,7 @@ saying:cast-not-a-clout-till-may-5070d8
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:cast-not-a-clout-till-may-5070d8-a02701 ,
         attestation:cast-not-a-clout-till-may-5070d8-a05810 ,

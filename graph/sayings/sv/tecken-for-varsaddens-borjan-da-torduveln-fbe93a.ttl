@@ -21,7 +21,7 @@ saying:tecken-for-varsaddens-borjan-da-torduveln-fbe93a
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "plants"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:tecken-for-varsaddens-borjan-da-torduveln-fbe93a-a08800 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

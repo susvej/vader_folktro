@@ -24,7 +24,7 @@ saying:for-a-morning-rain-leave-not-2fcaf2
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:for-a-morning-rain-leave-not-2fcaf2-a07112 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

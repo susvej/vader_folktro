@@ -24,7 +24,7 @@ saying:wer-haben-will-ein-schones-kind-6465da
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "wind"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wer-haben-will-ein-schones-kind-6465da-a10927 ,
         attestation:wer-haben-will-ein-schones-kind-6465da-a12934 ;

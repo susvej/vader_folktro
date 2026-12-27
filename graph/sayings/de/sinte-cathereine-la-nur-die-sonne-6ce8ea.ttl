@@ -26,7 +26,7 @@ saying:sinte-cathereine-la-nur-die-sonne-6ce8ea
     :observable true ;
     :calendarDay "--11-25"^^xsd:gMonthDay ;
     :dayName "Katarina"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sinte-cathereine-la-nur-die-sonne-6ce8ea-a11445 ,
         attestation:sinte-cathereine-la-nur-die-sonne-6ce8ea-a13660 ;

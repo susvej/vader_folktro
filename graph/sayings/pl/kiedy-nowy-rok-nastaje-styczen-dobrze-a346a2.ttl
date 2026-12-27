@@ -26,7 +26,7 @@ saying:kiedy-nowy-rok-nastaje-styczen-dobrze-a346a2
     :observable false ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kiedy-nowy-rok-nastaje-styczen-dobrze-a346a2-a00535 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

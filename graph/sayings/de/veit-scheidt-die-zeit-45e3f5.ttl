@@ -26,7 +26,7 @@ saying:veit-scheidt-die-zeit-45e3f5
     :observable false ;
     :calendarDay "--06-15"^^xsd:gMonthDay ;
     :dayName "Vitus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:veit-scheidt-die-zeit-45e3f5-a20696 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

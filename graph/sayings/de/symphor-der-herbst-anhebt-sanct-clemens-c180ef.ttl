@@ -26,7 +26,7 @@ saying:symphor-der-herbst-anhebt-sanct-clemens-c180ef
     :observable false ;
     :calendarDay "--08-22"^^xsd:gMonthDay ;
     :dayName "Henrietta"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:symphor-der-herbst-anhebt-sanct-clemens-c180ef-a11291 ,
         attestation:symphor-der-herbst-anhebt-sanct-clemens-c180ef-a11516 ;

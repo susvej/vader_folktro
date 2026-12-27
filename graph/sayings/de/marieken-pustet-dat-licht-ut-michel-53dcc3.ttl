@@ -26,7 +26,7 @@ saying:marieken-pustet-dat-licht-ut-michel-53dcc3
     :observable false ;
     :calendarDay "--03-25"^^xsd:gMonthDay ;
     :dayName "Vårfrudagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:marieken-pustet-dat-licht-ut-michel-53dcc3-a10975 ,
         attestation:marieken-pustet-dat-licht-ut-michel-53dcc3-a16407 ;

@@ -24,7 +24,7 @@ saying:if-the-first-thunder-is-in-12711b
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:if-the-first-thunder-is-in-12711b-a02384 ,
         attestation:if-the-first-thunder-is-in-12711b-a02395 ,

@@ -24,7 +24,7 @@ saying:auf-nebel-stark-fullt-tod-den-3681e9
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:auf-nebel-stark-fullt-tod-den-3681e9-a19950 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

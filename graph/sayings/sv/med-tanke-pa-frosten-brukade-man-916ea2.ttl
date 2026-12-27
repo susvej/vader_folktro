@@ -21,7 +21,7 @@ saying:med-tanke-pa-frosten-brukade-man-916ea2
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:med-tanke-pa-frosten-brukade-man-916ea2-a19469 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

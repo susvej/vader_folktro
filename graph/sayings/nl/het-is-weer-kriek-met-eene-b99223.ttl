@@ -24,7 +24,7 @@ saying:het-is-weer-kriek-met-eene-b99223
     :hasPrimarySource source:harrebomee-2 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:het-is-weer-kriek-met-eene-b99223-a03767 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

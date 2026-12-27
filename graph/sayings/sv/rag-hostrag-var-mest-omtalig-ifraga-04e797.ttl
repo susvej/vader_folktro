@@ -21,7 +21,7 @@ saying:rag-hostrag-var-mest-omtalig-ifraga-04e797
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:rag-hostrag-var-mest-omtalig-ifraga-04e797-a19399 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

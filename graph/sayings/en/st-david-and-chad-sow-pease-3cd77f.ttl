@@ -26,7 +26,7 @@ saying:st-david-and-chad-sow-pease-3cd77f
     :observable false ;
     :calendarDay "--03-01"^^xsd:gMonthDay ;
     :dayName "Albin"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:st-david-and-chad-sow-pease-3cd77f-a05695 ,
         attestation:st-david-and-chad-sow-pease-3cd77f-a05696 ;

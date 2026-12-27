@@ -26,7 +26,7 @@ saying:sanct-vitus-hat-den-langsten-tag-e6192e
     :observable false ;
     :calendarDay "--06-15"^^xsd:gMonthDay ;
     :dayName "Vitus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sanct-vitus-hat-den-langsten-tag-e6192e-a11177 ,
         attestation:sanct-vitus-hat-den-langsten-tag-e6192e-a13310 ,

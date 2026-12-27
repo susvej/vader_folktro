@@ -21,7 +21,7 @@ saying:det-betydde-sadant-vader-som-han-6bb74e
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:det-betydde-sadant-vader-som-han-6bb74e-a09017 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

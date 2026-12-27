@@ -24,7 +24,7 @@ saying:grosse-winde-grosse-kriege-f2f6c2
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:grosse-winde-grosse-kriege-f2f6c2-a17587 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

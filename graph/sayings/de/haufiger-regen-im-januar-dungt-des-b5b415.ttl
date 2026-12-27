@@ -24,7 +24,7 @@ saying:haufiger-regen-im-januar-dungt-des-b5b415
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:haufiger-regen-im-januar-dungt-des-b5b415-a12532 ,
         attestation:haufiger-regen-im-januar-dungt-des-b5b415-a19728 ;

@@ -24,7 +24,7 @@ saying:the-merry-month-of-may-20abcf
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "weather signs"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:the-merry-month-of-may-20abcf-a05781 ,
         attestation:the-merry-month-of-may-20abcf-a13159 ;

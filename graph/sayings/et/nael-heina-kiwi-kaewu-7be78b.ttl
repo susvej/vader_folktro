@@ -26,7 +26,7 @@ saying:nael-heina-kiwi-kaewu-7be78b
     :observable false ;
     :calendarDay "--08-24"^^xsd:gMonthDay ;
     :dayName "Bartelsmässa"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nael-heina-kiwi-kaewu-7be78b-a18331 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

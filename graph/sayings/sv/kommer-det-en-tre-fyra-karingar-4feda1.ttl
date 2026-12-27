@@ -21,7 +21,7 @@ saying:kommer-det-en-tre-fyra-karingar-4feda1
     :hasPrimarySource source:isof-ifgh-forms ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kommer-det-en-tre-fyra-karingar-4feda1-a09203 ;
     dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .

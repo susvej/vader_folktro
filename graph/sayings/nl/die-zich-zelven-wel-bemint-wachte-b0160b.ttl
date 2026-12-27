@@ -24,7 +24,7 @@ saying:die-zich-zelven-wel-bemint-wachte-b0160b
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:die-zich-zelven-wel-bemint-wachte-b0160b-a03618 ,
         attestation:die-zich-zelven-wel-bemint-wachte-b0160b-a03787 ,

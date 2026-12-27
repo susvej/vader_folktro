@@ -26,7 +26,7 @@ saying:at-st-urban-gather-your-walnuts-1280a4
     :observable false ;
     :calendarDay "--05-25"^^xsd:gMonthDay ;
     :dayName "Urbanus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:at-st-urban-gather-your-walnuts-1280a4-a05856 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

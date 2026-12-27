@@ -24,7 +24,7 @@ saying:het-regent-alsof-het-met-bakken-92c8ca
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:het-regent-alsof-het-met-bakken-92c8ca-a03689 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:lass-den-mai-zu-ende-kommen-affa64
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:lass-den-mai-zu-ende-kommen-affa64-a19825 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

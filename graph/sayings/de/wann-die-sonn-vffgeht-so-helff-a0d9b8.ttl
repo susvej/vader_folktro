@@ -24,7 +24,7 @@ saying:wann-die-sonn-vffgeht-so-helff-a0d9b8
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wann-die-sonn-vffgeht-so-helff-a0d9b8-a20217 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

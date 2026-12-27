@@ -26,7 +26,7 @@ saying:never-rued-the-man-that-laid-c46daf
     :observable false ;
     :calendarDay "--06-24"^^xsd:gMonthDay ;
     :dayName "Midsommardagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:never-rued-the-man-that-laid-c46daf-a05886 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

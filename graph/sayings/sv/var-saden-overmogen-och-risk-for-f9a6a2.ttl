@@ -21,7 +21,7 @@ saying:var-saden-overmogen-och-risk-for-f9a6a2
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:var-saden-overmogen-och-risk-for-f9a6a2-a19364 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

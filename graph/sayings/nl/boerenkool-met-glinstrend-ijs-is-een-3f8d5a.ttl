@@ -24,7 +24,7 @@ saying:boerenkool-met-glinstrend-ijs-is-een-3f8d5a
     :hasPrimarySource source:harrebomee-1 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:boerenkool-met-glinstrend-ijs-is-een-3f8d5a-a03715 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

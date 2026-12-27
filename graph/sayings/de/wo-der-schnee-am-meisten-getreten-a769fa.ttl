@@ -24,7 +24,7 @@ saying:wo-der-schnee-am-meisten-getreten-a769fa
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "snow"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wo-der-schnee-am-meisten-getreten-a769fa-a17152 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

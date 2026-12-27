@@ -23,7 +23,7 @@ saying:jwlenatt-om-thet-jwlenatt-blast-hardt-d7c323
     :observable true ;
     :calendarDay "--12-24"^^xsd:gMonthDay ;
     :dayName "Julafton"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:jwlenatt-om-thet-jwlenatt-blast-hardt-d7c323-a01058 ,
         attestation:jwlenatt-om-thet-jwlenatt-blast-hardt-d7c323-a01219 ;

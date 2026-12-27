@@ -24,7 +24,7 @@ saying:stormar-det-pa-den-attonde-natten-98ca75
     :observable true ;
     :calendarDay "--01-01"^^xsd:gMonthDay ;
     :dayName "Nyårsdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:stormar-det-pa-den-attonde-natten-98ca75-a04639 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:ein-weisser-winter-ist-kein-seltenes-d8727b
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "snow"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ein-weisser-winter-ist-kein-seltenes-d8727b-a17688 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

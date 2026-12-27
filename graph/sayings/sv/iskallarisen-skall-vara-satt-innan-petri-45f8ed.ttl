@@ -23,7 +23,7 @@ saying:iskallarisen-skall-vara-satt-innan-petri-45f8ed
     :observable false ;
     :calendarDay "--02-22"^^xsd:gMonthDay ;
     :dayName "Peter Katt"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:iskallarisen-skall-vara-satt-innan-petri-45f8ed-a04416 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

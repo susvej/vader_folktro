@@ -24,7 +24,7 @@ saying:des-winters-schnee-zerrinnt-nicht-zum-5adacd
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "snow"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:des-winters-schnee-zerrinnt-nicht-zum-5adacd-a20555 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

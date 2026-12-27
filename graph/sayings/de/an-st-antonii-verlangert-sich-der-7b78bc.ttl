@@ -26,7 +26,7 @@ saying:an-st-antonii-verlangert-sich-der-7b78bc
     :observable false ;
     :calendarDay "--01-17"^^xsd:gMonthDay ;
     :dayName "Antonius"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-st-antonii-verlangert-sich-der-7b78bc-a12597 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

@@ -24,7 +24,7 @@ saying:an-april-shower-and-a-may-8221b7
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "rain"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:an-april-shower-and-a-may-8221b7-a14405 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

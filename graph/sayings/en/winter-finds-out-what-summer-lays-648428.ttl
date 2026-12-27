@@ -24,7 +24,7 @@ saying:winter-finds-out-what-summer-lays-648428
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:winter-finds-out-what-summer-lays-648428-a05405 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

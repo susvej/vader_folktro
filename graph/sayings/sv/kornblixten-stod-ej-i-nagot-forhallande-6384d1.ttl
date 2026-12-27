@@ -21,7 +21,7 @@ saying:kornblixten-stod-ej-i-nagot-forhallande-6384d1
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:kornblixten-stod-ej-i-nagot-forhallande-6384d1-a19367 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

@@ -24,7 +24,7 @@ saying:halla-myohaisen-panepi-3b7989
     :hasPrimarySource source:lonnrot-1842 ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:halla-myohaisen-panepi-3b7989-a10293 ,
         attestation:halla-myohaisen-panepi-3b7989-a10294 ;

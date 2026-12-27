@@ -24,7 +24,7 @@ saying:macht-nicht-viel-zu-thun-d2115e
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "plants"@en ;
     :observable true ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:macht-nicht-viel-zu-thun-d2115e-a10930 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

@@ -22,7 +22,7 @@ saying:fredagen-har-sitt-eget-vader-32fa09
     :hasTopic "weather signs"@en ;
     :observable true ;
     :dayName "Fredag"@sv ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:fredagen-har-sitt-eget-vader-32fa09-a04257 ,
         attestation:fredagen-har-sitt-eget-vader-32fa09-a09197 ,

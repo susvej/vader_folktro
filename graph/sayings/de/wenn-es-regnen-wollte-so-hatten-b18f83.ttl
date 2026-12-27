@@ -24,7 +24,7 @@ saying:wenn-es-regnen-wollte-so-hatten-b18f83
     :hasPrimarySource source:wander-1873-v3 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-es-regnen-wollte-so-hatten-b18f83-a17041 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

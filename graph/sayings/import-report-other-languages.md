@@ -12,7 +12,7 @@ Input: `research/content-volume/sayings.jsonl`, 20707 rows. Taken: not Swedish, 
 - Sayings whose attestations are in more than one language (spike 6 merged them): 31
 - Sources written or shared with the Swedish import: **28**
 - Observable: 6723; not observable: 2392
-- Testability class: historical-data 5235, not-testable 513, observation 3367
+- Testability class: historical-data 4910, not-testable 966, observation 3239
 - Sayings with a calendar day: 2400
 - Motifs (`graph/variants/motifs.ttl`, all languages): **2316** (1249 of 1249 variant groups, 982 motifs by Gemini, story 3.5); 9873 `:hasMotif` links, 523 of them joined to variant groups by Gemini; largest motif 114 sayings; 0 group members not imported
 - Motifs with a kind (story 3.6): 2316; pairs of contradicting motifs: 33

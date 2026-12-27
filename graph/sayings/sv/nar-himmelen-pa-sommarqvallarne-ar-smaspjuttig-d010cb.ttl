@@ -21,7 +21,7 @@ saying:nar-himmelen-pa-sommarqvallarne-ar-smaspjuttig-d010cb
     :hasPrimarySource source:hylten-cavallius-1921 ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:nar-himmelen-pa-sommarqvallarne-ar-smaspjuttig-d010cb-a05267 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

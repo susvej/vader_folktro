@@ -23,7 +23,7 @@ saying:isen-frater-ofvan-och-under-983f2a
     :observable true ;
     :calendarDay "--02-22"^^xsd:gMonthDay ;
     :dayName "Peter Katt"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:isen-frater-ofvan-och-under-983f2a-a04417 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

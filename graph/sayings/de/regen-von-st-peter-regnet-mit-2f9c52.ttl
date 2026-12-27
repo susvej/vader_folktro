@@ -26,7 +26,7 @@ saying:regen-von-st-peter-regnet-mit-2f9c52
     :observable true ;
     :calendarDay "--06-29"^^xsd:gMonthDay ;
     :dayName "Petrus"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:regen-von-st-peter-regnet-mit-2f9c52-a13362 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

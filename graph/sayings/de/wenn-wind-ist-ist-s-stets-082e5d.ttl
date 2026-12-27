@@ -24,7 +24,7 @@ saying:wenn-wind-ist-ist-s-stets-082e5d
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-wind-ist-ist-s-stets-082e5d-a12290 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

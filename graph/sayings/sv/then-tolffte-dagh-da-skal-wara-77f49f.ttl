@@ -23,7 +23,7 @@ saying:then-tolffte-dagh-da-skal-wara-77f49f
     :observable true ;
     :calendarDay "--01-05"^^xsd:gMonthDay ;
     :dayName "Simeon"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:then-tolffte-dagh-da-skal-wara-77f49f-a01057 ,
         attestation:then-tolffte-dagh-da-skal-wara-77f49f-a01218 ;

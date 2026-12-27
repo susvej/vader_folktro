@@ -24,7 +24,7 @@ saying:halla-hiljan-kylwaneella-9fa531
     :hasPrimarySource source:lonnrot-1842 ;
     :hasTopic "harvest"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:halla-hiljan-kylwaneella-9fa531-a10291 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

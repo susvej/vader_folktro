@@ -24,7 +24,7 @@ saying:march-dust-and-march-win-bleach-0df706
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "wind"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:march-dust-and-march-win-bleach-0df706-a05627 ,
         attestation:march-dust-and-march-win-bleach-0df706-a14221 ;

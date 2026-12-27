@@ -24,7 +24,7 @@ saying:ueber-winter-gut-gegraben-ist-halb-a8f9a9
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:ueber-winter-gut-gegraben-ist-halb-a8f9a9-a20583 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

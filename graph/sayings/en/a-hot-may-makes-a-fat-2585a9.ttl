@@ -24,7 +24,7 @@ saying:a-hot-may-makes-a-fat-2585a9
     :hasPrimarySource source:dunwoody-1883 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:a-hot-may-makes-a-fat-2585a9-a02694 ,
         attestation:a-hot-may-makes-a-fat-2585a9-a03391 ,

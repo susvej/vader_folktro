@@ -24,7 +24,7 @@ saying:stormar-det-tredje-natten-da-tecknar-47e22c
     :observable true ;
     :calendarDay "--12-27"^^xsd:gMonthDay ;
     :dayName "Johannes"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:stormar-det-tredje-natten-da-tecknar-47e22c-a04634 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

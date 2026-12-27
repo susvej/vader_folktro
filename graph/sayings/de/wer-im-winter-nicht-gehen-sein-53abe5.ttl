@@ -24,7 +24,7 @@ saying:wer-im-winter-nicht-gehen-sein-53abe5
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "frost"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wer-im-winter-nicht-gehen-sein-53abe5-a20593 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

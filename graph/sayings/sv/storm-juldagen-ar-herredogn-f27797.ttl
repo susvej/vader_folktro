@@ -23,7 +23,7 @@ saying:storm-juldagen-ar-herredogn-f27797
     :observable true ;
     :calendarDay "--12-25"^^xsd:gMonthDay ;
     :dayName "Juldagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:storm-juldagen-ar-herredogn-f27797-a18607 ;
     dct:license <https://creativecommons.org/licenses/by/2.5/se/> .

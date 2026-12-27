@@ -24,7 +24,7 @@ saying:de-wind-kumt-her-wo-use-27a7b4
     :hasPrimarySource source:wander-1880-v5 ;
     :hasTopic "wind"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:de-wind-kumt-her-wo-use-27a7b4-a20440 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

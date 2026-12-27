@@ -24,7 +24,7 @@ saying:im-juli-zieh-die-kleider-aus-5a0beb
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:im-juli-zieh-die-kleider-aus-5a0beb-a13366 ,
         attestation:im-juli-zieh-die-kleider-aus-5a0beb-a19741 ;

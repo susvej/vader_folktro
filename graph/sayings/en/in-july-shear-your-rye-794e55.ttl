@@ -24,7 +24,7 @@ saying:in-july-shear-your-rye-794e55
     :hasPrimarySource source:inwards-1898 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:in-july-shear-your-rye-794e55-a05896 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

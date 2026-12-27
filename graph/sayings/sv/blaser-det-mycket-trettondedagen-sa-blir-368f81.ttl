@@ -23,7 +23,7 @@ saying:blaser-det-mycket-trettondedagen-sa-blir-368f81
     :observable true ;
     :calendarDay "--01-06"^^xsd:gMonthDay ;
     :dayName "Trettondedag jul"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:blaser-det-mycket-trettondedagen-sa-blir-368f81-a09274 ,
         attestation:blaser-det-mycket-trettondedagen-sa-blir-368f81-a09456 ;

@@ -24,7 +24,7 @@ saying:en-hiver-au-lit-ou-aupres-5bbc2d
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:en-hiver-au-lit-ou-aupres-5bbc2d-a13907 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

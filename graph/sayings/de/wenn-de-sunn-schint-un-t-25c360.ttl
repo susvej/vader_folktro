@@ -24,7 +24,7 @@ saying:wenn-de-sunn-schint-un-t-25c360
     :hasPrimarySource source:wander-1876-v4 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-de-sunn-schint-un-t-25c360-a17277 ;
     dct:license <http://creativecommons.org/publicdomain/zero/1.0/> .

@@ -24,7 +24,7 @@ saying:wenn-s-regnet-und-die-sonne-66224f
     :hasPrimarySource source:reinsberg-1864 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-regnet-und-die-sonne-66224f-a12420 ,
         attestation:wenn-s-regnet-und-die-sonne-66224f-a17052 ,

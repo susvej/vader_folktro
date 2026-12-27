@@ -21,7 +21,7 @@ saying:vad-vadret-betraffar-for-sadden-far-eb271c
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:vad-vadret-betraffar-for-sadden-far-eb271c-a09545 ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> .

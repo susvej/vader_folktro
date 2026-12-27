@@ -24,7 +24,7 @@ saying:fallt-regen-bei-sonnenschein-so-buttert-d1fab9
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "rain"@en ;
     :observable true ;
-    :hasTestabilityClass testability:observation ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:fallt-regen-bei-sonnenschein-so-buttert-d1fab9-a11842 ,
         attestation:fallt-regen-bei-sonnenschein-so-buttert-d1fab9-a12417 ,

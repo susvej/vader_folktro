@@ -24,7 +24,7 @@ saying:thau-im-august-ist-ungesund-drum-ea10c4
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "weather signs"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:thau-im-august-ist-ungesund-drum-ea10c4-a11276 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

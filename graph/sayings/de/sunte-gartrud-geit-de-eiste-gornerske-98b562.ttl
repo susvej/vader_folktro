@@ -26,7 +26,7 @@ saying:sunte-gartrud-geit-de-eiste-gornerske-98b562
     :observable false ;
     :calendarDay "--03-17"^^xsd:gMonthDay ;
     :dayName "Gertrud"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:sunte-gartrud-geit-de-eiste-gornerske-98b562-a10966 ,
         attestation:sunte-gartrud-geit-de-eiste-gornerske-98b562-a12984 ,

@@ -24,7 +24,7 @@ saying:im-juli-die-schnitter-auf-s-7f952b
     :hasPrimarySource source:mueldener-1880 ;
     :hasTopic "harvest"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:im-juli-die-schnitter-auf-s-7f952b-a11225 ;
     dct:license <http://rightsstatements.org/vocab/NoC-NC/1.0/> .

@@ -26,7 +26,7 @@ saying:the-michaelmas-moon-rises-nine-nights-d20036
     :observable true ;
     :calendarDay "--09-29"^^xsd:gMonthDay ;
     :dayName "Mickelsmäss"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:the-michaelmas-moon-rises-nine-nights-d20036-a14750 ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> .

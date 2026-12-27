@@ -24,7 +24,7 @@ saying:till-april-s-dead-change-not-3f6188
     :hasPrimarySource source:garriott-1903 ;
     :hasTopic "seasons"@en ;
     :observable false ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:till-april-s-dead-change-not-3f6188-a03388 ,
         attestation:till-april-s-dead-change-not-3f6188-a05731 ;

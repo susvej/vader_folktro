@@ -25,7 +25,7 @@ saying:wenn-s-am-pfingstsonntag-regnet-so-0631ec
     :hasTopic "rain"@en ;
     :observable true ;
     :dayName "Pingstdagen"@sv ;
-    :hasTestabilityClass testability:historical-data ;
+    :hasTestabilityClass testability:not-testable ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:wenn-s-am-pfingstsonntag-regnet-so-0631ec-a11775 ,
         attestation:wenn-s-am-pfingstsonntag-regnet-so-0631ec-a13238 ;
