@@ -10,6 +10,8 @@ import pytest
 
 from vaderlore import import_verdicts as iv
 from vaderlore import owntests as o
+from vaderlore.graph import GRAPH_DIR
+from vaderlore.site import Config, Site
 
 RULES = {"normal_years": 30, "rain_day_mm": 0.1, "alpha": 0.05, "min_effect": 0.10, "max_top": 0.15,
          "early_to": 1900, "late_from": 1961}
@@ -168,3 +170,17 @@ def test_a_result_that_depends_on_a_choice_says_so():
     weak = run.variants[1].summary
     run.variants[1].summary = dataclasses.replace(weak, low=-0.1, high=0.1)
     assert "innehåller noll): S." in o.verdict_texts(run, RULES, "Uppsala", 1)["uncertainty"]
+
+
+# --- the test page (FR-TST-07, NFR-RIG-01), on the committed graph ------------------------------
+
+def test_a_test_page_shows_claim_method_result_data_and_script(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    assert sorted(site.tested()) == ["anders", "februari-mars", "kall-vinter", "sjusovare"]
+    html = site.test_page("sjusovare")
+    for part in ("Ordagrant", "Testbart", "Metod", "Holms metod", "95 % intervall", "4 test", "1836–2025",
+                 "version 2026-12-24", 'href="/data/derived/own-tests/sjusovare.csv"', "/blob/",
+                 "Regnmängd i stället för antal regndagar"):
+        assert part in html, part
+    _, verdict, saying = site.tested()["sjusovare"]
+    assert 'href="/test/sjusovare"' in site.saying_page(saying)

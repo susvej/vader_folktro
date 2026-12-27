@@ -467,7 +467,7 @@ def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawIn
             "    a sosa:Procedure , prov:Plan ;",
             f"    rdfs:label {_lang(t['title'], 'sv')} ;",
             f"    rdfs:comment {_lang(t['testable_claim'], 'sv')} ;",
-            f"    dct:description {_lang(method_text(rules, len(runs)), 'sv')} .",
+            f"    dct:description {_lang(method_text(definitions["rules"], len(runs)), 'sv')} .",
         ]
         raw = raws[definitions["series"][run.main.series]["dataset"]]
         slug = f"own-test-{t['id']}"

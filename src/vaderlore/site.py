@@ -560,9 +560,11 @@ class Site:
         def number(node: Node, pred: URIRef) -> float:
             return float(g.value(node, pred).toPython())
 
+        def decimal(x: float) -> str:  # one decimal, as stored
+            return f"{abs(x):.1f}".replace(".", ",")
+
         def points(x: float) -> str:
-            sign = "+" if round(x) > 0 else "−" if round(x) < 0 else ""
-            return f"{sign}{abs(round(x))}"
+            return ("+" if x > 0 else "−" if x < 0 else "") + decimal(x)
 
         def order(node: Node) -> tuple:
             variant = str(g.value(node, v.testVariant))
@@ -579,8 +581,8 @@ class Site:
                 f"{begin}–{end}",
                 str(int(number(node, v.sampleSize))),
                 str(int(number(node, v.signYears))),
-                f"{number(node, v.rateWithSign):.0f} %",
-                f"{number(node, v.rateWithoutSign):.0f} %",
+                f"{decimal(number(node, v.rateWithSign))} %",
+                f"{decimal(number(node, v.rateWithoutSign))} %",
                 points(float(g.value(g.value(node, SOSA.hasResult), QUDT.numericValue).toPython())),
                 f"{points(number(node, v.intervalLow))} till {points(number(node, v.intervalHigh))}",
                 "under 0,001" if p < 0.001 else f"{p:.3f}".replace(".", ","),
