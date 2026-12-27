@@ -218,11 +218,13 @@ uv run vaderlore-site --out DIR  # or another directory
 
 The builder loads the graph and runs the same check as `vaderlore-check`; if the graph
 fails, it prints the problems, exits 1 and writes nothing. Otherwise it writes plain
-HTML with no scripts and no third-party resources:
+HTML with one script of its own and no third-party resources:
 
 | Path | Page |
 |---|---|
-| `index.html` | Home: links to every saying and event |
+| `index.html` | Start page: Dagens ordspråk with a guess and a reveal, and the day's history item. Holds every scheduled day and 90 fallback sayings, all hidden |
+| `today.js` | Shows the block for the visitor's own date; stores and sends nothing |
+| `alla/index.html` | Links to every saying and event |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
 | `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
 | `om-sajten/index.html` | Om sajten / Källor: every source with its licence, and SMHI's *Kuriosa om väder* as precedent |

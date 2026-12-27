@@ -218,8 +218,13 @@ def test_every_page_has_the_corrections_link(site):
 # --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------
 
 def test_no_scripts_or_third_party_resources(site):
+    """The only script is the site's own ``today.js``, on the start page (story 7.3)."""
+    own = '<script src="/today.js" defer></script>'
     for page in html_pages(site):
         content = read(page)
+        if page == site / "index.html":
+            assert content.count(own) == 1
+            content = content.replace(own, "")
         assert "<script" not in content.lower(), page
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
@@ -339,7 +344,7 @@ def test_swedish_name_uses_folktro_not_lore(site, small_graph):
     loaded = load(small_graph, small_graph / "shapes")
     s = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL))
     shell = s.page("x", f"T – {SITE_NAME}", "")
-    fixed = shell + s.home_page().split("<section>")[0] + s.not_found_page()
+    fixed = shell + s.home_page().split("<article")[0] + s.all_page().split("<section>")[0] + s.not_found_page()
     assert "lore" not in fixed.lower().replace("vaderlore", "")
     for page in html_pages(site):
         content = read(page)

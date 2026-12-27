@@ -38,3 +38,7 @@
 - source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-website-experience/tickets/story-a-static-year-schedule-is-proposed-and-the-builder-chooses-it-plan.md`
   summary: The lookup's fallback saying can be tied to a month, season or movable feast, not undated.
   evidence: `fallback_sayings` sees only `:calendarDay` and `:dayName`; about 600 of the observable Swedish sayings it can pick are month, season or movable in unique-sayings.jsonl.
+
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-website-experience/tickets/story-the-start-page-shows-dagens-ordsprak-with-click-to-reveal-and-the-daily-history-item-plan.md`
+  summary: The start page's reveal does not show story 4.5's mark "Spritt överallt, men stämmer inte"; a marked variant says "Vi har inte prövat det här ännu" and only links to the assessed variant.
+  evidence: `Site.answer` reads only the saying's own verdicts; `Site.stories_of` holds the mark and is used by saying pages alone. No January 2027 saying is marked; later months and fallback sayings may be.
