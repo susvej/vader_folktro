@@ -8,8 +8,9 @@ fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
 * ``om-sajten/index.html``, the "Om sajten" page, and ``kallor/index.html``, the
   "Källor" page listing every source and dataset with its licence (FR-WEB-08);
 * ``index.html``, the start page: Dagens ordspråk and the day's history item (FR-WEB-01,
-  FR-WEB-02), with ``today.js``, the one script, which shows the visitor's date;
-* ``alla/index.html``, every saying and event;
+  FR-WEB-02), with ``today.js``, which shows the visitor's date;
+* ``alla/index.html``, every saying and event, with ``filter.js``, the filter panel for
+  the sayings;
 * ``404.html`` and ``site.css``.
 
 Every page is in Swedish (``<html lang="sv">``, NFR-LANG-01), shows its sources and
@@ -38,6 +39,7 @@ from rdflib.namespace import DCTERMS, PROV, SKOS
 from rdflib.term import Node
 
 from vaderlore.check import check_graph
+from vaderlore.daynames import is_weekday
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab,
                              assessed_by_motif, assessed_mates)
@@ -49,9 +51,10 @@ DEFAULT_OUT = REPO_ROOT / "site"
 DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
+FILTER_FILE = Path(__file__).with_name("filter.js")
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
-# No third-party resources: only the site's own CSS and, on the start page, its own script.
+# No third-party resources: only the site's own CSS and, on two pages, its own scripts.
 # (frame-ancestors is ignored in a meta tag, so it is left out.)
 CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
@@ -87,6 +90,16 @@ LANGUAGE_NAMES = {
 
 MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti",
           "september", "oktober", "november", "december"]
+# Swedish names of the topics the importer writes (``TOPICS`` in import_sayings.py), for
+# the filter on "Alla ordspråk".
+TOPIC_LABELS = {
+    "animals": "Djur", "calendar days": "Märkesdagar", "clouds and sky": "Moln och himmel",
+    "drought": "Värme och torka", "frost": "Frost och kyla", "harvest": "Skörd och gröda",
+    "plants": "Växter", "rain": "Regn", "red sky at evening": "Aftonrodnad",
+    "red sky at morning": "Morgonrodnad", "seasons": "Årstider", "snow": "Snö",
+    "sun, moon and stars": "Sol, måne och stjärnor", "thunder": "Åska",
+    "weather signs": "Vädertecken", "wind": "Vind",
+}
 # How many sayings on the same topic a page lists before it says how many more there are.
 RELATED_SAYINGS = 12
 # The guesses offered on the start page: the verdict scale without "Kan ej avgöras".
@@ -190,6 +203,11 @@ def licence_label(iri: Node) -> str:
 
 def licence_html(iri: Node) -> str:
     return external_link(iri, e(licence_label(iri)))
+
+
+def _swedish_order(name: str) -> str:
+    """A sort key in Swedish alphabetical order: å, ä and ö after z."""
+    return name.casefold().translate(str.maketrans("åäö", "{|}"))
 
 
 def language_name(code: str) -> str:
@@ -955,10 +973,7 @@ class Site:
     # everything, about and 404
 
     def all_page(self) -> str:
-        sayings = []
-        for s in self.sayings:
-            langs = sorted({t.language for t in self.g.objects(s, self.v.hasText) if isinstance(t, Literal) and t.language})
-            sayings.append(f"{self.link(s)} <span class=\"meta\">({e(', '.join(language_name(x) for x in langs))})</span>")
+        panel, lines = self.filtered_sayings()
         events = []
         for ev in self.events:
             precision = self.g.value(ev, self.v.hasDatePrecision)
@@ -969,10 +984,96 @@ class Site:
             "<h1>Alla ordspråk och händelser</h1>\n"
             "<p>Väderspråk och bondepraktika prövade mot källor och mätningar, och väder som "
             "ändrade historien. Sajten byggs upp steg för steg.</p>\n"
-            + self.section("Ordspråk", self.ul(sayings))
+            + self.section("Ordspråk", panel + lines)
             + self.section("Händelser", self.ul(events))
+            + '<script src="/filter.js" defer></script>\n'
         )
         return self.page("alla", f"Alla ordspråk och händelser – {SITE_NAME}", body)
+
+    def filtered_sayings(self) -> tuple[str, str]:
+        """The filter panel and the list of every saying on "Alla ordspråk". Each line carries
+        what it can be filtered on as ``data-`` attributes; ``filter.js`` shows the panel,
+        which is hidden without it, and hides the lines that do not match."""
+        g, v = self.g, self.v
+        sources_of: dict[Node, set[Node]] = {}
+        for att, saying in g.subject_objects(v.attests):
+            sources_of.setdefault(saying, set()).update(g.objects(att, v.hasSource))
+        facets = []  # per saying: the values it has, by filter
+        for s in self.sayings:
+            wordings = sorted(o for o in g.objects(s, v.hasText) if isinstance(o, Literal))
+            day = g.value(s, v.calendarDay)
+            shown = _pick(g, s, v.hasText)
+            facets.append({
+                "t": {str(t) for t in g.objects(s, v.hasTopic)},
+                "d": str(day)[2:].replace("-", "") if day is not None else "",
+                "n": {str(n) for n in _swedish(g, s, v.dayName) if not is_weekday(str(n))},
+                "k": sources_of.get(s, set()) | set(g.objects(s, v.hasPrimarySource)),
+                "l": {t.language for t in wordings if t.language},
+                # The link shows one wording; search the others and the translation too.
+                "x": " ".join([str(t) for t in wordings if t != shown] + [str(t) for t in _swedish(g, s, v.swedishText)]),
+            })
+
+        def options(key: str, name) -> tuple[list[tuple[int, str, int]], dict]:
+            """(number, name, count) of every value of filter ``key``, by name, and the
+            number of each value."""
+            counts: dict = {}
+            for f in facets:
+                for value in f[key]:
+                    counts[value] = counts.get(value, 0) + 1
+            ordered = sorted(counts, key=lambda x: (_swedish_order(name(x)), str(x)))
+            return ([(i, name(x), counts[x]) for i, x in enumerate(ordered)],
+                    {x: i for i, x in enumerate(ordered)})
+
+        def source_name(source: Node) -> str:
+            lit = _pick(g, source, SKOS.prefLabel, RDFS.label, v.hasTitle)
+            return str(lit) if lit is not None else str(source).rsplit("/", 1)[-1]
+
+        topics, topic_number = options("t", lambda t: TOPIC_LABELS.get(t, t))
+        names, name_number = options("n", str)
+        sources, source_number = options("k", source_name)
+        # Languages keep their code as the value: two codes may share a Swedish name.
+        languages, language_number = options("l", language_name)
+        language_choices = [(code, f"{name} ({n})")
+                            for (_, name, n), code in zip(languages, language_number)]
+
+        lines = []
+        for s, f in zip(self.sayings, facets):
+            attrs = [("t", " ".join(str(i) for i in sorted(topic_number[x] for x in f["t"]))),
+                     ("d", f["d"]),
+                     ("n", " ".join(str(i) for i in sorted(name_number[x] for x in f["n"]))),
+                     ("k", " ".join(str(i) for i in sorted(source_number[x] for x in f["k"]))),
+                     ("l", " ".join(sorted(f["l"]))),
+                     ("x", f["x"])]
+            data = "".join(f' data-{key}="{e(value)}"' for key, value in attrs if value)
+            meta = e(", ".join(language_name(x) for x in sorted(f["l"])))
+            lines.append(f'<li{data}>{self.link(s)} <span class="meta">({meta})</span></li>\n')
+
+        def select(key: str, heading: str, choices: list[tuple[str, str]]) -> str:
+            found = "".join(f'<option value="{e(value)}">{e(shown)}</option>\n' for value, shown in choices)
+            return (f'<p><label for="filter-{key}">{e(heading)}</label>\n<select id="filter-{key}">\n'
+                    f'<option value="">Alla</option>\n{found}</select></p>\n')
+
+        boxes = "".join(f'<label><input type="checkbox" name="filter-t" value="{i}"> {e(name)} ({n})</label>\n'
+                        for i, name, n in topics)
+        panel = (
+            '<div id="filter" class="filter" hidden>\n'
+            f'<fieldset>\n<legend>Ämne (ett eller flera)</legend>\n{boxes}</fieldset>\n'
+            '<div class="filter-fields">\n'
+            '<p><label for="filter-q">Sök i ordalydelse och översättning</label>\n'
+            '<input type="search" id="filter-q"></p>\n'
+            + select("m", "Månad", [(f"{i:02d}", name) for i, name in enumerate(MONTHS, 1)])
+            + select("d", "Dag", [(f"{i:02d}", str(i)) for i in range(1, 32)])
+            + select("n", "Helgdag eller namnsdag", [(str(i), f"{name} ({n})") for i, name, n in names])
+            + select("k", "Källa", [(str(i), f"{name} ({n})") for i, name, n in sources])
+            + select("l", "Språk", language_choices)
+            + "</div>\n"
+            '<p class="meta">Månad och dag gäller de ordspråk som hör till en bestämd dag.</p>\n'
+            '<p><button type="button" id="filter-clear">Rensa</button></p>\n'
+            '<p id="filter-count" role="status"></p>\n</div>\n'
+        )
+        if not lines:
+            return "", ""  # no sayings: no panel, and all_page leaves the section out
+        return panel, "<ul id=\"sayings\">\n" + "".join(lines) + "</ul>\n"
 
     def about_page(self) -> str:
         body = (
@@ -983,7 +1084,8 @@ class Site:
             "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
             "<p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har "
             "ett litet eget skript som bara läser dagens datum i din webbläsare för att visa dagens "
-            "ordspråk. Det sparar och skickar ingenting, och din gissning stannar på sidan. "
+            "ordspråk, och sidan Alla ordspråk ett som filtrerar listan. De sparar och skickar "
+            "ingenting, och din gissning och dina val stannar på sidan. "
             "Den ligger på GitHub Pages: GitHub (USA) för vanliga serverloggar med besökarnas "
             "IP-adresser, som vi själva inte ser. Innehållet hålls som öppna filer i ett "
             'publikt git-arkiv, <a href="https://github.com/susvej/vader_folktro">'
@@ -1067,6 +1169,7 @@ class Site:
         files = {path: content.encode("utf-8") for path, content in out.items()}
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files["filter.js"] = FILTER_FILE.read_bytes().replace(b"\r\n", b"\n")
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
         return dict(sorted(files.items()))
 

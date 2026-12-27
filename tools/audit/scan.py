@@ -100,6 +100,8 @@ def check_tags(rel: str, page: str) -> list[str]:
             continue
         if tag == '<script src="/today.js" defer>' and rel == "index.html":
             continue
+        if tag == '<script src="/filter.js" defer>' and rel == "alla/index.html":
+            continue
         out.append(f"loads or embeds: {tag}")
     return out
 
