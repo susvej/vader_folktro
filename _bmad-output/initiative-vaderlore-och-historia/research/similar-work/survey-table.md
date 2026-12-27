@@ -107,3 +107,16 @@ Not read: Freier (1992), Dolan (1988), Forrester (1957/1981), Allaby (2002) and 
 - Confirmed T1: 16. Of these, G4 is provisional, and only SV1, E3, E6, E7 and G7 give their verdicts on a data basis.
 - Confirmed T2: 7.
 - Confirmed T3: 20.
+
+## Story 4.6: works found by the search of the scheduled sayings
+
+Found and read on 2026-12-27. The tiers are **proposed** by Claude and not confirmed: nothing from these works is in the graph until a person confirms the tier on the review page.
+
+| # | Name | URL | Lang | Type | What it does · dominant basis | Proposed tier · reason | Confirmed by | May cite / link | Must not copy |
+|---|---|---|---|---|---|---|---|---|---|
+| E21 | The Irish Times, Brendan McWilliams, "No storm blame for equinoxes", 21 Sep 1996 | https://www.irishtimes.com/news/no-storm-blame-for-equinoxes-1.88103 | en | newspaper column | Gales are most frequent in midwinter, not at the equinoxes. **Citation** of statistics and station counts. | **T3**: a newspaper column. | not confirmed | Link, cite, paraphrase. | Text, photos |
+| G10 | wetter.com, Bettina Harter, "Bauernregeln März", updated 14 Jan 2026 | https://www.wetter.com/magazin/bauernregeln-maerz-fakt-oder-fake_aid_5e50f2835d5be7069702c9ad.html | de | popular site | Judges March rules, several with figures. **Assertion**, data not shown. | **T3**: a popular weather site. | not confirmed | Link, cite, paraphrase. | Text, photos |
+| G11 | Donnerwetter.de, Bauernregeln for February and March (Michael Klein and the editors), 2025 and 2026 | https://www.donnerwetter.de/bauernregeln/bauernregeln-im-maerz_cid_5505.html | de | popular site | Judges rules against "long records". **Assertion**, data not shown. | **T3**: a commercial weather site. | not confirmed | Link, cite, paraphrase. | Text, photos |
+| G12 | daswetter.com (Meteored), Johannes Habermehl, test of the twelve nights, 22 Dec 2026 | https://www.daswetter.com/nachrichten/vorhersage/diese-12-nachte-sollen-das-wetter-2027-verraten-fur-juni-und-juli-sieht-es-jetzt-schon-finster-aus.html | de | popular site | Twelve nights against months at 11 German stations since 1951: just over half right. **Data**, described, not published. | **T3**: a journalist's analysis on a popular weather site. | not confirmed | Link, cite, paraphrase. | Text, photos |
+| G8 | NABU, "Die Schwalben bringen den Frühling", press release, 31 Mar 2026 | https://www.nabu.de/presse/pressemitteilungen/die-schwalben-bringen-den-fruehling | de | press release | When barn swallows arrive in Germany. **Observation**, no series shown. | **T2**: a national nature conservation association writing about its own field; not a test of any saying. | not confirmed | Link, cite, paraphrase. | Text, photos |
+| G9 | wetter.de, "Bauernregeln" for January, February and March (undated, no author) | https://www.wetter.de/bauernregeln/januar.html | de | popular site | Many rules judged against "long weather records". **Assertion with figures**, data not shown. | **T3**: a popular weather site; no author, period or station. | not confirmed | Link, cite, paraphrase. | Text, photos |

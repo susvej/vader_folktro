@@ -16,11 +16,12 @@ from pathlib import Path
 
 from rdflib import RDF, URIRef
 
-from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, assessed_by_motif, assessed_mates, load,
+from vaderlore.graph import (GRAPH_DIR, LoadedGraph, assessed_by_motif, assessed_mates, load,
                              verdicts_of, vocab)
+from vaderlore.import_verdicts import RESEARCH_DIR
 
 SURVEY_DATE = "2026-12-23"
-SEARCHED = REPO_ROOT / "research" / "similar-work" / "searched.jsonl"
+SEARCHED = RESEARCH_DIR / "searched.jsonl"
 
 
 def outcomes(loaded: LoadedGraph) -> dict[URIRef, str]:

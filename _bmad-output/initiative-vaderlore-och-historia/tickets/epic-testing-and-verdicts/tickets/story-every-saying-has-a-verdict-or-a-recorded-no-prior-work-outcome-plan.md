@@ -74,7 +74,7 @@ context:
 - [x] `check.py`, `site.py` -- missing and stale outcome rules; the no-prior-work line on the page
 - [x] `tools/verdict-matching/` -- `bge-m3` proposals for the mapped and `no-saying` external findings against sayings not yet assessed; Gemini judges; pilot on known mappings first and report found and missed
 - [x] `research/similar-work/search-pilot.md` -- about 10 assessed sayings, searched blind by Gemini (Google search) and by Claude; report known sources found, new ones, unsupported citations; the owner chooses the searcher
-- [ ] `research/similar-work/` -- search the 64; new works into `survey-table.md` with proposed tier; findings, and our verdict with Ordagrant, Testbart, uncertainty, into `verdicts-mapped.jsonl`
+- [x] `research/similar-work/` -- search the 64; new works into `survey-table.md` with proposed tier; findings, and our verdict with Ordagrant, Testbart, uncertainty, into `verdicts-mapped.jsonl`
 - [ ] `tools/verdict-matching/review.py` -- owner page to confirm matches and tiers; only confirmed rows go to the importer
 - [ ] first-pass group A -- class `not-testable` through the saying importer
 - [ ] `tests/` -- matrix rows
@@ -89,6 +89,8 @@ context:
 - Search pilot run before approval at the owner's request (2026-12-26): Gemini 8 of 32 citations verified, Claude 30 of 30; see `research/similar-work/search-pilot.md`. The owner chose Claude.
 
 - Matching (2026-12-27): pilot on 86 known claim-saying pairs: bge-m3 top 60 found 66, Gemini kept 55 of them; catch-all rows (E3, E4, E5, E9, E21, F14, F21, F23, F24, F25, F27) left out. 188 proposals on 157 sayings in `research/similar-work/match-proposals.jsonl`, for the owner to confirm.
+
+- Search of the 64 (2026-12-27): 13 have prior work, 51 none; results in `research/similar-work/searched.jsonl`. Searched by theme, not one query per saying. The findings and our drafts are in `verdicts-mapped.jsonl` with status `proposed`, which the importer skips until a person confirms them on the review page; six new works are in `survey-table.md` with unconfirmed tiers.
 
 ## Plan Change Log
 
