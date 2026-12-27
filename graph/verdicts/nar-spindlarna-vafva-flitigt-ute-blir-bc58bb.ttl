@@ -23,7 +23,7 @@ saying:nar-spindlarna-vafva-flitigt-ute-blir-bc58bb
         verdict:nar-spindlarna-vafva-flitigt-ute-blir-bc58bb-c36-n2 ,
         verdict:nar-spindlarna-vafva-flitigt-ute-blir-bc58bb-c36-n5 ;
     :literalClaim "När spindlarna spinner flitigt utomhus blir det vackert väder."@sv ;
-    :testableClaim "Dagar med mycket nyspunna spindelnät utomhus följs inte oftare av uppehållsväder nästa dygn än dagar med få nät, när man tar hänsyn till vädret samma dag."@sv .
+    :testableClaim "Dagar med mycket nyspunna spindelnät utomhus följs oftare av uppehållsväder nästa dygn än dagar med få nät, när man tar hänsyn till vädret samma dag."@sv .
 
 
 # Our verdict, resting on the external verdicts below (FR-TST-03).

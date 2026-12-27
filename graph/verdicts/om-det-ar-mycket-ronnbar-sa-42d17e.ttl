@@ -24,7 +24,7 @@ saying:om-det-ar-mycket-ronnbar-sa-42d17e
         verdict:om-det-ar-mycket-ronnbar-sa-42d17e-c39-n5 ,
         verdict:om-det-ar-mycket-ronnbar-sa-42d17e-c40-n4 ;
     :literalClaim "Ett år med mycket rönnbär följs av en snörik vinter."@sv ;
-    :testableClaim "Vintrar efter höstar med riklig rönnbärsskörd har inte mer snö (snödjup eller antal snödagar) än vintrar efter höstar med liten skörd."@sv .
+    :testableClaim "Vintrar efter höstar med riklig rönnbärsskörd har mer snö (snödjup eller antal snödagar) än vintrar efter höstar med liten skörd."@sv .
 
 
 # Our verdict, resting on the external verdicts below (FR-TST-03).

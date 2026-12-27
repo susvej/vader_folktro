@@ -330,7 +330,8 @@ def write_jsonl(path: Path, records: list[dict]) -> Path:
 def run_importer(tmp_path: Path, records: list[dict]) -> int:
     graph_dir = tmp_path / "graph" if (tmp_path / "graph").is_dir() else mini_graph(tmp_path)
     jsonl = write_jsonl(tmp_path / "mapped.jsonl", records)
-    return iv.main(["--input", str(jsonl), "--graph", str(graph_dir)])
+    stories = write_jsonl(tmp_path / "stories.jsonl", [])  # story 4.5 entries: none here
+    return iv.main(["--input", str(jsonl), "--graph", str(graph_dir), "--stories", str(stories)])
 
 
 def test_importer_writes_verdicts_and_sources_deterministically(tmp_path):
@@ -380,8 +381,11 @@ def test_importer_removes_its_stale_files_and_keeps_others(tmp_path):
 
 def test_importer_output_matches_the_graph(tmp_path):
     """The verdict and source files in graph/ are what the importer writes now."""
-    plan = iv.build(iv.read_records(iv.DEFAULT_INPUT), iv.read_survey(iv.DEFAULT_SURVEY),
+    records = iv.read_records(iv.DEFAULT_INPUT)
+    plan = iv.build(records, iv.read_survey(iv.DEFAULT_SURVEY),
                     iv.known_sayings(GRAPH_DIR), iv.read_accessed(iv.DEFAULT_VERDICT_TABLE))
+    plan.files.update(iv.build_stories(iv.read_records(iv.DEFAULT_STORIES), records, GRAPH_DIR))
+    assert {f for f in plan.files if f.startswith("stories/")} == {f"stories/{p.name}" for p in (GRAPH_DIR / "stories").glob("*.ttl")}
     for rel, content in plan.files.items():
         assert (GRAPH_DIR / rel).read_text(encoding="utf-8") == content.rstrip("\n") + "\n", rel
     assert len([f for f in plan.files if f.startswith("verdicts/")]) == 78

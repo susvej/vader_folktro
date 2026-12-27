@@ -30,7 +30,7 @@
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
     rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2), motif kinds and contradicting motifs (story 3.6); uncertainty, a comment, a review marker and agreement with external verdicts on verdicts (story 4.1); the slots of the static year schedule (story 7.2)."@en ;
-    owl:versionInfo "0.10.0 (story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy and :hasSayingComment added; 0.9.0 story 3.8, 2026-12-26: :broaderMotif added for parent motifs; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    owl:versionInfo "0.11.0 (story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy and :hasSayingComment added; 0.10.0 story 4.5, 2026-12-26: :WidespreadStory, :storyMotif, :testedSaying, :storyMember and :anecdote added; 0.9.0 story 3.8, 2026-12-26: :broaderMotif added for parent motifs; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -598,6 +598,48 @@
     rdfs:range rdf:langString ;
     rdfs:label "bearbetning"@sv , "processing note"@en ;
     rdfs:comment "A statement that the data has been processed and how, as the licence requires (\"ange om du har ändrat i licensmaterialet\", NFR-LIC-03)."@en .
+
+
+# ---------------------------------------------------------------------------------------
+# "Spread everywhere, yet not true" (story 4.5: FR-CNT-08, INV-1)
+#
+# The mark rests on our own verdict Stämmer inte on one saying; the story names the other
+# sayings of the same motif that make that claim. No verdict is copied to them.
+# ---------------------------------------------------------------------------------------
+
+:WidespreadStory
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Spritt men stämmer inte"@sv , "Spread everywhere, yet not true"@en ;
+    rdfs:comment "A story about one motif whose sayings are found in at least three languages although our verdict on the claim is Stämmer inte (FR-CNT-08)."@en .
+
+:storyMotif
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :WidespreadStory ;
+    rdfs:range :Motif ;
+    rdfs:label "berättelsens motiv"@sv , "story motif"@en ;
+    rdfs:comment "The motif the story is about. Never a parent motif: a verdict does not carry over one."@en .
+
+:testedSaying
+    a owl:ObjectProperty , owl:FunctionalProperty ;
+    rdfs:domain :WidespreadStory ;
+    rdfs:range :Saying ;
+    rdfs:label "prövat ordspråk"@sv , "tested saying"@en ;
+    rdfs:comment "The member saying that carries our verdict Stämmer inte, on which the story rests (INV-1)."@en .
+
+:storyMember
+    a owl:ObjectProperty ;
+    rdfs:domain :WidespreadStory ;
+    rdfs:range :Saying ;
+    rdfs:label "märkt ordspråk"@sv , "marked saying"@en ;
+    rdfs:comment "A saying that carries the mark: a member of the motif that makes the claim our verdict rejects. It includes the tested saying."@en .
+
+:anecdote
+    a owl:DatatypeProperty ;
+    rdfs:domain :WidespreadStory ;
+    rdfs:range rdf:langString ;
+    rdfs:label "anekdot"@sv , "anecdote"@en ;
+    rdfs:comment "A short Swedish anecdote about the sayings, holding nothing the graph does not source."@en .
 
 # ---------------------------------------------------------------------------------------
 # The static year schedule (FR-CNT-10, epic 7 story 2)

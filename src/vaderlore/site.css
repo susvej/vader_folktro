@@ -69,6 +69,10 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--
 p.translation { font-size: 1.15rem; margin: -0.5rem 0 1rem; }
 .motif, .contradicts { font-weight: 600; margin: 1rem 0 0.25rem; }
 .family { font-weight: 700; margin: 1.5rem 0 0.25rem; }
+.widespread { background: var(--accent); padding: 0.25rem 1rem 0.75rem; border-left: 4px solid var(--link); margin: 1.5rem 0; }
+.widespread h2 { margin-top: 0.5rem; }
+.anecdote { font-size: 1.15rem; }
+summary { cursor: pointer; padding: 0.35rem 0; font-weight: 600; }
 
 dl { display: grid; grid-template-columns: minmax(7rem, max-content) 1fr; gap: 0.35rem 1rem; margin: 0.75rem 0; }
 dt { font-weight: 600; }

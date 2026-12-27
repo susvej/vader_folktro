@@ -21,7 +21,7 @@ saying:om-katten-slickade-tassen-och-tog-c0c46c
     :hasTruthVerdict verdict:om-katten-slickade-tassen-och-tog-c0c46c-vaderlore ,
         verdict:om-katten-slickade-tassen-och-tog-c0c46c-c37-n5 ;
     :literalClaim "Om katten slickar tassen och drar den över örat blir det väderomslag."@sv ;
-    :testableClaim "Dagar då katten tvättar sig över örat följs inte oftare av väderomslag nästa dygn än andra dagar."@sv .
+    :testableClaim "Dagar då katten tvättar sig över örat följs oftare av väderomslag nästa dygn än andra dagar."@sv .
 
 
 # Our verdict, resting on the external verdicts below (FR-TST-03).

@@ -22,7 +22,7 @@ saying:when-cattle-go-out-to-pasture-a9a716
         verdict:when-cattle-go-out-to-pasture-a9a716-c31-e1 ,
         verdict:when-cattle-go-out-to-pasture-a9a716-c31-e2 ;
     :literalClaim "Om korna lägger sig tidigt på dagen när de släppts ut på bete kommer det snart regn."@sv ;
-    :testableClaim "Dagar då betande kor lägger sig tidigt följs inte oftare av regn samma dag än andra dagar."@sv .
+    :testableClaim "Dagar då betande kor lägger sig tidigt följs oftare av regn samma dag än andra dagar."@sv .
 
 
 # Our verdict, resting on the external verdicts below (FR-TST-03).

@@ -16,6 +16,10 @@ cannot state without listing every property or parsing a literal:
 * no event before 1722 carries the evidence type instrumental (FR-HIS-06): the
   Uppsala series, the first instrumental series, starts in 1722. A range or decade
   counts from its start year;
+* every "spread everywhere, yet not true" story (story 4.5, FR-CNT-08) still holds: its
+  motif is not a parent motif, each marked saying is still in it, the tested saying is
+  marked and carries our verdict Stämmer inte, no marked saying has another verdict of
+  ours, and the marked sayings are in at least three languages;
 * a stored month of the schedule has one slot for each of its dates, and no variant
   group appears twice in a year (story 7.2).
 
@@ -38,10 +42,10 @@ from pathlib import Path
 
 from pyshacl import validate
 from rdflib import RDF, XSD, Graph, Literal, Namespace, URIRef
-from rdflib.namespace import DCAT
+from rdflib.namespace import DCAT, PROV
 from rdflib.term import Node
 
-from vaderlore.graph import GRAPH_DIR, LoadedGraph, load, vocab
+from vaderlore.graph import GRAPH_DIR, LoadedGraph, is_parent_motif, load, verdicts_of, vocab
 
 SH = Namespace("http://www.w3.org/ns/shacl#")
 SOSA = Namespace("http://www.w3.org/ns/sosa/")  # derived results (story 5.1)
@@ -253,6 +257,48 @@ def instrumental_problems(data: Graph, base: str | None = None) -> list[Problem]
     return problems
 
 
+def story_problems(data: Graph, base: str | None = None) -> list[Problem]:
+    """Every mark still rests on what it claims (FR-CNT-08, INV-1). Missing or doubled
+    properties are left to the SHACL shapes."""
+    v = vocab(base)
+    ns = str(v)
+    ours_agent = URIRef(ns + "agent/vaderlore")
+    untrue = URIRef(ns + "verdict-value/stammer-inte")
+
+    def our_values(saying: Node) -> set[Node]:
+        return {value for verdict in verdicts_of(data, saying, base)
+                if (verdict, PROV.wasAttributedTo, ours_agent) in data
+                for value in data.objects(verdict, v.hasVerdictValue)}
+
+    problems = []
+    for story in sorted(set(data.subjects(RDF.type, v.WidespreadStory))):
+        def fail(message: str) -> None:
+            problems.append(Problem(_name(data, story), "widespread-story", message))
+
+        motif = data.value(story, v.storyMotif)
+        tested = data.value(story, v.testedSaying)
+        members = sorted(data.objects(story, v.storyMember), key=str)
+        if motif is None or tested is None or not members:
+            continue
+        if is_parent_motif(motif):
+            fail(f"{_name(data, motif)} is a parent motif; a verdict does not carry over it (FR-CNT-08)")
+        languages = set()
+        for saying in members:
+            if (saying, v.hasMotif, motif) not in data:
+                fail(f"{_name(data, saying)} is marked but no longer in {_name(data, motif)}")
+            if our_values(saying) - {untrue}:
+                fail(f"{_name(data, saying)} is marked but has another verdict of ours than Stämmer inte")
+            languages |= {t.language.split("-")[0] for t in data.objects(saying, v.hasText)
+                          if isinstance(t, Literal) and t.language}
+        if tested not in members:
+            fail(f"the tested saying {_name(data, tested)} is not among the marked sayings")
+        if our_values(tested) != {untrue}:
+            fail(f"the tested saying {_name(data, tested)} does not carry our verdict Stämmer inte (INV-1)")
+        if len(languages) < 3:
+            fail(f"the marked sayings are in {len(languages)} languages, need at least 3 (FR-CNT-08)")
+    return problems
+
+
 def schedule_problems(data: Graph, base: str) -> list[Problem]:
     """A stored month has one slot for each of its dates (NFR-OPS-01), and no variant group,
     a saying's motifs or the saying itself, appears twice in a year (FR-CNT-10)."""
@@ -314,6 +360,7 @@ def check_graph(loaded: LoadedGraph) -> list[Problem]:
         + language_tag_problems(loaded.data)
         + event_date_problems(loaded.data, loaded.base)
         + instrumental_problems(loaded.data, loaded.base)
+        + story_problems(loaded.data, loaded.base)
         + schedule_problems(loaded.data, loaded.base)
     )
     return sorted(set(problems))
