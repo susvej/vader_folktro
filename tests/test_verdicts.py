@@ -298,7 +298,8 @@ def test_every_ours_record_rests_on_its_external_verdicts_with_agreement(real_gr
         ours = iri(real_graph, f"verdict/{r['saying']}-vaderlore")
         assert g.value(ours, v.uncertainty) is not None
         assert (ours, PROV.wasAttributedTo, iri(real_graph, "agent/claude")) in g
-        assert g.value(ours, v.reviewedBy) is None
+        reviewer = iri(real_graph, f"agent/{r['reviewed_by']}") if r.get("reviewed_by") else None
+        assert g.value(ours, v.reviewedBy) == reviewer
         for key in r["rests_on"]:
             ext = iri(real_graph, f"verdict/{r['saying']}-{key.lower()}")
             assert (ours, PROV.wasDerivedFrom, ext) in g
