@@ -167,6 +167,7 @@ def unapplied(records: list[dict]) -> list[dict]:
             found = [x["key"] for x in records if x.get("saying") == r["saying"] and x.get("row") == "S46"]
             if found:
                 r |= {"status": "proposed", "rests_on": found}
+                r.pop("reviewed_by", None)
             else:
                 r["rests_on"] = [k for k in r["rests_on"] if k not in added]
     return records
@@ -208,6 +209,8 @@ def apply(records: list[dict], proposals: list[dict], survey_text: str, d: dict)
             ours["rests_on"] = [r["key"] for r in kept] or ours["rests_on"]
             ours["status"] = "ok" if kept else "excluded"
             ours["drafted"] = READ_ON
+            if kept:
+                ours["reviewed_by"] = "susanne"  # the yes on the page approves our draft too
             counts["findings"] += 1 if kept else 0
 
     by_key = {r["key"]: r for r in records if "key" in r}

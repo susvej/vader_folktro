@@ -485,8 +485,10 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
     ours_iri = f"verdict:{saying}-vaderlore"
     out = [HEADER,
            f"# Verdicts on saying:{saying} from spike 1.1 (research/similar-work/verdicts-mapped.jsonl).",
-           "# Our verdict, Ordagrant and Testbart were drafted by Claude and are not yet reviewed by a person",
-           "# (no :reviewedBy). Tiers proposed by Claude and confirmed by the builder (survey-table.md).", "",
+           "# Our verdict, Ordagrant and Testbart were drafted by Claude"
+           + (" and reviewed by a person (:reviewedBy)." if ours and ours.get("reviewed_by")
+              else " and are not yet reviewed by a person"),
+           ("#" if ours and ours.get("reviewed_by") else "# (no :reviewedBy).") + " Tiers proposed by Claude and confirmed by the builder (survey-table.md).", "",
            PREFIXES]
     saying_pairs = [(":hasTruthVerdict", ([ours_iri] if ours else []) + ext_iris)]
     if ours:
@@ -517,6 +519,8 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
             (":hasTruthComment", _text(ours, "comment")),
             ("prov:wasDerivedFrom", ext_iris),
         ] + agree_pairs
+        if reviewer := ours.get("reviewed_by"):  # a person approved the draft on the review page
+            pairs.append((":reviewedBy", f"agent:{reviewer}"))
         out += ["", "# Our verdict, resting on the external verdicts below (FR-TST-03).",
                 statements(ours_iri, pairs)]
     elif agree_pairs:
