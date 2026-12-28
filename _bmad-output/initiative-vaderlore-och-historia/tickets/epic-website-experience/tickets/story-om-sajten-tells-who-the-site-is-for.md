@@ -27,3 +27,4 @@ The owner asked for a new "Om sajten" and approved a draft on 2026-12-28.
 ## Notes
 
 - Decision (2026-12-28): the handwritten page image is published now, although ISOF states no licence.
+- Decision (2026-12-28): the whole site takes the red and gold of this page, replacing the mid-blue header.
