@@ -52,7 +52,7 @@ context: []
 - [ ] `src/vaderlore/diary.py` -- read the zip, filter to diary rows with month, day and a real note, pick up to 3 per date -- one small deterministic module.
 - [ ] `src/vaderlore/site.py`, `site.css` -- render a block "Ur Årstafruns dagbok" in each day's article, including fallback days -- visible wherever the history item is.
 - [ ] `tests/test_diary.py`, `tests/test_site.py` -- cover the matrix rows and determinism.
-- [ ] End of session -- after review, give the owner a ready-to-paste prompt for the next story, 8.1 (backup and tested restore) -- owner asked on 2026-12-28.
+- [ ] End of session -- after review, give the owner a ready-to-paste prompt for story 7.6 (today's weather compared with the past) -- owner asked on 2026-12-28.
 
 **Acceptance Criteria:**
 - WHEN the site is built, every calendar date shall have 2 or 3 notes from different years.
