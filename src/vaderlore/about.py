@@ -322,15 +322,14 @@ ofta utfallet kom de år då tecknet fanns med de år då det inte fanns.</p>
 tecknet kortare har det oftare gått tvärtom. Metod, data och år för år: {links}.</p>
 """
     return f"""<h2>Så har sajten gjorts</h2>
-<p>Susanne har byggt sajten tillsammans med {link("https://claude.com/", "<strong>Claude</strong>")}, en AI-assistent från
-{link("https://www.anthropic.com/", "Anthropic")}. Susanne har bestämt vad sajten ska vara och vad som får stå på den.
+<p>Susanne har byggt sajten tillsammans med {link("https://claude.com/", "<strong>Claude</strong>")} (AI). Susanne har bestämt vad sajten ska vara och vad som får stå på den.
 Claude har skrivit programmen, letat källor och gjort det mesta av läsandet.</p>
 <div class="table-scroll"><table>
 <thead><tr><th scope="col">Arbete</th><th scope="col">Vem</th></tr></thead>
 <tbody>
 <tr><td>Hitta väderordspråken i källorna</td><td>Claude</td></tr>
 <tr><td>Översätta till svenska</td><td>Claude</td></tr>
-<tr><td>Skriva om på dagens svenska och förklara</td><td>mest {link("https://deepmind.google/technologies/gemini/", "Gemini")}, en AI-modell från Google</td></tr>
+<tr><td>Skriva om på dagens svenska och förklara</td><td>mest {link("https://deepmind.google/technologies/gemini/", "Gemini")} (AI)</td></tr>
 <tr><td>Räkna, kontrollera och bygga sidorna</td><td>vanliga program, utan AI</td></tr>
 <tr><td>Bestämma, rensa och stickprovsgranska</td><td>Susanne</td></tr>
 </tbody></table></div>

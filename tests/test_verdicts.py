@@ -208,7 +208,7 @@ def test_red_sky_verdict_shows_its_conditions(site):
 
 @pytest.mark.parametrize("saying", ["the-sky-is-red-matt-16", "himmelen-ar-rod-matt-16"])
 def test_matt_16_our_verdict_shows_it_was_drafted_by_claude(site, saying):
-    assert "<dt>Granskning</dt><dd>utkast av Claude (AI-assistent från Anthropic), ännu inte granskat av en person" in verdicts_block(page(site, saying))
+    assert "<dt>Granskning</dt><dd>utkast av Claude (AI), ännu inte granskat av en person" in verdicts_block(page(site, saying))
 
 
 def test_agreement_counts_only_our_verdict_on_the_same_saying(small_graph):

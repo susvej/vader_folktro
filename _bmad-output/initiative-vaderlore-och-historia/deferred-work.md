@@ -77,8 +77,8 @@
   evidence: apply_own_tests replaces the ours record with the test result, which has no reviewed_by. No tested saying has an approval today. An approval must be tied to the text it approved (quick review, 2026-12-27).
 
 - source_plan: none
-  summary: Call Claude just "Claude" everywhere, without "AI-assistent från Anthropic", which is repeated too much (owner, 2026-12-28; fix after 2027-01-01).
-  evidence: The long form is in the agent label in graph/agents/agents.ttl (sv "Claude (AI-assistent från Anthropic)", en "Claude (AI assistant by Anthropic)"), which saying pages show, in the Om sajten text in src/vaderlore/about.py ("en AI-assistent från Anthropic"), and is expected by tests/test_verdicts.py.
+  summary: Call Claude just "Claude" everywhere, without "AI-assistent från Anthropic", which is repeated too much (owner, 2026-12-28; done the same day as "Claude (AI)", and Gemini as "Gemini (AI)").
+  evidence: The long form was in the agent label in graph/agents/agents.ttl (sv "Claude (AI-assistent från Anthropic)", en "Claude (AI assistant by Anthropic)"), which saying pages show, in the Om sajten text in src/vaderlore/about.py ("en AI-assistent från Anthropic"), and is expected by tests/test_verdicts.py.
 
 - source_plan: none
   summary: Swap the pictures with example sayings on Om sajten every month, each month showing one of the top 12 topics (owner, 2026-12-28; fix after 2027-01-01).
