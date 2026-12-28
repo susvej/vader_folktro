@@ -252,7 +252,7 @@ def test_no_scripts_or_third_party_resources(site):
             content = content.replace(own, "")
         assert "<script" not in content.lower(), page
         # the only image is the site's own logo
-        content = re.sub(r'<img (?:class="logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+">', "", content)
+        content = re.sub(r'<img (?:class="(?:footer-)?logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+"(?: loading="lazy")?>', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
         assert re.search(r"<[^>]*\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers (in tags; saying text may hold "Onsdags=")
