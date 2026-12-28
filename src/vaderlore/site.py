@@ -52,7 +52,7 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
-# The site's logo, drawn for the site; the header and "Om sajten" show it.
+# The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
 LOGO_FILE = Path(__file__).with_name("logo.png")
 LOGO_SIZE = (480, 480)
 # Written into every output directory, so a later build knows it may replace it.
@@ -313,6 +313,10 @@ class Site:
     # layout
 
     def page(self, path: str, title: str, body: str, canonical: bool = True) -> str:
+        # "Om sajten" already shows the logo large in its text.
+        logo = "" if path == "om-sajten" else (
+            f'<img class="footer-logo" src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}" loading="lazy">\n'
+        )
         subject = quote(f"Rättelse: /{path}" if path else "Rättelse", safe="")
         canon = f'\n<link rel="canonical" href="{e(self.base + path)}">' if canonical else ""
         return (
@@ -332,6 +336,7 @@ class Site:
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
             f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
             '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
+            f"{logo}"
             "</footer>\n</body>\n</html>\n"
         )
 
