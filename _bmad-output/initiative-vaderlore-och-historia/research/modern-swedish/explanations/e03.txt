@@ -1,0 +1,108 @@
+330|Det handlar om den 22 februari, Petri stol.
+331|Mattesmäss är den 24 februari. Takdropp som räcker till en höna visar att det redan är milt.
+332|Kyndelsmäss är den 2 februari. Ett gott smörår betyder gott bete, så att korna ger mycket mjölk.
+333|Mattias dag är den 24 februari.
+334|Den flygande holländaren är i sägnen ett spökskepp som varslar om storm.
+?335|Oklart vad duggnätter är.
+?336|Oklart vad duggnätterna är.
+337*|Dymmelveckan är veckan före påsk och fruntimmersveckan en vecka i juli. Den 24 oktober börjar också en vecka som väntades bli ruskig.
+338|Dymmeldagarna är dagarna i veckan före påsk.
+339|Dymmelonsdagen är onsdagen före påsk.
+340|Larsmäss är den 10 augusti. Torka betyder här uppehållsväder.
+341|Enligt sägnen kastar Lars den 10 augusti en sten i sjön, så att vattnet blir kallt.
+342|Larsmässa är den 10 augusti.
+343|Larsmässa är den 10 augusti.
+344|Enligt sägnen kastar Sankt Per den 22 februari en glödande sten i sjön, så att isarna börjar smälta.
+345|Petter Katt är Sankt Per, vars dag är den 22 februari. Stenarna syftar på sägnen om att isen då börjar smälta.
+346|Eskils dag är den 12 juni, då man sådde rovor. Järnnätterna är frostnätter.
+347|Ärlevintern, efter sädesärlan, var ett namn på en köldknäpp på våren.
+348|Servatius dag är den 13 maj.
+349|Vinternätterna är dagar i mitten av oktober, då vintern räknades börja.
+350|Norrström är vattnet som rinner från Mälaren genom Stockholm till Saltsjön. Ibland kan strömmen vända.
+351*|Snö i maj ansågs göda jorden.
+352|Egidius dag är den 1 september.
+353*|Att forsens ljud ändras ansågs varsla om kyla.
+354|{serie} Fler djurhudar betydde att många djur dog.
+355*|Vårfrudagarna är här den 15 augusti och den 8 september. Däremellan ansågs örterna vara som kraftigast.
+356|Emma har namnsdag den 23 juli.
+357*|”Henne” är troligen havsfrun eller sjörået, väsen i folktron.
+358*|Tombogossen var troligen en gast, anden efter en död, som sades ropa före oväder.
+359*|Raden handlar troligen om djur eller insekter som blir ilskna före regn.
+360|Allhelgona är den 1 november.
+361|Gullhöna är ett annat namn på nyckelpiga.
+362|Petter Katt är den 22 februari, Petri stol. En spådag är en dag då man spådde om väder och skörd.
+363|Urbanus dag är den 25 maj och kallades också gökdagen.
+364|Kornblixt är ljussken från så avlägsen åska att den inte hörs.
+365|En dolk är här en mörk strimma i Vintergatan.
+366|En gast är i folktron anden efter en död människa. Annat väder betyder väderomslag.
+367|Havsfrun är ett väsen i folktron som ansågs varsla om vädret till sjöss.
+368|Grön kaka är bröd av säd som skördats före mognaden. Att säden matat betyder att kornen har fyllts.
+369|Ett ollonår är ett år då ek och bok ger många ollon, förr viktigt foder till grisar.
+370|Rågård är en ljus ring, en halo, kring månen eller solen.
+371|Myroxe är ett folkligt namn på en liten larv eller ett kryp.
+372|Nedan är tiden då månen avtar. Regn då i maj ansågs skada jorden.
+373|Mångården är en ljus ring kring månen.
+374|Mattias dag är den 24 februari.
+375|Att kyrkogården göds betyder att många dör.
+376|Arken, Noaks ark, är en lång molnformation som liknar ett skepp.
+377*|Yska är troligen ett tecken i almanackan, som ansågs visa väderomslag.
+378|Nyet är nymånen. Det gäller om månskäran ser ut att ligga ner eller stå upp.
+379|En gast är i folktron anden efter en död människa.
+380|Eriksmässan är den 18 maj.
+381|Eriksmässgnällan är en köldknäpp kring Eriks dag, den 18 maj.
+382|Eskils dag är den 12 juni.
+383|Eskils dag är den 12 juni.
+384|Eskilsdagen är den 12 juni. Järnnätterna är frostnätter. Rishögarna tändes för att skydda säden med rök och värme.
+385|Vårfrudagen, Marie bebådelsedag, är den 25 mars.
+386|Petri fängelse, den 1 augusti, är en gammal kyrklig märkesdag.
+387|Säkert för regn betyder här skyddat från regn: det kan alltså komma.
+388|Fruntimmersveckan är veckan i slutet av juli då almanackan har många kvinnonamn. Den var känd för regn.
+389|I lorten betyder på blöt och lerig mark utan tjäle.
+390|Mårtensmässan är den 11 november.
+391*|Nockasnar är troligen de fina spindeltrådar som ibland täcker marken.
+392|Vintergatan är det ljusa bandet av stjärnor på natthimlen.
+393|Våt februari ansågs ge dåligt år.
+394|Februarinyet är nymånen i februari.
+395|{serie} Den femte natten är natten mot Menlösa barns dag. Konsten syftar på lärdom.
+396|Gullhöna är ett annat namn på nyckelpiga.
+397|Övermogen säd skördades i fuktigt väder, så att kornen inte skulle falla ur axen.
+398|Urbanus dag är den 25 maj.
+399|{serie} Fjärde natten är natten mot den 28 december.
+400|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel. Mickelsmäss är den 29 september.
+401*|Kvinnan i vågorna är sjörået eller havsfrun, ett väsen som i folktron kunde väcka storm.
+402|Fiskarna är ett stjärntecken, utmärkt med en bild i almanackan.
+403|Fiskarna och Vattumannen är stjärntecken som fanns utmärkta i almanackan.
+404*|Hunneberg och Halleberg är två berg i Västergötland. ”De” är troligen fåglar.
+405|Det handlar om ekäpplen, små bollar på eklöv, som man öppnade för att spå om året.
+406|Åkerhöna är här ett namn på nyckelpiga.
+407|Gulltuppa är ett namn på nyckelpiga.
+408|Kyndelsmäss är den 2 februari. Raden säger hur högt lärkan flyger så tidigt: i höjd med dragoxens ok.
+409|Vårfrunyet är nymånen vid vårfrudagen, den 25 mars.
+410*|Gödsellasset är den första körningen av gödsel till åkern på våren.
+411|Margaretas dag är den 20 juli. Nötter är här hasselnötter.
+412*|Det handlar troligen om brittsommaren, en mild period i oktober.
+413|Lillnyårsdagen är den 2 januari.
+414|Nytändning är nymåne och nedan är tiden då månen avtar.
+415|Olofsmässan är den 29 juli. Olsmässosken är den starka solen vid den tiden.
+416|Petter Katt är Sankt Per, vars dag är den 22 februari. Då började vintern ge vika.
+417|Mickelsmäss, den 29 september, var tiden då skörden skulle vara inne.
+418*|Äringsgrenen är den gren av Vintergatan som ansågs visa årets skörd.
+419|Mjöldryga, även kallad bockhorn, är en giftig svamp i rågaxen. Rykning är när rågen blommar.
+?420|Oklart vem ”hennes” syftar på.
+421*|Förmiddagsny är en nymåne som tänds på förmiddagen. Skarpt syftar troligen på kyligt väder.
+422*|Tor och Tore är troligen personer som står för var sitt slags vinterväder: töväder lockar ut barnen, kyla driver in dem.
+423|Trettondagen är den 6 januari.
+424*|Första dagen syftar här troligen på pingstdagen.
+425|Nyårsnyet är årets första nymåne. Nedan är tiden då månen avtar.
+426*|Vaggeryd ligger söder om Jönköping. Lukt därifrån betydde sydlig vind, som ofta förde med sig regn.
+427|Det handlar om den 22 februari, Petter Katts dag.
+428*|Enligt talesättet har fredagen ofta annat väder än resten av veckan, bättre eller sämre.
+429*|Det handlar om vädret en viss natt, som ansågs hålla i sig i fyrtio nätter.
+430|Vårfrunatten är natten mot vårfrudagen, den 25 mars.
+432|Det handlar om natten före Martas dag, i slutet av juli.
+433|Gamla vårfrunatten infaller i början av april, vårfrudagen enligt den gamla kalendern.
+434|Sigfrids dag är den 15 februari och Petri cathedra, Peters stol, den 22 februari.
+436|Järnnätterna är frostnätter på försommaren.
+437|Fruntimmersveckan är veckan i slutet av juli då almanackan har många kvinnonamn. Gråtande betyder regnig.
+438|Fruntimmersveckan är veckan i slutet av juli då almanackan har många kvinnonamn.
+439|Fruntimmersveckan är veckan i slutet av juli då almanackan har många kvinnonamn.

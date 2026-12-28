@@ -1,0 +1,105 @@
+0*|Masse är ett skämtsamt personnamn på månaden mars. Blåst i mars ansågs lova en god skörd.
+1|Ny är nymånen. En nymåne på en lördag ansågs ge väderomslag, och det vädret skulle hålla i sig halva månvarvet.
+2|Förmiddagsny är en nymåne som tänds på förmiddagen. {tref}
+3|Gulspink är ett dialektnamn på fågeln gulsparv.
+4|Petri fängelse, den 1 augusti, är en gammal märkesdag till minne av att aposteln Petrus satt fängslad.
+5*|Sankt Peter är här den 22 februari och Sankt Urban den 25 maj. Dagarna räknades som vårens början och slut.
+6*|Rankela är en dialektform av Ramkvilla, där marknaden hölls i början av oktober. Säden skulle in före dess, annars väntade man blåst.
+7|{marief} Vackert väder då ansågs lova bra skördeväder.
+8|Veckan i slutet av juli, fruntimmersveckan, var känd för regn och fick därför detta folkliga namn.
+9|Urbanus dag är den 25 maj och Simforians den 22 augusti. Dagarna räknades som sommarens början och slut.
+10|{pals}
+11*|Martha har sin dag under fruntimmersveckan i slutet av juli, som var känd för regn. Därav det folkliga namnet.
+12|Den 27 juli är sjusovardagen. Vädret den dagen ansågs hålla i sig i sju veckor.
+13*|Karldagen är den 28 januari. Gunnel har namnsdag strax efter, och vädret då kunde enligt somliga ändra förutsägelsen.
+14*|Persmäss, den 29 juni, firas till minne av apostlarna Petrus och Paulus. Regn vid den tiden var mycket värdefullt för grödan.
+15|Simforians dag är den 22 augusti och Clemens den 23 november. Dagarna räknades som höstens början och slut.
+16*|Sjösprång är troligen en plötslig höjning av vattnet i en sjö. Tre sådana skulle komma före vintern.
+17|Kvatemberdagarna var kyrkans böne- och fastedagar, fyra gånger om året. Tordön är åska.
+18*|Gamla vårfrudagen infaller i början av april och motsvarar vårfrudagen i den äldre kalendern.
+19|Clemens dag är den 23 november och Peters den 22 februari. Dagarna räknades som vinterns början och slut.
+20|De fyrtio martyrernas dag är en gammal kyrklig minnesdag. Vädret då ansågs säga något om vädret lång tid framåt.
+21|Mikaels dag, mickelsmäss, är den 29 september.
+22*|Bar kvist betyder att träden ännu inte har fått löv. En så sen vår ansågs ge dålig gröda.
+23*|Såveckorna räknades under vårsådden. Fårgödsel var bra gödsel, så regn och snö den veckan ansågs göra nytta.
+25*|Att det gror sägs här om disigt väder där solen lyser svagt. Det ansågs bebåda regn eller snö.
+27|Rötmånaden är tiden från slutet av juli till slutet av augusti, då mat lätt blev förstörd.
+28|Mickelsmäss är den 29 september.
+29|Andersmäss är den 30 november. En stubbe bär hatt när det ligger snö på den.
+30*|Torre och Göje (Täje) är gamla namn på månaderna i mitten och slutet av vintern. Torr vinter först och blöt sedan ansågs ge dåligt hö.
+31|Skvätt på hatten betyder regn.
+32|Skvätt i hatt betyder regndroppar på hatten, alltså regn.
+33|En våt hätta betyder att man blir blöt av regn.
+34|En våt hatt betyder regn.
+35*|Att det luktar starkare än vanligt ansågs vara ett tecken på att regn eller annat väderomslag var på väg.
+36*|Strandsittare var kustbor utan egen jord. Havsfrun är ett sagoväsen i havet; syntes hennes skepp väntade man oväder.
+37|Helgonmässan, allhelgona, är den 1 november och Andersmässan den 30 november.
+38|Trettondagen är den 6 januari.
+39|Att stubbarna får hatt betyder att det ligger snö på dem. {allh}
+40|Bondepraktikan är en gammal bok med väderregler. Spånet från en bok skulle visa hur vintern blev.
+41|Allhelgonadagen är den 1 november och Mårtensmäss den 11 november.
+42|En jakt är ett mindre segelfartyg.
+43|Onsdagsny och söndagsny betyder att nymånen tänds på en onsdag eller en söndag.
+44*|Genväder betyder här att vädret under årets första halva ansågs komma tillbaka omvänt i den andra halvan.
+45|Andreasdagen, andersmäss, är den 30 november.
+46|Andersdagen är den 30 november.
+47|Andersdagen är den 30 november.
+48|Andersmässan är den 30 november. Uttrycket syftar på vintern vid den dagen.
+49|Andreassnö är snö som faller kring Andreasdagen, den 30 november.
+50*|{serie} Andra natten är troligen natten mot annandag jul.
+51*|Bärgningsväder är väder under höskörd och sädesskörd. Gick isen fort bort på våren väntade man ett bra skördeväder.
+52*|Regn i röken betyder troligen regn på säden medan den stod uppställd i skylar på åkern. Först därefter ansågs den färdig att köra in.
+53*|{serie} Att bli kornet huld betyder troligen att säden blir dyrbar och man får hushålla med den.
+54*|Aprilgrodd är gräs och säd som kommer upp redan i april. Så tidig grönska ansågs inte göra någon nytta.
+55*|Rännskita betyder diarré och används här skämtsamt om aprils regnskurar, som får barnen att hålla sig inne.
+56|Gruvan är den öppna spisen. Det kalla vädret i april gör att barnen sätter sig vid elden.
+57*|Ett skämtsamt ordspråk: aprilsnö smälter fort, ofta redan före nästa morgon. Mö betyder ung ogift kvinna.
+59|Benedictus eller Bengt har sin dag den 21 mars, vid tiden för vårbruket.
+60|Bengtsdagen är den 21 mars.
+61|Blasius dag, blåsmässan, är den 3 februari.
+62*|En ring kring solen eller månen är ljus som bryts i tunna moln. En stor ring ansågs varsla om mindre oväder än en liten.
+65*|Gallusdagen är den 16 oktober.
+66|Kabbelekan är en gul blomma vid bäckar och blöta ängar. Stor vårflod när den blommar ansågs varsla om mycket regn vid rågskörden.
+67|{nyar}
+68|{vfru}
+69*|Dimslöjor och spindelväv över marken kallades att räven brygger, som om räven kokade öl så att det ångade.
+70|Norrtänd betyder att månskärans uddar pekar mot norr. Att nyet står på ände betyder att månskäran står upprätt.
+71*|Rusk är dåligt, blött väder. Senare halvan syftar troligen på adventstiden före jul.
+72*|Fiskdagar är dagar då månen enligt almanackan står i stjärnbilden Fiskarna.
+73|Det gäller bröstbenet på mårtensgåsen, som man åt i november. Benets utseende ansågs visa hur vintern skulle bli.
+74|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel. Man öppnade dem för att spå om året.
+75*|Fjärdedagen är troligen fjärdedag påsk, onsdagen efter påskdagen, som förr var helgdag.
+76|En gård kring solen eller månen är en ljus ring, en halo.
+77|Fågeln hackspetten ansågs känna av väderomslag.
+78*|Att en katt river med klorna ansågs vara ett tecken på regn.
+79*|Att vintern bryter halsen av sig betyder troligen att den strängaste kylan snart är över.
+80*|En sjuk måndag betyder troligen dåligt väder på måndagen. Då skulle resten av veckan bli klar.
+81|Det gäller hur nymånens skära står på himlen: ligger den som en skål väntades regn eller snö, står den upp väntades kyla.
+82*|Dvärgnät är de fina spindeltrådar som ibland täcker marken på hösten.
+83|Mårtensdagen är den 11 november.
+84|Ny är nymånen. Vädret vid årets första nymåne ansågs komma igen vid de tre följande.
+85|Mårten biskop har sin dag den 11 november.
+86*|Petrusdagen är den 29 juni. Stark sommarvärme skulle vägas upp av stark kyla i julen.
+87*|Vindfällen är träd som stormen har fällt. Knakade sådant virke ansågs oväder vara på väg.
+88|Sigfrids dag är den 15 februari.
+89|Jakobs dag, jakobsmässan, är den 25 juli.
+90|Tiburtius dag är den 14 april.
+91|Tiburtius dag är den 14 april.
+92|Tiburtius dag är den 14 april. Skär betyder här klar.
+93|Det gäller bröstbenet på mårtensgåsen, som man åt i november. Benets färg ansågs visa hur vintern skulle bli.
+94|En vädersol är en ljus fläck bredvid solen, som uppstår när solljuset bryts i iskristaller.
+95|Pontus dag är den 20 november.
+96|Kristi lekamens dag är en kyrklig högtid på torsdagen efter trefaldighetssöndagen, i maj eller juni.
+97|Helga lekamens dag är en kyrklig högtid i maj eller juni.
+98|Gröngölingen är en hackspett. Dess rop ansågs varsla om regn.
+99|Vintergatan är det ljusa bandet av stjärnor på natthimlen. Dess utseende på hösten ansågs visa hur vintern skulle bli.
+100|Vintergatan är det ljusa bandet av stjärnor på natthimlen. Dess utseende ansågs visa hur vintern skulle bli.
+101|Helga lekamens dag, på torsdagen efter trefaldighetssöndagen, var en kyrklig högtid.
+102|{vfru}
+103|Vincentius dag är den 22 januari och Paulus dag den 25 januari.
+104*|Raden handlar troligen om spindlar: väver de fast det regnar väntar man att regnet snart går över.
+105|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel. Man öppnade dem vid mickelsmäss för att spå om året.
+106|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel. Fromma betyder nytta.
+107|En karbunkel är en glänsande röd ädelsten. I nyet betyder under tiden då månen växer.
+108|En karbunkel är en glänsande röd ädelsten. I nyet betyder under tiden då månen växer.
+109*|Raden handlar troligen om ekäpplen, små bollar på eklöv som man öppnade för att spå om sommaren.

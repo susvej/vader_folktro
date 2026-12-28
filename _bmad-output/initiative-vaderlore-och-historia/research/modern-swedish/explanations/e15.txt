@@ -1,0 +1,98 @@
+1650|Tone Lindag var ett dialektnamn på Urbanusdagen, den 25 maj.
+1651|Majnedanregn är regn medan månen avtar i maj.
+1652|Höanden är slåttern. Tredjedag påsk var förr helgdag.
+1653|Jakobs dag är den 25 juli. God tid betyder ett gott år.
+1654|Vincentius dag är den 22 januari.
+1655|Brittsommaren har fått namn efter Birgittas dag, den 7 oktober.
+1656*|Veckorna var vårens såveckor. Det som kom upp för tidigt riskerade att frysa bort.
+1657|Att det ryker betyder att jorden dammar av torka, att det dryper att den är våt.
+1658|{tolv}
+1659|Karlsdagen är den 28 januari. Huvudväder är det väder som råder mest.
+1660|Sigfrids dag är den 15 februari.
+1661|Helgonmässan är den 1 november och Andersmässan den 30 november.
+1662|Vädersolar är ljusa fläckar bredvid solen.
+1663|Vädersolar är ljusa fläckar bredvid solen.
+1664|Vädersolar är ljusa fläckar bredvid solen.
+1665|Vädersolar är ljusa fläckar bredvid solen.
+1666|Vädersolar och bimånar är ljusa fläckar bredvid solen och månen.
+1667*|Vädervirran är troligen en virvelvind.
+1668|Skylvind är en torr vind som torkar skylarna, de uppställda sädeskärvarna.
+1669|Ett ny är en nymåne och månvarvet därefter.
+1670|Bengts dag är den 21 mars.
+1671|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+1672|En flo är en vattensamling på sank mark.
+1673|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+1674|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+1675|Sädestiden är tiden för vårsådden.
+1676|Korset är stjärnbilden Svanen, som ligger i Vintergatan.
+1677|Att nymånen tänds betyder att den först syns som en tunn skära.
+1678*|Det gäller frost en viss dag, som inte framgår här.
+1679|Marie bebådelsedag är den 25 mars.
+1680|Det gäller fläckarna i Vintergatan, det ljusa bandet av stjärnor.
+1681*|Det gäller en viss märkesdag, som inte framgår här.
+1682|Att nymånen tänds betyder att den först syns som en tunn skära.
+1683|Lyhört från norr betyder att ljud hörs långt norrifrån.
+1684|Lyhört från söder betyder att ljud hörs långt söderifrån.
+1685|Mörnbult är ett dialektord för morgonrodnad. En våt hatt betyder regn.
+1686|Vårfrutö är töväder kring vårfrudagen, den 25 mars.
+1687|Larsmässodagen är den 10 augusti.
+1688|Rötmånaden är en varm tid från slutet av juli till slutet av augusti.
+1689|Göjemånad är ett gammalt namn på februari.
+1690|Trefaldighetssöndagen är söndagen efter pingst.
+1691*|Det gäller en viss märkesdag, som inte framgår här.
+1692|Veckorna är vårens såveckor.
+1693|Gallny var den överblivna nymånen ett år med tretton nymånar.
+1694*|Det gäller en viss märkesdag, som inte framgår här.
+1695|Kyndelsmäss är den 2 februari.
+1696|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel.
+1697|Genväder var tanken att vädret en månad kommer igen ett halvår senare.
+1698|Våmmen är en av kons magar. Vid slakten ansågs den visa hur vintern blir.
+1699*|Det handlar troligen om de fyrtio martyrernas dag, den 9 mars.
+1700*|Skerringssal var troligen ett fartyg som förliste. Ljudet i bordet ansågs varsla om storm.
+1701*|Lövskaka är en vind som rör löven. Daggfria nätter lät säden torka.
+1702|Karlsdagen är den 28 januari.
+1703|Eriks dag är den 18 maj och Olofs, Olles, den 29 juli. Då kan man baka kaka av rågen.
+1704*|Hyskan är troligen ett tecken i almanackan eller månskäran.
+1705|Sten är Stefan, vars dag är den 26 december.
+1706|I dagg eller nattfukt föll kornen inte ur axen.
+1707|Vårfrunätterna är natten mot den 25 mars och den gamla vårfrunatten mot den 6 april.
+1708|Böndagar var särskilda dagar för bön som kyrkan utlyste.
+1709|Våroxen är ett folkligt namn på luften som dallrar över marken.
+1710|En vädersol är en ljus fläck bredvid solen.
+1711|En glänta är här en öppning bland molnen. Våt hätta betyder regn.
+1712*|Våta veckan är troligen en regnig vecka på sensommaren.
+1713|Saras dag är den 19 juli. Nötterna är hasselnötter.
+1714|Kråknedanet är månens avtagande i april. Snö i håret betyder ett sent snöfall.
+1715|Doroteas dag är den 6 februari.
+1716|Att säden drösar betyder att kornen faller ur axen.
+1717|Jakobsmässan är den 25 juli.
+1718|Klemens dag är den 23 november och Katarinas den 25.
+1719|Korsmässan är den 3 maj.
+1720|Korsmässan är den 3 maj.
+1721|Kyndelsmäss är den 2 februari. Göjes pölseruska är ruskvädret i februari.
+1722|Mikaeli är mickelsmäss, den 29 september.
+1723|Järnnätterna är nätter med frost på sommaren.
+1724|Nytändningen är nymånen. Nyårsnyet är årets första nymåne.
+1725|Sjörået är i folktron ett väsen som råder över sjön.
+1726|Att säden rasar ur betyder att kornen faller ur axen.
+1727|Att göken gal på bar kvist betyder att den hörs innan träden har fått löv.
+1728|Onsdags- och söndagstungel är nymånar som tänds på en onsdag eller söndag.
+1729|Ny betyder nymåne.
+1730*|Raden kommer ur en gammal väderregel om vilken veckodag juldagen infaller på.
+1731|Solens nedgång betyder väster och uppgång öster.
+1732|En billig vinter var en mild vinter, som inte kostade mycket ved och foder.
+1733|Vägatan är ett namn på Vintergatan. Mickelsmäss är den 29 september.
+1734*|Raden handlar om att vintern kommer antingen stilla eller med vinande storm.
+1735|”Hon” är sjörået eller havsfrun, väsen i folktron.
+1736|Våroxen är ett folkligt namn på luften som dallrar över marken.
+1737|Solvarg och vädersol är ljusa fläckar bredvid solen. Dyrtid är när maten blir dyr.
+1738|Vittran är i folktron ett underjordiskt väsen.
+1739|Vitus dag är den 15 juni.
+1740|{tolv}
+1741|Nyårsnyet är årets första nymåne.
+1742|Vårfrudagen är den 25 mars. Ett gott mjölkår ger mycket mjölk.
+1743|Petter Katt är den 22 februari. Vårfrunatten är natten mot den 25 mars.
+1744|Att så i päls och skära i särk betyder att det är kallt vid sådden och varmt vid skörden.
+1745|Margaretas dag är den 20 juli. Nötterna är hasselnötter.
+1746|Spånet från en bok skulle visa hur vintern blev.
+?1747|Uppteckningen är ofullständig.

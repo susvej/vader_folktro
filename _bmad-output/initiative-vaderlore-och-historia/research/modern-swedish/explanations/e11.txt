@@ -1,0 +1,110 @@
+1210|En solulv är en ljus fläck bredvid solen. Den närmaste sades be för den andra.
+1211*|Att så i skinnpäls betyder en kall vår. Att skörda i skjortärmarna betyder en varm sensommar.
+1212|En solulv är ett ljusfenomen bredvid eller över solen.
+1213|Förr räknade man stjärntecknen till fyra element: eld, jord, luft och vatten.
+1214|Marie bebådelsedag är den 25 mars.
+1215|Marie offerdag är den 21 november.
+1216|Mars skägg syftar på istapparna och aprils huva på snön. De fyrtio martyrernas dag är den 9 mars.
+1217*|Marta har sin dag i slutet av juli. Byk är tvätt och rök betyder här troligen en torkande säd eller hushållet.
+1218|Mårten Luthers dag är den 10 november.
+1219|Mårtensgåsen hör till Mårtens dag i november. Går gåsen på is då, väntas slask vid jul.
+1220|Matteus syftar här på Mattias dag, den 24 februari. Enligt sägnen börjar isen då tina.
+1221|Mickelsmäss är den 29 september. Rimmet är rimfrost.
+1222|Vattriga moln ser ut som fiskfjäll eller små vågor.
+1223*|Mulloxe är ett folkligt namn på en insekt, troligen en skalbagge.
+1224|Torsmånad är ett gammalt namn på januari.
+1225|Noaks ark är en lång molnformation som liknar ett skepp. Det gäller hur den ligger mot vattendragen.
+1226|Noaks ark är en lång molnformation som liknar ett skepp.
+1227|Nytändningen är nymånen. Karlavagnen är en stjärnbild.
+1228|Andtiden är slåttern eller skörden.
+1229|Det gäller årets första nymåne, hur skäran står på himlen.
+1230|Årets första nymåne är vass när månskärans spetsar är skarpa.
+1231*|Att nymånen hänger på kant eller i bukt gäller hur skäran står: på snedd eller som en skål.
+1232|Vinterns första månad räknades efter månvarvet.
+1233*|Raden är ofullständig. Utebliven dagg ansågs förebåda regn.
+1234|Mickel är mickelsmäss, den 29 september.
+1235*|Pål är pålsmäss, den 25 januari. Att Pål kastar sten i norr är ett bildligt uttryck för väderlek den dagen.
+1236|Pålsmässodagen är den 25 januari.
+1237|Perpetuas dag är den 7 mars.
+1238|Polykarpus dag är den 26 januari. Att åkern bär betyder att den går att gå på och bruka.
+1239*|Ravesa är troligen en rävhona, vars skrik ansågs varsla om dåligt väder.
+1240|Eriks dag är den 18 maj. Att rågen stödslar drängar betyder att den skjuter många strån och ax.
+1241|Mingernät är de fina spindeltrådar som svävar över åkern.
+1242|Godväder betyder här töväder på vintern.
+1243|Rötmånaden är en varm och fuktig tid från slutet av juli.
+1244|Renar är de smala gräsremsorna mellan åkrar. Korsmässan är den 3 maj.
+1245|Bengts dag är den 21 mars.
+1246|Gallus dag är den 16 oktober. Bärgningsväder är väder för skörden.
+1247|Att säden drösar betyder att kornen faller ur axen.
+1248|Saltträet är saltkaret av trä. Saltet drar åt sig fukt före väderomslag.
+1249|Sara och Margareta har sina dagar i juli, i fruntimmersveckan.
+1250|Sjusovardagen är den 27 juli och Petri fängelse den 1 augusti.
+1251|Karlsdagen är den 28 januari och kyndelsmäss den 2 februari.
+1252|Småknotten är små mygg, troligen svidknott.
+1253|Mickelsmässodagen är den 29 september.
+1254|Att solen drar regn betyder att solstrålar syns snett ner genom hål i molnen.
+1255*|Att solen går klar i skogen betyder att den går ner bakom skogen utan moln.
+1256*|Att solen är ihålig nedåt betyder troligen att dess nedre kant skyms.
+1257*|Att solen hägrar betyder troligen att den ses med ljusfenomen nedåt eller uppåt.
+1258|Att solen går i säck betyder att den går ner bakom moln.
+1259|Urbanus dag är den 25 maj.
+1260|Andtiderna är slåttern och skörden.
+1261|Sigfrids dag är den 15 februari.
+1262|Mickelsmässodagen är den 29 september.
+1263|Vårfrudag himmelsfärd är Marie himmelsfärdsdag, den 15 augusti.
+1264|Vårfrudagen är den 25 mars.
+1265|Vincentius dag är den 22 januari.
+1266|Andersmässan är den 30 november. Luva och hatt betyder snö på tuvor och stubbar.
+1267|Andreasnatten är den 30 november och Peter Katt den 22 februari. Hatten är snö.
+1268|Andersmäss är den 30 november och vårfrudagen den 25 mars. Hatten är snö.
+1269|Tomasmässan är den 21 december. Hatten är snö på stubben.
+?1270|Oklart om ”sutarna” är en tång eller fisken sutare.
+1271|Det gäller mjälten från en slaktad gris, vars form ansågs visa vintern.
+1272|Det gäller vart dimman från sjön drar under tre kvällar.
+1273|Att telefontrådarna spelar betyder att vinden får dem att susa och vina.
+1274|Sankt Peters natt är natten kring den 22 februari.
+1275|Vårfrunätterna är nätterna kring vårfrudagen, den 25 mars.
+1276|Det handlar om Jakobs dag, den 25 juli.
+1277|Vårfrudagen om sommaren är den 15 augusti.
+1278|Det handlar om mars månad.
+1279|Raden syftar på Maria som besöker sin släkting Elisabet, en helgdag den 2 juli.
+1280|Tomasmäss är den 21 december och kyndelsmäss den 2 februari.
+1281|Torre är ett gammalt namn på månaden från mitten av januari till mitten av februari.
+1282|Det handlar om den 22 februari, Petter Katts dag.
+1283|Mårtensdagarna är den 10 och 11 november.
+1284|Tordyveln är en skalbagge och lössen är små kvalster på den.
+1285|Öppen bok betyder under gudstjänsten på söndagsförmiddagen.
+1286|Kyndelsmäss är den 2 februari och larsmässan den 10 augusti.
+1287|Att göken gal på bar kvist betyder att den hörs innan träden har fått löv.
+1288|Det gäller mjälten från en slaktad gris, vars delar ansågs motsvara vinterns månader.
+1289|Mikaelitiden är tiden kring den 29 september.
+1290|Vincentius dag är den 22 januari.
+1291|Vincentius dag är den 22 januari.
+1292|Det handlar om mickelsmäss, den 29 september.
+1293|Larsmäss är den 10 augusti. Vintergatan är det ljusa bandet av stjärnor.
+?1294|Oklart vad Hyllinge nymåne är.
+1295|Birgittasommaren, brittsommaren, är en mild period kring Birgittas dag, den 7 oktober.
+1296|Det gäller onsdagen före nymånen.
+1297|Onsdagsnymånen är en nymåne som tänds på en onsdag.
+1298|Drygt foder räcker länge.
+1299|{serie} Farsot är en smittsam sjukdom.
+1300|Det gäller en ljus ring kring solen eller månen.
+1301|{serie} Farsot är en smittsam sjukdom.
+1302*|Raden är ofullständig. Det handlar om hur djupt veckans regn når i jorden.
+1303|Det handlar om Urbanus dag, den 25 maj.
+1304|En bisol är en ljus fläck bredvid solen.
+1305|Ko och kalv syftar på hur stora de sista snöfläckarna på berget är.
+1306|Mickelsmässnedan är månens avtagande vid mickelsmäss, den 29 september.
+1307|Det gäller mjälten från en slaktad gris, som ansågs visa hur vintern blir.
+1308|Enligt folktron dansar solen av glädje på påskdagens morgon.
+1309|Det gäller mjälten från en slaktad gris, vars form och färg ansågs visa vintern.
+1310|{tolv}
+1311|Tiburtius dag är den 14 april. Att gå ur idet betyder att björnen vaknar.
+1312*|Våroxe är ett folkligt namn på en skalbagge, vars fläckar ansågs visa sommaren.
+1313|Larsmäss är den 10 augusti. Vintergatan är det ljusa bandet av stjärnor.
+1314*|”Pålarna” är troligen ljusstrålar eller moln som ansågs förebåda dåligt väder.
+1315|Det gäller Sankt Per, den 22 februari, då solen börjar få isen att lossna.
+1316|Tredjedag påsk var förr helgdag.
+1317|Enligt folktron dansar solen av glädje på påskdagens morgon.
+1318|Enligt folktron dansar solen av glädje på påskdagens morgon.
+1319|Pålsmäss är den 25 januari. Halmstrået visade om det skulle blåsa så att fodret kunde räcka.

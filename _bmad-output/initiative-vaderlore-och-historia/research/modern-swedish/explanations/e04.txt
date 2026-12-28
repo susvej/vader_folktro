@@ -1,0 +1,110 @@
+440|Det handlar om nätterna kring vårfrudagen, den 25 mars.
+441|Det handlar om frostnätter på våren. Johannes halshuggning är en märkesdag den 29 augusti.
+442|Ambrosius dag är den 4 april. Fryser det inte ut betyder att kylan finns kvar till senare.
+443|Att åren fryser ihop betyder att det är frost över tolvslaget på nyårsnatten.
+444|Mikaeli är mickelsmäss, den 29 september.
+445|De fyrtio martyrernas dag är den 9 mars.
+446|Slagg betyder slask, blött snöväder.
+447|Att göken gal från bar kvist betyder att den hörs innan träden har fått löv.
+448|Att göken gal på bar kvist betyder att den hörs innan träden har fått löv.
+449*|Att göken gal på höstacken betyder att den hörs sent, vid höskörden. Kråkor och korpar på kroppen förknippades med död och nöd.
+450|Att göken gal på bar kvist betyder att den hörs innan träden har fått löv.
+451|Gallusdagen är den 16 oktober. Gallussommar är milda dagar vid den tiden.
+452|Gallus dag är den 16 oktober.
+453|Gallus dag är den 16 oktober.
+454*|Dyngeföre är troligen det vinterföre då man körde ut gödsel på åkern med släde.
+455*|Raden handlar om rötmånaden, sensommarens varma tid: börjar den torr, slutar den blöt.
+456|Sjusovardagen är den 27 juli.
+457|Att solen går i bank betyder att den går ner bakom en mörk molnbank vid horisonten.
+458|Vårfrudagen är den 25 mars.
+459|Gård kring solen är en ljus ring, en halo.
+460|Gårdar och kransar är ljusa ringar kring himlakroppar.
+461|Gårdar och ringar är ljusa ringar, halor, kring himlakroppar.
+462|En gast är i folktron anden efter en död människa.
+463|Genväder var tanken att vädret en viss månad kommer igen en annan bestämd månad.
+464|Raden syftar på Saras dag i fruntimmersveckan. Att hon gråter betyder att det regnar.
+465|Att solen går i säck betyder att den går ner bakom en molnbank.
+?466|Oklart vem som "gick med".
+467|Gladan är en rovfågel.
+468|Att det glosar betyder att himlen lyser starkt röd.
+469|Göja står för februari, göjemånad. Pälsverket är snöovädret.
+470|Göja är februari. Enligt sägnen lånar Göja dagar av mars för att förlänga kylan.
+471|Göja är februari, göjemånad. Kylan och ovädret i början av mars kallades Göjas rumpa.
+472|Göja står för februari, göjemånad.
+473|Göja står för februari. Att Göja skakar tröjan är en bild för snöfall.
+474|Att göken gal i ris betyder att den hörs innan träden har fått löv.
+475|Att göken gal på bar kvist betyder att den hörs innan träden har fått löv.
+476*|Tomten är gårdens väsen. Att han flyttar sig sågs som ett tecken på att vinden skulle vända.
+?477|Oklart vem eller vad Spåstina är.
+478|Gregorius dag är den 12 mars, nära vårdagjämningen.
+479|Gregorius dag är den 12 mars, nära vårdagjämningen.
+480|Gregorius dag är den 12 mars.
+481|Gregorius dag är den 12 mars och Georgs dag den 23 april.
+482|Gregorius dag är den 12 mars. Tidigt töväder gav tidigt gräs, så att höet räckte.
+483|Greta är Margareta, vars dag är den 20 juli. Regn då ansågs ge dåligt med nötter.
+484*|Raden handlar troligen om när man skulle så korn: först när tät morgondimma visade att jorden var varm.
+485|Grodornas kväkande ansågs varsla om regn.
+486|Grönspett är ett äldre namn på gröngölingen, en hackspett.
+487|Gullhöna är ett annat namn på nyckelpiga.
+488|Gullhöna är ett annat namn på nyckelpiga.
+489|Gullhöna är ett annat namn på nyckelpiga.
+490|Gullhöna är ett annat namn på nyckelpiga.
+491|Gullhöna är ett annat namn på nyckelpiga.
+492|Gullpytta är ett folkligt namn på nyckelpiga.
+493|Tordyveln är en skalbagge. Lössen är små kvalster som sitter på den.
+494|Övermogen säd tappar lätt kornen. I fukt sitter de fastare.
+?495|Oklart vem som har snö i håret.
+496*|Havsfrun är ett väsen i folktron. Hennes tvätt är troligen dimma eller vitt skum.
+497*|”Han” är troligen sjön eller isen, som dånar före oväder.
+498*|”Han” är troligen björnen, som går i ide för vintern.
+499*|Det handlar om juldagen: vädret då ansågs komma igen vid skördetiden.
+500|Att limma skorstenen betyder att vitmena den, här inför midsommar.
+501*|Sju vintrar är troligen sju omgångar av kyla eller snö före jul.
+502|En flygande storm är en plötslig och häftig storm.
+503*|Härfågeln är en fågel med stor tofs. Dess läte tolkades som ord. Hårdår är nödår.
+504*|Hässjan är en ställning där säd eller hö torkas. Stubben är stråets nedre, grova ände.
+505|Att havren rinner ur betyder att kornen faller ur vippan.
+506|Havsfrun är ett väsen i folktron som ansågs varsla om oväder.
+507|Bartolomeus dag är den 24 augusti.
+508|Egidius dag är den 1 september.
+509*|Helgonmässan är allhelgona, den 1 november, och Anders dag den 30 november. Raden handlar troligen om när vintern kommer.
+510|Att solen vadar betyder att den lyser svagt genom ett töcken.
+511*|Raden betyder troligen att dimman från sjön skyddade mot nattfrost.
+512|Ljuspelare är lodräta ljusstrimmor som uppstår när ljus speglas i iskristaller.
+513*|Att hönsen badar i sanden ansågs vara ett regntecken.
+514|Det handlar om bröstbenet på mårtensgåsen, som man åt i november.
+515|Tordön är åska. Mannadöd betyder att många dör.
+516|Tordön är åska. Mannadöd betyder att många dör.
+517|Tordön är åska. Allmogen är landsbygdens folk.
+518|Tordön är åska.
+519|Tordön är åska.
+520|Tordön är åska. Ett hårt år är ett år med dålig skörd och nöd.
+521|Tordön är åska. Boskapsdöd betyder att många djur dör.
+522|Tordön är åska. Herredöd betyder att många herrar och mäktiga dör.
+523|Hornuv är ett äldre namn på berguven, en stor uggla.
+524|Hornuv är ett äldre namn på berguven, en stor uggla.
+525|Horrevindar är ett dialektord för virvelvindar.
+526*|Att hundar och katter äter gräs och magen kurrar ansågs vara regntecken.
+527|Blasius dag är den 3 februari och Perpetuas den 7 mars. Stenarna syftar på att isen börjar smälta.
+528*|Raden betyder att det säden inte får av värme i juli och augusti hinner september inte ge.
+529|Torsmånad är januari och göjemånad februari. {tolv}
+530|Sjörået är i folktron ett väsen som råder över en sjö.
+531|Järnnätterna är frostnätter.
+532*|Enligt folktron dansar solen av glädje på påskdagens morgon. Juläpplet sägs sitta i solskivan.
+533|Skogsfrun, skogsrået, är ett väsen i folktron. Att hon byker betyder att hon tvättar.
+534*|Marsgiftet är troligen den skadliga kylan och frosten.
+535*|Väderilar är virvelvindar. Lappkäringar avser samiska kvinnor, som i folktron ansågs kunna trolla.
+536*|Lådingsnätter är tre nätter i februari. Att rågen skrider betyder att den går i ax.
+537|Raden handlar om folktron att vatten kunde ropa före väderomslag.
+538|Det handlar om frostnätterna i början av sommaren, järnnätterna.
+539*|Kråknedanet är månens avtagande på våren, efter Tiburtius dag. Hyllingenyet är nymånen därefter.
+540|Gasten är i folktron anden efter en död människa.
+541|Allhelgona är den 1 november och Andersmässan den 30 november.
+542|Mångården är en ljus ring kring månen.
+543|Fruntimmersveckan, veckan i slutet av juli, fick detta namn för att den var känd för regn.
+544*|Ett gott kornår är ett år med god skörd av korn.
+545*|En snes är en stång med säd uppsatt för torkning. Tuna havretorka är troligen en lokal benämning på stormen.
+546|Vindfälle är träd som stormen har fällt.
+547|Vattumannen är ett stjärntecken. Almanackan visade när månen stod i det.
+548*|Det handlar troligen om en bisol, en ljus fläck bredvid solen.
+549|Mångården är en ljus ring kring månen.

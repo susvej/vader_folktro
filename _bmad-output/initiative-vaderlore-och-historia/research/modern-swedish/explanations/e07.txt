@@ -1,0 +1,109 @@
+770|Tjugondag Knut är den 13 januari.
+771|Duvna betyder här matta eller disiga, om skyarna.
+772|Gården är den ljusa ringen kring månen eller solen.
+773|Onsdagsnymåne är en nymåne som tänds på en onsdag.
+774|Mickelsmäss är den 29 september. Med tröjorna på armen var det varmt nog att gå i skjortärmarna.
+775*|Middagsvilan upphörde mot hösten, när dagarna blev kortare. Gick åskan då och blev kvar i norr väntades vinter.
+776|Vårfrudagen är den 25 mars och sjusovardagen den 27 juli.
+777*|Blåst i sig betyder troligen att vinden går mot molnen, blåst ur sig att den kommer från dem.
+778|Vintergatan är det ljusa bandet av stjärnor. Bröte är en hopgyttrad hög.
+779*|Käringdans är ett skämtsamt uttryck för något som inte varar länge.
+780*|Morgonkrans är troligen en ring eller molnkrans kring morgonsolen. Käringdans är något som inte varar länge.
+781|Ordspråket jämför: lika säkert som en tjock kropp visar att kvinnan väntar barn, lika säkert visar morgonrodnaden oväder.
+782*|Marsgiftet är troligen kylan och snön som skadar.
+783|Järnnätterna är frostnätter på försommaren. Röken skulle skydda rågen mot frost.
+784*|Den stora hunden var troligen ett ljud i berget som lät som hundskall före väderskifte.
+786|Goa, den gode, var ett sätt att tala om åskan utan att säga dess namn.
+?787|Kärrdun: could not confirm which plant it is.
+788|Höstmånaden är september.
+789|Det handlar om den tidiga vårfågeln lärkan, som hörs högt uppe: i höjd med dragoxens ok.
+790|Korsmässan är den 3 maj.
+791|Halvlidet ny betyder att hälften av den växande månens tid har gått.
+792|Naddar och näbbhundar är folkliga namn på kalla dagar på våren. Järnnätterna är frostnätter.
+793|Naddar och luddenätter var namn på kalla nätter kring den 1 maj, valborg och Filippus dag.
+794|Bartolomeus dag är den 24 augusti.
+795*|Andtid är en arbetstid i jordbruket, här troligen vårbruket.
+796|Snesvind är en vind som torkar säden på snesar, stänger för sädeskärvar.
+797*|Ådalsbleka är troligen ett lokalt namn på ett blekt dis.
+798|Andersmäss är den 30 november. Att stubben bär hatt betyder att den har snö på sig.
+799|Kålgården är köksträdgården, där nässlorna växer.
+800*|Att april blåser i sitt horn betyder att det blåser hårt.
+801*|Åskmolnen fick namn efter guden Tor, som man förr menade visade sig i dem.
+802*|Gubben syftar på åskan, förr tänkt som guden Tor.
+803*|En videpipa är en pipa täljd av en videkvist. Att blåsa i den ansågs locka fram oväder.
+804*|Bofinkens läte hördes som orden ”lite hö”, och tolkades som ett löfte om torr sommar.
+805*|Såskäppan är kärlet man sådde ur. Snö i den betyder tidig sådd. Att harven ryker betyder torr jord.
+806*|Boskap som vädrar i luften ansågs känna av ett väderomslag.
+807*|Buuns oxe är troligen ett lokalt namn på ett moln eller dimstråk vid Vättern.
+808|Ring omkring solen är en halo, en ljus ring.
+809|Billingen är ett berg i Västergötland.
+810|Vargön ligger vid Vänern, nära Vänersborg.
+811*|Att det lyser ur marken syftar troligen på ett ovanligt ljussken eller fukt som glänser.
+812|Gul sädesärla är gulärlan, en liten fågel som kommer på våren.
+813|Mårtensdagarna är den 10 november, efter Martin Luther, och den 11 november, efter biskop Mårten.
+814|Torre är ett gammalt namn på månaden från mitten av januari till mitten av februari.
+815|Den fluga som sticks är oftast stickflugan, som liknar husflugan.
+816|Bisolar är ljusa fläckar bredvid solen.
+817*|Gula rosor betyder här gula ängsblommor, till exempel smörblommor.
+818*|Sjunde och tionde syftar troligen på datum då nymånen tänds.
+819|Solgård och mångård är ljusa ringar kring solen eller månen.
+820|Kornmo är kornblixtar, ljussken utan hörbar åska.
+821|Att det rustar upp betyder här att vinden friskar i.
+822*|Västerberg är ett skämtsamt namn på västanvinden.
+823|Det gäller jorden: våt när havren sås och torr när kornet sås.
+824|Vinternätterna är dagar i mitten av oktober. Att det flödar betyder högvatten.
+825*|Det forsande ljudet är troligen dånet från vatten på avstånd.
+826*|Kvistdroppet är vatten som droppar från träden. Fryser det väntades snart töväder.
+827|Att solen drar regn betyder att solstrålar syns snett ner genom hål i molnen.
+828|Vägar på sjön är blanka eller krusiga strimmor på vattenytan.
+829|Skogssnuvan är skogsrået, ett väsen i folktron. Att byka är att tvätta.
+830|Arken, Noaks ark, är en lång molnformation som liknar ett skepp.
+831*|Ihållande väder är väder som håller i sig länge.
+832|Ordspråket tänker sig solregnet som ett tecken på fest i himlen.
+833|Öppen bok betyder under gudstjänsten, när psalmboken är uppslagen.
+834|Petri dag, Petrus dag, är den 29 juni.
+835|En gast är i folktron anden efter en död människa.
+836|Det dånar i isen när den spricker.
+837|Havsfrun är ett väsen i folktron som ansågs varsla om oväder.
+838|Att nyet tänds betyder att nymånen först syns som en tunn skära.
+839|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel.
+840|Det gäller hur talgen rinner på ett brinnande talgljus.
+?841|Oklart vad ”sådana” syftar på.
+842*|Spåman var ett folkligt namn på en krukväxt som får droppar på bladen.
+843|Förstyngflugan, en sorts styngfluga, lägger ägg på boskapen.
+844|Eriks dag är den 18 maj och Lars dag den 10 augusti. Då kan man baka kaka av den nya rågen.
+845|Eriks dag är den 18 maj och Olofs dag den 29 juli. Då kan man baka kaka av den nya rågen.
+846*|Eldskenet är troligen norrsken eller kornblixtar.
+847*|Vädergås är ett namn på lommen, en vattenfågel med klagande läte.
+848|Göja är februari, göjemånad. Att hon skakar sitt lin betyder att det snöar mycket.
+849|En gast är i folktron anden efter en död människa.
+850|En gast är i folktron anden efter en död människa.
+851|Det gäller gnistor i sotet runt grytan över elden.
+852|Göja är februari, göjemånad. Rumpan står för slutet av månaden.
+853|På bar kvist betyder innan träden har fått löv.
+854|På bar kvist betyder innan träden har fått löv.
+855|Petrus och Paulus dag är den 29 juni.
+856|Johannes tid är kring midsommar. Bittida betyder tidigt.
+857|Gaddarna är granens barr.
+858*|Grisar som bär halm ansågs förebåda oväder. Raden säger att en försenad vårdag kostar två veckors skörd.
+859|Il är en häftig vindby.
+860*|Om gröten vidbränd och barnet oroligt ansågs det vara regntecken.
+861|Gulspekare är ett dialektnamn på fågeln gulsparv.
+?862|Oklart vem ”han” är.
+863|”Han” syftar på juldagen.
+?864|Oklart vem ”han” är.
+?865|Oklart vem ”han” är.
+866|En fårvåm är en fårmage med knottrig insida. Molnen liknar då små ulliga tussar.
+867|Småspjuttig himmel är full av små fläckvisa moln.
+868*|”Hon” är troligen havsfrun eller sjörået, väsen i folktron.
+869*|”Hon” är troligen havsfrun eller sjörået, väsen i folktron.
+870*|Raden är ofullständig. Lös hönsspillning ansågs vara ett regntecken.
+871*|Raden är ofullständig. Att hunden äter gräs ansågs vara ett regntecken.
+872|Att hunden grinar betyder att den visar tänderna.
+873|Att regnet smattrar betyder att det faller häftigt.
+874|Läderlapp är ett äldre namn på fladdermus.
+875|En hungerbrunn är en källa som ansågs varsla om dåliga år.
+876|Att huset slår sig betyder att virket rör sig och knakar av fukten.
+877*|Bartolomeus dag är den 24 augusti. En nek är en kärve. Raden betyder troligen att storm då behövs för att torka säden.
+878|En gast är i folktron anden efter en död människa.
+879*|Blir sjukligt betyder att många blir sjuka.

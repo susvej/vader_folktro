@@ -98,3 +98,19 @@ Approved by the owner 2026-12-27; in graph/modern/ and on the site. The full run
 Full run estimate: about 6.50 USD before 2027-01-01, 13 USD after. Check of the full run: Gemini's unsure
 flags cannot be used; use `check`, plus a sample that is heavy on dialect and pre-1800 wording (where all
 round-two errors were).
+
+## 2026-12-27, the full run (the other Swedish sayings)
+
+Branch `story/3-10-modern-swedish-all`. `tools/modern-swedish/full.py` (Gemini, round-two prompt),
+`explain_input.py`, `full_build.py` writes `graph/modern/sayings.ttl`.
+
+- Gemini: 3,383 of 3,383 answered; 381,953 tokens in, 1,096,975 out (thinking included).
+- Word lines: Claude checked all 1,438 distinct old-word pairs and passed 487 (`pairs_ok.py`);
+  a second reading of the finished lines removed about 150 of those (`pairs_bad.py`).
+- Check of 160 results (65 dialect, 55 before 1800, 40 random): 4 translations wrong (2.5%),
+  1 more found by a length check. About 5 explanations missed among about 65 unflagged.
+- Graph: 2,508 modern versions, 384 sayings with word lines, 1,713 explanations (339 our
+  interpretation). 35 flagged sayings have none, and 5 translations are left out:
+  `full-owner-list.md`.
+- Explanations are not checked against the sources one by one, and plant and animal names mostly
+  not against a reference.
