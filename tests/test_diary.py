@@ -102,7 +102,7 @@ def test_the_start_page_has_a_hidden_credited_block_for_every_date(notes, home):
     blocks = dict(re.findall(r'<div class="diary" data-diary="(\d\d-\d\d)" hidden>(.*?)</div>', home, re.S))
     assert list(blocks) == diary.calendar_dates()
     part = blocks["12-28"]
-    assert "Ur Årstafruns dagbok" in part and "28 december" in part
+    assert "Dagens väder</h2>\n<h3>Ur Årstafruns dagbok</h3>" in part and "28 december" in part
     for note in notes["12-28"]:
         assert f"<strong>{note.year}:</strong> <q>{site_module.e(note.text)}</q>" in part
     assert 'href="https://researchdata.se/en/catalogue/dataset/snd1216-1"' in part

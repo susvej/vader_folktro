@@ -1167,7 +1167,7 @@ class Site:
                 continue
             on = f"{int(month_day[3:])} {MONTHS[int(month_day[:2]) - 1]}"
             items = self.ul([f"<strong>{n.year}:</strong> <q>{e(n.text)}</q>" for n in notes])
-            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2>Ur Årstafruns dagbok</h2>\n'
+            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2 class="page-heading">Dagens väder</h2>\n<h3>Ur Årstafruns dagbok</h3>\n'
                           f"<p>Vad Märta Helena Reenstierna på Årsta noterade om vädret den {on}:</p>\n"
                           f'{items}<p class="meta">{credit}</p>\n</div>\n')
         return "".join(blocks)

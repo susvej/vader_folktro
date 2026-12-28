@@ -117,6 +117,9 @@ footer {
 header nav a { margin-left: 0.75rem; }
 .daily-saying { font-size: 1.5rem; line-height: 1.35; margin: 0.25rem 0 1rem; }
 .comment { color: var(--muted); }
+/* "Dagens väder" is as large as the "Dagens ordspråk" heading (h1). */
+.page-heading { font-size: 1.6rem; line-height: 1.3; margin: 2.5rem 0 0.5rem; border-bottom: 0; }
+.diary h3 { font-size: 1.25rem; margin: 0 0 0.75rem; }
 .diary li { margin-bottom: 0.5rem; }
 .guess { border: 1px solid var(--line); margin: 1rem 0; padding: 0.5rem 1rem; }
 .guess label { display: inline-block; margin-right: 1.25rem; padding: 0.35rem 0; }
