@@ -895,6 +895,38 @@ class Site:
         note = f"översatt till svenska av {by}" if by else "översatt till svenska"
         return note + (f", granskad av {checked}" if checked else ", ännu inte granskad av en person")
 
+    def modern(self, saying: Node, fold: bool = False) -> str:
+        """The saying in modern Swedish, its old words and its explanation (story 3.10), each
+        part shown only where there is one, with who wrote them and whether a person checked.
+        With ``fold`` the explanation waits behind a click, so that the start page stays
+        bite-sized (NFR-UX-02)."""
+        g, v = self.g, self.v
+        out, writers, checkers, unchecked = "", set(), set(), False
+        for pred, by, checked, label in (
+                (v.modernText, v.modernTextBy, v.modernTextCheckedBy, "På dagens svenska: "),
+                (v.wordNote, v.wordNoteBy, v.wordNoteCheckedBy, ""),
+                (v.explanationText, v.explanationBy, v.explanationCheckedBy, "Förklaring: ")):
+            values = _swedish(g, saying, pred)
+            if not values:
+                continue
+            if fold and pred == v.explanationText:
+                out += "".join(f'<details class="explanation">\n<summary>Förklaring</summary>\n<p>{text(t)}</p>\n</details>\n'
+                               for t in values)
+            else:
+                out += "".join(f"<p>{label}{text(t)}</p>\n" for t in values)
+            writers |= set(g.objects(saying, by))
+            found = set(g.objects(saying, checked))
+            checkers |= found
+            unchecked = unchecked or not found
+        if not out:
+            return ""
+        note = f"Skrivet av {', '.join(self.label(a) for a in _sorted_nodes(writers))}, " + (
+            "ännu inte granskat av en person." if unchecked
+            else f"granskat av {', '.join(self.label(a) for a in _sorted_nodes(checkers))}.")
+        if str(g.value(saying, v.explanationIsInterpretation)).lower() == "true":
+            note += " Förklaringen är vår tolkning."
+        return f'<div class="modern">\n{out}<p class="meta">{note}</p>\n</div>\n'
+
     def attestations_by_date(self, saying: Node) -> list[Node]:
         """The saying's attestations, oldest first; those without a year last (FR-CNT-05)."""
         def key(att: Node) -> tuple:
@@ -989,7 +1021,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
@@ -1086,6 +1118,7 @@ class Site:
             out += "".join(f'<p class="translation">{text(t)}</p>\n' for t in translations)
             out += f'<p class="meta">({note})</p>\n'
         out += "".join(f'<p class="comment">{text(c)}</p>\n' for c in _swedish(g, saying, v.hasSayingComment))
+        out += self.modern(saying, fold=True)
         choices = "".join(f'<label><input type="radio" name="gissning-{e(key)}" autocomplete="off"> {e(x)}</label>\n'
                           for x in GUESSES)
         return (out + f'<fieldset class="guess">\n<legend>Vad tror du?</legend>\n{choices}</fieldset>\n'
@@ -1177,7 +1210,7 @@ class Site:
                 "k": sources_of.get(s, set()) | set(g.objects(s, v.hasPrimarySource)),
                 "l": {t.language for t in wordings if t.language},
                 # The link shows one wording; search the others too.
-                "x": " ".join(str(t) for t in wordings if t != shown),
+                "x": " ".join(str(t) for t in [*(w for w in wordings if w != shown), *_swedish(g, s, v.modernText)]),
             })
 
         def options(key: str, name) -> tuple[list[tuple[int, str, int]], dict]:

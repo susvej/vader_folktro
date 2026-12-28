@@ -137,3 +137,7 @@ th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-ali
 .filter-fields label { display: block; font-weight: 600; }
 .filter select, .filter input[type="search"], .filter button { font: inherit; padding: 0.35rem; max-width: 100%; }
 .filter select, .filter input[type="search"] { width: 100%; }
+
+/* modern Swedish and explanation of a saying (story 3.10) */
+.modern { border-left: 3px solid currentColor; padding-left: 0.8rem; margin: 1rem 0; }
+.modern p { margin: 0.3rem 0; }
