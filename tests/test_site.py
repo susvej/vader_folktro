@@ -372,7 +372,8 @@ def test_swedish_name_uses_folktro_not_lore(site, small_graph):
     loaded = load(small_graph, small_graph / "shapes")
     s = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL))
     shell = s.page("x", f"T – {SITE_NAME}", "")
-    fixed = shell + s.home_page().split("<article")[0] + s.all_page().split("<section>")[0] + s.not_found_page()
+    home = re.sub(r"<q>.*?</q>", "", s.home_page(), flags=re.S)  # Årstafrun's words are not ours
+    fixed = shell + home.split("<article")[0] + s.all_page().split("<section>")[0] + s.not_found_page()
     assert "lore" not in fixed.lower().replace("vaderlore", "")
     for page in html_pages(site):
         content = read(page)

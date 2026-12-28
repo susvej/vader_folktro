@@ -12,4 +12,7 @@
     if (spare.length) block = spare[Math.floor(Date.UTC(year, month - 1, day) / 86400000) % spare.length];
   }
   if (block) block.hidden = false;
+  // Årstafrun's notes belong to the calendar date, whatever the year (story 7.9).
+  var diary = document.querySelector('[data-diary="' + two(month) + "-" + two(day) + '"]');
+  if (diary) diary.hidden = false;
 })();

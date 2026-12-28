@@ -167,12 +167,14 @@ def test_the_script_stores_and_sends_nothing():
 RUNNER = """
 const [y, m, d, days, spare, script] = JSON.parse(require("fs").readFileSync(0, "utf8"));
 const blocks = days.map(x => ({day: x, hidden: true})).concat(
-  Array.from({length: spare}, (_, i) => ({spare: i, hidden: true})));
+  Array.from({length: spare}, (_, i) => ({spare: i, hidden: true})),
+  days.map(x => ({diary: x.slice(5), hidden: true})), [{diary: "12-27", hidden: true}, {diary: "03-03", hidden: true},
+  {diary: "03-28", hidden: true}]);
 const Real = Date;
 global.Date = class extends Real { constructor(...a) { super(...(a.length ? a : [y, m - 1, d, 12])); } };
 global.Date.UTC = Real.UTC;
 global.document = {
-  querySelector: s => blocks.find(b => s === `[data-day="${b.day}"]`) || null,
+  querySelector: s => blocks.find(b => s === `[data-day="${b.day}"]` || s === `[data-diary="${b.diary}"]`) || null,
   querySelectorAll: () => blocks.filter(b => b.spare !== undefined),
 };
 eval(script);
@@ -189,6 +191,7 @@ def test_the_script_shows_the_block_of_the_date_only(on):
     run = subprocess.run(["node", "-e", RUNNER], input=json.dumps([on.year, on.month, on.day, days, 90, script]),
                          capture_output=True, text=True, check=True)
     shown = json.loads(run.stdout)
+    assert shown.pop() == {"diary": f"{on:%m-%d}", "hidden": False}
     if on.isoformat() in days:
         assert shown == [{"day": on.isoformat(), "hidden": False}]
     else:

@@ -39,6 +39,7 @@ from rdflib.namespace import DCTERMS, PROV, SKOS, SOSA, TIME
 from rdflib.term import Node
 
 from vaderlore.check import check_graph
+from vaderlore import diary
 from vaderlore.daynames import is_weekday
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab,
@@ -1143,6 +1144,34 @@ class Site:
                 + '<details class="sources">\n<summary>Källor</summary>\n'
                 + self.sources_list(g.objects(event, DCTERMS.source)) + "</details>\n</div>\n")
 
+    def diary_blocks(self) -> str:
+        """Årstafrun's weather notes, one hidden block for every calendar date (story 7.9),
+        so that fallback days have them too; ``today.js`` shows one. Nothing without the
+        dataset in the graph."""
+        g, v = self.g, self.v
+        dataset = URIRef(f"{self.base}dataset/{diary.DATASET_SLUG}")
+        paths = [p for d in g.objects(dataset, URIRef(_DCAT + "distribution")) for p in g.objects(d, v.localPath)]
+        if not paths:
+            return ""
+        path = REPO_ROOT / str(paths[0])
+        if not path.is_file():
+            raise SiteError(f"{path}: the file of dataset:{diary.DATASET_SLUG} is not there")
+        database = external_link(g.value(dataset, URIRef(_DCAT + "landingPage")), text(_pick(g, dataset, DCTERMS.title)))
+        credit = (f"Ur {database} (Stockholms universitet), ordagrant som databasen återger dem, "
+                  f"med nutida stavning. Licens: {self.licences(dataset)}.")
+        blocks = []
+        for month_day, notes in diary.notes_by_date(path).items():
+            if len(notes) < 2:
+                print(f"warning: only {len(notes)} diary note(s) for {month_day}", file=sys.stderr)
+            if not notes:
+                continue
+            on = f"{int(month_day[3:])} {MONTHS[int(month_day[:2]) - 1]}"
+            items = self.ul([f"<strong>{n.year}:</strong> <q>{e(n.text)}</q>" for n in notes])
+            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2>Ur Årstafruns dagbok</h2>\n'
+                          f"<p>Vad Märta Helena Reenstierna på Årsta noterade om vädret den {on}:</p>\n"
+                          f'{items}<p class="meta">{credit}</p>\n</div>\n')
+        return "".join(blocks)
+
     def scheduled_days(self) -> list[tuple[str, Node, Node | None]]:
         """(date, saying, event) of every stored slot, by date."""
         g, v = self.g, self.v
@@ -1165,6 +1194,7 @@ class Site:
             '<noscript><p>Dagens ordspråk väljs med ett litet skript, som är avstängt i din webbläsare. '
             'Se <a href="/alla">alla ordspråk och händelser</a>.</p></noscript>\n'
             + "".join(blocks)
+            + self.diary_blocks()
             + '<script src="/today.js" defer></script>\n'
         )
         return self.page("", SITE_NAME, body)

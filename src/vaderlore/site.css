@@ -117,6 +117,7 @@ footer {
 header nav a { margin-left: 0.75rem; }
 .daily-saying { font-size: 1.5rem; line-height: 1.35; margin: 0.25rem 0 1rem; }
 .comment { color: var(--muted); }
+.diary li { margin-bottom: 0.5rem; }
 .guess { border: 1px solid var(--line); margin: 1rem 0; padding: 0.5rem 1rem; }
 .guess label { display: inline-block; margin-right: 1.25rem; padding: 0.35rem 0; }
 .reveal { background: var(--accent); padding: 0.5rem 1rem; }
