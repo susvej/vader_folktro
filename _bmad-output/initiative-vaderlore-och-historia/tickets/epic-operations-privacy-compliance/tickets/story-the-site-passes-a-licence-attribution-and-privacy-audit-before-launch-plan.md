@@ -3,7 +3,7 @@ title: 'Licence, attribution and privacy audit before launch'
 type: feature
 ticket: '2'
 created: '2026-12-27'
-status: built
+status: done
 baseline_revision: '28312603653ca9fbce1d138cdce1b3c1e30069c8'
 route: full
 route_source: auto
