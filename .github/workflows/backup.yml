@@ -23,6 +23,8 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v5
+        with:
+          sparse-checkout: tools/backup # only the scripts; the full tree is slow
 
       - name: Push every branch and tag to GitLab, never forced
         env:
@@ -41,6 +43,8 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v5
+        with:
+          sparse-checkout: tools/backup # only the scripts; the full tree is slow
 
       - run: bash tools/backup/install-restic.sh
 
