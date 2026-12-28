@@ -1,0 +1,58 @@
+# Off-site backup (story 8.1): a push mirror on GitLab and an encrypted restic snapshot
+# in Cloudflare R2. One-time setup and restore steps: README.md, "Backup and restore".
+
+name: backup
+
+on:
+  push:
+    branches: ['**']
+    tags: ['**']
+  schedule:
+    - cron: '17 3 * * 1' # Mondays
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: backup-mirror
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: tools/backup # only the scripts; the full tree is slow
+
+      - name: Push every branch and tag to GitLab, never forced
+        env:
+          GITLAB_DEPLOY_KEY: ${{ secrets.GITLAB_DEPLOY_KEY }}
+          MIRROR_URL: ${{ vars.GITLAB_SSH_URL }}
+        run: |
+          . tools/backup/gitlab-ssh.sh
+          bash tools/backup/mirror.sh "https://github.com/${GITHUB_REPOSITORY}.git" "$MIRROR_URL"
+
+  snapshot:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    concurrency:
+      group: backup-snapshot
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          sparse-checkout: tools/backup # only the scripts; the full tree is slow
+
+      - run: bash tools/backup/install-restic.sh
+
+      - name: Encrypted snapshot to Cloudflare R2
+        env:
+          RESTIC_REPOSITORY: ${{ vars.RESTIC_REPOSITORY }}
+          RESTIC_PASSWORD: ${{ secrets.RESTIC_PASSWORD }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+        run: bash tools/backup/snapshot.sh "https://github.com/${GITHUB_REPOSITORY}.git"

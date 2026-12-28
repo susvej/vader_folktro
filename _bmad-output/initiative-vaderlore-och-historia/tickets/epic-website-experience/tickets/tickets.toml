@@ -103,3 +103,15 @@ after = [2]
 hitl = true
 risk = "low"
 notes = ["February must be stored before 1 February 2027, or the site shows fallback sayings."]
+
+[[entry]]
+id = 10
+type = "story"
+title = "Om sajten tells who the site is for and celebrates what it holds"
+description = "A new Om sajten page: the dedication to Kerstin V from Susanne V, numbers and graphs computed from the graph, bird sayings with paintings, a handwritten archive page, and how the site was made, what it draws on and how it is tested."
+verify = "vaderlore-check passes, the site builds, the page has no script or inline style, and every external site it names is linked."
+covers = ["FR-WEB-08"]
+invariants = ["INV-2"]
+after = [2]
+hitl = false
+risk = "low"

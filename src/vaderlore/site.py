@@ -38,6 +38,7 @@ from rdflib import RDF, RDFS, Graph, Literal, Namespace, URIRef
 from rdflib.namespace import DCTERMS, PROV, SKOS, SOSA, TIME
 from rdflib.term import Node
 
+from vaderlore import about
 from vaderlore.check import check_graph
 from vaderlore import diary
 from vaderlore.daynames import is_weekday
@@ -53,7 +54,7 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
-# The site's logo, drawn for the site; the header and "Om sajten" show it.
+# The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
 LOGO_FILE = Path(__file__).with_name("logo.png")
 LOGO_SIZE = (480, 480)
 # Written into every output directory, so a later build knows it may replace it.
@@ -313,7 +314,11 @@ class Site:
 
     # layout
 
-    def page(self, path: str, title: str, body: str, canonical: bool = True) -> str:
+    def page(self, path: str, title: str, body: str, canonical: bool = True, kind: str = "") -> str:
+        # "Om sajten" already shows the logo large in its text.
+        logo = "" if path == "om-sajten" else (
+            f'<img class="footer-logo" src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}" loading="lazy">\n'
+        )
         subject = quote(f"Rättelse: /{path}" if path else "Rättelse", safe="")
         canon = f'\n<link rel="canonical" href="{e(self.base + path)}">' if canonical else ""
         return (
@@ -325,7 +330,8 @@ class Site:
             '<meta name="referrer" content="no-referrer">\n'
             f"<title>{e(title)}</title>\n"
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
-            "</head>\n<body>\n"
+            "</head>\n"
+            + (f'<body class="{kind}">\n' if kind else "<body>\n") +
             f'<header><a class="site-name" href="/"><img src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}">{e(SITE_NAME)}</a>\n'
             '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
@@ -333,6 +339,7 @@ class Site:
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
             f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
             '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
+            f"{logo}"
             "</footer>\n</body>\n</html>\n"
         )
 
@@ -1313,27 +1320,7 @@ class Site:
         return panel, "<ul id=\"sayings\">\n" + "".join(lines) + "</ul>\n"
 
     def about_page(self) -> str:
-        body = (
-            "<h1>Om sajten</h1>\n"
-            "<section>\n"
-            f'<p><img class="logo" src="/logo.png" alt="Sajtens logotyp: sol, moln och vind över ett landskap, under en väderflöjel" '
-            f'width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}"></p>\n'
-            f"<p>{e(SITE_NAME)} samlar väderspråk på svenska och andra språk, prövar dem mot "
-            "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
-            "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
-            "<p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har "
-            "ett litet eget skript som bara läser dagens datum i din webbläsare för att visa dagens "
-            "ordspråk, och sidan Alla ordspråk ett som filtrerar listan. De sparar och skickar "
-            "ingenting, och din gissning och dina val stannar på sidan. "
-            "Den ligger på GitHub Pages: GitHub (USA) för vanliga serverloggar med besökarnas "
-            "IP-adresser, som vi själva inte ser. Innehållet hålls som öppna filer i ett "
-            'publikt git-arkiv, <a href="https://github.com/susvej/vader_folktro">'
-            "github.com/susvej/vader_folktro</a>, och sajten byggs om från dem.</p>\n"
-            f'<p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{e(self.config.email)}">'
-            f"{e(self.config.email)}</a>.</p>\n</section>\n"
-            + self.precedent()
-        )
-        return self.page("om-sajten", f"Om sajten – {SITE_NAME}", body)
+        return self.page("om-sajten", f"Om sajten – {SITE_NAME}", about.body(self), kind="about-page")
 
     def sources_page(self) -> str:
         """Every source and dataset in the graph with its licence (FR-WEB-08)."""
@@ -1377,7 +1364,7 @@ class Site:
         if source not in self.sources:
             return ""
         return self.section("Förebild", (
-            "<p>SMHI:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "
+            "<p><a href=\"https://www.smhi.se/\" rel=\"noreferrer\">SMHI</a>:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "
             "är en förebild för den här sajten. Vi bygger vidare på den med egna analyser och "
             "hänvisar till SMHI; vi kopierar inte SMHI:s texter eller bilder.</p>\n"
             + self.source_html(source)
@@ -1420,6 +1407,8 @@ class Site:
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["filter.js"] = FILTER_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["logo.png"] = LOGO_FILE.read_bytes()
+        for picture in sorted(about.PICTURES.glob("*.jpg")):
+            files[f"om/{picture.name}"] = picture.read_bytes()
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
         return dict(sorted(files.items()))
 

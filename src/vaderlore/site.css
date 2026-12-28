@@ -3,23 +3,28 @@
    large tap targets. */
 
 :root {
-  --text: #1a1a1a;
-  --muted: #555;
-  --bg: #fdfdfb;
-  --line: #d6d6d0;
-  --link: #0b4f8a;
-  --accent: #eef3f7;
+  --text: #2a1a16;
+  --muted: #6d5a54;
+  --bg: #fffdfb;
+  --line: #ead9d3;
+  --link: #7d1f17;
+  --accent: #fbf3ef;
+  --red: #7d1f17;
+  --sun: #f5c542;
+  --heading: #7d1f17;
+  accent-color: #a8382c;
   color-scheme: light dark;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --text: #eceae4;
-    --muted: #b5b3ad;
-    --bg: #161616;
-    --line: #3a3a38;
-    --link: #8cc4f2;
-    --accent: #1f2a33;
+    --text: #f3ebe6;
+    --muted: #c4b3ac;
+    --bg: #1b1210;
+    --line: #3b2a26;
+    --link: #f0a999;
+    --accent: #261a17;
+    --heading: #f5c542;
   }
 }
 
@@ -52,22 +57,31 @@ header {
   border-bottom: 1px solid var(--line);
 }
 
-.site-name { font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text); }
+.site-name { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; font-size: 1.4rem; text-decoration: none; color: var(--text); }
 .site-name { display: flex; align-items: center; gap: 0.5rem; }
 .site-name img { width: 3.5rem; height: auto; flex: none; border-radius: 0.5rem; }
-/* A mid-blue header across the whole window, its content in line with the page. */
-header { max-width: none; padding-left: max(1rem, calc((100% - 42rem) / 2 + 1rem)); padding-right: max(1rem, calc((100% - 42rem) / 2 + 1rem)); background: #2a628f; border-bottom: 0; }
-header a, header .site-name { color: #fff; }
-header a:focus-visible { outline-color: #fff; }
-.logo { display: block; width: min(16rem, 100%); height: auto; margin: 0 auto; }
+/* A dark red header with a gold edge across the whole window, its content in line with the page. */
+header { max-width: none; padding-left: max(1rem, calc((100% - 42rem) / 2 + 1rem)); padding-right: max(1rem, calc((100% - 42rem) / 2 + 1rem)); background: var(--red); border-bottom: 4px solid var(--sun); }
+header a { color: #fff7f2; }
+header .site-name { color: var(--sun); }
+header a:focus-visible { outline-color: var(--sun); }
+.logo { display: block; width: min(20rem, 100%); height: auto; margin: 0 auto; }
+.footer-logo { display: block; width: 12.5rem; max-width: 100%; height: auto; margin: 1.5rem auto 0; }
+/* Larger logos where the window has room, so the details of the drawing show. */
+@media (min-width: 48rem) {
+  .site-name img { width: 8rem; }
+  .footer-logo { width: 20rem; }
+}
 
 a { color: var(--link); text-underline-offset: 0.15em; }
 a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
 
 header a, footer a, li > a:first-child { display: inline-block; padding: 0.35rem 0; }
 
-h1 { font-size: 1.6rem; line-height: 1.3; margin: 0.5rem 0 1rem; }
-h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.25rem; }
+h1, h2, h3, .daily-saying { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; }
+h1, h2, h3 { color: var(--heading); }
+h1 { font-size: 1.8rem; line-height: 1.3; margin: 0.5rem 0 1rem; }
+h2 { font-size: 1.45rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--line); padding-bottom: 0.25rem; }
 
 .kind { margin: 1.5rem 0 0; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-size: 0.85rem; }
 .story { font-size: 1.15rem; max-width: 38em; }
@@ -76,7 +90,7 @@ h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; border-bottom: 1px solid var(--
 p.translation { font-size: 1.15rem; margin: -0.5rem 0 1rem; }
 .motif, .contradicts { font-weight: 600; margin: 1rem 0 0.25rem; }
 .family { font-weight: 700; margin: 1.5rem 0 0.25rem; }
-.widespread { background: var(--accent); padding: 0.25rem 1rem 0.75rem; border-left: 4px solid var(--link); margin: 1.5rem 0; }
+.widespread { background: var(--accent); padding: 0.25rem 1rem 0.75rem; border-left: 4px solid var(--sun); margin: 1.5rem 0; }
 .widespread h2 { margin-top: 0.5rem; }
 .anecdote { font-size: 1.15rem; }
 summary { cursor: pointer; padding: 0.35rem 0; font-weight: 600; }
@@ -98,7 +112,7 @@ blockquote {
   margin: 0.75rem 0;
   padding: 0.5rem 1rem;
   background: var(--accent);
-  border-left: 4px solid var(--line);
+  border-left: 4px solid var(--sun);
 }
 blockquote p { margin: 0; }
 
@@ -108,7 +122,7 @@ footer {
   margin-top: 3rem;
   padding-top: 1rem;
   padding-bottom: 2rem;
-  border-top: 1px solid var(--line);
+  border-top: 4px solid var(--sun);
   color: var(--muted);
 }
 
@@ -145,3 +159,61 @@ th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-ali
 /* modern Swedish and explanation of a saying (story 3.10) */
 .modern { border-left: 3px solid currentColor; padding-left: 0.8rem; margin: 1rem 0; }
 .modern p { margin: 0.3rem 0; }
+
+/* "Om sajten" (story 7.10): bands across the whole window, their content in a wider column. */
+.about-page main { max-width: none; padding: 0; }
+.about-page footer { margin-top: 0; }
+.about { --card: var(--accent); --bar: #a8382c; --other: #b9a29b; }
+@media (prefers-color-scheme: dark) { .about { --bar: #e0735f; --other: #8a726b; } }
+.about * { min-width: 0; }
+.about .band { padding: 2rem max(1rem, 5vw) 2.5rem; }
+.about .wrap { max-width: 64rem; margin: 0 auto; }
+.about .alt { background: var(--card); }
+.about .red { background: var(--red); color: #fff7f2; }
+.about .red a { color: #fff7f2; }
+.about h1, .about h2, .about h3, .about q { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; line-height: 1.15; }
+.about h1 { font-size: 3rem; margin: 0 0 0.5rem; color: var(--sun); }
+.about h2 { font-size: 2.1rem; color: var(--heading); border: 0; margin: 0 0 1rem; }
+.about h3 { font-size: 1.4rem; margin: 1.75rem 0 0.5rem; }
+.about p { max-width: 68ch; }
+.about figure { margin: 0; }
+.about .logo { width: 9rem; margin: 0 0 0.5rem; }
+.about .lede { font-size: 1.2rem; }
+.about .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 2rem 3rem; align-items: center; }
+.about .top { align-items: start; }
+.about .nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1.25rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+.about .nums b { display: block; font: 400 2.8rem/1.1 "Palatino Linotype", Palatino, Georgia, serif; color: var(--sun); }
+.about .key { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 3px; margin-left: 0.75rem; }
+.about .key.all { background: #ffd9cc; }
+.about .key.sv { background: var(--sun); }
+.ring { display: block; width: 100%; height: auto; }
+.ring .all, .ring .sv { stroke-width: 2.6; stroke-linecap: round; }
+.ring .all { stroke: #ffd9cc; }
+.ring .sv { stroke: var(--sun); }
+.ring .spoke { stroke: #fff; stroke-opacity: 0.18; }
+.ring .hub { fill: none; stroke: #fff; stroke-opacity: 0.35; }
+.ring text { fill: #f6dcd3; text-anchor: middle; dominant-baseline: middle; font-size: 17px; }
+.ring .tag { fill: #fff; font-size: 18px; }
+.ring .tag-start { text-anchor: start; }
+.ring .tag-end { text-anchor: end; }
+.ring .big { fill: var(--sun); font-size: 46px; }
+.chart { display: block; width: 100%; max-width: 40rem; height: auto; }
+.chart text { fill: var(--muted); font-size: 15px; }
+.chart .val { fill: var(--text); font-weight: 600; }
+.chart .bar { fill: var(--bar); }
+.chart .other { fill: var(--other); }
+.chart .axis { stroke: var(--line); }
+.about .mark:hover { filter: brightness(1.25); }
+.about .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
+.about .chips li { border: 1px solid var(--line); border-radius: 1.25rem; padding: 0.1rem 0.75rem; }
+.birds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; }
+.bird { background: var(--bg); border: 1px solid var(--line); border-radius: 0.8rem; overflow: hidden; }
+.bird img { display: block; width: 100%; height: 16rem; object-fit: cover; }
+.bird figcaption { padding: 0.75rem 1.1rem; overflow-wrap: anywhere; }
+.bird q { display: block; font-size: 1.35rem; quotes: "”" "”"; }
+.bird p { margin: 0.5rem 0; }
+.bird .meta { font-size: 0.85rem; }
+.hand img { display: block; width: 100%; height: auto; border-radius: 0.4rem; box-shadow: 0 6px 28px #0004; }
+.hand figcaption { font-size: 0.85rem; margin-top: 0.5rem; }
+.about blockquote { border-left-color: var(--sun); }
+.about table { width: 100%; }
