@@ -1,0 +1,82 @@
+# Story 3.10: parts left out
+
+## Translations found wrong in the check (not shown)
+
+- Äfter jul. Julebon dä torre Torre Täje gir röte höi
+- Med tanke på frosten brukade man säga: "Hä jär bätter ti kasan än ti hässja".
+- OM Jwledagh på een Söndagh mon falla Få wij een warm Winter medh alla. Och wil sigh starckt Wäder begifwa Aff Owäder märck och wäl tillijka. Wåren blifwer warm och lijn på Jorden Sommaren skal hett och torr warda. Hösten skal kåld och Winteren blifwa
+- Om pingst kommer sent, harma mi mor ättern Rasmus blir det sen vår, å dä va ett säkert märke
+- Så varmt det är i den förra månaden, så kallt
+
+## No explanation could be written
+
+- "Böneskrikan" (nötväckan) kommer fram till husen vid mildväder.
+  - Böneskrikan: could not confirm which bird it is.
+- Duggnätter. Natten till den 25:te bestämmer vårens, till d. 26:te sommarens och till d. 27:de höstens väderlek. Fryser det dessa nätter och fryser det ej ut inom 40 nätter, blir kall höst.
+  - Oklart vad duggnätter är.
+- Duggnätterna efter hvilka kälden släpper.
+  - Oklart vad duggnätterna är.
+- förkunnar här för bonden våren och blid väderlek då man börjat höra hennes läte från skogen.
+  - Oklart vem ”hennes” syftar på.
+- Gjorde han det, så skulle det.bli god ' vinter-och inte mycket snö, men gick han med nästan godvilligt; då skulle: det bli sträng vinter.
+  - Oklart vem som "gick med".
+- Grät Spåstina bl det regn
+  - Oklart vem eller vad Spåstina är.
+- hade " snö i håret ", så skulle det bli en mycket sen vår.
+  - Oklart vem som har snö i håret.
+- Krävtan sträng köld
+  - Oklart om kräftan är stjärntecknet eller djuret.
+- "Många stjärnor och snö[?], ä det inte surna[?], så ska vi få"
+  - Uppteckningen är ofullständig.
+- Mycken kärrdun, betydde en regnig sommar
+  - Kärrdun: could not confirm which plant it is.
+- När en fick se sådana framme, så skulle det bli annat väder.
+  - Oklart vad ”sådana” syftar på.
+- När han bådade vackert väder, hade han hissat vita segel.
+  - Oklart vem ”han” är.
+- När han skriker i åsarna på våren så blir det mildväder.
+  - Oklart vem ”han” är.
+- När han synes i nordväst, sydost blir rägn, nodost och sydväst torka.
+  - Oklart vem ”han” är.
+- Om inte Valtarn är vit när den första kölden kommer, då blir det en sträng barvinter.
+  - Oklart vad Valtarn är.
+- Om "sutarna", en slags tång, äro långa, blir det en sträng vinter.
+  - Oklart om ”sutarna” är en tång eller fisken sutare.
+- Om ymnigt regn faller i Hyllinge Ny, Väntas förunderlig bergning i hvarje by.
+  - Oklart vad Hyllinge nymåne är.
+- Trängeny bådar alltid sträng vinter.
+  - Oklart vad trängny är.
+- yrkar vidare om solen gick ned i regn den dagen sa.varslaen d s strang vinter.
+  - Uppteckningen är ofullständig.
+- Ä dä så att tovera änne töckne hänger ut ôt sijera i sönre än, blir dä mön snö på vårń.
+  - Flagged, but left without an explanation.
+- Å när de går mot sånt vä'r, som när Ingemorane gick bort, då ryker stenen nere ve Källevika.
+  - Flagged, but left without an explanation.
+- 'April torr och ren är bonden till stor men, men april regn tro man förvisst, ger äring stor förutan brist.'
+  - Flagged, but left without an explanation.
+- Är den av - om det är mörkt där den går ut - då hade de för sej det blev ett missväxtår, då blev det torka.
+  - Flagged, but left without an explanation.
+- Är denna dag klar, så blir skörden god.
+  - Flagged, but left without an explanation.
+- Att något samband mellan vind o torka annat än att få säden torr efter regn när det " lufta i håvana " känner jag ej men väl att man sade att kalla nätter i samband med soliga dagar påskyndade mognaden, då " to de på sän " = den vitnade till skörd.
+  - Flagged, but left without an explanation.
+- Då snarwinder (=vädervind) byrå gå wäntär ä tork
+  - Flagged, but left without an explanation.
+- Denna fogel ger ock förehåd om väderleken: när han höres parra, blir det tork-väder.
+  - Flagged, but left without an explanation.
+- Frös, inte.Säden då så blev: Sommaren vacker.
+  - Flagged, but left without an explanation.
+- frost under dessa dagar, så skulle året bli gott, regnade,: det så hände olyckor under sommaren.
+  - Flagged, but left without an explanation.
+- Kall nola betyder, att en får ruskväder.
+  - Flagged, but left without an explanation.
+- Kvinnorna fortsätter var att narra sitt arbete mäd vävning varandra bäst och spinning Vanligast man kunde husmodern i vävstolen, april så är och en flicka vid spolfåra göd, och rocken, däm större april våt å dotter eller piga vid maj kall, spinnrocken, män båd i fyller bondens vävstolen, och vid spinnhus och lador rocken skiftades om så all alla fick lära de olika göromålen
+  - Flagged, but left without an explanation.
+- "Lörda ä en vrne[?], blir det inte bättre, så blir det värre."
+  - Flagged, but left without an explanation.
+- mötes af moln, som dela sig i söder och norr om den
+  - Flagged, but left without an explanation.
+- 'Nårda blama (blå himmel) Sunna tåj (tö), Sunna blama, Nårda snåj (snö).'
+  - Flagged, but left without an explanation.
+- Om det var vackert väder då så skulle det bli gott år.
+  - Flagged, but left without an explanation.
