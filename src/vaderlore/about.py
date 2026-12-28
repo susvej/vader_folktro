@@ -192,8 +192,8 @@ def ring(n: Numbers) -> str:
         out += f'<text class="tag tag-{anchor}" x="{x}" y="{y}">{name}</text>'
     out += (f'<circle class="hub" cx="{c}" cy="{c}" r="{inner}"/>'
             f'<text class="big" x="{c}" y="{c - 6}">{n.near}</text>'
-            f'<text x="{c}" y="{c + 24}">av 365 dagar har ett</text>'
-            f'<text x="{c}" y="{c + 44}">ordspråk inom tre dagar</text>')
+            f'<text x="{c}" y="{c + 24}">av 365 dagar</text>'
+            f'<text x="{c}" y="{c + 44}">har ett nära</text>')
     return out + "</svg>\n"
 
 
@@ -401,7 +401,7 @@ Här samlas de iakttagelserna, från Sverige och från resten av världen, så a
 observationer, och berättar om väder som påverkat historien. Varje påstående har en källa, och varje källa
 visas med sin licens.</p>
 </div>
-<figure class="wheel">{ring(n)}<figcaption>Varje streck är en dag på året. Ju längre streck, desto fler ordspråk.
+<figure class="wheel">{ring(n)}<figcaption>Varje streck är en dag på året. Ju längre streck, desto fler ordspråk. I mitten: dagar med ett ordspråk inom tre dagar.
 <span class="key all"></span> alla språk <span class="key sv"></span> svenska</figcaption></figure>
 </div>
 <ul class="nums">
