@@ -219,12 +219,14 @@ uv run vaderlore-site --out DIR  # or another directory
 
 The builder loads the graph and runs the same check as `vaderlore-check`; if the graph
 fails, it prints the problems, exits 1 and writes nothing. Otherwise it writes plain
-HTML with two scripts of its own and no third-party resources:
+HTML with three scripts of its own and no third-party resources:
 
 | Path | Page |
 |---|---|
 | `index.html` | Start page: Dagens ordspråk with a guess and a reveal, and the day's history item. Holds every scheduled day and 90 fallback sayings, all hidden |
 | `today.js` | Shows the block for the visitor's own date; stores and sends nothing |
+| `weather.js` | Shows today's weather beside the same date in earlier years, under "Dagens väder"; reads only this site's `vader/` files and hides when they are missing or over six hours old |
+| `vader/MM-DD.json` | The history of each date for Stockholm and Uppsala (`vader/idag.json`, today's weather, is written by `uv run vaderlore-weather`, not by the build) |
 | `alla/index.html` | Links to every saying and event, with a filter panel for the sayings: topic, month, day, day name, source, language and free text in the wording and translation. Month and day cover only sayings with a calendar day. Translations show under their wording; the events are hidden while a filter is on |
 | `filter.js` | Shows the panel and hides the lines that do not match; without it the whole list shows. Stores and sends nothing |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
@@ -250,8 +252,10 @@ The site is served by GitHub Pages at <https://vader.vejdemo.se/> (changed from 
 own server on 2026-12-24; see `research/hosting/summary.md`). GitHub Actions
 (`.github/workflows/site.yml`) runs on every push: install, `pytest`,
 `vaderlore-check`, `vaderlore-site --out site`, and prints a fingerprint of the built
-tree. On `main` (push or manual run) it uploads `site/` and deploys it to Pages. No
-secrets are needed.
+tree. On `main` (push, manual run and every hour) it then fetches today's weather from
+SMHI (`uv run vaderlore-weather`, settings in `weather.toml`; a failure never blocks the
+deploy), uploads `site/` and deploys it to Pages. No secrets are needed. GitHub may delay
+hourly runs and stops them after 60 days without activity in the repository.
 
 GitHub Pages sends no custom headers and does no server-side redirects. So the
 Content-Security-Policy and referrer policy are `<meta>` tags in every page, and a moved

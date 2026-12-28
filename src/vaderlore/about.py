@@ -300,7 +300,7 @@ def made(site: Site, n: Numbers) -> str:
          link("https://bolin.su.se/data/stockholm-historical-temps-daily", "Stockholms temperaturserie")
          + " sedan 1756"),
         (link(smhi + "data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/", "SMHI öppna data"),
-         "nederbörd i Uppsala sedan 1836"),
+         "nederbörd och snödjup i Stockholm och Uppsala, och dagens väder"),
         (f"{link('https://www.isof.se/', 'Isof')}, arkivtjänsten {link('https://sok.folke.isof.se/', 'Folke')}",
          "folkminnesuppteckningar, avskrivna och handskrivna"),
         (link("https://spraakbanken.gu.se/", "Språkbanken Text") + " (Korp)",
@@ -438,9 +438,11 @@ samma sak, så att man kan se att bönder i Polen, Island och Småland har titta
 
 <div class="band"><div class="wrap">
 <h2>Bra att veta</h2>
-<p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har ett litet eget skript
-som bara läser dagens datum i din webbläsare för att visa dagens ordspråk, och sidan Alla ordspråk ett som
-filtrerar listan. De sparar och skickar ingenting, och din gissning och dina val stannar på sidan. Den ligger på
+<p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har två små egna skript:
+ett läser dagens datum i din webbläsare för att visa dagens ordspråk, det andra hämtar dagens väder från en
+fil på den här webbplatsen (din webbläsare kontaktar inte SMHI). Sidan Alla ordspråk har ett skript som
+filtrerar listan. Inget av dem sparar något eller skickar uppgifter om dig, och din gissning och dina val
+stannar på sidan. Den ligger på
 {link("https://pages.github.com/", "GitHub Pages")}: GitHub (USA) för vanliga serverloggar med besökarnas
 IP-adresser, som vi själva inte ser.</p>
 <p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{email}">{email}</a>.</p>

@@ -8,7 +8,9 @@ fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
 * ``om-sajten/index.html``, the "Om sajten" page, and ``kallor/index.html``, the
   "Källor" page listing every source and dataset with its licence (FR-WEB-08);
 * ``index.html``, the start page: Dagens ordspråk and the day's history item (FR-WEB-01,
-  FR-WEB-02), with ``today.js``, which shows the visitor's date;
+  FR-WEB-02), with ``today.js``, which shows the visitor's date, and ``weather.js``, which
+  shows today's weather from ``vader/idag.json`` (written by ``vaderlore-weather``, not by
+  this build) beside ``vader/MM-DD.json`` (FR-WEB-05);
 * ``alla/index.html``, every saying and event, with ``filter.js``, the filter panel for
   the sayings;
 * ``404.html`` and ``site.css``.
@@ -41,6 +43,7 @@ from rdflib.term import Node
 from vaderlore import about
 from vaderlore.check import check_graph
 from vaderlore import diary
+from vaderlore.weather_history import HistoryError, history_files
 from vaderlore.daynames import is_weekday
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab,
@@ -54,12 +57,13 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
+WEATHER_FILE = Path(__file__).with_name("weather.js")
 # The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
 LOGO_FILE = Path(__file__).with_name("logo.png")
 LOGO_SIZE = (480, 480)
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
-# No third-party resources: only the site's own CSS and, on two pages, its own scripts.
+# No third-party resources: only the site's own CSS and, on two pages, its own scripts. The start page may also read the site's own weather files.
 # (frame-ancestors is ignored in a meta tag, so it is left out.)
 CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
@@ -314,7 +318,8 @@ class Site:
 
     # layout
 
-    def page(self, path: str, title: str, body: str, canonical: bool = True, kind: str = "") -> str:
+    def page(self, path: str, title: str, body: str, canonical: bool = True, kind: str = "",
+             csp: str = CSP) -> str:
         # "Om sajten" already shows the logo large in its text.
         logo = "" if path == "om-sajten" else (
             f'<img class="footer-logo" src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}" loading="lazy">\n'
@@ -326,7 +331,7 @@ class Site:
             '<html lang="sv">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             # GitHub Pages sends no custom headers, so the policy rides in the page.
-            f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
+            f'<meta http-equiv="Content-Security-Policy" content="{csp}">\n'
             '<meta name="referrer" content="no-referrer">\n'
             f"<title>{e(title)}</title>\n"
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
@@ -1201,10 +1206,13 @@ class Site:
             '<noscript><p>Dagens ordspråk väljs med ett litet skript, som är avstängt i din webbläsare. '
             'Se <a href="/alla">alla ordspråk och händelser</a>.</p></noscript>\n'
             + "".join(blocks)
+            # weather.js fills this and moves it under the shown "Dagens väder" heading.
+            + '<div id="vader" class="weather" hidden></div>\n'
             + self.diary_blocks()
             + '<script src="/today.js" defer></script>\n'
+            + '<script src="/weather.js" defer></script>\n'
         )
-        return self.page("", SITE_NAME, body)
+        return self.page("", SITE_NAME, body, csp=CSP + "; connect-src 'self'")
 
     # everything, about and 404
 
@@ -1406,6 +1414,11 @@ class Site:
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["filter.js"] = FILTER_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files["weather.js"] = WEATHER_FILE.read_bytes().replace(b"\r\n", b"\n")
+        try:
+            files.update(history_files(self.g, self.base))
+        except HistoryError as exc:
+            raise SiteError(str(exc)) from exc
         files["logo.png"] = LOGO_FILE.read_bytes()
         for picture in sorted(about.PICTURES.glob("*.jpg")):
             files[f"om/{picture.name}"] = picture.read_bytes()

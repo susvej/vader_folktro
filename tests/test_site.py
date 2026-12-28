@@ -241,13 +241,13 @@ def test_every_page_has_the_corrections_link(site):
 # --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------
 
 def test_no_scripts_or_third_party_resources(site):
-    """The only scripts are the site's own: ``today.js`` on the start page (story 7.3) and
-    ``filter.js`` on "Alla ordspråk"."""
-    scripts = {site / "index.html": "today.js", site / "alla" / "index.html": "filter.js"}
+    """The only scripts are the site's own: ``today.js`` (story 7.3) and ``weather.js``
+    (story 7.6) on the start page, and ``filter.js`` on "Alla ordspråk"."""
+    scripts = {site / "index.html": ("today.js", "weather.js"), site / "alla" / "index.html": ("filter.js",)}
     for page in html_pages(site):
         content = read(page)
-        if page in scripts:
-            own = f'<script src="/{scripts[page]}" defer></script>'
+        for script in scripts.get(page, ()):
+            own = f'<script src="/{script}" defer></script>'
             assert content.count(own) == 1
             content = content.replace(own, "")
         assert "<script" not in content.lower(), page
@@ -278,6 +278,8 @@ def test_every_page_carries_its_security_policy(site):
         assert '<meta http-equiv="Content-Security-Policy"' in content, page
         assert "default-src 'none'" in content, page
         assert '<meta name="referrer" content="no-referrer">' in content, page
+        # Only the start page may read anything, and only from this site (story 7.6).
+        assert ("connect-src 'self'" in content) == (page == site / "index.html"), page
 
 
 def test_every_page_is_swedish(site):

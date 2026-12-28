@@ -144,6 +144,25 @@ header nav a { margin-left: 0.75rem; }
 table { border-collapse: collapse; font-size: 0.9rem; }
 th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-align: left; vertical-align: top; }
 
+/* Today's weather (story 7.6). The graph: every year's value in a quiet grey, today's
+   forecast the one marked point. */
+.weather { margin-bottom: 2rem; }
+.weather h3 { font-size: 1.25rem; margin: 1.5rem 0 0.5rem; }
+.weather h4 { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; font-size: 1.15rem; margin: 1.25rem 0 0.25rem; color: var(--heading); }
+.weather li { margin-bottom: 0.35rem; }
+.forecast th, .forecast td { padding: 0.35rem 0.3rem; }
+.forecast td { white-space: nowrap; }
+.dots { display: block; width: 100%; height: auto; touch-action: pan-y; }
+.dots text { fill: var(--muted); font-size: 12px; }
+.dots .label { fill: var(--text); font-weight: 600; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; }
+.dots .grid { stroke: var(--line); }
+.dots .year { fill: var(--muted); fill-opacity: 0.6; }
+.dots .extreme { fill: var(--text); fill-opacity: 1; }
+.dots .mean { stroke: var(--text); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.dots .today { fill: #a8382c; stroke: var(--bg); stroke-width: 2; }
+@media (prefers-color-scheme: dark) { .dots .today { fill: var(--sun); } }
+.dots .pointer { fill: none; stroke: var(--link); stroke-width: 2; }
+
 /* The filter panel on "Alla ordspråk". */
 #sayings .translation { display: block; }
 #sayings li > a:first-child { vertical-align: top; }

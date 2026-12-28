@@ -1,0 +1,44 @@
+# Raw dataset: daily snow depth, station 97520 Uppsala, from 1947, SMHI open data, station 97520, parameter 8, corrected
+# archive (story 7.6). The file stays a file (data/raw/, spike 2.1, A-05); only its
+# description is in the graph. Read by weather_history.py for the start page.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:uppsala-snow-depth-97520
+    a dcat:Dataset ;
+    dct:title "SMHI öppna data: snödjup per dygn, station 97520 Uppsala, från 1947"@sv ,
+        "SMHI open data: daily snow depth, station 97520 Uppsala, from 1947"@en ;
+    dct:description "Snödjup i meter kl. 06 UTC. Stationen flyttades i december 1997."@sv ,
+        "Snow depth in metres at 06 UTC. The station moved in December 1997."@en ;
+    dct:publisher agent:smhi ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage <https://www.smhi.se/data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/> ;
+    dct:spatial place:uppsala ;
+    :creditText "Källa: SMHI öppna data, station 97520 Uppsala, snödjup. Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden för samma datum över åren sammanställda till medel, andel år och högsta värde. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: the values of the same date over the years summarised as mean, share of years and highest value. The raw data are unchanged."@en ;
+    dcat:distribution dataset:uppsala-snow-depth-97520-2026-12-28 .
+
+dataset:uppsala-snow-depth-97520-2026-12-28
+    a dcat:Distribution ;
+    dct:title "Station 97520, parameter 8, corrected-archive (nedladdad 2026-12-28)"@sv ,
+        "Station 97520, parameter 8, corrected-archive (downloaded 2026-12-28)"@en ;
+    dcat:accessURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/8/station/97520.json> ;
+    dcat:downloadURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/8/station/97520/period/corrected-archive/data.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    # No publisher version: the download date stands for the version.
+    dcat:version "2026-12-28"^^xsd:token ;
+    :downloadedOn "2026-12-28"^^xsd:date ;
+    :localPath "data/raw/smhi-p8-97520-corrected-archive.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "7d345a7f31b8c983cfe79fba6418cbf32fefb00ce6e9a22aae7af8548e03285c"^^xsd:hexBinary
+    ] .
