@@ -147,3 +147,61 @@ th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-ali
 /* modern Swedish and explanation of a saying (story 3.10) */
 .modern { border-left: 3px solid currentColor; padding-left: 0.8rem; margin: 1rem 0; }
 .modern p { margin: 0.3rem 0; }
+
+/* "Om sajten" (story 7.10): bands across the whole window, their content in a wider column. */
+.about-page main { max-width: none; padding: 0; }
+.about-page footer { margin-top: 0; }
+.about { --red: #7d1f17; --heading: #7d1f17; --sun: #f5c542; --card: #fbf3ef; --bar: #a8382c; --other: #b9a29b; }
+@media (prefers-color-scheme: dark) { .about { --heading: #f5c542; --card: #261a17; --bar: #e0735f; --other: #8a726b; } }
+.about * { min-width: 0; }
+.about .band { padding: 2rem max(1rem, 5vw) 2.5rem; }
+.about .wrap { max-width: 64rem; margin: 0 auto; }
+.about .alt { background: var(--card); }
+.about .red { background: var(--red); color: #fff7f2; }
+.about .red a { color: #fff7f2; }
+.about h1, .about h2, .about h3, .about q { font-family: "Palatino Linotype", Palatino, Georgia, serif; font-weight: 400; line-height: 1.15; }
+.about h1 { font-size: 3rem; margin: 0 0 0.5rem; color: var(--sun); }
+.about h2 { font-size: 2.1rem; color: var(--heading); border: 0; margin: 0 0 1rem; }
+.about h3 { font-size: 1.4rem; margin: 1.75rem 0 0.5rem; }
+.about p { max-width: 68ch; }
+.about figure { margin: 0; }
+.about .logo { width: 9rem; margin: 0 0 0.5rem; }
+.about .lede { font-size: 1.2rem; }
+.about .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 2rem 3rem; align-items: center; }
+.about .top { align-items: start; }
+.about .nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: 1.25rem; margin: 2rem 0 0; padding: 0; list-style: none; }
+.about .nums b { display: block; font: 400 2.8rem/1.1 "Palatino Linotype", Palatino, Georgia, serif; color: var(--sun); }
+.about .key { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 3px; margin-left: 0.75rem; }
+.about .key.all { background: #ffd9cc; }
+.about .key.sv { background: var(--sun); }
+.ring { display: block; width: 100%; height: auto; }
+.ring .all, .ring .sv { stroke-width: 2.6; stroke-linecap: round; }
+.ring .all { stroke: #ffd9cc; }
+.ring .sv { stroke: var(--sun); }
+.ring .spoke { stroke: #fff; stroke-opacity: 0.18; }
+.ring .hub { fill: none; stroke: #fff; stroke-opacity: 0.35; }
+.ring text { fill: #f6dcd3; text-anchor: middle; dominant-baseline: middle; font-size: 17px; }
+.ring .tag { fill: #fff; font-size: 18px; }
+.ring .tag-start { text-anchor: start; }
+.ring .tag-end { text-anchor: end; }
+.ring .big { fill: var(--sun); font-size: 46px; }
+.chart { display: block; width: 100%; max-width: 40rem; height: auto; }
+.chart text { fill: var(--muted); font-size: 15px; }
+.chart .val { fill: var(--text); font-weight: 600; }
+.chart .bar { fill: var(--bar); }
+.chart .other { fill: var(--other); }
+.chart .axis { stroke: var(--line); }
+.about .mark:hover { filter: brightness(1.25); }
+.about .chips { display: flex; flex-wrap: wrap; gap: 0.5rem; padding: 0; list-style: none; }
+.about .chips li { border: 1px solid var(--line); border-radius: 1.25rem; padding: 0.1rem 0.75rem; }
+.birds { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: 1.5rem; }
+.bird { background: var(--bg); border: 1px solid var(--line); border-radius: 0.8rem; overflow: hidden; }
+.bird img { display: block; width: 100%; height: 16rem; object-fit: cover; }
+.bird figcaption { padding: 0.75rem 1.1rem; overflow-wrap: anywhere; }
+.bird q { display: block; font-size: 1.35rem; quotes: "”" "”"; }
+.bird p { margin: 0.5rem 0; }
+.bird .meta { font-size: 0.85rem; }
+.hand img { display: block; width: 100%; height: auto; border-radius: 0.4rem; box-shadow: 0 6px 28px #0004; }
+.hand figcaption { font-size: 0.85rem; margin-top: 0.5rem; }
+.about blockquote { border-left-color: var(--sun); }
+.about table { width: 100%; }

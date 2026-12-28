@@ -253,6 +253,8 @@ def test_no_scripts_or_third_party_resources(site):
         assert "<script" not in content.lower(), page
         # the only image is the site's own logo
         content = re.sub(r'<img (?:class="(?:footer-)?logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+"(?: loading="lazy")?>', "", content)
+        if page == site / "om-sajten" / "index.html":  # and its own pictures (story 7.10)
+            content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*" loading="lazy">', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
         assert re.search(r"<[^>]*\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers (in tags; saying text may hold "Onsdags=")
@@ -628,3 +630,25 @@ def test_a_parent_without_child_motifs_is_shown_as_a_family(small_graph):
     section = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL)).variants(a)
     assert '<p class="family">Samma idé: Kroppen: krämpor bådar väderomslag' in section
     assert "Motiv: Kroppen" not in section and f'href="/saying/{WOLF}"' in section
+
+
+# --- story 7.10: the new "Om sajten" ------------------------------------------------------
+
+def test_about_page_is_dedicated_and_has_no_inline_style_or_script(site):
+    content = read(site / "om-sajten" / "index.html")
+    assert "Kerstin V</strong>, pensionerad meteorolog, av hennes dotter <strong>Susanne V" in content
+    assert " style=" not in content and "<style" not in content and "<script" not in content
+    assert '<body class="about-page">' in content
+    assert 'href="https://www.smhi.se/"' in content
+
+
+def test_about_page_pictures_are_the_sites_own_files(site):
+    for name in re.findall(r'src="/(om/[^"]+)"', read(site / "om-sajten" / "index.html")):
+        assert (site / name).is_file(), name
+    assert {p.name for p in (site / "om").iterdir()} == {p.name for p in site_module.about.PICTURES.glob("*.jpg")}
+
+
+def test_about_page_bird_sayings_are_in_the_real_graph(real_graph):
+    saying = vocab(real_graph.base).Saying
+    for _, _, slug, _, _ in site_module.about.BIRDS:
+        assert (URIRef(f"{real_graph.base}saying/{slug}"), RDF.type, saying) in real_graph.data, slug
