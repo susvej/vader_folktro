@@ -103,7 +103,7 @@ def check_tags(rel: str, page: str) -> list[str]:
         if tag == '<script src="/filter.js" defer>' and rel == "alla/index.html":
             continue
         # The site's own logo, in the header and on "Om sajten" (story 7.7).
-        if re.fullmatch(r'<img (?:class="logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+">', tag):
+        if re.fullmatch(r'<img (?:class="(?:footer-)?logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+"(?: loading="lazy")?>', tag):
             continue
         out.append(f"loads or embeds: {tag}")
     return out
