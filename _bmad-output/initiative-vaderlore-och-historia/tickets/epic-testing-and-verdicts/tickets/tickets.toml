@@ -64,3 +64,16 @@ after = ["3.2", "3.5", 1]
 hitl = false
 risk = "low"
 refine = true
+
+[[entry]]
+id = 7
+type = "story"
+title = "The testable January sayings are tested on historical series"
+description = "The 17 testable January sayings are tested with the story 4.4 engine where they were said and in Sweden, with definitions committed before any result and foreign series described with licence and credit."
+verify = "A tested January saying page shows the Testbart claim, the method, the result with uncertainty, and provenance of the data."
+covers = ["FR-TST-05", "FR-TST-07", "FR-TST-09", "NFR-RIG-01", "NFR-LIC-02"]
+invariants = ["INV-1", "INV-2"]
+after = [4]
+hitl = true
+risk = "high"
+refine = true
