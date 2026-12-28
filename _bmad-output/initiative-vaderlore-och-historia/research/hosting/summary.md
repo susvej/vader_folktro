@@ -27,6 +27,11 @@ date: 2026-12-23
 
 Full evidence, comparison tables and sources: [hosting.md](hosting.md). Claims ledger: [claims.md](claims.md).
 
+> **Amended 2026-12-28 (story 8.1).** The snapshot goes to **Cloudflare R2** (EU), not
+> Backblaze B2: the builder already has a Cloudflare account. The mirror is GitLab,
+> pushed by GitHub Actions; Codeberg's terms now exclude mostly AI-written projects.
+> See README, "Backup and restore".
+
 ## Budget (OQ-04)
 
 The builder's answer at the plan gate (2026-12-23) was: *"I can host this on Cloudflare for nothing I think. We also have our own server, vejdemo.se is hosted there."*
