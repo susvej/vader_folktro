@@ -12,6 +12,7 @@ pair). Building the whole real graph takes minutes since story 3.2; exactly one 
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import unquote
 
 import pytest
 from rdflib import RDF, Literal, URIRef
@@ -236,6 +237,15 @@ def test_every_page_has_the_corrections_link(site):
     assert len(pages) >= 6
     for page in pages:
         assert f'href="mailto:{EMAIL}?subject=' in read(page), page
+
+
+def test_every_saying_page_has_a_report_link(site):
+    pages = [p for p in html_pages(site) if p.parent.parent.name == "saying"]
+    assert pages
+    for page in pages:
+        found = re.search(r'<p class="report"><a href="mailto:([^?"]+)\?subject=[^"]*&amp;body=([^"]*)">', read(page))
+        assert found and found[1] == EMAIL, page
+        assert "Översättningen är fel" in unquote(found[2]), page
 
 
 # --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------

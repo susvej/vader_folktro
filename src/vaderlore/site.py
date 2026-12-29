@@ -1026,6 +1026,21 @@ class Site:
         sv = "".join(f'<br>\n<span class="translation">{text(t)}</span>' for t in _swedish(g, node, v.swedishText))
         return self.link(node) + meta + sv
 
+    def report_link(self, path: str) -> str:
+        """A mail to the corrections address about this saying, with the choices filled in.
+        Nothing is sent by the site itself."""
+        body = "\r\n".join((
+            f"Ordspråk: {self.base}{path}", "",
+            "Sätt ett kryss:",
+            "[ ] Översättningen är fel",
+            "[ ] Förklaringen är fel",
+            "[ ] Något verkar konstigt med bedömningen",
+            "[ ] Annat", "",
+            "Beskriv gärna:", ""))
+        subject = quote(f"Rapport: /{path}", safe="")
+        href = f"mailto:{self.config.email}?subject={subject}&body={quote(body, safe='')}"
+        return f'<p class="report"><a href="{e(href)}">Rapportera ett fel i det här ordspråket</a></p>\n'
+
     def saying_page(self, saying: Node) -> str:
         g, v = self.g, self.v
         path = self.page_path(saying)
@@ -1034,7 +1049,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{self.report_link(path)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
