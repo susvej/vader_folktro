@@ -3455,12 +3455,6 @@ method:recipe-39f629cfd4
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
 
-method:recipe-3a10c42dd4
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Ta fram uppgifter om temperaturen och nederbörden den 19 januari (Hindersmässa) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature , dataset:uppsala-precipitation-97520 .
-
 method:recipe-3a48f0bab1
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var uppehåll den 13 juli (Joel) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -3832,12 +3826,6 @@ method:recipe-41763d4e17
     :hasDescription "Dela upp så många år som möjligt efter om det var uppehåll vid den tid som ordspråket nämner eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
-
-method:recipe-417eae5957
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det var kallt den 26 januari (Polykarpus) eller inte. Jämför sedan temperaturen efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
 method:recipe-4185614dd6
     a :TestMethod , :TestRecipe ;
@@ -7503,12 +7491,6 @@ method:recipe-8f5d35d494
     :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
-method:recipe-8f7c6c64e3
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det åskade i januari eller inte. Jämför sedan temperaturen efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
-
 method:recipe-8f8e2f9a42
     a :TestMethod , :TestRecipe ;
     :hasDescription "Ta fram uppgifter om temperaturen den 13 januari (Tjugondedag jul) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -8074,11 +8056,6 @@ method:recipe-9bfd61e916
     :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Anteckningar om när växter och djur visar sig år för år. Projektet har inga sådana."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
-method:recipe-9c6c1245fa
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det var frost den 13 januari (Tjugondedag jul) eller inte. Jämför sedan frosten efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
-
 method:recipe-9cd9aa4b99
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var frost den 22 februari (Peter Katt) eller inte. Jämför sedan temperaturen efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -8615,12 +8592,6 @@ method:recipe-a870a00c03
     :hasDescription "Dela upp så många år som möjligt efter om det regnade den 25 april (Markus) eller inte. Jämför sedan regnet efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
-
-method:recipe-a8843bd291
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det var frost den 18 januari (Prisca) eller inte. Jämför sedan temperaturen efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
 method:recipe-a888a9713f
     a :TestMethod , :TestRecipe ;
@@ -9499,12 +9470,6 @@ method:recipe-bd03931bf9
     :hasDescription "Dela upp så många år som möjligt efter om tecknet som ordspråket nämner syntes på vintern eller inte. Jämför sedan snön efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
 
-method:recipe-bd0b4a7e4e
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Notera vädret den 4 januari (Titus) för så många år som möjligt. Jämför sedan temperaturen och nederbörden under den tid ordspråket nämner och se om vädret höll i sig eller kom tillbaka oftare än andra år. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature , dataset:uppsala-precipitation-97520 .
-
 method:recipe-bd1ae05462
     a :TestMethod , :TestRecipe ;
     :hasDescription "Ta fram uppgifter om temperaturen den 25 maj (Urbanus) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -9521,11 +9486,6 @@ method:recipe-bd8c875d68
     :hasDescription "Notera vädret den 27 juni (Crescens) för så många år som möjligt. Jämför sedan temperaturen och nederbörden under den tid ordspråket nämner och se om vädret höll i sig eller kom tillbaka oftare än andra år. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature , dataset:uppsala-precipitation-97520 .
-
-method:recipe-bdc7379cd2
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om djuren eller växterna betedde sig som ordspråket säger den 15 januari (Maurus) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
 
 method:recipe-bdf945f83a
     a :TestMethod , :TestRecipe ;
@@ -12069,12 +12029,6 @@ method:recipe-f0f2e36502
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
 
-method:recipe-f17b053128
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Notera vädret den 8 januari (Erhard) för så många år som möjligt. Jämför sedan temperaturen och nederbörden under den tid ordspråket nämner och se om vädret höll i sig eller kom tillbaka oftare än andra år. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature , dataset:uppsala-precipitation-97520 .
-
 method:recipe-f18dae74fb
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var frost den 23 april (Georgius) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -13244,7 +13198,6 @@ saying:an-peter-und-pol-lauft-der-228594 :hasPossibleTestMethod method:recipe-fe
 saying:an-petri-stuhl-geht-der-winter-5b83fd :hasPossibleTestMethod method:recipe-c7818c094d .
 saying:an-philippi-saet-unser-herrgott-dem-c84848 :hasPossibleTestMethod method:recipe-a75502ad79 .
 saying:an-s-paul-bricht-sich-das-d441d9 :hasPossibleTestMethod method:recipe-0072db9a97 .
-saying:an-s-vincenz-groe-kalte-an-2e0aed :hasPossibleTestMethod method:recipe-c7db1e71b0 .
 saying:an-sanct-johann-gafft-man-hinein-60f2e8 :hasPossibleTestMethod method:recipe-85e0118ce7 .
 saying:an-sanct-martin-lege-holz-ins-b0c644 :hasPossibleTestMethod method:recipe-8d5d47d9ad .
 saying:an-sanct-martin-scherzt-der-winter-c68f8f :hasPossibleTestMethod method:recipe-fb9c91256e .
@@ -13476,7 +13429,6 @@ saying:ar-nymanens-spetsar-vassa-badar-detta-64d581 :hasPossibleTestMethod metho
 saying:ar-oktober-dimmig-kan-man-mycket-87e482 :hasPossibleTestMethod method:recipe-6bd9770fff .
 saying:ar-pa-marten-biskop-mulet-dygnet-849e06 :hasPossibleTestMethod method:recipe-318ece20de .
 saying:ar-petrusfiagen-mycket-varm-blir-i-0fac61 :hasPossibleTestMethod method:recipe-064f5212a1 .
-saying:ar-polykarpus-kall-blir-sommaren-varm-a878da :hasPossibleTestMethod method:recipe-417eae5957 .
 saying:ar-ravar-och-radjur-feta-pa-b8dbd6 :hasPossibleTestMethod method:recipe-18ff2a75b7 .
 saying:ar-regnbagen-dubbel-blir-det-regn-0de7be :hasPossibleTestMethod method:protocol-2f173f591d .
 saying:ar-sadana-vinfaller-insatta-som-timmer-3db08f :hasPossibleTestMethod method:protocol-cb4f468832 .
@@ -14634,7 +14586,6 @@ saying:det-bada-ocksa-styggt-vader-nar-b5adda :hasPossibleTestMethod method:prot
 saying:det-badade-regn-om-brod-foll-31eb2b :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:det-badar-afven-blast-och-storm-08a9ef :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:det-betydde-att-en-skulle-fa-12abcf :hasPossibleTestMethod method:protocol-6ad4a23ad1 .
-saying:det-betydde-att-sa-mycket-sno-5c461f :hasPossibleTestMethod method:recipe-a5f8ff42d6 .
 saying:det-betyder-regn-da-lopporna-ar-73490d :hasPossibleTestMethod method:protocol-1aa4500f83 .
 saying:det-blev-nederbord-tredje-dygnet-efter-86d926 :hasPossibleTestMethod method:protocol-6ad4a23ad1 .
 saying:det-blir-annat-vader-sa-pappa-ec6962 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
@@ -14683,7 +14634,6 @@ saying:det-vader-det-ar-den-27-6fae18 :hasPossibleTestMethod method:recipe-7c0b9
 saying:det-vader-som-ar-annandagpask-skall-8fb4b5 :hasPossibleTestMethod method:recipe-f4aa0bfdca .
 saying:det-vader-som-ar-den-dagen-1626a9 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:det-vader-som-rader-dessa-dagar-0d0db0 :hasPossibleTestMethod method:protocol-8ab951cbc1 .
-saying:det-vader-som-var-pa-karl-2df179 :hasPossibleTestMethod method:recipe-ccb9b2f339 .
 saying:det-vader-vi-har-pa-fredan-3f7d4f :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:det-vaderstreck-ditat-krakorna-flyga-till-248cfe :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:det-vaderstrek-eller-den-vind-som-2418b2 :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
@@ -16845,7 +16795,6 @@ saying:in-midlothian-the-miners-think-that-acd694 :hasPossibleTestMethod method:
 saying:in-n-mai-verdroogt-vertrocknet-nischt-9a5398 :hasPossibleTestMethod method:recipe-49205c7f50 .
 saying:in-oregon-the-approach-of-snakes-7569df :hasPossibleTestMethod method:protocol-fc750976a9 .
 saying:in-persons-of-weak-and-irritable-2a7cd4 :hasPossibleTestMethod method:protocol-d4d2572a5f .
-saying:in-petri-cathedra-glacie-si-stringitur-ae04a0 :hasPossibleTestMethod method:recipe-a8843bd291 .
 saying:in-russland-sollen-am-nikyta-tage-1ce99f :hasPossibleTestMethod method:recipe-8c89eb1620 .
 saying:in-sa-vigilia-de-sanctu-marcu-5ac085 :hasPossibleTestMethod method:recipe-9644ba1d4f .
 saying:in-schlesien-erwartet-man-regen-wenn-aa5224 :hasPossibleTestMethod method:protocol-233db42b90 .
@@ -17162,8 +17111,6 @@ saying:jan-10-this-day-sheweth-the-9febf8 :hasPossibleTestMethod method:recipe-6
 saying:jan-11-before-noone-this-day-016058 :hasPossibleTestMethod method:recipe-ccec7e9e68 .
 saying:jan-12-this-day-being-the-95245c :hasPossibleTestMethod method:recipe-9338800ab3 .
 saying:jan-2-this-day-sheweth-the-eeacb5 :hasPossibleTestMethod method:recipe-a6718361a0 .
-saying:jan-4-this-day-doth-shew-42faeb :hasPossibleTestMethod method:recipe-bd0b4a7e4e .
-saying:jan-8-this-day-before-noone-c1e6d3 :hasPossibleTestMethod method:recipe-f17b053128 .
 saying:jan-9-this-daye-openeth-the-ea9bb1 :hasPossibleTestMethod method:recipe-314df5b1f4 .
 saying:jana-chrzciela-juz-kwiecia-wiela-afb0c3 :hasPossibleTestMethod method:recipe-db906c0f13 .
 saying:janiveer-freeze-the-pot-by-the-5392fc :hasPossibleTestMethod method:recipe-38b42280d2 .
@@ -19315,7 +19262,6 @@ saying:om-det-fore-kl-12-pa-b56133 :hasPossibleTestMethod method:protocol-35d9de
 saying:om-det-forsta-gangen-pa-varen-4f4bc2 :hasPossibleTestMethod method:protocol-123fda2348 .
 saying:om-det-fros-mellan-forsta-och-ec4646 :hasPossibleTestMethod method:recipe-79c3edf5ee .
 saying:om-det-fros-natten-till-sten-f49854 :hasPossibleTestMethod method:recipe-5690dedc6d .
-saying:om-det-fros-pa-vid-knut-d40024 :hasPossibleTestMethod method:recipe-9c6c1245fa .
 saying:om-det-fros-varfrudagen-sa-skulle-cabb68 :hasPossibleTestMethod method:recipe-79c3edf5ee .
 saying:om-det-fryser-annandags-och-tredjedagsnatten-a23662 :hasPossibleTestMethod method:recipe-cc7e41f41f .
 saying:om-det-fryser-da-sa-ar-f220cd :hasPossibleTestMethod method:protocol-673f29ad7e .
@@ -19501,7 +19447,6 @@ saying:om-hasten-ruskar-sig-i-seln-78c527 :hasPossibleTestMethod method:protocol
 saying:om-hasten-skakar-sej-i-selen-7b9464 :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:om-himlen-var-rod-aftonrodnad-sade-9f0f17 :hasPossibleTestMethod method:protocol-b7a3570a43 .
 saying:om-himmelen-eller-rymnden-ar-randig-01ca32 :hasPossibleTestMethod method:protocol-35d9de792c .
-saying:om-hindriksmasso-ar-vackraste-vintervader-alla-574aa0 :hasPossibleTestMethod method:recipe-3a10c42dd4 .
 saying:om-hog-sjo-satter-in-fran-e0f9c0 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:om-hon-var-labbi-a-matt-387c66 :hasPossibleTestMethod method:recipe-a6ecc3eb24 .
 saying:om-honan-ej-far-takdropp-kyndelsmesso-3eba34 :hasPossibleTestMethod method:recipe-4964e3dc06 .
@@ -20315,7 +20260,6 @@ saying:regnar-det-kyndelsmassonatteniskada-det-humlerot-1fca41 :hasPossibleTestM
 saying:regnar-det-mandagen-efter-nymanad-sa-9299f3 :hasPossibleTestMethod method:protocol-8ab951cbc1 .
 saying:regnar-det-matsdagen-blir-det-fyratio-e3b1c7 :hasPossibleTestMethod method:recipe-40509ec395 .
 saying:regnar-det-nyarsafton-sa-blir-hobergningen-f2c3f5 :hasPossibleTestMethod method:recipe-e48127d1d1 .
-saying:regnar-det-nyarsdagen-och-d-2-3fe2ba :hasPossibleTestMethod method:recipe-c2eb23eb7a .
 saying:regnar-det-och-solen-skiner-sa-0fd9f0 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:regnar-det-pa-galle-vaxer-det-af4026 :hasPossibleTestMethod method:recipe-e85fb7efea .
 saying:regnar-det-pa-midsommardagen-da-skall-6af117 :hasPossibleTestMethod method:recipe-df138cf4f3 .
@@ -20604,7 +20548,6 @@ saying:sadant-vader-det-ar-trefaldighetssondag-sadant-883119 :hasPossibleTestMet
 saying:sadant-vader-det-da-ar-blir-57532f :hasPossibleTestMethod method:recipe-3261b05faf .
 saying:sadant-vader-det-var-luciadagen-sadant-37c8e6 :hasPossibleTestMethod method:recipe-edf75cb156 .
 saying:sadant-vader-det-var-pa-nyarsnyet-5d3896 :hasPossibleTestMethod method:protocol-13393ed71f .
-saying:sadant-vader-det-var-under-nyarsnyet-74818e :hasPossibleTestMethod method:recipe-a3255d9184 .
 saying:sadant-vader-som-det-ar-fyrai-c8118f :hasPossibleTestMethod method:recipe-cf50acec2c .
 saying:sadant-vader-som-det-ar-langfredagen-bdf323 :hasPossibleTestMethod method:recipe-a3756c98fd .
 saying:sadant-vader-som-det-var-da-57c473 :hasPossibleTestMethod method:protocol-be2ebe8519 .
@@ -21259,7 +21202,6 @@ saying:spiders-when-they-are-seen-crawling-73391c :hasPossibleTestMethod method:
 saying:spiders-when-they-are-seen-crawling-b0c483 :hasPossibleTestMethod method:recipe-4f0c0fa76c .
 saying:spiders-work-hard-and-spin-their-6a7d85 :hasPossibleTestMethod method:protocol-fc750976a9 .
 saying:spielen-im-hornung-die-mucken-baut-b6171e :hasPossibleTestMethod method:recipe-6cb38cf158 .
-saying:spielt-die-muck-um-habakuk-der-890d28 :hasPossibleTestMethod method:recipe-bdc7379cd2 .
 saying:spille-krakan-skriker-alltid-kort-fore-323b77 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:spillkrakans-regenkrickas-rop-badade-regn-e646cb :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:spindelvav-i-graset-badar-en-vacker-4f20c2 :hasPossibleTestMethod method:protocol-fc750976a9 .
@@ -21272,7 +21214,6 @@ saying:st-agatha-is-rich-in-snow-4ea0e6 :hasPossibleTestMethod method:recipe-e94
 saying:st-anna-kuhl-am-morgen-df3787 :hasPossibleTestMethod method:recipe-8d8c7fc83a .
 saying:st-anton-im-januar-findet-er-a8335b :hasPossibleTestMethod method:recipe-b4a88a07b1 .
 saying:st-antonius-den-schneehandler-ae4eb4 :hasPossibleTestMethod method:recipe-fd58384479 .
-saying:st-antonius-macht-die-brucke-und-17a05d :hasPossibleTestMethod method:recipe-b4a88a07b1 .
 saying:st-antonius-mit-dem-weien-barte-6ad91a :hasPossibleTestMethod method:recipe-fd58384479 .
 saying:st-barnabas-macht-wieder-gut-was-8a7692 :hasPossibleTestMethod method:recipe-c257cbf89b .
 saying:st-blasius-stot-dem-winter-die-6a1f5f :hasPossibleTestMethod method:recipe-4aba991d4c .
@@ -22015,7 +21956,6 @@ saying:toradagsny-och-sondagsny-ansags-medforai-daligt-d75fb7 :hasPossibleTestMe
 saying:torbosen-torndyfveln-hjelptes-alltid-upp-pa-d92303 :hasPossibleTestMethod method:recipe-1aad23be07 .
 saying:tordonstid-fe7415 :hasPossibleTestMethod method:recipe-f544e1d5c3 .
 saying:torka-badar-godt-ar-006008 :hasPossibleTestMethod method:recipe-f7da3c7f20 .
-saying:torr-januari-badar-vat-sommar-dc81d1 :hasPossibleTestMethod method:recipe-a5aebd53c8 .
 saying:torr-mars-och-vat-april-gor-e675bd :hasPossibleTestMethod method:recipe-0a6e18a167 .
 saying:torre-toyr-froset-korn-og-rotet-4d0f9a :hasPossibleTestMethod method:recipe-af1a5aeb47 .
 saying:torren-med-sitt-skjegg-lokkar-borni-f89513 :hasPossibleTestMethod method:recipe-5351f8bfc6 .
@@ -22671,7 +22611,6 @@ saying:wenn-der-marz-wind-bringt-und-13155b :hasPossibleTestMethod method:recipe
 saying:wenn-der-marz-wind-bringt-und-d305d5 :hasPossibleTestMethod method:recipe-8febcbf4bc .
 saying:wenn-der-marz-wuthet-heizt-das-01df7c :hasPossibleTestMethod method:recipe-70ea6e062d .
 saying:wenn-der-maulwurf-die-erde-aufwirt-38751a :hasPossibleTestMethod method:protocol-d4d2572a5f .
-saying:wenn-der-maulwurf-wirft-im-januar-5d4649 :hasPossibleTestMethod method:recipe-793e80e60a .
 saying:wenn-der-mistwagen-im-februar-staubt-385d42 :hasPossibleTestMethod method:recipe-6c5125b815 .
 saying:wenn-der-mond-den-ring-hat-7edc44 :hasPossibleTestMethod method:protocol-2d75955059 .
 saying:wenn-der-mond-hat-einen-ring-1ae93b :hasPossibleTestMethod method:protocol-2d75955059 .
@@ -23021,7 +22960,6 @@ saying:wenn-s-im-advent-viel-biecht-bbf049 :hasPossibleTestMethod method:recipe-
 saying:wenn-s-im-august-ohne-regen-793567 :hasPossibleTestMethod method:recipe-69cce66f45 .
 saying:wenn-s-im-august-stark-thauen-757a0f :hasPossibleTestMethod method:recipe-c401ce4260 .
 saying:wenn-s-im-fra14elig-vil-gensebla14emle-2b07ca :hasPossibleTestMethod method:recipe-fe5c17b6f7 .
-saying:wenn-s-im-janner-donnert-uber-0b7c0d :hasPossibleTestMethod method:recipe-8f7c6c64e3 .
 saying:wenn-s-im-januar-donnert-so-50c074 :hasPossibleTestMethod method:recipe-533ac10d38 .
 saying:wenn-s-im-juli-bei-neumond-f1296b :hasPossibleTestMethod method:recipe-43edc97a5c .
 saying:wenn-s-im-juni-donnert-so-2fe483 :hasPossibleTestMethod method:recipe-873a8c3355 .
@@ -23739,7 +23677,6 @@ saying:wie-am-aschermittwoch-das-wetter-war-148dc8 :hasPossibleTestMethod method
 saying:wie-auf-fronleichnam-die-blumen-welken-abe0e1 :hasPossibleTestMethod method:recipe-8d4d891e01 .
 saying:wie-das-erste-gewitter-zieht-so-708dc2 :hasPossibleTestMethod method:protocol-df81db1b59 .
 saying:wie-das-wetter-am-himmelfahrtstag-so-42c49a :hasPossibleTestMethod method:recipe-6c955d3062 .
-saying:wie-das-wetter-am-macarius-war-999f42 :hasPossibleTestMethod method:recipe-a6718361a0 .
 saying:wie-das-wetter-am-sieben-bruder-bdca33 :hasPossibleTestMethod method:recipe-ce2d63f693 .
 saying:wie-das-wetter-an-aschermittwoch-ist-a74e42 :hasPossibleTestMethod method:recipe-efe867c375 .
 saying:wie-das-wetter-an-marien-geburt-241de8 :hasPossibleTestMethod method:recipe-efc9ca7a97 .
