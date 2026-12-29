@@ -205,7 +205,7 @@ def test_a_january_page_shows_today_first_and_history_directly_under(real_graph)
 def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
     day19 = site.test_page("jan-19")
-    assert "Uppehåll dagarna runt omkring" in day19 and "Utfall med tecknet" not in day19
+    assert "Jämförelsetal" in day19 and "Utfall med tecknet" not in day19
     assert "räknade vi fram utfallet" in day19
     assert "Utfall med tecknet" in site.test_page("jan-18")
     mole = site.answer(site.tested()["jan-16"][2])
@@ -216,10 +216,19 @@ def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
 
 def test_an_undecided_saying_names_the_clear_side_results_and_claims_no_agreement(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
-    page = site.saying_page(site.tested()["jan-18"][2])
-    assert "Med andra val syns ett samband: 22 februari i stället för 18 januari (Stockholm 1941–" in page
-    assert "Uppsala från 1722" in page and "varken håller med eller säger emot" in page
-    assert "Håller delvis med" not in page and "motsatt håll" in site.test_page("jan-25")
+    assert "Med andra val syns ett samband åt motsatt håll" in site.test_page("jan-25")
+    assert "varken håller med eller säger emot" in site.saying_page(site.tested()["jan-04"][2])
+
+
+def test_petri_stol_is_decided_on_22_february_and_says_it_was_changed(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    saying = site.tested()["jan-18"][2]
+    page = site.saying_page(saying)
+    for part in ("Efter att ha sett resultaten bytte vi till 22 februari", "wetter.de", "18 januari"):
+        assert part in page, part
+    assert "22 februari var en frostdag" in site.test_page("jan-18")
+    assert "Ändrat efter att reglerna bestämdes" in site.test_page("jan-18")
+    assert "mer troligt än inte" in site.test_page("jan-18-priska")
 
 
 def test_the_method_text_shows_the_note_and_any_change_of_rules():

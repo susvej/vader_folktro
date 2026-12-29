@@ -26,7 +26,7 @@ from vaderlore.series import SeriesError
 # Day numbers, months and places as written in the Swedish texts.
 PLACES = {"uppsala": "Uppsala", "stockholm": "Stockholm", "potsdam": "Potsdam",
           "central-england": "mellersta England", "england-wales": "England och Wales"}
-YES_NO = {"any_rain", "all_rain", "frost_day", "thaw", "all_ice", "new_moon_rain"}
+YES_NO = {"any_rain", "all_rain", "frost_day", "any_frost", "thaw", "all_ice", "new_moon_rain"}
 MOON_KINDS = {"new_moon_mean", "new_moon_rain"}
 
 
@@ -106,7 +106,7 @@ def _needs(cond: dict) -> tuple[str, ...]:
     kind = cond["kind"]
     if kind == "snow":
         return "r", "t"
-    if kind in ("frost_day", "last_frost"):
+    if kind in ("frost_day", "any_frost", "last_frost"):
         return ("min",)
     if kind in ("thaw", "all_ice", "ice_days"):
         return ("max",)
@@ -145,6 +145,8 @@ def year_value(cond: dict, source: Source, year: int, shift: int, rules: dict) -
         return "ok", float(sum(map(rain, x)) >= cond["min_days"])
     if kind == "frost_day":
         return "ok", float(all(map(frost, x)))
+    if kind == "any_frost":
+        return "ok", float(any(map(frost, x)))
     if kind == "thaw":
         return "ok", float(all(v > 0 if source.mean_mode else v >= rules["thaw_at_least"] for v in x))
     if kind == "all_ice":
@@ -275,6 +277,29 @@ def compare_summary(rows: list[DayRow], left_out: int) -> o.Summary:
                      rows[0].year, rows[-1].year, p1 * (1 - p1) / n + p0 * (1 - p0) / pool)
 
 
+# --- A test against a fixed share (Saint Prisca) ---------------------------------------------
+
+def share_rows(test: dict, source: Source, shift: int, rules: dict) -> tuple[list[DayRow], set[int]]:
+    hits, missing = condition(test["outcome"], source, shift, rules)
+    return [DayRow(y, hits[y][2], 0, 0) for y in sorted(hits)], missing
+
+
+def share_summary(against: float):
+    def summarise(rows: list[DayRow], left_out: int) -> o.Summary:
+        n, k = len(rows), sum(r.dry for r in rows)
+        p = k / n
+        low, high = o.wilson(k, n)
+        return o.Summary(n, n, p, against, p - against, low - against, high - against,
+                         binomial_two_sided(k, n, against), left_out, rows[0].year, rows[-1].year, p * (1 - p) / n)
+    return summarise
+
+
+def summariser(test: dict):
+    if "compare" in test:
+        return compare_summary
+    return share_summary(test["against"]) if "against" in test else _summarise
+
+
 # --- Running --------------------------------------------------------------------------------
 
 @dataclass
@@ -344,6 +369,11 @@ def compute(test: dict, definitions: dict, daily: dict, variant: dict, country_i
         rows, left_out = compare_rows(test | {"outcome": outcome}, source, shift, rules)
         summary = compare_summary(rows, len(left_out)) if rows else None
         return Result(result_id, label, keys, rows, summary, left_out)
+    if "against" in test:
+        source, keys = source_of(test, country, daily, variant.get("series"), [outcome])
+        rows, left_out = share_rows(test | {"outcome": outcome}, source, shift, rules)
+        summary = summariser(test)(rows, len(left_out)) if rows else None
+        return Result(result_id, label, keys, rows, summary, left_out)
     sign = test["sign"] | variant.get("sign", {})
     sign_and = _spec(test.get("sign_and"), variant.get("sign_and", {}))
     outcome_and = _spec(test.get("outcome_and"), variant.get("outcome_and", {}))
@@ -371,7 +401,7 @@ def run_tests(definitions: dict, daily: dict) -> list[Run]:
     rules = definitions["rules"]
     runs = []
     for test in definitions["test"]:
-        summarise = compare_summary if "compare" in test else _summarise
+        summarise = summariser(test)
         sweden = compute(test, definitions, daily, {}, "se", "main", "")
         today = _subset(sweden, summarise, lambda y: y >= rules["today_from"], "main",
                         f"I dag: Sverige från {rules['today_from']}")
@@ -427,6 +457,10 @@ def comment_text(test: dict, result: Result, corrected: float, value: str, place
     p_value = f"p {p_value}" if p_value.startswith("under") else f"p = {p_value}"
     numbers = (f"Skillnaden är {o.points(s.d)} procentenheter (95 % intervall {o.points(s.low)} till "
                f"{o.points(s.high)}), {p_value}, {significant}.")
+    if "against" in test:
+        return (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). I {o.percent(s.with_sign)} procent "
+                f"av åren {test['outcome']['sv'].replace('det var frost', 'var det frost')}. Ordspråket säger att det "
+                f"är mer troligt än inte, alltså över {o.percent(s.without_sign)} procent. {numbers}")
     if "compare" in test:
         text = (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). Den 19 januari var det uppehåll i "
                 f"{o.percent(s.with_sign)} procent av åren, dagarna runt omkring i {o.percent(s.without_sign)} "
@@ -465,10 +499,10 @@ def uncertainty_text(result: Result, place: str, tests_run: int, variants: list[
     s = result.summary
     after = f" {note}" if note else ""
     if s is None:
-        return f"Underlaget räcker inte för någon siffra. {tests_run} januariordspråk har prövats.{after}"
+        return f"Underlaget räcker inte för någon siffra. {tests_run} ordspråk har prövats i den här omgången.{after}"
     text = (f"Intervallet för skillnaden är {o.points(s.low)} till {o.points(s.high)} procentenheter. "
-            f"Prövningen gäller {place} och vår egen tolkning av ordspråket; {tests_run} januariordspråk har "
-            "prövats.")
+            f"Prövningen gäller {place} och vår egen tolkning av ordspråket; {tests_run} ordspråk har prövats i "
+            "den här omgången.")
     weaker = [v.label for v in variants
               if v.summary and (s.low > 0 or s.high < 0) and v.summary.low <= 0 <= v.summary.high]
     if weaker:
@@ -503,6 +537,7 @@ def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[
         t = run.definition
         today_place, history_place = _place(definitions, run.today), _place(definitions, run.history)
         places = {v.id: _place(definitions, v) for v in run.variants}
+        changed = f" Ändrat efter att reglerna bestämdes: {t['changed']}" if t.get("changed") else ""
         today = comment_text(t, run.today, run.p_today, run.today_value, today_place, rules)
         if run.today.summary and run.today.summary.n < rules["min_years_today"]:
             today = (f"Ingen bedömning för i dag: bara {run.today.summary.n} år från {rules['today_from']}, minst "
@@ -524,11 +559,11 @@ def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[
             "literal_claim": t["literal_claim"], "testable_claim": t["testable_claim"],
             "result": f"own-test-{t['id']}", "comment": today,
             "uncertainty": uncertainty_text(run.today, today_place, len(runs), [], t.get("note", ""))
-            + clear_variants(run.today, run.variants, places), "conditions": [],
+            + clear_variants(run.today, run.variants, places) + changed, "conditions": [],
             "history": {
                 "value": run.history_value, "result": f"own-test-{t['id']}-historiskt", "comment": history,
                 "uncertainty": uncertainty_text(run.history, history_place, len(runs), run.variants, t.get("note", ""))
-                + clear_variants(run.history, run.variants, places),
+                + clear_variants(run.history, run.variants, places) + changed,
                 "conditions": conditions,
             },
         })
@@ -542,7 +577,7 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
     kinds = {c.get("kind") for c in conds if c}
     comma = lambda x: f"{x:g}".replace(".", ",").replace("-", "−")  # noqa: E731
     parts = [test["note"]] if test.get("note") else []
-    found = "utfallet" if "compare" in test else "tecknet och utfallet"
+    found = "utfallet" if "compare" in test or "against" in test else "tecknet och utfallet"
     parts.append(f"För varje år räknade vi fram {found} ur dygnsvärdena.")
     if any(c and "direction" in c for c in conds):
         parts.append(
@@ -552,7 +587,7 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
         parts.append(f"Regn är minst {comma(rules['rain_day_mm'])} mm nederbörd på ett dygn.")
     if "snow" in kinds:
         parts.append("Snö är nederbörd under dygn med medeltemperatur under noll.")
-    if kinds & {"frost_day", "last_frost"}:
+    if kinds & {"frost_day", "any_frost", "last_frost"}:
         parts.append(f"Frostdag (SMHI): dygnets lägsta temperatur är {comma(rules['frost_at_most'])} grader eller "
                      "kallare.")
     if kinds & {"all_ice", "ice_days"}:
@@ -568,7 +603,13 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
     if any(v.get("series") for v in test.get("variant", [])):
         parts.append("I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över "
                      "noll för tö.")
-    if "compare" in test:
+    if "against" in test:
+        parts.append(
+            "Ordspråket har inget tecken. Vi räknar andelen år med en frostdag den 18 eller 19 januari (dygnet den 18 "
+            "rymmer natten före, dygnet den 19 natten efter) och jämför den med "
+            f"{o.percent(test['against'])} procent, med ett exakt binomialtest. Intervallet är Wilsonintervallet för "
+            "andelen minus det talet.")
+    elif "compare" in test:
         parts.append(
             "Ordspråket har inget tecken. Vi jämför andelen år med uppehåll den 19 januari med andelen "
             "uppehållsdagar 16–18 och 20–22 januari samma år, med ett exakt binomialtest. Intervallet är "
@@ -587,6 +628,8 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
         f"eller intervallets övre gräns ligger under {o.percent(rules['max_top'])} procentenheter. Annars: Kan ej "
         f"avgöras. Vi jämför också åren till och med {rules['early_to']} med åren från {rules['late_from']}, när "
         f"serien har minst {rules['min_years_period']} år i båda.")
+    if test.get("changed"):
+        parts.append(f"Ändrat efter att reglerna bestämdes, 29 december 2026: {test['changed']}")
     if changes:
         parts.append(f"Ändrat efter att reglerna bestämdes: {' '.join(changes)}")
     return " ".join(parts)

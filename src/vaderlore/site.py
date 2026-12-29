@@ -642,7 +642,7 @@ class Site:
         heads = ("Prövning", "Period", "År", "År med tecknet", "Utfall med tecknet", "Utfall utan tecknet",
                  "Skillnad, procentenheter", "95 % intervall", "p", "Utelämnade år")
         if no_sign:
-            heads = (*heads[:3], "År jämförda", "Uppehåll på dagen", "Uppehåll dagarna runt omkring", *heads[6:])
+            heads = (*heads[:3], "År jämförda", "Andel år det slog in", "Jämförelsetal", *heads[6:])
         return ('<div class="table-scroll">\n<table>\n<thead><tr>'
                 + "".join(f'<th scope="col">{e(h)}</th>' for h in heads)
                 + f"</tr></thead>\n<tbody>\n{rows}</tbody>\n</table>\n</div>\n")

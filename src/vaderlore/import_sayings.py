@@ -879,6 +879,14 @@ def resolve_other(rows: list[dict], translations: dict[tuple[str, str], str], co
     return result
 
 
+# A date the owner set where the source's placing does not decide which day is meant.
+OWNER_DATES = {
+    # Petri stol is kept on 18 January and 22 February; the source files the Latin verse under
+    # January (owner, 2026-12-29).
+    "u10508": (2, 22),
+}
+
+
 def _resolve(rows: list[dict], taken_rows: list[dict], figurative: int, corpus: Path) -> Result:
     folke = any(SOURCES.get(r["source"]) is not None and SOURCES[r["source"]].kind == "folke" for r in taken_rows)
     licences = folke_licences(corpus) if folke else {}
@@ -921,6 +929,7 @@ def _resolve(rows: list[dict], taken_rows: list[dict], figurative: int, corpus: 
                      if r.get("precision") == "day" and r.get("month") and r.get("day")]
             if dates:
                 month_day = majority(dates, tie_order=lambda d: d)
+        month_day = OWNER_DATES.get(unique_id, month_day)
         if month_day is not None:
             name, name_from = day_name(*month_day), "table"
         elif precision == "movable":

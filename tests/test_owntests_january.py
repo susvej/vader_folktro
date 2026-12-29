@@ -124,9 +124,18 @@ def test_day_without_a_sign(rules):
     assert s.low < 0.1 < s.high and s.sign_years == s.n == 100
 
 
+def test_more_likely_than_not_is_the_share_of_years_with_frost_either_night(definitions, rules):
+    test = next(t for t in definitions["test"] if t["id"] == "jan-18-priska")
+    low = {date(y, 1, d): (-1.0 if d == 19 and y % 4 else 1.0) for y in range(1900, 1960) for d in (18, 19)}
+    rows, left_out = j.share_rows(test, j.Source({"min": low}), 0, rules)
+    s = j.share_summary(test["against"])(rows, len(left_out))
+    assert (s.n, s.with_sign, s.without_sign, s.d) == (60, 0.75, 0.5, pytest.approx(0.25))
+    assert o.verdict(s.d, s.p, s.p, s.high, rules) == "stammer"
+
+
 def test_every_saying_gets_both_verdicts(definitions, rules):
     runs = j.run_tests(definitions, invented(definitions))
-    assert len(runs) == 17
+    assert len(runs) == 18
     for run in runs:
         assert run.today_value in o.VALUE_SV and run.history_value in o.VALUE_SV
         assert all(r.year >= rules["today_from"] for r in run.today.rows)
@@ -137,7 +146,7 @@ def test_every_saying_gets_both_verdicts(definitions, rules):
     assert by_id["jan-04"].history.series == ["hadcet"]
     assert [v.series for v in by_id["jan-04"].variants if v.id == "regn"] == [["hadewp"]]
     assert by_id["jan-13"].variants[0].series == ["uppsala"]
-    # Each of the two kinds of verdict is its own Holm family of 17.
+    # Each of the two kinds of verdict is its own Holm family.
     for attr, results in (("p_today", [r.today for r in runs]), ("p_history", [r.history for r in runs])):
         assert [getattr(r, attr) for r in runs] == o.holm([x.summary.p if x.summary else 1.0 for x in results])
     tests = json.loads(j.results_json(runs, definitions, "2027-01-01"))["tests"]

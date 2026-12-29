@@ -24,8 +24,8 @@ saying:in-petri-cathedra-glacie-si-stringitur-ae04a0
     :hasPrimarySource source:swainson-1873 ;
     :hasTopic "frost"@en ;
     :observable true ;
-    :calendarDay "--01-18"^^xsd:gMonthDay ;
-    :dayName "Prisca"@sv ;
+    :calendarDay "--02-22"^^xsd:gMonthDay ;
+    :dayName "Peter Katt"@sv ;
     :hasTestabilityClass testability:historical-data ;
     :extractedBy agent:claude ;
     prov:wasDerivedFrom attestation:in-petri-cathedra-glacie-si-stringitur-ae04a0-a14051 ;
