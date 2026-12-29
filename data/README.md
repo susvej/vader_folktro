@@ -6,7 +6,7 @@ never turned into triples (spike 2.1, A-05).
 
 | Path | What it holds |
 |---|---|
-| `raw/` | The raw series, byte for byte as downloaded (the Stockholm minimum and maximum zip is ours, around four such files): three on 2026-12-24, four for the January tests (story 4.7) on 2026-12-29 |
+| `raw/` | The raw series, byte for byte as downloaded (the Stockholm minimum and maximum zip is ours, around four such files): three on 2026-12-24, the climate history database and five more SMHI series on 2026-12-28, four for the January tests (story 4.7) on 2026-12-29 |
 | `derived/` | One CSV per series written by `uv run vaderlore-pipeline`: the mean per calendar day for every variable, 366 rows (spike 2.1, R1). Do not edit by hand |
 
 Line endings are never converted in either folder (`.gitattributes`): the pipeline
@@ -24,6 +24,10 @@ SHA-256 of each derived file.
 | `raw/dwd-tageswerte_KL_03987_18930101_20251231_hist.zip` | DWD daily values, Potsdam 1893–2025 | `graph/datasets/dwd-potsdam-daily.ttl` | https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ |
 | `raw/hadcet-meantemp_daily_totals.txt` | HadCET daily mean temperature from 1772 | `graph/datasets/hadcet-daily-mean.ttl` | https://hadleyserver.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt |
 | `raw/HadEWP_daily_totals.txt` | HadEWP daily precipitation from 1931 | `graph/datasets/hadewp-daily.ttl` | https://www.metoffice.gov.uk/hadobs/hadukp/data/daily/HadEWP_daily_totals.txt |
+| `raw/klimathistorisk-databas-1500-1870.zip` | Climate history database for Sweden 1500–1870; the start page quotes Årstafrun's weather notes from it (story 7.9). Not read by the pipeline | `graph/datasets/klimathistorisk-databas.ttl` | https://api.researchdata.se/dataset/snd1216-1/1/file/data/klimathistorisk-databas-for-sverige-1500-1870.zip ([landing page](https://researchdata.se/en/catalogue/dataset/snd1216-1)) |
+| `raw/smhi-p5-98210-…csv`, `raw/smhi-p5-98230-…csv` | Stockholm daily precipitation, 1859–2024 and from 1996 (story 7.6) | `graph/datasets/stockholm-precipitation-*.ttl` | SMHI metobs, parameter 5, `corrected-archive` |
+| `raw/smhi-p8-98210-…csv`, `raw/smhi-p8-98230-…csv` | Stockholm snow depth, 1947–2024 and from 2025 (story 7.6) | `graph/datasets/stockholm-snow-depth-*.ttl` | SMHI metobs, parameter 8, `corrected-archive` |
+| `raw/smhi-p8-97520-…csv` | Uppsala snow depth from 1947 (story 7.6) | `graph/datasets/uppsala-snow-depth-97520.ttl` | SMHI metobs, parameter 8, `corrected-archive` |
 
 The data sheets are in
 `_bmad-output/initiative-vaderlore-och-historia/research/smhi-series/smhi-series.md`.
@@ -44,6 +48,9 @@ has been processed (NFR-LIC-03). The same wording is in each dataset's `:creditT
   Observations — Daily mean air temperatures since 1756. Dataset version 2. Bolin
   Centre Database. https://doi.org/10.17043/stockholm-historical-daily-temperature-2.
   Licence ODC-By. From 2013 the raw values are SMHI open data, station 98230, CC BY 4.0.
+- **Climate history database:** Söderberg, J., Leijonhufvud, L., Retsö, D.,
+  Söderlind, U. & Moberg, A. (2021), Climate history database for Sweden 1500–1870,
+  Stockholm University. https://doi.org/10.5878/a731-9n75. Licence CC BY 4.0.
 - **Uppsala precipitation:** Källa: SMHI öppna data, station 97520 Uppsala, nederbörd.
   Licens CC BY 4.0.
 
@@ -53,6 +60,15 @@ licensmaterialet."
 Credits for the January series: **Stockholm minimum and maximum** SMHI, CC BY 4.0.
 **Potsdam** Deutscher Wetterdienst, CC BY 4.0. **HadCET and HadEWP** Met Office Hadley
 Centre, Open Government Licence v3.0.
+
+## Today's weather (story 7.6)
+
+The site build writes `vader/MM-DD.json`, one per date, from the temperature, precipitation
+and snow series above (`weather_history.py`; observed temperatures, not the
+urban-corrected ones). `uv run vaderlore-weather` writes `vader/idag.json` from SMHI's
+forecast and latest observations, with the endpoints and stations in `weather.toml`; the
+workflow runs it every hour. Neither file is committed. SMHI data is CC BY 4.0 ("Källa:
+SMHI", and say that it has been processed).
 
 ## Refreshing a raw file
 

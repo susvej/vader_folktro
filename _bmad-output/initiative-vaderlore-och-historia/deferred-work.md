@@ -75,6 +75,14 @@
 - source_plan: tickets/epic-testing-and-verdicts/tickets/story-a-handful-of-sayings-are-tested-on-historical-series-with-method-and-provenance-plan.md
   summary: A person's approval (reviewed_by) of our verdict on a tested saying does not reach the graph.
   evidence: apply_own_tests replaces the ours record with the test result, which has no reviewed_by. No tested saying has an approval today. An approval must be tied to the text it approved (quick review, 2026-12-27).
-- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-the-testable-january-sayings-are-tested-on-historical-series-plan.md`
-  summary: Our "Kan ej avgöras" counts as "partly agrees" with any external verdict, and on Petri stol the external verdict is about 22 February, not 18 January.
-  evidence: import_verdicts._agreement derives the link from the two values alone; graph/verdicts/in-petri-cathedra-glacie-si-stringitur-ae04a0.ttl carries it.
+- source_plan: none
+  summary: Call Claude just "Claude" everywhere, without "AI-assistent från Anthropic", which is repeated too much (owner, 2026-12-28; done the same day as "Claude (AI)", and Gemini as "Gemini (AI)").
+  evidence: The long form was in the agent label in graph/agents/agents.ttl (sv "Claude (AI-assistent från Anthropic)", en "Claude (AI assistant by Anthropic)"), which saying pages show, in the Om sajten text in src/vaderlore/about.py ("en AI-assistent från Anthropic"), and is expected by tests/test_verdicts.py.
+
+- source_plan: none
+  summary: Swap the pictures with example sayings on Om sajten every month, each month showing one of the top 12 topics (owner, 2026-12-28; fix after 2027-01-01).
+  evidence: The pictures are now a fixed set of bird sayings (BIRDS and bird_cards in src/vaderlore/about.py). To settle when the story is written: pictures and example sayings for 12 topics, which topic goes with which month, and how the static site changes on the first of the month.
+
+- source_plan: none
+  summary: Show the geographic place each saying comes from, such as the parish (socken), preferably with a Google Maps link; when only the country is known (such as Tyskland), the country alone is fine (note from Kerstin, passed on by the owner, 2026-12-28; fix after 2027-01-01).
+  evidence: Kerstin's example is https://vader.vejdemo.se/saying/arter-skulle-sas-i-nedan-vid-ee8980/, which shows only "Ställe: frågelista NM 27, dokument 1-3, s. 77, mening adb83006". The import data (research/content-volume/sayings.jsonl) has no place for that record, so it would have to be looked up in the source. Place names exist there for 2,270 Swedish records (see story-a-map-shows-where-sayings-come-from and the Isof "Ställe" item above); they are not in the graph. A saying's language does not give its country (German is not only Germany).

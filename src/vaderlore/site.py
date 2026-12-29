@@ -8,7 +8,9 @@ fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
 * ``om-sajten/index.html``, the "Om sajten" page, and ``kallor/index.html``, the
   "Källor" page listing every source and dataset with its licence (FR-WEB-08);
 * ``index.html``, the start page: Dagens ordspråk and the day's history item (FR-WEB-01,
-  FR-WEB-02), with ``today.js``, which shows the visitor's date;
+  FR-WEB-02), with ``today.js``, which shows the visitor's date, and ``weather.js``, which
+  shows today's weather from ``vader/idag.json`` (written by ``vaderlore-weather``, not by
+  this build) beside ``vader/MM-DD.json`` (FR-WEB-05);
 * ``alla/index.html``, every saying and event, with ``filter.js``, the filter panel for
   the sayings;
 * ``404.html`` and ``site.css``.
@@ -38,7 +40,10 @@ from rdflib import RDF, RDFS, Graph, Literal, Namespace, URIRef
 from rdflib.namespace import DCTERMS, PROV, SKOS, SOSA, TIME
 from rdflib.term import Node
 
+from vaderlore import about
 from vaderlore.check import check_graph
+from vaderlore import diary
+from vaderlore.weather_history import HistoryError, history_files
 from vaderlore.daynames import is_weekday
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab,
@@ -52,9 +57,13 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
+WEATHER_FILE = Path(__file__).with_name("weather.js")
+# The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
+LOGO_FILE = Path(__file__).with_name("logo.png")
+LOGO_SIZE = (480, 480)
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
-# No third-party resources: only the site's own CSS and, on two pages, its own scripts.
+# No third-party resources: only the site's own CSS and, on two pages, its own scripts. The start page may also read the site's own weather files.
 # (frame-ancestors is ignored in a meta tag, so it is left out.)
 CSP = "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
 # The graph node of SMHI's Kuriosa om väder, acknowledged as precedent (FR-WEB-08).
@@ -103,6 +112,10 @@ TOPIC_LABELS = {
     "red sky at morning": "Morgonrodnad", "seasons": "Årstider", "snow": "Snö",
     "sun, moon and stars": "Sol, måne och stjärnor", "thunder": "Åska",
     "weather signs": "Vädertecken", "wind": "Vind",
+    # Topics that only events have.
+    "cold summer": "Kall sommar", "fog": "Dimma", "glacier": "Glaciär", "harvest failure": "Missväxt",
+    "ice": "Is", "sea ice": "Havsis", "storm": "Storm", "storm surge": "Stormflod",
+    "temperature": "Temperatur", "volcano": "Vulkan",
 }
 # Above the list on "Alla ordspråk", which shows each translation under its wording.
 TRANSLATIONS_NOTE = ('<p class="meta">Ordspråk på andra språk har en svensk översättning under sig. '
@@ -309,7 +322,12 @@ class Site:
 
     # layout
 
-    def page(self, path: str, title: str, body: str, canonical: bool = True) -> str:
+    def page(self, path: str, title: str, body: str, canonical: bool = True, kind: str = "",
+             csp: str = CSP) -> str:
+        # "Om sajten" already shows the logo large in its text.
+        logo = "" if path == "om-sajten" else (
+            f'<img class="footer-logo" src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}" loading="lazy">\n'
+        )
         subject = quote(f"Rättelse: /{path}" if path else "Rättelse", safe="")
         canon = f'\n<link rel="canonical" href="{e(self.base + path)}">' if canonical else ""
         return (
@@ -317,18 +335,20 @@ class Site:
             '<html lang="sv">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
             # GitHub Pages sends no custom headers, so the policy rides in the page.
-            f'<meta http-equiv="Content-Security-Policy" content="{CSP}">\n'
+            f'<meta http-equiv="Content-Security-Policy" content="{csp}">\n'
             '<meta name="referrer" content="no-referrer">\n'
             f"<title>{e(title)}</title>\n"
             f'<link rel="stylesheet" href="/site.css">{canon}\n'
-            "</head>\n<body>\n"
-            f'<header><a class="site-name" href="/">{e(SITE_NAME)}</a>\n'
+            "</head>\n"
+            + (f'<body class="{kind}">\n' if kind else "<body>\n") +
+            f'<header><a class="site-name" href="/"><img src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}">{e(SITE_NAME)}</a>\n'
             '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
             f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
             '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
+            f"{logo}"
             "</footer>\n</body>\n</html>\n"
         )
 
@@ -355,7 +375,7 @@ class Site:
 
     def topics(self, node: Node) -> str:
         lits = sorted(self.g.objects(node, self.v.hasTopic), key=lambda x: (getattr(x, "language", "") or "", str(x)))
-        return ", ".join(text(t) for t in lits)
+        return ", ".join(e(TOPIC_LABELS[str(t)]) if str(t) in TOPIC_LABELS else text(t) for t in lits)
 
     # sources (NFR-LIC-01, INV-2)
 
@@ -430,8 +450,8 @@ class Site:
     def related(self, node: Node) -> str:
         shared = sorted(sharing_topic(self.g, node, self.base), key=str)
         shown, more = self.capped_sayings(shared)
-        keep = set(shown) | self.event_set
-        items = [self.link(n) for n in shared if n in keep]
+        # No events: a shared topic tag does not say that the event has to do with the saying.
+        items = [self.link(n) for n in shown]
         return self.section("Samma ämne", self.ul(items) + (self.more(more) if items else ""))
 
     def event_related(self, event: Node) -> str:
@@ -931,7 +951,16 @@ class Site:
             ("Licens", self.licences(att)),
             ("Sidbild", external_link(scan, "visa sidan") if (scan := g.value(att, v.hasScan)) is not None else ""),
         ]
-        return quote_html + self.dl(rows) + "<p>Källa:</p>\n" + self.sources_list(g.objects(att, v.hasSource))
+        return quote_html + self.dl(rows) + self.sources_list(g.objects(att, v.hasSource))
+
+    def saying_sources(self, saying: Node) -> str:
+        """Each attestation with its source, then any primary source that no attestation
+        shows, so that no source is told twice."""
+        g, v = self.g, self.v
+        attestations = self.attestations_by_date(saying)
+        shown = {s for a in attestations for s in g.objects(a, v.hasSource)}
+        rest = set(g.objects(saying, v.hasPrimarySource)) - shown
+        return self.ul([self.attestation_html(a) for a in attestations]) + self.sources_list(rest)
 
     def calendar_day(self, saying: Node) -> str:
         """The old Swedish day name and the modern date, such as "Sjusovaredagen, 27 juli"
@@ -976,6 +1005,38 @@ class Site:
         checked = self.agents(saying, v.translationCheckedBy)
         note = f"översatt till svenska av {by}" if by else "översatt till svenska"
         return note + (f", granskad av {checked}" if checked else ", ännu inte granskad av en person")
+
+    def modern(self, saying: Node, fold: bool = False) -> str:
+        """The saying in modern Swedish, its old words and its explanation (story 3.10), each
+        part shown only where there is one, with who wrote them and whether a person checked.
+        With ``fold`` the explanation waits behind a click, so that the start page stays
+        bite-sized (NFR-UX-02)."""
+        g, v = self.g, self.v
+        out, writers, checkers, unchecked = "", set(), set(), False
+        for pred, by, checked, label in (
+                (v.modernText, v.modernTextBy, v.modernTextCheckedBy, "På dagens svenska: "),
+                (v.wordNote, v.wordNoteBy, v.wordNoteCheckedBy, ""),
+                (v.explanationText, v.explanationBy, v.explanationCheckedBy, "Förklaring: ")):
+            values = _swedish(g, saying, pred)
+            if not values:
+                continue
+            if fold and pred == v.explanationText:
+                out += "".join(f'<details class="explanation">\n<summary>Förklaring</summary>\n<p>{text(t)}</p>\n</details>\n'
+                               for t in values)
+            else:
+                out += "".join(f"<p>{label}{text(t)}</p>\n" for t in values)
+            writers |= set(g.objects(saying, by))
+            found = set(g.objects(saying, checked))
+            checkers |= found
+            unchecked = unchecked or not found
+        if not out:
+            return ""
+        note = f"Skrivet av {', '.join(self.label(a) for a in _sorted_nodes(writers))}, " + (
+            "ännu inte granskat av en person." if unchecked
+            else f"granskat av {', '.join(self.label(a) for a in _sorted_nodes(checkers))}.")
+        if str(g.value(saying, v.explanationIsInterpretation)).lower() == "true":
+            note += " Förklaringen är vår tolkning."
+        return f'<div class="modern">\n{out}<p class="meta">{note}</p>\n</div>\n'
 
     def attestations_by_date(self, saying: Node) -> list[Node]:
         """The saying's attestations, oldest first; those without a year last (FR-CNT-05)."""
@@ -1063,6 +1124,30 @@ class Site:
         sv = "".join(f'<br>\n<span class="translation">{text(t)}</span>' for t in _swedish(g, node, v.swedishText))
         return self.link(node) + meta + sv
 
+    def report(self, path: str) -> str:
+        """How to report an error in a saying: a mail link, the same mail in Gmail's web page
+        (a ``mailto:`` link does nothing for many who read mail in a browser), and the text to
+        copy into any other mail. The site itself sends nothing."""
+        message = "\n".join((
+            f"Ordspråk: {self.base}{path}", "",
+            "Sätt ett kryss:",
+            "[ ] Översättningen är fel",
+            "[ ] Förklaringen är fel",
+            "[ ] Något verkar konstigt med bedömningen",
+            "[ ] Annat", "",
+            "Beskriv gärna:", ""))
+        subject = f"Rapport: /{path}"
+        su, body = quote(subject, safe=""), quote(message.replace("\n", "\r\n"), safe="")
+        mail = f"mailto:{self.config.email}?subject={su}&body={body}"
+        gmail = (f"https://mail.google.com/mail/?view=cm&fs=1&to={quote(self.config.email, safe='@')}"
+                 f"&su={su}&body={body}")
+        return self.section("Rapportera ett fel", (
+            f'<p class="report"><a href="{e(mail)}">Skicka med e-post</a> · '
+            f'<a href="{e(gmail)}" target="_blank" rel="noopener noreferrer">Skicka med Gmail</a></p>\n'
+            "<details>\n<summary>Annan webbmejl? Kopiera texten</summary>\n"
+            f"<p>Till: {e(self.config.email)}<br>Ämne: {e(subject)}</p>\n"
+            f'<pre class="report-text">{e(message)}</pre>\n</details>\n'))
+
     def saying_page(self, saying: Node) -> str:
         g, v = self.g, self.v
         path = self.page_path(saying)
@@ -1071,7 +1156,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
@@ -1083,13 +1168,13 @@ class Site:
             ("Granskning", self.review(saying)),
         ])
         body += self.widespread(saying)
-        body += self.section("Källa", self.sources_list(g.objects(saying, v.hasPrimarySource)))
         body += self.verdicts_section(saying)
         body += self.section("Hur det kan testas", self.test_methods(saying))
-        body += self.section("Belägg", self.ul([self.attestation_html(a) for a in self.attestations_by_date(saying)]))
+        body += self.section("Källa", self.saying_sources(saying))
         body += self.climate_contexts(saying)
         body += self.variants(saying)
         body += self.related(saying)
+        body += self.report(path)
         return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
 
     # event pages (FR-WEB-03)
@@ -1169,6 +1254,7 @@ class Site:
             out += "".join(f'<p class="translation">{text(t)}</p>\n' for t in translations)
             out += f'<p class="meta">({note})</p>\n'
         out += "".join(f'<p class="comment">{text(c)}</p>\n' for c in _swedish(g, saying, v.hasSayingComment))
+        out += self.modern(saying, fold=True)
         choices = "".join(f'<label><input type="radio" name="gissning-{e(key)}" autocomplete="off"> {e(x)}</label>\n'
                           for x in GUESSES)
         return (out + f'<fieldset class="guess">\n<legend>Vad tror du?</legend>\n{choices}</fieldset>\n'
@@ -1193,6 +1279,34 @@ class Site:
                 + '<details class="sources">\n<summary>Källor</summary>\n'
                 + self.sources_list(g.objects(event, DCTERMS.source)) + "</details>\n</div>\n")
 
+    def diary_blocks(self) -> str:
+        """Årstafrun's weather notes, one hidden block for every calendar date (story 7.9),
+        so that fallback days have them too; ``today.js`` shows one. Nothing without the
+        dataset in the graph."""
+        g, v = self.g, self.v
+        dataset = URIRef(f"{self.base}dataset/{diary.DATASET_SLUG}")
+        paths = [p for d in g.objects(dataset, URIRef(_DCAT + "distribution")) for p in g.objects(d, v.localPath)]
+        if not paths:
+            return ""
+        path = REPO_ROOT / str(paths[0])
+        if not path.is_file():
+            raise SiteError(f"{path}: the file of dataset:{diary.DATASET_SLUG} is not there")
+        database = external_link(g.value(dataset, URIRef(_DCAT + "landingPage")), text(_pick(g, dataset, DCTERMS.title)))
+        credit = (f"Ur {database} (Stockholms universitet), ordagrant som databasen återger dem, "
+                  f"med nutida stavning. Licens: {self.licences(dataset)}.")
+        blocks = []
+        for month_day, notes in diary.notes_by_date(path).items():
+            if len(notes) < 2:
+                print(f"warning: only {len(notes)} diary note(s) for {month_day}", file=sys.stderr)
+            if not notes:
+                continue
+            on = f"{int(month_day[3:])} {MONTHS[int(month_day[:2]) - 1]}"
+            items = self.ul([f"<strong>{n.year}:</strong> <q>{e(n.text)}</q>" for n in notes])
+            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2 class="page-heading">Dagens väder</h2>\n<h3>Ur Årstafruns dagbok</h3>\n'
+                          f"<p>Vad Märta Helena Reenstierna på Årsta noterade om vädret den {on}:</p>\n"
+                          f'{items}<p class="meta">{credit}</p>\n</div>\n')
+        return "".join(blocks)
+
     def scheduled_days(self) -> list[tuple[str, Node, Node | None]]:
         """(date, saying, event) of every stored slot, by date."""
         g, v = self.g, self.v
@@ -1215,9 +1329,13 @@ class Site:
             '<noscript><p>Dagens ordspråk väljs med ett litet skript, som är avstängt i din webbläsare. '
             'Se <a href="/alla">alla ordspråk och händelser</a>.</p></noscript>\n'
             + "".join(blocks)
+            # weather.js fills this and moves it under the shown "Dagens väder" heading.
+            + '<div id="vader" class="weather" hidden></div>\n'
+            + self.diary_blocks()
             + '<script src="/today.js" defer></script>\n'
+            + '<script src="/weather.js" defer></script>\n'
         )
-        return self.page("", SITE_NAME, body)
+        return self.page("", SITE_NAME, body, csp=CSP + "; connect-src 'self'")
 
     # everything, about and 404
 
@@ -1260,7 +1378,7 @@ class Site:
                 "k": sources_of.get(s, set()) | set(g.objects(s, v.hasPrimarySource)),
                 "l": {t.language for t in wordings if t.language},
                 # The link shows one wording; search the others too.
-                "x": " ".join(str(t) for t in wordings if t != shown),
+                "x": " ".join(str(t) for t in [*(w for w in wordings if w != shown), *_swedish(g, s, v.modernText)]),
             })
 
         def options(key: str, name) -> tuple[list[tuple[int, str, int]], dict]:
@@ -1313,6 +1431,10 @@ class Site:
             '<div class="filter-fields">\n'
             '<p><label for="filter-q">Sök i ordalydelse och översättning</label>\n'
             '<input type="search" id="filter-q"></p>\n'
+            '<p><label for="filter-w">Sökordet ska vara</label>\n<select id="filter-w">\n'
+            '<option value="">var som helst i ett ord</option>\n'
+            '<option value="word">ett helt ord</option>\n'
+            '<option value="start">början av ett ord</option>\n</select></p>\n'
             + select("m", "Månad", [(f"{i:02d}", name) for i, name in enumerate(MONTHS, 1)])
             + select("d", "Dag", [(f"{i:02d}", str(i)) for i in range(1, 32)])
             + select("n", "Helgdag eller namnsdag", [(str(i), f"{name} ({n})") for i, name, n in names])
@@ -1329,25 +1451,7 @@ class Site:
         return panel, "<ul id=\"sayings\">\n" + "".join(lines) + "</ul>\n"
 
     def about_page(self) -> str:
-        body = (
-            "<h1>Om sajten</h1>\n"
-            "<section>\n"
-            f"<p>{e(SITE_NAME)} samlar väderspråk på svenska och andra språk, prövar dem mot "
-            "tidigare arbete, mätdata och observationer, och berättar om väder som påverkat "
-            "historien. Varje påstående har en källa, och varje källa visas med sin licens.</p>\n"
-            "<p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har "
-            "ett litet eget skript som bara läser dagens datum i din webbläsare för att visa dagens "
-            "ordspråk, och sidan Alla ordspråk ett som filtrerar listan. De sparar och skickar "
-            "ingenting, och din gissning och dina val stannar på sidan. "
-            "Den ligger på GitHub Pages: GitHub (USA) för vanliga serverloggar med besökarnas "
-            "IP-adresser, som vi själva inte ser. Innehållet hålls som öppna filer i ett "
-            'publikt git-arkiv, <a href="https://github.com/susvej/vader_folktro">'
-            "github.com/susvej/vader_folktro</a>, och sajten byggs om från dem.</p>\n"
-            f'<p>Rättelser och synpunkter tas tacksamt emot på <a href="mailto:{e(self.config.email)}">'
-            f"{e(self.config.email)}</a>.</p>\n</section>\n"
-            + self.precedent()
-        )
-        return self.page("om-sajten", f"Om sajten – {SITE_NAME}", body)
+        return self.page("om-sajten", f"Om sajten – {SITE_NAME}", about.body(self), kind="about-page")
 
     def sources_page(self) -> str:
         """Every source and dataset in the graph with its licence (FR-WEB-08)."""
@@ -1391,7 +1495,7 @@ class Site:
         if source not in self.sources:
             return ""
         return self.section("Förebild", (
-            "<p>SMHI:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "
+            "<p><a href=\"https://www.smhi.se/\" rel=\"noreferrer\">SMHI</a>:s artikelserie nedan prövar några kända väderspråk mot SMHI:s mätningar och "
             "är en förebild för den här sajten. Vi bygger vidare på den med egna analyser och "
             "hänvisar till SMHI; vi kopierar inte SMHI:s texter eller bilder.</p>\n"
             + self.source_html(source)
@@ -1433,6 +1537,14 @@ class Site:
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["filter.js"] = FILTER_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files["weather.js"] = WEATHER_FILE.read_bytes().replace(b"\r\n", b"\n")
+        try:
+            files.update(history_files(self.g, self.base))
+        except HistoryError as exc:
+            raise SiteError(str(exc)) from exc
+        files["logo.png"] = LOGO_FILE.read_bytes()
+        for picture in sorted(about.PICTURES.glob("*.jpg")):
+            files[f"om/{picture.name}"] = picture.read_bytes()
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
         return dict(sorted(files.items()))
 

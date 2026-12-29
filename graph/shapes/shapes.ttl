@@ -1020,3 +1020,62 @@ shape:SayingCommentShape
         sh:languageIn ( "sv" ) ;
         sh:message "A :hasSayingComment is one Swedish text tagged @sv."@en
     ] .
+
+# Story 3.10: the modern wording, word notes and explanations, each with who wrote it.
+
+shape:ModernTextShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :modernText ;
+    sh:property [
+        sh:path :modernText ;
+        sh:maxCount 1 ; sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message ":modernText is Swedish, tagged @sv (story 3.10)."@en
+    ] , [
+        sh:path :modernTextBy ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "A saying with :modernText names who wrote it in :modernTextBy (story 3.10)."@en
+    ] , [
+        sh:path :modernTextCheckedBy ;
+        sh:class prov:Person ;
+        sh:message ":modernTextCheckedBy must point to a prov:Person."@en
+    ] .
+
+shape:WordNoteShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :wordNote ;
+    sh:property [
+        sh:path :wordNote ;
+        sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message ":wordNote is Swedish, tagged @sv (story 3.10)."@en
+    ] , [
+        sh:path :wordNoteBy ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "A saying with :wordNote names who wrote it in :wordNoteBy (story 3.10)."@en
+    ] , [
+        sh:path :wordNoteCheckedBy ;
+        sh:class prov:Person ;
+        sh:message ":wordNoteCheckedBy must point to a prov:Person."@en
+    ] .
+
+shape:ExplanationTextShape
+    a sh:NodeShape ;
+    sh:targetSubjectsOf :explanationText ;
+    sh:property [
+        sh:path :explanationText ;
+        sh:maxCount 1 ; sh:datatype rdf:langString ;
+        sh:languageIn ( "sv" ) ;
+        sh:message ":explanationText is Swedish, tagged @sv (story 3.10)."@en
+    ] , [
+        sh:path :explanationBy ;
+        sh:minCount 1 ;
+        sh:class prov:Agent ;
+        sh:message "A saying with :explanationText names who wrote it in :explanationBy (story 3.10)."@en
+    ] , [
+        sh:path :explanationCheckedBy ;
+        sh:class prov:Person ;
+        sh:message ":explanationCheckedBy must point to a prov:Person."@en
+    ] .

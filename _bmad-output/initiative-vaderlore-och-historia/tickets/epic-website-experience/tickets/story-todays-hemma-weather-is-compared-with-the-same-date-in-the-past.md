@@ -11,7 +11,7 @@ context: [_bmad-output/initiative-vaderlore-och-historia/brainstorm-vaderlore-oc
 after: ["5.1", "5.3", "2.5"]
 refined: true
 hitl: false
-risk: low
+risk: medium
 ---
 
 # Today's hemma weather is compared with the same date in the past
@@ -25,12 +25,14 @@ A Should: today's SMHI observation or forecast for the hemma region (Stockholm; 
 - **FR-DAT-02 — Fetch:** The site shall fetch today's temperature and precipitation or cloudiness for the hemma stations from SMHI's open data.
 - **FR-WEB-05 — Compare:** The corner shall show today's values beside the historical values for the same date from 5.1.
 - **FR-WEB-05 — Credit:** The corner shall credit SMHI and state that the data has been processed.
+- **FR-WEB-05 — Graph and records:** The corner shall show a dot-per-year temperature graph for the date with the coldest and warmest daily means (owner, 2026-12-28).
+- **FR-WEB-05 — Sun and snow:** The corner shall show sunrise, sunset, day length and snow depth (owner, 2026-12-28).
 - **NFR-OPS-01 — API down:** IF the SMHI API does not respond, THEN the page shall load without the corner.
 
 ## Invariants & Boundaries
 
 - Binding invariants: INV-1, INV-2
-- Out: charts beyond a few data points.
+- Out: a chart library, history comparison for cloudiness or wind, diary notes (story 9).
 
 ## Verification
 

@@ -28,7 +28,7 @@ from vaderlore.site import PRECEDENT_SOURCE, Config, Site
 
 RUN = 8  # words
 OUR_PROSE = ("hasTruthComment", "uncertainty", "hasCondition", "anecdote", "hasSayingComment",
-             "literalClaim", "testableClaim", "tierReason", "hasDescription")
+             "literalClaim", "testableClaim", "tierReason", "hasDescription", "explanationText")
 
 
 def words(text: str) -> list[str]:

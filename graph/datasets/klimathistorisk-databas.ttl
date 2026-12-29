@@ -1,0 +1,52 @@
+# Raw dataset: Climate history database for Sweden 1500-1870 (Stockholm University),
+# published by Swedish National Data Service as snd1216-1 (story 7.9). The file stays a
+# file (data/raw/); only its description is in the graph. The start page quotes weather
+# notes from Märta Helena Reenstierna's diary as this database gives them
+# (src/vaderlore/diary.py).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix prov:    <http://www.w3.org/ns/prov#> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:klimathistorisk-databas
+    a dcat:Dataset ;
+    dct:title "Klimathistorisk databas för Sverige 1500–1870"@sv ,
+        "Climate history database for Sweden 1500-1870"@en ;
+    dct:description "Daterade uppgifter om väder ur dagböcker och andra källor, bland dem Märta Helena Reenstiernas Årstadagböcker 1793–1839."@sv ,
+        "Dated information on the weather from diaries and other sources, among them Märta Helena Reenstierna's Årsta diaries 1793-1839."@en ;
+    dct:publisher agent:stockholms-universitet ;
+    dct:bibliographicCitation "Söderberg, J., Leijonhufvud, L., Retsö, D., Söderlind, U., Moberg, A. (2021). Climate history database for Sweden 1500-1870. Stockholm University. https://doi.org/10.5878/a731-9n75"@en ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage <https://researchdata.se/en/catalogue/dataset/snd1216-1> ;
+    :creditText "Källa: Söderberg, J., Leijonhufvud, L., Retsö, D., Söderlind, U. & Moberg, A. (2021), Klimathistorisk databas för Sverige 1500–1870, Stockholms universitet, DOI 10.5878/a731-9n75. Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: för varje datum visas några väderanteckningar ur Märta Helena Reenstiernas dagbok, ordagrant som databasen återger dem. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: for each date a few weather notes from Märta Helena Reenstierna's diary are shown, verbatim as the database gives them. The raw data are unchanged."@en ;
+    dcat:distribution dataset:klimathistorisk-databas-1 .
+
+dataset:klimathistorisk-databas-1
+    a dcat:Distribution ;
+    dct:title "klimathistorisk-databas-for-sverige-1500-1870.zip (version 1)"@sv ,
+        "klimathistorisk-databas-for-sverige-1500-1870.zip (version 1)"@en ;
+    dcat:accessURL <https://researchdata.se/en/catalogue/dataset/snd1216-1> ;
+    dcat:downloadURL <https://api.researchdata.se/dataset/snd1216-1/1/file/data/klimathistorisk-databas-for-sverige-1500-1870.zip> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+    dct:issued "2021-02-01"^^xsd:date ;
+    dcat:version "1"^^xsd:token ;
+    :downloadedOn "2026-12-28"^^xsd:date ;
+    :localPath "data/raw/klimathistorisk-databas-1500-1870.zip"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "2bcb5713e2d46312b5b41e0ac06cf865f1948ae5d8c0821f088f07adf6413ed5"^^xsd:hexBinary
+    ] .
+
+agent:stockholms-universitet
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Stockholms universitet"@sv , "Stockholm University"@en ;
+    rdfs:seeAlso <https://www.su.se/> .

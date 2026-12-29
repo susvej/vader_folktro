@@ -2,7 +2,10 @@
 # from the own server to GitHub Pages on 2026-12-24, see research/hosting/summary.md).
 #
 # Every push runs the tests, the graph check and the site build, so a branch shows
-# whether it would build. Only a push to main (or a manual run on main) deploys.
+# whether it would build. Only main deploys: on a push, a manual run, and every hour to
+# refresh the start page's weather (story 7.6). The hourly run runs the tests too, so it
+# never deploys a commit that failed them. GitHub may delay scheduled runs, and it disables them
+# after 60 days without activity in the repository; the weather then hides itself.
 #
 # One-time setup, see README.md "Deploy": Settings > Pages > Source "GitHub Actions",
 # custom domain vader.vejdemo.se, "Enforce HTTPS".
@@ -12,6 +15,8 @@ name: site
 on:
   push:
   workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 
 permissions:
   contents: read
@@ -44,6 +49,14 @@ jobs:
       - name: Site fingerprint
         # Same commit, same bytes (NFR-DUR-01): compare this with a local build.
         run: (cd site && find . -type f | LC_ALL=C sort | xargs sha256sum) | sha256sum
+
+      # After the fingerprint: the weather file is not part of the reproducible build.
+      # A failure here never blocks the deploy (NFR-OPS-01).
+      - name: Today's weather
+        if: github.ref == 'refs/heads/main'
+        continue-on-error: true
+        timeout-minutes: 5
+        run: uv run vaderlore-weather --out site --previous https://vader.vejdemo.se/vader/idag.json
 
       - name: Upload the site for Pages
         if: github.ref == 'refs/heads/main'

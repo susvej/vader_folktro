@@ -24,6 +24,7 @@ generated from these files at build time.
 | `graph/agents/agents.ttl` | Agents who made or checked content: translators, the site (`agent:vaderlore`, owner of our verdicts) and the builder (`agent:susanne`, who spot-checks tiers) |
 | `src/vaderlore/` | The loader (`graph.py`), the build check (`check.py`) and the site builder (`site.py`, `site.css`) |
 | `.github/workflows/site.yml` | CI: tests, check, build and deploy to GitHub Pages |
+| `.github/workflows/backup.yml`, `restore-test.yml`, `tools/backup/` | Off-site backup and the monthly restore test (see "Backup and restore") |
 | `tests/` | Tests and small fixture graphs |
 
 ## Setup
@@ -218,17 +219,19 @@ uv run vaderlore-site --out DIR  # or another directory
 
 The builder loads the graph and runs the same check as `vaderlore-check`; if the graph
 fails, it prints the problems, exits 1 and writes nothing. Otherwise it writes plain
-HTML with two scripts of its own and no third-party resources:
+HTML with three scripts of its own and no third-party resources:
 
 | Path | Page |
 |---|---|
 | `index.html` | Start page: Dagens ordspråk with a guess and a reveal, and the day's history item. Holds every scheduled day and 90 fallback sayings, all hidden |
 | `today.js` | Shows the block for the visitor's own date; stores and sends nothing |
+| `weather.js` | Shows today's weather beside the same date in earlier years, under "Dagens väder"; reads only this site's `vader/` files and hides when they are missing or over six hours old |
+| `vader/MM-DD.json` | The history of each date for Stockholm and Uppsala (`vader/idag.json`, today's weather, is written by `uv run vaderlore-weather`, not by the build) |
 | `alla/index.html` | Links to every saying and event, with a filter panel for the sayings: topic, month, day, day name, source, language and free text in the wording and translation. Month and day cover only sayings with a calendar day. Translations show under their wording; the events are hidden while a filter is on |
 | `filter.js` | Shows the panel and hides the lines that do not match; without it the whole list shows. Stores and sends nothing |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
 | `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
-| `om-sajten/index.html` | Om sajten, with SMHI's *Kuriosa om väder* as precedent |
+| `om-sajten/index.html` | Om sajten (`about.py`): the dedication, numbers and graphs from the graph, bird sayings with paintings (`om/`), how the site was made and tested, and SMHI's *Kuriosa om väder* as precedent |
 | `kallor/index.html` | Källor: every source and dataset with its licence |
 | `404.html`, `site.css` | The not-found page and the one stylesheet |
 
@@ -249,8 +252,10 @@ The site is served by GitHub Pages at <https://vader.vejdemo.se/> (changed from 
 own server on 2026-12-24; see `research/hosting/summary.md`). GitHub Actions
 (`.github/workflows/site.yml`) runs on every push: install, `pytest`,
 `vaderlore-check`, `vaderlore-site --out site`, and prints a fingerprint of the built
-tree. On `main` (push or manual run) it uploads `site/` and deploys it to Pages. No
-secrets are needed.
+tree. On `main` (push, manual run and every hour) it then fetches today's weather from
+SMHI (`uv run vaderlore-weather`, settings in `weather.toml`; a failure never blocks the
+deploy), uploads `site/` and deploys it to Pages. No secrets are needed. GitHub may delay
+hourly runs and stops them after 60 days without activity in the repository.
 
 GitHub Pages sends no custom headers and does no server-side redirects. So the
 Content-Security-Policy and referrer policy are `<meta>` tags in every page, and a moved
@@ -273,6 +278,179 @@ One-time setup (the builder does this; it needs access to DNS and GitHub):
 
 The earlier own-server setup (Caddyfile, nginx notes, rsync deploy script) is in the git
 history at commit `6d1288c`, under `deploy/`.
+
+## Backup and restore
+
+The repository is the master copy of everything. The site is built from it, so a backup
+of the repository is a backup of the site.
+
+| Copy | Where | Made | What it protects against |
+|---|---|---|---|
+| Primary | GitHub, `susvej/vader_folktro` | | |
+| Mirror | A private GitLab project (plain git) | Every push, and Mondays | Losing GitHub. It never forces or deletes, so it keeps what GitHub loses |
+| Snapshot | Cloudflare R2 (EU), encrypted with [restic](https://restic.net) | Every push to `main`, and Mondays | Losing both git hosts, or a damaged history. Earlier snapshots are kept |
+| Restore test | GitHub Actions, `restore-test.yml` | The 3rd of each month | Backups that cannot be restored |
+
+The restore test restores the latest snapshot on a fresh machine, clones the mirror,
+runs `git fsck` on both, builds the site from the snapshot and compares every file with
+the live site. healthchecks.io sends an email if it fails or does not run.
+
+Not backed up, because it can be fetched or made again: the page images in
+`corpus/.cache/`, the embeddings file, the GitHub settings and DNS records (see
+"Deploy") and the keys and secrets (see "One-time setup" below).
+
+**The restic password** is in the owner's password manager and on a printed sheet at
+home. Without it the R2 copy cannot be read, and nobody can reset it. GitHub holds it
+as a secret, which cannot be read back.
+
+### Restore from the GitLab mirror
+
+This needs only [git](https://git-scm.com/downloads) and your GitLab login.
+
+1. In the GitLab project, choose **Code** and copy the **HTTPS** address.
+2. In a terminal: `git clone <address> vader_folktro`
+3. Go to "Build the restored site" below.
+
+### Restore from the Cloudflare snapshot
+
+This needs [git](https://git-scm.com/downloads),
+[restic](https://github.com/restic/restic/releases) (on Windows, unzip it and rename the
+program to `restic.exe`), the restic password, and your Cloudflare login.
+
+1. In Cloudflare, open **Storage & databases** > **R2** > **Overview**, choose the backup
+   bucket, then **Settings**. Note the **S3 API** address. It ends in the bucket's name.
+2. Back on the R2 overview, under **Account Details**, choose **Manage** next to **API
+   Tokens** and create a token with the permission **Object Read only** for that bucket.
+   Copy the **Access Key ID** and **Secret Access Key**.
+3. Open PowerShell in an empty folder and type these lines, with your own values. Type
+   them yourself; do not send the key or password to anyone.
+
+   ```powershell
+   $env:AWS_ACCESS_KEY_ID = "<Access Key ID>"
+   $env:AWS_SECRET_ACCESS_KEY = "<Secret Access Key>"
+   $env:AWS_DEFAULT_REGION = "auto"
+   $env:RESTIC_REPOSITORY = "s3:<the S3 API address>"
+   .\restic.exe --no-lock snapshots
+   .\restic.exe --no-lock restore latest --target restored
+   git clone restored/repo.git vader_folktro
+   ```
+
+   restic asks for the password. `--no-lock` is needed because the key can only read.
+   To go further back, use an ID from `snapshots` instead of `latest`.
+
+### Build the restored site
+
+Install [uv](https://docs.astral.sh/uv/), then:
+
+```sh
+cd vader_folktro
+uv sync --locked
+uv run vaderlore-check
+uv run vaderlore-site --out site
+```
+
+`site/` is the whole website, plain files that any web host can serve. To publish it on
+GitHub Pages again, push the folder `vader_folktro` to a new GitHub repository and
+follow "Deploy".
+
+### When a backup job fails
+
+- **"the mirror did not take every ref"**: a branch or tag was rewritten on GitHub. The
+  new version is saved in GitLab under `diverged/`. If the rewrite was meant, delete the
+  old branch in GitLab (**Code** > **Branches**); the next run copies the new one. If it
+  was not meant, the old version in GitLab is your way back.
+- **The restore test**: open the run under **Actions** on GitHub; the last `==` line
+  says which step failed. "files do not match" right after a push usually means the
+  deploy had not finished: run the test again.
+
+### One-time setup
+
+Do these once, or again if an account is replaced. The names must be exactly as written.
+In GitHub, "variables" and "secrets" are under the repository's **Settings** >
+**Secrets and variables** > **Actions**.
+
+**A. The restic password**
+
+1. In your password manager, make a new entry "Väderfolktro restic password" with a
+   generated password of at least 24 characters.
+2. Print it, or write it on paper, and keep the sheet at home with other important
+   papers.
+3. In GitHub, **New repository secret**: name `RESTIC_PASSWORD`, value the password.
+
+**B. Cloudflare R2**
+
+1. Sign in at <https://dash.cloudflare.com>. Open **Storage & databases** > **R2** >
+   **Overview**. The first time, go through the checkout that adds the R2 subscription.
+   The first 10 GB are free.
+2. **Create bucket**. Name it `vaderfolktro-backup`. Under **Location** choose **Specify
+   jurisdiction** and **European Union (EU)**; this cannot be changed later. Keep the
+   **Standard** storage class and create the bucket.
+3. Open the bucket > **Settings** and copy the **S3 API** address. It looks like
+   `https://<account id>.eu.r2.cloudflarestorage.com/vaderfolktro-backup`.
+4. In GitHub, on the **Variables** tab, **New repository variable**: name
+   `RESTIC_REPOSITORY`, value `s3:` followed by that address, with nothing between.
+5. Lock the backup files, so that the GitHub key cannot delete or overwrite them. In the
+   bucket's **Settings**, find **Bucket lock rules** and use **Add rule** five times. Give
+   each the retention **indefinitely**:
+
+   | Rule name | Prefix |
+   |---|---|
+   | `data` | `data/` |
+   | `index` | `index/` |
+   | `keys` | `keys/` |
+   | `snapshots` | `snapshots/` |
+   | `config` | `config` |
+
+   Do **not** add a rule for `locks/` or one without a prefix: restic must be able to
+   delete its temporary lock files. Then **Save changes**.
+6. Back on the R2 overview, under **Account Details**, choose **Manage** next to **API
+   Tokens** > **Create Account API token**. Name `vaderfolktro-backup`, permission
+   **Object Read & Write** (not an Admin one, which could remove the locks), limited to
+   the bucket `vaderfolktro-backup`, no expiry. Create it.
+7. The page shows the values once. In GitHub, add the secrets `R2_ACCESS_KEY_ID` (the
+   **Access Key ID**) and `R2_SECRET_ACCESS_KEY` (the **Secret Access Key**). The
+   "Token value" is not needed.
+
+**C. GitLab**
+
+1. Sign up at <https://gitlab.com/users/sign_up>. Turn on two-factor sign-in.
+2. **Create new** (the plus, top) > **New project/repository** > **Create blank
+   project**. Name `vader_folktro`, visibility **Private**, and **untick "Initialize
+   repository with a README"**.
+3. On the project page choose **Code** and copy the **SSH** address
+   (`git@gitlab.com:<you>/vader_folktro.git`). In GitHub, add the variable
+   `GITLAB_SSH_URL` with that value.
+4. Make a key for GitHub. In PowerShell, in your home folder:
+
+   ```powershell
+   ssh-keygen -t ed25519 -C github-backup -f vader-mirror-key
+   ```
+
+   Press Enter twice for no passphrase. You get `vader-mirror-key` (private) and
+   `vader-mirror-key.pub` (public).
+5. In GitLab: the project > **Settings** > **Repository** > **Deploy keys** > **Add new
+   key**. Title `github-backup`, paste the content of `vader-mirror-key.pub`, tick
+   **Grant write permissions to this key**, and add it.
+6. In GitHub: add the secret `GITLAB_DEPLOY_KEY` with the whole content of
+   `vader-mirror-key`, including the BEGIN and END lines (open it in Notepad).
+7. Delete both files: `Remove-Item vader-mirror-key, vader-mirror-key.pub`
+
+**D. After the first mirror run** (the branches must exist first)
+
+1. GitLab project > **Settings** > **Repository** > **Branch rules** > **Add branch
+   rule**: pattern `*`, **Create wildcard**, **Create branch rule**. In the rule, set
+   **Allowed to push and merge** to include the deploy key `github-backup`, and leave
+   **Allowed to force push** off.
+2. Same page, **Protected tags** > **Add new**: tag `*`, **Allowed to create**: the
+   deploy key `github-backup`, **Protect**.
+
+**E. The alarm**
+
+1. Sign up at <https://healthchecks.io> (free) with the email address that should get
+   the alarm.
+2. **Add Check**. Name `vaderfolktro restore test`, **Period** 31 days, **Grace Time**
+   3 days.
+3. Copy the check's ping URL and add it in GitHub as the secret `HC_PING_URL`.
 
 ## Weather data pipeline
 

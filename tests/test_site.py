@@ -12,6 +12,7 @@ pair). Building the whole real graph takes minutes since story 3.2; exactly one 
 import re
 import shutil
 from pathlib import Path
+from urllib.parse import unquote
 
 import pytest
 from rdflib import RDF, Literal, URIRef
@@ -158,7 +159,7 @@ def test_external_verdict_shows_its_source_tier_and_licence(tmp_path):
     sv = files["saying/red-sv/index.html"].decode("utf-8")
     assert "Kan ej avgöras" in sv
     assert "Lilla istiden" in sv  # the saying's own climate context
-    assert 'href="/event/frost-1658"' in sv  # shares the topic "frost"
+    assert 'href="/event/frost-1658"' not in sv  # a shared topic alone lists no event
     event = files["event/frost-1658/index.html"].decode("utf-8")
     assert "vintern 1657–1658" in event
 
@@ -238,19 +239,36 @@ def test_every_page_has_the_corrections_link(site):
         assert f'href="mailto:{EMAIL}?subject=' in read(page), page
 
 
+def test_every_saying_page_ends_with_the_ways_to_report_an_error(site):
+    pages = [p for p in html_pages(site) if p.parent.parent.name == "saying"]
+    assert pages
+    for page in pages:
+        end = read(page).split("<h2>Rapportera ett fel</h2>")[1].split("</main>")[0]
+        found = re.search(r'href="mailto:([^?"]+)\?subject=[^"]*&amp;body=([^"]*)"', end)
+        assert found and found[1] == EMAIL, page
+        assert "Översättningen är fel" in unquote(found[2]), page
+        assert re.search(r'href="https://mail\.google\.com/mail/\?view=cm[^"]*" target="_blank"', end), page
+        assert '<pre class="report-text">' in end, page
+        assert end.count("<section>") == 0, page  # nothing follows it
+
+
 # --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------
 
 def test_no_scripts_or_third_party_resources(site):
-    """The only scripts are the site's own: ``today.js`` on the start page (story 7.3) and
-    ``filter.js`` on "Alla ordspråk"."""
-    scripts = {site / "index.html": "today.js", site / "alla" / "index.html": "filter.js"}
+    """The only scripts are the site's own: ``today.js`` (story 7.3) and ``weather.js``
+    (story 7.6) on the start page, and ``filter.js`` on "Alla ordspråk"."""
+    scripts = {site / "index.html": ("today.js", "weather.js"), site / "alla" / "index.html": ("filter.js",)}
     for page in html_pages(site):
         content = read(page)
-        if page in scripts:
-            own = f'<script src="/{scripts[page]}" defer></script>'
+        for script in scripts.get(page, ()):
+            own = f'<script src="/{script}" defer></script>'
             assert content.count(own) == 1
             content = content.replace(own, "")
         assert "<script" not in content.lower(), page
+        # the only image is the site's own logo
+        content = re.sub(r'<img (?:class="(?:footer-)?logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+"(?: loading="lazy")?>', "", content)
+        if page == site / "om-sajten" / "index.html":  # and its own pictures (story 7.10)
+            content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*" loading="lazy">', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
         assert re.search(r"<[^>]*\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers (in tags; saying text may hold "Onsdags=")
@@ -274,6 +292,8 @@ def test_every_page_carries_its_security_policy(site):
         assert '<meta http-equiv="Content-Security-Policy"' in content, page
         assert "default-src 'none'" in content, page
         assert '<meta name="referrer" content="no-referrer">' in content, page
+        # Only the start page may read anything, and only from this site (story 7.6).
+        assert ("connect-src 'self'" in content) == (page == site / "index.html"), page
 
 
 def test_every_page_is_swedish(site):
@@ -370,11 +390,12 @@ def test_swedish_name_uses_folktro_not_lore(site, small_graph):
     loaded = load(small_graph, small_graph / "shapes")
     s = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL))
     shell = s.page("x", f"T – {SITE_NAME}", "")
-    fixed = shell + s.home_page().split("<article")[0] + s.all_page().split("<section>")[0] + s.not_found_page()
+    home = re.sub(r"<q>.*?</q>", "", s.home_page(), flags=re.S)  # Årstafrun's words are not ours
+    fixed = shell + home.split("<article")[0] + s.all_page().split("<section>")[0] + s.not_found_page()
     assert "lore" not in fixed.lower().replace("vaderlore", "")
     for page in html_pages(site):
         content = read(page)
-        assert f'<a class="site-name" href="/">Väderfolktro &amp; väderhistoria</a>' in content, page
+        assert re.search(r'<a class="site-name" href="/"><img [^>]*>Väderfolktro &amp; väderhistoria</a>', content), page
         assert re.search(r"<title>.*Väderfolktro &amp; väderhistoria</title>", content), page
 
 
@@ -418,7 +439,7 @@ def test_kyndelsmass_page_shows_day_name_date_attestation_flag_and_class(site):
     assert "<dt>Observerbart</dt><dd>ja" in content
     assert "<dt>Testbarhet</dt><dd>Testbart på historiska data</dd>" in content
     # an attestation with its source and edition
-    assert "<h2>Belägg</h2>" in content
+    assert "<h2>Källa</h2>" in content
     assert "Samling af bemärkelsedagar" in content and "Antiqvarisk tidskrift för Sverige 7:2" in content
     assert "<dt>Ställe</dt><dd>s. 36 (bild 142)</dd>" in content
     assert "ännu inte granskat av en person" in content
@@ -535,7 +556,7 @@ def test_attestations_are_listed_in_date_order(tmp_path):
     out = tmp_path / "site"
     assert build(out, graph) == 0
     content = read(out / "saying" / "red-sv" / "index.html")
-    section = content.split("<h2>Belägg</h2>", 1)[1].split("</section>", 1)[0]
+    section = content.split("<h2>Källa</h2>", 1)[1].split("</section>", 1)[0]
     years = [int(y) for y in re.findall(r"<dt>År</dt><dd>(\d{4})</dd>", section)]
     assert len(years) >= 3 and years == sorted(years)
 
@@ -626,3 +647,25 @@ def test_a_parent_without_child_motifs_is_shown_as_a_family(small_graph):
     section = site_module.Site(loaded, site_module.Config(loaded.base, EMAIL)).variants(a)
     assert '<p class="family">Samma idé: Kroppen: krämpor bådar väderomslag' in section
     assert "Motiv: Kroppen" not in section and f'href="/saying/{WOLF}"' in section
+
+
+# --- story 7.10: the new "Om sajten" ------------------------------------------------------
+
+def test_about_page_is_dedicated_and_has_no_inline_style_or_script(site):
+    content = read(site / "om-sajten" / "index.html")
+    assert "Kerstin V</strong>, pensionerad meteorolog, av hennes dotter <strong>Susanne V" in content
+    assert " style=" not in content and "<style" not in content and "<script" not in content
+    assert '<body class="about-page">' in content
+    assert 'href="https://www.smhi.se/"' in content
+
+
+def test_about_page_pictures_are_the_sites_own_files(site):
+    for name in re.findall(r'src="/(om/[^"]+)"', read(site / "om-sajten" / "index.html")):
+        assert (site / name).is_file(), name
+    assert {p.name for p in (site / "om").iterdir()} == {p.name for p in site_module.about.PICTURES.glob("*.jpg")}
+
+
+def test_about_page_bird_sayings_are_in_the_real_graph(real_graph):
+    saying = vocab(real_graph.base).Saying
+    for _, _, slug, _, _ in site_module.about.BIRDS:
+        assert (URIRef(f"{real_graph.base}saying/{slug}"), RDF.type, saying) in real_graph.data, slug

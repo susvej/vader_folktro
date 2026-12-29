@@ -1,0 +1,51 @@
+# Monthly tested restore (story 8.1, NFR-DUR-03). It restores on a fresh runner, builds
+# the site and compares it with the live one. healthchecks.io emails the owner if this
+# fails, or if it does not run at all: GitHub turns scheduled workflows off in a public
+# repository after 60 days without activity.
+
+name: restore-test
+
+on:
+  schedule:
+    - cron: '41 4 3 * *' # the 3rd of each month
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HC_PING_URL: ${{ secrets.HC_PING_URL }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Tell the alarm that the test has started
+        run: curl -fsS -m 10 --retry 3 "${HC_PING_URL:?secret HC_PING_URL is missing}/start"
+
+      - uses: astral-sh/setup-uv@v6
+
+      - run: bash tools/backup/install-restic.sh
+
+      - name: Restore, build and compare with the live site
+        env:
+          RESTIC_REPOSITORY: ${{ vars.RESTIC_REPOSITORY }}
+          RESTIC_PASSWORD: ${{ secrets.RESTIC_PASSWORD }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          GITLAB_DEPLOY_KEY: ${{ secrets.GITLAB_DEPLOY_KEY }}
+          MIRROR_URL: ${{ vars.GITLAB_SSH_URL }}
+          SITE_URL: https://vader.vejdemo.se
+        run: |
+          . tools/backup/gitlab-ssh.sh
+          SOURCE_URL="https://github.com/${GITHUB_REPOSITORY}.git" bash tools/backup/restore-test.sh
+
+      - name: Report success to the alarm
+        run: curl -fsS -m 10 --retry 3 "$HC_PING_URL"
+
+      - name: Report failure to the alarm
+        if: failure()
+        run: curl -fsS -m 10 --retry 3 "$HC_PING_URL/fail"

@@ -1,0 +1,44 @@
+# Today's weather on the start page (story 7.6): the SMHI endpoints and the hemma towns.
+# `uv run vaderlore-weather` reads this file. SMHI announces changes 3-6 months ahead:
+# https://www.smhi.se/data/om-smhis-data/uppdateringar-och-driftinformation (with RSS).
+# Licence CC BY 4.0, "Källa: SMHI"; see research/smhi-api/summary.md.
+
+[smhi]
+observations = "https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/{parameter}/station/{station}/period/latest-months/data.json"
+forecast = "https://opendata-download-metfcst.smhi.se/api/category/snow1g/version/1/geotype/point/lon/{lon}/lat/{lat}/data.json"
+
+# Yesterday's values and snow depth come from these stations (parameters 2, 5 and 8). Only
+# the towns with observations are compared with history (the signed SMHI decision).
+[[town]]
+id = "stockholm"
+name = "Stockholm"
+lat = 59.3417
+lon = 18.0549
+observations = { temperature = "98230", precipitation = "98230", snow = "98230" }
+
+# Precipitation and snow from Uppsala Aut: station 97520, which holds the long series,
+# is published about a week late.
+[[town]]
+id = "uppsala"
+name = "Uppsala"
+lat = 59.8586
+lon = 17.6389
+observations = { temperature = "97510", precipitation = "97510", snow = "97510" }
+
+[[town]]
+id = "sodertalje"
+name = "Södertälje"
+lat = 59.1955
+lon = 17.6253
+
+[[town]]
+id = "vasteras"
+name = "Västerås"
+lat = 59.6099
+lon = 16.5448
+
+[[town]]
+id = "norrtalje"
+name = "Norrtälje"
+lat = 59.758
+lon = 18.705

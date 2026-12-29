@@ -1,0 +1,108 @@
+110|Jakobs dag, jakobsmässan, är den 25 juli.
+111|Vintergatan är det ljusa bandet av stjärnor på natthimlen. Vita fläckar i den ansågs förebåda kalla månader.
+112*|Raden handlar troligen om februari och mars: mycket mygg tidigt väntades dö i kylan månaden efter.
+113|Ekäpplen är små runda bollar på eklöv, gjorda av en liten stekel. Man öppnade dem vid mickelsmäss för att spå om skörden.
+114*|Fiskarveckan är dagar då månen enligt almanackan står i Fiskarna. Hårdkokta ärter blir inte mjuka när de kokas.
+115|Nedan är tiden då månen avtar. Man följde almanackan för att se vilket stjärntecken månen stod i.
+116|Hårdkokta ärter är ärter som inte blir mjuka när man kokar dem.
+117*|Ett hårt år är ett år med dålig skörd och nöd.
+118*|Vinterkvartalet är de tre vintermånaderna. Köld utan tal betyder oerhört mycket kyla.
+119|Torsmånad är ett gammalt namn på januari.
+120|Att askan i spisen klumpar sig beror på fuktig luft och sågs som ett regntecken.
+121*|Åskstolpar är höga, upptornande moln av det slag som kan ge åska.
+122|Ljungar det betyder att det blixtrar. Tordön är åskmuller.
+123*|Snesar är stänger där säden hängdes på tork. Snesrusk är blåst som torkade den. Bartolomeus dag är den 24 augusti.
+125|Skriken kommer troligen från djur eller fåglar i skogen. Töväder betyder att det blir mildare och snön smälter.
+126*|Vintergatans ljusa och mörka fläckar ansågs visa vintern bit för bit. En dolk, en mörk eller tät strimma, betydde nederbörd.
+127*|Almanackan hade särskilda tecken för dagarna. Att det regnar i öppen bok betyder regn under gudstjänsten, medan psalmboken är öppen.
+128|Larsmässa är den 10 augusti och Bartolomeus den 24 augusti. Då var man åter rädd för frost.
+129*|Säden drösar när kornen lossnar ur axen. Dagg och fukt höll kvar dem.
+130|Eriks dag är den 18 maj och Olofs dag den 29 juli. Går rågen i ax vid Erik kan man baka kaka av den vid Olof.
+131|Att solen drar vatten betyder att solstrålar syns snett ner genom hål i molnen.
+132*|Att solen bäddar under sig betyder att den går ner i en molnbank.
+133*|Palmer är här knopparna eller hängena på trädens kvistar, som togs in till palmsöndagen.
+134|Bartolomeus dag är den 24 augusti. Bartelsmässotorkan var en väntad torr period vid den tiden.
+135|Bartolomeus dag är den 24 augusti.
+136|Bartolomeus dag är den 24 augusti, mitt i skördetiden.
+137|Bartolomeusväder är höststormar kring Bartolomeus dag, den 24 augusti.
+138|Barvinter är vinter utan snö. Då skyddar inget snötäcke grödan mot kylan.
+139|Barfrysa betyder att marken fryser utan att ha något snötäcke.
+140|Botvids dag är den 28 juli. Ordspråket leker med namnet: regn den dagen gick inte att bota.
+141|Bengts dag är den 21 mars.
+142|Bengts dag, den 21 mars, var tiden då vårbruket med ok och plog började i söder.
+143|Bengts dag är den 21 mars.
+144*|Gertrud har sin dag den 17 mars och Bengt den 21 mars. Sagan om frieriet förklarar varför man väntade oväder mellan dagarna.
+145*|Det gäller troligen den 12 mars, Gregorius dag, då Viktoria har namnsdag. Vädret då ansågs hålla i sig i fyrtio dagar.
+146|Att säden matas betyder att kornen fylls i axen när de mognar.
+147|Gregorius dag är den 12 mars. Gregorius bryter av betyder att vintern då bryts.
+148|Nyet är nymånen. Nyårsnyet är årets första nymåne.
+149|En bimåne är en ljus fläck bredvid månen, som uppstår när månljuset bryts i iskristaller.
+150|En bimåne är en ljus fläck bredvid månen. Mångården är den ljusa ringen kring månen.
+151|Det gäller mickelsmäss, den 29 september.
+152*|Havsfruns svin är troligen de skummande vågtopparna, så kallade vita gäss. Mickelsmäss är den 29 september.
+153*|Lappkäringar avser samiska kvinnor, som i folktron ansågs kunna trolla bort skogsfågeln. Mickelsmäss är den 29 september.
+154|Blasius dag, blåsmässan, är den 3 februari. Halmtussen visade om det blåste så att vintern väntades bli lång.
+155|Blåsmässan är den 3 februari. Då räknades halva vintern som gången.
+156|Mattias dag är den 24 februari.
+157*|Säden drösar när kornen lossnar och faller till marken. Fuktiga korn satt fastare.
+158*|Blenda har namnsdag i början av sommaren. Regeln säger att sommarvärmen kommer då.
+159|Gamla vårfrunatten är natten mot den 6 april, vårfrudagen enligt den gamla kalendern.
+160|Nyårsnymånen är årets första nymåne.
+161*|Det handlar om nymånar: var vädret lika vid tre i rad väntades fortsatt vackert väder.
+162*|Raden syftar troligen på dagarna kring jakobsmässan, den 25 juli.
+163*|Vithuvuden är ängsull, en växt med vita ulliga tofsar som växer i mossar.
+164|Gallus dag är den 16 oktober. Att kunna så korn på berg och hällar betyder att året blir så blött att säden växer även där.
+165|Det gäller Vintergatan, det ljusa bandet av stjärnor, som ansågs visa vinterns väder.
+166|Att kronan får betala skatten betyder att skörden fryser bort, så att bonden inte kan betala.
+167|Blåsmässan är den 3 februari. Att bygga bro betyder att isen lägger sig över vattnen.
+?168|Böneskrikan: could not confirm which bird it is.
+169|Järnnätterna är frostnätter på försommaren.
+170|Bönsöndagen är femte söndagen efter påsk. Regn då ansågs varsla om dålig skörd.
+171|Botolfs dag är den 17 juni. Regnet då var värt mer än guld för skörden.
+172*|Daggvåta strån och ax bröts inte av när man skar kornet.
+173|Fruntimmersveckan är veckan i slutet av juli med flera kvinnonamn i almanackan. Den var känd för regn.
+174|Brittmässan är Birgittas dag, den 7 oktober.
+175|Brittsommaren är en mild och solig period i oktober, efter Birgittas dag. Mickelsmäss är den 29 september.
+176|Det gäller bröstbenet på mårtensgåsen, som man åt i november. Benets färg ansågs visa hur vintern skulle bli.
+177*|Raden handlar troligen om skatan: byggde hon boet lågt väntades en torr och varm sommar.
+178|Knuts dag i juli var tiden då slåttern började med lien.
+179|Katarinas dag är den 25 november.
+180|Petri cathedra, Peters stol, är den 22 februari och Matts, Mattias, den 24 februari.
+181*|Lördagsny är en nymåne på en lördag. Den ansågs ge ovanligt väder.
+182*|Raden handlar troligen om takdroppet på vårvintern: droppar det så att en sparv får dricka blir sommaren inte torr.
+183*|Äjeln är tjälen, frosten i marken. Det gäller vilket som kommer först på våren, att tjälen går ur eller att löven slår ut.
+184|Noaks ark är en lång molnformation som liknar ett fartyg.
+185|Pålsmäss, den 25 januari, firas till minne av aposteln Paulus omvändelse.
+186|Trettondagssjäla är en skorpa på snön vid trettondagen, den 6 januari. Kakan syftar på brödet, alltså skörden.
+187|Det gäller Noaks ark, en lång molnformation som liknar ett fartyg.
+188*|Att harven ryker betyder att jorden dammar. Att gödselvagnen dryper betyder att gödseln är våt.
+189*|Skidgård är en gärdsgård av kluvna stänger. Att vintern bryter halsen av sig betyder troligen att den strängaste kylan snart är över.
+190*|Raden betyder troligen att vintern var slut när källorna började rinna igen.
+191|Enligt sägnen kastade Sankt Per den 22 februari en het sten i sjön, så att isen började smälta.
+192*|Att katten sover på hjässan betyder att den ligger hoprullad med huvudet vänt nedåt.
+193|Kornblixt är blixtar från så avlägsen åska att den inte hörs. Den syns mest på sensommaren.
+194|Att isen slår råk betyder att den spricker upp så att öppet vatten syns.
+195|Att solen drar regn betyder att solstrålar syns snett ner genom hål i molnen.
+196|Noaks ark är en lång molnformation som liknar ett fartyg.
+197*|”Dessa” är troligen fåglar som söker sig in mot land före ett oväder.
+198|Fä är ett gammalt ord för boskap. Många döda djur gav skomakarna gott om läder.
+199*|{serie} De lärda syftar på dåtidens skriftkunniga män.
+201|Enligt folktron badar trollen när det regnar och solen skiner samtidigt.
+202|En solulv är en ljus fläck bredvid solen, också kallad vädersol.
+203|Stackmoln är höga, bulliga moln som växer en varm dag.
+204|Spillkråkan är en stor svart hackspett.
+205*|En vädercyklon är här en virvelvind. På dialekt kallades den horvvind.
+206*|De fyrtio martyrerna har en minnesdag i mars. Därefter väntades ostadigt väder.
+207|Grön kaka är bröd bakat på säd som skördats innan den mognat.
+208|{tolv}
+209*|Raden syftar på en särskild dag vars väder ansågs hålla i sig i sju veckor.
+210|Att åren fryser ihop betyder att det är frost både på nyårsafton och på nyårsnatten.
+211|Snöbråten är ett namn på Vintergatan, det ljusa bandet av stjärnor. Dalkar är fläckar i den.
+212|Peder katt syftar på den 22 februari, Petri stol. Vårfrudagen är den 25 mars.
+213*|Vändagen är troligen solståndet, då dagarna vänder.
+214*|Stritt korn är säd med styva, spretiga ax. Palmsöndagen är söndagen före påsk.
+215|Kokbara ärter är ärter som blir mjuka när man kokar dem.
+216*|Krakad säd hängde på stänger, så kallade krakar, för att torka. Kastvindar torkade den fort.
+217|Järnnätterna är frostnätter på försommaren. Vintergatan är det ljusa bandet av stjärnor.
+218|Trettondagen är den 6 januari.
+219|Polykarpus dag är den 26 januari.

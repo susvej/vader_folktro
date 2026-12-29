@@ -1,0 +1,109 @@
+880|Det gäller var månen står i julen: mellan nymåne och fullmåne, då den växer.
+881|Spiselhallen är hällen framför den öppna spisen. Vädersjuk betyder att djuret känner av väderskiften.
+882|Att river ner snö betyder att lekandet ansågs locka fram snöfall.
+883|Att river ner regn betyder att klösandet ansågs förebåda regn.
+884|Att river ner oväder betyder att leken ansågs förebåda oväder och snö.
+885|Kaulen är alfågeln, en sjöfågel.
+886|Att kölden må sig sakta betyder att den mildras.
+887|Kornblixt är ljussken på sensommaren utan hörbar åska.
+888|Kornblixt är ljussken på sensommaren utan hörbar åska.
+889|Kålmaskar är kålfjärilens larver, som äter kål.
+890|Lommen är en vattenfågel. Att den bräker betyder att lätet liknar fårens.
+891|Lommen är en vattenfågel. Flod betyder översvämning.
+892|Lommen är en vattenfågel. Dess läte hördes som de citerade orden.
+893*|Raden är ofullständig. Lommens rop på kvällen ansågs förebåda regn.
+894|”Lukas vallar sina får” är ett folkligt uttryck för luften som dallrar över marken en varm vårdag.
+895*|Lussebocken går i skiten om det är blött vid lucia. Då väntades is och kyla till jul.
+896|Tordyveln är en stor svart skalbagge.
+897*|Raden är ofullständig. Drömmar om döda ansågs förebåda oväder.
+898|Sjögasten är i folktron anden efter en drunknad.
+899|Havsfrun är ett väsen i folktron som ansågs varsla om oväder.
+900|Skogsrået är i folktron ett väsen som är vackert framifrån men ihåligt bakifrån.
+901*|Raden kommer ur en gammal väderregel: vädret måndagen efter nymånen ansågs visa hela månadens väder.
+902|Månens ny är nymånen.
+903*|Att månen hänger betyder att månskäran lutar mycket.
+904*|Att månen vänder på sig syftar troligen på att den går in i en ny fas.
+905|Månens horn är månskärans spetsar.
+906|Mångården är en ljus ring kring månen.
+907|Eskilsmässan är den 12 juni.
+908|Mårten är den 10 eller 11 november och Anders den 30 november. Åker den ene på släde går den andre i slask.
+909|Mårtensgåsen hör till Mårtens dag i november. Går gåsen på is då, väntas slask vid jul.
+910|Enligt sägnen kastar Mattias den 24 februari en het sten i sjön, så att isen börjar smälta.
+911|Enligt sägnen kastar Mattias den 24 februari en het sten i sjön, så att isen börjar smälta.
+912|Att regnet vänder igen betyder att det snart kommer tillbaka.
+913|Vattenaktig sol är en blek, disig sol bakom tunna moln.
+914*|Blir sjukligt betyder att många blir sjuka.
+915*|Raden är ofullständig. Myror som svärmar ansågs förebåda väderomslag.
+916|Nattskärran är en fågel som hörs om natten och har ett surrande läte.
+917|Noaks ark är en lång båge av tunna moln, som liknar ett skepp. Strömmen är vattendraget under den.
+918|Noaks ark är en lång båge av tunna moln, som liknar ett skepp.
+919|Stynget är styngflugan, som får boskapen att rusa.
+920|Vinternymåne är en nymåne vars skära står upp.
+921|Ljusveken är veken i ett talgljus. Att den får klumpar och att lukter stannar kvar ansågs vara regntecken.
+922|Orren är en skogsfågel och spelet är dess parningsläte. Ormvråken är en rovfågel.
+923*|Havsfrun är ett väsen i folktron, som sades ta näringen ur höet vid östanvind.
+924|Flor är ett tunt lager moln som en slöja.
+925|Per i Gölingstorp är ett skämtnamn på gröngölingen, en hackspett.
+926|Petter Katt är Sankt Per, vars dag är den 22 februari. Stenen syftar på sägnen om att isen då börjar smälta.
+927*|Tor står för mars, torsmånad eller vårens tid, och skägget troligen för istapparna.
+928*|Raden är ofullständig. Det gäller vad det betyder när regnbågen försvinner i moln.
+929*|Att det ryker betyder att ånga stiger ur skogen.
+930|Att regnet ligger till betyder att det är på väg.
+931|Att en regnskur står till betyder att den är på väg.
+932|Att rönnen lyser till bys betyder att dess vita blommor syns på långt håll.
+933|Att ta tydor betyder att tyda tecken. Vädret vid begravningen ansågs visa hur den döde hade varit.
+934|Såskäppan är kärlet man sådde ur. Att harven ryker betyder torr jord, att den dryper våt.
+935|Solgången är solnedgången.
+936|Sigfrids dag är den 15 februari och Julianas den 16. Att de fryser ihop betyder frost båda dagarna.
+937*|”Henne” är troligen havsfrun eller sjörået, väsen i folktron.
+938*|Att sjön bäckar sig betyder troligen att vattnet blir mörkt som beck.
+939|Sjunnafallet är ett vattenfall i Emån.
+940|Gällt genljud betyder ett klart eko.
+941*|Raden är ofullständig. Sniglar på vägen ansågs vara ett regntecken.
+942*|Snigelbjörn är ett dialektnamn, troligen på en stor luden fjärilslarv.
+943*|Snöskata är ett folkligt fågelnamn.
+944*|Soåsakärringen är ett skämtsamt namn på dimman över en höjd. Ångan liknar kaffekokning.
+945*|Att solen dovar betyder troligen att den skiner disigt medan marken ångar.
+946|Att solen drar betyder att solstrålar syns snett ner genom hål i molnen.
+947|Att solen drar vatten betyder att solstrålar syns snett ner genom hål i molnen.
+948|Att solen går i säck betyder att den går ner bakom moln.
+949|Att bädda under sig och krypa i säck betyder att solen går ner bakom moln.
+950|Säck och bänk är täta moln vid horisonten.
+951|Säck betyder här molnbank och bäck betyder regn.
+952|Säck betyder här moln och bäck betyder regn.
+953|Yrfä och flygfä är småkryp och flygande insekter.
+954|Enligt folktron dansar och bugar solen av glädje på påskdagens morgon.
+955|Flor är ett tunt lager moln som en slöja.
+956*|Raden är ett skämtsamt uttryck för regn i solsken, då man väntade vackert väder.
+957|Allhelgonadagen är den 1 november. Klaris är blank, genomskinlig is.
+958|Att solen går i bänk betyder att den går ner bakom en molnbank.
+959|Att korna bisar betyder att de springer för att komma undan insekter.
+960|Tättingar är småfåglar. Snöskata är ett folkligt fågelnamn, ofta för björktrasten.
+961*|Spinkar är småfåglar.
+962*|Det gäller is som bildas på bottnen av bäckar.
+963|Stjärnorpsfrun byker säger man om dimman vid Stjärnorp vid sjön Roxen. Att byka är att tvätta.
+964|De tre vise männen är tre stjärnor i rad i Orion.
+965*|Att stjärnorna dryper syftar troligen på att de flimrar eller ser suddiga ut.
+966|Stjärnorpsfrun byker säger man om dimman vid Stjärnorp vid sjön Roxen. Att byka är att tvätta.
+967*|Raden är ofullständig. Svin som bär halm ansågs förebåda oväder.
+968|Öppen bok betyder under gudstjänsten på söndagsförmiddagen.
+969|Tordyveln är en stor svart skalbagge och lössen är små kvalster på den.
+970|Torre är ett gammalt namn på månaden från mitten av januari till mitten av februari.
+971|Tössor är paddor. Att de leker betyder att de parar sig.
+972|I nyet betyder under tiden då månen växer.
+973|Noaks ark är en molnformation som liknar ett skepp.
+974*|Ulven är en solulv, en ljus fläck bredvid solen.
+975|Urbanus dag är den 25 maj.
+976*|Väggknarren är troligen en liten skalbagge som knäpper i väggen, eller fågeln kornknarr.
+977|Våmmen är den första av idisslarnas magar. Dess utseende vid slakten ansågs visa vintern.
+978|Vattukajan är ett dialektnamn på en hackspett.
+979*|Jungfrun och Vattumannen är stjärntecken. Sista kvarteret är månens sista fas.
+980|Vindspoven är en vadarfågel, spoven.
+981|Vitus dag är den 15 juni.
+983|Ny är tiden då månen växer.
+984|Gamla vårfrunatten är natten mot den 6 april, vårfrudagen enligt den gamla kalendern.
+985|Järnnätterna är kalla nätter med risk för frost.
+986|Järnnätterna är nätter med risk för frost, här i slutet av juli.
+987|Nedan är tiden då månen avtar.
+988|Nedan är tiden då månen avtar. Kråknedanet är nedanet på våren.
+989|Nedan är tiden då månen avtar och ny då den växer.

@@ -1,0 +1,109 @@
+660*|Att katten sover på hjässan betyder att den ligger hoprullad med huvudet vänt nedåt.
+661*|Rödaktiga grenar på björk och al på vintern ansågs varsla om töväder.
+662|Forsen i Trollhättan hördes längre före väderomslag.
+663|Forsarna i Trollhättan hördes längre före väderomslag.
+664|Mårtensgåsen åt man i november. Bröstbenets färg ansågs visa hur vintern skulle bli.
+665*|Kallaktig och ljumaktig beskriver troligen hur fullmånen ser ut, i kall eller varm ton.
+666|Sigfrids dag är den 15 februari.
+667|Ny är tiden då månen växer och nedan då den avtar.
+668|Sjörået är i folktron ett väsen i sjön. Att det tvättar eller breder ut kläder varslade om storm.
+669|Järnnätterna är frostnätter på försommaren.
+670|Mångården är en ljus ring kring månen.
+671|Tordön är åska.
+672|Vägar på sjön är blanka eller ljusa strimmor på vattenytan.
+673|Lopp-Jakob är Jakobsdagen, den 25 juli.
+674*|Hårkrankor är ett dialektord, här troligen för myggor eller harkrankar.
+676|Ny betyder nymåne.
+677|Söndagens mässa är gudstjänsten på söndagen.
+678|Söndagens mässa är gudstjänsten på söndagen.
+679|Söndagens mässa är gudstjänsten på söndagen.
+680|Nymånen är början av månvarvet. En som tänds på en lördag ansågs ge dåligt väder.
+681|Nymånen är början av månvarvet. En som tänds på en lördag ansågs ge köld.
+682|Lördagsnymåne är en nymåne som tänds på en lördag.
+683|Lovisas dag är den 25 augusti, då det ofta kunde bli frost.
+684|Lövskaka är en hård höstvind som skakar löven av träden.
+685*|Luddrer var ett folkligt namn på kalla nätter i slutet av april och i maj.
+686|Genväder var tanken att vädret vissa dagar visar vädret senare under året.
+687|Marsvin betyder här tumlare, små tandvalar. Deras hopp ansågs varsla om storm.
+688|Magdalenas dag är den 22 juli. Att hon gråter betyder att det regnar.
+689|Magnus, Samuel, Bartolomeus och Lovisa har sina dagar i augusti. Det gäller höstsådden: först med fjolårets säd, sedan med årets.
+690|Det gäller fruktträden: tung majsnö skadar blommor och grenar.
+691|Kornblixt är ljussken på sensommaren utan hörbar åska.
+692|Havrenordan är en nordlig storm i oktober som torkade havren.
+693|En nek är en kärve, en bunt skuren säd. Grön betyder att säden inte är helt mogen.
+694|Korsmässan är den 3 maj.
+695|Rötmånaden är en varm och fuktig tid från slutet av juli till slutet av augusti.
+696|Vintergatan är det ljusa bandet av stjärnor på natthimlen.
+697|Vintergatan är det ljusa bandet av stjärnor på natthimlen.
+698*|Blåst och dimma ansågs skydda mot nattfrost.
+699|Att rågen ryker betyder att den blommar och släpper ut moln av pollen.
+700|Att göken gal i såte betyder att den hörs ända till höskörden, när höet står i stackar.
+701|Nedan är tiden då månen avtar. Larsmäss är den 10 augusti.
+702|Gullhöna är ett annat namn på nyckelpiga.
+703|Kornblixt är ljussken på sensommaren utan hörbar åska.
+704|Petterdagen, Petter Katt, är den 22 februari.
+705*|Det gäller hur man ställde upp säden på åkern så att axen skyddades mot regnet.
+706|Sjunde veckan räknades här som den första veckan i juni.
+707|Krank betyder sjuk, alltså dåligt väder. Blank betyder klar.
+708|Bleke är stiltje och lugnt väder.
+709|Måndagsbleke är lugnt väder på en måndag. Skitvecka betyder en vecka med smutsigt väder.
+710|Blank betyder klar, skrank dålig.
+711|Grum betyder mulen eller bister, from mild.
+712|Zodiaken är stjärntecknen. Märket visade om månen gick uppåt eller nedåt bland dem.
+713|Zodiaken är stjärntecknen. Märket visade om månen gick uppåt eller nedåt bland dem.
+?714|Uppteckningen är ofullständig.
+715|Det handlar om kornblixtar, ljussken utan hörbar åska.
+716|Mångården är en ljus ring kring månen.
+717|Måns är Magnus, vars dag är den 19 augusti. Skrubbhyveln är en grov hyvel.
+718|Markus dag är den 25 april.
+719|Mareklockan är ett plötsligt ringande i örat.
+720|Mareld är ljussken i havet från små självlysande plankton.
+721|Margaretas dag är den 20 juli. Nötter är här hasselnötter.
+722|Marie besökelsedag är den 2 juli.
+723*|Markus nödrop var ett läte som folktron knöt till ett väsen, en gast, och som hördes före oväder.
+724|Gödsel kördes ut i mars. Raden liknar snön i mars vid gödsel för åkern.
+725*|Mars skägg är istapparna och hans luva snön. Barnen går ut i solen men in igen om det snöar.
+726*|Mars skägg syftar troligen på istapparna som hänger när solen börjar värma.
+727*|Mars skägg är istapparna, och aprils skinn står för kallt väder.
+728|Stort men betyder stor skada.
+729*|Orden är namn i almanackan. Deras dagar förknippades med oväder eller kalla nätter.
+730*|Mattias dag är den 24 februari. Skägget syftar troligen på istapparna.
+731|Mattias dag är den 24 februari. Skägget står för vinterns kyla.
+732|Mattias dag är den 24 februari. Blitt skägg står för töväder, kallt skinn för kyla.
+733|Enligt sägnen kastar Mattias den 24 februari en het sten i sjön, så att isen börjar smälta.
+734|Enligt sägnen släpper Mattias den 24 februari en het sten i vattnet, så att isen blir osäker.
+735|Enligt sägnen flyttar Mattias den 24 februari en varm sten ut i sjön, så att isen börjar smälta.
+736|Enligt sägnen kastar Mattias den 24 februari en het sten i sjön, så att isen börjar smälta.
+737|Fruntimmersveckan i slutet av juli var känd för regn. Därav de grova namnen.
+738*|Genväder var tanken att vädret i januari kommer igen i juli, månad för månad.
+739*|Genväder var tanken att fint tidigt väder får man igen i en senare månad.
+740*|Solrök är ett dis som dallrar över marken vid torr värme.
+741*|Frågan var hur säden skulle stå: i små stackar, såtar, klarade den frost bättre än på en torkställning.
+742|Medardus dag var den 8 juni, numera Salomons dag.
+743|Medardus dag var den 8 juni, numera Salomons dag.
+744|En ring kring solen eller månen är en halo.
+745*|”Den” är troligen Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+746|Gallus dag är den 16 oktober.
+747*|Klemens dag är den 23 november och Katarinas den 25. ”Radigt gille” syftar troligen på ett ordentligt kalas.
+748|Onsdagsny är en nymåne som tänds på en onsdag.
+749*|Skrätsenätter är ett ord från Malung, troligen för särskilda nätter då man väntade frost.
+750|Lyktgubbar är små ljussken över mossar, som folktron såg som väsen.
+751|En byse är ett spöke eller skogsväsen i folktron.
+752|Sjusovardagen är den 27 juli.
+753|Björntorkan är en torr period på hösten, då björnen sades torka mossa till sitt ide.
+754|Vårfrudagen är den 25 mars.
+755|Mårtens dag är den 11 november.
+756|Sankt Anders afton är den 29 november. Glaset med vatten användes för att spå om året.
+757|En gast är i folktron anden efter en död människa.
+758*|{serie} Raden handlar om julnatten och vinden då.
+759*|Vrålet är troligen dånet från havet. Uppslag i vädret betyder att det slår om.
+760|Soldropp är takdropp från snö som smälter i solen fast det är kallt.
+761*|Att det torkar i säcken betyder att det torkar mycket bra.
+762*|Havsfröken är havsfrun, ett väsen i folktron.
+763|”I vädret” betyder i trädkronorna: mycket löv gav lite säd på marken.
+764|Olofsmässan är den 29 juli och sjusovardagen den 27 juli.
+765|Sjusovardagen är den 27 juli, larsmässan den 10 augusti och Agapetus dag den 18 augusti.
+766|Sjusovardagen är den 27 juli, larsmässan den 10 augusti och Agapetus dag den 18 augusti.
+767|Larsmässan är den 10 augusti.
+768|Det gäller nymånen: hornen är månskärans spetsar.
+769|Gallus dag är den 16 oktober och Severins den 23 oktober. Severin bryter det väder Gallus gav.

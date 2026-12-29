@@ -3,7 +3,7 @@ title: "Widespread untrue sayings are told as 'spread everywhere, yet not true'"
 type: feature
 ticket: '5'
 created: '2026-12-26'
-status: built
+status: done
 baseline_revision: '14ed545382fb5968b5bb038e28d505cb398ca4c5'
 route: full
 route_source: auto

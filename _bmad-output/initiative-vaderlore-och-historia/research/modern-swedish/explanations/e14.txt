@@ -1,0 +1,110 @@
+1540|Raden gäller dagarna efter jul. Prelater är höga präster och tvedräkt betyder oenighet.
+1541|En solulv är en ljus fläck bredvid solen.
+1542|En solulv är en ljus fläck bredvid solen.
+1543|Fastan är de sju veckorna före påsk.
+1544|Andersmässan är den 30 november och helgonmässan den 1 november. Mältad säd har börjat gro av väta.
+1545|Snesvind torkar säden på snesar, och lövskaka skakar löven av träden.
+1546|Mickelsmäss är den 29 september.
+1547|Sjusovardagen är den 27 juli.
+1548|Trefaldighetssöndagen är söndagen efter pingst.
+1549|Havsfrun är ett väsen i folktron. Hennes vita kläder syns som skum på sjön.
+1550|En väderhane är här en tupp som sades spå väder.
+1551|Fastlagssöndagen är söndagen sju veckor före påsk.
+1552|Sommarmåladagarna är dagar i mitten av april, då sommarhalvåret började.
+1553*|Vatidakajan är ett dialektnamn på en fågel som förknippades med regn.
+1554|Spillkråkan är en stor svart hackspett, som därför kallades regnkricka.
+1555|Pålsmäss, Paulus dag, är den 25 januari.
+1556|Det gäller nymånens skära, stående eller liggande, och om sjömännen får vila eller måste vara uppe.
+1557|Vädersolar är ljusa fläckar bredvid solen.
+1558|Att rågen ryker betyder att den blommar och släpper ut pollen.
+1559|Solrök är ett dis som dallrar i luften vid torr värme.
+1560|Lucia är den 13 december. Lussefall är träd som stormen har fällt.
+1561|Uppsjö betyder högt vatten.
+1562|Raden hör till den 5 oktober, Placidus dag.
+1563|Olofsmässan är den 29 juli. Olsmässosken är solen vid den tiden.
+1564|Vårand är vårbruket.
+1565|Måndagsbleke är lugnt väder på en måndag.
+1566|Det gäller hur månskäran står på himlen.
+1567*|Raden betyder troligen att vädret jämnade ut sig över sommaren.
+1568|Herredögn betyder att många stormän dör.
+1569|Raden hör till pålsmäss, den 25 januari.
+1570|Trettan yr betyder tretton yrväder till. Trettondagen är den 6 januari.
+1571|Mattias dag är den 24 februari. Att sjöarna blir rena betyder att isen bryts upp.
+1572|{serie} Andra natten är natten mot andra dagen efter jul.
+1573|{serie} Tolfte natten är natten mot trettondagen.
+1574|{serie}
+1575|{serie} Ett hårt år är här ett år med ont om mat.
+1576|{serie}
+1577|{serie}
+1578|{serie}
+1579|{serie}
+1580|{serie}
+1581|{serie}
+1582|{serie} Herredöd betyder att många stormän dör.
+1583|Det gäller en ljus ring kring solen eller månen, öppen åt ett håll.
+1584|Saltsjön är havet, här Östersjön.
+1585|Strängarna ändrar sig när luften blir fuktig före regn.
+1586*|En holländare är här en holländsk sjöman. Att han gastar betyder att han ropar som en gast.
+1587|Sjörået är i folktron ett väsen i sjön eller havet.
+1588|Brittsommaren är en mild period kring Birgittas dag, den 7 oktober.
+1589|Tordyveln och ekoxen är stora skalbaggar.
+1590*|Raden handlar troligen om tordyvelns löss, små kvalster på skalbaggen.
+1591|Svalor flyger lågt när insekterna gör det, före regn.
+1592|Svalor flyger lågt när insekterna gör det, före regn.
+1593|Svalor flyger lågt när insekterna gör det, före regn.
+1594|Svartsöndagarna är de tre första söndagarna efter påsk.
+1595*|Raden är ett sjömansuttryck om hur vinden slår om i oväder.
+1596|En glätta är en ljus öppning bland molnen. En våt hätta betyder regn.
+1597|Fallmogen säd är övermogen och tappar lätt kornen.
+1598|Larsmäss är den 10 augusti.
+1599|En ring kring månen är en halo.
+1600|Det gäller månskärans spetsar.
+1601|Det gäller nymånens skära: upprätt eller på rygg som en skopa.
+1602|Kyndelsmäss är den 2 februari, en dag helgad åt jungfru Maria.
+1603|Mattismässan är Mattias dag, den 24 februari.
+1604|Åkerhöna är här ett namn på nyckelpiga.
+1605|Ekäpplen är små runda bollar på eklöv. Mikaels dag är den 29 september.
+1606|Förr räknade man stjärntecknen till fyra element: eld, jord, luft och vatten.
+1607|Väder betyder här luft, ett av de fyra element som stjärntecknen räknades till.
+1608|Såfläck är fläckar där marken har tinat fram så att man kan börja så.
+1609|{tolv} Torsmånad är januari och göjemånad februari.
+1610|Helsot är ett gammalt ord för dödlig farsot.
+1611|Raden hör till serien om dagarna efter jul.
+1612|{serie}
+1613|{serie}
+1614|Mårtens dag är den 11 november.
+1615|Tiburtius dag är den 14 april. Ny är nymånen.
+1616|Tiburtius dag är den 14 april.
+1617|Tiburtiusdagen är den 14 april.
+1618|Nedan är månens avtagande. Att täcka hus är att lägga tak.
+1619|Andersmäss är den 30 november.
+1620|Helgamäss är allhelgona, den 1 november. Glopp är blöt snö.
+1621|Mattesmäss är Mattias dag, den 24 februari.
+1622|Tjugondag jul är den 13 januari. En ur är ett yrväder.
+1623|Trettondagen är den 6 januari.
+1624|Annadagen är den 9 december.
+1625|{serie}
+1626|Tomten är här skeppets väsen. Kabelgattet är rummet för ankartåget.
+1627|Tomten är här skeppets väsen, som ansågs varna för storm.
+1628|Tordön är åska.
+1629|Ny betyder nymåne.
+1630|Tordyveln är en skalbagge och lössen är små kvalster på den.
+1631*|Tordönstid är troligen den tid på sommaren då det ofta åskar.
+?1632|Oklart vad trängny är.
+1633|Luddredagarna är dagarna kring den 1 maj.
+1634|Filippus dag är den 1 maj. Tordön är åska och mannadöd stor dödlighet.
+1635|Trefaldighetssöndagen är söndagen efter pingst.
+1636|Att regnet lejer drängar betyder att skörden blir så stor att det behövs fler händer.
+1637|Trefaldighetssöndagen är söndagen efter pingst.
+1638|Skrindor är stora vagnar eller slädar för hö.
+1639|{serie}
+1640*|Trindsnö är små runda snökorn. Höljas eller sköljas betyder att mer snö eller regn följer.
+1641|{serie}
+1642|Ture har namnsdag den 28 april och Tyko den 29 april.
+1643|{serie} Fä betyder boskap.
+1644*|Jämmerropen ansågs komma från gastar, andar efter döda.
+1645|Snesar är stänger där säden hängdes på tork.
+1646|Urbanus dag är den 25 maj.
+1647|Urbanus dag är den 25 maj.
+1648|Urban, Vilhelmina och Beda har namnsdag i slutet av maj.
+1649|Det handlar om Urbanus dag, den 25 maj.

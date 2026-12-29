@@ -30,7 +30,7 @@
     a owl:Ontology ;
     rdfs:label "Väderlore-ontologin"@sv , "Väderlore ontology"@en ;
     rdfs:comment "Sayings, their sources and first-hand attestations, topics (story 2.2); verdicts, external verdicts and test descriptions (story 2.3); weather-related events, dates with precision and climate periods (story 2.4); the observable flag, old day names, extraction and review markers and calendar days on sayings (story 3.1); Swedish translations on sayings and motifs grouping variant sayings (story 3.2), motif kinds and contradicting motifs (story 3.6); uncertainty, a comment, a review marker and agreement with external verdicts on verdicts (story 4.1); the slots of the static year schedule (story 7.2)."@en ;
-    owl:versionInfo "0.12.0 (story 4.6, 2026-12-27: :noPriorWorkAsOf added; 0.11.0 story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy and :hasSayingComment added; 0.10.0 story 4.5, 2026-12-26: :WidespreadStory, :storyMotif, :testedSaying, :storyMember and :anecdote added; 0.9.0 story 3.8, 2026-12-26: :broaderMotif added for parent motifs; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
+    owl:versionInfo "0.13.0 (story 3.10, 2026-12-27: modern Swedish wording, old-word lines and explanations of sayings added; 0.12.0 story 4.6, 2026-12-27: :noPriorWorkAsOf added; 0.11.0 story 7.2, 2026-12-26: :ScheduleSlot, :scheduledOn, :scheduledSaying, :scheduledEvent, :slotFit and :approvedBy and :hasSayingComment added; 0.10.0 story 4.5, 2026-12-26: :WidespreadStory, :storyMotif, :testedSaying, :storyMember and :anecdote added; 0.9.0 story 3.8, 2026-12-26: :broaderMotif added for parent motifs; 0.8.0 story 3.6, 2026-12-26: :hasMotifKind and :contradictsMotif added, :Motif and :hasMotif widened from one prediction to a shared prediction, image or advice; 0.7.0 story 4.1, 2026-12-25: :uncertainty, :hasTruthComment and :reviewedBy widened to verdicts, :agreesWith, :partlyAgreesWith and :disagreesWith added; 0.6.0 story 3.2, 2026-12-25: :swedishText and :translatedBy widened to sayings, :Motif and :hasMotif added; 0.5.0 story 3.1, 2026-12-25: observable flag, old day name, extraction and review markers, :calendarDay on sayings; 0.4.0 story 6.2, 2026-12-24: event texts, year ranges and decades; 0.3.0 story 2.4; 0.2.0 story 2.3; 0.1.0 approved at the modelling review, 2026-12-24)"@en .
 
 # ---------------------------------------------------------------------------------------
 # Classes
@@ -842,3 +842,76 @@
     rdfs:range rdf:langString ;
     rdfs:label "har kommentar till ordspråket"@sv , "has saying comment"@en ;
     rdfs:comment "Our own short Swedish comment that helps a reader understand the saying, such as which day \"the ninth day\" is. Not part of the saying's wording."@en .
+
+# Modern Swedish and explanations (story 3.10). Kept apart from the wording and from :swedishText,
+# and the translation and the explanation apart from each other, so either can be published alone.
+
+:modernText
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "på dagens svenska"@sv , "modern Swedish wording"@en ;
+    rdfs:comment "The saying, or its Swedish translation, in modern Swedish (@sv), with old words replaced. Ours, not part of the wording; absent when nothing needs to change."@en .
+
+:wordNote
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "ordförklaring"@sv , "word note"@en ;
+    rdfs:comment "One line (@sv) saying which modern word an archaic or dialect word stands for."@en .
+
+:explanationText
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range rdf:langString ;
+    rdfs:label "förklaring"@sv , "explanation"@en ;
+    rdfs:comment "A short Swedish explanation of unknown things in the saying and of what it means. It says nothing about whether the saying is true."@en .
+
+:explanationIsInterpretation
+    a owl:DatatypeProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range xsd:boolean ;
+    rdfs:label "förklaringen är en tolkning"@sv , "explanation is an interpretation"@en ;
+    rdfs:comment "True where the :explanationText holds our own reading of the saying, which no source gives (INV-1)."@en .
+
+:modernTextBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Agent ;
+    rdfs:label "den moderna texten skriven av"@sv , "modern text by"@en ;
+    rdfs:comment "Who wrote the modern text."@en .
+
+:modernTextCheckedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Person ;
+    rdfs:label "den moderna texten granskad av"@sv , "modern text checked by"@en ;
+    rdfs:comment "The person who checked the modern text. Absent until someone has."@en .
+
+:wordNoteBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Agent ;
+    rdfs:label "ordförklaringen skriven av"@sv , "word note by"@en ;
+    rdfs:comment "Who wrote the word note."@en .
+
+:wordNoteCheckedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Person ;
+    rdfs:label "ordförklaringen granskad av"@sv , "word note checked by"@en ;
+    rdfs:comment "The person who checked the word note. Absent until someone has."@en .
+
+:explanationBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Agent ;
+    rdfs:label "förklaringen skriven av"@sv , "explanation by"@en ;
+    rdfs:comment "Who wrote the explanation."@en .
+
+:explanationCheckedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Person ;
+    rdfs:label "förklaringen granskad av"@sv , "explanation checked by"@en ;
+    rdfs:comment "The person who checked the explanation. Absent until someone has."@en .

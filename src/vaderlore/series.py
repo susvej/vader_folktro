@@ -346,3 +346,49 @@ def parse_hadcet(path: Path, file: str | None = None) -> Series:
 
 def parse_hadewp(path: Path, file: str | None = None) -> Series:
     return _parse_hadley(path, file, "precipitation", PRECIPITATION_RANGE)
+
+
+SNOW_HEADER = "Datum;Tid (UTC);Snödjup;Kvalitet"
+# Metres. The Stockholm archive holds a few readings just below zero; they count as none.
+SNOW_RANGE = (Decimal("-0.05"), Decimal("5"))
+
+
+def parse_smhi_archive(path: Path, station: str, file: str | None = None) -> dict[date, Decimal]:
+    """An SMHI open-data CSV of daily precipitation (mm) or snow depth (metres), by date.
+
+    Unlike :func:`parse_smhi_precipitation`, days may be missing (the Stockholm and snow
+    archives have holes); a duplicate or out-of-order date, an unknown quality code or a
+    value out of range is still an error."""
+    file = file or str(path)
+    text = _decode(_read_bytes(path, file), file, "utf-8-sig")
+    lines = [line.rstrip("\r") for line in text.split("\n")]
+    for header, line in enumerate(lines):
+        if line.startswith(PRECIPITATION_HEADER):
+            date_at, value_at, bounds, name = 2, 3, PRECIPITATION_RANGE, "precipitation"
+            break
+        if line.startswith(SNOW_HEADER):
+            date_at, value_at, bounds, name = 0, 2, SNOW_RANGE, "snow depth"
+            break
+    else:
+        raise SeriesError(file, None, "no data header")
+    if not any(line.split(";")[1:2] == [station] for line in lines[:header]):
+        raise SeriesError(file, None, f"the metadata does not name station {station}")
+    values: dict[date, Decimal] = {}
+    last: date | None = None
+    for number, line in enumerate(lines[header + 1:], start=header + 2):
+        if not line:
+            continue
+        parts = line.split(";")
+        if len(parts) < value_at + 2:
+            raise SeriesError(file, number, f"expected at least {value_at + 2} columns, found {len(parts)}")
+        when = _iso_date(file, number, parts[date_at])
+        if last is not None and when <= last:
+            raise SeriesError(file, number, f"date {when} does not come after {last}")
+        last = when
+        if parts[value_at + 1] not in {"G", "Y"}:
+            raise SeriesError(file, number, f"unknown quality code {parts[value_at + 1]!r} (expected G or Y)")
+        value = _in_range(file, number, _number(file, number, parts[value_at], name), bounds, name)
+        values[when] = max(value, Decimal("0"))
+    if not values:
+        raise SeriesError(file, None, "no data rows")
+    return values

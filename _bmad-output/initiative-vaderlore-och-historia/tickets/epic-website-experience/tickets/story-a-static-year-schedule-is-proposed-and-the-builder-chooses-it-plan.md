@@ -3,7 +3,7 @@ title: 'A static year schedule is proposed and the builder chooses it'
 type: feature
 ticket: '2'
 created: '2026-12-26'
-status: built
+status: done
 baseline_revision: '0943e3174eae956460ff72648c7ade5933c56379'
 route: full
 route_source: auto

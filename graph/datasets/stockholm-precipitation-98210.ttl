@@ -1,0 +1,44 @@
+# Raw dataset: daily precipitation, station 98210 Stockholm, 1859-2024, SMHI open data, station 98210, parameter 5, corrected
+# archive (story 7.6). The file stays a file (data/raw/, spike 2.1, A-05); only its
+# description is in the graph. Read by weather_history.py for the start page.
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:stockholm-precipitation-98210
+    a dcat:Dataset ;
+    dct:title "SMHI öppna data: nederbörd per dygn, station 98210 Stockholm, 1859–2024"@sv ,
+        "SMHI open data: daily precipitation, station 98210 Stockholm, 1859-2024"@en ;
+    dct:description "Nederbördsmängd per dygn (06–06 UTC) i mm. Stationen lades ned 2024."@sv ,
+        "Daily precipitation total (06–06 UTC) in mm. The station closed in 2024."@en ;
+    dct:publisher agent:smhi ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage <https://www.smhi.se/data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/> ;
+    dct:spatial place:stockholm ;
+    :creditText "Källa: SMHI öppna data, station 98210 Stockholm-Observatoriekullen, nederbörd. Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden för samma datum över åren sammanställda till medel, andel år och högsta värde. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: the values of the same date over the years summarised as mean, share of years and highest value. The raw data are unchanged."@en ;
+    dcat:distribution dataset:stockholm-precipitation-98210-2026-12-28 .
+
+dataset:stockholm-precipitation-98210-2026-12-28
+    a dcat:Distribution ;
+    dct:title "Station 98210, parameter 5, corrected-archive (nedladdad 2026-12-28)"@sv ,
+        "Station 98210, parameter 5, corrected-archive (downloaded 2026-12-28)"@en ;
+    dcat:accessURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/98210.json> ;
+    dcat:downloadURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/98210/period/corrected-archive/data.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    # No publisher version: the download date stands for the version.
+    dcat:version "2026-12-28"^^xsd:token ;
+    :downloadedOn "2026-12-28"^^xsd:date ;
+    :localPath "data/raw/smhi-p5-98210-corrected-archive.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "d504b36bcbc21cac00966459132ffa60625e8ef3d76bf0bedb5194c2d71515a7"^^xsd:hexBinary
+    ] .

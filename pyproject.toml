@@ -6,6 +6,7 @@ requires-python = ">=3.12,<3.13"
 dependencies = [
     "rdflib>=7.1",
     "pyshacl>=0.29",
+    "tzdata>=2024",
 ]
 
 [dependency-groups]
@@ -28,6 +29,7 @@ vaderlore-import-verdicts = "vaderlore.import_verdicts:main"
 vaderlore-outcomes = "vaderlore.outcomes:main"
 vaderlore-owntests = "vaderlore.owntests:main"
 vaderlore-testmethods = "vaderlore.testmethods:main"
+vaderlore-weather = "vaderlore.weather_fetch:main"
 vaderlore-pipeline = "vaderlore.pipeline:main"
 vaderlore-schedule = "vaderlore.schedule:main"
 vaderlore-site = "vaderlore.site:main"

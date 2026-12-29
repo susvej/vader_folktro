@@ -1,0 +1,110 @@
+990|Nikolausdagen är den 6 december.
+991|Nikolausdagen är den 6 december.
+992|{serie} Den nionde natten är natten mot nyårsdagen eller dagarna därefter. Farsot är en smittsam sjukdom.
+993|Den 9 mars är de fyrtio martyrernas dag.
+994*|Niondedagen syftar troligen på nionde dag jul eller den nionde i en månad.
+995|Noajakten är i folktron en spökjakt som far fram i luften och hörs före oväder.
+996|Noaks ark är en lång molnformation av tunna strimmor, som liknar ett skepp.
+997|Sunnansol är sol från söder.
+998|Dymmelveckan är veckan före påsk.
+999|Mickelsmäss är den 29 september.
+1000|Ambrosius dag är den 4 april.
+1001|Vittran är i folktron ett underjordiskt väsen.
+1002|Sjöfrun är i folktron ett väsen i sjön eller havet.
+1003|Fårmage kallade man en himmel med små knottriga moln.
+1004|Vitterungarna är vittrans barn, väsen i folktron.
+1005|Att solen går ner i säck betyder att den går ner bakom moln.
+1006|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+1007|Våtasan är ett dialektnamn på en hackspett.
+1008|Ny är tiden då månen växer och nedan då den avtar.
+1009|Nyet är nymånen. Vintergatan är det ljusa bandet av stjärnor.
+1010|Julottans blåst syftar på tidig morgon på juldagen.
+1011|Nyårsnyet är årets första nymåne. Vasst kallt är bitande kallt.
+1012|Jungfrun är ett stjärntecken, utmärkt i almanackan.
+1013|Urbanus dag är den 25 maj. Såveckorna räknades under vårbruket.
+1014|Noaks ark är en lång molnformation. Det gäller om den går tvärs över åarna eller längs med dem.
+1015|Fjärdedag påsk och pingst var förr helgdagar.
+1016|Jakobs dag är den 25 juli. Det handlar om fruntimmersveckan.
+1017|Nikolausdagen är den 6 december.
+1018|{tolv}
+1019|Grönskackig betyder att löven har börjat slå ut. ”Han” är göken.
+1020|Månens horn är månskärans spetsar.
+1021|Kråknedanet är månens avtagande på våren, omkring april.
+1022|Bönsöndagen är femte söndagen efter påsk.
+1023*|Raden kommer ur en väderregel som också gällde vinodlingen i södra Europa.
+1024|Allhelgonamässan är den 1 november och Andersmässan den 30 november.
+1025|Matteus dag är den 21 september och Mikaels den 29 september.
+1026|Ök är dragdjur, hästar eller oxar.
+1027|Eriks dag är den 18 maj och Olofs dag den 29 juli. Vid Olof kan man baka kaka av den nya säden.
+1028*|Hätta och hatt syftar troligen på regnmoln. Olofsmässan är den 29 juli och larsmässan den 10 augusti.
+1029|Andersmässan är den 30 november. Braska betyder att det fryser till, slaska att det töar.
+1030|Medardus dag var den 8 juni. Andtiden är slåttern eller skörden.
+1031|Orren är en skogsfågel.
+1032|Andersmässan är den 30 november och Staffansdagen den 26 december.
+1033*|Det handlar troligen om när vårens första åska kom, medan utsädet ännu låg i bingen.
+1034|Bingen är lådan där man förvarade säden. Ett hårt år är ett år med dålig skörd.
+1035|Bar skog betyder att träden inte har fått löv.
+1036|Att aspen och alen palmar betyder att de får många hängen.
+1037|Olofsmässan är den 29 juli och sjusovardagen den 27 juli.
+1038|Bartolomeus dag är den 24 augusti.
+1039|Det gäller Perpetuas dag, den 7 mars.
+1040|Skilling är ett gammalt mynt. Mörtens lek är när fisken lägger rom.
+1041|Brynolfs dag är den 16 augusti.
+1042|Larsmässan är den 10 augusti och Tomasdagen den 21 december.
+1043|Gården kring månen är en ljus ring, en halo.
+1044|Vårfrunatten är här natten mot den 6 april, enligt den gamla kalendern.
+1045|Öppen bok betyder under gudstjänsten.
+1046|Solulvar är ljusa fläckar bredvid solen, också kallade vädersolar.
+1047|Gångdagarna är dagarna före Kristi himmelsfärdsdag. Bärgningsväder är väder för skörden.
+1048|Rykningen är rågens blomning. Illa satt betyder att axen får få korn.
+1049|Gullhöna är ett annat namn på nyckelpiga.
+1050*|”De” är troligen flyttfåglar. Våranden är vårbruket.
+1051|Petter Katt, den 22 februari, var tiden då isarna började bli osäkra.
+1052|Enligt talesättet tittar solen alltid fram en stund på lördagen, så att prästen får sin krage torr.
+1053|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+1054*|Det handlar troligen om att sjön fryser och går upp flera gånger före jul.
+1055|Nyet är nymånen. Kvarteren är månens faser.
+1056|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+1057|Fiskarna är ett stjärntecken, utmärkt i almanackan.
+1058*|Det handlar om kornblixtar, som skämtsamt liknades vid sill som vänder sig så att det blänker.
+1059|Heliga tre konungars dag är trettondedag jul, den 6 januari. Blir sjukligt betyder att många blir sjuka.
+1060|En gård kring månen är en ljus ring, en halo.
+1061|Det handlar om natten den 22 februari, Petri stol.
+1062|Gamla vårfrunatt infaller i början av april. Mikaeli är den 29 september.
+1063|Ett ny är nymånen och månvarvet därefter.
+1064|Våffeldagen är vårfrudagen, den 25 mars.
+1065|Juldagens väder ansågs visa hur plöjningen på våren skulle gå.
+1066|Kyndelsmässan är den 2 februari.
+1067|Peter Katt är den 22 februari. Bingen är lådan för säden.
+1068|Larsmäss är den 10 augusti.
+1069|Mickelsmäss är den 29 september.
+1070|Våffeldagen är den 25 mars.
+1071|Palmsöndagen är söndagen före påsk.
+1072|Trefaldighetssöndagen är söndagen efter pingst. Skadtorka är en svår torka.
+1073|Larsmässan är den 10 augusti.
+1074*|Sommarmånen är troligen en sommarmånad. Förr räknade man månader efter månen.
+1075|Korsmässan är den 3 maj.
+1076|Kyndelsmäss är den 2 februari.
+1077|De fyrtio martyrernas dag är den 9 mars.
+1078*|Tredje dagen bryter betyder att vädret slår om den tredje dagen.
+1079|Vårfrunatten är natten mot den 25 mars.
+1080*|Stånddygnen är troligen dagarna då säden går i ax. Rost är en svampsjukdom på säden.
+1081|Annandagen syftar här på annandag pingst.
+1082|Det handlar om trettondagen, den 6 januari.
+1083|Det handlar om mickelsmäss, den 29 september.
+1084|Vårfrudagen är den 25 mars. En god mjölksommar ger mycket mjölk.
+1085|Töväder betyder mildväder då snön smälter.
+1086|Matsmässodagen är Mattias dag, den 24 februari.
+1087|Det handlar om kyndelsmäss, den 2 februari.
+1088|Sommarnätterna räknades i mitten av april, när sommarhalvåret började.
+1089*|Olle med bulle syftar troligen på god skörd vid Olofsmässan, så att man kan baka av den nya säden.
+1090*|Raden handlar om en blå fläck på himlen, som ansågs lova uppklarnande.
+1091|Vårfrunätterna är nätterna kring de två vårfrudagarna. Skadefrost är frost som skadar grödan.
+1092*|Sten är Stefan, vars dag är annandag jul.
+1093|Vårfrudagen är den 25 mars.
+1094|Det handlar om de fyrtio martyrernas dag, den 9 mars.
+1095|Den 21 mars är Bengts dag.
+1096|Valborgsmässonatten är natten mot den 1 maj. Stort men betyder stor skada.
+1097|Sankt Peders natt är den 22 februari.
+1098|Att solen drar regn betyder att solstrålar syns genom hål i molnen.
+1099|Spisringarna är järnringarna i spisen som grytan står i.

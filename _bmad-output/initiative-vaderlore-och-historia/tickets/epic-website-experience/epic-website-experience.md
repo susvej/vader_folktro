@@ -30,6 +30,7 @@ Kerstin opens the site any day, guesses whether the saying of the day holds, rev
 
 ## Requirements
 
+- **E7-REQ-01 — Diary notes:** The start page shall show 2-3 of Årstafrun's weather notes for today's calendar date.
 - **NFR-ACC-04 — Accessibility target:** The builder shall decide the site's accessibility target and apply it to every page.
 - **FR-CNT-10 — Year schedule:** The site shall have content scheduled for every day the content-volume decision supports, up to 365.
 - **FR-WEB-01 — Dagens ordspråk:** The start page shall show a saying of the day with a guess and a single click-to-reveal of its verdict.
@@ -56,6 +57,7 @@ Kerstin opens the site any day, guesses whether the saying of the day holds, rev
 | 4 | Variants side by side on prediction days | FR-WEB-06 | INV-4 | — |
 | 5 | Browse and the observable filter | FR-WEB-04, FR-WEB-07 | INV-4 | — |
 | 6 | Today versus the past | FR-WEB-05, FR-DAT-02, NFR-OPS-01 | INV-1, INV-2 | — |
+| 9 | Årstafrun's diary notes for today's date | E7-REQ-01 | INV-1 | — |
 
 ## Done when
 
@@ -81,5 +83,6 @@ Kerstin opens the site any day, guesses whether the saying of the day holds, rev
 - Decision (2026-12-23): NFR-ACC-04 is decided in story 1 (builder unsure about WCAG 2.2 AA; A-10).
 - Decision (2026-12-23): Today versus the past (FR-WEB-05, FR-DAT-02) sits here as story 6 to keep epic order acyclic.
 - Dropped: NFR-ACC-03 — not mobile-first, decision 2026-12-23.
+- Decision (2026-12-28): Diary notes are their own story (9), built before story 6; story 6 gains a graph, records, sun times and snow depth.
 - Open question: OQ-11 — which ways of browsing the site needs; story 5 waits on it. Owner: the builder.
 - Open question: No UX design exists (DESIGN.md / EXPERIENCE.md); without Sally (UX) in a fresh chat, the builder decides layout and states. Owner: the builder.

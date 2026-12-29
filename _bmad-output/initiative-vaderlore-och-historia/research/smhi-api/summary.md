@@ -26,6 +26,14 @@ The full report, with sources, is [smhi-api.md](smhi-api.md). The evidence is in
 4. **Compare with the observed series, not the homogenised ones,** or label the comparison as indicative. The homogenised series are adjusted for the urban heat island (about +0.6 °C in Uppsala since 2010).
 5. **Delivery:** an hourly scheduled fetch writes static JSON with provenance. The corner hides itself when that file is missing, unparseable, contains 9999 values, or is stale. Endpoint URLs live in one config file, and the SMHI RSS is followed.
 
+## Re-probe 2026-12-28 (story 7.6)
+
+- metobs 1.0 and snow1g v1 answer as described; `latest-months` and `latest-day` still work.
+- Stockholm, parameters 2, 5 and 8: station 98230 is active. 98210 ends 2024-03; snow depth from 98230 starts 2025-02.
+- Uppsala: station 97520 (parameters 5 and 8) is active but published about a week late, so yesterday's values come from 97510.
+- Södertälje (97120) and Västerås (96350) have no hourly precipitation; no observations are used for them.
+- snow1g starts at the coming hour, so the fetch job keeps the hours of its earlier runs.
+
 ## Open points
 
 - Uppsala Aut (97510) being the university's Geocentrum station is inferred, from its 1998 move matching the documented move. SMHI customer service could confirm it.

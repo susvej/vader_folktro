@@ -1,0 +1,33 @@
+{
+ "station": {
+  "key": "98230",
+  "name": "Stockholm-Observatoriekullen A",
+  "owner": "SMHI",
+  "ownerCategory": "CLIMATE",
+  "measuringStations": "CORE",
+  "height": 2.0
+ },
+ "value": [
+  {
+   "from": 1798156801000,
+   "to": 1798243200000,
+   "ref": "2026-12-25",
+   "value": "4.5",
+   "quality": "Y"
+  },
+  {
+   "from": 1798243201000,
+   "to": 1798329600000,
+   "ref": "2026-12-26",
+   "value": "6.4",
+   "quality": "Y"
+  },
+  {
+   "from": 1798329601000,
+   "to": 1798416000000,
+   "ref": "2026-12-27",
+   "value": "6.3",
+   "quality": "Y"
+  }
+ ]
+}

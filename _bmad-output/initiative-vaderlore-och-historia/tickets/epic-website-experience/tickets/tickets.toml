@@ -67,16 +67,28 @@ refine = true
 unknown = "OQ-11: which ways of browsing does the site need (topic, date, language, verdict, observable)?"
 
 [[entry]]
+id = 9
+type = "story"
+title = "Årstafrun's diary notes for today's date are shown on the start page"
+description = "The start page shows 2-3 weather notes Märta Helena Reenstierna wrote on today's calendar date in different years, from the Climate history database for Sweden 1500-1870."
+verify = "On every calendar date the start page shows 2 or 3 dated diary notes from different years, credited and linked to the database."
+covers = ["E7-REQ-01"]
+invariants = ["INV-1"]
+after = [3]
+hitl = false
+risk = "low"
+
+[[entry]]
 id = 6
 type = "story"
 title = "Today's hemma weather is compared with the same date in the past"
 description = "Today's SMHI weather for the hemma region is shown beside the historical values for the date, and the corner hides gracefully when the API fails."
-verify = "The corner shows today's temperature beside the historical mean for the date; with the API blocked, the page still loads without the corner."
+verify = "The corner shows today's temperature beside the historical mean, a graph of the date across years, records, sun times and snow depth; with the API blocked, the page loads without the corner."
 covers = ["FR-WEB-05", "FR-DAT-02", "NFR-OPS-01"]
 invariants = ["INV-1", "INV-2"]
 after = ["5.1", "5.3", "2.5"]
 hitl = false
-risk = "low"
+risk = "medium"
 refine = true
 
 [[entry]]
@@ -91,3 +103,15 @@ after = [2]
 hitl = true
 risk = "low"
 notes = ["February must be stored before 1 February 2027, or the site shows fallback sayings."]
+
+[[entry]]
+id = 10
+type = "story"
+title = "Om sajten tells who the site is for and celebrates what it holds"
+description = "A new Om sajten page: the dedication to Kerstin V from Susanne V, numbers and graphs computed from the graph, bird sayings with paintings, a handwritten archive page, and how the site was made, what it draws on and how it is tested."
+verify = "vaderlore-check passes, the site builds, the page has no script or inline style, and every external site it names is linked."
+covers = ["FR-WEB-08"]
+invariants = ["INV-2"]
+after = [2]
+hitl = false
+risk = "low"

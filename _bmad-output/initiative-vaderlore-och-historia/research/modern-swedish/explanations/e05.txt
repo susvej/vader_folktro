@@ -1,0 +1,108 @@
+550|Ett kvarter är en av månens faser, ungefär en vecka.
+551|Vinternyet är nymånen på vintern. Skarp syftar både på den tunna skäran och på klart, kallt väder.
+552|Fruntimmersveckan är veckan i slutet av juli då almanackan har många kvinnonamn. Rotblöta är regn som når ner till rötterna.
+553*|Raderna kommer ur en gammal serie väderregler, där juldagens veckodag ansågs visa hur hela året skulle bli.
+554*|Enligt talesättet skiner solen alltid en stund på lördagen, så att jungfru Maria får torka sitt barns skjorta.
+555|Korsmässan är den 3 maj.
+556*|Vårbrumma är när luften dallrar över marken en solig vårdag.
+557|Järnnätterna är frostnätter på försommaren.
+558|Det handlar om den 22 februari, Petri stol. Isen börjar då tina både uppifrån och underifrån.
+559*|Iskällarisen är isen man sågade upp och sparade för att hålla mat kall. Petri stol är den 22 februari.
+560|Vårfrudagen i fastan är den 25 mars. Fiskleken är när fiskarna lägger rom.
+561|Det gäller Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+562|Jakobs dag är den 25 juli.
+563|Att säden blir arm betyder att skörden blir mager.
+564|Järnnätterna är kalla nätter med risk för frost.
+565|Järnnätterna är frostnätter på sommaren.
+566|Järnnatt är ett folkligt namn på en frostnatt.
+567|Järnnätterna är frostnätter, här i slutet av juli.
+568|Göja är februari, göjemånad. Gruvan är den öppna spisen.
+569|Josefsdagen är den 19 mars.
+570|Sankt Anders afton är den 29 november. Glaset användes för att spå hur blött året skulle bli.
+571|Kyndelsmäss är den 2 februari.
+572|Kyndelsmäss är den 2 februari.
+573|Kristinadagen, den 24 juli, ingår i fruntimmersveckan, som var känd för regn.
+574|Fruntimmersveckan är veckan i slutet av juli då almanackan har många kvinnonamn.
+575|Johannes dag är midsommardagen, den 24 juni. Att sätta lök är att plantera den.
+576*|Varm lada betyder troligen en full lada efter god skörd.
+577|Larsmässa är den 10 augusti.
+579*|Varm lada betyder troligen en full lada efter god skörd.
+580|Ett godår är ett år med god skörd.
+581|Karls dag är den 28 januari, Mattias den 24 februari, Mikaels den 29 september och Anders den 30 november.
+582*|Att katten river med klorna ansågs vara ett regntecken.
+583|Fastlagen är dagarna närmast före påskfastan.
+584*|Raden handlar troligen om Vintergatan, det ljusa bandet av stjärnor på natthimlen.
+585|Klart månsken kommer med molnfri himmel, då nätterna lätt blir frostkalla.
+586|Det gäller Egidius dag, den 1 september. Bärgning är att få in skörden.
+587|Det gäller Egidius dag, den 1 september.
+588|Det gäller vårfrudagen den 15 augusti, Marie himmelsfärdsdag.
+589|Det gäller Viktors dag, den 22 mars.
+590|Det gäller Gallus dag, den 16 oktober. Ett torkår är ett år med torka.
+591|Andreasdagen är den 30 november.
+592|Klemens dag är den 23 november.
+593|Det gäller den 30 april, valborgsmässoafton. Ett hårt år är ett år med dålig skörd och nöd.
+594|Det gäller Andersdagen, den 30 november.
+595|Det gäller natten före Tiburtius dag, den 14 april.
+596|Det gäller natten före Olofsmässan, den 29 juli.
+597|Det gäller tiden mellan Karls dag, den 28 januari, och kyndelsmäss, den 2 februari.
+598|Valborgsmäss är kring den 1 maj. Dyrtid är när maten är knapp och dyr.
+599*|Raden handlar troligen om snön: kom den inte till jul kom den till kyndelsmäss, den 2 februari.
+600|Tordön är åska. Ett hårt år är ett år med dålig skörd och nöd.
+601|Tjugondagen är tjugondag jul, den 13 januari.
+602|Bönsöndagen är femte söndagen efter påsk.
+603|”Han” syftar på juldagen.
+604|”Han” syftar på juldagen. Båtnad betyder nytta eller god avkastning.
+605|”Han” syftar på juldagen.
+606|”Han” syftar på juldagen.
+607*|Det är vintern som talar. Helgonmässan är den 1 november och mårtensmässan den 11 november.
+608*|Sädesknäppen är troligen den tid då solvärmen får säden att knäppa. Brådmogen säd har mognat för fort.
+609|Tordön är åska.
+610|Tordön är åska. Söder är ett gammalt ord för boskap.
+611|Andersmässan är den 30 november. Den som skrider går till fots.
+612|Säd som lätt drösar, tappar kornen, skars därför i fuktigt väder.
+613|Kornblixt är ljussken från så avlägsen åska att den inte hörs.
+614|Kornblixt är ljussken vid horisonten på sensommaren, utan hörbar åska.
+615|Kornmon är ett gammalt ord för kornblixt. Att säden matar sig betyder att kornen fylls.
+616|Kornblixt är ljussken vid horisonten på sensommaren, utan hörbar åska.
+617|Att säden står i tre blad betyder att plantan har fått tre blad.
+618*|Att korpen slår på klonken syftar troligen på ett klingande läte, som en klocka.
+619|Halleberg och Hunneberg är två platåberg i Västergötland.
+620|Korsmässan är den 3 maj.
+621|Korsmässan är den 3 maj.
+622|Korsmässan är den 3 maj.
+623|Korsmässan är den 3 maj. Luderdagarna var ett folkligt namn på dagarna då.
+624*|Kråkvintern är en köld med snö i mars, efter att våren har börjat.
+625|Nedan är månens avtagande, Tiburtius dag den 14 april. Att byka är att tvätta.
+?626|Oklart om kräftan är stjärntecknet eller djuret.
+627|Pålsmäss, den 25 januari, firas till minne av aposteln Paulus omvändelse.
+628|Raden handlar om fruntimmersveckan i slutet av juli, som var känd för regn.
+629|Kristinadagen är den 24 juli och Jakobs dag den 25 juli.
+630|Laurentius dag, larsmäss, är den 10 augusti och Bartolomeus dag den 24 augusti.
+631|Skvätt i hatten betyder regn.
+632|Kvinnfolksveckan är fruntimmersveckan i slutet av juli.
+634|Kyndelsmäss är den 2 februari.
+635|Kyndelsmäss är den 2 februari och valborgsmäss kring den 1 maj. Tö tidigt ansågs ge en svår vår.
+636|Kyndelsmäss är den 2 februari.
+637|Kyndelsmäss är den 2 februari. Sol och tö då ansågs ge en svår vår vid valborg.
+638|Kyndelsmäss är den 2 februari.
+639|Kyndelsmäss är den 2 februari.
+640|Liggsäd är säd som har lagt sig mot marken av regn och blåst.
+641|Aprilla och Maja är april och maj, tänkta som två personer. Låndagarna är fina dagar som april lånar av maj.
+642|Alhängen är alens avlånga blomställningar. Ett grödeligt år ger god skörd.
+643*|Långa istappar ansågs lova att linstråna skulle bli långa.
+644|Långfredagens tårar är regn på långfredagen.
+645|Vårfrudagen är den 25 mars.
+646|Larsmässa är den 10 augusti.
+647|Larsmäss är den 10 augusti. Järnnätterna är frostnätter.
+648|Laurentius dag, larsmäss, är den 10 augusti.
+649|En liggande måne är en månskära som ligger som en skål.
+650*|Liggande måne och stående sjömän: skäran som ligger ansågs varsla om storm, då sjömännen måste vara uppe.
+651|Det gäller hur nymånens skära står på himlen, liggande eller upprätt.
+652*|Det handlar om nymånen: ligger skäran på rygg ansågs den hälla ut väta.
+653|Det handlar om de tolv dagarna efter jul, som ansågs visa vädret i var sin månad.
+654|Vårfrudagen är den 25 mars.
+655|Våffeldagen är den 25 mars och Eriks dag den 18 maj.
+656|Våffeldagen är den 25 mars och Eriks dag den 18 maj.
+657|Vårfrudagen är den 25 mars och Eriks dag den 18 maj.
+658*|Svin som bär pinnar för att bygga bo ansågs förebåda oväder.
+659|Gnistrande sot på spisens sidor kallade en del för bröllop.
