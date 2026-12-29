@@ -1026,10 +1026,11 @@ class Site:
         sv = "".join(f'<br>\n<span class="translation">{text(t)}</span>' for t in _swedish(g, node, v.swedishText))
         return self.link(node) + meta + sv
 
-    def report_link(self, path: str) -> str:
-        """A mail to the corrections address about this saying, with the choices filled in.
-        Nothing is sent by the site itself."""
-        body = "\r\n".join((
+    def report(self, path: str) -> str:
+        """How to report an error in a saying: a mail link, the same mail in Gmail's web page
+        (a ``mailto:`` link does nothing for many who read mail in a browser), and the text to
+        copy into any other mail. The site itself sends nothing."""
+        message = "\n".join((
             f"Ordspråk: {self.base}{path}", "",
             "Sätt ett kryss:",
             "[ ] Översättningen är fel",
@@ -1037,9 +1038,17 @@ class Site:
             "[ ] Något verkar konstigt med bedömningen",
             "[ ] Annat", "",
             "Beskriv gärna:", ""))
-        subject = quote(f"Rapport: /{path}", safe="")
-        href = f"mailto:{self.config.email}?subject={subject}&body={quote(body, safe='')}"
-        return f'<p class="report"><a href="{e(href)}">Rapportera ett fel i det här ordspråket</a></p>\n'
+        subject = f"Rapport: /{path}"
+        su, body = quote(subject, safe=""), quote(message.replace("\n", "\r\n"), safe="")
+        mail = f"mailto:{self.config.email}?subject={su}&body={body}"
+        gmail = (f"https://mail.google.com/mail/?view=cm&fs=1&to={quote(self.config.email, safe='@')}"
+                 f"&su={su}&body={body}")
+        return self.section("Rapportera ett fel", (
+            f'<p class="report"><a href="{e(mail)}">Skicka med e-post</a> · '
+            f'<a href="{e(gmail)}" target="_blank" rel="noopener noreferrer">Skicka med Gmail</a></p>\n'
+            "<details>\n<summary>Annan webbmejl? Kopiera texten</summary>\n"
+            f"<p>Till: {e(self.config.email)}<br>Ämne: {e(subject)}</p>\n"
+            f'<pre class="report-text">{e(message)}</pre>\n</details>\n'))
 
     def saying_page(self, saying: Node) -> str:
         g, v = self.g, self.v
@@ -1049,7 +1058,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{self.report_link(path)}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
@@ -1067,6 +1076,7 @@ class Site:
         body += self.climate_contexts(saying)
         body += self.variants(saying)
         body += self.related(saying)
+        body += self.report(path)
         return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
 
     # event pages (FR-WEB-03)

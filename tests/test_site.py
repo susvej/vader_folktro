@@ -239,13 +239,17 @@ def test_every_page_has_the_corrections_link(site):
         assert f'href="mailto:{EMAIL}?subject=' in read(page), page
 
 
-def test_every_saying_page_has_a_report_link(site):
+def test_every_saying_page_ends_with_the_ways_to_report_an_error(site):
     pages = [p for p in html_pages(site) if p.parent.parent.name == "saying"]
     assert pages
     for page in pages:
-        found = re.search(r'<p class="report"><a href="mailto:([^?"]+)\?subject=[^"]*&amp;body=([^"]*)">', read(page))
+        end = read(page).split("<h2>Rapportera ett fel</h2>")[1].split("</main>")[0]
+        found = re.search(r'href="mailto:([^?"]+)\?subject=[^"]*&amp;body=([^"]*)"', end)
         assert found and found[1] == EMAIL, page
         assert "Översättningen är fel" in unquote(found[2]), page
+        assert re.search(r'href="https://mail\.google\.com/mail/\?view=cm[^"]*" target="_blank"', end), page
+        assert '<pre class="report-text">' in end, page
+        assert end.count("<section>") == 0, page  # nothing follows it
 
 
 # --- NFR-PRIV-01: no scripts or third-party resources ------------------------------------
