@@ -1,0 +1,43 @@
+# Met Office Hadley Centre England and Wales Precipitation, daily, from 1931.
+# The file stays a file (data/raw/, A-05); only its description is in the graph. To refresh:
+# download again, update the distribution below and rerun (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:hadewp-daily
+    a dcat:Dataset ;
+    dct:title "HadEWP: dygnsnederbörd i England och Wales, från 1931"@sv ,
+        "HadEWP: daily England and Wales precipitation, from 1931"@en ;
+    dct:description "Dygnsnederbörd för England och Wales (Met Office Hadley Centre; Alexander och Jones 2001)."@sv ,
+        "Daily precipitation for England and Wales (Met Office Hadley Centre; Alexander and Jones 2001)."@en ;
+    dct:publisher agent:met-office ;
+    dct:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+    dcat:landingPage <https://www.metoffice.gov.uk/hadobs/hadukp/> ;
+    dct:spatial place:england-wales ;
+    :creditText "Källa: Met Office Hadley Centre, HadEWP. Innehåller information från den brittiska offentliga sektorn, licensierad under Open Government Licence v3.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden per år för prövningar av ordspråk. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: values per year for tests of sayings. The raw data are unchanged."@en ;
+    dcat:distribution dataset:hadewp-daily-2026-12-29 .
+
+dataset:hadewp-daily-2026-12-29
+    a dcat:Distribution ;
+    dct:title "HadEWP: dygnsnederbörd i England och Wales, från 1931 (nedladdad 2026-12-29)"@sv ,
+        "HadEWP: daily England and Wales precipitation, from 1931 (downloaded 2026-12-29)"@en ;
+    dcat:accessURL <https://www.metoffice.gov.uk/hadobs/hadukp/> ;
+    dcat:downloadURL <https://www.metoffice.gov.uk/hadobs/hadukp/data/daily/HadEWP_daily_totals.txt> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ;
+    dcat:version "2026-12-29"^^xsd:token ;
+    :downloadedOn "2026-12-29"^^xsd:date ;
+    :localPath "data/raw/HadEWP_daily_totals.txt"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "9facda55cccdb91b7c4bc584db2c11781d33bbb48ad7a896c5053ec6247a4b5f"^^xsd:hexBinary
+    ] .

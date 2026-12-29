@@ -6,7 +6,7 @@ never turned into triples (spike 2.1, A-05).
 
 | Path | What it holds |
 |---|---|
-| `raw/` | The three raw series, byte for byte as downloaded on 2026-12-24 |
+| `raw/` | The raw series, byte for byte as downloaded: three on 2026-12-24, four for the January tests (story 4.7) on 2026-12-29 |
 | `derived/` | One CSV per series written by `uv run vaderlore-pipeline`: the mean per calendar day for every variable, 366 rows (spike 2.1, R1). Do not edit by hand |
 
 Line endings are never converted in either folder (`.gitattributes`): the pipeline
@@ -20,6 +20,10 @@ SHA-256 of each derived file.
 | `raw/uppsala_tm_1722_2025.zip` | Uppsala daily mean temperature 1722–2025, observed and urban-corrected (data sheet A) | `graph/datasets/uppsala-temperature.ttl` | https://www.smhi.se/download/18.78f4b4b41a0f1235dbe61df/1794929147282/uppsala_tm_1722_2025.zip (changes with each yearly reissue; start from the [landing page](https://www.smhi.se/data/temperatur-och-vind/temperatur/uppsalas-temperaturserie)) |
 | `raw/stockholm_daily_mean_temperature.csv` | Stockholm daily mean temperature from 1756: raw, homo, adjust (data sheet B) | `graph/datasets/stockholm-temperature.ttl` | https://bolin.su.se/data/data/stockholm_daily_mean_temperature.csv |
 | `raw/smhi-p5-97520-corrected-archive.csv` | Uppsala daily precipitation from 1836, SMHI station 97520 (data sheet D) | `graph/datasets/uppsala-precipitation-97520.ttl` | https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/5/station/97520/period/corrected-archive/data.csv |
+| `raw/smhi-stockholm-minmax.zip` | Stockholm daily minimum and maximum from 1941: four SMHI CSVs (parameters 19, 20; stations 98210, 98230), zipped by us, each member unchanged. The files' metadata says 1859, but their first row is 1941-01-01 | `graph/datasets/stockholm-temperature-minmax.ttl` | https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/19/station/98210/period/corrected-archive/data.csv and the three others |
+| `raw/dwd-tageswerte_KL_03987_18930101_20251231_hist.zip` | DWD daily values, Potsdam 1893–2025 | `graph/datasets/dwd-potsdam-daily.ttl` | https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ |
+| `raw/hadcet-meantemp_daily_totals.txt` | HadCET daily mean temperature from 1772 | `graph/datasets/hadcet-daily-mean.ttl` | https://hadleyserver.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt |
+| `raw/HadEWP_daily_totals.txt` | HadEWP daily precipitation from 1931 | `graph/datasets/hadewp-daily.ttl` | https://www.metoffice.gov.uk/hadobs/hadukp/data/daily/HadEWP_daily_totals.txt |
 
 The data sheets are in
 `_bmad-output/initiative-vaderlore-och-historia/research/smhi-series/smhi-series.md`.
@@ -45,6 +49,10 @@ has been processed (NFR-LIC-03). The same wording is in each dataset's `:creditT
 
 SMHI's terms: "Du ska ange SMHI som källa och även ange om du har ändrat i
 licensmaterialet."
+
+Credits for the January series: **Stockholm minimum and maximum** SMHI, CC BY 4.0.
+**Potsdam** Deutscher Wetterdienst, CC BY 4.0. **HadCET and HadEWP** Met Office Hadley
+Centre, Open Government Licence v3.0.
 
 ## Refreshing a raw file
 

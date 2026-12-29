@@ -3,8 +3,8 @@ title: 'The testable January sayings are tested on historical series'
 type: feature
 ticket: '7'
 created: '2026-12-27'
-status: ready-for-dev
-baseline_revision: ''
+status: in-progress
+baseline_revision: '16d98b50bffdc5a6184a0717ee8c4efb6d02ddbc'
 route: full
 route_source: auto
 risk: high

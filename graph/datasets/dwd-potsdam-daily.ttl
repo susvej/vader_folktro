@@ -1,0 +1,43 @@
+# DWD Climate Data Center, daily station values, station 03987 Potsdam, from 1893.
+# The file stays a file (data/raw/, A-05); only its description is in the graph. To refresh:
+# download again, update the distribution below and rerun (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:dwd-potsdam-daily
+    a dcat:Dataset ;
+    dct:title "Tyska vädertjänsten (DWD): dygnsvärden för Potsdam, från 1893"@sv ,
+        "Deutscher Wetterdienst (DWD): daily values for Potsdam, from 1893"@en ;
+    dct:description "Dygnets medel-, lägsta och högsta temperatur och nederbörd vid station 03987 Potsdam 1893–2025."@sv ,
+        "Daily mean, minimum and maximum temperature and precipitation at station 03987 Potsdam, 1893–2025."@en ;
+    dct:publisher agent:dwd ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage <https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/> ;
+    dct:spatial place:potsdam ;
+    :creditText "Källa: Deutscher Wetterdienst (DWD), Climate Data Center, station 03987 Potsdam. Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden per år för prövningar av ordspråk. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: values per year for tests of sayings. The raw data are unchanged."@en ;
+    dcat:distribution dataset:dwd-potsdam-daily-2026-12-29 .
+
+dataset:dwd-potsdam-daily-2026-12-29
+    a dcat:Distribution ;
+    dct:title "Tyska vädertjänsten (DWD): dygnsvärden för Potsdam, från 1893 (nedladdad 2026-12-29)"@sv ,
+        "Deutscher Wetterdienst (DWD): daily values for Potsdam, from 1893 (downloaded 2026-12-29)"@en ;
+    dcat:accessURL <https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/> ;
+    dcat:downloadURL <https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_03987_18930101_20251231_hist.zip> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+    dcat:version "2026-12-29"^^xsd:token ;
+    :downloadedOn "2026-12-29"^^xsd:date ;
+    :localPath "data/raw/dwd-tageswerte_KL_03987_18930101_20251231_hist.zip"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "cb6396d9488c1839ab1822594e2fc13aa226cbe5d2ccdc0ca6f5a74e8d720b92"^^xsd:hexBinary
+    ] .

@@ -1,0 +1,44 @@
+# Stockholm daily minimum and maximum from 1941, SMHI open data, parameters 19 and 20,
+# stations 98210 (to 2024-03-31) and 98230 (after), corrected archive, zipped together.
+# The file stays a file (data/raw/, A-05); only its description is in the graph. To refresh:
+# download again, update the distribution below and rerun (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:stockholm-temperature-minmax
+    a dcat:Dataset ;
+    dct:title "SMHI öppna data: lägsta och högsta temperatur per dygn, Stockholm, från 1941"@sv ,
+        "SMHI open data: daily minimum and maximum temperature, Stockholm, from 1941"@en ;
+    dct:description "Dygnets lägsta och högsta temperatur vid Stockholm-Observatoriekullen: station 98210 till och med 2024-03-31, station 98230 därefter. Inte homogeniserad."@sv ,
+        "Daily minimum and maximum temperature at Stockholm-Observatoriekullen: station 98210 to 2024-03-31, station 98230 after that. Not homogenised."@en ;
+    dct:publisher agent:smhi ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage <https://www.smhi.se/data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/> ;
+    dct:spatial place:stockholm ;
+    :creditText "Källa: SMHI öppna data, station 98210 och 98230 Stockholm-Observatoriekullen, lufttemperatur. Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden per år för prövningar av ordspråk. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: values per year for tests of sayings. The raw data are unchanged."@en ;
+    dcat:distribution dataset:stockholm-temperature-minmax-2026-12-29 .
+
+dataset:stockholm-temperature-minmax-2026-12-29
+    a dcat:Distribution ;
+    dct:title "SMHI öppna data: lägsta och högsta temperatur per dygn, Stockholm, från 1941 (nedladdad 2026-12-29)"@sv ,
+        "SMHI open data: daily minimum and maximum temperature, Stockholm, from 1941 (downloaded 2026-12-29)"@en ;
+    dcat:accessURL <https://www.smhi.se/data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/> ;
+    dcat:downloadURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/19/station/98210/period/corrected-archive/data.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
+    dcat:version "2026-12-29"^^xsd:token ;
+    :downloadedOn "2026-12-29"^^xsd:date ;
+    :localPath "data/raw/smhi-stockholm-minmax.zip"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "f3eb58b382b5d2177984e043da69822872f9e76cf97bb73a38b606e1ad4582ae"^^xsd:hexBinary
+    ] .

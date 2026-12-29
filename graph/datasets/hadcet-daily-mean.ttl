@@ -1,0 +1,43 @@
+# Met Office Hadley Centre Central England Temperature, daily mean, from 1772.
+# The file stays a file (data/raw/, A-05); only its description is in the graph. To refresh:
+# download again, update the distribution below and rerun (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:hadcet-daily-mean
+    a dcat:Dataset ;
+    dct:title "HadCET: dygnsmedeltemperatur i mellersta England, från 1772"@sv ,
+        "HadCET: daily mean Central England temperature, from 1772"@en ;
+    dct:description "Dygnsmedeltemperatur för mellersta England (Met Office Hadley Centre)."@sv ,
+        "Daily mean temperature for central England (Met Office Hadley Centre)."@en ;
+    dct:publisher agent:met-office ;
+    dct:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+    dcat:landingPage <https://www.metoffice.gov.uk/hadobs/hadcet/> ;
+    dct:spatial place:central-england ;
+    :creditText "Källa: Met Office Hadley Centre, HadCET. Innehåller information från den brittiska offentliga sektorn, licensierad under Open Government Licence v3.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden per år för prövningar av ordspråk. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: values per year for tests of sayings. The raw data are unchanged."@en ;
+    dcat:distribution dataset:hadcet-daily-mean-2026-12-29 .
+
+dataset:hadcet-daily-mean-2026-12-29
+    a dcat:Distribution ;
+    dct:title "HadCET: dygnsmedeltemperatur i mellersta England, från 1772 (nedladdad 2026-12-29)"@sv ,
+        "HadCET: daily mean Central England temperature, from 1772 (downloaded 2026-12-29)"@en ;
+    dcat:accessURL <https://www.metoffice.gov.uk/hadobs/hadcet/> ;
+    dcat:downloadURL <https://hadleyserver.metoffice.gov.uk/hadobs/hadcet/data/meantemp_daily_totals.txt> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ;
+    dcat:version "2026-12-29"^^xsd:token ;
+    :downloadedOn "2026-12-29"^^xsd:date ;
+    :localPath "data/raw/hadcet-meantemp_daily_totals.txt"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "23353a87433d96f614243a841cfa3ae77c420dd58e59c08a1053bfe9ee273f8d"^^xsd:hexBinary
+    ] .

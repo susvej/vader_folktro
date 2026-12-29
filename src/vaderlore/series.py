@@ -1,4 +1,4 @@
-"""Strict parsers for the three raw weather series (story 5.1, FR-DAT-01, FR-DAT-03).
+"""Strict parsers for the raw weather series (stories 5.1 and 4.7, FR-DAT-01, FR-DAT-03).
 
 Each parser reads one raw file as downloaded and returns its daily rows. Any problem
 raises :class:`SeriesError` naming the file and, where there is one, the line: a missing
@@ -10,6 +10,10 @@ range or an unknown quality code. Formats are those of the samples in
   ``year month day observed homogenised source``, decimals such as ``.9``, every day
   from 1722-01-12, Gregorian throughout.
 * Stockholm temperature (B): CSV ``date,raw,homo,adjust,site``; ``-999.0`` is missing.
+* Stockholm minimum and maximum: a zip of four SMHI open-data CSVs (parameters 19 and 20,
+  stations 98210 and 98230). Station 98210 to its last day, 98230 after it.
+* DWD daily station values: the zip as downloaded, its ``produkt_klima_tag_*.txt``.
+* HadCET daily mean temperature and HadEWP daily precipitation: ``date  value`` lines.
 * SMHI precipitation (D): semicolon CSV, UTF-8 with BOM, a metadata header, then
   ``Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;Nederbördsmängd;Kvalitet``.
 """
@@ -56,9 +60,11 @@ class Series:
 
 
 class _Builder:
-    """Collects rows and enforces one row per day, consecutive, no duplicates."""
+    """Collects rows and enforces one row per day, consecutive, no duplicates. With
+    ``gaps_ok`` a missing day is allowed: whoever uses the series counts it (FR-TST-07)."""
 
-    def __init__(self, file: str, variables: tuple[str, ...]):
+    def __init__(self, file: str, variables: tuple[str, ...], gaps_ok: bool = False):
+        self.gaps_ok = gaps_ok
         self.file = file
         self.series = Series(variables)
         self.last: date | None = None
@@ -69,7 +75,7 @@ class _Builder:
                 raise SeriesError(self.file, line, f"duplicate date {day}")
             if day < self.last:
                 raise SeriesError(self.file, line, f"date {day} comes after {self.last}")
-            if day != self.last + timedelta(days=1):
+            if day != self.last + timedelta(days=1) and not self.gaps_ok:
                 raise SeriesError(
                     self.file, line,
                     f"gap: {day} follows {self.last}; days {self.last + timedelta(days=1)} "
@@ -221,3 +227,122 @@ def parse_smhi_precipitation(path: Path, file: str | None = None, station: str =
             raise SeriesError(file, number, f"unknown quality code {parts[4]!r} (expected G or Y)")
         builder.add(number, when, (value,))
     return builder.done()
+
+
+SMHI_VALUE_HEADER = "Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;"
+HAD_MISSING = (Decimal("-99.9"), Decimal("-99.99"))
+
+
+def _zip(path: Path, file: str) -> zipfile.ZipFile:
+    try:
+        return zipfile.ZipFile(io.BytesIO(_read_bytes(path, file)))
+    except zipfile.BadZipFile:
+        raise SeriesError(file, None, "not a zip file") from None
+
+
+def _smhi_values(text: str, file: str, station: str) -> dict[date, Decimal]:
+    lines = [line.rstrip("\r") for line in text.split("\n")]
+    header = next((i for i, line in enumerate(lines) if line.startswith(SMHI_VALUE_HEADER)), None)
+    if header is None:
+        raise SeriesError(file, None, f"no data header {SMHI_VALUE_HEADER!r}")
+    if not any(line.split(";")[1:2] == [station] for line in lines[:header]):
+        raise SeriesError(file, None, f"the metadata does not name station {station}")
+    out: dict[date, Decimal] = {}
+    for index in range(header + 1, len(lines)):
+        number, parts = index + 1, lines[index].split(";")
+        if parts == [""]:
+            continue
+        if len(parts) < 5:
+            raise SeriesError(file, number, f"expected 5 columns, found {len(parts)}")
+        when = _iso_date(file, number, parts[2])
+        if when in out:
+            raise SeriesError(file, number, f"duplicate date {when}")
+        if parts[4] not in {"G", "Y"}:
+            raise SeriesError(file, number, f"unknown quality code {parts[4]!r} (expected G or Y)")
+        out[when] = _in_range(file, number, _number(file, number, parts[3], "temperature"),
+                              TEMPERATURE_RANGE, "temperature")
+    return out
+
+
+def parse_stockholm_minmax(path: Path, file: str | None = None) -> Series:
+    """Daily minimum and maximum (parameters 19 and 20). Station 98210 is used to its last
+    day and station 98230 after it, for each parameter on its own."""
+    file = file or str(path)
+    archive = _zip(path, file)
+    joined = []
+    for parameter in ("19", "20"):
+        parts = []
+        for station in ("98210", "98230"):
+            name = f"smhi-p{parameter}-{station}-corrected-archive.csv"
+            if name not in archive.namelist():
+                raise SeriesError(file, None, f"{name} is not in the zip")
+            where = f"{file}:{name}"
+            parts.append(_smhi_values(_decode(archive.read(name), where, "utf-8-sig"), where, station))
+        old, new = parts
+        last = max(old, default=date.min)
+        joined.append(old | {d: v for d, v in new.items() if d > last})
+    builder = _Builder(file, ("min", "max"), gaps_ok=True)
+    low, high = joined
+    for number, day in enumerate(sorted(low.keys() | high.keys()), start=1):
+        builder.add(number, day, (low.get(day), high.get(day)))
+    return builder.done()
+
+
+def parse_dwd_daily(path: Path, file: str | None = None) -> Series:
+    """DWD CDC daily station values (``kl``). ``-999`` is missing (``None``)."""
+    file = file or str(path)
+    archive = _zip(path, file)
+    members = [n for n in archive.namelist() if n.startswith("produkt_klima_tag_")]
+    if len(members) != 1:
+        raise SeriesError(file, None, f"expected exactly one produkt_klima_tag file, found {len(members)}")
+    where = f"{file}:{members[0]}"
+    lines = [line.rstrip("\r") for line in _decode(archive.read(members[0]), where, "latin-1").split("\n")]
+    heads = [c.strip() for c in lines[0].split(";")]
+    wanted = (("tmean", "TMK", TEMPERATURE_RANGE), ("tmin", "TNK", TEMPERATURE_RANGE),
+              ("tmax", "TXK", TEMPERATURE_RANGE), ("precipitation", "RSK", PRECIPITATION_RANGE))
+    missing = [c for _, c, _ in wanted if c not in heads] + ([] if "MESS_DATUM" in heads else ["MESS_DATUM"])
+    if missing:
+        raise SeriesError(where, 1, f"no column {', '.join(missing)}")
+    builder = _Builder(where, tuple(name for name, _, _ in wanted), gaps_ok=True)
+    for number, line in enumerate(lines[1:], start=2):
+        if not line.strip():
+            continue
+        parts = [c.strip() for c in line.split(";")]
+        if len(parts) != len(heads):
+            raise SeriesError(where, number, f"expected {len(heads)} columns, found {len(parts)}")
+        stamp = parts[heads.index("MESS_DATUM")]
+        if len(stamp) != 8 or not stamp.isdigit():
+            raise SeriesError(where, number, f"unparseable date {stamp!r}")
+        values: list[Decimal | None] = []
+        for name, column, bounds in wanted:
+            value = _number(where, number, parts[heads.index(column)], name)
+            values.append(None if value == Decimal("-999") else _in_range(where, number, value, bounds, name))
+        builder.add(number, _date(where, number, stamp[:4], stamp[4:6], stamp[6:]), tuple(values))
+    return builder.done()
+
+
+def _parse_hadley(path: Path, file: str | None, variable: str, bounds: tuple[Decimal, Decimal]) -> Series:
+    file = file or str(path)
+    lines = _decode(_read_bytes(path, file), file, "ascii").split("\n")
+    header = next((i for i, line in enumerate(lines) if line.split() == ["Date", "Value"]), None)
+    if header is None:
+        raise SeriesError(file, None, "no header 'Date Value'")
+    builder = _Builder(file, (variable,))
+    for index in range(header + 1, len(lines)):
+        number, parts = index + 1, lines[index].split()
+        if not parts:
+            continue
+        if len(parts) != 2:
+            raise SeriesError(file, number, f"expected 2 columns, found {len(parts)}")
+        value = _number(file, number, parts[1], variable)
+        builder.add(number, _iso_date(file, number, parts[0]),
+                    (None if value in HAD_MISSING else _in_range(file, number, value, bounds, variable),))
+    return builder.done()
+
+
+def parse_hadcet(path: Path, file: str | None = None) -> Series:
+    return _parse_hadley(path, file, "tmean", TEMPERATURE_RANGE)
+
+
+def parse_hadewp(path: Path, file: str | None = None) -> Series:
+    return _parse_hadley(path, file, "precipitation", PRECIPITATION_RANGE)

@@ -20,6 +20,19 @@ place:stockholm
     rdfs:label "Stockholm"@sv , "Stockholm"@en ;
     rdfs:seeAlso <http://www.wikidata.org/entity/Q1754> .
 
+place:potsdam
+    a sosa:FeatureOfInterest ;
+    rdfs:label "Potsdam"@sv , "Potsdam"@en ;
+    rdfs:seeAlso <http://www.wikidata.org/entity/Q1711> .
+
+place:central-england
+    a sosa:FeatureOfInterest ;
+    rdfs:label "Mellersta England"@sv , "Central England"@en .
+
+place:england-wales
+    a sosa:FeatureOfInterest ;
+    rdfs:label "England och Wales"@sv , "England and Wales"@en .
+
 # --- Publishers ----------------------------------------------------------------------------
 
 agent:smhi
@@ -33,6 +46,16 @@ agent:bolin-centre
     rdfs:label "Bolincentret för klimatforskning, Stockholms universitet"@sv ,
         "Bolin Centre for Climate Research, Stockholm University"@en ;
     rdfs:seeAlso <https://bolin.su.se/> .
+
+agent:dwd
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Deutscher Wetterdienst (DWD)"@sv , "Deutscher Wetterdienst (DWD)"@en ;
+    rdfs:seeAlso <https://www.dwd.de/> .
+
+agent:met-office
+    a prov:Agent , prov:Organization ;
+    rdfs:label "Met Office Hadley Centre"@sv , "Met Office Hadley Centre"@en ;
+    rdfs:seeAlso <https://www.metoffice.gov.uk/> .
 
 # --- Authors of the long temperature series -------------------------------------------------
 
