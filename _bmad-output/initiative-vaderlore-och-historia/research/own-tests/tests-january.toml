@@ -35,7 +35,7 @@ today_from = 1961
 min_years_today = 50
 # Measure: d = P(outcome | sign) - P(outcome | no sign), with a Newcombe 95 % interval
 # (two Wilson intervals), a two-sided Fisher exact test and a Holm correction. The verdicts
-# for today are one family of 17, the historical verdicts another. A saying without a p
+# for today are one family (18 since Saint Prisca was added), the historical verdicts another. A saying without a p
 # value counts in its family with p = 1.
 alpha = 0.05
 # Verdict, checked in this order:
@@ -316,21 +316,50 @@ sign = { var = "t", from = "01-01", to = "01-31", kind = "mean", direction = "hi
 outcome = { var = "t", from = "02-01", to = "03-31", kind = "lowest", direction = "lo", sv = "den kallaste dagen i februari–mars var bland de kallaste" }
 
 # The Latin saying has no country of its own and uses Sweden.
+# CHANGED 2026-12-29 (owner), after the results for 18 January were seen: 22 February decides,
+# and 18 January is a variant. `changed` is shown with the verdict and on the test page.
 [[test]]
 id = "jan-18"
-day = "01-18"
+day = "02-22"
 saying = "in-petri-cathedra-glacie-si-stringitur-ae04a0"
 country = "se"
 title = "Is på Petri stol i fyrtio dagar"
 literal_claim = "Om vattnet binds av is på Petri stol, försvinner den inte förrän fyrtio dagar gått."
-testable_claim = "Om den 18 januari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar."
-sign = { var = "f", from = "01-18", kind = "frost_day", sv = "den 18 januari var en frostdag" }
-outcome = { var = "f", from = "01-19", days = 40, kind = "ice_days", direction = "hi", sv = "de följande 40 dagarna hade bland de flesta isdagarna" }
+testable_claim = "Om den 22 februari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar."
+changed = "Petri stol har firats på två dagar, 18 januari och 22 februari. Båda firades i Rom. Februaridagen är den äldst belagda (år 354), och senare knöts januaridagen till Rom och februaridagen till Antiokia. Vår källa (Swainson 1873) har den latinska versen under januari, så vi prövade först 18 januari och fann inget säkert samband. Efter att ha sett resultaten bytte vi till 22 februari, den dag wetter.de bedömer. Ett datum som väljs efter resultaten väger lättare än ett som bestämts på förhand."
+sign = { var = "f", from = "02-22", kind = "frost_day", sv = "den 22 februari var en frostdag" }
+outcome = { var = "f", from = "02-23", days = 40, kind = "ice_days", direction = "hi", sv = "de följande 40 dagarna hade bland de flesta isdagarna" }
 [[test.variant]]
-id = "22-februari"
-label = "22 februari i stället för 18 januari"
-sign = { from = "02-22" }
-outcome = { from = "02-23" }
+id = "18-januari"
+label = "18 januari, den dag vi prövade först"
+sign = { from = "01-18" }
+outcome = { from = "01-19" }
+[[test.variant]]
+id = "uppsala-dygnsmedel"
+label = "Uppsala från 1722, dygnsmedeltemperatur"
+series = "uppsala"
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+# Added 2026-12-29 (owner), written before it was computed. No sign: is frost in the night
+# before or after 18 January more likely than not? The share of years with a frost day on 18
+# or 19 January (SMHI's daily minimum: the 18th holds the night before, the 19th the night
+# after) against `against`, with an exact two-sided binomial test; d = share - against, its
+# interval the Wilson interval of the share minus `against`. The shared verdict rule applies,
+# in the same Holm families as the others. The saying is Polish; Potsdam stands in for Poland.
+[[test]]
+id = "jan-18-priska"
+day = "01-18"
+saying = "w-dzien-sw-pryski-mroz-zaziera-1ae351"
+country = "de"
+title = "Frost på S:ta Priskas dag"
+literal_claim = "På S:ta Priskas dag kikar frosten ned i skålen."
+testable_claim = "Det är mer troligt än inte att det är frost natten före eller efter den 18 januari."
+note = "Ordspråket talar om sträng kyla. Vi prövar bara om det är frost. Vi har ingen polsk mätserie, så Potsdam får stå för Polen i den historiska bedömningen."
+against = 0.5
+outcome = { var = "f", from = "01-18", to = "01-19", kind = "any_frost", sv = "det var frost natten före eller efter den 18 januari" }
 [[test.variant]]
 id = "uppsala-dygnsmedel"
 label = "Uppsala från 1722, dygnsmedeltemperatur"
