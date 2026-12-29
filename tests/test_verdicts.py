@@ -286,7 +286,8 @@ def test_every_verdict_has_exactly_one_scale_value(real_graph):
     records = iv.apply_own_tests(mapped_records(), iv.read_own_tests(iv.DEFAULT_INPUT))
     externals = [r for r in records if r["kind"] == "external" and r["status"] == "ok"]
     ours = [r for r in records if r["kind"] == "ours" and r.get("status") not in iv.HELD_BACK]
-    assert len(verdicts) == len(externals) + len(ours) + 3  # and the three hand-written ones
+    historical = [r for r in ours if r.get("history")]  # January sayings have two of ours (story 4.7)
+    assert len(verdicts) == len(externals) + len(ours) + len(historical) + 3  # and the three hand-written ones
     for verdict in verdicts:
         values = list(g.objects(verdict, v.hasVerdictValue))
         assert len(values) == 1 and values[0] in scale
@@ -303,9 +304,11 @@ def test_every_external_verdict_links_its_source_page(real_graph):
 def test_every_ours_record_rests_on_its_external_verdicts_with_agreement(real_graph):
     g, v = real_graph.data, vocab(real_graph.base)
     agreement = {"agrees": v.agreesWith, "partly": v.partlyAgreesWith, "disagrees": v.disagreesWith}
-    externals = {r["key"]: r for r in mapped_records() if r["kind"] == "external"}
+    # An own test replaces our earlier verdict, and with it any person's review of that one.
+    records = iv.apply_own_tests(mapped_records(), iv.read_own_tests(iv.DEFAULT_INPUT))
+    externals = {r["key"]: r for r in records if r["kind"] == "external"}
     # "proposed" rows wait for a person on the review page and are not in the graph (story 4.6).
-    for r in (r for r in mapped_records() if r["kind"] == "ours" and r.get("status") not in iv.HELD_BACK):
+    for r in (r for r in records if r["kind"] == "ours" and r.get("status") not in iv.HELD_BACK):
         ours = iri(real_graph, f"verdict/{r['saying']}-vaderlore")
         assert g.value(ours, v.uncertainty) is not None
         assert (ours, PROV.wasAttributedTo, iri(real_graph, "agent/claude")) in g

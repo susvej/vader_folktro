@@ -52,9 +52,9 @@ def test_every_stored_day_is_on_the_page_and_hidden(site_of, home):
 
 
 def test_an_untested_saying_says_so(real_graph, site_of, home):
-    saying = items_for(real_graph.data, date(2027, 1, 1), real_graph.base).saying
+    saying = items_for(real_graph.data, date(2027, 1, 3), real_graph.base).saying
     assert not verdicts_of(real_graph.data, saying, real_graph.base)
-    part = block(home, "2027-01-01")
+    part = block(home, "2027-01-03")
     assert site_module.UNTESTED in part and "Kan ej avgöras" not in part
     assert f'href="/{site_of.page_path(saying)}">Mer om ordspråket och källan' in part
 

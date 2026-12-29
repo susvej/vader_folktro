@@ -49,6 +49,7 @@ JANUARY_DEFINITIONS = RESEARCH / "tests-january.toml"
 JANUARY_RESULTS_JSON = RESEARCH / "results-january.json"
 RESULTS_TTL = "own-tests.ttl"
 JANUARY_TTL = "own-tests-january.ttl"
+LINKED_TEXTS = "linked-january.toml"  # beside the January definitions, worded after the results
 CSV_SUBDIR = "own-tests"
 UNIT_PERCENT = "http://qudt.org/vocab/unit/PERCENT"
 Z95 = 1.959963984540054
@@ -477,7 +478,7 @@ def turtle_header(run_id: str, raws: dict[str, RawInput], base: str, state: Scri
 
 def observation_lines(*, name: str, title: str, label: str, test_id: str, variant_id: str, place: str,
                       observed: str, s: Summary, source: str, ended_lex: str, run_id: str,
-                      extra: list[str]) -> list[str]:
+                      extra: list[str], p_places: int = 6) -> list[str]:
     """One result of a test as a sosa:Observation. ``extra`` holds further predicate lines,
     the last of which may state prov:wasDerivedFrom; without one, the source is stated."""
     pairs = [
@@ -500,7 +501,7 @@ def observation_lines(*, name: str, title: str, label: str, test_id: str, varian
         f"    :rateWithoutSign {_decimal(100 * s.without_sign, 1)} ;",
         f"    :intervalLow {_decimal(100 * s.low, 1)} ;",
         f"    :intervalHigh {_decimal(100 * s.high, 1)} ;",
-        f"    :pValue {_decimal(s.p, 6)} ;",
+        f"    :pValue {_decimal(s.p, p_places)} ;",
     ]
     pairs += extra or [f"    prov:wasDerivedFrom {source} ;"]
     pairs += [
@@ -628,6 +629,19 @@ def load_daily(definitions: dict, graph, base: str, root: Path
     return daily, raws
 
 
+def keep_dates(new: str, path: Path) -> str:
+    """A verdict whose value and texts are as before keeps the date it was drafted."""
+    if not path.exists():
+        return new
+    old = {t["id"]: t for t in json.loads(path.read_text(encoding="utf-8"))["tests"]}
+    data = json.loads(new)
+    for test in data["tests"]:
+        before = old.get(test["id"], {})
+        if before and {**before, "drafted": test["drafted"]} == test:
+            test["drafted"] = before["drafted"]
+    return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+
+
 def run_owntests(root: Path = REPO_ROOT, definitions_path: Path = DEFINITIONS, results_json_path: Path = RESULTS_JSON,
                  now: Callable[[], datetime] = lambda: datetime.now(UTC), state: ScriptState | None = None,
                  committed: Callable[[Path, Path], None] = check_committed,
@@ -675,9 +689,12 @@ def run_owntests(root: Path = REPO_ROOT, definitions_path: Path = DEFINITIONS, r
     outputs = {root / DERIVED_SUBDIR / CSV_SUBDIR / name: content for name, content in csvs.items()}
     outputs |= {path: text.encode("utf-8") for path, text in turtles.items()}
     drafted = ended.date().isoformat()
-    outputs[results_json_path] = results_json(runs, definitions, drafted).encode("utf-8")
+    outputs[results_json_path] = keep_dates(results_json(runs, definitions, drafted), results_json_path).encode("utf-8")
     if january:
-        outputs[january[1]] = jan.results_json(january_runs, rules, drafted).encode("utf-8")
+        linked = january[0].with_name(LINKED_TEXTS)
+        texts = tomllib.loads(linked.read_text(encoding="utf-8"))["linked"] if linked.exists() else []
+        january_json = jan.results_json(january_runs, rules, drafted, texts)
+        outputs[january[1]] = keep_dates(january_json, january[1]).encode("utf-8")
     _write_all(outputs)
     return runs
 

@@ -484,11 +484,14 @@ def external_turtle(record: dict, survey: SurveyRow, accessed: str) -> str:
 
 
 def read_own_tests(input_path: Path) -> list[dict]:
-    """The results of our own tests, in the folder beside the input's; none when there is no file."""
-    path = input_path.resolve().parent.parent / "own-tests" / "results.json"
-    if not path.exists():
-        return []
-    return json.loads(path.read_text(encoding="utf-8"))["tests"]
+    """The results of our own tests (stories 4.4 and 4.7), in the folder beside the input's;
+    none when there is no file."""
+    folder = input_path.resolve().parent.parent / "own-tests"
+    paths = [folder / name for name in ("results.json", "results-january.json")]
+    tests = [t for p in paths if p.exists() for t in json.loads(p.read_text(encoding="utf-8"))["tests"]]
+    if len({t["saying"] for t in tests}) != len(tests):
+        raise ImportError_("two own tests name the same saying")
+    return tests
 
 
 def _agreement(ours: str, external: str) -> str:
@@ -521,6 +524,8 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
     ext_iris = [f"verdict:{verdict_local(saying, r['key'])}" for r in externals]
     ours_iri = f"verdict:{saying}-vaderlore"
     result = ours.get("result") if ours else None
+    history = ours.get("history") if ours else None
+    history_iri = f"verdict:{saying}-vaderlore-historiskt"
     out = [HEADER,
            f"# Verdicts on saying:{saying} from spike 1.1 (research/similar-work/verdicts-mapped.jsonl).",
            "# Our verdict, Ordagrant and Testbart were drafted by Claude"
@@ -529,6 +534,8 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
            ("#" if ours and ours.get("reviewed_by") else "# (no :reviewedBy).") + " Tiers proposed by Claude and confirmed by the builder (survey-table.md).", "",
            PREFIXES + (f"@prefix result:      <{PLACEHOLDER_BASE}result/> .\n" if result else "")]
     saying_pairs = [(":hasTruthVerdict", ([ours_iri] if ours else []) + ext_iris)]
+    if history:
+        saying_pairs.append((":hasHistoricalVerdict", history_iri))
     if ours:
         saying_pairs += [(":literalClaim", _text(ours, "literal_claim")),
                          (":testableClaim", _text(ours, "testable_claim"))]
@@ -562,6 +569,21 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
         out += ["", "# Our verdict, from our own test on a historical series (FR-TST-07)." if result
                 else "# Our verdict, resting on the external verdicts below (FR-TST-03).",
                 statements(ours_iri, pairs)]
+        if history:
+            out += ["", "# Our historical verdict, from all years where the saying was said (story 4.7). Lists and",
+                    "# badges show the verdict for today, above.",
+                    statements(history_iri, [
+                        ("a", ":Verdict"),
+                        (":hasVerdictValue", _value(history | {"saying": saying})),
+                        (":hasBasis", "basis:own-test"),
+                        (":hasCondition", _conditions(history)),
+                        ("prov:wasAttributedTo", ["agent:vaderlore", "agent:claude"]),
+                        ("dct:date", f'"{ours['drafted']}"^^xsd:date'),
+                        (":uncertainty", _text(history | {"saying": saying}, "uncertainty")),
+                        (":hasTruthComment", _text(history | {"saying": saying}, "comment")),
+                        ("prov:wasDerivedFrom", [f"result:{history['result']}"]),
+                        (":supportedBy", f"result:{history['result']}"),
+                    ])]
     elif agree_pairs:
         out += ["", "# Agreement of our hand-written verdict with the external verdicts below.",
                 statements(ours_iri, agree_pairs)]

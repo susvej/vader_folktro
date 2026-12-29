@@ -1,0 +1,25 @@
+# Days 15, 16 and 17 are read as one series on the belief that a mild winter gets paid back
+# (owner, 2026-12-28). Worded by Claude AFTER the results, not reviewed by a person. The text is
+# added to the analysis for today. `today` and `history` are the verdicts it was worded for,
+# `lower` the results whose difference it calls negative: the run stops if they no longer hold.
+
+[[linked]]
+id = "jan-15"
+today = "stammer-inte"
+history = "kan-ej-avgoras"
+lower = ["today"]
+text = "Det här är första delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari). I Sverige i dag går det tvärtom: efter en mild 15 januari blev februari och mars mer sällan bland de kallaste. I Potsdam sedan 1893 syns ingen tydlig skillnad."
+
+[[linked]]
+id = "jan-16"
+today = "stammer-inte"
+history = "stammer-inte"
+lower = ["today", "history"]
+text = "Andra delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari). Inte heller här kommer någon återbetalning: efter en mild januari började våren inte oftare sent, varken i Sverige i dag eller i Potsdam förr. Skillnaden pekar åt motsatt håll, men den kan vara slump."
+
+[[linked]]
+id = "jan-17"
+today = "stammer-inte"
+history = "stammer-inte"
+lower = ["today", "history"]
+text = "Tredje delen, och summan: inget av de tre januariorden får stöd för att en mild vinter betalas tillbaka. I Sverige sedan 1961 pekar alla tre åt motsatt håll, alltså att kölden kom mer sällan efter mildvädret. I Potsdam sedan 1893 pekar de två orden om hela januari åt samma håll, medan en enskild mild 15 januari varken gjorde till eller från."

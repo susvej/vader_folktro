@@ -500,7 +500,7 @@ class Site:
             comment_rows = []
             if test := self.test_link(verdict):
                 comment_rows = [("Vår prövning", test)]
-            heading = f"<p><strong>Vår bedömning: {value_html}</strong></p>\n"
+            heading = self.our_heading(verdict, value_html)
             rows = [
                 conditions,
                 ("Vår analys", comment),
@@ -556,6 +556,28 @@ class Site:
 
     # our own tests (FR-TST-07, NFR-RIG-01)
 
+    def historical_of(self, verdict: Node) -> Node | None:
+        """Our historical verdict on the saying whose verdict for today is ``verdict``."""
+        saying = self.g.value(None, self.v.hasTruthVerdict, verdict)
+        return self.g.value(saying, self.v.hasHistoricalVerdict) if saying is not None else None
+
+    def our_heading(self, verdict: Node, value_html: str) -> str:
+        """Our verdict; for a saying with two, today's and directly under it the historical one
+        (story 4.7)."""
+        g, v = self.g, self.v
+        history = self.historical_of(verdict)
+        if history is None:
+            return f"<p><strong>Vår bedömning: {value_html}</strong></p>\n"
+        result = g.value(history, v.supportedBy)
+        where = label(g, result).split(": ", 1)[-1].removeprefix("Historiskt: ").removesuffix(", alla år")
+        years = g.value(result, SOSA.phenomenonTime)
+        begin, end = (str(g.value(g.value(years, p), TIME.inXSDDate))[:4] for p in (TIME.hasBeginning, TIME.hasEnd))
+        conditions = " ".join(text(c) for c in _swedish(g, history, v.hasCondition))
+        return (f"<p><strong>Vår bedömning i dag: {value_html}</strong></p>\n"
+                f'<p class="history-verdict">Historiskt ({e(where)}, {begin}–{end}): '
+                f"<strong>{self.label(g.value(history, v.hasVerdictValue))}</strong>"
+                + (f" – {conditions}" if conditions else "") + "</p>\n")
+
     def test_link(self, verdict: Node) -> str:
         """A link to the page of the test our verdict rests on."""
         for result in _sorted_nodes(self.g.objects(verdict, self.v.supportedBy)):
@@ -590,7 +612,7 @@ class Site:
 
         def order(node: Node) -> tuple:
             variant = str(g.value(node, v.testVariant))
-            return (variant != "main", variant.startswith("period-"), variant)
+            return (variant != "main", variant.startswith("period-"), variant != "historiskt", variant)
 
         rows = ""
         for node in sorted(g.subjects(v.testId, g.value(self.tested()[test][0], v.testId)), key=order):
@@ -660,9 +682,19 @@ class Site:
             ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
             ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
         ])
+        definitions = "tests-january.toml" if test.startswith("jan-") else "tests.toml"
+        history = self.historical_of(verdict)
+        history_section = ""
+        if history is not None:
+            history_section = self.section("Historiskt", self.dl([
+                ("Vår analys", " ".join(text(c) for c in _swedish(g, history, v.hasTruthComment))),
+                ("Osäkerhet", " ".join(text(u) for u in _swedish(g, history, v.uncertainty))),
+                ("Villkor", self.ul([text(c) for c in _swedish(g, history, v.hasCondition)])),
+            ]))
         body = (f"<h1>Vår prövning: {e(title)}</h1>\n"
-                f"<p><strong>Vår bedömning: {self.label(value)}</strong></p>\n"
+                + self.our_heading(verdict, self.label(value))
                 + verdict_rows
+                + history_section
                 + self.section("Vad vi prövade", self.claims(saying))
                 + self.section("Metod", "".join(
                     f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description)))
@@ -673,7 +705,7 @@ class Site:
                                               f"vaderlore-owntests, commit {e(commit[:8])}")),
                     ("Prövningarna som de bestämdes", external_link(
                         URIRef(f"{repo}/blob/{commit}/_bmad-output/initiative-vaderlore-och-historia/"
-                               "research/own-tests/tests.toml"), "tests.toml")),
+                               f"research/own-tests/{definitions}"), definitions)),
                     ("Kört", e(swedish_date(str(g.value(run, PROV.endedAtTime))[:10]))),
                 ])))
         return self.page(f"test/{test}", f"{title} – {SITE_NAME}", body)

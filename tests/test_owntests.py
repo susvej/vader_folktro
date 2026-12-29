@@ -176,7 +176,8 @@ def test_a_result_that_depends_on_a_choice_says_so():
 
 def test_a_test_page_shows_claim_method_result_data_and_script(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
-    assert sorted(site.tested()) == ["anders", "februari-mars", "kall-vinter", "sjusovare"]
+    january = [t["id"] for t in tomllib.loads(o.JANUARY_DEFINITIONS.read_text(encoding="utf-8"))["test"]]
+    assert sorted(site.tested()) == sorted(["anders", "februari-mars", "kall-vinter", "sjusovare", *january])
     html = site.test_page("sjusovare")
     for part in ("Ordagrant", "Testbart", "Metod", "Holms metod", "95 % intervall", "4 test", "1836–2025",
                  "version 2026-12-24", 'href="/data/derived/own-tests/sjusovare.csv"', "/blob/",
@@ -184,6 +185,21 @@ def test_a_test_page_shows_claim_method_result_data_and_script(real_graph):
         assert part in html, part
     _, verdict, saying = site.tested()["sjusovare"]
     assert 'href="/test/sjusovare"' in site.saying_page(saying)
+
+
+def test_a_january_page_shows_today_first_and_history_directly_under(real_graph):  # FR-TST-09, NFR-LIC-02
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    html = site.test_page("jan-04")
+    today, history = html.index("Vår bedömning i dag:"), html.index("Historiskt (mellersta England, 1772–")
+    assert today < history < html.index("<dl")
+    assert "</strong></p>\n<p class=\"history-verdict\">" in html
+    for part in ("Ordagrant", "Testbart", "Metod", "17", "Met Office", "Open Government Licence 3.0", "version 2026-12-29",
+                 "tests-january.toml", "/blob/", 'href="/data/derived/own-tests/jan-04-historiskt.csv"'):
+        assert part in html, part
+    _, verdict, saying = site.tested()["jan-04"]
+    page = site.saying_page(saying)
+    assert page.index("Vår bedömning i dag:") < page.index("Historiskt (mellersta England")
+    assert 'href="/test/jan-04"' in page
 
 
 def test_the_method_text_shows_the_note_and_any_change_of_rules():

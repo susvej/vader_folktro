@@ -435,7 +435,7 @@ def comment_text(test: dict, result: Result, corrected: float, value: str, place
         text = (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). När {_sign_text(test)} "
                 f"({s.sign_years} år) gällde det att {test['outcome']['sv']} i {o.percent(s.with_sign)} procent av "
                 f"åren, annars i {o.percent(s.without_sign)} procent. {numbers}")
-    if value == "stammer-inte" and s.d > 0:
+    if value == "stammer-inte" and (s.d > 0 or corrected >= rules["alpha"]):
         text += (f" Intervallets övre gräns ligger under {o.percent(rules['max_top'])} procentenheter, "
                  "så något samband av betydelse finns inte.")
     return text
@@ -460,7 +460,22 @@ def _place(definitions: dict, result: Result) -> str:
     return PLACES[definitions["series"][result.series[0]]["place"]]
 
 
-def results_json(runs: list[Run], definitions: dict, drafted: str) -> str:
+def linked_texts(runs: list[Run], linked: list[dict]) -> dict[str, str]:
+    """test id -> the text worded after the results, if they are still what it was worded for."""
+    by_id = {r.definition["id"]: r for r in runs}
+    out = {}
+    for entry in linked:
+        run = by_id[entry["id"]]
+        results = {"today": run.today, "history": run.history}
+        if ((run.today_value, run.history_value) != (entry["today"], entry["history"])
+                or not all(results[k].summary and results[k].summary.d < 0 for k in entry["lower"])):
+            raise o.OwnTestError(f"{entry['id']}: the results are not the ones the linked text was worded for")
+        out[entry["id"]] = entry["text"]
+    return out
+
+
+def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[dict] = ()) -> str:
+    texts = linked_texts(runs, linked)
     rules = definitions["rules"]
     tests = []
     for run in runs:
@@ -470,6 +485,8 @@ def results_json(runs: list[Run], definitions: dict, drafted: str) -> str:
         if run.today.summary and run.today.summary.n < rules["min_years_today"]:
             today = (f"Ingen bedömning för i dag: bara {run.today.summary.n} år från {rules['today_from']}, minst "
                      f"{rules['min_years_today']} krävs.")
+        if t["id"] in texts:
+            today += " " + texts[t["id"]]
         history = comment_text(t, run.history, run.p_history, run.history_value, history_place, rules)
         conditions = []
         if run.period_p_corrected is None:
@@ -642,23 +659,23 @@ def results_turtle(runs: list[Run], definitions: dict, raws: dict[str, RawInput]
             extra = []
             if result_id in ("main", "historiskt"):
                 extra = [
-                    f"    :correctedPValue {_decimal6(run.p_today if result_id == 'main' else run.p_history)} ;",
+                    f"    :correctedPValue {_decimal9(run.p_today if result_id == 'main' else run.p_history)} ;",
                     f"    :testsRun {_typed(str(len(runs)), 'integer')} ;",
                 ]
                 if result_id == "historiskt" and run.period_p_corrected is not None:
-                    extra += [f"    :periodPValue {_decimal6(run.period_p)} ;",
-                              f"    :correctedPeriodPValue {_decimal6(run.period_p_corrected)} ;"]
+                    extra += [f"    :periodPValue {_decimal9(run.period_p)} ;",
+                              f"    :correctedPeriodPValue {_decimal9(run.period_p_corrected)} ;"]
                 extra.append(f"    prov:wasDerivedFrom {' , '.join(sources)} , dataset:{slug} ;")
             out += o.observation_lines(
                 name=slug if result_id == "main" else f"{slug}-{result_id}", title=t["title"], label=label,
                 test_id=t["id"], variant_id=result_id, place=series["place"],
                 observed=CF_PRECIPITATION if series.get("variable") == "precipitation" else CF_AIR_TEMPERATURE,
-                s=s, source=source, ended_lex=ended_lex, run_id=run_id, extra=extra)
+                s=s, source=source, ended_lex=ended_lex, run_id=run_id, extra=extra, p_places=9)
     return "\n".join(out) + "\n"
 
 
-def _decimal6(x: float) -> str:
-    return o._decimal(x, 6)
+def _decimal9(x: float) -> str:
+    return o._decimal(x, 9)
 
 
 def load_daily(definitions: dict, graph, base: str, root) -> tuple[dict, dict[str, RawInput]]:
