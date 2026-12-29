@@ -1,0 +1,459 @@
+# Own tests of the testable January sayings (story 4.7, FR-TST-07).
+# Written and committed BEFORE any result was computed (FR-TST-05, NFR-RIG-01). The script
+# (src/vaderlore/owntests.py) refuses to run when this file has uncommitted changes.
+# Do not change a threshold or a rule after seeing a result. If that is ever unavoidable,
+# add an entry to `changes` below; it is shown on every test page.
+# Story 4.4's four tests stay in tests.toml, with their own rules; nothing here changes them.
+
+changes = []
+
+# --- Rules shared by all January tests -----------------------------------------------------
+[rules]
+# Thirds: the 30 surrounding years with complete data (15 before and 15 after, the year
+# itself left out; at the ends of a series, the nearest 30), sorted from lowest to highest.
+# "hi" is strictly above the 20th value, "lo" is strictly below the 10th value.
+normal_years = 30
+hi_rank = 20
+lo_rank = 10
+# Physical limits. T is the daily mean, R the daily precipitation.
+rain_day_mm = 0.1          # rain: R >= this
+snow_below = 0.0           # snow: R on days with T below this
+frost_at_most = -0.1       # frost day: daily minimum this or colder (SMHI)
+ice_at_most = -0.1         # ice day: daily maximum this or colder (SMHI)
+thaw_at_least = 0.0        # thaw: daily maximum this or warmer
+# Daily-mean variants: frost and ice mean T < 0, thaw means T > 0.
+spring_run_days = 7        # spring: the first of 7 days in a row with T > 0 (SMHI) ...
+spring_earliest = "02-15"  # ... at the earliest 15 February
+# A year is left out, and counted, when any day it needs is missing. Nothing is filled in.
+# A date that is itself the outcome (last spring frost, start of spring) is compared as the
+# day number counted from 1 January.
+
+# Two verdicts per saying, both at today's date (owner, 2026-12-29):
+#   today:        Sweden, years from today_from. Given only with min_years_today years.
+#   historically: all years of the series of the country where the saying was said.
+today_from = 1961
+min_years_today = 50
+# Measure: d = P(outcome | sign) - P(outcome | no sign), with a Newcombe 95 % interval
+# (two Wilson intervals), a two-sided Fisher exact test and a Holm correction. The verdicts
+# for today are one family of 17, the historical verdicts another. A saying without a p
+# value counts in its family with p = 1.
+alpha = 0.05
+# Verdict, checked in this order:
+#   stammer:        d >= min_effect and corrected p < alpha
+#   stammer-delvis: d > 0 and (corrected p < alpha, or uncorrected p < alpha)
+#   stammer-inte:   the interval's top is below max_top, or d < 0 with corrected p < alpha
+#   kan-ej-avgoras: otherwise, also when no year or every year has the sign
+min_effect = 0.10
+max_top = 0.15
+# Periods, within the historical series of the saying, never between countries: years up to
+# and including early_to against years from late_from, each at least min_years_period.
+# Difference of the two d, two-sided z test (unpooled standard errors), Holm corrected over
+# the January tests that have both periods. "Held then, not now" (or the reverse) is said
+# only if the corrected p is below alpha.
+early_to = 1900
+late_from = 1961
+min_years_period = 50
+
+# --- Series --------------------------------------------------------------------------------
+[series.uppsala]
+dataset = "uppsala-temperature"
+variable = "homogenised"
+place = "uppsala"
+label = "Uppsala, stadskorrigerad dygnsmedeltemperatur"
+
+[series.uppsala-rain]
+dataset = "uppsala-precipitation-97520"
+variable = "precipitation"
+place = "uppsala"
+label = "Uppsala, dygnsnederbörd (station 97520)"
+
+[series.stockholm-minmax]
+dataset = "stockholm-temperature-minmax"
+variables = { min = "min", max = "max" }
+first_year = 1941
+place = "stockholm"
+label = "Stockholm, dygnets lägsta och högsta temperatur"
+
+[series.potsdam]
+dataset = "dwd-potsdam-daily"
+variable = "tmean"
+place = "potsdam"
+label = "Potsdam, dygnsmedeltemperatur"
+
+[series.potsdam-rain]
+dataset = "dwd-potsdam-daily"
+variable = "precipitation"
+place = "potsdam"
+label = "Potsdam, dygnsnederbörd"
+
+[series.potsdam-minmax]
+dataset = "dwd-potsdam-daily"
+variables = { min = "tmin", max = "tmax" }
+place = "potsdam"
+label = "Potsdam, dygnets lägsta och högsta temperatur"
+
+[series.hadcet]
+dataset = "hadcet-daily-mean"
+variable = "tmean"
+place = "central-england"
+label = "Mellersta England, dygnsmedeltemperatur (HadCET)"
+
+[series.hadewp]
+dataset = "hadewp-daily"
+variable = "precipitation"
+place = "england-wales"
+label = "England och Wales, dygnsnederbörd (HadEWP)"
+
+# Which series each country uses: t = mean temperature, r = precipitation,
+# f = minimum and maximum.
+[country]
+se = { t = "uppsala", r = "uppsala-rain", f = "stockholm-minmax" }
+de = { t = "potsdam", r = "potsdam-rain", f = "potsdam-minmax" }
+en = { t = "hadcet", r = "hadewp" }
+
+# --- Tests ---------------------------------------------------------------------------------
+# A window is from..to, both inclusive, as MM-DD in the year being tested; when `from` is
+# later in the calendar than `to`, it starts in the year before. "02-29" as `to` means the
+# last day of February. `days = n` is n days starting at `from`. A window with only `from`
+# is one day.
+# var: t, r or f (see [country]). "today" takes the series from country se, "historically"
+# from the test's own country. A variant with `series` uses that series instead.
+# kind: mean, total, lowest (lowest daily mean), snow (mm), any_rain, all_rain (every day
+# has rain), frost_day, thaw, all_ice (every day is an ice day), ice_days (number),
+# last_frost (date of the last frost day), spring_start (date), new_moon_mean (mean T of
+# the new-moon days `moons`), new_moon_rain (rain on at least `min_days` of them).
+# direction: hi or lo (thirds); the yes/no kinds have none. `negate` turns a yes/no kind
+# round. `sign_and` / `outcome_and`: both conditions must hold.
+# New moon days: moon 0 is January's first new moon, 1-3 the three after it; the day is the
+# calendar date of the astronomical new moon in Central European Time (UTC+1).
+# Variants are shown, and never decide a verdict. They run on the historical series, all
+# years. "Original date" shifts the windows 11 days later, as in story 4.4; the search
+# windows for the last spring frost and the start of spring are not shifted.
+
+[[test]]
+id = "jan-01"
+day = "01-01"
+saying = "regnar-det-nyarsdagen-och-d-2-3fe2ba"
+country = "se"
+title = "Regn på nyårsdagarna, svår sädesbärgning"
+literal_claim = "Regnar det nyårsdagen och den 2 januari, så blir sädesbärgningen svår."
+testable_claim = "Om det regnar både 1 och 2 januari blir augusti–september oftare bland de blötaste än efter andra årsskiften."
+note = "Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga."
+sign = { var = "r", from = "01-01", to = "01-02", kind = "all_rain", sv = "det regnade både 1 och 2 januari" }
+outcome = { var = "r", from = "08-01", to = "09-30", kind = "total", direction = "hi", sv = "augusti och september fick bland de största regnmängderna" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-02"
+day = "01-02"
+saying = "wie-das-wetter-am-macarius-war-999f42"
+country = "de"
+title = "Som vädret på Macarius blir september"
+literal_claim = "Som vädret var på Macarius, så blir det i september, mulet eller klart."
+testable_claim = "Om det regnar den 2 januari blir september oftare bland de blötaste än efter andra år."
+note = "Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn."
+sign = { var = "r", from = "01-02", kind = "any_rain", sv = "det regnade den 2 januari" }
+outcome = { var = "r", from = "09-01", to = "09-30", kind = "total", direction = "hi", sv = "september fick bland de största regnmängderna" }
+[[test.variant]]
+id = "torr"
+label = "Uppehåll den 2 januari, torr september"
+sign = { negate = true }
+outcome = { direction = "lo" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-04"
+day = "01-04"
+saying = "jan-4-this-day-doth-shew-42faeb"
+country = "en"
+title = "4 januari visar november"
+literal_claim = "Den 4 januari visar novembers art."
+testable_claim = "Om den 4 januari är bland de varmaste blir november oftare bland de varmaste än annars."
+sign = { var = "t", from = "01-04", kind = "mean", direction = "hi", sv = "den 4 januari var bland de varmaste" }
+outcome = { var = "t", from = "11-01", to = "11-30", kind = "mean", direction = "hi", sv = "november blev bland de varmaste" }
+[[test.variant]]
+id = "kall"
+label = "Kall 4 januari, kall november"
+sign = { direction = "lo" }
+outcome = { direction = "lo" }
+[[test.variant]]
+id = "regn"
+label = "Regn den 4 januari, blöt november"
+sign = { var = "r", kind = "any_rain" }
+outcome = { var = "r", kind = "total" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-06"
+day = "01-06"
+saying = "det-betydde-att-sa-mycket-sno-5c461f"
+country = "se"
+title = "Lika mycket snö efter trettondagen"
+literal_claim = "Så mycket snö som fanns på trettondagen, lika mycket till skulle falla innan vintern var slut."
+testable_claim = "Om det har kommit mycket snö före trettondagen kommer det oftare mycket snö också efter den."
+note = "Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll."
+sign = { var = "r", from = "12-01", to = "01-05", kind = "snow", direction = "hi", sv = "det kom bland de största snömängderna 1 december–5 januari" }
+outcome = { var = "r", from = "01-06", to = "03-31", kind = "snow", direction = "hi", sv = "det kom bland de största snömängderna 6 januari–31 mars" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-08"
+day = "01-08"
+saying = "jan-8-this-day-before-noone-c1e6d3"
+country = "en"
+title = "8 januari förkunnar maj och juni"
+literal_claim = "Den 8 januari förkunnar före middagen junis art och efter middagen majs art."
+testable_claim = "Om den 8 januari är bland de varmaste blir maj–juni oftare bland de varmaste än annars."
+note = "Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn."
+sign = { var = "t", from = "01-08", kind = "mean", direction = "hi", sv = "den 8 januari var bland de varmaste" }
+outcome = { var = "t", from = "05-01", to = "06-30", kind = "mean", direction = "hi", sv = "maj och juni blev bland de varmaste" }
+[[test.variant]]
+id = "kall"
+label = "Kall 8 januari, kall maj–juni"
+sign = { direction = "lo" }
+outcome = { direction = "lo" }
+[[test.variant]]
+id = "regn"
+label = "Regn den 8 januari, blöt maj–juni"
+sign = { var = "r", kind = "any_rain" }
+outcome = { var = "r", kind = "total" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-11"
+day = "01-11"
+saying = "sadant-vader-det-var-under-nyarsnyet-74818e"
+country = "se"
+title = "Nyårsnyets väder i tre ny till"
+literal_claim = "Sådant väder det var under nyårsnyet, skulle det bli tre ny i rad."
+testable_claim = "Om det är bland de varmaste vid januaris första nymåne blir det oftare bland de varmaste vid de tre följande nymånarna."
+note = "Vi prövar vädret på själva nymånedagen."
+sign = { var = "t", kind = "new_moon_mean", moons = [0], direction = "hi", sv = "januaris första nymånedag var bland de varmaste" }
+outcome = { var = "t", kind = "new_moon_mean", moons = [1, 2, 3], direction = "hi", sv = "de tre följande nymånedagarna i medel blev bland de varmaste" }
+[[test.variant]]
+id = "kall"
+label = "Kall nymånedag, kalla nymånedagar efter"
+sign = { direction = "lo" }
+outcome = { direction = "lo" }
+[[test.variant]]
+id = "regn"
+label = "Regn vid nymånen, regn minst två av de tre följande"
+sign = { var = "r", kind = "new_moon_rain", min_days = 1 }
+outcome = { var = "r", kind = "new_moon_rain", min_days = 2 }
+
+[[test]]
+id = "jan-13"
+day = "01-13"
+saying = "om-det-fros-pa-vid-knut-d40024"
+country = "se"
+title = "Frost vid Knut, sen vårfrost"
+literal_claim = "Om det frös på vid Knut och inte blev tö före Kyndelsmäss, så blev det frost till långt fram på våren."
+testable_claim = "Om alla dagar 13 januari–1 februari är isdagar kommer vårens sista frostdag oftare sent."
+sign = { var = "f", from = "01-13", to = "02-01", kind = "all_ice", sv = "alla dagar 13 januari–1 februari var isdagar" }
+outcome = { var = "f", from = "01-01", to = "06-30", kind = "last_frost", direction = "hi", shift = false, sv = "vårens sista frostdag kom sent" }
+[[test.variant]]
+id = "uppsala-dygnsmedel"
+label = "Uppsala från 1722, dygnsmedeltemperatur"
+series = "uppsala"
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-15"
+day = "01-15"
+saying = "spielt-die-muck-um-habakuk-der-890d28"
+country = "de"
+title = "Mygg på Habakuk, lång vinter"
+literal_claim = "Leker myggen kring Habakuk, må bonden se efter fodret."
+testable_claim = "Om den 15 januari är bland de varmaste blir februari–mars oftare bland de kallaste än annars."
+note = "Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag."
+sign = { var = "t", from = "01-15", kind = "mean", direction = "hi", sv = "den 15 januari var bland de varmaste" }
+outcome = { var = "t", from = "02-01", to = "03-31", kind = "mean", direction = "lo", sv = "februari och mars blev bland de kallaste" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-16"
+day = "01-16"
+saying = "wenn-der-maulwurf-wirft-im-januar-5d4649"
+country = "de"
+title = "Mild januari, sen vår"
+literal_claim = "Kastar mullvaden upp jord i januari, så varar vintern rent av till maj."
+testable_claim = "Om januari är bland de varmaste börjar våren oftare sent än efter andra januarimånader."
+note = "Vi har inga uppgifter om mullvadar. Mullhögar i januari tolkas som en mild januari."
+sign = { var = "t", from = "01-01", to = "01-31", kind = "mean", direction = "hi", sv = "januari var bland de varmaste" }
+outcome = { var = "t", from = "02-15", to = "07-31", kind = "spring_start", direction = "hi", sv = "våren började sent" }
+
+[[test]]
+id = "jan-17"
+day = "01-17"
+saying = "wenn-s-im-janner-donnert-uber-0b7c0d"
+country = "de"
+title = "Mild januari, stor köld senare"
+literal_claim = "Åskar det i januari över fältet (alltså är varmt), så kommer senare stor köld."
+testable_claim = "Om januari är bland de varmaste blir den kallaste dagen i februari–mars oftare bland de kallaste än efter andra januarimånader."
+note = "Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme."
+sign = { var = "t", from = "01-01", to = "01-31", kind = "mean", direction = "hi", sv = "januari var bland de varmaste" }
+outcome = { var = "t", from = "02-01", to = "03-31", kind = "lowest", direction = "lo", sv = "den kallaste dagen i februari–mars var bland de kallaste" }
+
+# The Latin saying has no country of its own and uses Sweden.
+[[test]]
+id = "jan-18"
+day = "01-18"
+saying = "in-petri-cathedra-glacie-si-stringitur-ae04a0"
+country = "se"
+title = "Is på Petri stol i fyrtio dagar"
+literal_claim = "Om vattnet binds av is på Petri stol, försvinner den inte förrän fyrtio dagar gått."
+testable_claim = "Om den 18 januari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar."
+sign = { var = "f", from = "01-18", kind = "frost_day", sv = "den 18 januari var en frostdag" }
+outcome = { var = "f", from = "01-19", days = 40, kind = "ice_days", direction = "hi", sv = "de följande 40 dagarna hade bland de flesta isdagarna" }
+[[test.variant]]
+id = "22-februari"
+label = "22 februari i stället för 18 januari"
+sign = { from = "02-22" }
+outcome = { from = "02-23" }
+[[test.variant]]
+id = "uppsala-dygnsmedel"
+label = "Uppsala från 1722, dygnsmedeltemperatur"
+series = "uppsala"
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+# No sign: every year. The share of years with a dry 19 January is compared with the share of
+# dry days among 16-18 and 20-22 January of the same years (p0), with an exact two-sided
+# binomial test against p0. d = share - p0; its interval is the Wilson interval of the share
+# minus p0. Period difference: z test with variance p(1-p)/n + p0(1-p0)/(6n). The verdict
+# rule is the shared one.
+[[test]]
+id = "jan-19"
+day = "01-19"
+saying = "om-hindriksmasso-ar-vackraste-vintervader-alla-574aa0"
+country = "se"
+title = "Vackrast väder på Hindriksmässan"
+literal_claim = "Hindriksmässan har det vackraste vintervädret, alla år."
+testable_claim = "Den 19 januari är det oftare uppehåll än dagarna runt omkring (16–18 och 20–22 januari)."
+note = "Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol."
+compare = ["01-16", "01-17", "01-18", "01-20", "01-21", "01-22"]
+outcome = { var = "r", from = "01-19", kind = "any_rain", negate = true, sv = "det var uppehåll den 19 januari" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-22"
+day = "01-22"
+saying = "an-s-vincenz-groe-kalte-an-2e0aed"
+country = "de"
+title = "Kall Vincentius, het Lars"
+literal_claim = "På S:t Vincentius stor köld, på S:t Lars stor hetta."
+testable_claim = "Om den 22 januari är bland de kallaste blir den 10 augusti oftare bland de varmaste än annars."
+sign = { var = "t", from = "01-22", kind = "mean", direction = "lo", sv = "den 22 januari var bland de kallaste" }
+outcome = { var = "t", from = "08-10", kind = "mean", direction = "hi", sv = "den 10 augusti blev bland de varmaste" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-25"
+day = "01-25"
+saying = "st-antonius-macht-die-brucke-und-17a05d"
+country = "de"
+title = "Antonius bygger bron, Paulus bryter den"
+literal_claim = "S:t Antonius bygger bron, och S:t Paulus (25 januari) bryter den."
+testable_claim = "Om den 17 januari är en frostdag blir det oftare tö den 25 januari än annars."
+sign = { var = "f", from = "01-17", kind = "frost_day", sv = "den 17 januari var en frostdag" }
+outcome = { var = "f", from = "01-25", kind = "thaw", sv = "det var tö den 25 januari" }
+[[test.variant]]
+id = "uppsala-dygnsmedel"
+label = "Uppsala från 1722, dygnsmedeltemperatur"
+series = "uppsala"
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-26"
+day = "01-26"
+saying = "ar-polykarpus-kall-blir-sommaren-varm-a878da"
+country = "se"
+title = "Kall Polykarpus, varm sommar"
+literal_claim = "Är Polykarpus kall blir sommaren varm, men är han mild och våt blir sommaren kall och torr."
+testable_claim = "Om den 26 januari är bland de kallaste blir sommaren (juni–augusti) oftare bland de varmaste än annars."
+sign = { var = "t", from = "01-26", kind = "mean", direction = "lo", sv = "den 26 januari var bland de kallaste" }
+outcome = { var = "t", from = "06-01", to = "08-31", kind = "mean", direction = "hi", sv = "sommaren blev bland de varmaste" }
+[[test.variant]]
+id = "mild-och-vat"
+label = "Mild och våt 26 januari, kall och torr sommar"
+sign = { direction = "hi" }
+sign_and = { var = "r", from = "01-26", kind = "any_rain" }
+outcome = { direction = "lo" }
+outcome_and = { var = "r", from = "06-01", to = "08-31", kind = "total", direction = "lo" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-28"
+day = "01-28"
+saying = "det-vader-som-var-pa-karl-2df179"
+country = "se"
+title = "Karls väder i sju veckor"
+literal_claim = "Det väder som var på Karl-dagen skulle räcka i sju veckor."
+testable_claim = "Om den 28 januari är bland de kallaste blir de följande sju veckorna (29 januari–18 mars) oftare bland de kallaste än annars."
+sign = { var = "t", from = "01-28", kind = "mean", direction = "lo", sv = "den 28 januari var bland de kallaste" }
+outcome = { var = "t", from = "01-29", to = "03-18", kind = "mean", direction = "lo", sv = "de sju följande veckorna blev bland de kallaste" }
+[[test.variant]]
+id = "mild"
+label = "Mild 28 januari, milda sju veckor"
+sign = { direction = "hi" }
+outcome = { direction = "hi" }
+[[test.variant]]
+id = "regn"
+label = "Regn den 28 januari, blöta sju veckor"
+sign = { var = "r", kind = "any_rain" }
+outcome = { var = "r", kind = "total", direction = "hi" }
+[[test.variant]]
+id = "juliansk"
+label = "Gamla stilens datum (elva dagar senare)"
+shift_days = 11
+
+[[test]]
+id = "jan-29"
+day = "01-29"
+saying = "torr-januari-badar-vat-sommar-dc81d1"
+country = "se"
+title = "Torr januari, våt sommar"
+literal_claim = "Torr januari bådar våt sommar."
+testable_claim = "Om januari är bland de torraste blir sommaren (juni–augusti) oftare bland de blötaste än annars."
+sign = { var = "r", from = "01-01", to = "01-31", kind = "total", direction = "lo", sv = "januari var bland de torraste" }
+outcome = { var = "r", from = "06-01", to = "08-31", kind = "total", direction = "hi", sv = "sommaren blev bland de blötaste" }
+[[test.variant]]
+id = "vat"
+label = "Våt januari, torr sommar"
+sign = { direction = "hi" }
+outcome = { direction = "lo" }
