@@ -122,7 +122,7 @@ def test_uncommitted_definitions_are_refused(tmp_path):
 
 def test_the_real_definitions_parse_and_name_four_tests():
     d = tomllib.loads(o.DEFINITIONS.read_text(encoding="utf-8"))
-    assert len(d["test"]) == 4 and d["changes"] == []
+    assert len(d["test"]) == 4 and len(d["changes"]) == 1
     for t in d["test"]:
         for v in o.variants_of_test(t):
             assert v.series in d["series"]
@@ -198,8 +198,10 @@ def test_a_january_page_shows_today_first_and_history_directly_under(real_graph)
         assert part in html, part
     _, verdict, saying = site.tested()["jan-04"]
     page = site.saying_page(saying)
-    assert page.index("Vår bedömning i dag:") < page.index("Historiskt (mellersta England")
-    assert 'href="/test/jan-04"' in page
+    order = [page.index(x) for x in ("Sätt att operationalisera", "Stämmer det i dag i Sverige?",
+                                     "Stämde det historiskt i England?", "Andra sätt att räkna")]
+    assert order == sorted(order)
+    assert 'href="/test/jan-04"' in page and "Det vi mäter" in page
 
 
 def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
@@ -229,6 +231,17 @@ def test_petri_stol_is_decided_on_22_february_and_says_it_was_changed(real_graph
     assert "22 februari var en frostdag" in site.test_page("jan-18")
     assert "Ändrat efter att reglerna bestämdes" in site.test_page("jan-18")
     assert "mer troligt än inte" in site.test_page("jan-18-priska")
+
+
+def test_every_tested_saying_has_both_questions(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    tested = site.tested()
+    assert len(tested) == 22
+    for test, (_, verdict, saying) in tested.items():
+        page = site.saying_page(saying)
+        for part in ("Sätt att operationalisera", "Stämmer det i dag i Sverige?", "Stämde det historiskt i "):
+            assert part in page, (test, part)
+    assert "Stämde det historiskt i Tyskland (Potsdam)?" in site.saying_page(tested["kall-vinter"][2])
 
 
 def test_the_method_text_shows_the_note_and_any_change_of_rules():

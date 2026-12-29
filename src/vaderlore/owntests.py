@@ -24,7 +24,7 @@ import math
 import sys
 import tomllib
 from collections.abc import Callable
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
@@ -279,10 +279,18 @@ class TestRun:
     period_p: float = 1.0
     period_p_corrected: float = 1.0
     value: str = ""
+    history: Variant | None = None  # with today_from: main is today's, this the historical one
+    p_history: float = 1.0
+    history_value: str = ""
 
     @property
     def main(self) -> Variant:
         return self.variants[0]
+
+
+def all_variants(run: TestRun) -> list[Variant]:
+    """Today's result (or the only one), the historical one, then the side results."""
+    return [run.variants[0], *([run.history] if run.history else []), *run.variants[1:]]
 
 
 def variants_of_test(test: dict) -> list[Variant]:
@@ -305,20 +313,39 @@ def run_tests(definitions: dict, daily: dict[str, dict[date, float]]) -> list[Te
             v.summary = summarise(v.rows, len(left_out))
             if v.id == "main":
                 gaps = left_out
-        rows = variants[0].rows
+        rows, history = variants[0].rows, None
+        if "today_from" in rules:  # two verdicts: all years historically, the recent ones for today
+            history = Variant("historiskt", "", test.get("history_series", test["series"]), test["sign"],
+                              test["outcome"], 0)
+            history.rows, gaps = per_year(history.sign, history.outcome, daily[history.series], rules)
+            history.summary = summarise(history.rows, len(gaps))
+            main, since = variants[0], rules["today_from"]
+            history_gaps = gaps
+            _, main_gaps = per_year(main.sign, main.outcome, daily[main.series], rules)
+            main.rows = [r for r in main.rows if r.year >= since]
+            main.summary = summarise(main.rows, sum(1 for y in main_gaps if y >= since))
+            main.label = f"I dag: Sverige från {since}"
+            rows, gaps = history.rows, history_gaps
         early = summarise([r for r in rows if r.year <= rules["early_to"]],
                           sum(1 for y in gaps if y <= rules["early_to"]))
         late = summarise([r for r in rows if r.year >= rules["late_from"]],
                          sum(1 for y in gaps if y >= rules["late_from"]))
-        runs.append(TestRun(test, variants, early, late))
+        runs.append(TestRun(test, variants, early, late, history=history))
     for run, p in zip(runs, holm([r.main.summary.p for r in runs])):
         run.p_corrected = p
+    histories = [r for r in runs if r.history]
+    for run, p in zip(histories, holm([r.history.summary.p for r in histories])):
+        run.p_history = p
     for run in runs:
-        run.period_p = difference_p(run.early, run.late)
+        short = min(run.early.n, run.late.n) < rules.get("min_years", 0)
+        run.period_p = 1.0 if short else difference_p(run.early, run.late)
     for run, p in zip(runs, holm([r.period_p for r in runs])):
         run.period_p_corrected = p
         s = run.main.summary
         run.value = verdict(s.d, s.p, run.p_corrected, s.high, rules)
+        if run.history:
+            h = run.history.summary
+            run.history_value = verdict(h.d, h.p, run.p_history, h.high, rules)
     return runs
 
 
@@ -372,17 +399,30 @@ def verdict_texts(run: TestRun, rules: dict, place: str, tests_run: int) -> dict
     return {"comment": comment, "uncertainty": uncertainty, "conditions": conditions}
 
 
+def both_texts(run: TestRun, definitions: dict, tests_run: int) -> dict:
+    """The texts of today's verdict, with the historical one under ``history``."""
+    rules, series = definitions["rules"], definitions["series"]
+    place = series[run.main.series]["place"].capitalize()
+    if not run.history:
+        return verdict_texts(run, rules, place, tests_run)
+    # The difference between the periods belongs to the historical verdict; variants run on all years.
+    today = verdict_texts(replace(run, variants=[run.main], period_p_corrected=1.0), rules, place, tests_run)
+    history_place = series[run.history.series]["place"].capitalize()
+    history = verdict_texts(replace(run, variants=[run.history, *run.variants[1:]], p_corrected=run.p_history,
+                                    value=run.history_value), rules, history_place, tests_run)
+    return today | {"history": {"value": run.history_value, "result": f"own-test-{run.definition['id']}-historiskt",
+                                **history}}
+
+
 def results_json(runs: list[TestRun], definitions: dict, drafted: str) -> str:
-    rules = definitions["rules"]
     tests = []
     for run in runs:
         t = run.definition
-        place = definitions["series"][run.main.series]["place"].capitalize()
         tests.append({
             "id": t["id"], "saying": t["saying"], "value": run.value, "drafted": drafted,
             "literal_claim": t["literal_claim"], "testable_claim": t["testable_claim"],
             "result": f"own-test-{t['id']}",
-            **verdict_texts(run, rules, place, len(runs)),
+            **both_texts(run, definitions, len(runs)),
         })
     return json.dumps({"tests": tests}, ensure_ascii=False, indent=1) + "\n"
 
@@ -407,6 +447,9 @@ def method_text(rules: dict, tests_run: int, note: str | None = None, changes: l
         f"motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under {top} "
         "procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med "
         f"{rules['early_to']} med åren från {rules['late_from']}."
+        + (f" Varje ordspråk får två bedömningar: en för i dag (Sverige från {rules['today_from']}) och en "
+           "historisk (alla år, där ordspråket sades); de två slagen korrigeras var för sig."
+           if "today_from" in rules else "")
     ) + after
 
 
@@ -516,6 +559,14 @@ def observation_lines(*, name: str, title: str, label: str, test_id: str, varian
     return ["", f"result:{name}", *pairs]
 
 
+def operationalisation(test: dict, series_labels: list[str]) -> str:
+    """What stands for the saying's words: the sign, the outcome and the series read."""
+    sign = f"Tecken: {test['sign']['sv']}. " if "sign" in test else ""
+    outcome = test["outcome"]["sv"]
+    note = f" {test['note']}" if test.get("note") else ""
+    return f"{sign}Utfall: {outcome}. Mätserier: {'; '.join(dict.fromkeys(series_labels))}.{note}"
+
+
 def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawInput], csvs: dict[str, bytes],
                    base: str, state: ScriptState, started: datetime, ended: datetime) -> str:
     stamp = ended.strftime("%Y%m%dT%H%M%SZ")
@@ -532,9 +583,14 @@ def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawIn
             "    a sosa:Procedure , prov:Plan ;",
             f"    rdfs:label {_lang(t['title'], 'sv')} ;",
             f"    rdfs:comment {_lang(t['testable_claim'], 'sv')} ;",
-            f"    dct:description {_lang(method_text(definitions["rules"], len(runs), t.get("note"), definitions.get("changes", [])), 'sv')} .",
+            f"    dct:description {_lang(method_text(definitions["rules"], len(runs), t.get("note"), definitions.get("changes", [])), 'sv')} ;",
+            f"    :operationalisation {_lang(operationalisation(t, [definitions['series'][v.series]['label'] for v in (run.main, run.history) if v]), 'sv')} .",
         ]
         raw = raws[definitions["series"][run.main.series]["dataset"]]
+        variants = all_variants(run)
+        for v in variants:
+            if v.id == "historiskt":
+                v.label = f"Historiskt: {definitions['series'][v.series]['place'].capitalize()}, alla år"
         slug = f"own-test-{t['id']}"
         out += [
             "",
@@ -543,18 +599,18 @@ def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawIn
             f"    dct:title {_lang('Egen prövning: ' + t['title'] + ', år för år', 'sv')} ;",
             f"    dct:description {_lang('En tabell per variant: värde, normalvärde och utfall för varje år.', 'sv')} ;",
             "    dct:publisher agent:vaderlore ;",
-            "    dct:license " + _join([_iri(x, base) for x in raw.licences]) + " ;",
+            "    dct:license " + _join(sorted({_iri(x, base) for v in variants for x in raws[definitions["series"][v.series]["dataset"]].licences})) + " ;",
             f"    dcat:landingPage dataset:{slug} ;",
-            "    :creditText " + _join([_lang(str(x), x.language) for x in raw.credits]) + " ;",
+            "    :creditText " + _join(sorted({_lang(str(x), x.language) for v in variants for x in raws[definitions["series"][v.series]["dataset"]].credits})) + " ;",
             "    :processingNote " + _lang(
                 "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. "
                 "Rådata är oförändrade.", "sv") + " ;",
             "    prov:wasDerivedFrom " + _join(sorted({
-                _iri(raws[definitions["series"][v.series]["dataset"]].dataset, base) for v in run.variants})) + " ;",
+                _iri(raws[definitions["series"][v.series]["dataset"]].dataset, base) for v in variants})) + " ;",
             f"    prov:wasGeneratedBy {run_id} ;",
-            "    dcat:distribution " + _join([f"dataset:{slug}-{v.id}-csv" for v in run.variants]) + " .",
+            "    dcat:distribution " + _join([f"dataset:{slug}-{v.id}-csv" for v in variants]) + " .",
         ]
-        for v in run.variants:
+        for v in variants:
             name = csv_name(t["id"], v.id)
             path = f"{DERIVED_SUBDIR.as_posix()}/{CSV_SUBDIR}/{name}"
             out += [
@@ -568,20 +624,24 @@ def results_turtle(runs: list[TestRun], definitions: dict, raws: dict[str, RawIn
                 f"    :localPath {_typed(path, 'anyURI')} ;",
                 f"    spdx:checksum {_checksum(hashlib.sha256(csvs[name]).hexdigest())} .",
             ]
-        results = [(v.id, v.label, v.series, v.summary) for v in run.variants]
-        results += [("period-early", f"Till och med {definitions['rules']['early_to']}", run.main.series, run.early),
-                    ("period-late", f"Från {definitions['rules']['late_from']}", run.main.series, run.late)]
+        results = [(v.id, v.label, v.series, v.summary) for v in variants]
+        periods = (run.history or run.main).series
+        if min(run.early.n, run.late.n) >= definitions["rules"].get("min_years", 0):
+            results += [("period-early", f"Till och med {definitions['rules']['early_to']}", periods, run.early),
+                        ("period-late", f"Från {definitions['rules']['late_from']}", periods, run.late)]
         for variant_id, label, series_key, s in results:
             series = definitions["series"][series_key]
             source = raws[series["dataset"]]
             name = slug if variant_id == "main" else f"{slug}-{variant_id}"
             observed = CF_PRECIPITATION if series["variable"] == "precipitation" else CF_AIR_TEMPERATURE
             extra = []
-            if variant_id == "main":
-                extra = [
-                    f"    :correctedPValue {_decimal(run.p_corrected, 6)} ;",
-                    f"    :periodPValue {_decimal(run.period_p, 6)} ;",
-                    f"    :correctedPeriodPValue {_decimal(run.period_p_corrected, 6)} ;",
+            if variant_id in ("main", "historiskt"):
+                corrected = run.p_corrected if variant_id == "main" else run.p_history
+                extra = [f"    :correctedPValue {_decimal(corrected, 6)} ;"]
+                if variant_id == ("historiskt" if run.history else "main"):
+                    extra += [f"    :periodPValue {_decimal(run.period_p, 6)} ;",
+                              f"    :correctedPeriodPValue {_decimal(run.period_p_corrected, 6)} ;"]
+                extra += [
                     f"    :testsRun {_typed(str(len(runs)), 'integer')} ;",
                     f"    prov:wasDerivedFrom {_iri(source.dataset, base)} , dataset:{slug} ;",
                 ]
@@ -665,7 +725,7 @@ def run_owntests(root: Path = REPO_ROOT, definitions_path: Path = DEFINITIONS, r
     daily, raws = load_daily(definitions, descriptions, base, root)
     runs = run_tests(definitions, daily)
 
-    csvs = {csv_name(r.definition["id"], v.id): csv_bytes(v.rows) for r in runs for v in r.variants}
+    csvs = {csv_name(r.definition["id"], v.id): csv_bytes(v.rows) for r in runs for v in all_variants(r)}
     state = state or script_state()
     if january:
         rules = tomllib.loads(january[0].read_text(encoding="utf-8"))

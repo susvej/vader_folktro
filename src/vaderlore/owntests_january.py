@@ -677,7 +677,8 @@ def results_turtle(runs: list[Run], definitions: dict, raws: dict[str, RawInput]
             "    a sosa:Procedure , prov:Plan ;",
             f"    rdfs:label {_lang(t['title'], 'sv')} ;",
             f"    rdfs:comment {_lang(t['testable_claim'], 'sv')} ;",
-            f"    dct:description {_lang(method_text(t, definitions, len(runs)), 'sv')} .",
+            f"    dct:description {_lang(method_text(t, definitions, len(runs)), 'sv')} ;",
+            f"    :operationalisation {_lang(o.operationalisation(t, [definitions['series'][k]['label'] for x in (run.today, run.history) for k in x.series]), 'sv')} .",
         ]
         used = {raw(k).dataset: raw(k) for x in results for k in x.series}
         sources = sorted(_iri(d, base) for d in used)

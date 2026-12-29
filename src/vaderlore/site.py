@@ -79,6 +79,10 @@ LICENCE_LABELS = {
     "rightsstatements.org/vocab/NoC-NC/1.0": "Ej upphovsrättsskyddad – endast icke-kommersiell användning (NoC-NC 1.0)",
 }
 
+# The country a historical result speaks of, by the series it was read from.
+COUNTRY_OF = {"Uppsala": "Sverige", "Stockholm": "Sverige", "Potsdam": "Tyskland (Potsdam)",
+              "mellersta England": "England", "Mellersta england": "England", "England och Wales": "England"}
+
 LANGUAGE_NAMES = {
     "sv": "svenska", "en": "engelska", "da": "danska", "no": "norska", "nb": "norska",
     "nn": "nynorska", "fi": "finska", "de": "tyska", "fr": "franska", "la": "latin",
@@ -560,6 +564,66 @@ class Site:
 
     # our own tests (FR-TST-07, NFR-RIG-01)
 
+    def tested_sections(self, verdict: Node) -> str:
+        """For a saying tested with two verdicts: how it was made measurable, whether it holds
+        today and whether it held historically, and the other ways of counting (story 4.7)."""
+        g, v = self.g, self.v
+        history = self.historical_of(verdict)
+        result = g.value(verdict, v.supportedBy)
+        test, procedure = g.value(result, v.testId), g.value(result, SOSA.usedProcedure)
+        saying = g.value(None, v.hasTruthVerdict, verdict)
+        others = sorted((n for n in g.subjects(v.testId, test)
+                         if str(g.value(n, v.testVariant)) not in ("main", "historiskt")
+                         and not str(g.value(n, v.testVariant)).startswith("period-")),
+                        key=lambda n: str(g.value(n, v.testVariant)))
+
+        def name(node: Node) -> str:
+            return label(g, node).split(": ", 1)[-1]
+
+        def years(node: Node) -> str:
+            span = g.value(node, SOSA.phenomenonTime)
+            return "–".join(str(g.value(g.value(span, p), TIME.inXSDDate))[:4]
+                            for p in (TIME.hasBeginning, TIME.hasEnd))
+
+        def points(x: float) -> str:
+            return f"{x:+.0f}".replace("-", "−")
+
+        def other(node: Node) -> str:
+            low, high = (float(g.value(node, p).toPython()) for p in (v.intervalLow, v.intervalHigh))
+            d = float(g.value(g.value(node, SOSA.hasResult), QUDT.numericValue).toPython())
+            found = "samband" if low > 0 else "samband åt motsatt håll" if high < 0 else "inget säkert samband"
+            return (f"{e(name(node))} ({years(node)}): {found} – {points(d)} procentenheter "
+                    f"(95 % intervall {points(low)} till {points(high)})")
+
+        def answer(x: Node) -> str:
+            conditions = [text(c) for c in _swedish(g, x, v.hasCondition)]
+            return (f"<p><strong>{self.label(g.value(x, v.hasVerdictValue))}</strong></p>\n" + self.dl([
+                ("Vår analys", " ".join(text(c) for c in _swedish(g, x, v.hasTruthComment))),
+                ("Osäkerhet", " ".join(text(u) for u in _swedish(g, x, v.uncertainty))),
+                ("Villkor", self.ul(conditions) if conditions else ""),
+                ("Granskning", self.review_status(x)),
+                ("Vår prövning", self.test_link(x)),
+            ]))
+
+        historical = g.value(history, v.supportedBy)
+        where = name(historical).removesuffix(", alla år")
+        where = COUNTRY_OF.get(where, where)
+        literal = " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))
+        how = self.dl([
+            ("Avgör bedömningen", literal),
+            ("Det vi mäter", " ".join(text(x) for x in _swedish(g, procedure, v.operationalisation))),
+            ("Andra sätt", self.ul([e(name(n)) for n in others]) if others else ""),
+        ])
+        out = (self.section("Sätt att operationalisera", how)
+               + self.section("Stämmer det i dag i Sverige?", answer(verdict))
+               + self.section(f"Stämde det historiskt i {where}?",
+                              f'<p class="meta">{years(historical)}</p>\n' + answer(history)))
+        if others:
+            out += self.section("Andra sätt att räkna",
+                                "<p>Sidoresultat på den historiska serien. De avgör inte bedömningen.</p>\n"
+                                + self.ul([other(n) for n in others]))
+        return out
+
     def historical_of(self, verdict: Node) -> Node | None:
         """Our historical verdict on the saying whose verdict for today is ``verdict``."""
         saying = self.g.value(None, self.v.hasTruthVerdict, verdict)
@@ -691,18 +755,9 @@ class Site:
             ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
         ])
         definitions = "tests-january.toml" if test.startswith("jan-") else "tests.toml"
-        history = self.historical_of(verdict)
-        history_section = ""
-        if history is not None:
-            history_section = self.section("Historiskt", self.dl([
-                ("Vår analys", " ".join(text(c) for c in _swedish(g, history, v.hasTruthComment))),
-                ("Osäkerhet", " ".join(text(u) for u in _swedish(g, history, v.uncertainty))),
-                ("Villkor", self.ul([text(c) for c in _swedish(g, history, v.hasCondition)])),
-            ]))
         body = (f"<h1>Vår prövning: {e(title)}</h1>\n"
                 + self.our_heading(verdict, self.label(value))
-                + verdict_rows
-                + history_section
+                + (self.tested_sections(verdict) if self.historical_of(verdict) is not None else verdict_rows)
                 + self.section("Vad vi prövade", self.claims(saying))
                 + self.section("Metod", "".join(
                     f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description)))
@@ -759,10 +814,13 @@ class Site:
         agree (FR-TST-11, FR-TST-12), Ordagrant and Testbart (FR-TST-05), and a line on
         assessed variants."""
         verdicts = sorted(verdicts_of(self.g, saying, self.base), key=self._verdict_order)
-        inner = self.claims(saying) + self.ul([self.verdict_html(x) for x in verdicts]) + self.assessed_variants(saying)
+        tested = next((x for x in verdicts if self.is_ours(x) and self.historical_of(x) is not None), None)
+        listed = [x for x in verdicts if x != tested]
+        inner = self.claims(saying) + self.ul([self.verdict_html(x) for x in listed]) + self.assessed_variants(saying)
         if not verdicts:
             inner += self.via_motif(saying) or self.no_prior_work(saying)
-        return self.section("Bedömningar", inner)
+        before = self.tested_sections(tested) if tested is not None else ""
+        return before + self.section("Andra bedömningar" if tested is not None and listed else "Bedömningar", inner)
 
     def via_motif(self, saying: Node) -> str:
         """The verdicts of the assessed variants as prior work, each with its saying, marked

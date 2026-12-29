@@ -343,6 +343,13 @@
     rdfs:label "urvalsstorlek"@sv , "sample size"@en ;
     rdfs:comment "How many values (for example years with a value) a derived result is based on."@en .
 
+:operationalisation
+    a owl:DatatypeProperty ;
+    rdfs:domain sosa:Procedure ;
+    rdfs:range rdf:langString ;
+    rdfs:label "sätt att operationalisera"@sv , "operationalisation"@en ;
+    rdfs:comment "What a test reads in place of the saying's words: sign, outcome, series and stand-ins. Story 4.7."@en .
+
 :testId
     a owl:DatatypeProperty ;
     rdfs:domain sosa:Observation ;
