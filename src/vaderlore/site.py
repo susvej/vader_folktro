@@ -564,7 +564,7 @@ class Site:
 
     # our own tests (FR-TST-07, NFR-RIG-01)
 
-    def tested_sections(self, verdict: Node) -> str:
+    def tested_sections(self, verdict: Node, on_test_page: bool = False) -> str:
         """For a saying tested with two verdicts: how it was made measurable, whether it holds
         today and whether it held historically, and the other ways of counting (story 4.7)."""
         g, v = self.g, self.v
@@ -597,20 +597,18 @@ class Site:
 
         def answer(x: Node) -> str:
             conditions = [text(c) for c in _swedish(g, x, v.hasCondition)]
-            return (f"<p><strong>{self.label(g.value(x, v.hasVerdictValue))}</strong></p>\n" + self.dl([
+            return (f"<p><strong>Vår bedömning: {self.label(g.value(x, v.hasVerdictValue))}</strong></p>\n" + self.dl([
                 ("Vår analys", " ".join(text(c) for c in _swedish(g, x, v.hasTruthComment))),
                 ("Osäkerhet", " ".join(text(u) for u in _swedish(g, x, v.uncertainty))),
                 ("Villkor", self.ul(conditions) if conditions else ""),
                 ("Granskning", self.review_status(x)),
-                ("Vår prövning", self.test_link(x)),
+                ("Vår prövning", "" if on_test_page else self.test_link(x)),
             ]))
 
         historical = g.value(history, v.supportedBy)
-        where = name(historical).removesuffix(", alla år")
+        where = label(g, historical).split(": ")[-1].removesuffix(", alla år")
         where = COUNTRY_OF.get(where, where)
-        literal = " ".join(text(x) for x in _swedish(g, saying, v.testableClaim))
-        how = self.dl([
-            ("Avgör bedömningen", literal),
+        how = self.claims(saying) + self.dl([
             ("Det vi mäter", " ".join(text(x) for x in _swedish(g, procedure, v.operationalisation))),
             ("Andra sätt", self.ul([e(name(n)) for n in others]) if others else ""),
         ])
@@ -757,8 +755,9 @@ class Site:
         definitions = "tests-january.toml" if test.startswith("jan-") else "tests.toml"
         body = (f"<h1>Vår prövning: {e(title)}</h1>\n"
                 + self.our_heading(verdict, self.label(value))
-                + (self.tested_sections(verdict) if self.historical_of(verdict) is not None else verdict_rows)
-                + self.section("Vad vi prövade", self.claims(saying))
+                + (f"<p>Ordspråket: {self.link(saying)}</p>\n" + self.tested_sections(verdict, on_test_page=True)
+                   if self.historical_of(verdict) is not None
+                   else verdict_rows + self.section("Vad vi prövade", self.claims(saying)))
                 + self.section("Metod", "".join(
                     f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description)))
                 + self.section("Resultat", self.test_results(test))
@@ -816,7 +815,8 @@ class Site:
         verdicts = sorted(verdicts_of(self.g, saying, self.base), key=self._verdict_order)
         tested = next((x for x in verdicts if self.is_ours(x) and self.historical_of(x) is not None), None)
         listed = [x for x in verdicts if x != tested]
-        inner = self.claims(saying) + self.ul([self.verdict_html(x) for x in listed]) + self.assessed_variants(saying)
+        inner = (("" if tested is not None else self.claims(saying))
+                 + self.ul([self.verdict_html(x) for x in listed]) + self.assessed_variants(saying))
         if not verdicts:
             inner += self.via_motif(saying) or self.no_prior_work(saying)
         before = self.tested_sections(tested) if tested is not None else ""

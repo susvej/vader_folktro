@@ -43,6 +43,9 @@ def page(site: Path, saying: str) -> str:
 
 
 def verdicts_block(content: str) -> str:
+    """The verdicts of a saying page; for a tested saying from how it was operationalised."""
+    if "<h2>Sätt att operationalisera</h2>" in content:
+        return content[content.index("<h2>Sätt att operationalisera</h2>"):content.index("<h2>Belägg</h2>")]
     start = content.index("<h2>Bedömningar</h2>")
     return content[start:content.index("</section>", start)]
 
