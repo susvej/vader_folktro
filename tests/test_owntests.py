@@ -222,11 +222,11 @@ def test_an_undecided_saying_names_the_clear_side_results_and_claims_no_agreemen
     assert "varken håller med eller säger emot" in site.saying_page(site.tested()["jan-04"][2])
 
 
-def test_petri_stol_is_decided_on_22_february_and_says_it_was_changed(real_graph):
+def test_petri_stol_is_decided_on_22_february_and_explains_why(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
     saying = site.tested()["jan-18"][2]
     page = site.saying_page(saying)
-    for part in ("Efter att ha sett resultaten bytte vi till 22 februari", "wetter.de", "18 januari"):
+    for part in ("Därför prövar vi 22 februari", "wetter.de", "18 januari"):
         assert part in page, part
     assert "22 februari var en frostdag" in site.test_page("jan-18")
     assert "Petri stol har firats på två dagar" in site.test_page("jan-18")
