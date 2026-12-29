@@ -214,6 +214,14 @@ def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
     assert "Open Government Licence" in site.test_page("jan-04").split("Våra tabeller, år för år (")[1].split("):")[0]
 
 
+def test_an_undecided_saying_names_the_clear_side_results_and_claims_no_agreement(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    page = site.saying_page(site.tested()["jan-18"][2])
+    assert "Med andra val syns ett samband: 22 februari i stället för 18 januari (Stockholm 1941–" in page
+    assert "Uppsala från 1722" in page and "varken håller med eller säger emot" in page
+    assert "Håller delvis med" not in page and "motsatt håll" in site.test_page("jan-25")
+
+
 def test_the_method_text_shows_the_note_and_any_change_of_rules():
     plain = o.method_text(RULES, 4)
     assert "Ändrat" not in plain and "Holms metod" in plain

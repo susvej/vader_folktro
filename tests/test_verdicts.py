@@ -317,7 +317,10 @@ def test_every_ours_record_rests_on_its_external_verdicts_with_agreement(real_gr
         for key in r["rests_on"]:
             ext = iri(real_graph, f"verdict/{r['saying']}-{key.lower()}")
             assert (ours, PROV.wasDerivedFrom, ext) in g
-            assert (ours, agreement[externals[key]["agreement"]], ext) in g
+            if externals[key]["agreement"] is None:  # we could not decide: no link either way
+                assert not any((ours, p, ext) in g for p in agreement.values())
+            else:
+                assert (ours, agreement[externals[key]["agreement"]], ext) in g
 
 
 # --- The importer ------------------------------------------------------------------------------

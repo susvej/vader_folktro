@@ -494,7 +494,10 @@ def read_own_tests(input_path: Path) -> list[dict]:
     return tests
 
 
-def _agreement(ours: str, external: str) -> str:
+def _agreement(ours: str, external: str) -> str | None:
+    """``None``: we could not decide and the source did, so we neither agree nor disagree."""
+    if ours == "kan-ej-avgoras" and external != ours:
+        return None
     if ours == external:
         return "agrees"
     return "disagrees" if {ours, external} == {"stammer", "stammer-inte"} else "partly"
@@ -543,6 +546,8 @@ def saying_turtle(saying: str, externals: list[dict], ours: dict | None, survey:
     agreement: dict[str, list[str]] = {}
     for r, ext in zip(externals, ext_iris):
         if ours is None and r.get("confirmed_by"):
+            continue
+        if ours and ours.get("result") and _agreement(ours["value"], r.get("value")) is None:
             continue
         if r.get("agreement") not in AGREEMENT:
             raise ImportError_(f"{r['key']}: agreement {r.get('agreement')!r} must be one of {sorted(AGREEMENT)}")

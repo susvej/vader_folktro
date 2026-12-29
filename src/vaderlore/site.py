@@ -466,6 +466,10 @@ class Site:
             for ours in g.subjects(v[local], external):
                 if ours in same and self.is_ours(ours):
                     return words
+        value = g.value(external, v.hasVerdictValue)
+        undecided = URIRef(self.base + "verdict-value/kan-ej-avgoras")
+        if value != undecided and any(self.is_ours(x) and g.value(x, v.hasVerdictValue) == undecided for x in same):
+            return "vi kan inte avgöra, så vi varken håller med eller säger emot"
         return ""
 
     def review_status(self, verdict: Node) -> str:

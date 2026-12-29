@@ -441,6 +441,25 @@ def comment_text(test: dict, result: Result, corrected: float, value: str, place
     return text
 
 
+def clear_variants(result: Result, variants: list[Result], places: dict[str, str]) -> str:
+    """When the deciding result shows nothing certain (its interval holds zero) but another
+    choice does, every such variant is named with its numbers (owner, 2026-12-29)."""
+    s = result.summary
+    if s is None or not s.low <= 0 <= s.high:
+        return ""
+    out = ""
+    for words, keep in (("ett samband", lambda v: v.low > 0),
+                        ("ett samband åt motsatt håll mot vad ordspråket säger", lambda v: v.high < 0)):
+        found = [f"{x.label} ({places[x.id]} {x.summary.first_year}–{x.summary.last_year}: "
+                 f"{o.points(x.summary.d)} procentenheter, 95 % intervall {o.points(x.summary.low)} till "
+                 f"{o.points(x.summary.high)})" for x in variants if x.summary and keep(x.summary)]
+        if found:
+            out += f" Med andra val syns {words}: " + "; ".join(found) + "."
+    if out:
+        out += " Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test."
+    return out
+
+
 def uncertainty_text(result: Result, place: str, tests_run: int, variants: list[Result], note: str = "") -> str:
     """``note``: what stands in for something the data lack; the verdict says which."""
     s = result.summary
@@ -483,6 +502,7 @@ def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[
     for run in runs:
         t = run.definition
         today_place, history_place = _place(definitions, run.today), _place(definitions, run.history)
+        places = {v.id: _place(definitions, v) for v in run.variants}
         today = comment_text(t, run.today, run.p_today, run.today_value, today_place, rules)
         if run.today.summary and run.today.summary.n < rules["min_years_today"]:
             today = (f"Ingen bedömning för i dag: bara {run.today.summary.n} år från {rules['today_from']}, minst "
@@ -503,10 +523,12 @@ def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[
             "id": t["id"], "saying": t["saying"], "value": run.today_value, "drafted": drafted,
             "literal_claim": t["literal_claim"], "testable_claim": t["testable_claim"],
             "result": f"own-test-{t['id']}", "comment": today,
-            "uncertainty": uncertainty_text(run.today, today_place, len(runs), [], t.get("note", "")), "conditions": [],
+            "uncertainty": uncertainty_text(run.today, today_place, len(runs), [], t.get("note", ""))
+            + clear_variants(run.today, run.variants, places), "conditions": [],
             "history": {
                 "value": run.history_value, "result": f"own-test-{t['id']}-historiskt", "comment": history,
-                "uncertainty": uncertainty_text(run.history, history_place, len(runs), run.variants, t.get("note", "")),
+                "uncertainty": uncertainty_text(run.history, history_place, len(runs), run.variants, t.get("note", ""))
+                + clear_variants(run.history, run.variants, places),
                 "conditions": conditions,
             },
         })
