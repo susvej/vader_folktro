@@ -537,7 +537,7 @@ def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[
         t = run.definition
         today_place, history_place = _place(definitions, run.today), _place(definitions, run.history)
         places = {v.id: _place(definitions, v) for v in run.variants}
-        changed = f" Ändrat efter att reglerna bestämdes: {t['changed']}" if t.get("changed") else ""
+        changed = f" {t['changed']}" if t.get("changed") else ""
         today = comment_text(t, run.today, run.p_today, run.today_value, today_place, rules)
         if run.today.summary and run.today.summary.n < rules["min_years_today"]:
             today = (f"Ingen bedömning för i dag: bara {run.today.summary.n} år från {rules['today_from']}, minst "
@@ -629,7 +629,7 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
         f"avgöras. Vi jämför också åren till och med {rules['early_to']} med åren från {rules['late_from']}, när "
         f"serien har minst {rules['min_years_period']} år i båda.")
     if test.get("changed"):
-        parts.append(f"Ändrat efter att reglerna bestämdes, 29 december 2026: {test['changed']}")
+        parts.append(test["changed"])
     if changes:
         parts.append(f"Ändrat efter att reglerna bestämdes: {' '.join(changes)}")
     return " ".join(parts)

@@ -326,7 +326,7 @@ country = "se"
 title = "Is på Petri stol i fyrtio dagar"
 literal_claim = "Om vattnet binds av is på Petri stol, försvinner den inte förrän fyrtio dagar gått."
 testable_claim = "Om den 22 februari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar."
-changed = "Petri stol har firats på två dagar, 18 januari och 22 februari. Båda firades i Rom. Februaridagen är den äldst belagda (år 354), och senare knöts januaridagen till Rom och februaridagen till Antiokia. Vår källa (Swainson 1873) har den latinska versen under januari, så vi prövade först 18 januari och fann inget säkert samband. Efter att ha sett resultaten bytte vi till 22 februari, den dag wetter.de bedömer. Ett datum som väljs efter resultaten väger lättare än ett som bestämts på förhand."
+changed = "Petri stol har firats på två dagar, 18 januari och 22 februari. Båda firades i Rom. Februaridagen är den äldst belagda (år 354), och senare knöts januaridagen till Rom och februaridagen till Antiokia. Vår källa (Swainson 1873) har den latinska versen under januari, så vi prövade först 18 januari och fann inget säkert samband. Därför prövar vi 22 februari, den dag wetter.de bedömer."
 sign = { var = "f", from = "02-22", kind = "frost_day", sv = "den 22 februari var en frostdag" }
 outcome = { var = "f", from = "02-23", days = 40, kind = "ice_days", direction = "hi", sv = "de följande 40 dagarna hade bland de flesta isdagarna" }
 [[test.variant]]

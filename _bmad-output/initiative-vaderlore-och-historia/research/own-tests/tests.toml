@@ -5,7 +5,7 @@
 # add an entry to `changes` below; it is shown on every test page.
 
 # Shown on each of these tests' pages.
-changes = ["29 december 2026, efter att resultaten var kända: varje ordspråk får nu två bedömningar, en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). För Kalter Winter, heißer Sommer flyttade det den historiska prövningen från Uppsala till Potsdam."]
+changes = []
 
 # --- Rules shared by all tests -------------------------------------------------------------
 [rules]

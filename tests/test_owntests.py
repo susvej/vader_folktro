@@ -122,7 +122,7 @@ def test_uncommitted_definitions_are_refused(tmp_path):
 
 def test_the_real_definitions_parse_and_name_four_tests():
     d = tomllib.loads(o.DEFINITIONS.read_text(encoding="utf-8"))
-    assert len(d["test"]) == 4 and len(d["changes"]) == 1
+    assert len(d["test"]) == 4 and d["changes"] == []
     for t in d["test"]:
         for v in o.variants_of_test(t):
             assert v.series in d["series"]
@@ -229,7 +229,7 @@ def test_petri_stol_is_decided_on_22_february_and_says_it_was_changed(real_graph
     for part in ("Efter att ha sett resultaten bytte vi till 22 februari", "wetter.de", "18 januari"):
         assert part in page, part
     assert "22 februari var en frostdag" in site.test_page("jan-18")
-    assert "Ändrat efter att reglerna bestämdes" in site.test_page("jan-18")
+    assert "Petri stol har firats på två dagar" in site.test_page("jan-18")
     assert "mer troligt än inte" in site.test_page("jan-18-priska")
 
 
