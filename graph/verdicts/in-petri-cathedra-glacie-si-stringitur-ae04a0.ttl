@@ -34,12 +34,11 @@ verdict:in-petri-cathedra-glacie-si-stringitur-ae04a0-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −2 till +42 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −2 till +42 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Med andra val syns ett samband: 22 februari i stället för 18 januari (Stockholm 1941–2026: +35 procentenheter, 95 % intervall +14 till +48); Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: +24 procentenheter, 95 % intervall +13 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test."@sv ;
     :hasTruthComment "Vi räknade 66 år (1961–2026, Stockholm). När den 18 januari var en frostdag (46 år) gällde det att de följande 40 dagarna hade bland de flesta isdagarna i 43 procent av åren, annars i 20 procent. Skillnaden är +23 procentenheter (95 % intervall −2 till +42), p = 0,096, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom verdict:in-petri-cathedra-glacie-si-stringitur-ae04a0-s46-in-petri-cathedra-glacie-si-stringitur-ae04a0-g9 ,
         result:own-test-jan-18 ;
-    :supportedBy result:own-test-jan-18 ;
-    :partlyAgreesWith verdict:in-petri-cathedra-glacie-si-stringitur-ae04a0-s46-in-petri-cathedra-glacie-si-stringitur-ae04a0-g9 .
+    :supportedBy result:own-test-jan-18 .
 
 
 # Our historical verdict, from all years where the saying was said (story 4.7). Lists and
@@ -51,7 +50,7 @@ verdict:in-petri-cathedra-glacie-si-stringitur-ae04a0-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −4 till +37 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −4 till +37 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Med andra val syns ett samband: 22 februari i stället för 18 januari (Stockholm 1941–2026: +35 procentenheter, 95 % intervall +14 till +48); Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: +24 procentenheter, 95 % intervall +13 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test."@sv ;
     :hasTruthComment "Vi räknade 86 år (1941–2026, Stockholm). När den 18 januari var en frostdag (63 år) gällde det att de följande 40 dagarna hade bland de flesta isdagarna i 41 procent av åren, annars i 22 procent. Skillnaden är +20 procentenheter (95 % intervall −4 till +37), p = 0,129, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961."@sv ;
     prov:wasDerivedFrom result:own-test-jan-18-historiskt ;
     :supportedBy result:own-test-jan-18-historiskt .

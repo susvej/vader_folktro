@@ -33,7 +33,7 @@ verdict:sadant-vader-det-var-under-nyarsnyet-74818e-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −33 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen."@sv ;
+    :uncertainty "Intervallet för skillnaden är −33 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen. Med andra val syns ett samband: Regn vid nymånen, regn minst två av de tre följande (Uppsala 1836–2026: +21 procentenheter, 95 % intervall +7 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När januaris första nymånedag var bland de varmaste (22 år) gällde det att de tre följande nymånedagarna i medel blev bland de varmaste i 27 procent av åren, annars i 40 procent. Skillnaden är −12 procentenheter (95 % intervall −33 till +12), p = 0,416, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-11 ;
     :supportedBy result:own-test-jan-11 .
@@ -48,7 +48,7 @@ verdict:sadant-vader-det-var-under-nyarsnyet-74818e-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −13 till +9 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen."@sv ;
+    :uncertainty "Intervallet för skillnaden är −13 till +9 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen. Med andra val syns ett samband: Regn vid nymånen, regn minst två av de tre följande (Uppsala 1836–2026: +21 procentenheter, 95 % intervall +7 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test."@sv ;
     :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När januaris första nymånedag var bland de varmaste (109 år) gällde det att de tre följande nymånedagarna i medel blev bland de varmaste i 33 procent av åren, annars i 35 procent. Skillnaden är −2 procentenheter (95 % intervall −13 till +9), p = 0,801, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-11-historiskt ;
     :supportedBy result:own-test-jan-11-historiskt .

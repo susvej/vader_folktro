@@ -104,13 +104,13 @@
    "testable_claim": "Om det är bland de varmaste vid januaris första nymåne blir det oftare bland de varmaste vid de tre följande nymånarna.",
    "result": "own-test-jan-11",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När januaris första nymånedag var bland de varmaste (22 år) gällde det att de tre följande nymånedagarna i medel blev bland de varmaste i 27 procent av åren, annars i 40 procent. Skillnaden är −12 procentenheter (95 % intervall −33 till +12), p = 0,416, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-   "uncertainty": "Intervallet för skillnaden är −33 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen.",
+   "uncertainty": "Intervallet för skillnaden är −33 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen. Med andra val syns ett samband: Regn vid nymånen, regn minst två av de tre följande (Uppsala 1836–2026: +21 procentenheter, 95 % intervall +7 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
    "conditions": [],
    "history": {
     "value": "stammer-inte",
     "result": "own-test-jan-11-historiskt",
     "comment": "Vi räknade 304 år (1722–2025, Uppsala). När januaris första nymånedag var bland de varmaste (109 år) gällde det att de tre följande nymånedagarna i medel blev bland de varmaste i 33 procent av åren, annars i 35 procent. Skillnaden är −2 procentenheter (95 % intervall −13 till +9), p = 0,801, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-    "uncertainty": "Intervallet för skillnaden är −13 till +9 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen.",
+    "uncertainty": "Intervallet för skillnaden är −13 till +9 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen. Med andra val syns ett samband: Regn vid nymånen, regn minst två av de tre följande (Uppsala 1836–2026: +21 procentenheter, 95 % intervall +7 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
     "conditions": []
    }
   },
@@ -148,7 +148,7 @@
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-15-historiskt",
     "comment": "Vi räknade 133 år (1893–2025, Potsdam). När den 15 januari var bland de varmaste (46 år) gällde det att februari och mars blev bland de kallaste i 30 procent av åren, annars i 32 procent. Skillnaden är −2 procentenheter (95 % intervall −17 till +15), p = 1,000, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −17 till +15 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag.",
+    "uncertainty": "Intervallet för skillnaden är −17 till +15 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag. Med andra val syns ett samband åt motsatt håll mot vad ordspråket säger: Gamla stilens datum (elva dagar senare) (Potsdam 1893–2025: −17 procentenheter, 95 % intervall −31 till 0). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
     "conditions": []
    }
   },
@@ -199,13 +199,13 @@
    "testable_claim": "Om den 18 januari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar.",
    "result": "own-test-jan-18",
    "comment": "Vi räknade 66 år (1961–2026, Stockholm). När den 18 januari var en frostdag (46 år) gällde det att de följande 40 dagarna hade bland de flesta isdagarna i 43 procent av åren, annars i 20 procent. Skillnaden är +23 procentenheter (95 % intervall −2 till +42), p = 0,096, och skillnaden kan vara slump.",
-   "uncertainty": "Intervallet för skillnaden är −2 till +42 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −2 till +42 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Med andra val syns ett samband: 22 februari i stället för 18 januari (Stockholm 1941–2026: +35 procentenheter, 95 % intervall +14 till +48); Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: +24 procentenheter, 95 % intervall +13 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
    "conditions": [],
    "history": {
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-18-historiskt",
     "comment": "Vi räknade 86 år (1941–2026, Stockholm). När den 18 januari var en frostdag (63 år) gällde det att de följande 40 dagarna hade bland de flesta isdagarna i 41 procent av åren, annars i 22 procent. Skillnaden är +20 procentenheter (95 % intervall −4 till +37), p = 0,129, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −4 till +37 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −4 till +37 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Med andra val syns ett samband: 22 februari i stället för 18 januari (Stockholm 1941–2026: +35 procentenheter, 95 % intervall +14 till +48); Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: +24 procentenheter, 95 % intervall +13 till +33). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
     "conditions": []
    }
   },
@@ -256,13 +256,13 @@
    "testable_claim": "Om den 17 januari är en frostdag blir det oftare tö den 25 januari än annars.",
    "result": "own-test-jan-25",
    "comment": "Vi räknade 66 år (1961–2026, Stockholm). När den 17 januari var en frostdag (40 år) gällde det att det var tö den 25 januari i 52 procent av åren, annars i 62 procent. Skillnaden är −9 procentenheter (95 % intervall −31 till +15), p = 0,613, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-   "uncertainty": "Intervallet för skillnaden är −31 till +15 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −31 till +15 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Med andra val syns ett samband åt motsatt håll mot vad ordspråket säger: Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: −19 procentenheter, 95 % intervall −31 till −7); Gamla stilens datum (elva dagar senare) (Potsdam 1893–2025: −21 procentenheter, 95 % intervall −31 till −7). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
    "conditions": [],
    "history": {
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-25-historiskt",
     "comment": "Vi räknade 133 år (1893–2025, Potsdam). När den 17 januari var en frostdag (89 år) gällde det att det var tö den 25 januari i 74 procent av åren, annars i 75 procent. Skillnaden är −1 procentenheter (95 % intervall −15 till +16), p = 1,000, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −15 till +16 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −15 till +16 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Med andra val syns ett samband åt motsatt håll mot vad ordspråket säger: Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: −19 procentenheter, 95 % intervall −31 till −7); Gamla stilens datum (elva dagar senare) (Potsdam 1893–2025: −21 procentenheter, 95 % intervall −31 till −7). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
     "conditions": []
    }
   },

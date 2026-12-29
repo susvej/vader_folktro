@@ -38,8 +38,7 @@ verdict:om-det-fros-pa-vid-knut-d40024-vaderlore
     :hasTruthComment "Vi räknade 66 år (1961–2026, Stockholm). När alla dagar 13 januari–1 februari var isdagar (1 år) gällde det att vårens sista frostdag kom sent i 0 procent av åren, annars i 35 procent. Skillnaden är −35 procentenheter (95 % intervall −48 till +45), p = 1,000, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom verdict:om-det-fros-pa-vid-knut-d40024-s46-om-det-fros-pa-vid-knut-d40024-g9 ,
         result:own-test-jan-13 ;
-    :supportedBy result:own-test-jan-13 ;
-    :partlyAgreesWith verdict:om-det-fros-pa-vid-knut-d40024-s46-om-det-fros-pa-vid-knut-d40024-g9 .
+    :supportedBy result:own-test-jan-13 .
 
 
 # Our historical verdict, from all years where the saying was said (story 4.7). Lists and
