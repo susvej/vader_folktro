@@ -441,10 +441,12 @@ def comment_text(test: dict, result: Result, corrected: float, value: str, place
     return text
 
 
-def uncertainty_text(result: Result, place: str, tests_run: int, variants: list[Result]) -> str:
+def uncertainty_text(result: Result, place: str, tests_run: int, variants: list[Result], note: str = "") -> str:
+    """``note``: what stands in for something the data lack; the verdict says which."""
     s = result.summary
+    after = f" {note}" if note else ""
     if s is None:
-        return f"Underlaget räcker inte för någon siffra. {tests_run} januariordspråk har prövats."
+        return f"Underlaget räcker inte för någon siffra. {tests_run} januariordspråk har prövats.{after}"
     text = (f"Intervallet för skillnaden är {o.points(s.low)} till {o.points(s.high)} procentenheter. "
             f"Prövningen gäller {place} och vår egen tolkning av ordspråket; {tests_run} januariordspråk har "
             "prövats.")
@@ -453,7 +455,7 @@ def uncertainty_text(result: Result, place: str, tests_run: int, variants: list[
     if weaker:
         text += (" Med andra val är skillnaden inte längre säker (intervallet innehåller noll): "
                  + "; ".join(weaker) + ".")
-    return text
+    return text + after
 
 
 def _place(definitions: dict, result: Result) -> str:
@@ -501,10 +503,10 @@ def results_json(runs: list[Run], definitions: dict, drafted: str, linked: list[
             "id": t["id"], "saying": t["saying"], "value": run.today_value, "drafted": drafted,
             "literal_claim": t["literal_claim"], "testable_claim": t["testable_claim"],
             "result": f"own-test-{t['id']}", "comment": today,
-            "uncertainty": uncertainty_text(run.today, today_place, len(runs), []), "conditions": [],
+            "uncertainty": uncertainty_text(run.today, today_place, len(runs), [], t.get("note", "")), "conditions": [],
             "history": {
                 "value": run.history_value, "result": f"own-test-{t['id']}-historiskt", "comment": history,
-                "uncertainty": uncertainty_text(run.history, history_place, len(runs), run.variants),
+                "uncertainty": uncertainty_text(run.history, history_place, len(runs), run.variants, t.get("note", "")),
                 "conditions": conditions,
             },
         })
@@ -518,7 +520,8 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
     kinds = {c.get("kind") for c in conds if c}
     comma = lambda x: f"{x:g}".replace(".", ",").replace("-", "−")  # noqa: E731
     parts = [test["note"]] if test.get("note") else []
-    parts.append("För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena.")
+    found = "utfallet" if "compare" in test else "tecknet och utfallet"
+    parts.append(f"För varje år räknade vi fram {found} ur dygnsvärdena.")
     if any(c and "direction" in c for c in conds):
         parts.append(
             f"Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de "

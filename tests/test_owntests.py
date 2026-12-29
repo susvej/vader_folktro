@@ -202,6 +202,18 @@ def test_a_january_page_shows_today_first_and_history_directly_under(real_graph)
     assert 'href="/test/jan-04"' in page
 
 
+def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    day19 = site.test_page("jan-19")
+    assert "Uppehåll dagarna runt omkring" in day19 and "Utfall med tecknet" not in day19
+    assert "räknade vi fram utfallet" in day19
+    assert "Utfall med tecknet" in site.test_page("jan-18")
+    mole = site.answer(site.tested()["jan-16"][2])
+    assert mole.index("Vår bedömning i dag:") < mole.index("Historiskt (Potsdam") < mole.index("<dl")
+    assert "Vi har inga uppgifter om mullvadar." in mole
+    assert "Open Government Licence" in site.test_page("jan-04").split("Våra tabeller, år för år (")[1].split("):")[0]
+
+
 def test_the_method_text_shows_the_note_and_any_change_of_rules():
     plain = o.method_text(RULES, 4)
     assert "Ändrat" not in plain and "Holms metod" in plain

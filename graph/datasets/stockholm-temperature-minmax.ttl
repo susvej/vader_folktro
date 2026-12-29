@@ -1,5 +1,8 @@
 # Stockholm daily minimum and maximum from 1941, SMHI open data, parameters 19 and 20,
 # stations 98210 (to 2024-03-31) and 98230 (after), corrected archive, zipped together.
+# The zip is ours. Its four members, each byte for byte, were downloaded from
+# https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/{19,20}/station/{98210,98230}/period/corrected-archive/data.csv
+# so there is no dcat:downloadURL for the zip itself.
 # The file stays a file (data/raw/, A-05); only its description is in the graph. To refresh:
 # download again, update the distribution below and rerun (see data/README.md).
 
@@ -32,7 +35,6 @@ dataset:stockholm-temperature-minmax-2026-12-29
     dct:title "SMHI öppna data: lägsta och högsta temperatur per dygn, Stockholm, från 1941 (nedladdad 2026-12-29)"@sv ,
         "SMHI open data: daily minimum and maximum temperature, Stockholm, from 1941 (downloaded 2026-12-29)"@en ;
     dcat:accessURL <https://www.smhi.se/data/hitta-data-for-en-plats/ladda-ner-vaderobservationer/> ;
-    dcat:downloadURL <https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/19/station/98210/period/corrected-archive/data.csv> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/application/zip> ;
     dcat:version "2026-12-29"^^xsd:token ;
     :downloadedOn "2026-12-29"^^xsd:date ;

@@ -614,8 +614,10 @@ class Site:
             variant = str(g.value(node, v.testVariant))
             return (variant != "main", variant.startswith("period-"), variant != "historiskt", variant)
 
-        rows = ""
+        rows, no_sign = "", True
         for node in sorted(g.subjects(v.testId, g.value(self.tested()[test][0], v.testId)), key=order):
+            # A test with a sign always has years without it; a test without one has the sign every year.
+            no_sign = no_sign and number(node, v.signYears) == number(node, v.sampleSize)
             years = g.value(node, SOSA.phenomenonTime)
             begin, end = (str(g.value(g.value(years, p), TIME.inXSDDate))[:4]
                           for p in (TIME.hasBeginning, TIME.hasEnd))
@@ -635,6 +637,8 @@ class Site:
             rows += f'<tr><th scope="row">{e(name)}</th>' + "".join(f"<td>{e(c)}</td>" for c in cells) + "</tr>\n"
         heads = ("Prövning", "Period", "År", "År med tecknet", "Utfall med tecknet", "Utfall utan tecknet",
                  "Skillnad, procentenheter", "95 % intervall", "p", "Utelämnade år")
+        if no_sign:
+            heads = (*heads[:3], "År jämförda", "Uppehåll på dagen", "Uppehåll dagarna runt omkring", *heads[6:])
         return ('<div class="table-scroll">\n<table>\n<thead><tr>'
                 + "".join(f'<th scope="col">{e(h)}</th>' for h in heads)
                 + f"</tr></thead>\n<tbody>\n{rows}</tbody>\n</table>\n</div>\n")
@@ -661,7 +665,7 @@ class Site:
         for table in derived:
             links = [f'<a href="/{e(path)}" download>{e(path.rsplit("/", 1)[-1])}</a>'
                      for path in self.table_paths(table)]
-            out += ("<p>Våra tabeller, år för år (CC BY 4.0): " + ", ".join(links) + ".</p>\n")
+            out += f"<p>Våra tabeller, år för år ({self.licences(table)}): " + ", ".join(links) + ".</p>\n"
         return out
 
     def table_paths(self, table: Node) -> list[str]:
@@ -1075,7 +1079,7 @@ class Site:
             value_html = self.label(value) if value is not None else "Bedömning"
             conditions = [("Villkor", " ".join(text(c) for c in _swedish(g, verdict, v.hasCondition)))]
             if self.is_ours(verdict):
-                lines.append(f"<p><strong>Vår bedömning: {value_html}</strong></p>\n" + self.dl(conditions + [
+                lines.append(self.our_heading(verdict, value_html) + self.dl(conditions + [
                     ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
                     ("Granskning", self.review_status(verdict)),
                 ]))
