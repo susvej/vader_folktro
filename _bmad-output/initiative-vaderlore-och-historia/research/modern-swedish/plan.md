@@ -114,3 +114,15 @@ Branch `story/3-10-modern-swedish-all`. `tools/modern-swedish/full.py` (Gemini, 
   `full-owner-list.md`.
 - Explanations are not checked against the sources one by one, and plant and animal names mostly
   not against a reference.
+
+## 2026-12-29: proofreading
+
+Branch `fix/3-10-proofread`. `tools/modern-swedish/verify.py` lets Gemini flag errors; the fixes are in
+`verify-fixes.json`, which `full_build.py` applies (the owner's `full-corrections.json` wins over it).
+
+- Trial on the 160 checked sayings: Flash found 1 of 4 known translation errors, Pro 0, a fresh Claude
+  agent 1. Counting the errors the tools found, at least 11 of 160 (about 7%) were wrong, not 2.5%.
+- Flash on all: 2,855 checked, 125 flagged (335,529 tokens in, 1,053,611 out). Claude judged each;
+  95 sayings changed.
+- A second pass by a fresh Claude agent on the 134 sayings before 1800: 11 reported, 9 applied.
+- 103 sayings changed in all (some in both passes). Errors remain; no person has checked the texts.
