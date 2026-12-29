@@ -33,7 +33,7 @@ verdict:spielt-die-muck-um-habakuk-der-890d28-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −53 till −14 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −53 till −14 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När den 15 januari var bland de varmaste (22 år) gällde det att februari och mars blev bland de kallaste i 9 procent av åren, annars i 47 procent. Skillnaden är −37 procentenheter (95 % intervall −53 till −14), p = 0,002, även efter korrektion för att vi har gjort flera test. Det här är första delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari). I Sverige i dag går det tvärtom: efter en mild 15 januari blev februari och mars mer sällan bland de kallaste. I Potsdam sedan 1893 syns ingen tydlig skillnad."@sv ;
     prov:wasDerivedFrom result:own-test-jan-15 ;
     :supportedBy result:own-test-jan-15 .
@@ -48,7 +48,7 @@ verdict:spielt-die-muck-um-habakuk-der-890d28-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −17 till +15 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −17 till +15 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag."@sv ;
     :hasTruthComment "Vi räknade 133 år (1893–2025, Potsdam). När den 15 januari var bland de varmaste (46 år) gällde det att februari och mars blev bland de kallaste i 30 procent av åren, annars i 32 procent. Skillnaden är −2 procentenheter (95 % intervall −17 till +15), p = 1,000, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961."@sv ;
     prov:wasDerivedFrom result:own-test-jan-15-historiskt ;
     :supportedBy result:own-test-jan-15-historiskt .

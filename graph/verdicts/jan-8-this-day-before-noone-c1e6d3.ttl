@@ -33,7 +33,7 @@ verdict:jan-8-this-day-before-noone-c1e6d3-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −38 till +8 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −38 till +8 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När den 8 januari var bland de varmaste (23 år) gällde det att maj och juni blev bland de varmaste i 30 procent av åren, annars i 48 procent. Skillnaden är −17 procentenheter (95 % intervall −38 till +8), p = 0,200, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-08 ;
     :supportedBy result:own-test-jan-08 .
@@ -48,7 +48,7 @@ verdict:jan-8-this-day-before-noone-c1e6d3-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −14 till +11 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −14 till +11 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn."@sv ;
     :hasTruthComment "Vi räknade 255 år (1772–2026, mellersta England). När den 8 januari var bland de varmaste (85 år) gällde det att maj och juni blev bland de varmaste i 35 procent av åren, annars i 37 procent. Skillnaden är −2 procentenheter (95 % intervall −14 till +11), p = 0,890, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-08-historiskt ;
     :supportedBy result:own-test-jan-08-historiskt .

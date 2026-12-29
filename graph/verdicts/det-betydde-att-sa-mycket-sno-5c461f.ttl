@@ -33,7 +33,7 @@ verdict:det-betydde-att-sa-mycket-sno-5c461f-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −21 till +25 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −21 till +25 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När det kom bland de största snömängderna 1 december–5 januari (23 år) gällde det att det kom bland de största snömängderna 6 januari–31 mars i 35 procent av åren, annars i 33 procent. Skillnaden är +1 procentenheter (95 % intervall −21 till +25), p = 1,000, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom result:own-test-jan-06 ;
     :supportedBy result:own-test-jan-06 .
@@ -48,7 +48,7 @@ verdict:det-betydde-att-sa-mycket-sno-5c461f-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −1 till +28 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −1 till +28 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll."@sv ;
     :hasTruthComment "Vi räknade 189 år (1837–2025, Uppsala). När det kom bland de största snömängderna 1 december–5 januari (68 år) gällde det att det kom bland de största snömängderna 6 januari–31 mars i 44 procent av åren, annars i 31 procent. Skillnaden är +14 procentenheter (95 % intervall −1 till +28), p = 0,081, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom result:own-test-jan-06-historiskt ;
     :supportedBy result:own-test-jan-06-historiskt .

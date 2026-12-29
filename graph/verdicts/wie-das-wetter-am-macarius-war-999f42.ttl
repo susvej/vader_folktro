@@ -34,7 +34,7 @@ verdict:wie-das-wetter-am-macarius-war-999f42-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −36 till +10 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −36 till +10 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När det regnade den 2 januari (38 år) gällde det att september fick bland de största regnmängderna i 34 procent av åren, annars i 48 procent. Skillnaden är −14 procentenheter (95 % intervall −36 till +10), p = 0,309, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom verdict:wie-das-wetter-am-macarius-war-999f42-s46-wie-das-wetter-am-macarius-war-999f42-g9 ,
         result:own-test-jan-02 ;
@@ -51,7 +51,7 @@ verdict:wie-das-wetter-am-macarius-war-999f42-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −5 till +27 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −5 till +27 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn."@sv ;
     :hasTruthComment "Vi räknade 133 år (1893–2025, Potsdam). När det regnade den 2 januari (84 år) gällde det att september fick bland de största regnmängderna i 40 procent av åren, annars i 29 procent. Skillnaden är +12 procentenheter (95 % intervall −5 till +27), p = 0,193, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961."@sv ;
     prov:wasDerivedFrom result:own-test-jan-02-historiskt ;
     :supportedBy result:own-test-jan-02-historiskt .

@@ -75,3 +75,6 @@
 - source_plan: tickets/epic-testing-and-verdicts/tickets/story-a-handful-of-sayings-are-tested-on-historical-series-with-method-and-provenance-plan.md
   summary: A person's approval (reviewed_by) of our verdict on a tested saying does not reach the graph.
   evidence: apply_own_tests replaces the ours record with the test result, which has no reviewed_by. No tested saying has an approval today. An approval must be tied to the text it approved (quick review, 2026-12-27).
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-the-testable-january-sayings-are-tested-on-historical-series-plan.md`
+  summary: Our "Kan ej avgöras" counts as "partly agrees" with any external verdict, and on Petri stol the external verdict is about 22 February, not 18 January.
+  evidence: import_verdicts._agreement derives the link from the two values alone; graph/verdicts/in-petri-cathedra-glacie-si-stringitur-ae04a0.ttl carries it.

@@ -9,13 +9,13 @@
    "testable_claim": "Om det regnar både 1 och 2 januari blir augusti–september oftare bland de blötaste än efter andra årsskiften.",
    "result": "own-test-jan-01",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det regnade både 1 och 2 januari (25 år) gällde det att augusti och september fick bland de största regnmängderna i 36 procent av åren, annars i 38 procent. Skillnaden är −2 procentenheter (95 % intervall −24 till +22), p = 1,000, och skillnaden kan vara slump.",
-   "uncertainty": "Intervallet för skillnaden är −24 till +22 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −24 till +22 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga.",
    "conditions": [],
    "history": {
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-01-historiskt",
     "comment": "Vi räknade 190 år (1836–2025, Uppsala). När det regnade både 1 och 2 januari (72 år) gällde det att augusti och september fick bland de största regnmängderna i 39 procent av åren, annars i 34 procent. Skillnaden är +5 procentenheter (95 % intervall −9 till +19), p = 0,534, och skillnaden kan vara slump.",
-    "uncertainty": "Intervallet för skillnaden är −9 till +19 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −9 till +19 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga.",
     "conditions": []
    }
   },
@@ -28,13 +28,13 @@
    "testable_claim": "Om det regnar den 2 januari blir september oftare bland de blötaste än efter andra år.",
    "result": "own-test-jan-02",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det regnade den 2 januari (38 år) gällde det att september fick bland de största regnmängderna i 34 procent av åren, annars i 48 procent. Skillnaden är −14 procentenheter (95 % intervall −36 till +10), p = 0,309, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-   "uncertainty": "Intervallet för skillnaden är −36 till +10 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −36 till +10 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn.",
    "conditions": [],
    "history": {
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-02-historiskt",
     "comment": "Vi räknade 133 år (1893–2025, Potsdam). När det regnade den 2 januari (84 år) gällde det att september fick bland de största regnmängderna i 40 procent av åren, annars i 29 procent. Skillnaden är +12 procentenheter (95 % intervall −5 till +27), p = 0,193, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −5 till +27 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −5 till +27 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn.",
     "conditions": []
    }
   },
@@ -66,13 +66,13 @@
    "testable_claim": "Om det har kommit mycket snö före trettondagen kommer det oftare mycket snö också efter den.",
    "result": "own-test-jan-06",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det kom bland de största snömängderna 1 december–5 januari (23 år) gällde det att det kom bland de största snömängderna 6 januari–31 mars i 35 procent av åren, annars i 33 procent. Skillnaden är +1 procentenheter (95 % intervall −21 till +25), p = 1,000, och skillnaden kan vara slump.",
-   "uncertainty": "Intervallet för skillnaden är −21 till +25 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −21 till +25 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll.",
    "conditions": [],
    "history": {
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-06-historiskt",
     "comment": "Vi räknade 189 år (1837–2025, Uppsala). När det kom bland de största snömängderna 1 december–5 januari (68 år) gällde det att det kom bland de största snömängderna 6 januari–31 mars i 44 procent av åren, annars i 31 procent. Skillnaden är +14 procentenheter (95 % intervall −1 till +28), p = 0,081, och skillnaden kan vara slump.",
-    "uncertainty": "Intervallet för skillnaden är −1 till +28 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −1 till +28 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll.",
     "conditions": []
    }
   },
@@ -85,13 +85,13 @@
    "testable_claim": "Om den 8 januari är bland de varmaste blir maj–juni oftare bland de varmaste än annars.",
    "result": "own-test-jan-08",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När den 8 januari var bland de varmaste (23 år) gällde det att maj och juni blev bland de varmaste i 30 procent av åren, annars i 48 procent. Skillnaden är −17 procentenheter (95 % intervall −38 till +8), p = 0,200, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-   "uncertainty": "Intervallet för skillnaden är −38 till +8 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −38 till +8 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn.",
    "conditions": [],
    "history": {
     "value": "stammer-inte",
     "result": "own-test-jan-08-historiskt",
     "comment": "Vi räknade 255 år (1772–2026, mellersta England). När den 8 januari var bland de varmaste (85 år) gällde det att maj och juni blev bland de varmaste i 35 procent av åren, annars i 37 procent. Skillnaden är −2 procentenheter (95 % intervall −14 till +11), p = 0,890, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-    "uncertainty": "Intervallet för skillnaden är −14 till +11 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −14 till +11 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn.",
     "conditions": []
    }
   },
@@ -104,13 +104,13 @@
    "testable_claim": "Om det är bland de varmaste vid januaris första nymåne blir det oftare bland de varmaste vid de tre följande nymånarna.",
    "result": "own-test-jan-11",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När januaris första nymånedag var bland de varmaste (22 år) gällde det att de tre följande nymånedagarna i medel blev bland de varmaste i 27 procent av åren, annars i 40 procent. Skillnaden är −12 procentenheter (95 % intervall −33 till +12), p = 0,416, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-   "uncertainty": "Intervallet för skillnaden är −33 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −33 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen.",
    "conditions": [],
    "history": {
     "value": "stammer-inte",
     "result": "own-test-jan-11-historiskt",
     "comment": "Vi räknade 304 år (1722–2025, Uppsala). När januaris första nymånedag var bland de varmaste (109 år) gällde det att de tre följande nymånedagarna i medel blev bland de varmaste i 33 procent av åren, annars i 35 procent. Skillnaden är −2 procentenheter (95 % intervall −13 till +9), p = 0,801, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-    "uncertainty": "Intervallet för skillnaden är −13 till +9 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −13 till +9 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi prövar vädret på själva nymånedagen.",
     "conditions": []
    }
   },
@@ -142,13 +142,13 @@
    "testable_claim": "Om den 15 januari är bland de varmaste blir februari–mars oftare bland de kallaste än annars.",
    "result": "own-test-jan-15",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När den 15 januari var bland de varmaste (22 år) gällde det att februari och mars blev bland de kallaste i 9 procent av åren, annars i 47 procent. Skillnaden är −37 procentenheter (95 % intervall −53 till −14), p = 0,002, även efter korrektion för att vi har gjort flera test. Det här är första delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari). I Sverige i dag går det tvärtom: efter en mild 15 januari blev februari och mars mer sällan bland de kallaste. I Potsdam sedan 1893 syns ingen tydlig skillnad.",
-   "uncertainty": "Intervallet för skillnaden är −53 till −14 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −53 till −14 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag.",
    "conditions": [],
    "history": {
     "value": "kan-ej-avgoras",
     "result": "own-test-jan-15-historiskt",
     "comment": "Vi räknade 133 år (1893–2025, Potsdam). När den 15 januari var bland de varmaste (46 år) gällde det att februari och mars blev bland de kallaste i 30 procent av åren, annars i 32 procent. Skillnaden är −2 procentenheter (95 % intervall −17 till +15), p = 1,000, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −17 till +15 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −17 till +15 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag.",
     "conditions": []
    }
   },
@@ -161,13 +161,13 @@
    "testable_claim": "Om januari är bland de varmaste börjar våren oftare sent än efter andra januarimånader.",
    "result": "own-test-jan-16",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När januari var bland de varmaste (25 år) gällde det att våren började sent i 16 procent av åren, annars i 40 procent. Skillnaden är −24 procentenheter (95 % intervall −42 till −1), p = 0,055, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Andra delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari). Inte heller här kommer någon återbetalning: efter en mild januari började våren inte oftare sent, varken i Sverige i dag eller i Potsdam förr. Skillnaden pekar åt motsatt håll, men den kan vara slump.",
-   "uncertainty": "Intervallet för skillnaden är −42 till −1 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −42 till −1 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mullvadar. Mullhögar i januari tolkas som en mild januari.",
    "conditions": [],
    "history": {
     "value": "stammer-inte",
     "result": "own-test-jan-16-historiskt",
     "comment": "Vi räknade 133 år (1893–2025, Potsdam). När januari var bland de varmaste (47 år) gällde det att våren började sent i 26 procent av åren, annars i 38 procent. Skillnaden är −13 procentenheter (95 % intervall −28 till +4), p = 0,180, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −28 till +4 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −28 till +4 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om mullvadar. Mullhögar i januari tolkas som en mild januari.",
     "conditions": []
    }
   },
@@ -180,13 +180,13 @@
    "testable_claim": "Om januari är bland de varmaste blir den kallaste dagen i februari–mars oftare bland de kallaste än efter andra januarimånader.",
    "result": "own-test-jan-17",
    "comment": "Vi räknade 65 år (1961–2025, Uppsala). När januari var bland de varmaste (25 år) gällde det att den kallaste dagen i februari–mars var bland de kallaste i 8 procent av åren, annars i 42 procent. Skillnaden är −34 procentenheter (95 % intervall −51 till −13), p = 0,004, men inte efter korrektion för att vi har gjort flera test. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Tredje delen, och summan: inget av de tre januariorden får stöd för att en mild vinter betalas tillbaka. I Sverige sedan 1961 pekar alla tre åt motsatt håll, alltså att kölden kom mer sällan efter mildvädret. I Potsdam sedan 1893 pekar de två orden om hela januari åt samma håll, medan en enskild mild 15 januari varken gjorde till eller från.",
-   "uncertainty": "Intervallet för skillnaden är −51 till −13 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −51 till −13 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme.",
    "conditions": [],
    "history": {
     "value": "stammer-inte",
     "result": "own-test-jan-17-historiskt",
     "comment": "Vi räknade 133 år (1893–2025, Potsdam). När januari var bland de varmaste (47 år) gällde det att den kallaste dagen i februari–mars var bland de kallaste i 15 procent av åren, annars i 38 procent. Skillnaden är −23 procentenheter (95 % intervall −36 till −8), p = 0,005, men inte efter korrektion för att vi har gjort flera test. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
-    "uncertainty": "Intervallet för skillnaden är −36 till −8 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −36 till −8 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme.",
     "conditions": []
    }
   },
@@ -218,13 +218,13 @@
    "testable_claim": "Den 19 januari är det oftare uppehåll än dagarna runt omkring (16–18 och 20–22 januari).",
    "result": "own-test-jan-19",
    "comment": "Vi räknade 66 år (1961–2026, Uppsala). Den 19 januari var det uppehåll i 42 procent av åren, dagarna runt omkring i 51 procent. Skillnaden är −9 procentenheter (95 % intervall −20 till +3), p = 0,177, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-   "uncertainty": "Intervallet för skillnaden är −20 till +3 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+   "uncertainty": "Intervallet för skillnaden är −20 till +3 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol.",
    "conditions": [],
    "history": {
     "value": "stammer-inte",
     "result": "own-test-jan-19-historiskt",
     "comment": "Vi räknade 191 år (1836–2026, Uppsala). Den 19 januari var det uppehåll i 44 procent av åren, dagarna runt omkring i 50 procent. Skillnaden är −6 procentenheter (95 % intervall −13 till +1), p = 0,129, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
-    "uncertainty": "Intervallet för skillnaden är −13 till +1 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats.",
+    "uncertainty": "Intervallet för skillnaden är −13 till +1 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol.",
     "conditions": []
    }
   },

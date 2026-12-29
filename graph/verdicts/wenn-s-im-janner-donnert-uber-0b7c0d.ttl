@@ -33,7 +33,7 @@ verdict:wenn-s-im-janner-donnert-uber-0b7c0d-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −51 till −13 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −51 till −13 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När januari var bland de varmaste (25 år) gällde det att den kallaste dagen i februari–mars var bland de kallaste i 8 procent av åren, annars i 42 procent. Skillnaden är −34 procentenheter (95 % intervall −51 till −13), p = 0,004, men inte efter korrektion för att vi har gjort flera test. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Tredje delen, och summan: inget av de tre januariorden får stöd för att en mild vinter betalas tillbaka. I Sverige sedan 1961 pekar alla tre åt motsatt håll, alltså att kölden kom mer sällan efter mildvädret. I Potsdam sedan 1893 pekar de två orden om hela januari åt samma håll, medan en enskild mild 15 januari varken gjorde till eller från."@sv ;
     prov:wasDerivedFrom result:own-test-jan-17 ;
     :supportedBy result:own-test-jan-17 .
@@ -48,7 +48,7 @@ verdict:wenn-s-im-janner-donnert-uber-0b7c0d-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −36 till −8 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −36 till −8 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme."@sv ;
     :hasTruthComment "Vi räknade 133 år (1893–2025, Potsdam). När januari var bland de varmaste (47 år) gällde det att den kallaste dagen i februari–mars var bland de kallaste i 15 procent av åren, annars i 38 procent. Skillnaden är −23 procentenheter (95 % intervall −36 till −8), p = 0,005, men inte efter korrektion för att vi har gjort flera test. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961."@sv ;
     prov:wasDerivedFrom result:own-test-jan-17-historiskt ;
     :supportedBy result:own-test-jan-17-historiskt .

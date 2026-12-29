@@ -8,9 +8,9 @@ baseline_revision: '16d98b50bffdc5a6184a0717ee8c4efb6d02ddbc'
 route: full
 route_source: auto
 risk: high
-review: ''
-review_source: ''
-lenses_ran: []
+review: quick
+review_source: pinned
+lenses_ran: [quick]
 review_loop_iteration: 0
 context:
   - _bmad-output/initiative-vaderlore-och-historia/research/own-tests/january-test-design.md
@@ -142,3 +142,17 @@ Built 2026-12-29 by the main session (no subagents, no review yet). Rules commit
 - 2026-12-29 (owner): accepted: lists and badges show today's verdict; days 13 and 18 keep real frost (Stockholm, 1941-) with the Uppsala daily-mean version from 1722 shown beside it; day 25 uses Potsdam for "historically", with the same frost and thaw definitions.
 
 ## Review Triage Log
+
+Quick review, 2026-12-29 (one reviewer agent, generated data left out of its diff).
+
+| # | Finding | Verdict | Route and evidence |
+|---|---|---|---|
+| 1 | A sign that occurs in no year or every year stops the run instead of giving "Kan ej avgöras" | false | Rejected: not reachable. Counted years stay when data is added, and every result today has both groups (smallest: day 13, 1 of 66). The run fails loudly and writes nothing. |
+| 2 | Day 19 rows shown under "med tecknet" / "utan tecknet" | medium | Patched: that table names its columns for what they hold. |
+| 3 | Day 19 method text speaks of a sign | low | Patched. |
+| 4 | Stockholm zip has a downloadURL to one of its four files | medium | Patched: removed; the four URLs are in the dataset file and data/README.md. |
+| 5 | "Våra tabeller (CC BY 4.0)" differs from the licences in the graph | low | Patched: the page shows the table's licences. |
+| 6 | The stand-in (mosquitoes, moles, thunder, cloud, snow depth) is named only under Metod | medium | Patched: the note is part of each verdict's uncertainty text. |
+| 7 | Start page shows today's verdict without the historical one | medium | Patched: the reveal is a full verdict block, not a list or badge, so the history line goes directly under it. |
+| 8 | Petri stol: our 18 January "Kan ej avgöras" is linked as "partly agrees" with wetter.de, which concerns 22 February | low | Deferred: `_agreement` is unchanged by this story, and the earlier link had the same date difference. |
+
