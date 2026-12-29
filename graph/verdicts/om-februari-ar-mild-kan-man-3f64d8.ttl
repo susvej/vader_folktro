@@ -20,6 +20,7 @@
 
 saying:om-februari-ar-mild-kan-man-3f64d8
     :hasTruthVerdict verdict:om-februari-ar-mild-kan-man-3f64d8-vaderlore ;
+    :hasHistoricalVerdict verdict:om-februari-ar-mild-kan-man-3f64d8-vaderlore-historiskt ;
     :literalClaim "Om februari är mild, kan man vänta många frostnätter när våren kommer."@sv ;
     :testableClaim "Efter en februari som är varmare än normalt är mars oftare kallare än normalt än efter andra februarimånader."@sv .
 
@@ -31,8 +32,23 @@ verdict:om-februari-ar-mild-kan-man-3f64d8-vaderlore
     :hasBasis basis:own-test ;
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
-    dct:date "2026-12-27"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −48 till −27 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
-    :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När februari var varmare än normalt (167 år) gällde det att mars blev kallare än normalt i 28 procent av åren, annars i 66 procent. Skillnaden är −38 procentenheter (95 % intervall −48 till −27), p under 0,001, även efter korrektion för att vi har gjort flera test."@sv ;
+    dct:date "2026-12-29"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −51 till −7 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
+    :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När februari var varmare än normalt (37 år) gällde det att mars blev kallare än normalt i 30 procent av åren, annars i 61 procent. Skillnaden är −31 procentenheter (95 % intervall −51 till −7), p = 0,022, men inte efter korrektion för att vi har gjort flera test."@sv ;
     prov:wasDerivedFrom result:own-test-februari-mars ;
     :supportedBy result:own-test-februari-mars .
+
+
+# Our historical verdict, from all years where the saying was said (story 4.7). Lists and
+# badges show the verdict for today, above.
+verdict:om-februari-ar-mild-kan-man-3f64d8-vaderlore-historiskt
+    a :Verdict ;
+    :hasVerdictValue value:stammer-inte ;
+    :hasBasis basis:own-test ;
+    prov:wasAttributedTo agent:vaderlore ,
+        agent:claude ;
+    dct:date "2026-12-29"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −48 till −27 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
+    :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När februari var varmare än normalt (167 år) gällde det att mars blev kallare än normalt i 28 procent av åren, annars i 66 procent. Skillnaden är −38 procentenheter (95 % intervall −48 till −27), p under 0,001, även efter korrektion för att vi har gjort flera test."@sv ;
+    prov:wasDerivedFrom result:own-test-februari-mars-historiskt ;
+    :supportedBy result:own-test-februari-mars-historiskt .

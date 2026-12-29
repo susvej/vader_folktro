@@ -21,6 +21,7 @@
 saying:om-anders-braskar-jul-slaskar-och-107557
     :hasTruthVerdict verdict:om-anders-braskar-jul-slaskar-och-107557-vaderlore ,
         verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 ;
+    :hasHistoricalVerdict verdict:om-anders-braskar-jul-slaskar-och-107557-vaderlore-historiskt ;
     :literalClaim "Om det är kallt på Andersdagen (30 november) blir det slaskigt och milt till jul."@sv ;
     :testableClaim "Om den 30 november är kallare än normalt blir julen (24–26 december) oftare varmare än normalt än annars."@sv .
 
@@ -32,13 +33,28 @@ verdict:om-anders-braskar-jul-slaskar-och-107557-vaderlore
     :hasBasis basis:own-test ;
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
-    dct:date "2026-12-27"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −25 till −3 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Gamla stilens datum (elva dagar senare)."@sv ;
-    :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När den 30 november var kallare än normalt (134 år) gällde det att julen (24–26 december) blev varmare än normalt i 49 procent av åren, annars i 64 procent. Skillnaden är −14 procentenheter (95 % intervall −25 till −3), p = 0,014, även efter korrektion för att vi har gjort flera test."@sv ;
+    dct:date "2026-12-29"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −35 till +11 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
+    :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När den 30 november var kallare än normalt (30 år) gällde det att julen (24–26 december) blev varmare än normalt i 50 procent av åren, annars i 63 procent. Skillnaden är −13 procentenheter (95 % intervall −35 till +11), p = 0,326, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 ,
         result:own-test-anders ;
     :supportedBy result:own-test-anders ;
     :agreesWith verdict:om-anders-braskar-jul-slaskar-och-107557-a1-sv1 .
+
+
+# Our historical verdict, from all years where the saying was said (story 4.7). Lists and
+# badges show the verdict for today, above.
+verdict:om-anders-braskar-jul-slaskar-och-107557-vaderlore-historiskt
+    a :Verdict ;
+    :hasVerdictValue value:stammer-inte ;
+    :hasBasis basis:own-test ;
+    prov:wasAttributedTo agent:vaderlore ,
+        agent:claude ;
+    dct:date "2026-12-29"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −25 till −3 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Gamla stilens datum (elva dagar senare)."@sv ;
+    :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När den 30 november var kallare än normalt (134 år) gällde det att julen (24–26 december) blev varmare än normalt i 49 procent av åren, annars i 64 procent. Skillnaden är −14 procentenheter (95 % intervall −25 till −3), p = 0,014, även efter korrektion för att vi har gjort flera test."@sv ;
+    prov:wasDerivedFrom result:own-test-anders-historiskt ;
+    :supportedBy result:own-test-anders-historiskt .
 
 
 # External verdict: verdict-table row A1, work SV1 (basis in the table: data). The finding is paraphrased in our words.

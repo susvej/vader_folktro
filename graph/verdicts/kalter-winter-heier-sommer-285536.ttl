@@ -22,6 +22,7 @@ saying:kalter-winter-heier-sommer-285536
     :hasTruthVerdict verdict:kalter-winter-heier-sommer-285536-vaderlore ,
         verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
         verdict:kalter-winter-heier-sommer-285536-d4-sv3 ;
+    :hasHistoricalVerdict verdict:kalter-winter-heier-sommer-285536-vaderlore-historiskt ;
     :literalClaim "Efter en kall vinter kommer en het sommar."@sv ;
     :testableClaim "Efter en vinter (december–februari) som är kallare än normalt blir sommaren (juni–augusti) oftare varmare än normalt än efter andra vintrar."@sv .
 
@@ -29,19 +30,32 @@ saying:kalter-winter-heier-sommer-285536
 # Our verdict, from our own test on a historical series (FR-TST-07).
 verdict:kalter-winter-heier-sommer-285536-vaderlore
     a :Verdict ;
+    :hasVerdictValue value:kan-ej-avgoras ;
+    :hasBasis basis:own-test ;
+    prov:wasAttributedTo agent:vaderlore ,
+        agent:claude ;
+    dct:date "2026-12-29"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −15 till +32 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
+    :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När vintern var kallare än normalt (24 år) gällde det att sommaren blev varmare än normalt i 58 procent av åren, annars i 49 procent. Skillnaden är +10 procentenheter (95 % intervall −15 till +32), p = 0,608, och skillnaden kan vara slump."@sv ;
+    prov:wasDerivedFrom verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
+        verdict:kalter-winter-heier-sommer-285536-d4-sv3 ,
+        result:own-test-kall-vinter ;
+    :supportedBy result:own-test-kall-vinter .
+
+
+# Our historical verdict, from all years where the saying was said (story 4.7). Lists and
+# badges show the verdict for today, above.
+verdict:kalter-winter-heier-sommer-285536-vaderlore-historiskt
+    a :Verdict ;
     :hasVerdictValue value:stammer-inte ;
     :hasBasis basis:own-test ;
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
-    dct:date "2026-12-27"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −11 till +11 procentenheter. Ett test på en ort (Uppsala), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
-    :hasTruthComment "Vi räknade 303 år (1723–2025, Uppsala). När vintern var kallare än normalt (138 år) gällde det att sommaren blev varmare än normalt i 50 procent av åren, annars i 50 procent. Skillnaden är 0 procentenheter (95 % intervall −11 till +11), p = 1,000, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
-    prov:wasDerivedFrom verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
-        verdict:kalter-winter-heier-sommer-285536-d4-sv3 ,
-        result:own-test-kall-vinter ;
-    :supportedBy result:own-test-kall-vinter ;
-    :agreesWith verdict:kalter-winter-heier-sommer-285536-a3-sv1 ,
-        verdict:kalter-winter-heier-sommer-285536-d4-sv3 .
+    dct:date "2026-12-29"^^xsd:date ;
+    :uncertainty "Intervallet för skillnaden är −28 till +6 procentenheter. Ett test på en ort (Potsdam), med vår egen tolkning av ordspråket; 4 test har gjorts."@sv ;
+    :hasTruthComment "Vi räknade 132 år (1894–2025, Potsdam). När vintern var kallare än normalt (50 år) gällde det att sommaren blev varmare än normalt i 46 procent av åren, annars i 57 procent. Skillnaden är −11 procentenheter (95 % intervall −28 till +6), p = 0,215, och skillnaden kan vara slump."@sv ;
+    prov:wasDerivedFrom result:own-test-kall-vinter-historiskt ;
+    :supportedBy result:own-test-kall-vinter-historiskt .
 
 
 # External verdict: verdict-table row A3, work SV1 (basis in the table: data). The finding is paraphrased in our words.

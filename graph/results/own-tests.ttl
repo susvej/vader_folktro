@@ -25,39 +25,44 @@ script:vaderlore-owntests
     rdfs:label "vaderlore-owntests (src/vaderlore/owntests.py)"@en ;
     schema:codeRepository <https://github.com/susvej/vader_folktro> ;
     schema:version "0.1.0"^^xsd:token ;
-    :gitCommit "49fda2abdb91d7d51f159806b7c0bc22ec914571"^^xsd:token .
+    :gitCommit "b34d2bc85131ae1beb7ed6c788ed8b0a9e9f3e6c"^^xsd:token .
 
-run:own-tests-20261229T160430Z
+run:own-tests-20261229T162401Z
     a prov:Activity ;
-    rdfs:label "Körning av vaderlore-owntests 2026-12-29T16:04:30Z"@sv ;
+    rdfs:label "Körning av vaderlore-owntests 2026-12-29T16:24:01Z"@sv ;
     prov:used <https://example.org/vaderlore/dataset/uppsala-temperature-2026-01-09> ,
         <https://example.org/vaderlore/dataset/stockholm-temperature-2026-12-24> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520-2026-12-24> ,
+        <https://example.org/vaderlore/dataset/dwd-potsdam-daily-2026-12-29> ,
         script:vaderlore-owntests ;
     prov:wasAssociatedWith agent:vaderlore ;
-    prov:startedAtTime "2026-12-29T16:03:58Z"^^xsd:dateTime ;
-    prov:endedAtTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-29T16:23:34Z"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
     :uncommittedChanges "false"^^xsd:boolean .
 
 procedure:own-test-februari-mars
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Mild februari, kall mars"@sv ;
     rdfs:comment "Efter en februari som är varmare än normalt är mars oftare kallare än normalt än efter andra februarimånader."@sv ;
-    dct:description "Ordspråket talar om frostnätter när våren kommer. Vi prövar påståendet om en kall mars. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961."@sv .
+    dct:description "Ordspråket talar om frostnätter när våren kommer. Vi prövar påståendet om en kall mars. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades); de två slagen korrigeras var för sig. Ändrat efter att reglerna bestämdes: 29 december 2026, efter att resultaten var kända: varje ordspråk får nu två bedömningar, en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). För Kalter Winter, heißer Sommer flyttade det den historiska prövningen från Uppsala till Potsdam."@sv ;
+    :operationalisation "Tecken: februari var varmare än normalt. Utfall: mars blev kallare än normalt. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur. Ordspråket talar om frostnätter när våren kommer. Vi prövar påståendet om en kall mars."@sv .
 
 dataset:own-test-februari-mars
     a dcat:Dataset ;
     dct:title "Egen prövning: Mild februari, kall mars, år för år"@sv ;
     dct:description "En tabell per variant: värde, normalvärde och utfall för varje år."@sv ;
     dct:publisher agent:vaderlore ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ,
+        <https://opendatacommons.org/licenses/by/1-0/> ;
     dcat:landingPage dataset:own-test-februari-mars ;
-    :creditText "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
+    :creditText "Källa: Anders Moberg (2020), Stockholm Historical Weather Observations — Daily mean air temperatures since 1756, version 2, Bolin Centre Database, https://doi.org/10.17043/stockholm-historical-daily-temperature-2. Licens ODC-By. Från 2013: SMHI öppna data, station 98230 (Stockholm-Observatoriekullen A), licens CC BY 4.0."@sv ,
+        "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z ;
     dcat:distribution dataset:own-test-februari-mars-main-csv ,
+        dataset:own-test-februari-mars-historiskt-csv ,
         dataset:own-test-februari-mars-stockholm-csv ,
         dataset:own-test-februari-mars-mars-maj-csv .
 
@@ -68,6 +73,19 @@ dataset:own-test-februari-mars-main-csv
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
     dct:issued "2026-12-29"^^xsd:date ;
     :localPath "data/derived/own-tests/februari-mars.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "d7a05a700876c84a7e995de9075321d6fcfdcd8b177628483d25bf443873a659"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-februari-mars-historiskt-csv
+    a dcat:Distribution ;
+    dct:title "februari-mars-historiskt.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/februari-mars-historiskt.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/februari-mars-historiskt.csv"^^xsd:anyURI ;
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
@@ -102,9 +120,41 @@ dataset:own-test-februari-mars-mars-maj-csv
 
 result:own-test-februari-mars
     a sosa:Observation , prov:Entity ;
-    rdfs:label "Mild februari, kall mars: Huvudprövningen"@sv ;
+    rdfs:label "Mild februari, kall mars: I dag: Sverige från 1961"@sv ;
     :testId "februari-mars"^^xsd:token ;
     :testVariant "main"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:uppsala ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-februari-mars ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1961-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "65"^^xsd:integer ;
+    :signYears "37"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "29.7"^^xsd:decimal ;
+    :rateWithoutSign "60.7"^^xsd:decimal ;
+    :intervalLow "-50.9"^^xsd:decimal ;
+    :intervalHigh "-6.6"^^xsd:decimal ;
+    :pValue "0.022070"^^xsd:decimal ;
+    :correctedPValue "0.088280"^^xsd:decimal ;
+    :testsRun "4"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-februari-mars ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "-31.0"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
+
+result:own-test-februari-mars-historiskt
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Mild februari, kall mars: Historiskt: Uppsala, alla år"@sv ;
+    :testId "februari-mars"^^xsd:token ;
+    :testVariant "historiskt"^^xsd:token ;
     sosa:hasFeatureOfInterest place:uppsala ;
     sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
     sosa:usedProcedure procedure:own-test-februari-mars ;
@@ -131,8 +181,8 @@ result:own-test-februari-mars
         qudt:numericValue "-38.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-februari-mars-stockholm
     a sosa:Observation , prov:Entity ;
@@ -161,8 +211,8 @@ result:own-test-februari-mars-stockholm
         qudt:numericValue "-44.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-februari-mars-mars-maj
     a sosa:Observation , prov:Entity ;
@@ -191,8 +241,8 @@ result:own-test-februari-mars-mars-maj
         qudt:numericValue "-36.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-februari-mars-period-early
     a sosa:Observation , prov:Entity ;
@@ -221,8 +271,8 @@ result:own-test-februari-mars-period-early
         qudt:numericValue "-40.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-februari-mars-period-late
     a sosa:Observation , prov:Entity ;
@@ -251,14 +301,15 @@ result:own-test-februari-mars-period-late
         qudt:numericValue "-31.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 procedure:own-test-sjusovare
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Regn på sjusovaredagen, regn i sju veckor"@sv ;
     rdfs:comment "Om det regnar den 27 juli får de följande sju veckorna (28 juli–14 september) oftare fler regndagar än normalt än om det är uppehåll den 27 juli."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades); de två slagen korrigeras var för sig. Ändrat efter att reglerna bestämdes: 29 december 2026, efter att resultaten var kända: varje ordspråk får nu två bedömningar, en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). För Kalter Winter, heißer Sommer flyttade det den historiska prövningen från Uppsala till Potsdam."@sv ;
+    :operationalisation "Tecken: det regnade den 27 juli. Utfall: de sju följande veckorna fick fler regndagar än normalt. Mätserier: Uppsala, dygnsnederbörd (station 97520)."@sv .
 
 dataset:own-test-sjusovare
     a dcat:Dataset ;
@@ -270,8 +321,9 @@ dataset:own-test-sjusovare
     :creditText "Källa: SMHI öppna data, station 97520 Uppsala, nederbörd. Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z ;
     dcat:distribution dataset:own-test-sjusovare-main-csv ,
+        dataset:own-test-sjusovare-historiskt-csv ,
         dataset:own-test-sjusovare-juliansk-csv ,
         dataset:own-test-sjusovare-mangd-csv .
 
@@ -282,6 +334,19 @@ dataset:own-test-sjusovare-main-csv
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
     dct:issued "2026-12-29"^^xsd:date ;
     :localPath "data/derived/own-tests/sjusovare.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "071887d1b27e52d14e176c691b91da32b98f9f309b87eb3dc183cb0203518ec4"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-sjusovare-historiskt-csv
+    a dcat:Distribution ;
+    dct:title "sjusovare-historiskt.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/sjusovare-historiskt.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/sjusovare-historiskt.csv"^^xsd:anyURI ;
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
@@ -316,9 +381,41 @@ dataset:own-test-sjusovare-mangd-csv
 
 result:own-test-sjusovare
     a sosa:Observation , prov:Entity ;
-    rdfs:label "Regn på sjusovaredagen, regn i sju veckor: Huvudprövningen"@sv ;
+    rdfs:label "Regn på sjusovaredagen, regn i sju veckor: I dag: Sverige från 1961"@sv ;
     :testId "sjusovare"^^xsd:token ;
     :testVariant "main"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:uppsala ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0569/> ;
+    sosa:usedProcedure procedure:own-test-sjusovare ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1961-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "65"^^xsd:integer ;
+    :signYears "22"^^xsd:integer ;
+    :yearsLeftOut "1"^^xsd:integer ;
+    :rateWithSign "59.1"^^xsd:decimal ;
+    :rateWithoutSign "41.9"^^xsd:decimal ;
+    :intervalLow "-7.9"^^xsd:decimal ;
+    :intervalHigh "39.4"^^xsd:decimal ;
+    :pValue "0.203500"^^xsd:decimal ;
+    :correctedPValue "0.610500"^^xsd:decimal ;
+    :testsRun "4"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-sjusovare ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "17.2"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
+
+result:own-test-sjusovare-historiskt
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Regn på sjusovaredagen, regn i sju veckor: Historiskt: Uppsala, alla år"@sv ;
+    :testId "sjusovare"^^xsd:token ;
+    :testVariant "historiskt"^^xsd:token ;
     sosa:hasFeatureOfInterest place:uppsala ;
     sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0569/> ;
     sosa:usedProcedure procedure:own-test-sjusovare ;
@@ -345,8 +442,8 @@ result:own-test-sjusovare
         qudt:numericValue "23.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-sjusovare-juliansk
     a sosa:Observation , prov:Entity ;
@@ -375,8 +472,8 @@ result:own-test-sjusovare-juliansk
         qudt:numericValue "14.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-sjusovare-mangd
     a sosa:Observation , prov:Entity ;
@@ -405,8 +502,8 @@ result:own-test-sjusovare-mangd
         qudt:numericValue "10.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-sjusovare-period-early
     a sosa:Observation , prov:Entity ;
@@ -435,8 +532,8 @@ result:own-test-sjusovare-period-early
         qudt:numericValue "21.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-sjusovare-period-late
     a sosa:Observation , prov:Entity ;
@@ -465,28 +562,32 @@ result:own-test-sjusovare-period-late
         qudt:numericValue "17.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 procedure:own-test-anders
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Braskar Anders, slaskar julen"@sv ;
     rdfs:comment "Om den 30 november är kallare än normalt blir julen (24–26 december) oftare varmare än normalt än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades); de två slagen korrigeras var för sig. Ändrat efter att reglerna bestämdes: 29 december 2026, efter att resultaten var kända: varje ordspråk får nu två bedömningar, en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). För Kalter Winter, heißer Sommer flyttade det den historiska prövningen från Uppsala till Potsdam."@sv ;
+    :operationalisation "Tecken: den 30 november var kallare än normalt. Utfall: julen (24–26 december) blev varmare än normalt. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur."@sv .
 
 dataset:own-test-anders
     a dcat:Dataset ;
     dct:title "Egen prövning: Braskar Anders, slaskar julen, år för år"@sv ;
     dct:description "En tabell per variant: värde, normalvärde och utfall för varje år."@sv ;
     dct:publisher agent:vaderlore ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ,
+        <https://opendatacommons.org/licenses/by/1-0/> ;
     dcat:landingPage dataset:own-test-anders ;
-    :creditText "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
+    :creditText "Källa: Anders Moberg (2020), Stockholm Historical Weather Observations — Daily mean air temperatures since 1756, version 2, Bolin Centre Database, https://doi.org/10.17043/stockholm-historical-daily-temperature-2. Licens ODC-By. Från 2013: SMHI öppna data, station 98230 (Stockholm-Observatoriekullen A), licens CC BY 4.0."@sv ,
+        "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z ;
     dcat:distribution dataset:own-test-anders-main-csv ,
+        dataset:own-test-anders-historiskt-csv ,
         dataset:own-test-anders-stockholm-csv ,
         dataset:own-test-anders-juliansk-csv .
 
@@ -497,6 +598,19 @@ dataset:own-test-anders-main-csv
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
     dct:issued "2026-12-29"^^xsd:date ;
     :localPath "data/derived/own-tests/anders.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "92ae1f78eee3cedd588abdd8043d56f6a3d623b354ee3f9fe31624b139768b9c"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-anders-historiskt-csv
+    a dcat:Distribution ;
+    dct:title "anders-historiskt.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/anders-historiskt.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/anders-historiskt.csv"^^xsd:anyURI ;
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
@@ -531,9 +645,41 @@ dataset:own-test-anders-juliansk-csv
 
 result:own-test-anders
     a sosa:Observation , prov:Entity ;
-    rdfs:label "Braskar Anders, slaskar julen: Huvudprövningen"@sv ;
+    rdfs:label "Braskar Anders, slaskar julen: I dag: Sverige från 1961"@sv ;
     :testId "anders"^^xsd:token ;
     :testVariant "main"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:uppsala ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-anders ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1961-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "65"^^xsd:integer ;
+    :signYears "30"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "50.0"^^xsd:decimal ;
+    :rateWithoutSign "62.9"^^xsd:decimal ;
+    :intervalLow "-34.7"^^xsd:decimal ;
+    :intervalHigh "10.7"^^xsd:decimal ;
+    :pValue "0.325646"^^xsd:decimal ;
+    :correctedPValue "0.651293"^^xsd:decimal ;
+    :testsRun "4"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-anders ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "-12.9"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
+
+result:own-test-anders-historiskt
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Braskar Anders, slaskar julen: Historiskt: Uppsala, alla år"@sv ;
+    :testId "anders"^^xsd:token ;
+    :testVariant "historiskt"^^xsd:token ;
     sosa:hasFeatureOfInterest place:uppsala ;
     sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
     sosa:usedProcedure procedure:own-test-anders ;
@@ -560,8 +706,8 @@ result:own-test-anders
         qudt:numericValue "-14.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-anders-stockholm
     a sosa:Observation , prov:Entity ;
@@ -590,8 +736,8 @@ result:own-test-anders-stockholm
         qudt:numericValue "-18.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-anders-juliansk
     a sosa:Observation , prov:Entity ;
@@ -620,8 +766,8 @@ result:own-test-anders-juliansk
         qudt:numericValue "1.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-anders-period-early
     a sosa:Observation , prov:Entity ;
@@ -650,8 +796,8 @@ result:own-test-anders-period-early
         qudt:numericValue "-11.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-anders-period-late
     a sosa:Observation , prov:Entity ;
@@ -680,28 +826,34 @@ result:own-test-anders-period-late
         qudt:numericValue "-12.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 procedure:own-test-kall-vinter
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Kall vinter, varm sommar"@sv ;
     rdfs:comment "Efter en vinter (december–februari) som är kallare än normalt blir sommaren (juni–augusti) oftare varmare än normalt än efter andra vintrar."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Normalvärdet för ett år är medelvärdet av de 30 omgivande åren, utan året självt. Ett värde som är lika med normalvärdet räknas varken som över eller under. En regndag är ett dygn med minst 0,1 mm nederbörd. Ett år där någon dag saknas i en period lämnas utanför; inget fylls i. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), p-värdet kommer från Fishers exakta test, och eftersom vi har gjort 4 test korrigeras p-värdena för det (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades); de två slagen korrigeras var för sig. Ändrat efter att reglerna bestämdes: 29 december 2026, efter att resultaten var kända: varje ordspråk får nu två bedömningar, en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). För Kalter Winter, heißer Sommer flyttade det den historiska prövningen från Uppsala till Potsdam."@sv ;
+    :operationalisation "Tecken: vintern var kallare än normalt. Utfall: sommaren blev varmare än normalt. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur; Potsdam, dygnsmedeltemperatur."@sv .
 
 dataset:own-test-kall-vinter
     a dcat:Dataset ;
     dct:title "Egen prövning: Kall vinter, varm sommar, år för år"@sv ;
     dct:description "En tabell per variant: värde, normalvärde och utfall för varje år."@sv ;
     dct:publisher agent:vaderlore ;
-    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ,
+        <https://opendatacommons.org/licenses/by/1-0/> ;
     dcat:landingPage dataset:own-test-kall-vinter ;
-    :creditText "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
+    :creditText "Källa: Anders Moberg (2020), Stockholm Historical Weather Observations — Daily mean air temperatures since 1756, version 2, Bolin Centre Database, https://doi.org/10.17043/stockholm-historical-daily-temperature-2. Licens ODC-By. Från 2013: SMHI öppna data, station 98230 (Stockholm-Observatoriekullen A), licens CC BY 4.0."@sv ,
+        "Källa: Deutscher Wetterdienst (DWD), Climate Data Center, station 03987 Potsdam. Licens CC BY 4.0."@sv ,
+        "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
-    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature> ,
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
+        <https://example.org/vaderlore/dataset/stockholm-temperature> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z ;
     dcat:distribution dataset:own-test-kall-vinter-main-csv ,
+        dataset:own-test-kall-vinter-historiskt-csv ,
         dataset:own-test-kall-vinter-stockholm-csv .
 
 dataset:own-test-kall-vinter-main-csv
@@ -714,7 +866,20 @@ dataset:own-test-kall-vinter-main-csv
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-        spdx:checksumValue "abdbcac73ba783d0017e0877ef020014560f84d630f4d77ccc399735407672ce"^^xsd:hexBinary
+        spdx:checksumValue "215e8c362c9bdd132989d2a882a14b023850a8478fe7b4296cf6b530d8e3a118"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-kall-vinter-historiskt-csv
+    a dcat:Distribution ;
+    dct:title "kall-vinter-historiskt.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/kall-vinter-historiskt.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/kall-vinter-historiskt.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "b64c7e3711cfd6f784ab81a5de66a848e7610677cdb57cf29a7bb56cef73d603"^^xsd:hexBinary
     ] .
 
 dataset:own-test-kall-vinter-stockholm-csv
@@ -732,7 +897,7 @@ dataset:own-test-kall-vinter-stockholm-csv
 
 result:own-test-kall-vinter
     a sosa:Observation , prov:Entity ;
-    rdfs:label "Kall vinter, varm sommar: Huvudprövningen"@sv ;
+    rdfs:label "Kall vinter, varm sommar: I dag: Sverige från 1961"@sv ;
     :testId "kall-vinter"^^xsd:token ;
     :testVariant "main"^^xsd:token ;
     sosa:hasFeatureOfInterest place:uppsala ;
@@ -740,29 +905,61 @@ result:own-test-kall-vinter
     sosa:usedProcedure procedure:own-test-kall-vinter ;
     sosa:phenomenonTime [
         a time:Interval ;
-        time:hasBeginning [ a time:Instant ; time:inXSDDate "1723-01-01"^^xsd:date ] ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1961-01-01"^^xsd:date ] ;
         time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
     ] ;
-    :sampleSize "303"^^xsd:integer ;
-    :signYears "138"^^xsd:integer ;
-    :yearsLeftOut "1"^^xsd:integer ;
-    :rateWithSign "50.0"^^xsd:decimal ;
-    :rateWithoutSign "49.7"^^xsd:decimal ;
-    :intervalLow "-10.9"^^xsd:decimal ;
-    :intervalHigh "11.5"^^xsd:decimal ;
-    :pValue "1.000000"^^xsd:decimal ;
-    :correctedPValue "1.000000"^^xsd:decimal ;
-    :periodPValue "0.733363"^^xsd:decimal ;
-    :correctedPeriodPValue "1.000000"^^xsd:decimal ;
+    :sampleSize "65"^^xsd:integer ;
+    :signYears "24"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "58.3"^^xsd:decimal ;
+    :rateWithoutSign "48.8"^^xsd:decimal ;
+    :intervalLow "-14.9"^^xsd:decimal ;
+    :intervalHigh "32.1"^^xsd:decimal ;
+    :pValue "0.607524"^^xsd:decimal ;
+    :correctedPValue "0.651293"^^xsd:decimal ;
     :testsRun "4"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-kall-vinter ;
     sosa:hasResult [
         a qudt:QuantityValue ;
-        qudt:numericValue "0.3"^^xsd:decimal ;
+        qudt:numericValue "9.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
+
+result:own-test-kall-vinter-historiskt
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Kall vinter, varm sommar: Historiskt: Potsdam, alla år"@sv ;
+    :testId "kall-vinter"^^xsd:token ;
+    :testVariant "historiskt"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:potsdam ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-kall-vinter ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1894-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "132"^^xsd:integer ;
+    :signYears "50"^^xsd:integer ;
+    :yearsLeftOut "1"^^xsd:integer ;
+    :rateWithSign "46.0"^^xsd:decimal ;
+    :rateWithoutSign "57.3"^^xsd:decimal ;
+    :intervalLow "-27.8"^^xsd:decimal ;
+    :intervalHigh "6.0"^^xsd:decimal ;
+    :pValue "0.214872"^^xsd:decimal ;
+    :correctedPValue "0.214872"^^xsd:decimal ;
+    :periodPValue "1.000000"^^xsd:decimal ;
+    :correctedPeriodPValue "1.000000"^^xsd:decimal ;
+    :testsRun "4"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , dataset:own-test-kall-vinter ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "-11.3"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
 
 result:own-test-kall-vinter-stockholm
     a sosa:Observation , prov:Entity ;
@@ -791,65 +988,5 @@ result:own-test-kall-vinter-stockholm
         qudt:numericValue "1.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
-
-result:own-test-kall-vinter-period-early
-    a sosa:Observation , prov:Entity ;
-    rdfs:label "Kall vinter, varm sommar: Till och med 1900"@sv ;
-    :testId "kall-vinter"^^xsd:token ;
-    :testVariant "period-early"^^xsd:token ;
-    sosa:hasFeatureOfInterest place:uppsala ;
-    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
-    sosa:usedProcedure procedure:own-test-kall-vinter ;
-    sosa:phenomenonTime [
-        a time:Interval ;
-        time:hasBeginning [ a time:Instant ; time:inXSDDate "1723-01-01"^^xsd:date ] ;
-        time:hasEnd [ a time:Instant ; time:inXSDDate "1900-12-31"^^xsd:date ]
-    ] ;
-    :sampleSize "178"^^xsd:integer ;
-    :signYears "88"^^xsd:integer ;
-    :yearsLeftOut "1"^^xsd:integer ;
-    :rateWithSign "53.4"^^xsd:decimal ;
-    :rateWithoutSign "48.9"^^xsd:decimal ;
-    :intervalLow "-10.0"^^xsd:decimal ;
-    :intervalHigh "18.8"^^xsd:decimal ;
-    :pValue "0.553022"^^xsd:decimal ;
-    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    sosa:hasResult [
-        a qudt:QuantityValue ;
-        qudt:numericValue "4.5"^^xsd:decimal ;
-        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
-    ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
-
-result:own-test-kall-vinter-period-late
-    a sosa:Observation , prov:Entity ;
-    rdfs:label "Kall vinter, varm sommar: Från 1961"@sv ;
-    :testId "kall-vinter"^^xsd:token ;
-    :testVariant "period-late"^^xsd:token ;
-    sosa:hasFeatureOfInterest place:uppsala ;
-    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
-    sosa:usedProcedure procedure:own-test-kall-vinter ;
-    sosa:phenomenonTime [
-        a time:Interval ;
-        time:hasBeginning [ a time:Instant ; time:inXSDDate "1961-01-01"^^xsd:date ] ;
-        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
-    ] ;
-    :sampleSize "65"^^xsd:integer ;
-    :signYears "24"^^xsd:integer ;
-    :yearsLeftOut "0"^^xsd:integer ;
-    :rateWithSign "58.3"^^xsd:decimal ;
-    :rateWithoutSign "48.8"^^xsd:decimal ;
-    :intervalLow "-14.9"^^xsd:decimal ;
-    :intervalHigh "32.1"^^xsd:decimal ;
-    :pValue "0.607524"^^xsd:decimal ;
-    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    sosa:hasResult [
-        a qudt:QuantityValue ;
-        qudt:numericValue "9.6"^^xsd:decimal ;
-        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
-    ] ;
-    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
+    sosa:resultTime "2026-12-29T16:24:01Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T162401Z .
