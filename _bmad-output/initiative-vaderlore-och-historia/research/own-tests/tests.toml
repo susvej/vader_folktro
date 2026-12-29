@@ -4,7 +4,8 @@
 # Do not change a threshold or a rule after seeing a result. If that is ever unavoidable,
 # add an entry to `changes` below; it is shown on every test page.
 
-changes = []
+# Shown on each of these tests' pages.
+changes = ["29 december 2026, efter att resultaten var kända: varje ordspråk får nu två bedömningar, en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). För Kalter Winter, heißer Sommer flyttade det den historiska prövningen från Uppsala till Potsdam."]
 
 # --- Rules shared by all tests -------------------------------------------------------------
 [rules]
@@ -30,6 +31,15 @@ max_top = 0.15
 # all tests. A verdict carries a condition only if the corrected p is below alpha.
 early_to = 1900
 late_from = 1961
+# Changed 2026-12-29 (owner), after the results of story 4.4 were seen; written before anything
+# below was computed. Two verdicts per saying, as for the January sayings:
+#   today:        the test's series (Sweden), years from today_from, at least min_years years
+#   historically: all years of the test's series, or of `history_series` when the saying comes
+#                 from another country
+# Each of the two kinds is its own Holm family. Periods are compared within the historical
+# series, only when both have min_years years. Variants run on all years.
+today_from = 1961
+min_years = 50
 
 # --- Series --------------------------------------------------------------------------------
 [series.uppsala]
@@ -49,6 +59,12 @@ dataset = "uppsala-precipitation-97520"
 variable = "precipitation"
 place = "uppsala"
 label = "Uppsala, dygnsnederbörd (station 97520)"
+
+[series.potsdam]
+dataset = "dwd-potsdam-daily"
+variable = "tmean"
+place = "potsdam"
+label = "Potsdam, dygnsmedeltemperatur"
 
 # --- Tests ---------------------------------------------------------------------------------
 # A window is from..to, both inclusive, as MM-DD in the year being tested; when `from` is
@@ -143,6 +159,7 @@ shift_days = 11
 
 [[test]]
 id = "kall-vinter"
+history_series = "potsdam"   # the saying is German
 saying = "kalter-winter-heier-sommer-285536"
 title = "Kall vinter, varm sommar"
 literal_claim = "Efter en kall vinter kommer en het sommar."
