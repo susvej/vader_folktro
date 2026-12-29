@@ -3,7 +3,7 @@ title: 'The testable January sayings are tested on historical series'
 type: feature
 ticket: '7'
 created: '2026-12-27'
-status: in-progress
+status: in-review
 baseline_revision: '16d98b50bffdc5a6184a0717ee8c4efb6d02ddbc'
 route: full
 route_source: auto
@@ -74,12 +74,12 @@ context:
 ## Tasks & Acceptance
 
 **Execution:**
-- [ ] `research/own-tests/tests-january.toml` (under the initiative folder) -- the 17 definitions from Design Notes; commit alone, first
-- [ ] `data/raw/`, `graph/datasets/`, `src/vaderlore/series.py`, `data/README.md` -- SMHI Stockholm minimum and maximum (parameters 19 and 20, stations 98210 and 98230, joined; 1941-; look for 1859-1940), and three foreign series with description, checksum, credit
-- [ ] `src/vaderlore/owntests.py`, `tests/test_owntests.py` -- thirds, fixed limits, temperature+precipitation conditions, last-frost date, new moons, no-sign test, two verdicts per saying, one Holm family for each of the two; tested on invented data before real series
-- [ ] `graph/results/own-tests.ttl`, `data/derived/own-tests/`, shapes -- results; 4.4 numbers identical
-- [ ] `src/vaderlore/import_verdicts.py`, jsonl records -- our two verdicts; list motif variants whose verdict now conflicts and revise them
-- [ ] `src/vaderlore/site.py` -- pages for the new kinds, today's verdict on top and history directly under it; the linked texts for days 15-17; rerun testmethods
+- [x] `research/own-tests/tests-january.toml` (under the initiative folder) -- the 17 definitions from Design Notes; commit alone, first
+- [x] `data/raw/`, `graph/datasets/`, `src/vaderlore/series.py`, `data/README.md` -- SMHI Stockholm minimum and maximum (parameters 19 and 20, stations 98210 and 98230, joined; 1941-; look for 1859-1940), and three foreign series with description, checksum, credit
+- [x] `src/vaderlore/owntests.py`, `tests/test_owntests.py` -- thirds, fixed limits, temperature+precipitation conditions, last-frost date, new moons, no-sign test, two verdicts per saying, one Holm family for each of the two; tested on invented data before real series
+- [x] `graph/results/own-tests.ttl`, `data/derived/own-tests/`, shapes -- results; 4.4 numbers identical
+- [x] `src/vaderlore/import_verdicts.py`, jsonl records -- our two verdicts; list motif variants whose verdict now conflicts and revise them
+- [x] `src/vaderlore/site.py` -- pages for the new kinds, today's verdict on top and history directly under it; the linked texts for days 15-17; rerun testmethods
 
 **Acceptance Criteria:**
 - FR-TST-07: WHEN a tested January saying page is built, it shall link to method, data, period, result, dataset version and script commit.
@@ -125,6 +125,16 @@ context:
 - `uv run vaderlore-owntests`, then `uv run vaderlore-import-verdicts`, `uv run vaderlore-check`, `uv run vaderlore-site` -- expected: no violations
 
 ## Implementation Notes
+
+Built 2026-12-29 by the main session (no subagents, no review yet). Rules committed alone in `a17839cb`, before any series was read for them. 540 tests pass; no 4.4 number changed.
+
+- Today: 0 Stämmer, 1 Stämmer delvis, 10 Stämmer inte, 6 Kan ej avgöras. Historically: 1, 0, 8, 8.
+- Filled in where the plan was silent, in `tests-january.toml` before computing: last spring frost is searched 1 January-30 June, start of spring to 31 July; day 19's interval is Wilson's for the share minus the neighbours' share; variants run on the historical series, all years; the +11 days do not move the two search windows.
+- Chosen in code, before computing: Stockholm minimum and maximum use station 98210 to 2024-03-31, then 98230. SMHI's files hold nothing before 1941.
+- A saying with under 50 years for today would get "Kan ej avgöras" with the reason as its text (none has).
+- After the results, presentation only: a sentence explaining a "Stämmer inte" whose difference is negative but not significant; more decimals on January p-values; the linked texts (`linked-january.toml`).
+- Four verdicts of ours that a person had reviewed (days 2, 4, 13, 18) are replaced by unreviewed test verdicts.
+- No motif variant has a verdict of ours that conflicts with a new one.
 
 ## Plan Change Log
 
