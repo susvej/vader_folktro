@@ -34,7 +34,7 @@ verdict:om-det-fros-pa-vid-knut-d40024-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −48 till +45 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −48 till +45 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 66 år (1961–2026, Stockholm). När alla dagar 13 januari–1 februari var isdagar (1 år) gällde det att vårens sista frostdag kom sent i 0 procent av åren, annars i 35 procent. Skillnaden är −35 procentenheter (95 % intervall −48 till +45), p = 1,000, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom verdict:om-det-fros-pa-vid-knut-d40024-s46-om-det-fros-pa-vid-knut-d40024-g9 ,
         result:own-test-jan-13 ;
@@ -50,7 +50,7 @@ verdict:om-det-fros-pa-vid-knut-d40024-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −12 till +64 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −12 till +64 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 86 år (1941–2026, Stockholm). När alla dagar 13 januari–1 februari var isdagar (3 år) gällde det att vårens sista frostdag kom sent i 67 procent av åren, annars i 31 procent. Skillnaden är +35 procentenheter (95 % intervall −12 till +64), p = 0,246, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961."@sv ;
     prov:wasDerivedFrom result:own-test-jan-13-historiskt ;
     :supportedBy result:own-test-jan-13-historiskt .

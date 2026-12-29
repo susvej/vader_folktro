@@ -33,7 +33,7 @@ verdict:regnar-det-nyarsdagen-och-d-2-3fe2ba-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −24 till +22 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga."@sv ;
+    :uncertainty "Intervallet för skillnaden är −24 till +22 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången. Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När det regnade både 1 och 2 januari (25 år) gällde det att augusti och september fick bland de största regnmängderna i 36 procent av åren, annars i 38 procent. Skillnaden är −2 procentenheter (95 % intervall −24 till +22), p = 1,000, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom result:own-test-jan-01 ;
     :supportedBy result:own-test-jan-01 .
@@ -48,7 +48,7 @@ verdict:regnar-det-nyarsdagen-och-d-2-3fe2ba-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −9 till +19 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga."@sv ;
+    :uncertainty "Intervallet för skillnaden är −9 till +19 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången. Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga."@sv ;
     :hasTruthComment "Vi räknade 190 år (1836–2025, Uppsala). När det regnade både 1 och 2 januari (72 år) gällde det att augusti och september fick bland de största regnmängderna i 39 procent av åren, annars i 34 procent. Skillnaden är +5 procentenheter (95 % intervall −9 till +19), p = 0,534, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom result:own-test-jan-01-historiskt ;
     :supportedBy result:own-test-jan-01-historiskt .

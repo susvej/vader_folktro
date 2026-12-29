@@ -25,18 +25,18 @@ script:vaderlore-owntests
     rdfs:label "vaderlore-owntests (src/vaderlore/owntests.py)"@en ;
     schema:codeRepository <https://github.com/susvej/vader_folktro> ;
     schema:version "0.1.0"^^xsd:token ;
-    :gitCommit "b8679f2bff36bb540205255e394d1cbd0f1f6df8"^^xsd:token .
+    :gitCommit "49fda2abdb91d7d51f159806b7c0bc22ec914571"^^xsd:token .
 
-run:own-tests-20261229T153039Z
+run:own-tests-20261229T160430Z
     a prov:Activity ;
-    rdfs:label "Körning av vaderlore-owntests 2026-12-29T15:30:39Z"@sv ;
+    rdfs:label "Körning av vaderlore-owntests 2026-12-29T16:04:30Z"@sv ;
     prov:used <https://example.org/vaderlore/dataset/uppsala-temperature-2026-01-09> ,
         <https://example.org/vaderlore/dataset/stockholm-temperature-2026-12-24> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520-2026-12-24> ,
         script:vaderlore-owntests ;
     prov:wasAssociatedWith agent:vaderlore ;
-    prov:startedAtTime "2026-12-29T15:30:12Z"^^xsd:dateTime ;
-    prov:endedAtTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-29T16:03:58Z"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
     :uncommittedChanges "false"^^xsd:boolean .
 
 procedure:own-test-februari-mars
@@ -56,7 +56,7 @@ dataset:own-test-februari-mars
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
     dcat:distribution dataset:own-test-februari-mars-main-csv ,
         dataset:own-test-februari-mars-stockholm-csv ,
         dataset:own-test-februari-mars-mars-maj-csv .
@@ -131,8 +131,8 @@ result:own-test-februari-mars
         qudt:numericValue "-38.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-februari-mars-stockholm
     a sosa:Observation , prov:Entity ;
@@ -161,8 +161,8 @@ result:own-test-februari-mars-stockholm
         qudt:numericValue "-44.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-februari-mars-mars-maj
     a sosa:Observation , prov:Entity ;
@@ -191,8 +191,8 @@ result:own-test-februari-mars-mars-maj
         qudt:numericValue "-36.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-februari-mars-period-early
     a sosa:Observation , prov:Entity ;
@@ -221,8 +221,8 @@ result:own-test-februari-mars-period-early
         qudt:numericValue "-40.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-februari-mars-period-late
     a sosa:Observation , prov:Entity ;
@@ -251,8 +251,8 @@ result:own-test-februari-mars-period-late
         qudt:numericValue "-31.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 procedure:own-test-sjusovare
     a sosa:Procedure , prov:Plan ;
@@ -270,7 +270,7 @@ dataset:own-test-sjusovare
     :creditText "Källa: SMHI öppna data, station 97520 Uppsala, nederbörd. Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
     dcat:distribution dataset:own-test-sjusovare-main-csv ,
         dataset:own-test-sjusovare-juliansk-csv ,
         dataset:own-test-sjusovare-mangd-csv .
@@ -345,8 +345,8 @@ result:own-test-sjusovare
         qudt:numericValue "23.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-sjusovare-juliansk
     a sosa:Observation , prov:Entity ;
@@ -375,8 +375,8 @@ result:own-test-sjusovare-juliansk
         qudt:numericValue "14.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-sjusovare-mangd
     a sosa:Observation , prov:Entity ;
@@ -405,8 +405,8 @@ result:own-test-sjusovare-mangd
         qudt:numericValue "10.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-sjusovare-period-early
     a sosa:Observation , prov:Entity ;
@@ -435,8 +435,8 @@ result:own-test-sjusovare-period-early
         qudt:numericValue "21.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-sjusovare-period-late
     a sosa:Observation , prov:Entity ;
@@ -465,8 +465,8 @@ result:own-test-sjusovare-period-late
         qudt:numericValue "17.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 procedure:own-test-anders
     a sosa:Procedure , prov:Plan ;
@@ -485,7 +485,7 @@ dataset:own-test-anders
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
     dcat:distribution dataset:own-test-anders-main-csv ,
         dataset:own-test-anders-stockholm-csv ,
         dataset:own-test-anders-juliansk-csv .
@@ -560,8 +560,8 @@ result:own-test-anders
         qudt:numericValue "-14.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-anders-stockholm
     a sosa:Observation , prov:Entity ;
@@ -590,8 +590,8 @@ result:own-test-anders-stockholm
         qudt:numericValue "-18.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-anders-juliansk
     a sosa:Observation , prov:Entity ;
@@ -620,8 +620,8 @@ result:own-test-anders-juliansk
         qudt:numericValue "1.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-anders-period-early
     a sosa:Observation , prov:Entity ;
@@ -650,8 +650,8 @@ result:own-test-anders-period-early
         qudt:numericValue "-11.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-anders-period-late
     a sosa:Observation , prov:Entity ;
@@ -680,8 +680,8 @@ result:own-test-anders-period-late
         qudt:numericValue "-12.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 procedure:own-test-kall-vinter
     a sosa:Procedure , prov:Plan ;
@@ -700,7 +700,7 @@ dataset:own-test-kall-vinter
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med normalvärden. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z ;
     dcat:distribution dataset:own-test-kall-vinter-main-csv ,
         dataset:own-test-kall-vinter-stockholm-csv .
 
@@ -761,8 +761,8 @@ result:own-test-kall-vinter
         qudt:numericValue "0.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-kall-vinter-stockholm
     a sosa:Observation , prov:Entity ;
@@ -791,8 +791,8 @@ result:own-test-kall-vinter-stockholm
         qudt:numericValue "1.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-kall-vinter-period-early
     a sosa:Observation , prov:Entity ;
@@ -821,8 +821,8 @@ result:own-test-kall-vinter-period-early
         qudt:numericValue "4.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .
 
 result:own-test-kall-vinter-period-late
     a sosa:Observation , prov:Entity ;
@@ -851,5 +851,5 @@ result:own-test-kall-vinter-period-late
         qudt:numericValue "9.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-20261229T160430Z .

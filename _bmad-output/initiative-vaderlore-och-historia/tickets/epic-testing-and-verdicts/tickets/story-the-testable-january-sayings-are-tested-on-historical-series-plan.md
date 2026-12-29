@@ -141,6 +141,10 @@ Built 2026-12-29 by the main session (no subagents, no review yet). Rules commit
 - 2026-12-29 (owner): one result (Sweden, all years) replaced by two verdicts, today and historically; today tops the page. Made before any result was computed. Reason: "did it hold" and "does it hold now" are two questions. With 65 years from 1961, a real difference of 20 points (47 % against 27 %) is found about 1 time in 3 before correction and about 1 in 15 after, so expect many "Kan ej avgöras" for today.
 - 2026-12-29 (owner): accepted: lists and badges show today's verdict; days 13 and 18 keep real frost (Stockholm, 1941-) with the Uppsala daily-mean version from 1722 shown beside it; day 25 uses Potsdam for "historically", with the same frost and thaw definitions.
 
+- 2026-12-29 (owner, after results): an undecided verdict names the side results that do show a link, and claims no agreement with an external verdict.
+- 2026-12-29 (owner, after results): Petri stol is decided on 22 February (18 January is a variant); the page says so. Saint Prisca is scheduled on 18 January and tested as "frost either night, more likely than not". Today: Petri "Stämmer delvis", Prisca "Stämmer".
+- 2026-12-29 (owner): all 22 tested sayings get "Sätt att operationalisera" and a heading each for today and historically; the four 4.4 sayings get the two verdicts, so "4.4 unchanged" no longer holds.
+
 ## Review Triage Log
 
 Quick review, 2026-12-29 (one reviewer agent, generated data left out of its diff).

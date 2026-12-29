@@ -25,11 +25,11 @@ script:vaderlore-owntests
     rdfs:label "vaderlore-owntests (src/vaderlore/owntests.py)"@en ;
     schema:codeRepository <https://github.com/susvej/vader_folktro> ;
     schema:version "0.1.0"^^xsd:token ;
-    :gitCommit "b8679f2bff36bb540205255e394d1cbd0f1f6df8"^^xsd:token .
+    :gitCommit "49fda2abdb91d7d51f159806b7c0bc22ec914571"^^xsd:token .
 
-run:own-tests-january-20261229T153039Z
+run:own-tests-january-20261229T160430Z
     a prov:Activity ;
-    rdfs:label "Körning av vaderlore-owntests 2026-12-29T15:30:39Z"@sv ;
+    rdfs:label "Körning av vaderlore-owntests 2026-12-29T16:04:30Z"@sv ;
     prov:used <https://example.org/vaderlore/dataset/uppsala-temperature-2026-01-09> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520-2026-12-24> ,
         <https://example.org/vaderlore/dataset/stockholm-temperature-minmax-2026-12-29> ,
@@ -38,15 +38,15 @@ run:own-tests-january-20261229T153039Z
         <https://example.org/vaderlore/dataset/hadewp-daily-2026-12-29> ,
         script:vaderlore-owntests ;
     prov:wasAssociatedWith agent:vaderlore ;
-    prov:startedAtTime "2026-12-29T15:30:12Z"^^xsd:dateTime ;
-    prov:endedAtTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
+    prov:startedAtTime "2026-12-29T16:03:58Z"^^xsd:dateTime ;
+    prov:endedAtTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
     :uncommittedChanges "false"^^xsd:boolean .
 
 procedure:own-test-jan-01
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Regn på nyårsdagarna, svår sädesbärgning"@sv ;
     rdfs:comment "Om det regnar både 1 och 2 januari blir augusti–september oftare bland de blötaste än efter andra årsskiften."@sv ;
-    dct:description "Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Ordspråket talar om sädesbärgningen. Vi prövar om augusti och september blir regniga. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-01
     a dcat:Dataset ;
@@ -58,7 +58,7 @@ dataset:own-test-jan-01
     :creditText "Källa: SMHI öppna data, station 97520 Uppsala, nederbörd. Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-01-main-csv ,
         dataset:own-test-jan-01-historiskt-csv ,
         dataset:own-test-jan-01-juliansk-csv .
@@ -124,15 +124,15 @@ result:own-test-jan-01
     :intervalHigh "22.1"^^xsd:decimal ;
     :pValue "1.000000000"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-01 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-1.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-01-historiskt
     a sosa:Observation , prov:Entity ;
@@ -156,7 +156,7 @@ result:own-test-jan-01-historiskt
     :intervalHigh "19.0"^^xsd:decimal ;
     :pValue "0.533986693"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.827010701"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-01 ;
@@ -165,8 +165,8 @@ result:own-test-jan-01-historiskt
         qudt:numericValue "5.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-01-juliansk
     a sosa:Observation , prov:Entity ;
@@ -195,8 +195,8 @@ result:own-test-jan-01-juliansk
         qudt:numericValue "-2.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-01-period-early
     a sosa:Observation , prov:Entity ;
@@ -225,8 +225,8 @@ result:own-test-jan-01-period-early
         qudt:numericValue "-5.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-01-period-late
     a sosa:Observation , prov:Entity ;
@@ -255,14 +255,14 @@ result:own-test-jan-01-period-late
         qudt:numericValue "-1.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-02
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Som vädret på Macarius blir september"@sv ;
     rdfs:comment "Om det regnar den 2 januari blir september oftare bland de blötaste än efter andra år."@sv ;
-    dct:description "Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Ordspråket talar om mulet eller klart. Vi har inga uppgifter om moln och prövar regn. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-02
     a dcat:Dataset ;
@@ -276,7 +276,7 @@ dataset:own-test-jan-02
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-02-main-csv ,
         dataset:own-test-jan-02-historiskt-csv ,
         dataset:own-test-jan-02-torr-csv ,
@@ -356,15 +356,15 @@ result:own-test-jan-02
     :intervalHigh "9.6"^^xsd:decimal ;
     :pValue "0.309470776"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-02 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-13.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-02-historiskt
     a sosa:Observation , prov:Entity ;
@@ -388,15 +388,15 @@ result:own-test-jan-02-historiskt
     :intervalHigh "27.0"^^xsd:decimal ;
     :pValue "0.193275349"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-02 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "11.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-02-torr
     a sosa:Observation , prov:Entity ;
@@ -425,8 +425,8 @@ result:own-test-jan-02-torr
         qudt:numericValue "13.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-02-juliansk
     a sosa:Observation , prov:Entity ;
@@ -455,14 +455,14 @@ result:own-test-jan-02-juliansk
         qudt:numericValue "-10.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-04
     a sosa:Procedure , prov:Plan ;
     rdfs:label "4 januari visar november"@sv ;
     rdfs:comment "Om den 4 januari är bland de varmaste blir november oftare bland de varmaste än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-04
     a dcat:Dataset ;
@@ -479,7 +479,7 @@ dataset:own-test-jan-04
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-mean> ,
         <https://example.org/vaderlore/dataset/hadewp-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-04-main-csv ,
         dataset:own-test-jan-04-historiskt-csv ,
         dataset:own-test-jan-04-kall-csv ,
@@ -573,15 +573,15 @@ result:own-test-jan-04
     :intervalHigh "38.9"^^xsd:decimal ;
     :pValue "0.192470125"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-mean> , <https://example.org/vaderlore/dataset/hadewp-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-04 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "16.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-04-historiskt
     a sosa:Observation , prov:Entity ;
@@ -605,7 +605,7 @@ result:own-test-jan-04-historiskt
     :intervalHigh "2.4"^^xsd:decimal ;
     :pValue "0.134499559"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.548596388"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-mean> , <https://example.org/vaderlore/dataset/hadewp-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-04 ;
@@ -614,8 +614,8 @@ result:own-test-jan-04-historiskt
         qudt:numericValue "-10.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-04-kall
     a sosa:Observation , prov:Entity ;
@@ -644,8 +644,8 @@ result:own-test-jan-04-kall
         qudt:numericValue "4.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-04-regn
     a sosa:Observation , prov:Entity ;
@@ -674,8 +674,8 @@ result:own-test-jan-04-regn
         qudt:numericValue "-29.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-04-juliansk
     a sosa:Observation , prov:Entity ;
@@ -704,8 +704,8 @@ result:own-test-jan-04-juliansk
         qudt:numericValue "1.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-04-period-early
     a sosa:Observation , prov:Entity ;
@@ -734,8 +734,8 @@ result:own-test-jan-04-period-early
         qudt:numericValue "-4.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-04-period-late
     a sosa:Observation , prov:Entity ;
@@ -764,14 +764,14 @@ result:own-test-jan-04-period-late
         qudt:numericValue "-13.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-06
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Lika mycket snö efter trettondagen"@sv ;
     rdfs:comment "Om det har kommit mycket snö före trettondagen kommer det oftare mycket snö också efter den."@sv ;
-    dct:description "Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Snö är nederbörd under dygn med medeltemperatur under noll. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Vi har inga uppgifter om snödjup. Snö räknas som nederbörd under dygn med medeltemperatur under noll. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Snö är nederbörd under dygn med medeltemperatur under noll. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-06
     a dcat:Dataset ;
@@ -785,7 +785,7 @@ dataset:own-test-jan-06
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-06-main-csv ,
         dataset:own-test-jan-06-historiskt-csv ,
         dataset:own-test-jan-06-juliansk-csv .
@@ -851,15 +851,15 @@ result:own-test-jan-06
     :intervalHigh "25.2"^^xsd:decimal ;
     :pValue "1.000000000"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-06 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "1.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-06-historiskt
     a sosa:Observation , prov:Entity ;
@@ -883,7 +883,7 @@ result:own-test-jan-06-historiskt
     :intervalHigh "27.5"^^xsd:decimal ;
     :pValue "0.081090417"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.126637171"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-06 ;
@@ -892,8 +892,8 @@ result:own-test-jan-06-historiskt
         qudt:numericValue "13.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-06-juliansk
     a sosa:Observation , prov:Entity ;
@@ -922,8 +922,8 @@ result:own-test-jan-06-juliansk
         qudt:numericValue "-3.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-06-period-early
     a sosa:Observation , prov:Entity ;
@@ -952,8 +952,8 @@ result:own-test-jan-06-period-early
         qudt:numericValue "28.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-06-period-late
     a sosa:Observation , prov:Entity ;
@@ -982,14 +982,14 @@ result:own-test-jan-06-period-late
         qudt:numericValue "1.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-08
     a sosa:Procedure , prov:Plan ;
     rdfs:label "8 januari förkunnar maj och juni"@sv ;
     rdfs:comment "Om den 8 januari är bland de varmaste blir maj–juni oftare bland de varmaste än annars."@sv ;
-    dct:description "Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Ordspråket skiljer på förmiddag och eftermiddag. Våra serier har ett värde per dygn. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-08
     a dcat:Dataset ;
@@ -1006,7 +1006,7 @@ dataset:own-test-jan-08
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-mean> ,
         <https://example.org/vaderlore/dataset/hadewp-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-08-main-csv ,
         dataset:own-test-jan-08-historiskt-csv ,
         dataset:own-test-jan-08-kall-csv ,
@@ -1100,15 +1100,15 @@ result:own-test-jan-08
     :intervalHigh "7.7"^^xsd:decimal ;
     :pValue "0.200387326"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-mean> , <https://example.org/vaderlore/dataset/hadewp-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-08 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-17.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-08-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1132,7 +1132,7 @@ result:own-test-jan-08-historiskt
     :intervalHigh "10.9"^^xsd:decimal ;
     :pValue "0.890316758"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.947212937"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-mean> , <https://example.org/vaderlore/dataset/hadewp-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-08 ;
@@ -1141,8 +1141,8 @@ result:own-test-jan-08-historiskt
         qudt:numericValue "-1.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-08-kall
     a sosa:Observation , prov:Entity ;
@@ -1171,8 +1171,8 @@ result:own-test-jan-08-kall
         qudt:numericValue "1.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-08-regn
     a sosa:Observation , prov:Entity ;
@@ -1201,8 +1201,8 @@ result:own-test-jan-08-regn
         qudt:numericValue "11.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-08-juliansk
     a sosa:Observation , prov:Entity ;
@@ -1231,8 +1231,8 @@ result:own-test-jan-08-juliansk
         qudt:numericValue "6.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-08-period-early
     a sosa:Observation , prov:Entity ;
@@ -1261,8 +1261,8 @@ result:own-test-jan-08-period-early
         qudt:numericValue "1.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-08-period-late
     a sosa:Observation , prov:Entity ;
@@ -1291,14 +1291,14 @@ result:own-test-jan-08-period-late
         qudt:numericValue "0.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-11
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Nyårsnyets väder i tre ny till"@sv ;
     rdfs:comment "Om det är bland de varmaste vid januaris första nymåne blir det oftare bland de varmaste vid de tre följande nymånarna."@sv ;
-    dct:description "Vi prövar vädret på själva nymånedagen. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Nymånarnas datum är beräknade (Meeus), i centraleuropeisk normaltid. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Vi prövar vädret på själva nymånedagen. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Nymånarnas datum är beräknade (Meeus), i centraleuropeisk normaltid. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-11
     a dcat:Dataset ;
@@ -1312,7 +1312,7 @@ dataset:own-test-jan-11
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-11-main-csv ,
         dataset:own-test-jan-11-historiskt-csv ,
         dataset:own-test-jan-11-kall-csv ,
@@ -1392,15 +1392,15 @@ result:own-test-jan-11
     :intervalHigh "12.4"^^xsd:decimal ;
     :pValue "0.415736375"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-11 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-12.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-11-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1424,7 +1424,7 @@ result:own-test-jan-11-historiskt
     :intervalHigh "9.4"^^xsd:decimal ;
     :pValue "0.801457325"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.239012682"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-11 ;
@@ -1433,8 +1433,8 @@ result:own-test-jan-11-historiskt
         qudt:numericValue "-1.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-11-kall
     a sosa:Observation , prov:Entity ;
@@ -1463,8 +1463,8 @@ result:own-test-jan-11-kall
         qudt:numericValue "8.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-11-regn
     a sosa:Observation , prov:Entity ;
@@ -1493,8 +1493,8 @@ result:own-test-jan-11-regn
         qudt:numericValue "20.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-11-period-early
     a sosa:Observation , prov:Entity ;
@@ -1523,8 +1523,8 @@ result:own-test-jan-11-period-early
         qudt:numericValue "4.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-11-period-late
     a sosa:Observation , prov:Entity ;
@@ -1553,14 +1553,14 @@ result:own-test-jan-11-period-late
         qudt:numericValue "-12.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-13
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Frost vid Knut, sen vårfrost"@sv ;
     rdfs:comment "Om alla dagar 13 januari–1 februari är isdagar kommer vårens sista frostdag oftare sent."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Isdag (SMHI): dygnets högsta temperatur är −0,1 grader eller kallare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Isdag (SMHI): dygnets högsta temperatur är −0,1 grader eller kallare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-13
     a dcat:Dataset ;
@@ -1574,7 +1574,7 @@ dataset:own-test-jan-13
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-13-main-csv ,
         dataset:own-test-jan-13-historiskt-csv ,
         dataset:own-test-jan-13-uppsala-dygnsmedel-csv ,
@@ -1654,15 +1654,15 @@ result:own-test-jan-13
     :intervalHigh "44.7"^^xsd:decimal ;
     :pValue "1.000000000"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-13 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-35.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-13-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1686,15 +1686,15 @@ result:own-test-jan-13-historiskt
     :intervalHigh "64.0"^^xsd:decimal ;
     :pValue "0.246238030"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-13 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "35.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-13-uppsala-dygnsmedel
     a sosa:Observation , prov:Entity ;
@@ -1723,8 +1723,8 @@ result:own-test-jan-13-uppsala-dygnsmedel
         qudt:numericValue "4.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-13-juliansk
     a sosa:Observation , prov:Entity ;
@@ -1753,14 +1753,14 @@ result:own-test-jan-13-juliansk
         qudt:numericValue "26.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-15
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Mygg på Habakuk, lång vinter"@sv ;
     rdfs:comment "Om den 15 januari är bland de varmaste blir februari–mars oftare bland de kallaste än annars."@sv ;
-    dct:description "Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Vi har inga uppgifter om mygg. Mygg i januari tolkas som en mild dag. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-15
     a dcat:Dataset ;
@@ -1774,7 +1774,7 @@ dataset:own-test-jan-15
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-15-main-csv ,
         dataset:own-test-jan-15-historiskt-csv ,
         dataset:own-test-jan-15-juliansk-csv .
@@ -1840,15 +1840,15 @@ result:own-test-jan-15
     :intervalHigh "-14.0"^^xsd:decimal ;
     :pValue "0.002457150"^^xsd:decimal ;
     :correctedPValue "0.041771549"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-15 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-37.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-15-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1872,15 +1872,15 @@ result:own-test-jan-15-historiskt
     :intervalHigh "15.1"^^xsd:decimal ;
     :pValue "1.000000000"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-15 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-1.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-15-juliansk
     a sosa:Observation , prov:Entity ;
@@ -1909,14 +1909,14 @@ result:own-test-jan-15-juliansk
         qudt:numericValue "-17.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-16
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Mild januari, sen vår"@sv ;
     rdfs:comment "Om januari är bland de varmaste börjar våren oftare sent än efter andra januarimånader."@sv ;
-    dct:description "Vi har inga uppgifter om mullvadar. Mullhögar i januari tolkas som en mild januari. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Vi har inga uppgifter om mullvadar. Mullhögar i januari tolkas som en mild januari. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-16
     a dcat:Dataset ;
@@ -1930,7 +1930,7 @@ dataset:own-test-jan-16
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-16-main-csv ,
         dataset:own-test-jan-16-historiskt-csv .
 
@@ -1981,16 +1981,16 @@ result:own-test-jan-16
     :intervalLow "-42.1"^^xsd:decimal ;
     :intervalHigh "-0.9"^^xsd:decimal ;
     :pValue "0.054797340"^^xsd:decimal ;
-    :correctedPValue "0.767162765"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :correctedPValue "0.712365425"^^xsd:decimal ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-16 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-24.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-16-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2014,21 +2014,21 @@ result:own-test-jan-16-historiskt
     :intervalHigh "4.1"^^xsd:decimal ;
     :pValue "0.179651234"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-16 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-12.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-17
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Mild januari, stor köld senare"@sv ;
     rdfs:comment "Om januari är bland de varmaste blir den kallaste dagen i februari–mars oftare bland de kallaste än efter andra januarimånader."@sv ;
-    dct:description "Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-17
     a dcat:Dataset ;
@@ -2042,7 +2042,7 @@ dataset:own-test-jan-17
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-17-main-csv ,
         dataset:own-test-jan-17-historiskt-csv .
 
@@ -2094,15 +2094,15 @@ result:own-test-jan-17
     :intervalHigh "-12.5"^^xsd:decimal ;
     :pValue "0.004285089"^^xsd:decimal ;
     :correctedPValue "0.068561429"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-17 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-34.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-17-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2125,22 +2125,22 @@ result:own-test-jan-17-historiskt
     :intervalLow "-36.4"^^xsd:decimal ;
     :intervalHigh "-7.5"^^xsd:decimal ;
     :pValue "0.005440044"^^xsd:decimal ;
-    :correctedPValue "0.087040700"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :correctedPValue "0.081600656"^^xsd:decimal ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-17 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-23.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-18
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Is på Petri stol i fyrtio dagar"@sv ;
-    rdfs:comment "Om den 18 januari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Isdag (SMHI): dygnets högsta temperatur är −0,1 grader eller kallare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    rdfs:comment "Om den 22 februari är en frostdag blir de följande 40 dagarna oftare bland dem med flest isdagar."@sv ;
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Isdag (SMHI): dygnets högsta temperatur är −0,1 grader eller kallare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda. Ändrat efter att reglerna bestämdes, 29 december 2026: Petri stol har firats på två dagar, 18 januari och 22 februari. Båda firades i Rom. Februaridagen är den äldst belagda (år 354), och senare knöts januaridagen till Rom och februaridagen till Antiokia. Vår källa (Swainson 1873) har den latinska versen under januari, så vi prövade först 18 januari och fann inget säkert samband. Efter att ha sett resultaten bytte vi till 22 februari, den dag wetter.de bedömer. Ett datum som väljs efter resultaten väger lättare än ett som bestämts på förhand."@sv .
 
 dataset:own-test-jan-18
     a dcat:Dataset ;
@@ -2154,10 +2154,10 @@ dataset:own-test-jan-18
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-18-main-csv ,
         dataset:own-test-jan-18-historiskt-csv ,
-        dataset:own-test-jan-18-22-februari-csv ,
+        dataset:own-test-jan-18-18-januari-csv ,
         dataset:own-test-jan-18-uppsala-dygnsmedel-csv ,
         dataset:own-test-jan-18-juliansk-csv .
 
@@ -2171,7 +2171,7 @@ dataset:own-test-jan-18-main-csv
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-        spdx:checksumValue "e51fec88e8f99aa5a38e38e9baf9ab1d60fc851fba59672bbd67752599cafdbc"^^xsd:hexBinary
+        spdx:checksumValue "a6ce4e4bb05edcbb9f14311f31a995cfd9056d5bd226df2be4fb83b4f1048641"^^xsd:hexBinary
     ] .
 
 dataset:own-test-jan-18-historiskt-csv
@@ -2184,20 +2184,20 @@ dataset:own-test-jan-18-historiskt-csv
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-        spdx:checksumValue "bc0d4145486653adeaa89da93266215821b739f970f4d04da15fb19b038b05a9"^^xsd:hexBinary
+        spdx:checksumValue "e4310853e54b54fbc253ecb26a8c19e361e49347bb2ad1f0b615ca24ad5cb685"^^xsd:hexBinary
     ] .
 
-dataset:own-test-jan-18-22-februari-csv
+dataset:own-test-jan-18-18-januari-csv
     a dcat:Distribution ;
-    dct:title "jan-18-22-februari.csv"@en ;
-    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/jan-18-22-februari.csv> ;
+    dct:title "jan-18-18-januari.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/jan-18-18-januari.csv> ;
     dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
     dct:issued "2026-12-29"^^xsd:date ;
-    :localPath "data/derived/own-tests/jan-18-22-februari.csv"^^xsd:anyURI ;
+    :localPath "data/derived/own-tests/jan-18-18-januari.csv"^^xsd:anyURI ;
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-        spdx:checksumValue "e4310853e54b54fbc253ecb26a8c19e361e49347bb2ad1f0b615ca24ad5cb685"^^xsd:hexBinary
+        spdx:checksumValue "bc0d4145486653adeaa89da93266215821b739f970f4d04da15fb19b038b05a9"^^xsd:hexBinary
     ] .
 
 dataset:own-test-jan-18-uppsala-dygnsmedel-csv
@@ -2210,7 +2210,7 @@ dataset:own-test-jan-18-uppsala-dygnsmedel-csv
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-        spdx:checksumValue "d08195099d8282a10f68be9527441d229a556570d55702d6d98e54a70e9e149b"^^xsd:hexBinary
+        spdx:checksumValue "45854a0d5c7c187b5944621c5123e7a5dbb799731636d6dd1ce1097ba9ff1ccc"^^xsd:hexBinary
     ] .
 
 dataset:own-test-jan-18-juliansk-csv
@@ -2223,7 +2223,7 @@ dataset:own-test-jan-18-juliansk-csv
     spdx:checksum [
         a spdx:Checksum ;
         spdx:algorithm spdx:checksumAlgorithm_sha256 ;
-        spdx:checksumValue "69516e12e16302f38c3924bdb7ec638cd18aab3035ecdd82139dce7f46b72fec"^^xsd:hexBinary
+        spdx:checksumValue "e1a6434e1268e784818bfb5a6d50d7c867ad08ab65395f99fcc34557217e1050"^^xsd:hexBinary
     ] .
 
 result:own-test-jan-18
@@ -2240,61 +2240,29 @@ result:own-test-jan-18
         time:hasEnd [ a time:Instant ; time:inXSDDate "2026-12-31"^^xsd:date ]
     ] ;
     :sampleSize "66"^^xsd:integer ;
-    :signYears "46"^^xsd:integer ;
+    :signYears "49"^^xsd:integer ;
     :yearsLeftOut "0"^^xsd:integer ;
-    :rateWithSign "43.5"^^xsd:decimal ;
-    :rateWithoutSign "20.0"^^xsd:decimal ;
-    :intervalLow "-1.9"^^xsd:decimal ;
-    :intervalHigh "42.1"^^xsd:decimal ;
-    :pValue "0.096028613"^^xsd:decimal ;
-    :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :rateWithSign "36.7"^^xsd:decimal ;
+    :rateWithoutSign "5.9"^^xsd:decimal ;
+    :intervalLow "6.5"^^xsd:decimal ;
+    :intervalHigh "45.7"^^xsd:decimal ;
+    :pValue "0.015106181"^^xsd:decimal ;
+    :correctedPValue "0.211486533"^^xsd:decimal ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-18 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
-        qudt:numericValue "23.5"^^xsd:decimal ;
+        qudt:numericValue "30.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-18-historiskt
     a sosa:Observation , prov:Entity ;
     rdfs:label "Is på Petri stol i fyrtio dagar: Historiskt: Stockholm, alla år"@sv ;
     :testId "jan-18"^^xsd:token ;
     :testVariant "historiskt"^^xsd:token ;
-    sosa:hasFeatureOfInterest place:stockholm ;
-    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
-    sosa:usedProcedure procedure:own-test-jan-18 ;
-    sosa:phenomenonTime [
-        a time:Interval ;
-        time:hasBeginning [ a time:Instant ; time:inXSDDate "1941-01-01"^^xsd:date ] ;
-        time:hasEnd [ a time:Instant ; time:inXSDDate "2026-12-31"^^xsd:date ]
-    ] ;
-    :sampleSize "86"^^xsd:integer ;
-    :signYears "63"^^xsd:integer ;
-    :yearsLeftOut "0"^^xsd:integer ;
-    :rateWithSign "41.3"^^xsd:decimal ;
-    :rateWithoutSign "21.7"^^xsd:decimal ;
-    :intervalLow "-3.6"^^xsd:decimal ;
-    :intervalHigh "36.8"^^xsd:decimal ;
-    :pValue "0.129161622"^^xsd:decimal ;
-    :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
-    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-18 ;
-    sosa:hasResult [
-        a qudt:QuantityValue ;
-        qudt:numericValue "19.5"^^xsd:decimal ;
-        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
-    ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
-
-result:own-test-jan-18-22-februari
-    a sosa:Observation , prov:Entity ;
-    rdfs:label "Is på Petri stol i fyrtio dagar: 22 februari i stället för 18 januari"@sv ;
-    :testId "jan-18"^^xsd:token ;
-    :testVariant "22-februari"^^xsd:token ;
     sosa:hasFeatureOfInterest place:stockholm ;
     sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
     sosa:usedProcedure procedure:own-test-jan-18 ;
@@ -2311,14 +2279,46 @@ result:own-test-jan-18-22-februari
     :intervalLow "14.2"^^xsd:decimal ;
     :intervalHigh "48.0"^^xsd:decimal ;
     :pValue "0.002310081"^^xsd:decimal ;
-    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ;
+    :correctedPValue "0.036961298"^^xsd:decimal ;
+    :testsRun "18"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-18 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "35.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
+
+result:own-test-jan-18-18-januari
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Is på Petri stol i fyrtio dagar: 18 januari, den dag vi prövade först"@sv ;
+    :testId "jan-18"^^xsd:token ;
+    :testVariant "18-januari"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:stockholm ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-jan-18 ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1941-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2026-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "86"^^xsd:integer ;
+    :signYears "63"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "41.3"^^xsd:decimal ;
+    :rateWithoutSign "21.7"^^xsd:decimal ;
+    :intervalLow "-3.6"^^xsd:decimal ;
+    :intervalHigh "36.8"^^xsd:decimal ;
+    :pValue "0.129161622"^^xsd:decimal ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "19.5"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-18-uppsala-dygnsmedel
     a sosa:Observation , prov:Entity ;
@@ -2334,21 +2334,21 @@ result:own-test-jan-18-uppsala-dygnsmedel
         time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
     ] ;
     :sampleSize "304"^^xsd:integer ;
-    :signYears "214"^^xsd:integer ;
+    :signYears "228"^^xsd:integer ;
     :yearsLeftOut "0"^^xsd:integer ;
-    :rateWithSign "39.7"^^xsd:decimal ;
-    :rateWithoutSign "15.6"^^xsd:decimal ;
-    :intervalLow "13.3"^^xsd:decimal ;
-    :intervalHigh "33.2"^^xsd:decimal ;
-    :pValue "0.000028231"^^xsd:decimal ;
+    :rateWithSign "39.5"^^xsd:decimal ;
+    :rateWithoutSign "10.5"^^xsd:decimal ;
+    :intervalLow "18.2"^^xsd:decimal ;
+    :intervalHigh "37.2"^^xsd:decimal ;
+    :pValue "0.000000974"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> ;
     sosa:hasResult [
         a qudt:QuantityValue ;
-        qudt:numericValue "24.2"^^xsd:decimal ;
+        qudt:numericValue "28.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-18-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2364,27 +2364,229 @@ result:own-test-jan-18-juliansk
         time:hasEnd [ a time:Instant ; time:inXSDDate "2026-12-31"^^xsd:date ]
     ] ;
     :sampleSize "86"^^xsd:integer ;
-    :signYears "66"^^xsd:integer ;
+    :signYears "61"^^xsd:integer ;
     :yearsLeftOut "0"^^xsd:integer ;
-    :rateWithSign "39.4"^^xsd:decimal ;
-    :rateWithoutSign "20.0"^^xsd:decimal ;
-    :intervalLow "-4.8"^^xsd:decimal ;
-    :intervalHigh "36.4"^^xsd:decimal ;
-    :pValue "0.179560047"^^xsd:decimal ;
+    :rateWithSign "39.3"^^xsd:decimal ;
+    :rateWithoutSign "12.0"^^xsd:decimal ;
+    :intervalLow "6.1"^^xsd:decimal ;
+    :intervalHigh "42.1"^^xsd:decimal ;
+    :pValue "0.019902106"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ;
     sosa:hasResult [
         a qudt:QuantityValue ;
-        qudt:numericValue "19.4"^^xsd:decimal ;
+        qudt:numericValue "27.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
+
+procedure:own-test-jan-18-priska
+    a sosa:Procedure , prov:Plan ;
+    rdfs:label "Frost på S:ta Priskas dag"@sv ;
+    rdfs:comment "Det är mer troligt än inte att det är frost natten före eller efter den 18 januari."@sv ;
+    dct:description "Ordspråket talar om sträng kyla. Vi prövar bara om det är frost. Vi har ingen polsk mätserie, så Potsdam får stå för Polen i den historiska bedömningen. För varje år räknade vi fram utfallet ur dygnsvärdena. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Ordspråket har inget tecken. Vi räknar andelen år med en frostdag den 18 eller 19 januari (dygnet den 18 rymmer natten före, dygnet den 19 natten efter) och jämför den med 50 procent, med ett exakt binomialtest. Intervallet är Wilsonintervallet för andelen minus det talet. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+
+dataset:own-test-jan-18-priska
+    a dcat:Dataset ;
+    dct:title "Egen prövning: Frost på S:ta Priskas dag, år för år"@sv ;
+    dct:description "En tabell för i dag, en historisk och en per variant: varje år för sig."@sv ;
+    dct:publisher agent:vaderlore ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcat:landingPage dataset:own-test-jan-18-priska ;
+    :creditText "Källa: Deutscher Wetterdienst (DWD), Climate Data Center, station 03987 Potsdam. Licens CC BY 4.0."@sv ,
+        "Källa: SMHI öppna data, station 98210 och 98230 Stockholm-Observatoriekullen, lufttemperatur. Licens CC BY 4.0."@sv ,
+        "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
+        <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ,
+        <https://example.org/vaderlore/dataset/uppsala-temperature> ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
+    dcat:distribution dataset:own-test-jan-18-priska-main-csv ,
+        dataset:own-test-jan-18-priska-historiskt-csv ,
+        dataset:own-test-jan-18-priska-uppsala-dygnsmedel-csv ,
+        dataset:own-test-jan-18-priska-juliansk-csv .
+
+dataset:own-test-jan-18-priska-main-csv
+    a dcat:Distribution ;
+    dct:title "jan-18-priska.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/jan-18-priska.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/jan-18-priska.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "f8c27b155f364838b53497ad30307077ebd4e3cd7ab1f9f11e4b625b5177be0b"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-jan-18-priska-historiskt-csv
+    a dcat:Distribution ;
+    dct:title "jan-18-priska-historiskt.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/jan-18-priska-historiskt.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/jan-18-priska-historiskt.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "e5582d84b85c60214b66ef65f7a7191d101851ca15c13246017b50dad170497d"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-jan-18-priska-uppsala-dygnsmedel-csv
+    a dcat:Distribution ;
+    dct:title "jan-18-priska-uppsala-dygnsmedel.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/jan-18-priska-uppsala-dygnsmedel.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/jan-18-priska-uppsala-dygnsmedel.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "42d0fce4bff330c662304899c445d1c27bc4c9e17cf845bcac61c7884d9153a8"^^xsd:hexBinary
+    ] .
+
+dataset:own-test-jan-18-priska-juliansk-csv
+    a dcat:Distribution ;
+    dct:title "jan-18-priska-juliansk.csv"@en ;
+    dcat:accessURL <https://example.org/vaderlore/data/derived/own-tests/jan-18-priska-juliansk.csv> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dct:issued "2026-12-29"^^xsd:date ;
+    :localPath "data/derived/own-tests/jan-18-priska-juliansk.csv"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "531b42c80002f3c294549a1efc06a4522427c436741bd20193de74fda56e3a39"^^xsd:hexBinary
+    ] .
+
+result:own-test-jan-18-priska
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Frost på S:ta Priskas dag: I dag: Sverige från 1961"@sv ;
+    :testId "jan-18-priska"^^xsd:token ;
+    :testVariant "main"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:stockholm ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-jan-18-priska ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1961-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2026-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "66"^^xsd:integer ;
+    :signYears "66"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "81.8"^^xsd:decimal ;
+    :rateWithoutSign "50.0"^^xsd:decimal ;
+    :intervalLow "20.9"^^xsd:decimal ;
+    :intervalHigh "39.3"^^xsd:decimal ;
+    :pValue "0.000000169"^^xsd:decimal ;
+    :correctedPValue "0.000003050"^^xsd:decimal ;
+    :testsRun "18"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-18-priska ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "31.8"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
+
+result:own-test-jan-18-priska-historiskt
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Frost på S:ta Priskas dag: Historiskt: Potsdam, alla år"@sv ;
+    :testId "jan-18-priska"^^xsd:token ;
+    :testVariant "historiskt"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:potsdam ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-jan-18-priska ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1893-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "133"^^xsd:integer ;
+    :signYears "133"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "80.5"^^xsd:decimal ;
+    :rateWithoutSign "50.0"^^xsd:decimal ;
+    :intervalLow "22.9"^^xsd:decimal ;
+    :intervalHigh "36.3"^^xsd:decimal ;
+    :pValue "0.000000000"^^xsd:decimal ;
+    :correctedPValue "0.000000000"^^xsd:decimal ;
+    :testsRun "18"^^xsd:integer ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-18-priska ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "30.5"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
+
+result:own-test-jan-18-priska-uppsala-dygnsmedel
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Frost på S:ta Priskas dag: Uppsala från 1722, dygnsmedeltemperatur"@sv ;
+    :testId "jan-18-priska"^^xsd:token ;
+    :testVariant "uppsala-dygnsmedel"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:uppsala ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-jan-18-priska ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1722-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "304"^^xsd:integer ;
+    :signYears "304"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "80.9"^^xsd:decimal ;
+    :rateWithoutSign "50.0"^^xsd:decimal ;
+    :intervalLow "26.1"^^xsd:decimal ;
+    :intervalHigh "34.9"^^xsd:decimal ;
+    :pValue "0.000000000"^^xsd:decimal ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "30.9"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
+
+result:own-test-jan-18-priska-juliansk
+    a sosa:Observation , prov:Entity ;
+    rdfs:label "Frost på S:ta Priskas dag: Gamla stilens datum (elva dagar senare)"@sv ;
+    :testId "jan-18-priska"^^xsd:token ;
+    :testVariant "juliansk"^^xsd:token ;
+    sosa:hasFeatureOfInterest place:potsdam ;
+    sosa:observedProperty <http://vocab.nerc.ac.uk/collection/P07/current/CFSN0023/> ;
+    sosa:usedProcedure procedure:own-test-jan-18-priska ;
+    sosa:phenomenonTime [
+        a time:Interval ;
+        time:hasBeginning [ a time:Instant ; time:inXSDDate "1893-01-01"^^xsd:date ] ;
+        time:hasEnd [ a time:Instant ; time:inXSDDate "2025-12-31"^^xsd:date ]
+    ] ;
+    :sampleSize "133"^^xsd:integer ;
+    :signYears "133"^^xsd:integer ;
+    :yearsLeftOut "0"^^xsd:integer ;
+    :rateWithSign "75.9"^^xsd:decimal ;
+    :rateWithoutSign "50.0"^^xsd:decimal ;
+    :intervalLow "18.0"^^xsd:decimal ;
+    :intervalHigh "32.4"^^xsd:decimal ;
+    :pValue "0.000000002"^^xsd:decimal ;
+    prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ;
+    sosa:hasResult [
+        a qudt:QuantityValue ;
+        qudt:numericValue "25.9"^^xsd:decimal ;
+        qudt:unit <http://qudt.org/vocab/unit/PERCENT>
+    ] ;
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-19
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Vackrast väder på Hindriksmässan"@sv ;
     rdfs:comment "Den 19 januari är det oftare uppehåll än dagarna runt omkring (16–18 och 20–22 januari)."@sv ;
-    dct:description "Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol. För varje år räknade vi fram utfallet ur dygnsvärdena. Regn är minst 0,1 mm nederbörd på ett dygn. Ordspråket har inget tecken. Vi jämför andelen år med uppehåll den 19 januari med andelen uppehållsdagar 16–18 och 20–22 januari samma år, med ett exakt binomialtest. Intervallet är Wilsonintervallet för den första andelen minus den andra. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol. För varje år räknade vi fram utfallet ur dygnsvärdena. Regn är minst 0,1 mm nederbörd på ett dygn. Ordspråket har inget tecken. Vi jämför andelen år med uppehåll den 19 januari med andelen uppehållsdagar 16–18 och 20–22 januari samma år, med ett exakt binomialtest. Intervallet är Wilsonintervallet för den första andelen minus den andra. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-19
     a dcat:Dataset ;
@@ -2396,7 +2598,7 @@ dataset:own-test-jan-19
     :creditText "Källa: SMHI öppna data, station 97520 Uppsala, nederbörd. Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-19-main-csv ,
         dataset:own-test-jan-19-historiskt-csv ,
         dataset:own-test-jan-19-juliansk-csv .
@@ -2462,15 +2664,15 @@ result:own-test-jan-19
     :intervalHigh "3.4"^^xsd:decimal ;
     :pValue "0.176619188"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-19 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-8.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-19-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2494,7 +2696,7 @@ result:own-test-jan-19-historiskt
     :intervalHigh "1.4"^^xsd:decimal ;
     :pValue "0.128520035"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.613405546"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-19 ;
@@ -2503,8 +2705,8 @@ result:own-test-jan-19-historiskt
         qudt:numericValue "-5.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-19-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2533,8 +2735,8 @@ result:own-test-jan-19-juliansk
         qudt:numericValue "-4.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-19-period-early
     a sosa:Observation , prov:Entity ;
@@ -2563,8 +2765,8 @@ result:own-test-jan-19-period-early
         qudt:numericValue "-3.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-19-period-late
     a sosa:Observation , prov:Entity ;
@@ -2593,14 +2795,14 @@ result:own-test-jan-19-period-late
         qudt:numericValue "-8.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-22
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Kall Vincentius, het Lars"@sv ;
     rdfs:comment "Om den 22 januari är bland de kallaste blir den 10 augusti oftare bland de varmaste än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-22
     a dcat:Dataset ;
@@ -2614,7 +2816,7 @@ dataset:own-test-jan-22
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-22-main-csv ,
         dataset:own-test-jan-22-historiskt-csv ,
         dataset:own-test-jan-22-juliansk-csv .
@@ -2680,15 +2882,15 @@ result:own-test-jan-22
     :intervalHigh "30.4"^^xsd:decimal ;
     :pValue "0.779885350"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-22 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "6.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-22-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2712,15 +2914,15 @@ result:own-test-jan-22-historiskt
     :intervalHigh "24.9"^^xsd:decimal ;
     :pValue "0.438383112"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-22 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "7.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-22-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2749,14 +2951,14 @@ result:own-test-jan-22-juliansk
         qudt:numericValue "-15.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-25
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Antonius bygger bron, Paulus bryter den"@sv ;
     rdfs:comment "Om den 17 januari är en frostdag blir det oftare tö den 25 januari än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Tö: dygnets högsta temperatur är 0,0 grader eller varmare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Tö: dygnets högsta temperatur är 0,0 grader eller varmare. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-25
     a dcat:Dataset ;
@@ -2772,7 +2974,7 @@ dataset:own-test-jan-25
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-25-main-csv ,
         dataset:own-test-jan-25-historiskt-csv ,
         dataset:own-test-jan-25-uppsala-dygnsmedel-csv ,
@@ -2852,15 +3054,15 @@ result:own-test-jan-25
     :intervalHigh "14.9"^^xsd:decimal ;
     :pValue "0.612576270"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-25 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-9.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-25-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2884,15 +3086,15 @@ result:own-test-jan-25-historiskt
     :intervalHigh "15.6"^^xsd:decimal ;
     :pValue "1.000000000"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> , <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-25 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-0.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-25-uppsala-dygnsmedel
     a sosa:Observation , prov:Entity ;
@@ -2921,8 +3123,8 @@ result:own-test-jan-25-uppsala-dygnsmedel
         qudt:numericValue "-18.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-25-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2951,14 +3153,14 @@ result:own-test-jan-25-juliansk
         qudt:numericValue "-20.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-26
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Kall Polykarpus, varm sommar"@sv ;
     rdfs:comment "Om den 26 januari är bland de kallaste blir sommaren (juni–augusti) oftare bland de varmaste än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-26
     a dcat:Dataset ;
@@ -2972,7 +3174,7 @@ dataset:own-test-jan-26
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-26-main-csv ,
         dataset:own-test-jan-26-historiskt-csv ,
         dataset:own-test-jan-26-mild-och-vat-csv ,
@@ -3052,15 +3254,15 @@ result:own-test-jan-26
     :intervalHigh "3.1"^^xsd:decimal ;
     :pValue "0.099641085"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-26 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-22.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-26-historiskt
     a sosa:Observation , prov:Entity ;
@@ -3084,7 +3286,7 @@ result:own-test-jan-26-historiskt
     :intervalHigh "10.9"^^xsd:decimal ;
     :pValue "1.000000000"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.052070278"^^xsd:decimal ;
     :correctedPeriodPValue "0.468632499"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-26 ;
@@ -3093,8 +3295,8 @@ result:own-test-jan-26-historiskt
         qudt:numericValue "-0.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-26-mild-och-vat
     a sosa:Observation , prov:Entity ;
@@ -3123,8 +3325,8 @@ result:own-test-jan-26-mild-och-vat
         qudt:numericValue "-1.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-26-juliansk
     a sosa:Observation , prov:Entity ;
@@ -3153,8 +3355,8 @@ result:own-test-jan-26-juliansk
         qudt:numericValue "4.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-26-period-early
     a sosa:Observation , prov:Entity ;
@@ -3183,8 +3385,8 @@ result:own-test-jan-26-period-early
         qudt:numericValue "4.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-26-period-late
     a sosa:Observation , prov:Entity ;
@@ -3213,14 +3415,14 @@ result:own-test-jan-26-period-late
         qudt:numericValue "-22.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-28
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Karls väder i sju veckor"@sv ;
     rdfs:comment "Om den 28 januari är bland de kallaste blir de följande sju veckorna (29 januari–18 mars) oftare bland de kallaste än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-28
     a dcat:Dataset ;
@@ -3234,7 +3436,7 @@ dataset:own-test-jan-28
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-28-main-csv ,
         dataset:own-test-jan-28-historiskt-csv ,
         dataset:own-test-jan-28-mild-csv ,
@@ -3328,15 +3530,15 @@ result:own-test-jan-28
     :intervalHigh "55.3"^^xsd:decimal ;
     :pValue "0.010790803"^^xsd:decimal ;
     :correctedPValue "0.161862040"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-28 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "34.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-28-historiskt
     a sosa:Observation , prov:Entity ;
@@ -3360,7 +3562,7 @@ result:own-test-jan-28-historiskt
     :intervalHigh "32.2"^^xsd:decimal ;
     :pValue "0.000380792"^^xsd:decimal ;
     :correctedPValue "0.006473471"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.352583224"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , <https://example.org/vaderlore/dataset/uppsala-temperature> , dataset:own-test-jan-28 ;
@@ -3369,8 +3571,8 @@ result:own-test-jan-28-historiskt
         qudt:numericValue "20.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-28-mild
     a sosa:Observation , prov:Entity ;
@@ -3399,8 +3601,8 @@ result:own-test-jan-28-mild
         qudt:numericValue "27.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-28-regn
     a sosa:Observation , prov:Entity ;
@@ -3429,8 +3631,8 @@ result:own-test-jan-28-regn
         qudt:numericValue "18.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-28-juliansk
     a sosa:Observation , prov:Entity ;
@@ -3459,8 +3661,8 @@ result:own-test-jan-28-juliansk
         qudt:numericValue "26.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-28-period-early
     a sosa:Observation , prov:Entity ;
@@ -3489,8 +3691,8 @@ result:own-test-jan-28-period-early
         qudt:numericValue "20.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-28-period-late
     a sosa:Observation , prov:Entity ;
@@ -3519,14 +3721,14 @@ result:own-test-jan-28-period-late
         qudt:numericValue "34.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 procedure:own-test-jan-29
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Torr januari, våt sommar"@sv ;
     rdfs:comment "Om januari är bland de torraste blir sommaren (juni–augusti) oftare bland de blötaste än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 17 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 18 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv .
 
 dataset:own-test-jan-29
     a dcat:Dataset ;
@@ -3538,7 +3740,7 @@ dataset:own-test-jan-29
     :creditText "Källa: SMHI öppna data, station 97520 Uppsala, nederbörd. Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z ;
     dcat:distribution dataset:own-test-jan-29-main-csv ,
         dataset:own-test-jan-29-historiskt-csv ,
         dataset:own-test-jan-29-vat-csv .
@@ -3604,15 +3806,15 @@ result:own-test-jan-29
     :intervalHigh "8.5"^^xsd:decimal ;
     :pValue "0.270593271"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-29 ;
     sosa:hasResult [
         a qudt:QuantityValue ;
         qudt:numericValue "-15.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-29-historiskt
     a sosa:Observation , prov:Entity ;
@@ -3636,7 +3838,7 @@ result:own-test-jan-29-historiskt
     :intervalHigh "7.9"^^xsd:decimal ;
     :pValue "0.420370426"^^xsd:decimal ;
     :correctedPValue "1.000000000"^^xsd:decimal ;
-    :testsRun "17"^^xsd:integer ;
+    :testsRun "18"^^xsd:integer ;
     :periodPValue "0.153255601"^^xsd:decimal ;
     :correctedPeriodPValue "1.000000000"^^xsd:decimal ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> , dataset:own-test-jan-29 ;
@@ -3645,8 +3847,8 @@ result:own-test-jan-29-historiskt
         qudt:numericValue "-6.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-29-vat
     a sosa:Observation , prov:Entity ;
@@ -3675,8 +3877,8 @@ result:own-test-jan-29-vat
         qudt:numericValue "1.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-29-period-early
     a sosa:Observation , prov:Entity ;
@@ -3705,8 +3907,8 @@ result:own-test-jan-29-period-early
         qudt:numericValue "8.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .
 
 result:own-test-jan-29-period-late
     a sosa:Observation , prov:Entity ;
@@ -3735,5 +3937,5 @@ result:own-test-jan-29-period-late
         qudt:numericValue "-15.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2026-12-29T15:30:39Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-january-20261229T153039Z .
+    sosa:resultTime "2026-12-29T16:04:30Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-january-20261229T160430Z .

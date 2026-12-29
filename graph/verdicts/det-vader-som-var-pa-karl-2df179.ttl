@@ -33,7 +33,7 @@ verdict:det-vader-som-var-pa-karl-2df179-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är +9 till +55 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är +9 till +55 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När den 28 januari var bland de kallaste (21 år) gällde det att de sju följande veckorna blev bland de kallaste i 57 procent av åren, annars i 23 procent. Skillnaden är +34 procentenheter (95 % intervall +9 till +55), p = 0,011, men inte efter korrektion för att vi har gjort flera test."@sv ;
     prov:wasDerivedFrom result:own-test-jan-28 ;
     :supportedBy result:own-test-jan-28 .
@@ -48,7 +48,7 @@ verdict:det-vader-som-var-pa-karl-2df179-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är +9 till +32 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är +9 till +32 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När den 28 januari var bland de kallaste (96 år) gällde det att de sju följande veckorna blev bland de kallaste i 47 procent av åren, annars i 26 procent. Skillnaden är +21 procentenheter (95 % intervall +9 till +32), p under 0,001, även efter korrektion för att vi har gjort flera test."@sv ;
     prov:wasDerivedFrom result:own-test-jan-28-historiskt ;
     :supportedBy result:own-test-jan-28-historiskt .

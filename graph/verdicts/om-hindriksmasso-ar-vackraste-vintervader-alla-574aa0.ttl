@@ -33,7 +33,7 @@ verdict:om-hindriksmasso-ar-vackraste-vintervader-alla-574aa0-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −20 till +3 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol."@sv ;
+    :uncertainty "Intervallet för skillnaden är −20 till +3 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången. Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol."@sv ;
     :hasTruthComment "Vi räknade 66 år (1961–2026, Uppsala). Den 19 januari var det uppehåll i 42 procent av åren, dagarna runt omkring i 51 procent. Skillnaden är −9 procentenheter (95 % intervall −20 till +3), p = 0,177, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-19 ;
     :supportedBy result:own-test-jan-19 .
@@ -48,7 +48,7 @@ verdict:om-hindriksmasso-ar-vackraste-vintervader-alla-574aa0-vaderlore-historis
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −13 till +1 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats. Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol."@sv ;
+    :uncertainty "Intervallet för skillnaden är −13 till +1 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången. Vackert väder prövas som uppehåll. Vi har inga uppgifter om sol."@sv ;
     :hasTruthComment "Vi räknade 191 år (1836–2026, Uppsala). Den 19 januari var det uppehåll i 44 procent av åren, dagarna runt omkring i 50 procent. Skillnaden är −6 procentenheter (95 % intervall −13 till +1), p = 0,129, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-19-historiskt ;
     :supportedBy result:own-test-jan-19-historiskt .

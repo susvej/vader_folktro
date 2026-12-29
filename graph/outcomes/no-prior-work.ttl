@@ -9665,7 +9665,6 @@ saying:w-czerwcu-goracego-lata-zdrowa-wiec-0fe47d :noPriorWorkAsOf "2026-12-23"^
 saying:w-deszcz-kos-w-pogode-zbieraj-bb00b7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:w-dzien-sw-agaty-jesli-sonko-91bb9c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:w-dzien-sw-jakoba-chmury-beda-904d41 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:w-dzien-sw-pryski-mroz-zaziera-1ae351 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:w-dzien-symona-judy-boi-sie-410b6c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:w-gromnice-milszym-w-owczarni-wilk-a5df3d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:w-jesieni-gdy-tuste-ptaki-mroz-587b92 :noPriorWorkAsOf "2026-12-23"^^xsd:date .

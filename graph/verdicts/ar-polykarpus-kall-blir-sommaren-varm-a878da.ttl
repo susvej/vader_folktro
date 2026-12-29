@@ -33,7 +33,7 @@ verdict:ar-polykarpus-kall-blir-sommaren-varm-a878da-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −41 till +3 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −41 till +3 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När den 26 januari var bland de kallaste (20 år) gällde det att sommaren blev bland de varmaste i 20 procent av åren, annars i 42 procent. Skillnaden är −22 procentenheter (95 % intervall −41 till +3), p = 0,100, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-26 ;
     :supportedBy result:own-test-jan-26 .
@@ -48,7 +48,7 @@ verdict:ar-polykarpus-kall-blir-sommaren-varm-a878da-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −12 till +11 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −12 till +11 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 304 år (1722–2025, Uppsala). När den 26 januari var bland de kallaste (97 år) gällde det att sommaren blev bland de varmaste i 34 procent av åren, annars i 35 procent. Skillnaden är −1 procentenheter (95 % intervall −12 till +11), p = 1,000, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-26-historiskt ;
     :supportedBy result:own-test-jan-26-historiskt .

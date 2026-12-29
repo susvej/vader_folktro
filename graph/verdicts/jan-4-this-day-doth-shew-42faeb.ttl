@@ -34,7 +34,7 @@ verdict:jan-4-this-day-doth-shew-42faeb-vaderlore
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −7 till +39 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −7 till +39 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 65 år (1961–2025, Uppsala). När den 4 januari var bland de varmaste (24 år) gällde det att november blev bland de varmaste i 46 procent av åren, annars i 29 procent. Skillnaden är +17 procentenheter (95 % intervall −7 till +39), p = 0,192, och skillnaden kan vara slump."@sv ;
     prov:wasDerivedFrom verdict:jan-4-this-day-doth-shew-42faeb-s46-jan-4-this-day-doth-shew-42faeb-g12 ,
         result:own-test-jan-04 ;
@@ -50,7 +50,7 @@ verdict:jan-4-this-day-doth-shew-42faeb-vaderlore-historiskt
     prov:wasAttributedTo agent:vaderlore ,
         agent:claude ;
     dct:date "2026-12-29"^^xsd:date ;
-    :uncertainty "Intervallet för skillnaden är −21 till +2 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 17 januariordspråk har prövats."@sv ;
+    :uncertainty "Intervallet för skillnaden är −21 till +2 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 18 ordspråk har prövats i den här omgången."@sv ;
     :hasTruthComment "Vi räknade 255 år (1772–2026, mellersta England). När den 4 januari var bland de varmaste (89 år) gällde det att november blev bland de varmaste i 30 procent av åren, annars i 40 procent. Skillnaden är −10 procentenheter (95 % intervall −21 till +2), p = 0,134, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte."@sv ;
     prov:wasDerivedFrom result:own-test-jan-04-historiskt ;
     :supportedBy result:own-test-jan-04-historiskt .

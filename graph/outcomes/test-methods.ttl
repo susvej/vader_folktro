@@ -10865,11 +10865,6 @@ method:recipe-d72a69291f
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature , dataset:uppsala-precipitation-97520 .
 
-method:recipe-d72d2b85e1
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Ta fram uppgifter om frosten den 18 januari (Prisca) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
-
 method:recipe-d754da2a11
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var uppehåll den 11 november (Mårten biskop) eller inte. Jämför sedan temperaturen efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -22338,7 +22333,6 @@ saying:w-dzien-gromnic-jesli-sonce-jasno-fee22e :hasPossibleTestMethod method:re
 saying:w-dzien-marji-nawiedzin-gdy-deszczyk-a09668 :hasPossibleTestMethod method:recipe-f27327d3e7 .
 saying:w-dzien-sw-agaty-jesli-sonko-91bb9c :hasPossibleTestMethod method:recipe-52f337b03f .
 saying:w-dzien-sw-jakoba-chmury-beda-904d41 :hasPossibleTestMethod method:recipe-6e0da8f312 .
-saying:w-dzien-sw-pryski-mroz-zaziera-1ae351 :hasPossibleTestMethod method:recipe-d72d2b85e1 .
 saying:w-dzien-symona-judy-boi-sie-410b6c :hasPossibleTestMethod method:recipe-4053b3bbf0 .
 saying:w-gromnice-milszym-w-owczarni-wilk-a5df3d :hasPossibleTestMethod method:recipe-c05a45807f .
 saying:w-jesieni-gdy-tuste-ptaki-mroz-587b92 :hasPossibleTestMethod method:protocol-d384a26dea .
