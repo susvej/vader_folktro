@@ -122,3 +122,5 @@ Gemini cost: round 1 was $0.43 for all 52. Expect about the same per full re-che
   `build_events.py import`, then update `SEEDS`, the event counts and `test_schedule.py`.
 - 2026-12-30: batch 1 approved and imported (36 events). Batch 2 (entries 18-28) in the sheet, not
   approved; review page `research/history-candidates/review-batch-3.html`.
+
+- 2026-12-30: entries 29-39 imported (58 events). Waiting for owner review in review-batch-6.html: entries 40-46 and 48-51, plus the owner's added entries 53-67 (Asia, Australia, Zanzibar 1872).
