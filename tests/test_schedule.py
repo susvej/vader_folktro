@@ -140,10 +140,10 @@ def test_day_event_before_month_before_season():
 
 
 def test_a_season_event_is_proposed_on_the_first_of_its_months(proposal):
-    assert proposal["2027-07-01"]["events"] == ["1601-finland-efter-huaynaputina"]
+    assert proposal["2027-07-01"]["events"] == ["1601-finland-efter-huaynaputina", "2018-torkan-och-skogsbranderna"]
     for on in ("2027-01-01", "2027-02-01", "2027-12-01"):
-        assert proposal[on]["events"] == ["1709-stora-frostvintern"]
-    assert sum(bool(day["events"]) for day in proposal.values()) == 15  # 9 day events, 6 firsts
+        assert proposal[on]["events"] == ["1709-stora-frostvintern", "1779-1780-harda-vintern-i-nordamerika"]
+    assert sum(bool(day["events"]) for day in proposal.values()) == 18  # 11 day events, 7 firsts
 
 
 # --- ranking by Gemini (faked) -----------------------------------------------------------

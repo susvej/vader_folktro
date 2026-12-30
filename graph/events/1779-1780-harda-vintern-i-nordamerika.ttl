@@ -1,0 +1,65 @@
+# Event: The Hard Winter of 1779–80 (story 6.4). Claims and quotes: row 14 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1779-1780-harda-vintern-i-nordamerika
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den hårda vintern 1779–1780"@sv , "The Hard Winter of 1779–80"@en ;
+    :hasText "Vintern 1779–80 var en av de kallaste man känner till i östra Nordamerika. I januari 1780 gick människor till fots över den frusna Hudsonfloden från New York till New Jersey, och även Chesapeakebukten frös. Washingtons armé övervintrade i Morristown i New Jersey. Där föll snön tjugoåtta gånger, en tvådagarsstorm i början av januari lämnade drivor på över en meter, och soldaterna saknade mat, kläder och filtar. Förhållandena blev hårdare än vid Valley Forge tidigare under kriget."@sv ;
+    :hasDate "1780-24"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "frost"@en , "snow"@en , "ice"@en ;
+    dct:source source:battlefields-hard-winter ,
+        source:nps-morristown-hard-winter ;
+    :hasWeatherClaim claim:1779-1780-harda-vintern-i-nordamerika-1 , claim:1779-1780-harda-vintern-i-nordamerika-2 , claim:1779-1780-harda-vintern-i-nordamerika-3 , claim:1779-1780-harda-vintern-i-nordamerika-4 , claim:1779-1780-harda-vintern-i-nordamerika-5 , claim:1779-1780-harda-vintern-i-nordamerika-6 .
+
+claim:1779-1780-harda-vintern-i-nordamerika-1
+    a :WeatherClaim ;
+    :hasText "Vintern 1779–80 var en av de kallaste som man har uppgifter om."@sv ;
+    :quotation "the season bridging the end of 1779 and early 1780 proved to be one of the coldest on record."@en ;
+    dct:source source:battlefields-hard-winter .
+
+claim:1779-1780-harda-vintern-i-nordamerika-2
+    a :WeatherClaim ;
+    :hasText "Januari 1780 räknas som den mest ihållande kalla månaden i östra USA:s historia."@sv ;
+    :quotation "January 1780 rated as the most persistently cold calendar month in the history of the eastern United States"@en ;
+    dct:source source:nps-morristown-hard-winter .
+
+claim:1779-1780-harda-vintern-i-nordamerika-3
+    a :WeatherClaim ;
+    :hasText "I januari 1780 gick människor till fots över den frusna Hudsonfloden."@sv ;
+    :quotation "on January 16, 1780, people were walking across the frozen Hudson River from New York to Paulus Hook (today Jersey City) New Jersey."@en ;
+    dct:source source:nps-morristown-hard-winter .
+
+claim:1779-1780-harda-vintern-i-nordamerika-4
+    a :WeatherClaim ;
+    :hasText "Chesapeakebukten frös."@sv ;
+    :quotation "Chesapeake Bay and the York River in Virginia froze over for the first time since Europeans settled there."@en ;
+    dct:source source:nps-morristown-hard-winter .
+
+claim:1779-1780-harda-vintern-i-nordamerika-5
+    a :WeatherClaim ;
+    :hasText "Det snöade tjugoåtta gånger i Morristown under arméns vistelse."@sv ;
+    :quotation "Morristown received twenty-eight snowfalls during the Continental Army’s residence there, adding to the miserable conditions the troops faced in the wake of the shortages of food and supplies."@en ;
+    dct:source source:battlefields-hard-winter .
+
+claim:1779-1780-harda-vintern-i-nordamerika-6
+    a :WeatherClaim ;
+    :hasText "En snöstorm i början av januari varade i två dagar och lämnade över en meter snö."@sv ;
+    :quotation "In early January, there was a blizzard that lasted for two days, leaving 4 feet of snow in its wake."@en ;
+    dct:source source:battlefields-hard-winter .

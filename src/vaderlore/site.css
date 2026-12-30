@@ -246,3 +246,6 @@ th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-ali
 .timeline li::before { content: ""; position: absolute; left: -0.45rem; top: 0.4rem; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--heading); border: 2px solid var(--bg); }
 .timeline a { display: inline-block; padding: 0.35rem 0; }
 .timeline .when { display: block; font-size: 0.9rem; color: var(--muted); }
+
+.claims li { margin-bottom: 1rem; }
+.claims blockquote { margin: 0.25rem 0 0.25rem 1rem; color: var(--muted); }

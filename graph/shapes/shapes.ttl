@@ -694,6 +694,26 @@ shape:ClimatePeriodLinkShape
     sh:message "Only a :ClimateContext may carry :climatePeriod; link an event or saying to a period through :hasClimateContext and a context node with a cited source (FR-KG-10)."@en .
 
 # A climate context belongs to an event or saying; an orphan link to a period is an error.
+shape:WeatherClaimShape
+    a sh:NodeShape ;
+    sh:targetClass :WeatherClaim ;
+    sh:property [
+        sh:path :hasText ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A weather claim has exactly one :hasText, in Swedish."@en
+    ] , [
+        sh:path :quotation ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:datatype rdf:langString ;
+        sh:message "A weather claim has exactly one :quotation, with a language tag."@en
+    ] , [
+        sh:path dct:source ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:class :Source ;
+        sh:message "A weather claim has exactly one dct:source, a :Source (INV-1)."@en
+    ] .
+
 shape:ClimateContextShape
     a sh:NodeShape ;
     sh:targetClass :ClimateContext ;

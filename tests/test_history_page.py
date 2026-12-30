@@ -45,9 +45,9 @@ def test_every_event_is_on_the_timeline_once_and_oldest_first(site, page):
     entries = entries_of(page)
     pages = {p.parent.relative_to(site).as_posix() for p in site.glob("event/*/index.html")}
     assert sorted(x["href"] for x in entries) == sorted(pages)
-    slugs_in_order = [x["href"].removeprefix("event/") for x in entries]
-    assert slugs_in_order == sorted(slugs_in_order, key=lambda s: int(s[:4]))
-    assert entries[0]["when"] == "sommaren 1601"
+    first_years = [int(x["data"]["y"].split()[0]) for x in entries]
+    assert first_years == sorted(first_years)
+    assert entries[0]["when"] == "september 480 f.Kr."
     assert '<div id="events-filter" class="filter" hidden>' in page
     assert not re.search(r"<li[^>]* hidden", page)
     assert (site / "events.js").is_file()
@@ -62,8 +62,10 @@ def test_the_list_of_sayings_has_no_events(site):
 
 def test_the_years_offered_are_those_an_event_covers(page):
     select = page.partition('<select id="events-y">')[2].partition("</select>")[0]
-    years = [int(y) for y in re.findall(r'<option value="(\d+)">', select)]
-    assert years == sorted({int(y) for x in entries_of(page) for y in x["data"]["y"].split()})
+    years = [int(y) for y in re.findall(r'<option value="(-?\d+)">', select)]
+    covered = [[int(y) for y in x["data"]["y"].split()] for x in entries_of(page)]
+    # a range of more than 20 years offers its first and last year only (story 6.4)
+    assert years == sorted({y for ys in covered for y in (ys if len(ys) <= 20 else (ys[0], ys[-1]))})
 
 
 @pytest.mark.parametrize("value, years, months", [
@@ -78,6 +80,12 @@ def test_the_years_offered_are_those_an_event_covers(page):
 ])
 def test_what_an_event_date_covers(value, years, months):
     assert site_module.event_span(value) == (years, months)
+
+
+def test_a_long_range_offers_only_its_first_and_last_year(page):
+    years = page.partition('<select id="events-y">')[2].partition("</select>")[0]
+    assert '<option value="800">' in years and '<option value="1000">' in years  # the Maya droughts
+    assert '<option value="900">' not in years
 
 
 def test_the_timeline_order_is_by_the_first_date_covered():

@@ -670,6 +670,25 @@
     rdfs:label "Klimatperiod"@sv , "Climate period"@en ;
     rdfs:comment "A climate period such as the Little Ice Age or a volcanic winter. It carries no dates of its own, because sources and regions date it differently; each climate context states its own source (FR-KG-10)."@en .
 
+:WeatherClaim
+    a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Väderpåstående"@sv , "Weather claim"@en ;
+    rdfs:comment "One statement about the weather in an event's text, with the sentence of a source that supports it: :hasText (Swedish), :quotation (in the source's language) and dct:source (story 6.4)."@en .
+
+:hasWeatherClaim
+    a owl:ObjectProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range :WeatherClaim ;
+    rdfs:label "har väderpåstående"@sv , "has weather claim"@en ;
+    rdfs:comment "A weather claim of an event, shown on its page with its evidence (story 6.4)."@en .
+
+:quotation
+    a owl:DatatypeProperty ;
+    rdfs:domain :WeatherClaim ;
+    rdfs:label "citat"@sv , "quotation"@en ;
+    rdfs:comment "A short quotation from the source, tagged with the source's language."@en .
+
 :ClimateContext
     a owl:Class ;
     rdfs:subClassOf prov:Entity ;

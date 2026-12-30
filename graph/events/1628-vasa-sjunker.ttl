@@ -1,0 +1,49 @@
+# Event: The Vasa sinks (story 6.4). Claims and quotes: row 8 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1628-vasa-sjunker
+    a :WeatherRelatedEvent ;
+    rdfs:label "Vasa sjunker"@sv , "The Vasa sinks"@en ;
+    :hasText "Den 20 augusti 1628 (10 augusti, tio dagar tidigare, i dåtidens julianska kalender) gav sig det nya örlogsskeppet Vasa ut på sin jungfrufärd från Stockholm. Vädret var lugnt, med bara en lätt bris från sydväst. En vindby fick ändå skeppet att kränga, och efter en ny, starkare by forsade vatten in genom de öppna kanonportarna. Efter ungefär 1 300 meter sjönk det. Vinden utlöste olyckan, men felet fanns i skeppet, som var för tungt upptill. Vasa bärgades 1961 och visas i dag på Vasamuseet."@sv ;
+    :hasDate "1628-08-20"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "10 augusti 1628 (g.s.)"@sv ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "wind"@en ;
+    dct:source source:wikipedia-vasa-ship ,
+        source:wikipedia-adoption-of-the-gregorian-calendar ;
+    :hasWeatherClaim claim:1628-vasa-sjunker-1 , claim:1628-vasa-sjunker-2 , claim:1628-vasa-sjunker-3 .
+
+claim:1628-vasa-sjunker-1
+    a :WeatherClaim ;
+    :hasText "Vädret var lugnt, med en lätt bris från sydväst."@sv ;
+    :quotation "The day was calm, and the only wind was a light breeze from the southwest."@en ;
+    dct:source source:wikipedia-vasa-ship .
+
+claim:1628-vasa-sjunker-2
+    a :WeatherClaim ;
+    :hasText "En vindby fick skeppet att kränga."@sv ;
+    :quotation "As Vasa passed under the lee of the bluffs to the south (now called Södermalm), a gust of wind filled her sails, and she heeled suddenly to port."@en ;
+    dct:source source:wikipedia-vasa-ship .
+
+claim:1628-vasa-sjunker-3
+    a :WeatherClaim ;
+    :hasText "En starkare by tryckte ned kanonportarna under vattnet."@sv ;
+    :quotation "At Tegelviken, where there is a gap in the bluffs, an even stronger gust again forced the ship onto her port side, this time pushing the open lower gunports under the surface, allowing water to rush in onto the lower gundeck."@en ;
+    dct:source source:wikipedia-vasa-ship .

@@ -1,0 +1,41 @@
+# Event: Campanius records the weather in New Sweden (story 6.4). Claims and quotes: row 9 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1644-1645-campanius-vader-i-nya-sverige
+    a :WeatherRelatedEvent ;
+    rdfs:label "Campanius antecknar vädret i Nya Sverige"@sv , "Campanius records the weather in New Sweden"@en ;
+    :hasText "Prästen Johannes Campanius, född i Stockholm, kom 1643 till den svenska kolonin Nya Sverige, i nuvarande Delaware i USA. Där förde han dagliga anteckningar om vädret. Uppgifter från bland annat 1644 och 1645 gavs ut i Sverige 1702. Det året publicerade sonsonen Thomas Campanius Holm en bok om kolonin som bygger på farfaderns anteckningar. Campanius kallas av en del för Amerikas första väderobservatör."@sv ;
+    :hasDate "1644/1645"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "temperature"@en ;
+    dct:source source:wikipedia-john-campanius ,
+        source:wikipedia-thomas-campanius-holm ;
+    :hasWeatherClaim claim:1644-1645-campanius-vader-i-nya-sverige-1 , claim:1644-1645-campanius-vader-i-nya-sverige-2 .
+
+claim:1644-1645-campanius-vader-i-nya-sverige-1
+    a :WeatherClaim ;
+    :hasText "Campanius förde dagliga anteckningar om vädret i Nya Sverige."@sv ;
+    :quotation "He is considered by some to be the first weatherman in America because he kept a daily record of the weather at New Sweden."@en ;
+    dct:source source:wikipedia-john-campanius .
+
+claim:1644-1645-campanius-vader-i-nya-sverige-2
+    a :WeatherClaim ;
+    :hasText "Uppgifter från 1644 och 1645 gavs ut i Sverige 1702."@sv ;
+    :quotation "The records included at least 1644 and 1645 and were published in Sweden in 1702."@en ;
+    dct:source source:wikipedia-john-campanius .

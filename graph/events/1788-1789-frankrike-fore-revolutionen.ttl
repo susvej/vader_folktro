@@ -1,0 +1,42 @@
+# Event: Hail and a hard winter before the French Revolution (story 6.4). Claims and quotes: row 17 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1788-1789-frankrike-fore-revolutionen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Hagel och hård vinter före franska revolutionen"@sv , "Hail and a hard winter before the French Revolution"@en ;
+    :hasText "Den 13 juli 1788 drog våldsamma hagelskurar över Frankrike och slog sönder grödor i nordväst och kring Paris. Efter den dåliga skörden kom den kallaste vintern på årtionden. Brödpriserna steg kraftigt. Enligt penningmuseet MoneyMuseum nådde de 1700-talets högsta nivå den 14 juli 1789, samma dag som Bastiljen stormades. Vädret var en påfrestning bland flera: den franska staten var redan i en svår finanskris."@sv ;
+    :hasDate "1788/1789"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "hail"@en , "frost"@en , "harvest failure"@en ;
+    dct:source source:alphahistory-harvest-failures ,
+        source:wikipedia-causes-of-the-french-revolution ,
+        source:moneymuseum-french-revolution ;
+    :hasWeatherClaim claim:1788-1789-frankrike-fore-revolutionen-1 , claim:1788-1789-frankrike-fore-revolutionen-2 .
+
+claim:1788-1789-frankrike-fore-revolutionen-1
+    a :WeatherClaim ;
+    :hasText "Den 13 juli 1788 förstörde svåra hagelskurar grödor i nordväst och kring Paris."@sv ;
+    :quotation "crops and vegetables in the north-west and the districts around Paris were decimated by severe hailstorms on July 13th 1788"@en ;
+    dct:source source:alphahistory-harvest-failures .
+
+claim:1788-1789-frankrike-fore-revolutionen-2
+    a :WeatherClaim ;
+    :hasText "Vintern efter den dåliga skörden var den kallaste på årtionden."@sv ;
+    :quotation "The poor harvest of 1788 was compounded by the winter that followed, which was the coldest in decades."@en ;
+    dct:source source:alphahistory-harvest-failures .

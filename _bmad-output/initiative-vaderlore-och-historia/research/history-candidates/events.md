@@ -10,7 +10,7 @@ The links point to Wikipedia for further reading. They are a starting point, not
 published event page would cite.
 
 ### 1. Salamis, September 480 BC
-The Greek fleet met the much larger Persian fleet in the narrow strait between Salamis and Athens. A regular local wind and swell are said to have unsettled the tall Persian ships, and storms had already cost the Persians many vessels earlier that season. The Greek victory ended the Persian advance by sea. The crowded strait and Greek tactics mattered at least as much as the wind.
+The Greek fleet met the much larger Persian fleet in the narrow strait between Salamis and Athens. Plutarch, writing centuries later, says that a sea breeze and swell turned the tall Persian ships broadside, and storms had already cost the Persians many vessels earlier that season. The Greek victory ended the Persian advance by sea. The narrow water helped the Greeks too.
 [Battle of Salamis](https://en.wikipedia.org/wiki/Battle_of_Salamis)
 
 ### 2. Teutoburg Forest, September AD 9
@@ -18,7 +18,7 @@ Germanic warriors under Arminius ambushed three Roman legions marching through w
 [Battle of the Teutoburg Forest](https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest)
 
 ### 3. Maya droughts, about AD 800–1000
-Lake sediments and cave deposits show repeated long droughts while many cities in the southern Maya lowlands were abandoned. Water supply and farming suffered. War, population pressure and soil damage are also part of the explanation.
+Lake sediments show a severe drought from about AD 800 to 1000, and cave deposits have been used to estimate the rainfall. Many cities in the Maya lowlands were abandoned around that time. Water supply and farming suffered. War, population pressure and soil damage are also part of the explanation.
 [Classic Maya collapse](https://en.wikipedia.org/wiki/Classic_Maya_collapse)
 
 ### 4. Typhoons against the Mongol fleets, 1274 and 1281
@@ -38,11 +38,11 @@ The Pilgrims were bound for the Colony of Virginia, which then reached the Hudso
 [Mayflower](https://en.wikipedia.org/wiki/Mayflower)
 
 ### 8. Vasa sinks, 10 August 1628
-The new Swedish warship set out on its maiden voyage in Stockholm. A gust made it heel, water poured in through the open gunports, and it sank after about 1,300 metres. The wind was modest: the ship was top-heavy and unstable. It was raised in 1961 and is now shown in the Vasa Museum.
+The new Swedish warship set out on its maiden voyage in Stockholm. A gust made it heel, water poured in through the open gunports, and it sank after about 1,300 metres. The wind was light: the ship was top-heavy. It was raised in 1961 and is now shown in the Vasa Museum.
 [Vasa (ship)](https://en.wikipedia.org/wiki/Vasa_(ship))
 
 ### 9. Campanius records the weather in New Sweden, 1644–1645
-Pastor John Campanius, from Stockholm, arrived on the Delaware River in 1643 and kept daily weather notes without instruments. His grandson published them in Sweden in 1702. He is often called America's first weather observer.
+Pastor John Campanius, from Stockholm, arrived in New Sweden, in today's Delaware, in 1643 and kept daily weather notes. They were published in Sweden in 1702, the year his grandson brought out a book based on his notes. He is considered by some to be America's first weather observer.
 [John Campanius](https://en.wikipedia.org/wiki/John_Campanius)
 
 ### 10. Great Fire of London, 2–6 September 1666
@@ -62,7 +62,7 @@ Washington's army crossed the ice-filled river at night in sleet and snow. Ice f
 [Washington's crossing of the Delaware River](https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River)
 
 ### 14. The hard winter, 1779–1780
-One of the coldest winters on record in eastern North America. Harbours and rivers froze, and Washington's army at Morristown suffered deep snow, hunger and cold, worse than at Valley Forge.
+One of the coldest winters on record in eastern North America. The Hudson and Chesapeake Bay froze, and Washington's army at Morristown suffered deep snow and shortages of food and clothing, harsher conditions than at Valley Forge.
 [Morristown National Historical Park](https://en.wikipedia.org/wiki/Morristown_National_Historical_Park)
 
 ### 15. The Great Hurricane, October 1780
@@ -74,7 +74,7 @@ Besieged by American and French forces, General Cornwallis tried on the night of
 [Siege of Yorktown](https://en.wikipedia.org/wiki/Siege_of_Yorktown)
 
 ### 17. France before the Revolution, 1788–1789
-A great hailstorm in July 1788 destroyed crops, and a severe winter followed. Bread prices rose steeply and peaked around the storming of the Bastille on 14 July 1789. Weather added to deep political and financial troubles.
+A great hailstorm in July 1788 destroyed crops, and a severe winter followed. Bread prices rose steeply and according to MoneyMuseum reached their peak for the century on 14 July 1789, the day the Bastille was stormed. Weather added to deep political and financial troubles.
 [Causes of the French Revolution](https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution)
 
 ### 18. Gabriel's rebellion, 30 August 1800
@@ -214,5 +214,5 @@ Heavy rain after a snowy winter caused record flooding; Cedar Rapids was badly h
 [Iowa flood of 2008](https://en.wikipedia.org/wiki/Iowa_flood_of_2008)
 
 ### 52. Sweden's drought and fires, summer 2018
-A very warm, dry summer led to large forest fires, especially in July, the worst in modern Swedish history. Harvests and grazing failed, and help with firefighting came from other European countries.
+A very warm, dry summer led to large forest fires, the worst in modern Swedish history. The grain harvest was the smallest since 1959, grazing failed, and help with firefighting came from other European countries.
 [2018 Sweden wildfires](https://en.wikipedia.org/wiki/2018_Sweden_wildfires)

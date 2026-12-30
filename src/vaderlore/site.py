@@ -103,6 +103,7 @@ LANGUAGE_NAMES = {
     "csb": "kasjubiska", "grc": "forngrekiska", "hi": "hindi", "zun": "zuni",
 }
 
+LONG_RANGE = 20  # years
 MONTHS = ["januari", "februari", "mars", "april", "maj", "juni", "juli", "augusti",
           "september", "oktober", "november", "december"]
 # Swedish names of the topics the importer writes (``TOPICS`` in import_sayings.py), for
@@ -425,13 +426,16 @@ class Site:
 
     # sources (NFR-LIC-01, INV-2)
 
-    def source_html(self, source: Node, uses: bool = False) -> str:
-        """A source with its title, maker, copy consulted and licence."""
+    def cited_title(self, source: Node) -> str:
+        """A source's title, linked to the copy consulted."""
         title_lit = _pick(self.g, source, self.v.hasTitle)
         title = text(title_lit) if title_lit is not None else self.label(source)
         copies = _sorted_nodes(self.g.objects(source, DCTERMS.source))
-        heading = external_link(copies[0], title) if copies else title
-        parts = [f"<cite>{heading}</cite>"]
+        return external_link(copies[0], title) if copies else title
+
+    def source_html(self, source: Node, uses: bool = False) -> str:
+        """A source with its title, maker, copy consulted and licence."""
+        parts = [f"<cite>{self.cited_title(source)}</cite>"]
         if by := self.agents(source, PROV.wasAttributedTo):
             parts.append(f"av {by}")
         year = self.g.value(source, self.v.hasPublicationYear)
@@ -450,6 +454,7 @@ class Site:
         """The sayings and events whose pages show ``source``."""
         g, v = self.g, self.v
         found: set[Node] = set(g.subjects(v.hasPrimarySource, source)) | set(g.subjects(DCTERMS.source, source))
+        found -= set(g.subjects(RDF.type, v.WeatherClaim))  # its event carries the source too
         for att in g.subjects(v.hasSource, source):
             found |= set(g.objects(att, v.attests))
         for verdict in g.subjects(v.verdictSource, source):
@@ -469,6 +474,22 @@ class Site:
         return sorted(set(sources), key=lambda s: (self._source_sort(s), str(s)))
 
     # shared blocks
+
+    def weather_claims(self, event: Node) -> str:
+        """The event's statements about the weather, each with the sentence that supports
+        it, closed until the reader opens it (story 6.4)."""
+        g, v = self.g, self.v
+        items = []
+        for claim in _sorted_nodes(g.objects(event, v.hasWeatherClaim)):
+            said = " ".join(text(t) for t in _swedish(g, claim, v.hasText))
+            quotes = "".join(f'<blockquote lang="{e(q.language or "")}">{e(str(q))}</blockquote>\n'
+                             for q in g.objects(claim, v.quotation))
+            source = ", ".join(self.cited_title(s) for s in g.objects(claim, DCTERMS.source))
+            items.append(f'<p>{said}</p>\n{quotes}<p class="meta">Källa: {source}</p>\n')
+        if not items:
+            return ""
+        return ('<details class="claims">\n<summary>Vad källorna säger om vädret</summary>\n'
+                + self.ul(items) + "</details>\n")
 
     def climate_contexts(self, node: Node) -> str:
         items = []
@@ -1246,6 +1267,7 @@ class Site:
             ("Belagt genom", ", ".join(self.label(x) for x in _sorted_nodes(g.objects(event, v.hasEvidenceType)))),
             ("Ämnen", self.topics(event)),
         ])
+        body += self.weather_claims(event)
         body += self.section("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
         body += self.climate_contexts(event)
         body += self.event_related(event)
@@ -1414,7 +1436,8 @@ class Site:
                 found_years, found_months = event_span(value)
                 years.update(found_years)
                 months.update(found_months)
-            all_years |= years
+            # A long range would flood the year list: offer only its first and last year.
+            all_years |= years if len(years) <= LONG_RANGE else {min(years), max(years)}
             story = " ".join(str(t) for t in _swedish(g, ev, v.hasText))
             attrs = [("m", " ".join(f"{m:02d}" for m in sorted(months))),
                      ("y", " ".join(str(y) for y in sorted(years))),

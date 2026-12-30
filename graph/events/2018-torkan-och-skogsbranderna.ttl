@@ -1,0 +1,59 @@
+# Event: The 2018 drought and forest fires in Sweden (story 6.4). Claims and quotes: row 52 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2018-torkan-och-skogsbranderna
+    a :WeatherRelatedEvent ;
+    rdfs:label "Torkan och skogsbränderna 2018"@sv , "The 2018 drought and forest fires in Sweden"@en ;
+    :hasText "Sommaren 2018 var ovanligt varm och torr i Sverige. Många bränder, främst skogsbränder, härjade i stora delar av landet, enligt Myndigheten för samhällsskydd och beredskap de allvarligaste i modern tid. Sverige bad grannländerna och EU om hjälp. Torkan slog också hårt mot jordbruket. Spannmålsskörden blev 45 procent mindre än året före, den minsta sedan 1959, och bristen på bete gjorde att vinterfodret fick börja användas redan på sommaren."@sv ;
+    :hasDate "2018-22"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "drought"@en , "harvest failure"@en ;
+    dct:source source:wikipedia-2018-sweden-wildfires ,
+        source:jordbruksverket-2019-13 ;
+    :hasWeatherClaim claim:2018-torkan-och-skogsbranderna-1 , claim:2018-torkan-och-skogsbranderna-2 , claim:2018-torkan-och-skogsbranderna-3 , claim:2018-torkan-och-skogsbranderna-4 , claim:2018-torkan-och-skogsbranderna-5 .
+
+claim:2018-torkan-och-skogsbranderna-1
+    a :WeatherClaim ;
+    :hasText "Sommaren var ovanligt varm och torr, vilket ökade brandrisken kraftigt."@sv ;
+    :quotation "The summer was unusually warm and dry, significantly raising the risk of fire."@en ;
+    dct:source source:wikipedia-2018-sweden-wildfires .
+
+claim:2018-torkan-och-skogsbranderna-2
+    a :WeatherClaim ;
+    :hasText "Många bränder, främst skogsbränder, uppstod i stora delar av Sverige."@sv ;
+    :quotation "In the summer of 2018, a large number of wildfires (primarily forest fires) occurred throughout much of Sweden."@en ;
+    dct:source source:wikipedia-2018-sweden-wildfires .
+
+claim:2018-torkan-och-skogsbranderna-3
+    a :WeatherClaim ;
+    :hasText "Torkan påverkade hela jordbruket."@sv ;
+    :quotation "Hela Sveriges jordbruk och trädgårdsodling påverkades av det extrema vädret sommaren 2018."@sv ;
+    dct:source source:jordbruksverket-2019-13 .
+
+claim:2018-torkan-och-skogsbranderna-4
+    a :WeatherClaim ;
+    :hasText "Spannmålsskörden blev 45 procent mindre än 2017, den minsta sedan 1959."@sv ;
+    :quotation "Den är 45 % mindre än 2017 års spannmålsskörd, 43 % mindre än genomsnittet för de fem senaste åren och den minsta skörden sedan år 1959."@sv ;
+    dct:source source:jordbruksverket-2019-13 .
+
+claim:2018-torkan-och-skogsbranderna-5
+    a :WeatherClaim ;
+    :hasText "Bristen på bete gjorde att vinterfodret fick användas redan på sommaren."@sv ;
+    :quotation "Brist på bete till följd av torkan gjorde att foder som var avsett att användas under vinterhalvåret fick tas i anspråk redan under som- maren"@sv ;
+    dct:source source:jordbruksverket-2019-13 .

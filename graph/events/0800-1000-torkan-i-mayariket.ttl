@@ -1,0 +1,58 @@
+# Event: The Maya droughts (story 6.4). Claims and quotes: row 3 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:0800-1000-torkan-i-mayariket
+    a :WeatherRelatedEvent ;
+    rdfs:label "Torkan i Mayariket"@sv , "The Maya droughts"@en ;
+    :hasText "Ungefär mellan år 800 och 1000 drabbades Yucatán av svår torka, visar borrkärnor från sjöbottnar. Också droppstenar har använts för att uppskatta regnmängden. Under århundradena före och efter år 900 övergavs många städer i mayafolkets lågländer, medan andra trakter klarade sig eller till och med blomstrade. Torkan försämrade troligen jordbruket. Krig, uppror och minskad handel ingår också i förklaringen. Ingen teori om sammanbrottet är allmänt godtagen, men torkan har blivit den ledande."@sv ;
+    :hasDate "0800/1000"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:proxy ;
+    :hasTopic "drought"@en ;
+    dct:source source:wikipedia-classic-maya-collapse ;
+    :hasWeatherClaim claim:0800-1000-torkan-i-mayariket-1 , claim:0800-1000-torkan-i-mayariket-2 , claim:0800-1000-torkan-i-mayariket-3 , claim:0800-1000-torkan-i-mayariket-4 , claim:0800-1000-torkan-i-mayariket-5 .
+
+claim:0800-1000-torkan-i-mayariket-1
+    a :WeatherClaim ;
+    :hasText "Sjösediment visar svår torka omkring år 800–1000."@sv ;
+    :quotation "provide unambiguous evidence for a severe 200-year drought from AD 800 to 1000"@en ;
+    dct:source source:wikipedia-classic-maya-collapse .
+
+claim:0800-1000-torkan-i-mayariket-2
+    a :WeatherClaim ;
+    :hasText "Sediment från en sjö på Yucatán visar en utdragen torka på 800-talet."@sv ;
+    :quotation "In 1995, Hodell, Curtis, and Brenner published a paleoclimate record from Lake Chichancanab on the Yucatán Peninsula that showed an intense, protracted drought occurred in the 9th century AD and coincided with the Classic Maya collapse."@en ;
+    dct:source source:wikipedia-classic-maya-collapse .
+
+claim:0800-1000-torkan-i-mayariket-3
+    a :WeatherClaim ;
+    :hasText "Droppstenar har använts för att uppskatta hur mycket det regnade."@sv ;
+    :quotation "Semi-quantitative rainfall estimates were achieved by correlating oxygen isotopes measurements in carbonate cave formations (speleothems) with modern seasonal rainfall amounts recorded in the nearby city of Mérida, northern Yucatán, which were extrapolated back to the time of the Terminal Classic Period."@en ;
+    dct:source source:wikipedia-classic-maya-collapse .
+
+claim:0800-1000-torkan-i-mayariket-4
+    a :WeatherClaim ;
+    :hasText "Torkan försämrade troligen jordbruket."@sv ;
+    :quotation "Large droughts likely caused a decline in agricultural fertility due to regular seasonal drought drying up surface waters, as well as causing thin tropical soils to erode when deprived of vegetation and forest cover."@en ;
+    dct:source source:wikipedia-classic-maya-collapse .
+
+claim:0800-1000-torkan-i-mayariket-5
+    a :WeatherClaim ;
+    :hasText "Torkan är den ledande förklaringen till sammanbrottet, men ingen teori är allmänt godtagen."@sv ;
+    :quotation "From climate change to deforestation to lack of action by Maya kings, there is no universally accepted collapse theory, although drought has gained momentum in the first quarter of the 21st century as the leading explanation, as more scientific studies are conducted."@en ;
+    dct:source source:wikipedia-classic-maya-collapse .

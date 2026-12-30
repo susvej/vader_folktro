@@ -1,0 +1,49 @@
+# Event: The Battle of Salamis (story 6.4). Claims and quotes: row 1 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:480-fkr-slaget-vid-salamis
+    a :WeatherRelatedEvent ;
+    rdfs:label "Slaget vid Salamis"@sv , "The Battle of Salamis"@en ;
+    :hasText "I september 480 f.Kr. möttes en grekisk flotta och en mycket större persisk i sundet mellan Salamis och fastlandet nära Aten. Enligt författaren Plutarchos, som levde flera hundra år senare, väntade Themistokles på den timme då en frisk vind från havet drev in dyning i sundet. Den skadade inte de låga grekiska skeppen men vred de höga persiska med bredsidan mot grekerna. Tidigare samma år hade stormar kostat perserna många fartyg. Det trånga vattnet hjälpte också grekerna. Efter nederlaget försökte perserna inte mer erövra det grekiska fastlandet."@sv ;
+    :hasDate "-0479-09"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "wind"@en , "storm"@en ;
+    dct:source source:world-history-encyclopedia-salamis ,
+        source:wikipedia-battle-of-salamis ,
+        source:wikipedia-plutarch ,
+        source:plutarch-themistocles-14 ;
+    :hasWeatherClaim claim:480-fkr-slaget-vid-salamis-1 , claim:480-fkr-slaget-vid-salamis-2 , claim:480-fkr-slaget-vid-salamis-3 .
+
+claim:480-fkr-slaget-vid-salamis-1
+    a :WeatherClaim ;
+    :hasText "Themistokles väntade på den timme då havsvinden och dyningen kom."@sv ;
+    :quotation "he took care not to send his triremes bow on against the Barbarian vessels until the hour of day had come which always brought the breeze fresh from the sea and a swell rolling through the strait."@en ;
+    dct:source source:plutarch-themistocles-14 .
+
+claim:480-fkr-slaget-vid-salamis-2
+    a :WeatherClaim ;
+    :hasText "Vinden skadade inte de låga grekiska skeppen men vred de höga persiska med bredsidan mot grekerna."@sv ;
+    :quotation "This breeze wrought no harm to the Hellenic ships, since they lay low in the water and were rather small; but for the Barbarian ships, with their towering sterns and lofty decks and sluggish movements in getting under way, it was fatal, since it smote them and slewed them round broadside to the Hellenes"@en ;
+    dct:source source:plutarch-themistocles-14 .
+
+claim:480-fkr-slaget-vid-salamis-3
+    a :WeatherClaim ;
+    :hasText "Stormar hade tidigare kostat perserna många fartyg."@sv ;
+    :quotation "However, by his reckoning they lost approximately a third of these ships in a storm off the coast of Magnesia, 200 more in a storm off the coast of Euboea, and at least 50 ships to Allied action at the Battle of Artemisium."@en ;
+    dct:source source:wikipedia-battle-of-salamis .

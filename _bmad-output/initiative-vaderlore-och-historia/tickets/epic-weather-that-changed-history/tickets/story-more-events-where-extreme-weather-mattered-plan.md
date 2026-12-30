@@ -113,4 +113,11 @@ Gemini cost: round 1 was $0.43 for all 52. Expect about the same per full re-che
   `tests/test_events.py` `SEEDS`, raise "17 events" in `tests/test_check.py`, and put the pilot's
   corrections into `events.sv.md` and `events.md`.
 - `sheet.jsonl` is now the source of truth for texts and claims; edit it directly.
+- 2026-12-30: pilot approved and imported (25 events). Owner: tiers confirmed; only the directly
+  weather-related claims go on the event page, collapsed (claims with `public` in the sheet);
+  ranges over 20 years offer their first and last year in the year filter; say "väderobservatör"
+  (gender neutral); give the Julian date too where it differs. All tests pass.
+- 2026-12-30: batch 1 of 11 (entries 2, 4-7, 10-13, 15, 16) in the sheet, not approved; review page
+  `research/history-candidates/review-batch-2.html`. To import: set `approved` on the rows, run
+  `build_events.py import`, then update `SEEDS`, the event counts and `test_schedule.py`.
 

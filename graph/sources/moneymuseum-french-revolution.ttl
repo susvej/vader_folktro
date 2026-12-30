@@ -1,0 +1,34 @@
+# Source: MoneyMuseum: The French Revolution (story 6.4).
+#
+# Tier: T3, popular museum site, no references seen.
+# Confirmed by the owner, 2026-12-30.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+source:moneymuseum-french-revolution
+    a :Source ;
+    rdfs:label "MoneyMuseum: The French Revolution"@sv ;
+    :hasTitle "The French Revolution 1789"@en ;
+    :hasEdition "Web page, read 2026-12-29"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:moneymuseum ;
+    dct:source <https://www.moneymuseum.com/en/archive/the-french-revolution-1789-449?slbox=true> ;
+    :accessedOn "2026-12-29"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:moneymuseum
+    a prov:Agent ;
+    rdfs:label "MoneyMuseum"@en .

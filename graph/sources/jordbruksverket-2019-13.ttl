@@ -1,0 +1,34 @@
+# Source: Jordbruksverket 2019, rapport 2019:13 (story 6.4).
+#
+# Tier: T2, authority report.
+# Confirmed by the owner, 2026-12-30.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+source:jordbruksverket-2019-13
+    a :Source ;
+    rdfs:label "Jordbruksverket 2019, rapport 2019:13"@sv ;
+    :hasTitle "Långsiktiga effekter av torkan 2018"@sv ;
+    :hasEdition "Rapport 2019:13 (PDF)"@en ;
+    dct:language lang:sv ;
+    prov:wasAttributedTo agent:jordbruksverket ;
+    dct:source <https://www2.jordbruksverket.se/download/18.21625ee16a16bf0cc0eed70/1555396324560/ra19_13.pdf> ;
+    :accessedOn "2026-12-29"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:jordbruksverket
+    a prov:Agent ;
+    rdfs:label "Jordbruksverket"@en .

@@ -10,7 +10,7 @@ Länkarna går till Wikipedia för den som vill läsa mer (på svenska där det 
 en startpunkt, inte de källor som en publicerad sida skulle hänvisa till.
 
 ### 1. Slaget vid Salamis, september 480 f.Kr.
-Den grekiska flottan mötte den mycket större persiska i det smala sundet mellan Salamis och Aten. En återkommande lokal vind och dyning sägs ha fått de höga persiska skeppen att kränga, och stormar hade redan tidigare samma sommar kostat perserna många fartyg. Den grekiska segern stoppade den persiska framryckningen till sjöss. Det trånga sundet och grekernas taktik betydde minst lika mycket som vinden.
+I september 480 f.Kr. möttes en grekisk flotta och en mycket större persisk i sundet mellan Salamis och fastlandet nära Aten. Enligt författaren Plutarchos, som levde flera hundra år senare, väntade Themistokles på den timme då en frisk vind från havet drev in dyning i sundet. Den skadade inte de låga grekiska skeppen men vred de höga persiska med bredsidan mot grekerna. Tidigare samma år hade stormar kostat perserna många fartyg. Det trånga vattnet hjälpte också grekerna. Efter nederlaget försökte perserna inte mer erövra det grekiska fastlandet.
 [Slaget vid Salamis](https://sv.wikipedia.org/wiki/Slaget_vid_Salamis)
 
 ### 2. Teutoburgerskogen, september år 9
@@ -18,7 +18,7 @@ Germanska krigare under Arminius överföll tre romerska legioner som marscherad
 [Slaget i Teutoburgerskogen](https://sv.wikipedia.org/wiki/Slaget_vid_Teutoburgerskogen)
 
 ### 3. Torkan i Mayariket, omkring år 800–1000
-Sjösediment och droppstenar visar upprepade långa torkperioder under den tid då många städer i mayafolkets södra lågland övergavs. Vattenförsörjning och jordbruk drabbades. Krig, befolkningstryck och utarmad jord ingår också i förklaringen.
+Ungefär mellan år 800 och 1000 drabbades Yucatán av svår torka, visar borrkärnor från sjöbottnar. Också droppstenar har använts för att uppskatta regnmängden. Under århundradena före och efter år 900 övergavs många städer i mayafolkets lågländer, medan andra trakter klarade sig eller till och med blomstrade. Torkan försämrade troligen jordbruket. Krig, uppror och minskad handel ingår också i förklaringen. Ingen teori om sammanbrottet är allmänt godtagen, men torkan har blivit den ledande.
 [Mayakulturens kollaps (på engelska)](https://en.wikipedia.org/wiki/Classic_Maya_collapse)
 
 ### 4. Tyfonerna mot de mongoliska flottorna, 1274 och 1281
@@ -38,11 +38,11 @@ Pilgrimerna var på väg till kolonin Virginia, som då sträckte sig till Hudso
 [Mayflower](https://sv.wikipedia.org/wiki/Mayflower)
 
 ### 8. Vasa sjunker, 10 augusti 1628
-Det nya svenska örlogsskeppet gav sig ut på sin jungfrufärd i Stockholm. En vindby fick det att kränga, vatten forsade in genom de öppna kanonportarna och skeppet sjönk efter omkring 1 300 meter. Vinden var måttlig: skeppet var för högt och rankt. Det bärgades 1961 och visas nu på Vasamuseet.
+Den 20 augusti 1628 (10 augusti, tio dagar tidigare, i dåtidens julianska kalender) gav sig det nya örlogsskeppet Vasa ut på sin jungfrufärd från Stockholm. Vädret var lugnt, med bara en lätt bris från sydväst. En vindby fick ändå skeppet att kränga, och efter en ny, starkare by forsade vatten in genom de öppna kanonportarna. Efter ungefär 1 300 meter sjönk det. Vinden utlöste olyckan, men felet fanns i skeppet, som var för tungt upptill. Vasa bärgades 1961 och visas i dag på Vasamuseet.
 [Vasa](https://sv.wikipedia.org/wiki/Regalskeppet_Vasa)
 
 ### 9. Campanius antecknar vädret i Nya Sverige, 1644–1645
-Prästen Johannes Campanius från Stockholm kom till Delawarefloden 1643 och förde dagliga väderanteckningar utan instrument. Hans sonson gav ut dem i Sverige 1702. Han kallas ofta Amerikas första väderobservatör.
+Prästen Johannes Campanius, född i Stockholm, kom 1643 till den svenska kolonin Nya Sverige, i nuvarande Delaware i USA. Där förde han dagliga anteckningar om vädret. Uppgifter från bland annat 1644 och 1645 gavs ut i Sverige 1702. Det året publicerade sonsonen Thomas Campanius Holm en bok om kolonin som bygger på farfaderns anteckningar. Campanius kallas av en del för Amerikas första väderobservatör.
 [Johannes Campanius](https://sv.wikipedia.org/wiki/Johannes_Campanius)
 
 ### 10. Stora branden i London, 2–6 september 1666
@@ -62,7 +62,7 @@ Washingtons armé tog sig över den isfyllda floden om natten i snöblandat regn
 [Washingtons övergång av Delawarefloden (på engelska)](https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River)
 
 ### 14. Den hårda vintern, 1779–1780
-En av de kallaste vintrar man känner till i östra Nordamerika. Hamnar och floder frös, och Washingtons armé i Morristown led av djup snö, hunger och kyla, värre än vid Valley Forge.
+Vintern 1779–80 var en av de kallaste man känner till i östra Nordamerika. I januari 1780 gick människor till fots över den frusna Hudsonfloden från New York till New Jersey, och även Chesapeakebukten frös. Washingtons armé övervintrade i Morristown i New Jersey. Där föll snön tjugoåtta gånger, en tvådagarsstorm i början av januari lämnade drivor på över en meter, och soldaterna saknade mat, kläder och filtar. Förhållandena blev hårdare än vid Valley Forge tidigare under kriget.
 [Morristown National Historical Park (på engelska)](https://en.wikipedia.org/wiki/Morristown_National_Historical_Park)
 
 ### 15. Den stora orkanen, oktober 1780
@@ -74,7 +74,7 @@ Belägrad av amerikanska och franska styrkor försökte general Cornwallis natte
 [Belägringen av Yorktown](https://sv.wikipedia.org/wiki/Bel%C3%A4gringen_av_Yorktown)
 
 ### 17. Frankrike före revolutionen, 1788–1789
-Ett stort hagelväder i juli 1788 förstörde skördarna, och sedan följde en sträng vinter. Brödpriserna steg kraftigt och var som högst omkring stormningen av Bastiljen den 14 juli 1789. Vädret kom till djupa politiska och ekonomiska problem.
+Den 13 juli 1788 drog våldsamma hagelskurar över Frankrike och slog sönder grödor i nordväst och kring Paris. Efter den dåliga skörden kom den kallaste vintern på årtionden. Brödpriserna steg kraftigt. Enligt penningmuseet MoneyMuseum nådde de 1700-talets högsta nivå den 14 juli 1789, samma dag som Bastiljen stormades. Vädret var en påfrestning bland flera: den franska staten var redan i en svår finanskris.
 [Franska revolutionens orsaker (på engelska)](https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution)
 
 ### 18. Gabriels uppror, 30 augusti 1800
@@ -194,7 +194,7 @@ Rymdfärjan sköts upp efter en natt med minusgrader. En gummitätning som steln
 [Challengerolyckan (på engelska)](https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster)
 
 ### 47. Den stora stormen, 15–16 oktober 1987
-En våldsam storm drabbade södra England och Frankrike och fällde omkring 15 miljoner träd i England. Styrkan över England förutsågs dåligt, vilket ledde till förändringar hos den brittiska vädertjänsten.
+Natten mellan den 15 och 16 oktober 1987 drog en våldsam storm in över England, Frankrike och Kanalöarna och krävde människoliv. Omkring 15 miljoner träd fälldes i England. Den brittiska vädertjänsten, Met Office, fick hård kritik i pressen för att inte ha förutsett stormen rätt. Efteråt gjordes sättet att varna för svårt väder om, så att betydligt fler varningar utfärdas.
 [Stormen 1987](https://sv.wikipedia.org/wiki/Stora_stormen_i_V%C3%A4steuropa_1987)
 
 ### 48. Värmeböljan i Chicago, juli 1995
@@ -214,5 +214,5 @@ Häftigt regn efter en snörik vinter gav rekordstora översvämningar; staden C
 [Översvämningen i Iowa 2008 (på engelska)](https://en.wikipedia.org/wiki/Iowa_flood_of_2008)
 
 ### 52. Torkan och skogsbränderna i Sverige, sommaren 2018
-En mycket varm och torr sommar ledde till stora skogsbränder, särskilt i juli, de värsta i Sveriges moderna historia. Skördar och bete slog fel, och andra europeiska länder hjälpte till att släcka.
+Sommaren 2018 var ovanligt varm och torr i Sverige. Många bränder, främst skogsbränder, härjade i stora delar av landet, enligt Myndigheten för samhällsskydd och beredskap de allvarligaste i modern tid. Sverige bad grannländerna och EU om hjälp. Torkan slog också hårt mot jordbruket. Spannmålsskörden blev 45 procent mindre än året före, den minsta sedan 1959, och bristen på bete gjorde att vinterfodret fick börja användas redan på sommaren.
 [Skogsbränderna i Sverige 2018](https://sv.wikipedia.org/wiki/Skogsbr%C3%A4nderna_i_Sverige_2018)

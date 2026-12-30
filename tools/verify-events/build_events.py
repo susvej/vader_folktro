@@ -1,8 +1,11 @@
 """Build the story 6.4 review page and event files from sheet.jsonl.
 
+A row with ``approved`` (the date) is imported; the others are on the review page. A claim
+with ``public`` (a Swedish sentence) is a weather claim and is shown on the event's page.
+
 Usage: uv run python tools/verify-events/build_events.py review OUT.html [CHECK.json]
        uv run python tools/verify-events/build_events.py import [GRAPH_DIR]
-``import`` is for the rows the owner has approved: it writes graph/events/*.ttl and the new
+``import`` writes graph/events/*.ttl and the new
 graph/sources/*.ttl, and leaves existing files alone.
 """
 
@@ -19,6 +22,7 @@ PREFIXES = """@prefix :               <https://example.org/vaderlore/> .
 @prefix event:          <https://example.org/vaderlore/event/> .
 @prefix source:         <https://example.org/vaderlore/source/> .
 @prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
 @prefix precision:      <https://example.org/vaderlore/precision/> .
 @prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
 @prefix calendar:       <https://example.org/vaderlore/calendar/> .
@@ -50,15 +54,25 @@ def event_ttl(row):
     lines += [
         "    :hasEvidenceType " + " , ".join(f"evidence:{x}" for x in row["evidence"]) + " ;",
         "    :hasTopic " + " , ".join(s(x, "en") for x in row["topics"]) + " ;",
-        "    dct:source " + " ,\n        ".join(f"source:{x['id']}" for x in row["sources"]) + " .",
+        "    dct:source " + " ,\n        ".join(f"source:{x['id']}" for x in row["sources"]),
     ]
+    langs = {x["id"]: x["lang"] for x in row["sources"]}
+    claims = [(f"claim:{row['slug']}-{i}", c) for i, c in enumerate((c for c in row["claims"] if "public" in c), 1)]
+    if claims:
+        lines[-1] += " ;"
+        lines.append("    :hasWeatherClaim " + " , ".join(name for name, _ in claims))
+    lines[-1] += " ."
+    for name, c in claims:
+        lines.append(f"\n{name}\n    a :WeatherClaim ;\n    :hasText {s(c['public'], 'sv')} ;\n"
+                     f"    :quotation {s(c['quote'], langs[c['source']])} ;\n    dct:source source:{c['source']} .")
     return (f"# Event: {row['label_en']} (story 6.4). Claims and quotes: row {row['number']} of\n"
             "# research/history-candidates/sheet.jsonl.\n\n"
             f"{PREFIXES}\nevent:{row['slug']}\n" + "\n".join(lines) + "\n")
 
 
-def source_ttl(src):
-    return (f"# Source: {src['label']} (story 6.4).\n#\n# Tier: {src['tier']}, {src['reason']}.\n\n{PREFIXES}\n"
+def source_ttl(src, approved):
+    return (f"# Source: {src['label']} (story 6.4).\n#\n# Tier: {src['tier']}, {src['reason']}.\n"
+            f"# Confirmed by the owner, {approved}.\n\n{PREFIXES}\n"
             f"source:{src['id']}\n    a :Source ;\n"
             f"    rdfs:label {s(src['label'], 'sv')} ;\n"
             f"    :hasTitle {s(src['title'], src['lang'])} ;\n"
@@ -73,23 +87,24 @@ def source_ttl(src):
 
 
 def write_graph(graph_dir):
-    for row in rows():
+    for row in (r for r in rows() if r.get("approved")):
         (graph_dir / "events" / f"{row['slug']}.ttl").write_text(event_ttl(row), encoding="utf-8", newline="\n")
         for src in row["sources"]:
             path = graph_dir / "sources" / f"{src['id']}.ttl"
             if not path.exists():
-                path.write_text(source_ttl(src), encoding="utf-8", newline="\n")
+                path.write_text(source_ttl(src, row["approved"]), encoding="utf-8", newline="\n")
 
 
 def review(out, check):
     e = html.escape
     flags = {r["number"]: r for r in check}
+    waiting = [r for r in rows() if not r.get("approved")]
     parts = ['<!DOCTYPE html>\n<html lang="sv"><head><meta charset="utf-8"><title>Händelser att godkänna</title>',
              "<style>body{font:16px/1.5 system-ui;max-width:52rem;margin:2rem auto;padding:0 1rem}"
              "table{border-collapse:collapse;width:100%;font-size:.85rem}td,th{border:1px solid #ccc;"
              "padding:.4rem;text-align:left;vertical-align:top}.text{font-size:1.1rem}</style></head><body>",
-             f"<h1>Händelser att godkänna ({len(rows())})</h1>"]
-    for row in rows():
+             f"<h1>Händelser att godkänna ({len(waiting)})</h1>"]
+    for row in waiting:
         sources = {x["id"]: x for x in row["sources"]}
         parts.append(f"<h2>{row['number']}. {e(row['label_sv'])}</h2>"
                      f"<p><b>{e(event_date(row['date'], row['precision']))}</b> · {e(', '.join(row['evidence']))} · "
@@ -97,7 +112,7 @@ def review(out, check):
                      "<table><tr><th>Påstående</th><th>Citat ur källan</th><th>Källa och nivå</th></tr>")
         for c in row["claims"]:
             x = sources[c["source"]]
-            parts.append(f"<tr><td>{e(c['claim'])}</td><td lang={x['lang']}>{e(c['quote'])}</td>"
+            parts.append(f"<tr><td>{e(c['claim'])}{' <b>(på sajten: ' + e(c['public']) + ')</b>' if 'public' in c else ''}</td><td lang={x['lang']}>{e(c['quote'])}</td>"
                          f"<td><a href=\"{e(x['url'])}\">{e(x['label'])}</a><br>{x['tier']}: {e(x['reason'])}</td></tr>")
         parts.append("</table>")
         found = flags.get(row["number"], {})

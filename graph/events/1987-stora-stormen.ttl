@@ -1,0 +1,46 @@
+# Event: The Great Storm of 1987 (story 6.4). Claims and quotes: row 47 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1987-stora-stormen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora stormen 1987"@sv , "The Great Storm of 1987"@en ;
+    :hasText "Natten mellan den 15 och 16 oktober 1987 drog en våldsam storm in över England, Frankrike och Kanalöarna och krävde människoliv. Omkring 15 miljoner träd fälldes i England. Den brittiska vädertjänsten, Met Office, fick hård kritik i pressen för att inte ha förutsett stormen rätt. Efteråt gjordes sättet att varna för svårt väder om, så att betydligt fler varningar utfärdas."@sv ;
+    :hasDate "1987-10-15"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-great-storm-of-1987 ;
+    :hasWeatherClaim claim:1987-stora-stormen-1 , claim:1987-stora-stormen-2 , claim:1987-stora-stormen-3 .
+
+claim:1987-stora-stormen-1
+    a :WeatherClaim ;
+    :hasText "Stormen natten till den 16 oktober 1987 hade vindar av orkanstyrka och krävde människoliv."@sv ;
+    :quotation "The Great Storm of 1987 was a violent extratropical cyclone that occurred on the night of 15–16 October, with hurricane-force winds causing casualties in England, France, and the Channel Islands"@en ;
+    dct:source source:wikipedia-great-storm-of-1987 .
+
+claim:1987-stora-stormen-2
+    a :WeatherClaim ;
+    :hasText "Omkring 15 miljoner träd fälldes i England."@sv ;
+    :quotation "The storm caused substantial damage over much of England, felling an estimated 15 million trees"@en ;
+    dct:source source:wikipedia-great-storm-of-1987 .
+
+claim:1987-stora-stormen-3
+    a :WeatherClaim ;
+    :hasText "Met Office kritiserades för att inte ha förutsett stormen rätt."@sv ;
+    :quotation "The Met Office was severely criticised by most of the national press for failing to forecast the storm correctly."@en ;
+    dct:source source:wikipedia-great-storm-of-1987 .

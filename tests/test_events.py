@@ -19,6 +19,17 @@ SEEDS = {
     "1783-1785-laki-och-moduhardindin", "1771-1773-svalten-i-sverige",
     "1897-andrees-ballongfard", "1722-uppsalaserien-borjar", "1743-1748-nigardsbreen",
 }
+# Story 6.4: the candidate events the owner has approved (research/history-candidates/sheet.jsonl).
+SEEDS |= {
+    "480-fkr-slaget-vid-salamis",
+    "0800-1000-torkan-i-mayariket",
+    "1628-vasa-sjunker",
+    "1644-1645-campanius-vader-i-nya-sverige",
+    "1779-1780-harda-vintern-i-nordamerika",
+    "1788-1789-frankrike-fore-revolutionen",
+    "1987-stora-stormen",
+    "2018-torkan-och-skogsbranderna",
+}
 MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
 # Words that name a climate period in a text; a text may use them only when the event
 # carries a climate context with a cited source (FR-HIS-03). The Swedish labels of every
@@ -131,3 +142,13 @@ def test_range_dates_are_shown_on_the_pages(event_site):
     page = (out / "event" / "1867-1869-nodaren" / "index.html").read_text(encoding="utf-8")
     assert "<dt>Datum</dt><dd>1867–1869 (gregorianska kalendern)</dd>" in page
     assert "<dt>Precision</dt><dd>Årsintervall</dd>" in page
+
+
+def test_weather_claims_are_closed_on_the_page_with_quote_and_source(event_site):
+    page = (event_site / "event" / "1628-vasa-sjunker" / "index.html").read_text(encoding="utf-8")
+    claims = page.partition('<details class="claims">')[2].partition("</details>")[0]
+    assert "<summary>Vad källorna säger om vädret</summary>" in claims
+    assert '<blockquote lang="en">' in claims and 'href="https://en.wikipedia.org/wiki/Vasa_(ship)"' in claims
+    assert "top-heavy" not in claims  # only the claims about the weather
+    assert '<details class="claims" open' not in page
+
