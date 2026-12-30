@@ -6,9 +6,9 @@ Reads OUT_DIR/candidates.json, OUT_DIR/choices.txt (the line copied from pick.ht
 "event:choice" pairs, 0 = no picture) and OUT_DIR/captions.json ({slug: {"sv": caption,
 "alt": alt text}}, plus "url" for a picture that is not on Wikimedia). Writes the resized
 copies to src/vaderlore/eventimg/ and graph/images/events.ttl. A picture already fetched is
-not fetched again.
+not fetched again. With --fetch it only fetches, so the pictures can be looked at first.
 """
-import json, re, sys, urllib.parse
+import json, re, sys, time, urllib.parse
 from pathlib import Path
 
 import httpx
@@ -51,13 +51,19 @@ def fetch(client, slug, candidate, override):
     for old in PICTURES.glob(f"{slug}.*"):
         return old.name
     url = override
+    if not url and not urllib.parse.urlparse(candidate["page"]).netloc.endswith((".wikimedia.org", ".wikipedia.org")):
+        url = candidate["url"]
     if not url:
         host = urllib.parse.urlparse(candidate["page"]).netloc
         title = urllib.parse.unquote(candidate["page"].rsplit("/", 1)[-1])
         data = get(client, host, {"prop": "imageinfo", "iiprop": "url", "iiurlwidth": WIDTH, "titles": title})
         info = next(iter(data["query"]["pages"].values()))["imageinfo"][0]
         url = info.get("thumburl") or info["url"]
-    r = client.get(url, follow_redirects=True)
+    for wait in (1, 30, 90, 180):
+        time.sleep(wait)
+        r = client.get(url, follow_redirects=True)
+        if r.status_code != 429:
+            break
     r.raise_for_status()
     kind = {"image/jpeg": "jpg", "image/png": "png"}.get(r.headers.get("content-type", "").split(";")[0])
     if not kind:
@@ -69,6 +75,16 @@ def fetch(client, slug, candidate, override):
 
 def literal(value, lang=""):
     return json.dumps(value, ensure_ascii=False) + (f"@{lang}" if lang else "")
+
+
+def fetch_all(out):
+    PICTURES.mkdir(exist_ok=True)
+    with httpx.Client(headers=HEADERS, timeout=60) as client:
+        for event, c in chosen(out):
+            try:
+                print(fetch(client, event["slug"], c, None), flush=True)
+            except Exception as e:
+                print("FAILED", event["slug"], str(e)[:200], flush=True)
 
 
 def main(out):
@@ -87,7 +103,9 @@ def main(out):
         for event, c in picks:
             slug, text = event["slug"], captions[event["slug"]]
             name = fetch(client, slug, c, text.get("url"))
-            maker = f"    dct:creator {literal(c['artist'], 'und')} ;\n" if c["artist"] else ""
+            # Commons writes "Unknown author Unknown author": the site says so in Swedish
+            artist = "" if "unknown" in c["artist"].lower() else c["artist"]
+            maker = f"    dct:creator {literal(artist, 'und')} ;\n" if artist else ""
             blocks.append(f"\nevent:{slug} :hasPicture image:{slug} .\n\n"
                           f"image:{slug}\n    a :Picture ;\n    :fileName {literal(name)}^^xsd:anyURI ;\n"
                           f"    :hasText {literal(text['sv'], 'sv')} ;\n    :altText {literal(text['alt'], 'sv')} ;\n"
@@ -99,4 +117,4 @@ def main(out):
 
 
 if __name__ == "__main__":
-    main(Path(sys.argv[1]))
+    (fetch_all if sys.argv[2:] == ["--fetch"] else main)(Path(sys.argv[1]))

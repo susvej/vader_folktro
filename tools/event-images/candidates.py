@@ -22,7 +22,7 @@ SKIP = re.compile(r"(?i)flag|logo|icon|locator|\bmap\b|_map|map_|karta|coat[ _]o
 PAINTED = re.compile(r"(?i)painting|oil on|engraving|lithograph|woodcut|drawing|sketch|illustrat|målning")
 EXTRA = {"1872-zanzibarcyklonen": [{
     "title": "Effects of the Hurricane at Zanzibar (Lieut. Henn, Illustrated London News, 1 June 1872)",
-    "thumb": None, "url": None, "page": "https://www.pdavis.nl/Storm.htm", "licence": "Public domain",
+    "thumb": None, "url": "https://www.pdavis.nl/jpg/Storm.jpg", "page": "https://www.pdavis.nl/Storm.htm", "licence": "Public domain",
     "artist": "Lieutenant Henn, Livingstone expedition", "description": "Sketch published 1872"}]}
 
 

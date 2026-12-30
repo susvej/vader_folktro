@@ -1,28 +1,31 @@
 {
  "1601-finland-efter-huaynaputina": {
   "search": [
-   "Huaynaputina",
-   "Finland famine painting peasants 17th century"
-  ]
+   "Huaynaputina volcano"
+  ],
+  "first": "Huaynaputina"
  },
  "1644-1645-campanius-vader-i-nya-sverige": {
   "search": [
-   "Campanius Nya Swerige",
-   "Lindeström Nya Sverige Fort Christina"
+   "Nya Sverige Delaware map Lindström",
+   "Fort Christina",
+   "John Campanius"
   ]
  },
  "1695-1697-stora-svalten": {
   "search": [
-   "Nälkävuodet 1696",
    "barkbröd",
-   "famine 1696 Finland"
+   "bark bread",
+   "nödbröd"
   ]
  },
  "1709-stora-frostvintern": {
   "search": [
-   "Great Frost 1709 painting",
-   "frozen lagoon Venice 1709"
-  ]
+   "frozen lagoon 1709",
+   "laguna ghiacciata 1709",
+   "winter 1709"
+  ],
+  "first": "lagoon"
  },
  "1722-uppsalaserien-borjar": {
   "search": [
@@ -39,27 +42,31 @@
  },
  "1771-1773-svalten-i-sverige": {
   "search": [
-   "missväxt 1772 Sverige",
-   "nödbröd bark bread Sweden"
-  ]
+   "barkbröd",
+   "missväxt",
+   "Gustav III 1772"
+  ],
+  "first": "bark"
  },
  "1779-1780-harda-vintern-i-nordamerika": {
   "search": [
-   "Washington Morristown winter 1780",
-   "Jockey Hollow soldier huts"
-  ]
+   "Jockey Hollow huts",
+   "Morristown National Historical Park snow",
+   "Ford Mansion Morristown"
+  ],
+  "first": "Jockey"
  },
  "1783-1785-laki-och-moduhardindin": {
   "search": [
-   "Lakagígar",
-   "Laki fissure eruption"
+   "Lakagigar",
+   "Laki craters Iceland"
   ]
  },
  "1867-1869-nodaren": {
   "search": [
-   "nödåret 1867",
-   "Frostnatten Cederström",
-   "nödbröd 1867"
+   "Frostnatten",
+   "nödåret",
+   "Svältåret 1867"
   ]
  },
  "1872-zanzibarcyklonen": {
@@ -69,8 +76,9 @@
  },
  "1872-backafloden": {
   "search": [
-   "Stormfloden 1872",
-   "Sturmflut 1872"
+   "Sturmflut 1872",
+   "Ostseesturmflut",
+   "stormflod 1872"
   ]
  },
  "1897-andrees-ballongfard": {
@@ -90,14 +98,15 @@
  },
  "1998-snofallet-i-gavle": {
   "search": [
-   "Gävle snö 1998",
-   "Gävle vinter snö"
+   "Gävle snow",
+   "Gävle winter"
   ]
  },
  "2005-stormen-gudrun": {
   "search": [
-   "stormen Gudrun 2005 skog",
-   "Storm Gudrun windthrow Sweden"
+   "stormen Gudrun",
+   "Gudrun storm forest",
+   "stormfälld skog"
   ]
  },
  "480-fkr-slaget-vid-salamis": {
@@ -120,8 +129,9 @@
  },
  "1628-vasa-sjunker": {
   "search": [
-   "Vasa ship museum Stockholm",
-   "Vasaskeppet 1628 drawing"
+   "Vasa museum ship",
+   "regalskeppet Vasa",
+   "Vasamuseet"
   ],
   "first": "Vasa"
  },
@@ -140,8 +150,8 @@
  },
  "1809-overgangen-over-kvarken": {
   "search": [
-   "Barclay de Tolly Kvarken 1809",
-   "tåget över Kvarken"
+   "Kvarken 1809",
+   "Umeå 1809"
   ]
  },
  "1812-napoleons-atertag": {

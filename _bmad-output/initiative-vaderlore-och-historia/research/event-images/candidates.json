@@ -472,9 +472,9 @@
   ],
   "hint": {
    "search": [
-    "Huaynaputina",
-    "Finland famine painting peasants 17th century"
-   ]
+    "Huaynaputina volcano"
+   ],
+   "first": "Huaynaputina"
   }
  },
  {
@@ -536,6 +536,36 @@
     "artist": "Jennie Augusta Brownscombe",
     "description": "\"The First Thanksgiving at Plymouth\" (1914) By Jennie A. Brownscombe",
     "painted": true
+   },
+   {
+    "title": "Mayflower in Plymouth Harbor, by William Halsall.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Mayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg/330px-Mayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Mayflower_in_Plymouth_Harbor%2C_by_William_Halsall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Mayflower_in_Plymouth_Harbor,_by_William_Halsall.jpg",
+    "licence": "Public domain",
+    "artist": "William Halsall",
+    "description": "\"Mayflower e porzh-mor Aberplymm\" gant William Halsall, 1882",
+    "painted": true
+   },
+   {
+    "title": "The Mayflower at sea (90230).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_Mayflower_at_sea_%2890230%29.jpg/330px-The_Mayflower_at_sea_%2890230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/The_Mayflower_at_sea_%2890230%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:The_Mayflower_at_sea_(90230).jpg",
+    "licence": "Public domain",
+    "artist": "Pub. by The Mayflower Sales Co, Provincetown, Mass. Tichnor Bros. Inc., Boston, Mass.",
+    "description": "Title: The Mayflower at sea Description: On November 11th, 1620, the \"MAYFLOWER\" dropped anchor in Provincetown Harbor, and here in the cabin of their good ship, was drawn up that memorable \"Compact o",
+    "painted": false
+   },
+   {
+    "title": "The General society of Mayflower descendants; meetings, officers and members arranged in state societies, ancestors and their descendants (1901) (14778398032).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/The_General_society_of_Mayflower_descendants%3B_meetings%2C_officers_and_members_arranged_in_state_societies%2C_ancestors_and_their_descendants_%281901%29_%2814778398032%29.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/The_General_society_of_Mayflower_descendants%3B_meetings%2C_officers_and_members_arranged_in_state_societies%2C_ancestors_and_their_descendants_%281901%29_%2814778398032%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:The_General_society_of_Mayflower_descendants;_meetings,_officers_and_members_arranged_in_state_societies,_ancestors_and_their_descendants_(1901)_(14778398032).jpg",
+    "licence": "No restrictions",
+    "artist": "Internet Archive Book Images",
+    "description": "Identifier : generalsocietyof00gene ( find matches ) Title : The General society of Mayflower descendants; meetings, officers and members arranged in state societies, ancestors and their descendants Y",
+    "painted": false
    }
   ],
   "hint": {
@@ -605,8 +635,86 @@
     "artist": "Furkan Akkurt",
     "description": "Gravestones at Feriköy Cemetery in Istanbul showing both Hijri (Islamic lunar calendar) and Gregorian dates. Birth years are inscribed in the Hijri calendar while death dates use the Gregorian calenda",
     "painted": false
+   },
+   {
+    "title": "Stockholm August 2020 - Kastellet, Vasa Museum, and Nordic Museum.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg/330px-Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Stockholm_August_2020_-_Kastellet%2C_Vasa_Museum%2C_and_Nordic_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Stockholm_August_2020_-_Kastellet,_Vasa_Museum,_and_Nordic_Museum.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Martin Falbisoner",
+    "description": "Stockholm : Kastellet , Vasa Museum , and Nordic Museum .",
+    "painted": false
+   },
+   {
+    "title": "Shrouds on the Vasa ship, Vasa Museum, Stockholm, Sweden julesvernex2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Shrouds_on_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg/330px-Shrouds_on_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Shrouds_on_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Shrouds_on_the_Vasa_ship,_Vasa_Museum,_Stockholm,_Sweden_julesvernex2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Jules Verne Times Two",
+    "description": "Shrouds on the Vasa ship, Vasa Museum, Stockholm, Sweden",
+    "painted": false
+   },
+   {
+    "title": "Stern of the Vasa ship, Vasa Museum, Stockholm, Sweden julesvernex2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Stern_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg/330px-Stern_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Stern_of_the_Vasa_ship%2C_Vasa_Museum%2C_Stockholm%2C_Sweden_julesvernex2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Stern_of_the_Vasa_ship,_Vasa_Museum,_Stockholm,_Sweden_julesvernex2.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Jules Verne Times Two",
+    "description": "Stern of the Vasa ship, Vasa Museum, Stockholm, Sweden",
+    "painted": false
+   },
+   {
+    "title": "Vasa (5721929224).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Vasa_%285721929224%29.jpg/330px-Vasa_%285721929224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Vasa_%285721929224%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasa_(5721929224).jpg",
+    "licence": "CC BY-SA 2.0",
+    "artist": "",
+    "description": "Model of the Vasa sinking in 1628 in Stockolm Harbour. At the Vasa Museum 6/10.",
+    "painted": false
+   },
+   {
+    "title": "Regalskeppet Vasa av Björn Landström.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg/330px-Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Regalskeppet_Vasa_av_Bj%C3%B6rn_Landstr%C3%B6m.jpg",
+    "licence": "CC0",
+    "artist": "",
+    "description": "Painting of the Sweidish warhip Wasa by Björn Landström (1917–2002).",
+    "painted": true
+   },
+   {
+    "title": "Het Zweedse koningsschip Wasa, in 1628 bij indienststelling vergaan, asset r2P5Ydd5HaqZVFgSwQaBkmef.tif",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Het_Zweedse_koningsschip_Wasa%2C_in_1628_bij_indienststelling_vergaan%2C_asset_r2P5Ydd5HaqZVFgSwQaBkmef.tif/lossy-page1-330px-Het_Zweedse_koningsschip_Wasa%2C_in_1628_bij_indienststelling_vergaan%2C_asset_r2P5Ydd5HaqZVFgSwQaBkmef.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/24/Het_Zweedse_koningsschip_Wasa%2C_in_1628_bij_indienststelling_vergaan%2C_asset_r2P5Ydd5HaqZVFgSwQaBkmef.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Het_Zweedse_koningsschip_Wasa,_in_1628_bij_indienststelling_vergaan,_asset_r2P5Ydd5HaqZVFgSwQaBkmef.tif",
+    "licence": "CC0",
+    "artist": "",
+    "description": " Title: het Zweedse koningsschip \"Wasa\", in 1628 bij indienststelling vergaan Creator: Michael Toner Dating: 1974 Format original: hoogte 14 cm (geheel) lengte 10 cm (geheel) Type: prent Category: uit",
+    "painted": true
+   },
+   {
+    "title": "Vasa (5721378177).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Vasa_%285721378177%29.jpg/330px-Vasa_%285721378177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Vasa_%285721378177%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Vasa_(5721378177).jpg",
+    "licence": "CC BY-SA 2.0",
+    "artist": "",
+    "description": "Painting of the Vasa in full sail with pennants flying. In Model of the Vasa sinking in 1628 in Stockolm Harbour. At the Vasa Museum 6/10.",
+    "painted": true
    }
-  ]
+  ],
+  "hint": {
+   "search": [
+    "Vasa museum ship",
+    "regalskeppet Vasa",
+    "Vasamuseet"
+   ],
+   "first": "Vasa"
+  }
  },
  {
   "slug": "1632-slaget-vid-lutzen",
@@ -732,18 +840,6 @@
     "painted": false
    }
   ]
- },
- {
-  "slug": "1644-1645-campanius-vader-i-nya-sverige",
-  "sv": "Campanius antecknar vädret i Nya Sverige",
-  "en": "Campanius records the weather in New Sweden",
-  "date": "1644/1645",
-  "year": 1644,
-  "urls": [
-   "https://en.wikipedia.org/wiki/John_Campanius",
-   "https://sv.wikipedia.org/wiki/Thomas_Campanius_Holm"
-  ],
-  "candidates": []
  },
  {
   "slug": "1658-crossing-of-the-belts",
@@ -884,53 +980,36 @@
    "https://cp.copernicus.org/articles/18/2077/2022/",
    "https://doi.org/10.1007/s10745-009-9225-6"
   ],
-  "candidates": []
- },
- {
-  "slug": "1709-stora-frostvintern",
-  "sv": "Den stora frostvintern 1708–09",
-  "en": "The Great Frost of 1708–09",
-  "date": "1709-24",
-  "year": 1709,
-  "urls": [
-   "https://cp.copernicus.org/articles/20/2219/2024/",
-   "https://doi.org/10.1002/1097-0088(200008)20:10%3C1049::AID-JOC521%3E3.0.CO;2-6",
-   "https://doi.org/10.1126/science.1093877",
-   "https://www.czasopisma.uni.lodz.pl/pnh/article/view/7113",
-   "https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf"
-  ],
-  "candidates": []
- },
- {
-  "slug": "1719-armfeldts-karoliner",
-  "sv": "Armfeldts karoliner på fjället, 1719",
-  "en": "Armfeldt's Carolean army in the mountains, 1719",
-  "date": "1719-01-11",
-  "year": 1719,
-  "urls": [
-   "https://en.wikipedia.org/wiki/Carolean_Death_March",
-   "https://snl.no/felttoget_i_Tr%C3%B8ndelag_1718-1719"
-  ],
   "candidates": [
    {
-    "title": "Carolean Death March exhibition at the Swedish Army Museum in Stockholm.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg/330px-Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg",
-    "licence": "CC BY-SA 4.0",
-    "artist": "Manxruler",
-    "description": "Exhibition illustrating the 1718/1719 Carolean Death March of the Great Northern War , at the Swedish Army Museum in Stockholm , Sweden. The march, a Swedish retreat from Norway, cost the lives of sev",
-    "painted": true
+    "title": "Bark bread Museum Flame.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bark_bread_Museum_Flame.jpg/330px-Bark_bread_Museum_Flame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bark_bread_Museum_Flame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Bark_bread_Museum_Flame.jpg",
+    "licence": "CC BY 4.0",
+    "artist": "Antti Leppänen",
+    "description": "Bark bread from the time of Finnish famine in 1868–1969 in the Food for All exhibition of Helsinki University Museum Flame",
+    "painted": false
    },
    {
-    "title": "Karolinermonumentet.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Karolinermonumentet.jpg/330px-Karolinermonumentet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Karolinermonumentet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Karolinermonumentet.jpg",
-    "licence": "Public domain",
-    "artist": "Petey21",
-    "description": "Karolinermonumentet in Duved, Sweden. Raised in memory of the Caroleans who died in the mountains during the Carolean Death March in 1719.",
+    "title": "Barkbrod.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Barkbrod.jpg/330px-Barkbrod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Barkbrod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Barkbrod.jpg",
+    "licence": "CC BY 3.0",
+    "artist": "Ulltand1",
+    "description": "Torkning av innerbarken på tall, för att producera barkmjöl.",
     "painted": false
+   },
+   {
+    "title": "Akseli Gallen-Kallela - Girl Singing the Bark Bread Song (1890).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Akseli_Gallen-Kallela_-_Girl_Singing_the_Bark_Bread_Song_%281890%29.jpg/330px-Akseli_Gallen-Kallela_-_Girl_Singing_the_Bark_Bread_Song_%281890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Akseli_Gallen-Kallela_-_Girl_Singing_the_Bark_Bread_Song_%281890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Girl_Singing_the_Bark_Bread_Song_(1890).jpg",
+    "licence": "Public domain",
+    "artist": "Akseli Gallen-Kallela",
+    "description": "",
+    "painted": true
    }
   ]
  },
@@ -945,7 +1024,38 @@
    "https://www.smhi.se/data/temperatur-och-vind/temperatur/uppsalas-temperaturserie",
    "https://www.uu.se/institution/geovetenskaper/nyheter/2022/2022-01-11-celsiusjubileum-2022---300-ar-av-vadermatningar"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Anders-Celsius-Head.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Anders-Celsius-Head.jpg/330px-Anders-Celsius-Head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Anders-Celsius-Head.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Anders-Celsius-Head.jpg",
+    "licence": "Public domain",
+    "artist": "Olof Arenius",
+    "description": "detail",
+    "painted": false
+   },
+   {
+    "title": "Anders-Celsius.jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Anders-Celsius.jpeg/330px-Anders-Celsius.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Anders-Celsius.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Anders-Celsius.jpeg",
+    "licence": "Public domain",
+    "artist": "Olof Arenius",
+    "description": "",
+    "painted": true
+   },
+   {
+    "title": "Anders Celsius.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Anders_Celsius.jpg/330px-Anders_Celsius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Anders_Celsius.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Anders_Celsius.jpg",
+    "licence": "Public domain",
+    "artist": "Olof Arenius",
+    "description": "",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1743-1748-nigardsbreen",
@@ -957,7 +1067,38 @@
    "https://doi.org/10.1177/09596836231185830",
    "https://jostedalsbreen.no/en/historical-usage/"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Nigardsbreen lodowiec.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Nigardsbreen_lodowiec.jpg/330px-Nigardsbreen_lodowiec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Nigardsbreen_lodowiec.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Nigardsbreen_lodowiec.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Szczepcia20",
+    "description": "View of lake Nigardsbrevatnet near the glacier Nigardsbreen, Norway",
+    "painted": false
+   },
+   {
+    "title": "Nigardsbreen from afar.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Nigardsbreen_from_afar.jpg/330px-Nigardsbreen_from_afar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Nigardsbreen_from_afar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Nigardsbreen_from_afar.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Carsten Steger",
+    "description": "Nigardsbreen from afar",
+    "painted": false
+   },
+   {
+    "title": "Johannes Flintoe - Nigardsbreen - NG.M.04327 - National Museum of Art, Architecture and Design.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Johannes_Flintoe_-_Nigardsbreen_-_NG.M.04327_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg/330px-Johannes_Flintoe_-_Nigardsbreen_-_NG.M.04327_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Johannes_Flintoe_-_Nigardsbreen_-_NG.M.04327_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Johannes_Flintoe_-_Nigardsbreen_-_NG.M.04327_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "licence": "Public domain",
+    "artist": "Johannes Flintoe",
+    "description": "Johannes Flintoes prospekter. Bildet er en del av det Flintoe selv omtalte som \"prospecter\". Prospektene var ikke ment for salg og ble brukt i kosmorama-utstillinger Flintoe selv arrangerte i Christia",
+    "painted": true
+   }
+  ]
  },
  {
   "slug": "1769-1770-hungersnoden-i-bengalen",
@@ -1022,7 +1163,68 @@
    "https://cp.copernicus.org/articles/18/405/2022/",
    "https://lup.lub.lu.se/record/8001054"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Barkbrod.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Barkbrod.jpg/330px-Barkbrod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Barkbrod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Barkbrod.jpg",
+    "licence": "CC BY 3.0",
+    "artist": "Ulltand1",
+    "description": "Torkning av innerbarken på tall, för att producera barkmjöl.",
+    "painted": false
+   },
+   {
+    "title": "Bark bread Museum Flame.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bark_bread_Museum_Flame.jpg/330px-Bark_bread_Museum_Flame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bark_bread_Museum_Flame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Bark_bread_Museum_Flame.jpg",
+    "licence": "CC BY 4.0",
+    "artist": "Antti Leppänen",
+    "description": "Bark bread from the time of Finnish famine in 1868–1969 in the Food for All exhibition of Helsinki University Museum Flame",
+    "painted": false
+   },
+   {
+    "title": "Oijaz Sverlov irrottaa nilaa männynkuoresta lapset seuranaan.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Oijaz_Sverlov_irrottaa_nilaa_m%C3%A4nnynkuoresta_lapset_seuranaan.jpg/330px-Oijaz_Sverlov_irrottaa_nilaa_m%C3%A4nnynkuoresta_lapset_seuranaan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Oijaz_Sverlov_irrottaa_nilaa_m%C3%A4nnynkuoresta_lapset_seuranaan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Oijaz_Sverlov_irrottaa_nilaa_m%C3%A4nnynkuoresta_lapset_seuranaan.jpg",
+    "licence": "CC BY 4.0",
+    "artist": "Manninen, Ilmari",
+    "description": "Oijaz (Sverloff) nilottaa pettua kuloimella (erottaa männynkuoresta valkean nilakerroksen). -Pikku Saavaz (2½ v.) vuotkin kädessä, seisomassa Annas (7 v.). Sverlovien kesäkentältä,. Petsamo 1933.",
+    "painted": false
+   },
+   {
+    "title": "Gustav iii inleder statskuppen 19 augusti 1772.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Gustav_iii_inleder_statskuppen_19_augusti_1772.jpg/330px-Gustav_iii_inleder_statskuppen_19_augusti_1772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Gustav_iii_inleder_statskuppen_19_augusti_1772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Gustav_iii_inleder_statskuppen_19_augusti_1772.jpg",
+    "licence": "Public domain",
+    "artist": "Pehr Hilleström",
+    "description": "Swedish: Gustaf III innan revolutionen började 1772. Påskrift på baksidan som säger; \"Då Hans Majtt konung Gustaf III geck utur Sina rum för at börja Revolution 1772 behagade Han säga till Sin Kammarh",
+    "painted": true
+   },
+   {
+    "title": "Revolutionsring med Gustav III från 1772-08 - Livrustkammaren - 97904.tif",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Revolutionsring_med_Gustav_III_fr%C3%A5n_1772-08_-_Livrustkammaren_-_97904.tif/lossy-page1-330px-Revolutionsring_med_Gustav_III_fr%C3%A5n_1772-08_-_Livrustkammaren_-_97904.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Revolutionsring_med_Gustav_III_fr%C3%A5n_1772-08_-_Livrustkammaren_-_97904.tif?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Revolutionsring_med_Gustav_III_fr%C3%A5n_1772-08_-_Livrustkammaren_-_97904.tif",
+    "licence": "Public domain",
+    "artist": "Unknown author Unknown author",
+    "description": "Note: For documentary purposes the original description has been retained. Factual corrections and alternative descriptions are encouraged separately from the original description. Revolutionsring med",
+    "painted": false
+   },
+   {
+    "title": "Attributed to Gustaf L Lundberg - Gustav III, King of Sweden 1772-1792, in a Gustavus Adolphus inspired dress - Google Art Project.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Attributed_to_Gustaf_L_Lundberg_-_Gustav_III%2C_King_of_Sweden_1772-1792%2C_in_a_Gustavus_Adolphus_inspired_dress_-_Google_Art_Project.jpg/330px-Attributed_to_Gustaf_L_Lundberg_-_Gustav_III%2C_King_of_Sweden_1772-1792%2C_in_a_Gustavus_Adolphus_inspired_dress_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Attributed_to_Gustaf_L_Lundberg_-_Gustav_III%2C_King_of_Sweden_1772-1792%2C_in_a_Gustavus_Adolphus_inspired_dress_-_Google_Art_Project.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Attributed_to_Gustaf_L_Lundberg_-_Gustav_III,_King_of_Sweden_1772-1792,_in_a_Gustavus_Adolphus_inspired_dress_-_Google_Art_Project.jpg",
+    "licence": "Public domain",
+    "artist": "Gustaf Lundberg",
+    "description": "",
+    "painted": true
+   }
+  ]
  },
  {
   "slug": "1776-britterna-lamnar-boston",
@@ -1243,18 +1445,6 @@
   ]
  },
  {
-  "slug": "1779-1780-harda-vintern-i-nordamerika",
-  "sv": "Den hårda vintern 1779–1780",
-  "en": "The Hard Winter of 1779–80",
-  "date": "1780-24",
-  "year": 1780,
-  "urls": [
-   "https://www.battlefields.org/learn/articles/washingtons-encampment-morristown-new-jersey-and-hard-winter-1779-1780",
-   "https://www.nps.gov/morr/learn/historyculture/hard-winter-news.htm"
-  ],
-  "candidates": []
- },
- {
   "slug": "1781-stormbyn-vid-yorktown",
   "sv": "Stormbyn vid Yorktown",
   "en": "The squall at Yorktown",
@@ -1317,20 +1507,6 @@
   ]
  },
  {
-  "slug": "1783-1785-laki-och-moduhardindin",
-  "sv": "Lakiutbrottet och svälten på Island, 1783–1785",
-  "en": "The Laki eruption and Iceland's famine, 1783–1785",
-  "date": "1783/1785",
-  "year": 1783,
-  "urls": [
-   "https://cp.copernicus.org/articles/17/2015/2021/",
-   "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5137/",
-   "https://lup.lub.lu.se/record/8001054",
-   "https://nhess.copernicus.org/articles/24/2971/2024/"
-  ],
-  "candidates": []
- },
- {
   "slug": "1788-1789-frankrike-fore-revolutionen",
   "sv": "Hagel och hård vinter före franska revolutionen",
   "en": "Hail and a hard winter before the French Revolution",
@@ -1390,61 +1566,6 @@
     "licence": "Public domain",
     "artist": "Hyacinthe Rigaud",
     "description": "",
-    "painted": false
-   }
-  ]
- },
- {
-  "slug": "1800-gabriels-uppror",
-  "sv": "Skyfallet och Gabriels uppror",
-  "en": "The downpour and Gabriel's Rebellion",
-  "date": "1800-08-30",
-  "year": 1800,
-  "urls": [
-   "https://en.wikipedia.org/wiki/Gabriel%27s_Rebellion"
-  ],
-  "candidates": [
-   {
-    "title": "Incendie de la Plaine du Cap. Massacre des Blancs par les esclaves noirs révoltés. France militaire. Martinet et Masson.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg/330px-Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg",
-    "licence": "Public domain",
-    "artist": "Aaron Martinet / Alphonse-Charles Masson",
-    "description": "Burning of the Plaine du Cap. Massacre of whites by the blacks . On August 22 1791, slaves revolted against their white masters, set fire to plantations and torched cities.",
-    "painted": false
-   }
-  ]
- },
- {
-  "slug": "1809-overgangen-over-kvarken",
-  "sv": "Ryssarnas övergång över Kvarken, 1809",
-  "en": "The Russian crossing of the Kvarken ice, 1809",
-  "date": "1809-03-22",
-  "year": 1809,
-  "urls": [
-   "https://en.wikipedia.org/wiki/Crossing_the_Gulf_of_Bothnia",
-   "https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf"
-  ],
-  "candidates": [
-   {
-    "title": "Рисунок к статье «Кваркен». Военная энциклопедия Сытина (Санкт-Петербург, 1911-1915).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg/330px-%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_1911-1915).jpg",
-    "licence": "Public domain",
-    "artist": "« ВЭС ». ( СПб ; 1913 год ).",
-    "description": "Переход через Кваркен. (С картины художника А. Коцебу ). Это изображение было использовано для иллюстрирования статьи « Кваркен » опубликованной в двенадцатом томе « Военной энциклопедии », который бы",
-    "painted": true
-   },
-   {
-    "title": "Карта к статье «Кваркен». Военная энциклопедия Сытина (Санкт-Петербург, 1911-1915).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg/330px-%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_1911-1915).jpg",
-    "licence": "Public domain",
-    "artist": "« ВЭС ». ( СПб ; 1913 год ).",
-    "description": "Схема перехода через Кваркен. Это изображение было использовано для иллюстрирования статьи « Кваркен » опубликованной в двенадцатом томе « Военной энциклопедии », который был издан книгоиздательским т",
     "painted": false
    }
   ]
@@ -1887,28 +2008,6 @@
   ]
  },
  {
-  "slug": "1863-lermarschen",
-  "sv": "Lermarschen 1863",
-  "en": "The Mud March, 1863",
-  "date": "1863-01",
-  "year": 1863,
-  "urls": [
-   "https://en.wikipedia.org/wiki/Mud_March_(American_Civil_War)"
-  ],
-  "candidates": [
-   {
-    "title": "Winter campaigning mud march.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Winter_campaigning_mud_march.jpg/330px-Winter_campaigning_mud_march.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Winter_campaigning_mud_march.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Winter_campaigning_mud_march.jpg",
-    "licence": "Public domain",
-    "artist": "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist",
-    "description": "",
-    "painted": true
-   }
-  ]
- },
- {
   "slug": "1863-regnet-efter-gettysburg",
   "sv": "Regnet efter Gettysburg",
   "en": "The rain after Gettysburg",
@@ -1969,21 +2068,6 @@
     "painted": true
    }
   ]
- },
- {
-  "slug": "1867-1869-nodaren",
-  "sv": "Nödåren 1867–1869",
-  "en": "The famine years, 1867–1869",
-  "date": "1867/1869",
-  "year": 1867,
-  "urls": [
-   "https://doi.org/10.1111/ehr.13095",
-   "https://journals.lub.lu.se/scandia/en/article/view/25210",
-   "https://www.smhi.se/blogg/blogg/2017-05-15-den-exceptionellt-kalla-majmanaden-1867",
-   "https://www.smhi.se/blogg/blogg/2017-05-15-nodaren-1867-1868",
-   "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-torrperioder/1868---ett-av-nodaren"
-  ],
-  "candidates": []
  },
  {
   "slug": "1871-stora-branden-i-chicago",
@@ -2062,7 +2146,7 @@
    {
     "title": "Effects of the Hurricane at Zanzibar (Lieut. Henn, Illustrated London News, 1 June 1872)",
     "thumb": null,
-    "url": null,
+    "url": "https://www.pdavis.nl/jpg/Storm.jpg",
     "page": "https://www.pdavis.nl/Storm.htm",
     "licence": "Public domain",
     "artist": "Lieutenant Henn, Livingstone expedition",
@@ -2082,7 +2166,48 @@
    "https://www.mdpi.com/2073-4441/13/12/1697/html",
    "https://www.smhi.se/blogg/blogg/2022-11-11-150-ar-sedan-backafloden---katastrofen-som-odelade-skanes-kust"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Ostseesturmflut-1872.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ostseesturmflut-1872.jpg/330px-Ostseesturmflut-1872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Ostseesturmflut-1872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Ostseesturmflut-1872.jpg",
+    "licence": "Public domain",
+    "artist": "Unknown author Unknown author",
+    "description": "Ostseehochwasser im November 1872",
+    "painted": false
+   },
+   {
+    "title": "Flensburger Hafen Sturmflut 1872 01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Flensburger_Hafen_Sturmflut_1872_01.jpg/330px-Flensburger_Hafen_Sturmflut_1872_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Flensburger_Hafen_Sturmflut_1872_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Flensburger_Hafen_Sturmflut_1872_01.jpg",
+    "licence": "Public domain",
+    "artist": "Unknown author Unknown author",
+    "description": "Der verwüstete Flensburger Hafen nach dem Ostseesturmhochwasser am 13. November 1872",
+    "painted": false
+   },
+   {
+    "title": "1872 Events Collage V 1.0.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/1872_Events_Collage_V_1.0.jpg/330px-1872_Events_Collage_V_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/1872_Events_Collage_V_1.0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:1872_Events_Collage_V_1.0.jpg",
+    "licence": "CC0",
+    "artist": "From a variety of images credited above.",
+    "description": "Clockwise: Yellowstone National Park Persian famine of 1870–1872 1872 Baltic Sea flood Impression, Sunrise / Impressionism 1872 Cavite mutiny Great Boston Fire of 1872 Modoc War Third Carlist War",
+    "painted": false
+   },
+   {
+    "title": "Holger Drachmann - 1872 Baltic sea flood.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Holger_Drachmann_-_1872_Baltic_sea_flood.png/330px-Holger_Drachmann_-_1872_Baltic_sea_flood.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/af/Holger_Drachmann_-_1872_Baltic_sea_flood.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Holger_Drachmann_-_1872_Baltic_sea_flood.png",
+    "licence": "Public domain",
+    "artist": "Holger Drachmann",
+    "description": "An image showing the destructions created by the 1872 Baltic sea flood in the area between Prætø and Faxe in Denmark. Holger Drachmann was sent to the area by Illustreret Tidende. This drawing appeare",
+    "painted": true
+   }
+  ]
  },
  {
   "slug": "1876-1878-den-stora-torksvalten",
@@ -2148,28 +2273,6 @@
   ]
  },
  {
-  "slug": "1895-1902-federationstorkan",
-  "sv": "Federationstorkan i Australien",
-  "en": "The Federation Drought",
-  "date": "1895/1902",
-  "year": 1895,
-  "urls": [
-   "https://en.wikipedia.org/wiki/Federation_Drought"
-  ],
-  "candidates": [
-   {
-    "title": "Arthur Streeton - The spirit of the drought - Google Art Project.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg/330px-Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg",
-    "licence": "Public domain",
-    "artist": "Arthur Streeton",
-    "description": "",
-    "painted": true
-   }
-  ]
- },
- {
   "slug": "1897-andrees-ballongfard",
   "sv": "Andrées ballongfärd mot Nordpolen, 1897",
   "en": "Andrée's balloon expedition, 1897",
@@ -2181,7 +2284,38 @@
    "https://svalbardmuseum.no/en/the-andre-expedition",
    "https://www.cambridge.org/core/product/A2AC379FC918B2F0C37DA46F29B4A1AE/core-reader"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Andree Polar Expedition 1897 launch of the hydrogen balloon Oernen from Danes Island Svalbard on 11 July 1897.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Andree_Polar_Expedition_1897_launch_of_the_hydrogen_balloon_Oernen_from_Danes_Island_Svalbard_on_11_July_1897.jpg/330px-Andree_Polar_Expedition_1897_launch_of_the_hydrogen_balloon_Oernen_from_Danes_Island_Svalbard_on_11_July_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Andree_Polar_Expedition_1897_launch_of_the_hydrogen_balloon_Oernen_from_Danes_Island_Svalbard_on_11_July_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Andree_Polar_Expedition_1897_launch_of_the_hydrogen_balloon_Oernen_from_Danes_Island_Svalbard_on_11_July_1897.jpg",
+    "licence": "Public domain",
+    "artist": "Wilhelm Svedenborg (also known as Vilhelm Swedenborg, 1869–1943), attributed by Grenna Museum",
+    "description": "Photograph of the hydrogen balloon Örnen (The Eagle) at its launch from Danes Island, Svalbard, on 11 July 1897, at the beginning of Andrée's attempt to reach the North Pole by balloon. The original p",
+    "painted": false
+   },
+   {
+    "title": "Fabric from the Oernen hydrogen balloon of the ill fated 1897 Swedish Andree expedition to the north pole.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole.jpg/330px-Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole.jpg",
+    "licence": "CC BY 4.0",
+    "artist": "R. Henrik Nilsson",
+    "description": "Fabric from Örnen, the hydrogen balloon of the ill-fated 1897 Swedish Andrée's Arctic balloon expedition. The text reads “Tyg till polarballongen S. A. Andrée 5. 8. 96” – “Fabric for the polar balloon",
+    "painted": false
+   },
+   {
+    "title": "Fabric from the Oernen hydrogen balloon of the ill fated 1897 Swedish Andree expedition to the north pole view 2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole_view_2.jpg/330px-Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Fabric_from_the_Oernen_hydrogen_balloon_of_the_ill_fated_1897_Swedish_Andree_expedition_to_the_north_pole_view_2.jpg",
+    "licence": "CC BY 4.0",
+    "artist": "R. Henrik Nilsson",
+    "description": "Fabric from Örnen, the hydrogen balloon of the ill-fated 1897 Swedish Andrée's Arctic balloon expedition. The text reads “Tyg till polarballongen S. A. Andrée 5. 8. 96” – “Fabric for the polar balloon",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1899-cyklonen-mahina",
@@ -2527,38 +2661,6 @@
   ]
  },
  {
-  "slug": "1931-oversvamningarna-i-kina",
-  "sv": "Översvämningarna i Kina 1931",
-  "en": "The 1931 China floods",
-  "date": "1931-08-25",
-  "year": 1931,
-  "urls": [
-   "https://en.wikipedia.org/wiki/1931_China_floods"
-  ],
-  "candidates": [
-   {
-    "title": "Hankow city hall.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hankow_city_hall.jpg/330px-Hankow_city_hall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hankow_city_hall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Hankow_city_hall.jpg",
-    "licence": "Public domain",
-    "artist": "新浪博客「武汉一中老校友」（轉載讀者稿件）",
-    "description": "A picture of Hankow city hall in 1931 flood.",
-    "painted": false
-   },
-   {
-    "title": "Bundesarchiv Bild 102-12231, China, Überschwemmungsopfer.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bundesarchiv_Bild_102-12231%2C_China%2C_%C3%9Cberschwemmungsopfer.jpg/330px-Bundesarchiv_Bild_102-12231%2C_China%2C_%C3%9Cberschwemmungsopfer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bundesarchiv_Bild_102-12231%2C_China%2C_%C3%9Cberschwemmungsopfer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12231,_China,_%C3%9Cberschwemmungsopfer.jpg",
-    "licence": "CC BY-SA 3.0 de",
-    "artist": "Unknown author Unknown author",
-    "description": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Ungeheure Ueberschwemmungskatastrophe",
-    "painted": false
-   }
-  ]
- },
- {
   "slug": "1937-hindenburg",
   "sv": "Hindenburg i Lakehurst",
   "en": "The Hindenburg disaster",
@@ -2659,38 +2761,6 @@
     "licence": "CC BY-SA 4.0",
     "artist": "Henk Jan Verhagen",
     "description": "Because of sediment transport the Yellow River becomes longer, which results in a raise of the bottom of the river. Because of that the bottom is now well above the land surface. This makes dike breac",
-    "painted": false
-   }
-  ]
- },
- {
-  "slug": "1939-svarta-fredagen",
-  "sv": "Skogsbränderna på Svarta fredagen",
-  "en": "The Black Friday bushfires",
-  "date": "1939-01-13",
-  "year": 1939,
-  "urls": [
-   "https://en.wikipedia.org/wiki/Black_Friday_bushfires"
-  ],
-  "candidates": [
-   {
-    "title": "Black Friday 1939.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Black_Friday_1939.jpg/330px-Black_Friday_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Black_Friday_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Black_Friday_1939.jpg",
-    "licence": "Public domain",
-    "artist": "Unknown author Unknown author",
-    "description": "Nearly two million hectares of the State burned on Black Friday 1939. Source State Library of Vict",
-    "painted": false
-   },
-   {
-    "title": "1939 Regrowth 01 Pengo.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1939_Regrowth_01_Pengo.jpg/330px-1939_Regrowth_01_Pengo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/1939_Regrowth_01_Pengo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:1939_Regrowth_01_Pengo.jpg",
-    "licence": "CC BY-SA 3.0",
-    "artist": "Pengo",
-    "description": "Uniform trees in Victoria's Central Highlands, showing regrowth 69 years after the 1939 Black Friday fires. The foreground is an area devastated by recent logging.",
     "painted": false
    }
   ]
@@ -2820,21 +2890,6 @@
   ]
  },
  {
-  "slug": "1944-d-dagen",
-  "sv": "Väderprognosen inför D-dagen, 1944",
-  "en": "The D-Day forecast, 1944",
-  "date": "1944-06-06",
-  "year": 1944,
-  "urls": [
-   "https://mural.maynoothuniversity.ie/9221/1/JS_Weather%202014.pdf",
-   "https://www.ecmwf.int/node/20967",
-   "https://www.metoffice.gov.uk/blog/2026/how-accurate-was-the-movie-pressure",
-   "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/d-day",
-   "https://www.rmets.org/metmatters/how-weather-forecast-made-history-d-day-landings"
-  ],
-  "candidates": []
- },
- {
   "slug": "1944-ardenneroffensiven",
   "sv": "Ardenneroffensiven",
   "en": "The Battle of the Bulge",
@@ -2954,38 +3009,6 @@
     "licence": "CC BY 2.0",
     "artist": "Otis Historical Archives of “National Museum of Health & Medicine” (OTIS Archive 1)",
     "description": "Yoshioka, Hiroshima patients - burns due to atomic radiation of legs ; A-Bomb",
-    "painted": false
-   }
-  ]
- },
- {
-  "slug": "1948-smogen-i-donora",
-  "sv": "Smogen i Donora",
-  "en": "The Donora smog",
-  "date": "1948-10-27",
-  "year": 1948,
-  "urls": [
-   "https://en.wikipedia.org/wiki/1948_Donora_smog"
-  ],
-  "candidates": [
-   {
-    "title": "The wire mill, Donora, PA. LCCN2002713075.tif",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif/lossy-page1-330px-The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:The_wire_mill,_Donora,_PA._LCCN2002713075.tif",
-    "licence": "Public domain",
-    "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
-    "description": "Title: The wire mill, Donora, PA. Abstract/medium: 1 photographic print.",
-    "painted": false
-   },
-   {
-    "title": "Donora-10-2012-aerial-photo-by-greg-cromer.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Donora-10-2012-aerial-photo-by-greg-cromer.jpg/330px-Donora-10-2012-aerial-photo-by-greg-cromer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Donora-10-2012-aerial-photo-by-greg-cromer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Donora-10-2012-aerial-photo-by-greg-cromer.jpg",
-    "licence": "CC BY-SA 3.0",
-    "artist": "Gregsc42",
-    "description": "Aerial Photo of Donora, Pennsylvania, United States.",
     "painted": false
    }
   ]
@@ -3644,18 +3667,6 @@
   ]
  },
  {
-  "slug": "1998-snofallet-i-gavle",
-  "sv": "Snöfallet i Gävle, 1998",
-  "en": "The Gävle snowfall, 1998",
-  "date": "1998-12-04",
-  "year": 1998,
-  "urls": [
-   "https://www.smhi.se/kunskapsbanken/meteorologi/omfattande-snofall/snofallet-i-gavle-4-7-december-1998",
-   "https://www.sverigesradio.se/artikel/20-ar-sedan-snokanonen-lamslog-gavle"
-  ],
-  "candidates": []
- },
- {
   "slug": "2005-stormen-gudrun",
   "sv": "Stormen Gudrun, 2005",
   "en": "Storm Gudrun, 2005",
@@ -3666,7 +3677,38 @@
    "https://www.smhi.se/kunskapsbanken/meteorologi/stormar-i-sverige/gudrun---januaristormen-2005",
    "https://www.smhi.se/kunskapsbanken/meteorologi/svenska-vindrekord/hogsta-vindhastigheter-i-januari"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Skador på Grötviksvägen efter stormen Gudrun 2005-01-09 (4270722447).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Skador_p%C3%A5_Gr%C3%B6tviksv%C3%A4gen_efter_stormen_Gudrun_2005-01-09_%284270722447%29.jpg/330px-Skador_p%C3%A5_Gr%C3%B6tviksv%C3%A4gen_efter_stormen_Gudrun_2005-01-09_%284270722447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Skador_p%C3%A5_Gr%C3%B6tviksv%C3%A4gen_efter_stormen_Gudrun_2005-01-09_%284270722447%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Skador_p%C3%A5_Gr%C3%B6tviksv%C3%A4gen_efter_stormen_Gudrun_2005-01-09_(4270722447).jpg",
+    "licence": "CC BY 2.0",
+    "artist": "Johan Sölve",
+    "description": "Skador på Grötviksvägen efter stormen Gudrun 2005-01-09.",
+    "painted": false
+   },
+   {
+    "title": "Fyllerydsskogen dött träd så återtas av myrstack.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Fyllerydsskogen_d%C3%B6tt_tr%C3%A4d_s%C3%A5_%C3%A5tertas_av_myrstack.jpg/330px-Fyllerydsskogen_d%C3%B6tt_tr%C3%A4d_s%C3%A5_%C3%A5tertas_av_myrstack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Fyllerydsskogen_d%C3%B6tt_tr%C3%A4d_s%C3%A5_%C3%A5tertas_av_myrstack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Fyllerydsskogen_d%C3%B6tt_tr%C3%A4d_s%C3%A5_%C3%A5tertas_av_myrstack.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Börje Johnsson",
+    "description": "En jättelik gran som knäcktes i samband med stormen Gudrun år 2005",
+    "painted": false
+   },
+   {
+    "title": "Erwin Jan 8 2005.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Erwin_Jan_8_2005.png/330px-Erwin_Jan_8_2005.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Erwin_Jan_8_2005.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Erwin_Jan_8_2005.png",
+    "licence": "Public domain",
+    "artist": "NASA",
+    "description": "The intense European windstorm Erwin in the North Sea on January 8, 2005",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "2005-orkanen-katrina",
@@ -3917,39 +3959,6 @@
   ]
  },
  {
-  "slug": "2018-torkan-och-skogsbranderna",
-  "sv": "Torkan och skogsbränderna 2018",
-  "en": "The 2018 drought and forest fires in Sweden",
-  "date": "2018-22",
-  "year": 2018,
-  "urls": [
-   "https://en.wikipedia.org/wiki/2018_Sweden_wildfires",
-   "https://www2.jordbruksverket.se/download/18.21625ee16a16bf0cc0eed70/1555396324560/ra19_13.pdf"
-  ],
-  "candidates": [
-   {
-    "title": "Scandinavia temperature anomaly 2018.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Scandinavia_temperature_anomaly_2018.jpg/330px-Scandinavia_temperature_anomaly_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Scandinavia_temperature_anomaly_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Scandinavia_temperature_anomaly_2018.jpg",
-    "licence": "Public domain",
-    "artist": "NASA",
-    "description": "This temperature anomaly map is based on data from MODIS on NASA’s Terra satellite. It shows land surface temperatures from July 1-15, 2018, compared to the 2000–2015 average for the same two-week per",
-    "painted": false
-   },
-   {
-    "title": "Swedenfireszm tmo 2018198.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Swedenfireszm_tmo_2018198.jpg/330px-Swedenfireszm_tmo_2018198.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Swedenfireszm_tmo_2018198.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
-    "page": "https://commons.wikimedia.org/wiki/File:Swedenfireszm_tmo_2018198.jpg",
-    "licence": "Public domain",
-    "artist": "NASA Earth Observatory images by Lauren Dauphin and Joshua Stevens, using MODIS data from LANCE/EOSDIS Rapid Response an",
-    "description": "Scorching, dry conditions are spurring historic wildfire outbreaks across Sweden this summer. On July 19, 2018, more than 40 fires dotted the country, causing firefighters to scramble and hundreds of ",
-    "painted": false
-   }
-  ]
- },
- {
   "slug": "2019-2020-den-svarta-sommaren",
   "sv": "Australiens svarta sommar",
   "en": "Australia's Black Summer",
@@ -4071,6 +4080,362 @@
     "licence": "CC BY-SA 4.0",
     "artist": "Rajivkilanashrestha",
     "description": "Mt. Lirung II (6600m) and Syaphru (valley bottom) seen from Dhunche, Rasuwa District, Nepal",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1644-1645-campanius-vader-i-nya-sverige",
+  "sv": "Campanius antecknar vädret i Nya Sverige",
+  "en": "Campanius records the weather in New Sweden",
+  "date": "1644/1645",
+  "year": 1644,
+  "urls": [
+   "https://en.wikipedia.org/wiki/John_Campanius",
+   "https://sv.wikipedia.org/wiki/Thomas_Campanius_Holm"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "1709-stora-frostvintern",
+  "sv": "Den stora frostvintern 1708–09",
+  "en": "The Great Frost of 1708–09",
+  "date": "1709-24",
+  "year": 1709,
+  "urls": [
+   "https://cp.copernicus.org/articles/20/2219/2024/",
+   "https://doi.org/10.1002/1097-0088(200008)20:10%3C1049::AID-JOC521%3E3.0.CO;2-6",
+   "https://doi.org/10.1126/science.1093877",
+   "https://www.czasopisma.uni.lodz.pl/pnh/article/view/7113",
+   "https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "1719-armfeldts-karoliner",
+  "sv": "Armfeldts karoliner på fjället, 1719",
+  "en": "Armfeldt's Carolean army in the mountains, 1719",
+  "date": "1719-01-11",
+  "year": 1719,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Carolean_Death_March",
+   "https://snl.no/felttoget_i_Tr%C3%B8ndelag_1718-1719"
+  ],
+  "candidates": [
+   {
+    "title": "Carolean Death March exhibition at the Swedish Army Museum in Stockholm.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg/330px-Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Manxruler",
+    "description": "Exhibition illustrating the 1718/1719 Carolean Death March of the Great Northern War , at the Swedish Army Museum in Stockholm , Sweden. The march, a Swedish retreat from Norway, cost the lives of sev",
+    "painted": true
+   },
+   {
+    "title": "Karolinermonumentet.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Karolinermonumentet.jpg/330px-Karolinermonumentet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Karolinermonumentet.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Karolinermonumentet.jpg",
+    "licence": "Public domain",
+    "artist": "Petey21",
+    "description": "Karolinermonumentet in Duved, Sweden. Raised in memory of the Caroleans who died in the mountains during the Carolean Death March in 1719.",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1779-1780-harda-vintern-i-nordamerika",
+  "sv": "Den hårda vintern 1779–1780",
+  "en": "The Hard Winter of 1779–80",
+  "date": "1780-24",
+  "year": 1780,
+  "urls": [
+   "https://www.battlefields.org/learn/articles/washingtons-encampment-morristown-new-jersey-and-hard-winter-1779-1780",
+   "https://www.nps.gov/morr/learn/historyculture/hard-winter-news.htm"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "1783-1785-laki-och-moduhardindin",
+  "sv": "Lakiutbrottet och svälten på Island, 1783–1785",
+  "en": "The Laki eruption and Iceland's famine, 1783–1785",
+  "date": "1783/1785",
+  "year": 1783,
+  "urls": [
+   "https://cp.copernicus.org/articles/17/2015/2021/",
+   "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-5137/",
+   "https://lup.lub.lu.se/record/8001054",
+   "https://nhess.copernicus.org/articles/24/2971/2024/"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "1800-gabriels-uppror",
+  "sv": "Skyfallet och Gabriels uppror",
+  "en": "The downpour and Gabriel's Rebellion",
+  "date": "1800-08-30",
+  "year": 1800,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Gabriel%27s_Rebellion"
+  ],
+  "candidates": [
+   {
+    "title": "Incendie de la Plaine du Cap. Massacre des Blancs par les esclaves noirs révoltés. France militaire. Martinet et Masson.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg/330px-Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Incendie_de_la_Plaine_du_Cap._Massacre_des_Blancs_par_les_esclaves_noirs_r%C3%A9volt%C3%A9s._France_militaire._Martinet_et_Masson.jpg",
+    "licence": "Public domain",
+    "artist": "Aaron Martinet / Alphonse-Charles Masson",
+    "description": "Burning of the Plaine du Cap. Massacre of whites by the blacks . On August 22 1791, slaves revolted against their white masters, set fire to plantations and torched cities.",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1809-overgangen-over-kvarken",
+  "sv": "Ryssarnas övergång över Kvarken, 1809",
+  "en": "The Russian crossing of the Kvarken ice, 1809",
+  "date": "1809-03-22",
+  "year": 1809,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Crossing_the_Gulf_of_Bothnia",
+   "https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf"
+  ],
+  "candidates": [
+   {
+    "title": "Рисунок к статье «Кваркен». Военная энциклопедия Сытина (Санкт-Петербург, 1911-1915).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg/330px-%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_1911-1915).jpg",
+    "licence": "Public domain",
+    "artist": "« ВЭС ». ( СПб ; 1913 год ).",
+    "description": "Переход через Кваркен. (С картины художника А. Коцебу ). Это изображение было использовано для иллюстрирования статьи « Кваркен » опубликованной в двенадцатом томе « Военной энциклопедии », который бы",
+    "painted": true
+   },
+   {
+    "title": "Карта к статье «Кваркен». Военная энциклопедия Сытина (Санкт-Петербург, 1911-1915).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg/330px-%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_%28%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3%2C_1911-1915%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_1911-1915).jpg",
+    "licence": "Public domain",
+    "artist": "« ВЭС ». ( СПб ; 1913 год ).",
+    "description": "Схема перехода через Кваркен. Это изображение было использовано для иллюстрирования статьи « Кваркен » опубликованной в двенадцатом томе « Военной энциклопедии », который был издан книгоиздательским т",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1863-lermarschen",
+  "sv": "Lermarschen 1863",
+  "en": "The Mud March, 1863",
+  "date": "1863-01",
+  "year": 1863,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Mud_March_(American_Civil_War)"
+  ],
+  "candidates": [
+   {
+    "title": "Winter campaigning mud march.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Winter_campaigning_mud_march.jpg/330px-Winter_campaigning_mud_march.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Winter_campaigning_mud_march.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Winter_campaigning_mud_march.jpg",
+    "licence": "Public domain",
+    "artist": "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist",
+    "description": "",
+    "painted": true
+   }
+  ]
+ },
+ {
+  "slug": "1867-1869-nodaren",
+  "sv": "Nödåren 1867–1869",
+  "en": "The famine years, 1867–1869",
+  "date": "1867/1869",
+  "year": 1867,
+  "urls": [
+   "https://doi.org/10.1111/ehr.13095",
+   "https://journals.lub.lu.se/scandia/en/article/view/25210",
+   "https://www.smhi.se/blogg/blogg/2017-05-15-den-exceptionellt-kalla-majmanaden-1867",
+   "https://www.smhi.se/blogg/blogg/2017-05-15-nodaren-1867-1868",
+   "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-torrperioder/1868---ett-av-nodaren"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "1895-1902-federationstorkan",
+  "sv": "Federationstorkan i Australien",
+  "en": "The Federation Drought",
+  "date": "1895/1902",
+  "year": 1895,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Federation_Drought"
+  ],
+  "candidates": [
+   {
+    "title": "Arthur Streeton - The spirit of the drought - Google Art Project.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg/330px-Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg",
+    "licence": "Public domain",
+    "artist": "Arthur Streeton",
+    "description": "",
+    "painted": true
+   }
+  ]
+ },
+ {
+  "slug": "1931-oversvamningarna-i-kina",
+  "sv": "Översvämningarna i Kina 1931",
+  "en": "The 1931 China floods",
+  "date": "1931-08-25",
+  "year": 1931,
+  "urls": [
+   "https://en.wikipedia.org/wiki/1931_China_floods"
+  ],
+  "candidates": [
+   {
+    "title": "Hankow city hall.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Hankow_city_hall.jpg/330px-Hankow_city_hall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hankow_city_hall.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Hankow_city_hall.jpg",
+    "licence": "Public domain",
+    "artist": "新浪博客「武汉一中老校友」（轉載讀者稿件）",
+    "description": "A picture of Hankow city hall in 1931 flood.",
+    "painted": false
+   },
+   {
+    "title": "Bundesarchiv Bild 102-12231, China, Überschwemmungsopfer.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Bundesarchiv_Bild_102-12231%2C_China%2C_%C3%9Cberschwemmungsopfer.jpg/330px-Bundesarchiv_Bild_102-12231%2C_China%2C_%C3%9Cberschwemmungsopfer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Bundesarchiv_Bild_102-12231%2C_China%2C_%C3%9Cberschwemmungsopfer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_102-12231,_China,_%C3%9Cberschwemmungsopfer.jpg",
+    "licence": "CC BY-SA 3.0 de",
+    "artist": "Unknown author Unknown author",
+    "description": "For documentary purposes the German Federal Archive often retained the original image captions , which may be erroneous, biased, obsolete or politically extreme . Ungeheure Ueberschwemmungskatastrophe",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1939-svarta-fredagen",
+  "sv": "Skogsbränderna på Svarta fredagen",
+  "en": "The Black Friday bushfires",
+  "date": "1939-01-13",
+  "year": 1939,
+  "urls": [
+   "https://en.wikipedia.org/wiki/Black_Friday_bushfires"
+  ],
+  "candidates": [
+   {
+    "title": "Black Friday 1939.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Black_Friday_1939.jpg/330px-Black_Friday_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Black_Friday_1939.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_Friday_1939.jpg",
+    "licence": "Public domain",
+    "artist": "Unknown author Unknown author",
+    "description": "Nearly two million hectares of the State burned on Black Friday 1939. Source State Library of Vict",
+    "painted": false
+   },
+   {
+    "title": "1939 Regrowth 01 Pengo.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/1939_Regrowth_01_Pengo.jpg/330px-1939_Regrowth_01_Pengo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/1939_Regrowth_01_Pengo.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:1939_Regrowth_01_Pengo.jpg",
+    "licence": "CC BY-SA 3.0",
+    "artist": "Pengo",
+    "description": "Uniform trees in Victoria's Central Highlands, showing regrowth 69 years after the 1939 Black Friday fires. The foreground is an area devastated by recent logging.",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1944-d-dagen",
+  "sv": "Väderprognosen inför D-dagen, 1944",
+  "en": "The D-Day forecast, 1944",
+  "date": "1944-06-06",
+  "year": 1944,
+  "urls": [
+   "https://mural.maynoothuniversity.ie/9221/1/JS_Weather%202014.pdf",
+   "https://www.ecmwf.int/node/20967",
+   "https://www.metoffice.gov.uk/blog/2026/how-accurate-was-the-movie-pressure",
+   "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/d-day",
+   "https://www.rmets.org/metmatters/how-weather-forecast-made-history-d-day-landings"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "1948-smogen-i-donora",
+  "sv": "Smogen i Donora",
+  "en": "The Donora smog",
+  "date": "1948-10-27",
+  "year": 1948,
+  "urls": [
+   "https://en.wikipedia.org/wiki/1948_Donora_smog"
+  ],
+  "candidates": [
+   {
+    "title": "The wire mill, Donora, PA. LCCN2002713075.tif",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif/lossy-page1-330px-The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/The_wire_mill%2C_Donora%2C_PA._LCCN2002713075.tif?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:The_wire_mill,_Donora,_PA._LCCN2002713075.tif",
+    "licence": "Public domain",
+    "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+    "description": "Title: The wire mill, Donora, PA. Abstract/medium: 1 photographic print.",
+    "painted": false
+   },
+   {
+    "title": "Donora-10-2012-aerial-photo-by-greg-cromer.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Donora-10-2012-aerial-photo-by-greg-cromer.jpg/330px-Donora-10-2012-aerial-photo-by-greg-cromer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Donora-10-2012-aerial-photo-by-greg-cromer.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Donora-10-2012-aerial-photo-by-greg-cromer.jpg",
+    "licence": "CC BY-SA 3.0",
+    "artist": "Gregsc42",
+    "description": "Aerial Photo of Donora, Pennsylvania, United States.",
+    "painted": false
+   }
+  ]
+ },
+ {
+  "slug": "1998-snofallet-i-gavle",
+  "sv": "Snöfallet i Gävle, 1998",
+  "en": "The Gävle snowfall, 1998",
+  "date": "1998-12-04",
+  "year": 1998,
+  "urls": [
+   "https://www.smhi.se/kunskapsbanken/meteorologi/omfattande-snofall/snofallet-i-gavle-4-7-december-1998",
+   "https://www.sverigesradio.se/artikel/20-ar-sedan-snokanonen-lamslog-gavle"
+  ],
+  "candidates": []
+ },
+ {
+  "slug": "2018-torkan-och-skogsbranderna",
+  "sv": "Torkan och skogsbränderna 2018",
+  "en": "The 2018 drought and forest fires in Sweden",
+  "date": "2018-22",
+  "year": 2018,
+  "urls": [
+   "https://en.wikipedia.org/wiki/2018_Sweden_wildfires",
+   "https://www2.jordbruksverket.se/download/18.21625ee16a16bf0cc0eed70/1555396324560/ra19_13.pdf"
+  ],
+  "candidates": [
+   {
+    "title": "Scandinavia temperature anomaly 2018.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Scandinavia_temperature_anomaly_2018.jpg/330px-Scandinavia_temperature_anomaly_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Scandinavia_temperature_anomaly_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Scandinavia_temperature_anomaly_2018.jpg",
+    "licence": "Public domain",
+    "artist": "NASA",
+    "description": "This temperature anomaly map is based on data from MODIS on NASA’s Terra satellite. It shows land surface temperatures from July 1-15, 2018, compared to the 2000–2015 average for the same two-week per",
+    "painted": false
+   },
+   {
+    "title": "Swedenfireszm tmo 2018198.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Swedenfireszm_tmo_2018198.jpg/330px-Swedenfireszm_tmo_2018198.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Swedenfireszm_tmo_2018198.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Swedenfireszm_tmo_2018198.jpg",
+    "licence": "Public domain",
+    "artist": "NASA Earth Observatory images by Lauren Dauphin and Joshua Stevens, using MODIS data from LANCE/EOSDIS Rapid Response an",
+    "description": "Scorching, dry conditions are spurring historic wildfire outbreaks across Sweden this summer. On July 19, 2018, more than 40 fires dotted the country, causing firefighters to scramble and hundreds of ",
     "painted": false
    }
   ]

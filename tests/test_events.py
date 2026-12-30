@@ -218,7 +218,8 @@ def test_weather_claims_are_closed_on_the_page_with_quote_and_source(event_site)
 def test_a_picture_is_shown_with_its_licence_and_source(tmp_path, small_graph, monkeypatch):
     graph = tmp_path / "graph"
     shutil.copytree(small_graph, graph)
-    (graph / "images").mkdir(exist_ok=True)
+    shutil.rmtree(graph / "images", ignore_errors=True)  # only the test's own picture
+    (graph / "images").mkdir()
     (graph / "images" / "test.ttl").write_text(
         '@prefix : <https://example.org/vaderlore/> .\n'
         '@prefix event: <https://example.org/vaderlore/event/> .\n'
