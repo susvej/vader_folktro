@@ -1,0 +1,2598 @@
+[
+ {
+  "number": 1,
+  "title": "Salamis, September 480 BC",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Salamis",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Salamis took place in September 480 BC.",
+    "status": "supported",
+    "quote": "If Thermopylae/Artemisium occurred in September, then this may be the case, but it is probably more likely that the Persians spent two or three weeks capturing Athens, refitting the fleet, and resupplying.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Greek fleet met the much larger Persian fleet in the narrow strait between Salamis and Athens.",
+    "status": "supported",
+    "quote": "The battle was fought in the straits between the mainland and Salamis, an island in the Saronic Gulf near Athens, and marked the high point of the second Persian invasion of Greece.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A regular local wind and swell are said to have unsettled the tall Persian ships.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions Plutarch noting the Greeks gained time until the early morning wind and suggests Allied ships were stable in winds, but does not state a local wind and swell unsettled tall Persian ships.",
+    "quote_found": false
+   },
+   {
+    "claim": "Storms had already cost the Persians many vessels earlier that season.",
+    "status": "supported",
+    "quote": "However, by his reckoning they lost approximately a third of these ships in a storm off the coast of Magnesia, 200 more in a storm off the coast of Euboea, and at least 50 ships to Allied action at the Battle of Artemisium.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Greek victory ended the Persian advance by sea.",
+    "status": "supported",
+    "quote": "The Persians made no further attempts to conquer the Greek mainland.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The crowded strait and Greek tactics mattered at least as much as the wind.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article notes that cramped waters and Greek tactics played key roles, but does not compare their importance to the wind.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   9613,
+   503
+  ]
+ },
+ {
+  "number": 2,
+  "title": "Teutoburg Forest, September AD 9",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Battle of Teutoburg Forest took place in September AD 9.",
+    "status": "supported",
+    "quote": "The Battle of the Teutoburg Forest, also called the Varian Disaster (Latin: Clades Variana) by Roman historians, was a major battle fought between an alliance of Germanic peoples and the Roman Empire between 8 and 11 September 9 AD, possibly near modern Kalkriese.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Germanic warriors under Arminius ambushed three Roman legions marching through wooded, boggy country.",
+    "status": "supported",
+    "quote": "Fighting began with an ambush by the Germanic alliance on three Roman legions being led by Publius Quinctilius Varus and their auxiliaries; the alliance was led by Arminius, a Germanic chieftain and officer of Varus's auxilia.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Heavy rain and wind turned the route into mud.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions a torrential downpour, but it does not mention wind turning the route into mud.",
+    "quote_found": false
+   },
+   {
+    "claim": "Heavy rain and wind hampered the Romans' movement and weapons.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states a torrential downpour made them unable to advance, but it does not mention wind or weapons being hampered.",
+    "quote_found": false
+   },
+   {
+    "claim": "The legions were destroyed.",
+    "status": "supported",
+    "quote": "Legio II Augusta, XX Valeria Victrix and XIII Gemina were sent to the Rhine to replace the lost legions.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Rome gave up the plan to rule the land up to the Elbe.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article notes that Rome was dissuaded from conquering Magna Germania and halted at the Rhine, but does not explicitly describe an abandoned plan to rule specifically up to the Elbe.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   11743,
+   495
+  ]
+ },
+ {
+  "number": 3,
+  "title": "Maya droughts, about AD 800–950",
+  "url": "https://en.wikipedia.org/wiki/Classic_Maya_collapse",
+  "numbers_not_in_article": [
+   "950"
+  ],
+  "claims": [
+   {
+    "claim": "Maya droughts occurred about AD 800–950.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article quotes a severe drought from AD 800 to 1000, but does not specify the timeframe AD 800–950.",
+    "quote_found": false
+   },
+   {
+    "claim": "Lake sediments and cave deposits show repeated long droughts while many cities in the southern Maya lowlands were abandoned.",
+    "status": "supported",
+    "quote": "Archaeological research demonstrates that while many regions of the Maya Lowlands were indeed abandoned during the eighth to eleventh centuries CE, other regions experienced only minor disruption, or even flourished.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Water supply and farming suffered.",
+    "status": "supported",
+    "quote": "Large droughts likely caused a decline in agricultural fertility due to regular seasonal drought drying up surface waters, as well as causing thin tropical soils to erode when deprived of vegetation and forest cover.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "War, population pressure and soil damage are also part of the explanation.",
+    "status": "supported",
+    "quote": "The drought theory provides a comprehensive explanation, because non-environmental and cultural factors (excessive warfare, foreign invasion, peasant revolt, less trade, etc.) can all be explained by the effects of prolonged drought on Classic Maya civilization.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   4191,
+   342
+  ]
+ },
+ {
+  "number": 4,
+  "title": "Typhoons against the Mongol fleets, 1274 and 1281",
+  "url": "https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Typhoons were against the Mongol fleets in 1274 and 1281.",
+    "status": "supported",
+    "quote": "The invasions are referred to in many works of fiction and gave rise to the belief of kamikaze (神風  \"divine wind\"), first used to describe the typhoons that destroyed the Mongol invasion fleets in the 13th century.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Kublai Khan sent two invasion fleets against Japan.",
+    "status": "supported",
+    "quote": "Major military efforts were taken by Kublai Khan of the Yuan dynasty in 1274 and 1281 to conquer the Japanese archipelago after the submission of the Korean kingdom of Goryeo to vassaldom.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Both invasion fleets were hit by storms off Kyushu.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states it is uncertain whether the 1274 storm occurred at Hakata Bay (Kyushu) or on the fleet's way back to Korea.",
+    "quote_found": false
+   },
+   {
+    "claim": "The second storm was far worse.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not compare the severity of the two storms.",
+    "quote_found": false
+   },
+   {
+    "claim": "The Japanese called it kamikaze, the divine wind.",
+    "status": "supported",
+    "quote": "On 15 August, a great typhoon, known in Japanese as kamikaze, struck the fleet at anchor from the west and devastated it.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Japanese resistance also contributed.",
+    "status": "supported",
+    "quote": "Meteorologist Arakawa Hidetoshi was the first to counter the popular view, attributing to the destruction of the ships to multiple factors: bad ship quality, loss during battle, along with bad weather.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Poorly built ships also contributed.",
+    "status": "supported",
+    "quote": "Meteorologist Arakawa Hidetoshi was the first to counter the popular view, attributing to the destruction of the ships to multiple factors: bad ship quality, loss during battle, along with bad weather.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   7833,
+   558
+  ]
+ },
+ {
+  "number": 5,
+  "title": "Siege of Vienna, September–October 1529",
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529)",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Siege of Vienna occurred in September–October 1529.",
+    "status": "supported",
+    "quote": "The siege ultimately lasted just over two weeks, from 27 September to 15 October 1529.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Suleiman's army marched through an unusually wet season.",
+    "status": "supported",
+    "quote": "Many of his troops arrived at Vienna in poor health after the tribulations of the long march through the worst of the wet season.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Much of the heavy artillery was left behind in the mud.",
+    "status": "supported",
+    "quote": "Many large-calibre cannons and artillery pieces became hopelessly mired or bogged down, leaving Suleiman no choice but to abandon them, while camels brought from the empire's Eastern provinces, not used to the difficult conditions, were lost in large numbers.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Disease spread in Suleiman's army.",
+    "status": "supported",
+    "quote": "Sickness and poor health became common among the janissaries, claiming many lives along the perilous journey.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The siege failed.",
+    "status": "supported",
+    "quote": "The failure of the siege of Vienna marked the beginning of 150 years of bitter military tension between the Habsburgs and Ottomans, punctuated by reciprocal attacks and culminating in a second siege of Vienna in 1683, which eventually led to the Great Turkish War.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Ottomans withdrew in mid-October as cold weather approached.",
+    "status": "supported",
+    "quote": "The following day, with supplies running low and winter approaching, Suleiman called off the siege and ordered a withdrawal to Constantinople.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   3192,
+   464
+  ]
+ },
+ {
+  "number": 6,
+  "title": "The Spanish Armada, August–September 1588",
+  "url": "https://en.wikipedia.org/wiki/Spanish_Armada",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Spanish Armada took place August–September 1588.",
+    "status": "contradicted",
+    "quote": "The Spanish Armada (often known as Invincible Armada, or the Enterprise of England, Spanish: Grande y Felicísima Armada, lit. 'Great and Most Fortunate Navy') was a Spanish fleet that sailed from Lisbon in late May 1588, and was the largest engagement of the undeclared Anglo-Spanish War.",
+    "note": "The armada set sail from Lisbon in late May 1588, with major engagements beginning in July and events continuing into November.",
+    "quote_found": true
+   },
+   {
+    "claim": "After English attacks in the Channel, the Spanish fleet sailed home north around Scotland and Ireland.",
+    "status": "supported",
+    "quote": "The only option left to the Spanish ships was to return to Spain by sailing round the north of Scotland and home via the Atlantic or the Irish Sea.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Severe Atlantic storms wrecked many ships.",
+    "status": "supported",
+    "quote": "Most of the 28 ships lost in the storms were along the jagged steep rocks of the western coast of Ireland.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Thousands of men drowned, starved or were killed ashore.",
+    "status": "supported",
+    "quote": "About 5,000 men died by drowning, starvation and slaughter by local inhabitants after their ships were driven ashore on the west coasts of Scotland and Ireland.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "England celebrated the storms as God's help.",
+    "status": "supported",
+    "quote": "This was shown by the striking of commemorative medals that bore variations on the inscription, \"1588. Flavit Jehovah et Dissipati Sunt\" – with \"Jehovah\" in Hebrew letters ('God blew, and they are scattered'), or 'He blew with His winds, and they were scattered'.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   12749,
+   473
+  ]
+ },
+ {
+  "number": 7,
+  "title": "The Mayflower reaches Cape Cod, November 1620",
+  "url": "https://en.wikipedia.org/wiki/Mayflower",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Mayflower reached Cape Cod in November 1620.",
+    "status": "supported",
+    "quote": "After 10 weeks at sea, Mayflower, with 102 passengers and a crew of about 30, reached what is today the United States, dropping anchor near the tip of Cape Cod, Massachusetts on 21 November [O.S. 11 November] 1620.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Pilgrims meant to settle near the Hudson River.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states their planned destination was the Colony of Virginia, with no mention of the Hudson River.",
+    "quote_found": false
+   },
+   {
+    "claim": "The Pilgrims sighted Cape Cod after a stormy autumn crossing.",
+    "status": "supported",
+    "quote": "On 19 November [O.S. 9 November] 1620, the crew sighted present-day Cape Cod.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "They tried to sail south.",
+    "status": "supported",
+    "quote": "They spent several days trying to sail south to their planned destination of the Colony of Virginia, where they had obtained permission to settle from the Company of Merchant Adventurers of London.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "They met dangerous shoals.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions that 'strong winter seas' forced them to return, not dangerous shoals.",
+    "quote_found": false
+   },
+   {
+    "claim": "They turned back.",
+    "status": "supported",
+    "quote": "However, the strong winter seas forced them to return to the harbor at Cape Cod hook, known today as Provincetown Harbor, and with supplies running short, they set anchor on 21 November [O.S. 11 November].",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The colony was founded at Plymouth.",
+    "status": "supported",
+    "quote": "By 1620, the community resolved to cross the Atlantic Ocean for America, which they considered a \"new Promised Land\" where they would establish Plymouth Colony.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The claim that a single storm steered them there is weak.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not discuss or assess any claim that a single storm steered them there.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   8055,
+   612
+  ]
+ },
+ {
+  "number": 8,
+  "title": "Vasa sinks, 10 August 1628",
+  "url": "https://en.wikipedia.org/wiki/Vasa_(ship)",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Vasa sank on 10 August 1628.",
+    "status": "supported",
+    "quote": "The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The new Swedish warship set out on its maiden voyage in Stockholm.",
+    "status": "supported",
+    "quote": "The gun ports were open, and the guns were out to fire a salute as the ship left Stockholm.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A gust made it heel.",
+    "status": "supported",
+    "quote": "As Vasa passed under the lee of the bluffs to the south (now called Södermalm), a gust of wind filled her sails, and she heeled suddenly to port.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Water poured in through the open gunports.",
+    "status": "supported",
+    "quote": "At Tegelviken, where there is a gap in the bluffs, an even stronger gust again forced the ship onto her port side, this time pushing the open lower gunports under the surface, allowing water to rush in onto the lower gundeck.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "It sank after about 1,300 metres.",
+    "status": "supported",
+    "quote": "The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The wind was modest.",
+    "status": "supported",
+    "quote": "The day was calm, and the only wind was a light breeze from the southwest.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The ship was top-heavy and unstable.",
+    "status": "supported",
+    "quote": "The overall weight distribution, particularly the hull itself, was too top-heavy.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "It was raised in 1961.",
+    "status": "supported",
+    "quote": "The ship was salvaged with a largely intact hull in 1961 after spending 333 years on the seabed.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "It is now a museum.",
+    "status": "contradicted",
+    "quote": "She was housed in a temporary museum called Wasavarvet (\"The Vasa Shipyard\") until 1988 and then moved permanently to the Vasa Museum in the Royal National City Park in Stockholm.",
+    "note": "The ship is housed inside the Vasa Museum rather than being a museum itself.",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   15221,
+   673
+  ]
+ },
+ {
+  "number": 9,
+  "title": "Campanius records the weather in New Sweden, 1644–1645",
+  "url": "https://en.wikipedia.org/wiki/John_Campanius",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Campanius records the weather in New Sweden, 1644–1645.",
+    "status": "supported",
+    "quote": "The records included at least 1644 and 1645 and were published in Sweden in 1702.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Pastor John Campanius was from Stockholm.",
+    "status": "supported",
+    "quote": "John Campanius was born in Stockholm and attended Uppsala University, where he studied theology and graduated in 1633.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Pastor John Campanius arrived on the Delaware River in 1643.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states he arrived at New Sweden on February 15, 1643, but does not mention the Delaware River in that context.",
+    "quote_found": false
+   },
+   {
+    "claim": "Pastor John Campanius kept daily weather notes.",
+    "status": "supported",
+    "quote": "He is considered by some to be the first weatherman in America because he kept a daily record of the weather at New Sweden.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Pastor John Campanius kept weather notes without instruments.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not state whether he kept his weather notes with or without instruments.",
+    "quote_found": false
+   },
+   {
+    "claim": "His grandson published them in Sweden in 1702.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions they were published in Sweden in 1702, but does not mention his grandson.",
+    "quote_found": false
+   },
+   {
+    "claim": "He is often called America's first weather observer.",
+    "status": "supported",
+    "quote": "He is considered by some to be the first weatherman in America because he kept a daily record of the weather at New Sweden.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   1329,
+   508
+  ]
+ },
+ {
+  "number": 10,
+  "title": "Great Fire of London, 2–6 September 1666",
+  "url": "https://en.wikipedia.org/wiki/Great_Fire_of_London",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Great Fire of London took place 2–6 September 1666.",
+    "status": "contradicted",
+    "quote": "The Great Fire of London lasted from Sunday 2 September to Wednesday 5 September 1666, gutting the medieval City of London inside the old Roman city wall, while also extending past the wall to the west.",
+    "note": "The article states that the fire lasted from Sunday 2 September to Wednesday 5 September 1666.",
+    "quote_found": true
+   },
+   {
+    "claim": "A long, hot, dry summer had left the timber city tinder dry.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not mention the preceding summer weather or that it left the city tinder dry.",
+    "quote_found": false
+   },
+   {
+    "claim": "A fire in a bakery in Pudding Lane was driven by a strong east wind.",
+    "status": "supported",
+    "quote": "The battle to put out the fire is considered to have been won by two key factors: the strong east wind dropped, and the Tower of London garrison used gunpowder to create effective firebreaks, halting further spread eastward.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The fire destroyed most of the old city.",
+    "status": "contradicted",
+    "quote": "The fire destroyed approximately 15 percent of the city's housing.",
+    "note": "The article states that the fire destroyed approximately 15 percent of the city's housing.",
+    "quote_found": true
+   },
+   {
+    "claim": "The fire left tens of thousands homeless.",
+    "status": "supported",
+    "quote": "Evelyn believed that he saw as many as \"200,000 people of all ranks and stations dispersed, and lying along their heaps of what they could save\" in the fields towards Islington and Highgate.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   9158,
+   447
+  ]
+ },
+ {
+  "number": 11,
+  "title": "Evacuation of Boston, March 1776",
+  "url": "https://en.wikipedia.org/wiki/Fortification_of_Dorchester_Heights",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Evacuation of Boston occurred in March 1776.",
+    "status": "supported",
+    "quote": "British forces and Loyalists who had fled to the city during the siege evacuated the city on March 17 and sailed to Halifax, Nova Scotia.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Washington fortified Dorchester Heights overlooking British-held Boston.",
+    "status": "supported",
+    "quote": "On March 4, 1776, troops from the Continental Army under George Washington's command occupied Dorchester Heights, a series of low hills with a commanding view of Boston and its harbor, and mounted powerful cannons there threatening the city and the Navy ships in the harbor.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The British planned an attack across the water.",
+    "status": "supported",
+    "quote": "Shuldham reported the wind was too strong on March 5 for boats to row Howe's 2,000 men to attack the rebel fortifications.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A violent southeasterly storm on the night of 5 March stopped the attack.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article describes the weather as a snowstorm that began late on March 5, without stating it was southeasterly.",
+    "quote_found": false
+   },
+   {
+    "claim": "The British left Boston on 17 March.",
+    "status": "supported",
+    "quote": "The British forces departed Boston by sea on March 17 and sailed to Halifax, Nova Scotia, taking with them more than 1,000 Loyalist civilians.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   2106,
+   408
+  ]
+ },
+ {
+  "number": 12,
+  "title": "Fog after the Battle of Long Island, 29–30 August 1776",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Long_Island",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Fog occurred after the Battle of Long Island, 29–30 August 1776.",
+    "status": "supported",
+    "quote": "A fog settled in and concealed the evacuation from the British.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The defeated American army was trapped against the East River.",
+    "status": "supported",
+    "quote": "Washington and the Continental Army were surrounded on Brooklyn Heights with the East River to their backs.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Wind had kept British ships away.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions historians noting the failure of British naval forces to prevent the withdrawal, but makes no mention of wind keeping the ships away.",
+    "quote_found": false
+   },
+   {
+    "claim": "During the night the American army was ferried to Manhattan.",
+    "status": "supported",
+    "quote": "The British dug in for a siege, but on the night of August 29–30, Washington evacuated the entire army to Manhattan without the loss of supplies or a single life.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A thick fog at dawn hid the last boats.",
+    "status": "supported",
+    "quote": "A fog settled in and concealed the evacuation from the British.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The army survived to fight on.",
+    "status": "supported",
+    "quote": "Although American troops delivered an unexpected check to the British at Harlem Heights in mid-September, Howe defeated Washington in battle again at White Plains and then again at Fort Washington.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   8630,
+   409
+  ]
+ },
+ {
+  "number": 13,
+  "title": "Crossing of the Delaware, 25–26 December 1776",
+  "url": "https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Washington's crossing of the Delaware took place on 25–26 December 1776.",
+    "status": "supported",
+    "quote": "George Washington's crossing of the Delaware River, on the night of December 25–26, 1776, during the American Revolutionary War, was the first move in a complex and surprise military maneuver organized by George Washington, the commander-in-chief of the Continental Army, which culminated in their attack on Hessian forces garrisoned at Trenton.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Washington's army crossed the ice-filled river at night in sleet and snow.",
+    "status": "supported",
+    "quote": "As the evening progressed, the weather became progressively worse, turning from drizzle to rain and then to sleet and snow.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm delayed the march.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states that floating ice delayed the artillery crossing until 3 am, but does not state that the storm itself delayed the march.",
+    "quote_found": false
+   },
+   {
+    "claim": "The storm helped keep the attack a surprise.",
+    "status": "supported",
+    "quote": "As a storm and heavy snowfall began Christmas night, Colonel Rall assumed there would be no attack of any consequence to worry about.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The victory at Trenton revived American morale.",
+    "status": "supported",
+    "quote": "The victory had a marked effect on the troops' morale.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   4608,
+   394
+  ]
+ },
+ {
+  "number": 14,
+  "title": "The hard winter, 1779–1780",
+  "url": "https://en.wikipedia.org/wiki/Morristown_National_Historical_Park",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The hard winter occurred in 1779–1780.",
+    "status": "supported",
+    "quote": "Ford Mansion in Morristown was the site of the \"hard winter\" (December 1779 – May 1780) quarters of George Washington and the Continental Army.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "It was one of the coldest winters on record in eastern North America.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states it remains the coldest on record for New Jersey, not eastern North America generally.",
+    "quote_found": false
+   },
+   {
+    "claim": "Harbours and rivers froze.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article makes no mention of harbours or rivers freezing.",
+    "quote_found": false
+   },
+   {
+    "claim": "Washington's army at Morristown suffered deep snow, hunger and cold, worse than at Valley Forge.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions cold weather and encampment sites at Morristown, but does not mention deep snow, hunger, or any comparison to Valley Forge.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   1020,
+   297
+  ]
+ },
+ {
+  "number": 15,
+  "title": "The Great Hurricane, October 1780",
+  "url": "https://en.wikipedia.org/wiki/Great_Hurricane_of_1780",
+  "numbers_not_in_article": [
+   "20000"
+  ],
+  "claims": [
+   {
+    "claim": "The Great Hurricane occurred in October 1780.",
+    "status": "supported",
+    "quote": "The Great Hurricane of 1780 was the deadliest tropical cyclone in the Western Hemisphere.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The hurricane was the deadliest known Atlantic hurricane.",
+    "status": "supported",
+    "quote": "Estimates of the death toll from the hurricane range from 22,000 to about 28,500, making it the deadliest hurricane in the recorded history of the Atlantic hurricane basin.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The hurricane struck Barbados, Martinique, St Lucia and other islands.",
+    "status": "supported",
+    "quote": "The hurricane struck Barbados likely as a Category 5 hurricane, with one estimate of wind gusts as high as 200 mph (320 km/h), before moving past Martinique, Saint Lucia, and Sint Eustatius, and causing thousands of deaths on those islands.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The hurricane killed around 20,000 people or more.",
+    "status": "supported",
+    "quote": "An estimated 22,000 people died throughout the Lesser Antilles when the storm passed through the islands from October 10 to October 16.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "British fleets in the war suffered heavy losses.",
+    "status": "supported",
+    "quote": "Coming in the midst of the American Revolution, the storm caused heavy losses to the British fleet contesting for control of the area, significantly weakening British control over the Atlantic.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "French fleets in the war suffered heavy losses.",
+    "status": "contradicted",
+    "quote": "Several hundred military personnel and about 9,000 civilians died; however, the French Navy's only loss was the frigate Junon.",
+    "note": "The French Navy's only loss was a single frigate, the Junon.",
+    "quote_found": true
+   },
+   {
+    "claim": "Two other major hurricanes hit that month.",
+    "status": "supported",
+    "quote": "The hurricane was part of the disastrous 1780 Atlantic hurricane season, with two other deadly storms occurring in October.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   2854,
+   562
+  ]
+ },
+ {
+  "number": 16,
+  "title": "Yorktown, October 1781",
+  "url": "https://en.wikipedia.org/wiki/Siege_of_Yorktown",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Yorktown, October 1781.",
+    "status": "supported",
+    "quote": "The articles of capitulation, outlining the terms and conditions of surrender for officers, soldiers, military supplies, and personal property, were signed on October 19, 1781.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "General Cornwallis was besieged by American and French forces.",
+    "status": "supported",
+    "quote": "The American and French army and naval forces had completely surrounded Cornwallis.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "General Cornwallis tried on the night of 16 October to ferry his troops across the York River.",
+    "status": "contradicted",
+    "quote": "On the morning of October 16, more allied guns were in line and the fire intensified.",
+    "note": "The article states that this attempt happened on the morning of October 16, not the night of 16 October.",
+    "quote_found": true
+   },
+   {
+    "claim": "A sudden squall scattered the boats.",
+    "status": "supported",
+    "quote": "One wave of boats made it across, but a squall hit when they returned to take more soldiers, making the evacuation impossible.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "General Cornwallis surrendered on 19 October.",
+    "status": "supported",
+    "quote": "After two days of negotiation, the surrender ceremony occurred on October 19; Cornwallis was absent from the ceremony.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   9063,
+   373
+  ]
+ },
+ {
+  "number": 17,
+  "title": "France before the Revolution, 1788–1789",
+  "url": "https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution",
+  "numbers_not_in_article": [
+   "14"
+  ],
+  "claims": [
+   {
+    "claim": "France before the Revolution, 1788–1789.",
+    "status": "supported",
+    "quote": "In 1788 and 1789, there were poor harvests, perhaps triggered by the 1783 Laki eruption in Iceland.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A great hailstorm in July 1788 destroyed crops.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions poor harvests in 1788 and 1789, but does not mention a July 1788 hailstorm.",
+    "quote_found": false
+   },
+   {
+    "claim": "A severe winter followed.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not mention a severe winter following the 1788 harvest.",
+    "quote_found": false
+   },
+   {
+    "claim": "Bread prices rose steeply and peaked around the storming of the Bastille on 14 July 1789.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article notes that bread prices rose and increased by 88% in 1789, but never mentions the Bastille or 14 July 1789.",
+    "quote_found": false
+   },
+   {
+    "claim": "Weather added to deep political and financial troubles.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions poor harvests perhaps triggered by an eruption alongside political and financial crises, but does not state that weather added to them.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   4034,
+   396
+  ]
+ },
+ {
+  "number": 18,
+  "title": "Gabriel's rebellion, 30 August 1800",
+  "url": "https://en.wikipedia.org/wiki/Gabriel%27s_Rebellion",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Gabriel's rebellion was planned for 30 August 1800.",
+    "status": "supported",
+    "quote": "But on August 30, 1800, the planned day of the attack, heavy rain flooded the streets of Richmond and the creeks in central Virginia.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "An enslaved blacksmith, Gabriel, planned an uprising near Richmond, Virginia.",
+    "status": "supported",
+    "quote": "Information regarding the revolt was leaked before its execution, and Gabriel, an enslaved blacksmith who planned the event, and twenty-five of his followers were hanged.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A violent rainstorm flooded roads and bridges and postponed it.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states that heavy rain flooded the streets of Richmond and the creeks, but it does not mention bridges or that it postponed the rebellion.",
+    "quote_found": false
+   },
+   {
+    "claim": "Meanwhile the plan was betrayed.",
+    "status": "supported",
+    "quote": "In addition, two enslaved people told their enslaver, Mosby Sheppard, about the plans.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Gabriel and about two dozen others were hanged.",
+    "status": "supported",
+    "quote": "Gabriel, his two brothers, and 23 other enslaved people were hanged.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   3806,
+   353
+  ]
+ },
+ {
+  "number": 19,
+  "title": "Napoleon's retreat from Russia, October–December 1812",
+  "url": "https://en.wikipedia.org/wiki/French_invasion_of_Russia",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Napoleon's retreat from Russia took place in October–December 1812.",
+    "status": "supported",
+    "quote": "In the following weeks, the Grande Armée shrank further, and on 14 December 1812, it left Russian territory.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Napoleon left Moscow late.",
+    "status": "supported",
+    "quote": "As the Tsar refused to respond, and encouraged because the weather remained fine and warm into October, Napoleon stayed too long.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Severe cold struck during the retreat.",
+    "status": "supported",
+    "quote": "Within a few days, an additional 20,000 people succumbed to the bitter cold and diseases carried by lice.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The cold struck on top of hunger, disease, and Russian attacks.",
+    "status": "supported",
+    "quote": "Shortages of food and winter attire for the soldiers and provision for the horses, combined with guerrilla warfare from Russian peasants and Cossacks, resulted in significant losses.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Only a small part of the army returned.",
+    "status": "supported",
+    "quote": "Out of an original force of 615,000, only 110,000 frostbitten and half-starved survivors stumbled back.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Much of the army had been lost already before the frost, in summer heat and from disease.",
+    "status": "supported",
+    "quote": "Minard's map shows that the opposite is true, as the French losses were highest in the summer and autumn due to inadequate preparation of logistics resulting in insufficient supplies, while many troops were also killed by disease.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   18326,
+   457
+  ]
+ },
+ {
+  "number": 20,
+  "title": "Storm after the burning of Washington, August 1814",
+  "url": "https://en.wikipedia.org/wiki/Burning_of_Washington",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The burning of Washington occurred in August 1814.",
+    "status": "supported",
+    "quote": "Following the defeat of American forces at the Battle of Bladensburg on August 24, 1814, a British force led by Major-general Robert Ross marched on Washington.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A storm occurred after the burning of Washington.",
+    "status": "supported",
+    "quote": "Less than a day after the attack began, a sudden, very heavy thunderstorm—possibly a hurricane—put out the fires.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "British troops set fire to the White House and Capitol.",
+    "status": "supported",
+    "quote": "That evening, British soldiers and sailors set fire to multiple public buildings, including the presidential mansion (White House), United States Capitol, and Washington Navy Yard.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm hit the city the next day.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states the storm occurred 'less than four hours after the attack began' and 'less than a day after the attack began', without specifying it was the next day.",
+    "quote_found": false
+   },
+   {
+    "claim": "A violent storm with a tornado hit the city.",
+    "status": "supported",
+    "quote": "It also spun off a tornado that passed through the center of the capital, setting down on Constitution Avenue and lifting two cannons before dropping them several yards away and killing British troops and American civilians alike.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm damaged buildings.",
+    "status": "supported",
+    "quote": "The rains sizzled and cracked the already charred walls of the White House and ripped away at structures the British had no plans to destroy (such as the Patent Office).",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm injured soldiers.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states the storm killed British troops and American civilians, but mentions injuries only from a separate gunpowder explosion.",
+    "quote_found": false
+   },
+   {
+    "claim": "The storm killed soldiers.",
+    "status": "supported",
+    "quote": "It also spun off a tornado that passed through the center of the capital, setting down on Constitution Avenue and lifting two cannons before dropping them several yards away and killing British troops and American civilians alike.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm damped the fires.",
+    "status": "supported",
+    "quote": "Less than four hours after the attack began, a heavy thunderstorm, possibly a hurricane and a tornado, extinguished the fires and caused further destruction.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The British soon left.",
+    "status": "supported",
+    "quote": "Following the storm, the British troops returned to their ships, many of which were badly damaged.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   6387,
+   607
+  ]
+ },
+ {
+  "number": 21,
+  "title": "Waterloo, 18 June 1815",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Waterloo",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Battle of Waterloo took place on 18 June 1815.",
+    "status": "supported",
+    "quote": "The Battle of Waterloo was fought on Sunday 18 June 1815, near Waterloo (then in the United Kingdom of the Netherlands, now in Belgium), and was the last engagement with Napoleon I.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Heavy rain the previous day and night left the ground soft.",
+    "status": "supported",
+    "quote": "The roads were in poor condition after the night's heavy rain, and Bülow's men had to pass through the congested streets of Wavre and move 88 artillery pieces.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Napoleon delayed his attack to let the ground dry.",
+    "status": "supported",
+    "quote": "Napoleon had delayed the start of the battle owing to the sodden ground, which would have made manoeuvring cavalry and artillery difficult.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Napoleon's delay gave the Prussians time to arrive.",
+    "status": "supported",
+    "quote": "Indeed, he claims that if Bonaparte had attacked in the morning, the battle would probably have been decided by the time the Prussians arrived, and an attack by Blücher, while not impossible or useless, would have been much less certain of success.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The claim that the Tambora eruption caused this rain is disputed.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not mention Mount Tambora or any volcanic eruption causing the rain.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   21811,
+   402
+  ]
+ },
+ {
+  "number": 22,
+  "title": "Year without a summer, 1816",
+  "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The year 1816 is known as the Year without a summer.",
+    "status": "supported",
+    "quote": "The year 1816 is known as the Year Without a Summer because of severe climate abnormalities that caused average global temperatures to decrease by 0.4–0.7 °C (0.7–1 °F).",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The eruption of Tambora in 1815 cooled the Northern Hemisphere.",
+    "status": "supported",
+    "quote": "According to a 2012 analysis by Berkeley Earth, the 1815 Tambora eruption caused a temporary drop in the Earth's average land temperature of about one degree Celsius; smaller temperature drops were recorded from the 1812–1814 eruptions.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Summer snow and frost in North America ruined harvests, causing hunger and migration.",
+    "status": "supported",
+    "quote": "These conditions forced many families to leave their homes in search of better farming opportunities, contributing to westward expansion.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Cold rain in western Europe ruined harvests, causing hunger and migration.",
+    "status": "supported",
+    "quote": "Low temperatures and heavy rains resulted in failed harvests in Great Britain and Ireland.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The effect in Sweden needs its own study.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "Sweden is not mentioned, though the article states harvests in Scandinavia were almost normal.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   4814,
+   395
+  ]
+ },
+ {
+  "number": 23,
+  "title": "Harrison's inauguration, 4 March 1841",
+  "url": "https://en.wikipedia.org/wiki/William_Henry_Harrison",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Harrison's inauguration occurred on 4 March 1841.",
+    "status": "supported",
+    "quote": "He took the oath of office on March 4, 1841, a cold and wet day.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "President William Henry Harrison spoke for well over an hour.",
+    "status": "supported",
+    "quote": "It took him nearly two hours to read, although his friend and fellow Whig Daniel Webster had edited it for length.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Harrison spoke on a cold, wet day without coat or hat.",
+    "status": "supported",
+    "quote": "He braved the chilly weather and chose not to wear an overcoat or a hat, rode on horseback to the grand ceremony, and then delivered the longest inaugural address in American history at 8,445 words.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "He died a month later.",
+    "status": "supported",
+    "quote": "Harrison died at 12:30 a.m. on April 4, 1841, nine days after becoming ill and exactly one month after taking the oath of office; he was the first president to die in office.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The popular story blames pneumonia from that day.",
+    "status": "supported",
+    "quote": "The prevailing theory at the time was that his illness had been caused by the bad weather at his inauguration three weeks earlier.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Newer research suggests contaminated water.",
+    "status": "supported",
+    "quote": "Jane McHugh and Philip A. Mackowiak did an analysis in Clinical Infectious Diseases (2014), examining Miller's notes and records showing that the White House water supply was downstream of public sewage, and they concluded that he likely died of septic shock due to \"enteric fever\" (typhoid or paratyphoid fever).",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   13105,
+   493
+  ]
+ },
+ {
+  "number": 24,
+  "title": "Irish Great Famine, 1845–1849",
+  "url": "https://en.wikipedia.org/wiki/Great_Famine_(Ireland)",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Irish Great Famine, 1845–1849.",
+    "status": "contradicted",
+    "quote": "The Great Famine, also known as the Great Hunger (Irish: an Gorta Mór [ənˠ ˈɡɔɾˠt̪ˠə ˈmˠoːɾˠ]), the Famine and the Irish Potato Famine, was a period of mass starvation and disease in Ireland from 1845 to 1852.",
+    "note": "The article states the famine lasted from 1845 to 1852 (though one cited book title uses 1845–1849).",
+    "quote_found": true
+   },
+   {
+    "claim": "Potato blight, favoured by mild, wet weather, destroyed the main food of the poor.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions potato blight destroying crops, but does not state it was favoured by mild, wet weather.",
+    "quote_found": false
+   },
+   {
+    "claim": "About a million people died.",
+    "status": "supported",
+    "quote": "The true figure is likely to lie between the two extremes of half and one and a half million, and the most widely accepted estimate is one million.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "More than a million emigrated.",
+    "status": "supported",
+    "quote": "During the Great Hunger, there were roughly one million excess deaths, and the famine drove more than one million people to emigrate from Ireland.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "British policy and land conditions made it a catastrophe.",
+    "status": "supported",
+    "quote": "Longer-term reasons for the scale of the famine's impact included the system of absentee landlordism and single-crop dependence.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   15354,
+   445
+  ]
+ },
+ {
+  "number": 25,
+  "title": "The Great Stink, London, summer 1858",
+  "url": "https://en.wikipedia.org/wiki/Great_Stink",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Great Stink occurred in London in the summer of 1858.",
+    "status": "supported",
+    "quote": "The Great Stink was an event in Central London during July and August 1858 in which the hot weather exacerbated the smell of untreated human waste and industrial effluent that was present on the banks of the River Thames.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Hot weather caused the sewage-filled Thames to stink so badly that Parliament was disturbed.",
+    "status": "supported",
+    "quote": "By June the stench from the river had become so bad that business in Parliament was affected, and the curtains on the river side of the building were soaked in lime chloride to overcome the smell.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Parliament quickly passed a law funding Joseph Bazalgette's sewer system.",
+    "status": "supported",
+    "quote": "The bill was debated in late July and was passed into law on 2 August.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Bazalgette's sewer system reduced cholera.",
+    "status": "supported",
+    "quote": "Bazalgette's work ensured that sewage was no longer dumped onto the shores of the Thames and brought an end to the cholera outbreaks; his actions are thought to have saved more lives than the efforts of any other Victorian official.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   6093,
+   336
+  ]
+ },
+ {
+  "number": 26,
+  "title": "The Mud March, January 1863",
+  "url": "https://en.wikipedia.org/wiki/Mud_March_(American_Civil_War)",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Mud March took place in January 1863.",
+    "status": "supported",
+    "quote": "The Mud March was an abortive offensive by Union Major General Ambrose Burnside and his Army of the Potomac in January 20–22, 1863, during the American Civil War.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Union general Burnside set out to outflank the Confederates in Virginia.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states he attempted to cross the Rappahannock to capture Richmond, Virginia, but does not describe the movement as an outflanking maneuver.",
+    "quote_found": false
+   },
+   {
+    "claim": "Days of winter rain turned the roads into deep mud.",
+    "status": "supported",
+    "quote": "During the night of the 20th, the rain began, and by the morning of the 21st, the earth was soaked and the river banks had the appearance of a quagmire.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The army bogged down.",
+    "status": "supported",
+    "quote": "Quite a number of cannon were advanced near the ford, but the 22nd only added to the storm, and the artillery, caissons and even wagons were swamped in the mud.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The offensive was abandoned.",
+    "status": "supported",
+    "quote": "No doubt Lee was hoping Burnside would effect a crossing; with a swollen river in his rear; it would have been a sorry predicament for the Union Army indeed, but Burnside finally became resigned to his fate and gave the order for the army to retire to its quarters, and thus ended the famous mud march.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Burnside was replaced.",
+    "status": "supported",
+    "quote": "Lincoln replaced him with Maj. Gen. Joseph Hooker on January 26, 1863.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   2175,
+   494
+  ]
+ },
+ {
+  "number": 27,
+  "title": "Gettysburg, 1–3 July 1863",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Gettysburg",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Gettysburg was fought 1–3 July 1863.",
+    "status": "supported",
+    "quote": "The Battle of Gettysburg (locally  ; July 1–3, 1863) was fought in the American Civil War between the Union and Confederate armies in and around Gettysburg, Pennsylvania.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The three-day battle was fought in summer heat.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions bodies \"lying in the hot summer sun\" after the battle, but does not state the battle itself was fought in summer heat.",
+    "quote_found": false
+   },
+   {
+    "claim": "Heavy rain from 4 July slowed the Confederate retreat and swelled the Potomac.",
+    "status": "supported",
+    "quote": "Lee's army was trapped and delayed from crossing the Potomac River because rainy weather had caused the river to swell, and the pontoon bridge at Falling Waters had been destroyed.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The weather did not decide the battle.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not discuss whether weather decided or did not decide the battle.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   15222,
+   309
+  ]
+ },
+ {
+  "number": 28,
+  "title": "Great Chicago Fire, 8–10 October 1871",
+  "url": "https://en.wikipedia.org/wiki/Great_Chicago_Fire",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Great Chicago Fire occurred on 8–10 October 1871.",
+    "status": "supported",
+    "quote": "The Great Chicago Fire burned in Chicago, Illinois, United States, during October 8–10, 1871.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The fire occurred after a very dry summer and autumn.",
+    "status": "supported",
+    "quote": "On that hot, dry, and windy autumn day, three other major fires occurred along the shores of Lake Michigan at the same time as the Great Chicago Fire.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A strong southwest wind drove the fire through the largely wooden city.",
+    "status": "supported",
+    "quote": "City officials never determined the cause of the blaze, but the rapid spread of the fire due to a long drought in that year's summer, strong winds from the southwest, and the rapid destruction of the water pumping system explain the extensive damage of the mainly wooden city structures.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "About 300 people died in the fire.",
+    "status": "supported",
+    "quote": "The fire killed approximately 300 people, destroyed 17,000 structures across roughly 3.3 square miles (9 km2), and left more than 100,000 residents homeless.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "100,000 people lost their homes in the fire.",
+    "status": "supported",
+    "quote": "The fire killed approximately 300 people, destroyed 17,000 structures across roughly 3.3 square miles (9 km2), and left more than 100,000 residents homeless.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   6380,
+   439
+  ]
+ },
+ {
+  "number": 29,
+  "title": "Galveston hurricane, 8 September 1900",
+  "url": "https://en.wikipedia.org/wiki/1900_Galveston_hurricane",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Galveston hurricane occurred on 8 September 1900.",
+    "status": "supported",
+    "quote": "The cyclone made landfall around 8:00 p.m CST on September 8 (02:00 UTC on September 9) to the south of Houston as a Category 4 hurricane.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A hurricane and storm surge swept over the low island city in Texas.",
+    "status": "supported",
+    "quote": "The hurricane brought with it a storm surge of over 15 ft (4.6 m) that washed over the entire island.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Between 6,000 and 12,000 people died.",
+    "status": "supported",
+    "quote": "The strongest storm of the 1900 Atlantic hurricane season, it left between 6,000 and 12,000 fatalities; the number most cited in official reports is 8,000.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "It remains the deadliest natural disaster in US history.",
+    "status": "supported",
+    "quote": "The Galveston hurricane of 1900 remains the deadliest natural disaster in U.S. history.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   13231,
+   325
+  ]
+ },
+ {
+  "number": 30,
+  "title": "Titanic, 14–15 April 1912",
+  "url": "https://en.wikipedia.org/wiki/Titanic",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Titanic disaster occurred on 14–15 April 1912.",
+    "status": "supported",
+    "quote": "RMS Titanic was a British ocean liner that sank in the early hours of 15 April 1912 after striking an iceberg on her maiden voyage from Southampton, England, to New York City.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The liner struck an iceberg on a calm night.",
+    "status": "supported",
+    "quote": "These died down as the day progressed until, by the evening of Sunday 14 April, it became clear, calm, and very cold.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The night of the collision was clear.",
+    "status": "supported",
+    "quote": "These died down as the day progressed until, by the evening of Sunday 14 April, it became clear, calm, and very cold.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The night of the collision was moonless.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions that the evening was clear, calm, and very cold, but does not state whether it was moonless.",
+    "quote_found": false
+   },
+   {
+    "claim": "The collision occurred in a season with unusually much ice far south.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions warnings of drifting ice and below-normal water temperatures, but does not state the season had unusually much ice far south.",
+    "quote_found": false
+   },
+   {
+    "claim": "About 1,500 people died.",
+    "status": "supported",
+    "quote": "Of the 2,207 passengers and crew aboard, approximately 1,500 died (estimates vary), making the incident one of the deadliest peacetime sinkings of a single ship.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Speed was decisive in the disaster.",
+    "status": "supported",
+    "quote": "The two inquiries reached broadly similar conclusions: the regulations on the number of lifeboats that ships had to carry were out of date and inadequate, Captain Smith had failed to take proper heed of ice warnings, the lifeboats had not been properly filled or crewed, and the collision was the direct result of steaming into a dangerous area at too high a speed.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Too few lifeboats were decisive in the disaster.",
+    "status": "supported",
+    "quote": "The two inquiries reached broadly similar conclusions: the regulations on the number of lifeboats that ships had to carry were out of date and inadequate, Captain Smith had failed to take proper heed of ice warnings, the lifeboats had not been properly filled or crewed, and the collision was the direct result of steaming into a dangerous area at too high a speed.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   21318,
+   685
+  ]
+ },
+ {
+  "number": 31,
+  "title": "Serum run to Nome, January–February 1925",
+  "url": "https://en.wikipedia.org/wiki/1925_serum_run_to_Nome",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The serum run to Nome took place in January–February 1925.",
+    "status": "supported",
+    "quote": "The 1925 serum run to Nome, also known as the Great Race of Mercy and The Serum Run, was a transport of diphtheria antitoxin by dog sled relay across the US territory of Alaska by 20 mushers and about 150 sled dogs across 674 miles (1,085 km) in 5+1⁄2 days, saving the small town of Nome and the surrounding communities from a developing epidemic of diphtheria.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Diphtheria threatened Nome, Alaska.",
+    "status": "supported",
+    "quote": "The 1925 serum run to Nome, also known as the Great Race of Mercy and The Serum Run, was a transport of diphtheria antitoxin by dog sled relay across the US territory of Alaska by 20 mushers and about 150 sled dogs across 674 miles (1,085 km) in 5+1⁄2 days, saving the small town of Nome and the surrounding communities from a developing epidemic of diphtheria.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Extreme cold and storms ruled out flight.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states flight was rejected due to unreliable technology, vintage open-cockpit planes dismantled for winter, and limited test flight range, not storms.",
+    "quote_found": false
+   },
+   {
+    "claim": "Relays of dog sleds carried antitoxin about 1,085 km in under six days.",
+    "status": "supported",
+    "quote": "The 1925 serum run to Nome, also known as the Great Race of Mercy and The Serum Run, was a transport of diphtheria antitoxin by dog sled relay across the US territory of Alaska by 20 mushers and about 150 sled dogs across 674 miles (1,085 km) in 5+1⁄2 days, saving the small town of Nome and the surrounding communities from a developing epidemic of diphtheria.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   7424,
+   505
+  ]
+ },
+ {
+  "number": 32,
+  "title": "Great Mississippi Flood, 1927",
+  "url": "https://en.wikipedia.org/wiki/Great_Mississippi_Flood_of_1927",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Great Mississippi Flood occurred in 1927.",
+    "status": "supported",
+    "quote": "The Great Mississippi Flood of 1927 was the most destructive river flood in the history of the United States, with 27,000 square miles (70,000 km2) inundated in depths of up to 30 feet (9 m) over the course of several months in early 1927.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Months of heavy rain burst the levees.",
+    "status": "supported",
+    "quote": "Flooding peaked in the Lower Mississippi River near Mound Landing, Mississippi, and Arkansas City, Arkansas, and broke levees along the river in at least 145 places.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The flood covered vast areas.",
+    "status": "supported",
+    "quote": "The Great Mississippi Flood of 1927 was the most destructive river flood in the history of the United States, with 27,000 square miles (70,000 km2) inundated in depths of up to 30 feet (9 m) over the course of several months in early 1927.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Hundreds of thousands were displaced.",
+    "status": "supported",
+    "quote": "Hundreds of thousands of people had been made homeless and displaced; properties, livestock and crops were destroyed.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Many of those displaced were Black sharecroppers.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article states that more than 200,000 African Americans were displaced and that they supplied 95% of the agricultural labor force, but it does not specifically mention sharecroppers.",
+    "quote_found": false
+   },
+   {
+    "claim": "The displacement sped up migration north.",
+    "status": "supported",
+    "quote": "As a result of this disruption, many joined the Great Migration from the South to the industrial cities of the North and the Midwest; Black Americans preferred to move, rather than return to rural agricultural labor.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The flood changed federal flood policy.",
+    "status": "supported",
+    "quote": "Under the Flood Control Act of 1928, the world's longest system of levees was built.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   4096,
+   593
+  ]
+ },
+ {
+  "number": 33,
+  "title": "Dust Bowl, 1930–1936",
+  "url": "https://en.wikipedia.org/wiki/Dust_Bowl",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Dust Bowl occurred during 1930–1936.",
+    "status": "contradicted",
+    "quote": "The Dust Bowl (1930–1940) was a period of severe dust storms and arid weather conditions that greatly damaged the agriculture and ecology of the High Plains and North American prairies.",
+    "note": "The article dates the Dust Bowl to 1930–1940.",
+    "quote_found": true
+   },
+   {
+    "claim": "Drought on the Great Plains, after ploughing up of the grassland, produced huge dust storms.",
+    "status": "supported",
+    "quote": "Without indigenous grasses in place, the plains' high winds picked up the topsoil and created massive dust storms.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Farms failed.",
+    "status": "supported",
+    "quote": "The Dust Bowl forced tens of thousands of poverty-stricken families, who were unable to pay mortgages or grow crops, to abandon their farms, and losses reached $25 million per day by 1936 (equivalent to $580 million in 2025).",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Many families moved west.",
+    "status": "supported",
+    "quote": "Parents packed up \"jalopies\" with their families and a few personal belongings and headed west.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   6314,
+   335
+  ]
+ },
+ {
+  "number": 34,
+  "title": "Hindenburg, 6 May 1937",
+  "url": "https://en.wikipedia.org/wiki/Hindenburg_disaster",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Hindenburg disaster occurred on 6 May 1937.",
+    "status": "supported",
+    "quote": "The Hindenburg disaster was an airship accident that occurred on May 6, 1937, in Manchester Township, New Jersey, United States.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Hindenburg was a German airship.",
+    "status": "supported",
+    "quote": "The LZ 129 Hindenburg (Luftschiff Zeppelin #129; Registration: D-LZ 129) was a Nazi-era German commercial passenger-carrying rigid airship, the lead ship of the Hindenburg class, the longest class of flying machine and the largest airship by envelope volume.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The airship caught fire while landing at Lakehurst, New Jersey.",
+    "status": "supported",
+    "quote": "Filled with hydrogen, it caught fire and was destroyed during its attempt to dock with its mooring mast at Naval Air Station Lakehurst.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The airship was landing in thundery weather.",
+    "status": "contradicted",
+    "quote": "After being notified at 6:22 p.m. that the storms had passed, Pruss directed the airship back to Lakehurst to make its landing almost half a day late.",
+    "note": "The thunderstorms had passed earlier, and only light rain was falling during the landing, with witnesses noting no lightning storms during the final approach.",
+    "quote_found": true
+   },
+   {
+    "claim": "The likeliest explanation for the fire is an electrostatic spark igniting leaking hydrogen.",
+    "status": "supported",
+    "quote": "Despite this, both the German and U.S. investigations ultimately concluded that the most likely cause was the ignition of leaking hydrogen by static electricity.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "36 people died.",
+    "status": "supported",
+    "quote": "The accident caused 35 fatalities (13 passengers and 22 crewmen) among the 97 people on board (36 passengers and 61 crewmen), and an additional fatality on the ground.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   15617,
+   536
+  ]
+ },
+ {
+  "number": 35,
+  "title": "Dunkirk, 26 May – 4 June 1940",
+  "url": "https://en.wikipedia.org/wiki/Dunkirk_evacuation",
+  "numbers_not_in_article": [
+   "330000"
+  ],
+  "claims": [
+   {
+    "claim": "Dunkirk occurred 26 May – 4 June 1940.",
+    "status": "supported",
+    "quote": "In the Dunkirk evacuation, codenamed Operation Dynamo and also known as the Miracle of Dunkirk, or just Dunkirk, more than 338,000 Allied soldiers were evacuated during the Second World War from the beaches and harbour of Dunkirk in northern France between 26 May and 4 June 1940.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "More than 330,000 Allied soldiers were evacuated.",
+    "status": "supported",
+    "quote": "In the Dunkirk evacuation, codenamed Operation Dynamo and also known as the Miracle of Dunkirk, or just Dunkirk, more than 338,000 Allied soldiers were evacuated during the Second World War from the beaches and harbour of Dunkirk in northern France between 26 May and 4 June 1940.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "An unusually calm sea let small boats work off the beaches.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions small craft working off the beaches, but never mentions an unusually calm sea.",
+    "quote_found": false
+   },
+   {
+    "claim": "Cloud and smoke at times kept German aircraft away.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article notes that low clouds kept Luftwaffe activity to a minimum, but does not mention smoke keeping aircraft away.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   7375,
+   376
+  ]
+ },
+ {
+  "number": 36,
+  "title": "Before Moscow, October–December 1941",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_Moscow",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Battle before Moscow took place from October to December 1941.",
+    "status": "supported",
+    "quote": "The Battle of Moscow was a military campaign that consisted of two periods of strategically significant fighting on a 600 km (370 mi) sector of the Eastern Front during World War II, between October 1941 and January 1942.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Autumn mud slowed the German advance.",
+    "status": "supported",
+    "quote": "German armored groups were greatly slowed, allowing Soviet forces to fall back and regroup.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Severe frost struck German troops who lacked winter equipment.",
+    "status": "supported",
+    "quote": "These numbers indicated severely cold conditions, and German troops were freezing with no winter clothing, using equipment that was not designed for such low temperatures.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Stretched supplies and Soviet resistance were just as important as the weather.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions logistics problems and Soviet resistance, but does not compare their importance to the weather.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   8822,
+   300
+  ]
+ },
+ {
+  "number": 37,
+  "title": "Battle of the Bulge, December 1944",
+  "url": "https://en.wikipedia.org/wiki/Battle_of_the_Bulge",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Battle of the Bulge occurred in December 1944.",
+    "status": "supported",
+    "quote": "The Battle of the Bulge, also known as the Ardennes Offensive and referred to by the Germans as Unternehmen Wacht am Rhein (transl. Operation Watch on the Rhine), was an offensive campaign on the Western Front during the Second World War, taking place from 16 December 1944 to 25 January 1945.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The German offensive in the Ardennes began under low cloud and fog that grounded Allied aircraft.",
+    "status": "supported",
+    "quote": "The Germans also took advantage of heavy clouds that grounded the Allies' superior air forces for an extended period.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Clearing weather around 23 December let Allied aircraft attack.",
+    "status": "supported",
+    "quote": "On 23 December, the weather conditions started improving, allowing the Allied air forces to attack.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Soldiers suffered in snow and cold.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions heavy snowstorms, extreme cold affecting weapons and engines, and hospitalizations from cold, but does not state that soldiers suffered in snow and cold.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   21034,
+   337
+  ]
+ },
+ {
+  "number": 38,
+  "title": "Kokura and Nagasaki, 9 August 1945",
+  "url": "https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Kokura and Nagasaki were targets on 9 August 1945.",
+    "status": "supported",
+    "quote": "At 03:47 Tinian time (GMT+10), 02:47 Japanese time, on the morning of 9 August 1945, Bockscar, flown by Sweeney's crew, lifted off from Tinian island with the Fat Man, with Kokura as the primary target and Nagasaki the secondary target.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The second atomic bomb was meant for Kokura.",
+    "status": "supported",
+    "quote": "At 03:47 Tinian time (GMT+10), 02:47 Japanese time, on the morning of 9 August 1945, Bockscar, flown by Sweeney's crew, lifted off from Tinian island with the Fat Man, with Kokura as the primary target and Nagasaki the secondary target.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Haze and smoke hid the target at Kokura.",
+    "status": "supported",
+    "quote": "The clouds and smoke resulted in 70 percent of the area over Kokura being covered, obscuring the aiming point.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The aircraft flew on to Nagasaki.",
+    "status": "supported",
+    "quote": "With fuel running low because of delays and the bad weather, with reserve fuel unavailable due to the failed pump, Bockscar and The Great Artiste headed for their secondary target, Nagasaki.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Tens of thousands were killed in Nagasaki.",
+    "status": "supported",
+    "quote": "A modern estimate by the Radiation Effects Research Foundation (RERF) estimates a city population of 250,000 to 270,000 at the time of the bombing, of which 60,000 to 80,000 died by the end of the year.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   23680,
+   490
+  ]
+ },
+ {
+  "number": 39,
+  "title": "Donora smog, October 1948",
+  "url": "https://en.wikipedia.org/wiki/1948_Donora_smog",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Donora smog occurred in October 1948.",
+    "status": "supported",
+    "quote": "The 1948 Donora smog, also called the Donora death fog, was an air pollution disaster that occurred in Donora, Pennsylvania, beginning on October 27, 1948, and lasting several days.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A temperature inversion trapped factory pollution over a Pennsylvania mill town for days.",
+    "status": "supported",
+    "quote": "It was caused by hydrogen fluoride and sulfur dioxide emissions from U.S. Steel's Donora Zinc Works and its American Steel & Wire plant during an atmospheric temperature inversion.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "About 20 people died.",
+    "status": "supported",
+    "quote": "It killed 20 people and caused respiratory problems for more than 6,000 of the 14,000 people living in Donora, a mill town on the Monongahela River 24 miles (39 km) southeast of Pittsburgh.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Thousands fell ill.",
+    "status": "supported",
+    "quote": "It killed 20 people and caused respiratory problems for more than 6,000 of the 14,000 people living in Donora, a mill town on the Monongahela River 24 miles (39 km) southeast of Pittsburgh.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The event helped lead to US clean air laws.",
+    "status": "supported",
+    "quote": "The event is often credited for helping to trigger the clean air movement in the United States, whose crowning achievement was the Clean Air Act of 1963, which required the United States Environmental Protection Agency to develop and enforce regulations to protect the general public from exposure to hazardous airborne contaminants.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   2596,
+   464
+  ]
+ },
+ {
+  "number": 40,
+  "title": "Great Smog of London, 5–9 December 1952",
+  "url": "https://en.wikipedia.org/wiki/Great_Smog_of_London",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Great Smog of London occurred between 5 and 9 December 1952.",
+    "status": "supported",
+    "quote": "It lasted from Friday, 5 December, to Tuesday, 9 December 1952, then dispersed quickly when the weather changed.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Cold, still air trapped coal smoke.",
+    "status": "supported",
+    "quote": "A period of unusually cold weather, combined with an anticyclone and windless conditions, collected airborne pollutants—mostly arising from the use of coal—to form a thick layer of smog over the city.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Thousands died in the following weeks.",
+    "status": "supported",
+    "quote": "In the weeks that ensued, statistics compiled by medical services found that the fog had killed 4,000 people.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Britain passed the Clean Air Act in 1956.",
+    "status": "supported",
+    "quote": "It led to several changes in practices and regulations, including the Clean Air Act 1956.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   2407,
+   295
+  ]
+ },
+ {
+  "number": 41,
+  "title": "North Sea flood, 31 January – 1 February 1953",
+  "url": "https://en.wikipedia.org/wiki/North_Sea_flood_of_1953",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The North Sea flood occurred 31 January – 1 February 1953.",
+    "status": "supported",
+    "quote": "The storm and flooding occurred during the night of Saturday, 31 January to the morning of 1 February 1953.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A severe storm and spring tide sent a surge over the coasts of the Netherlands, England and Belgium.",
+    "status": "supported",
+    "quote": "A combination of a high spring tide and a severe European windstorm caused a storm tide of the North Sea.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Over 2,000 people died.",
+    "status": "supported",
+    "quote": "More than 2,000 people were killed on land and hundreds more at sea.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Most of the deaths were in the Netherlands.",
+    "status": "supported",
+    "quote": "Such land relies heavily on sea defences and was worst affected, recording 1,836 deaths and widespread damage.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The Netherlands then built the Delta Works.",
+    "status": "supported",
+    "quote": "In the Netherlands the government conceived and constructed an ambitious flood defence system beginning in the 1960s.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   4839,
+   346
+  ]
+ },
+ {
+  "number": 42,
+  "title": "Super Outbreak, 3–4 April 1974",
+  "url": "https://en.wikipedia.org/wiki/1974_Super_Outbreak",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Super Outbreak occurred on 3–4 April 1974.",
+    "status": "supported",
+    "quote": "The 1974 Super Outbreak was one of the most intense tornado outbreaks on record, occurring on April 3–4, 1974, across much of the United States.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "148 tornadoes struck the US and Canada.",
+    "status": "supported",
+    "quote": "A total of 319 were killed in 148 tornadoes from April 3 through April 4 and 5,484 were injured.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The tornadoes struck within about a day.",
+    "status": "supported",
+    "quote": "There were 18 hours of nearly continuous tornado activity that ended in Caldwell County, North Carolina, at about 7:00 am on April 4.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The tornadoes killed over 300 people.",
+    "status": "supported",
+    "quote": "A total of 319 were killed in 148 tornadoes from April 3 through April 4 and 5,484 were injured.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   13413,
+   315
+  ]
+ },
+ {
+  "number": 43,
+  "title": "Operation Eagle Claw, 24–25 April 1980",
+  "url": "https://en.wikipedia.org/wiki/Operation_Eagle_Claw",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Operation Eagle Claw took place on 24–25 April 1980.",
+    "status": "supported",
+    "quote": "The White House announced the failed rescue operation at 01:00 a.m. the following day (25 April 1980).",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Operation Eagle Claw was a US attempt to rescue hostages in Iran.",
+    "status": "supported",
+    "quote": "Operation Eagle Claw (Persian: عملیات پنجه عقاب) was a failed United States Department of Defense attempt to rescue 52 embassy staff held captive by Revolutionary Iran on 24 April 1980.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The mission ran into thick dust clouds.",
+    "status": "supported",
+    "quote": "The remaining helicopters ran into an unexpected weather phenomenon known as a haboob (an enormous, nearly opaque cloud of fine dust).",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Helicopters failed during the mission.",
+    "status": "supported",
+    "quote": "Even though numerous rehearsal exercises were successful, the helicopters' failure during the first attempt resulted in the development of a subsequent concept involving only fixed-wing STOL aircraft capable of flying from the US to Iran using aerial refueling, then returning to land on an aircraft carrier for medical treatment of wounded.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The mission was called off.",
+    "status": "supported",
+    "quote": "The field commanders advised President Carter to abort the mission, which he did.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A collision on the ground killed eight servicemen.",
+    "status": "supported",
+    "quote": "In the ensuing explosion and fire, eight servicemen died: five of the fourteen USAF aircrew in the EC-130, and three of the five USMC aircrew in the RH-53D, with only the helicopter's pilot and co-pilot (both badly burned) surviving.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The failure hurt President Carter.",
+    "status": "supported",
+    "quote": "In turn, Carter blamed his loss in the 1980 US presidential election mainly on his failure to secure the release of the hostages.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   6500,
+   565
+  ]
+ },
+ {
+  "number": 44,
+  "title": "Air Florida Flight 90, 13 January 1982",
+  "url": "https://en.wikipedia.org/wiki/Air_Florida_Flight_90",
+  "numbers_not_in_article": [
+   "78"
+  ],
+  "claims": [
+   {
+    "claim": "Air Florida Flight 90 occurred on 13 January 1982.",
+    "status": "supported",
+    "quote": "Air Florida Flight 90 was a scheduled domestic passenger flight operated from Washington National Airport (now Ronald Reagan Washington National Airport) to Fort Lauderdale–Hollywood International Airport, with an intermediate stopover at Tampa International Airport, that crashed into the 14th Street Bridge over the Potomac River just after takeoff from Washington National Airport on January 13, 1982.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A plane took off from Washington in a snowstorm.",
+    "status": "supported",
+    "quote": "Heavy snow was falling during their takeoff roll at 3:59 pm EST.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The plane took off with ice on it.",
+    "status": "supported",
+    "quote": "More snow and ice accumulated on the wings during that period, and the crew was aware of that fact when they decided to take off.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The plane took off without engine anti-ice switched on.",
+    "status": "supported",
+    "quote": "Though the outside temperature was well below freezing and snow was falling, the crew did not activate the engine anti-ice systems.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The plane hit a bridge.",
+    "status": "supported",
+    "quote": "At 4:01 pm EST, it crashed into the 14th Street Bridge across the Potomac River, 0.75 nmi (0.9 mi; 1.4 km) from the end of the runway.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The plane fell into the Potomac River.",
+    "status": "supported",
+    "quote": "The aircraft then plunged into the freezing Potomac River.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "78 people died in the incident.",
+    "status": "supported",
+    "quote": "Four motorists on the bridge were killed.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   7168,
+   512
+  ]
+ },
+ {
+  "number": 45,
+  "title": "Delta Flight 191, 2 August 1985",
+  "url": "https://en.wikipedia.org/wiki/Delta_Air_Lines_Flight_191",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Delta Flight 191 occurred on 2 August 1985.",
+    "status": "supported",
+    "quote": "On August 2, 1985, the Lockheed L-1011 TriStar operating Flight 191 encountered a strong microburst while on approach to land at DFW.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A sudden downburst from a thunderstorm brought down the airliner.",
+    "status": "supported",
+    "quote": "After a long investigation, the NTSB deemed the cause of the crash to be attributable to pilot error (for their decision to fly through a thunderstorm), combined with extreme weather phenomena associated with microburst-induced wind shear.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The airliner was brought down while landing at Dallas.",
+    "status": "supported",
+    "quote": "On August 2, 1985, the Lockheed L-1011 TriStar operating Flight 191 encountered a strong microburst while on approach to land at DFW.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The crash led to better wind shear warnings.",
+    "status": "supported",
+    "quote": "The resultant airborne wind shear detection and alert system was installed on many commercial airliners in the United States after the Federal Aviation Administration mandated that all commercial aircraft must have on-board wind shear-detection systems.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   5562,
+   347
+  ]
+ },
+ {
+  "number": 46,
+  "title": "Challenger, 28 January 1986",
+  "url": "https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Challenger disaster occurred on 28 January 1986.",
+    "status": "supported",
+    "quote": "On January 28, 1986, Space Shuttle Challenger broke apart 73 seconds into its flight, killing all seven crew members.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The shuttle was launched after a freezing night.",
+    "status": "supported",
+    "quote": "The air temperature was forecast to drop to 18 °F (−8 °C) overnight before rising to 22 °F (−6 °C) at 6:00 a.m. and 26 °F (−3 °C) at the scheduled launch time of 9:38 a.m.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A rubber seal, stiff from cold, failed.",
+    "status": "supported",
+    "quote": "The record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The craft broke apart.",
+    "status": "supported",
+    "quote": "On January 28, 1986, Space Shuttle Challenger broke apart 73 seconds into its flight, killing all seven crew members.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Seven died in the disaster.",
+    "status": "supported",
+    "quote": "On January 28, 1986, Space Shuttle Challenger broke apart 73 seconds into its flight, killing all seven crew members.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Engineers had warned about the danger.",
+    "status": "supported",
+    "quote": "NASA managers also disregarded engineers' warnings about the dangers of launching in low temperatures, and they did not report these warnings to their superiors.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   12153,
+   465
+  ]
+ },
+ {
+  "number": 47,
+  "title": "Great Storm, 15–16 October 1987",
+  "url": "https://en.wikipedia.org/wiki/Great_storm_of_1987",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Great Storm, 15–16 October 1987.",
+    "status": "supported",
+    "quote": "The Great Storm of 1987 was a violent extratropical cyclone that occurred on the night of 15–16 October, with hurricane-force winds causing casualties in England, France, and the Channel Islands as a severe depression in the Bay of Biscay moved north east.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A violent storm hit southern England and France.",
+    "status": "supported",
+    "quote": "The Great Storm of 1987 was a violent extratropical cyclone that occurred on the night of 15–16 October, with hurricane-force winds causing casualties in England, France, and the Channel Islands as a severe depression in the Bay of Biscay moved north east.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm felled some 15 million trees in England.",
+    "status": "supported",
+    "quote": "The storm caused substantial damage over much of England, felling an estimated 15 million trees, including six of the seven eponymous oaks in Sevenoaks, historic specimens in Kew Gardens, Wakehurst Place, Nymans Garden, Hyde Park in London, and Scotney Castle and most of the trees making up Chanctonbury Ring.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Its strength over England was poorly forecast.",
+    "status": "supported",
+    "quote": "The Met Office was severely criticised by most of the national press for failing to forecast the storm correctly.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The poor forecast led to changes at the Met Office.",
+    "status": "supported",
+    "quote": "In addition, reforms in the way the Met Office reports warnings of severe weather were implemented, leading to substantially more warnings being issued in the future.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   5307,
+   456
+  ]
+ },
+ {
+  "number": 48,
+  "title": "Chicago heatwave, July 1995",
+  "url": "https://en.wikipedia.org/wiki/1995_Chicago_heat_wave",
+  "numbers_not_in_article": [
+   "700"
+  ],
+  "claims": [
+   {
+    "claim": "Chicago experienced a heatwave in July 1995.",
+    "status": "supported",
+    "quote": "The July 1995 Chicago heat wave led to 739 heat-related deaths in Chicago over a period of five days.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Several days of extreme heat and humidity occurred.",
+    "status": "supported",
+    "quote": "The humidity made a large difference for the heat in this heat wave when compared to the majority of those of the 1930s, 1954–56, 1976–78, and 1988, which were powered by extremely hot, dry, bare soil and/or air masses which had originated in the desert Southwest.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The heat and humidity killed about 700 people.",
+    "status": "supported",
+    "quote": "The July 1995 Chicago heat wave led to 739 heat-related deaths in Chicago over a period of five days.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Most of the victims were old people.",
+    "status": "supported",
+    "quote": "Most of the victims of the heat wave were elderly poor residents of the city, who did not have air conditioning, or had air conditioning but could not afford to turn it on, and did not open windows or sleep outside for fear of crime.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Most of the victims were living alone.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions they were elderly poor residents, but does not state they were living alone.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   3127,
+   420
+  ]
+ },
+ {
+  "number": 49,
+  "title": "Hurricane Katrina, August 2005",
+  "url": "https://en.wikipedia.org/wiki/Hurricane_Katrina",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Hurricane Katrina occurred in August 2005.",
+    "status": "supported",
+    "quote": "Hurricane Katrina was an extremely powerful and deadly tropical cyclone that affected the Southeastern United States in late August 2005, particularly in and around the city of New Orleans.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm surge broke levees.",
+    "status": "supported",
+    "quote": "Katrina's storm surge caused more than 50 levee breaches in the federally built levee system protecting metro New Orleans.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The storm surge flooded most of New Orleans.",
+    "status": "supported",
+    "quote": "Surge and waves pushed against or overtopped the region's flood protection, causing more than 50 breaches, and approximately 80% of the city was flooded.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Well over 1,000 people died.",
+    "status": "supported",
+    "quote": "The hurricane killed 1,392 people, making it the deadliest to strike the mainland U.S. since the 1928 Okeechobee hurricane.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The response was heavily criticised.",
+    "status": "supported",
+    "quote": "Within days of Katrina's August 29 landfall, public debate arose about the local, state and federal governments' role in the preparations for and response to the hurricane.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   15721,
+   377
+  ]
+ },
+ {
+  "number": 50,
+  "title": "Greensburg tornado, 4 May 2007",
+  "url": "https://en.wikipedia.org/wiki/2007_Greensburg_tornado",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Greensburg tornado occurred on 4 May 2007.",
+    "status": "supported",
+    "quote": "In the evening hours of Friday, May 4, 2007, amid a severe weather outbreak across the central United States, a massive and violent tornado moved through Kiowa County in southwest Kansas, before impacting the city of Greensburg and causing widespread devastation.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A very powerful tornado destroyed almost the whole Kansas town of Greensburg.",
+    "status": "supported",
+    "quote": "Overall, 95% of Greensburg was damaged or destroyed.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "It was rebuilt with an emphasis on sustainability.",
+    "status": "supported",
+    "quote": "Rebuilding efforts were intensive, and several major federal government agencies collaborated with state agencies to help restore the city with the goal of making it a \"green town\" using a long-term community recovery (LTCR) plan.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The TV episode title 'Greentown' probably refers to this.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article mentions television series covering the tornado ('Greensburg' and 'Build It Bigger: Rebuilding Greensburg'), but does not mention any TV episode titled 'Greentown'.",
+    "quote_found": false
+   }
+  ],
+  "tokens": [
+   9685,
+   334
+  ]
+ },
+ {
+  "number": 51,
+  "title": "Iowa flood, June 2008",
+  "url": "https://en.wikipedia.org/wiki/Iowa_flood_of_2008",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "The Iowa flood occurred in June 2008.",
+    "status": "supported",
+    "quote": "The Iowa flood of 2008 was a hydrological event involving most of the rivers in eastern Iowa which began June 8 and continued until July 1.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Heavy rain after a snowy winter caused record flooding.",
+    "status": "supported",
+    "quote": "The 2007–2008 winter was particularly severe in northeast Iowa, with a heavy snow cover that persisted in many areas until the early spring rains.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Cedar Rapids was badly hit.",
+    "status": "supported",
+    "quote": "Cedar Rapids, Iowa was one of the hardest hit areas during the floods.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   11927,
+   210
+  ]
+ },
+ {
+  "number": 52,
+  "title": "Sweden's drought and fires, summer 2018",
+  "url": "https://en.wikipedia.org/wiki/2018_Sweden_wildfires",
+  "numbers_not_in_article": [],
+  "claims": [
+   {
+    "claim": "Sweden experienced drought and fires in the summer of 2018.",
+    "status": "supported",
+    "quote": "In the summer of 2018, a large number of wildfires (primarily forest fires) occurred throughout much of Sweden.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "A very warm, dry summer led to large forest fires, especially in July.",
+    "status": "supported",
+    "quote": "The summer was unusually warm and dry, significantly raising the risk of fire.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "The fires were the worst in modern Swedish history.",
+    "status": "supported",
+    "quote": "According to the Swedish Civil Contingencies Agency, they are the most serious in the country in modern history.",
+    "note": "",
+    "quote_found": true
+   },
+   {
+    "claim": "Harvests and grazing failed.",
+    "status": "not_in_article",
+    "quote": "",
+    "note": "The article does not mention harvests or grazing failing.",
+    "quote_found": false
+   },
+   {
+    "claim": "Help with firefighting came from other European countries.",
+    "status": "supported",
+    "quote": "By June, several fires were out of control and Sweden requested help from neighbouring countries and via the European Union's Civil Protection Mechanism.",
+    "note": "",
+    "quote_found": true
+   }
+  ],
+  "tokens": [
+   1009,
+   322
+  ]
+ }
+]

@@ -1,0 +1,218 @@
+---
+title: 'Story 6.4: candidate events, oldest first'
+date: 2026-12-29
+status: preliminary; dates and accounts written from Claude's general knowledge, not yet verified
+---
+
+# Candidate events, oldest first
+
+The links point to Wikipedia for further reading. They are a starting point, not the sources a
+published event page would cite.
+
+### 1. Salamis, September 480 BC
+The Greek fleet met the much larger Persian fleet in the narrow strait between Salamis and Athens. A regular local wind and swell are said to have unsettled the tall Persian ships, and storms had already cost the Persians many vessels earlier that season. The Greek victory ended the Persian advance by sea. The crowded strait and Greek tactics mattered at least as much as the wind.
+[Battle of Salamis](https://en.wikipedia.org/wiki/Battle_of_Salamis)
+
+### 2. Teutoburg Forest, September AD 9
+Germanic warriors under Arminius ambushed three Roman legions marching through wooded, boggy country. A downpour made it hard for the Romans to advance. The legions were destroyed, and Rome gave up conquering Germania and stayed at the Rhine.
+[Battle of the Teutoburg Forest](https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest)
+
+### 3. Maya droughts, about AD 800–1000
+Lake sediments and cave deposits show repeated long droughts while many cities in the southern Maya lowlands were abandoned. Water supply and farming suffered. War, population pressure and soil damage are also part of the explanation.
+[Classic Maya collapse](https://en.wikipedia.org/wiki/Classic_Maya_collapse)
+
+### 4. Typhoons against the Mongol fleets, 1274 and 1281
+Kublai Khan sent two invasion fleets against Japan. Both were hit by storms; the typhoon of 1281 destroyed much of the second fleet. The Japanese called it *kamikaze*, the divine wind. Japanese resistance and poorly built ships also contributed.
+[Mongol invasions of Japan](https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan)
+
+### 5. Siege of Vienna, September–October 1529
+Suleiman's army marched through an unusually wet season. Much of the heavy artillery was left behind in the mud, and disease spread. The siege failed and the Ottomans withdrew in mid-October as cold weather approached.
+[Siege of Vienna](https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529))
+
+### 6. The Spanish Armada, August–September 1588
+After English attacks in the Channel, the Spanish fleet sailed home north around Scotland and Ireland. Severe Atlantic storms wrecked many ships, and thousands of men drowned, starved or were killed ashore. England celebrated the storms as God's help.
+[Spanish Armada](https://en.wikipedia.org/wiki/Spanish_Armada)
+
+### 7. The Mayflower reaches Cape Cod, November 1620
+The Pilgrims were bound for the Colony of Virginia, which then reached the Hudson River. After a stormy autumn crossing they sighted Cape Cod, tried to sail south, met rough winter seas and turned back. The colony was founded at Plymouth.
+[Mayflower](https://en.wikipedia.org/wiki/Mayflower)
+
+### 8. Vasa sinks, 10 August 1628
+The new Swedish warship set out on its maiden voyage in Stockholm. A gust made it heel, water poured in through the open gunports, and it sank after about 1,300 metres. The wind was modest: the ship was top-heavy and unstable. It was raised in 1961 and is now shown in the Vasa Museum.
+[Vasa (ship)](https://en.wikipedia.org/wiki/Vasa_(ship))
+
+### 9. Campanius records the weather in New Sweden, 1644–1645
+Pastor John Campanius, from Stockholm, arrived on the Delaware River in 1643 and kept daily weather notes without instruments. His grandson published them in Sweden in 1702. He is often called America's first weather observer.
+[John Campanius](https://en.wikipedia.org/wiki/John_Campanius)
+
+### 10. Great Fire of London, 2–6 September 1666
+A long, hot, dry summer had left the timber city tinder dry. A fire in a bakery in Pudding Lane was driven by a strong east wind and destroyed most of the old city, leaving tens of thousands homeless.
+[Great Fire of London](https://en.wikipedia.org/wiki/Great_Fire_of_London)
+
+### 11. Evacuation of Boston, March 1776
+Washington fortified Dorchester Heights overlooking British-held Boston. The British planned an attack across the water, but a violent southeasterly storm on the night of 5 March stopped it. They left Boston on 17 March.
+[Fortification of Dorchester Heights](https://en.wikipedia.org/wiki/Fortification_of_Dorchester_Heights)
+
+### 12. Fog after the Battle of Long Island, 29–30 August 1776
+The defeated American army was trapped against the East River. During the night it was ferried to Manhattan. A thick fog at dawn hid the last boats. The army survived to fight on.
+[Battle of Long Island](https://en.wikipedia.org/wiki/Battle_of_Long_Island)
+
+### 13. Crossing of the Delaware, 25–26 December 1776
+Washington's army crossed the ice-filled river at night in sleet and snow. Ice floes delayed the crossing, but the bad weather helped keep the attack a surprise. The victory at Trenton revived American morale.
+[Washington's crossing of the Delaware River](https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River)
+
+### 14. The hard winter, 1779–1780
+One of the coldest winters on record in eastern North America. Harbours and rivers froze, and Washington's army at Morristown suffered deep snow, hunger and cold, worse than at Valley Forge.
+[Morristown National Historical Park](https://en.wikipedia.org/wiki/Morristown_National_Historical_Park)
+
+### 15. The Great Hurricane, October 1780
+The deadliest known Atlantic hurricane struck Barbados, Martinique, St Lucia and other islands, killing around 20,000 people or more. The British fleet in the war lost many ships. Two other major hurricanes hit that month.
+[Great Hurricane of 1780](https://en.wikipedia.org/wiki/Great_Hurricane_of_1780)
+
+### 16. Yorktown, October 1781
+Besieged by American and French forces, General Cornwallis tried on the night of 16 October to ferry his troops across the York River. A sudden squall scattered the boats. He surrendered on 19 October.
+[Siege of Yorktown](https://en.wikipedia.org/wiki/Siege_of_Yorktown)
+
+### 17. France before the Revolution, 1788–1789
+A great hailstorm in July 1788 destroyed crops, and a severe winter followed. Bread prices rose steeply and peaked around the storming of the Bastille on 14 July 1789. Weather added to deep political and financial troubles.
+[Causes of the French Revolution](https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution)
+
+### 18. Gabriel's rebellion, 30 August 1800
+An enslaved blacksmith, Gabriel, planned an uprising near Richmond, Virginia. A violent rainstorm flooded roads and bridges and postponed it. Meanwhile the plan was betrayed. Gabriel and about two dozen others were hanged.
+[Gabriel's Rebellion](https://en.wikipedia.org/wiki/Gabriel%27s_Rebellion)
+
+### 19. Napoleon's retreat from Russia, October–December 1812
+Napoleon left Moscow late. Severe cold struck during the retreat, on top of hunger, disease and Russian attacks. Only a small part of the army returned. Much of it had been lost already before the frost, in summer heat and from disease.
+[French invasion of Russia](https://en.wikipedia.org/wiki/French_invasion_of_Russia)
+
+### 20. Storm after the burning of Washington, August 1814
+British troops set fire to the White House and Capitol. The next day a violent storm with a tornado hit the city, damaged buildings, killed soldiers and civilians and damped the fires. The British soon left.
+[Burning of Washington](https://en.wikipedia.org/wiki/Burning_of_Washington)
+
+### 21. Waterloo, 18 June 1815
+Heavy rain the previous day and night left the ground soft. Napoleon delayed his attack to let it dry, which gave the Prussians time to arrive. The claim that the Tambora eruption caused this rain is disputed.
+[Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo)
+
+### 22. Year without a summer, 1816
+The eruption of Tambora in 1815 cooled the Northern Hemisphere. Summer snow and frost in North America and cold rain in western Europe ruined harvests, causing hunger and migration. Harvests in Scandinavia seem to have been close to normal.
+[Year Without a Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer)
+
+### 23. Harrison's inauguration, 4 March 1841
+President William Henry Harrison spoke for well over an hour on a cold, wet day without coat or hat. He died a month later. The popular story blames pneumonia from that day; newer research suggests contaminated water.
+[William Henry Harrison](https://en.wikipedia.org/wiki/William_Henry_Harrison)
+
+### 24. Irish Great Famine, 1845–1852
+Potato blight, favoured by mild, wet weather, destroyed the main food of the poor. About a million people died and more than a million emigrated. British policy and land conditions made it a catastrophe.
+[Great Famine (Ireland)](https://en.wikipedia.org/wiki/Great_Famine_(Ireland))
+
+### 25. The Great Stink, London, summer 1858
+Hot weather made the sewage-filled Thames stink so badly that Parliament was disturbed. It quickly passed a law funding Joseph Bazalgette's sewer system, which also reduced cholera.
+[Great Stink](https://en.wikipedia.org/wiki/Great_Stink)
+
+### 26. The Mud March, January 1863
+The Union general Burnside set out to outflank the Confederates in Virginia. Days of winter rain turned the roads into deep mud, the army bogged down and the offensive was abandoned. Burnside was replaced.
+[Mud March](https://en.wikipedia.org/wiki/Mud_March_(American_Civil_War))
+
+### 27. Gettysburg, 1–3 July 1863
+The three-day battle was fought in summer heat. Heavy rain from 4 July slowed the Confederate retreat and swelled the Potomac. The weather did not decide the battle.
+[Battle of Gettysburg](https://en.wikipedia.org/wiki/Battle_of_Gettysburg)
+
+### 28. Great Chicago Fire, 8–10 October 1871
+After a very dry summer and autumn, a strong southwest wind drove a fire through the largely wooden city. About 300 people died and 100,000 lost their homes.
+[Great Chicago Fire](https://en.wikipedia.org/wiki/Great_Chicago_Fire)
+
+### 29. Galveston hurricane, 8 September 1900
+A hurricane and storm surge swept over the low island city in Texas. Between 6,000 and 12,000 people died. It remains the deadliest natural disaster in US history.
+[1900 Galveston hurricane](https://en.wikipedia.org/wiki/1900_Galveston_hurricane)
+
+### 30. Titanic, 14–15 April 1912
+The liner struck an iceberg on a calm, clear, moonless night, in a season with unusually much ice far south. About 1,500 people died. Speed and too few lifeboats were decisive.
+[Titanic](https://en.wikipedia.org/wiki/Titanic)
+
+### 31. Serum run to Nome, January–February 1925
+Diphtheria threatened Nome, Alaska. Flying was not considered reliable in the winter cold, so relays of dog sleds carried antitoxin about 1,085 km in under six days.
+[1925 serum run to Nome](https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)
+
+### 32. Great Mississippi Flood, 1927
+Months of heavy rain burst the levees and flooded vast areas. Hundreds of thousands were displaced, many of them Black farm workers, which sped up migration north and changed federal flood policy.
+[Great Mississippi Flood of 1927](https://en.wikipedia.org/wiki/Great_Mississippi_Flood_of_1927)
+
+### 33. Dust Bowl, the 1930s
+Drought on the Great Plains, after ploughing up of the grassland, produced huge dust storms. Farms failed and many families moved west.
+[Dust Bowl](https://en.wikipedia.org/wiki/Dust_Bowl)
+
+### 34. Hindenburg, 6 May 1937
+The German airship caught fire while landing at Lakehurst, New Jersey, after thunderstorms had passed. The likeliest explanation is an electrostatic spark igniting leaking hydrogen. 36 people died.
+[Hindenburg disaster](https://en.wikipedia.org/wiki/Hindenburg_disaster)
+
+### 35. Dunkirk, 26 May – 4 June 1940
+More than 330,000 Allied soldiers were evacuated. Small boats worked off the beaches, and low cloud at times held back German aircraft.
+[Dunkirk evacuation](https://en.wikipedia.org/wiki/Dunkirk_evacuation)
+
+### 36. Before Moscow, October–December 1941
+Autumn mud slowed the German advance, and severe frost then struck troops without winter equipment. Stretched supplies and Soviet resistance were just as important.
+[Battle of Moscow](https://en.wikipedia.org/wiki/Battle_of_Moscow)
+
+### 37. Battle of the Bulge, December 1944
+The German offensive in the Ardennes began under low cloud and fog that grounded Allied aircraft. Clearing weather around 23 December let them attack. Soldiers suffered in snow and cold.
+[Battle of the Bulge](https://en.wikipedia.org/wiki/Battle_of_the_Bulge)
+
+### 38. Kokura and Nagasaki, 9 August 1945
+The second atomic bomb was meant for Kokura, but haze and smoke hid the target. The aircraft flew on to Nagasaki, where tens of thousands were killed.
+[Atomic bombings of Hiroshima and Nagasaki](https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki)
+
+### 39. Donora smog, October 1948
+A temperature inversion trapped factory pollution over a Pennsylvania mill town for days. About 20 people died and thousands fell ill. It helped lead to US clean air laws.
+[1948 Donora smog](https://en.wikipedia.org/wiki/1948_Donora_smog)
+
+### 40. Great Smog of London, 5–9 December 1952
+Cold, still air trapped coal smoke. Thousands died in the following weeks. Britain passed the Clean Air Act in 1956.
+[Great Smog of London](https://en.wikipedia.org/wiki/Great_Smog_of_London)
+
+### 41. North Sea flood, 31 January – 1 February 1953
+A severe storm and spring tide sent a surge over the coasts of the Netherlands, England and Belgium. Over 2,000 people died, most in the Netherlands, which then built the Delta Works.
+[North Sea flood of 1953](https://en.wikipedia.org/wiki/North_Sea_flood_of_1953)
+
+### 42. Super Outbreak, 3–4 April 1974
+148 tornadoes struck the US and Canada within about a day, killing over 300 people.
+[1974 Super Outbreak](https://en.wikipedia.org/wiki/1974_Super_Outbreak)
+
+### 43. Operation Eagle Claw, 24–25 April 1980
+The US attempt to rescue hostages in Iran ran into thick dust clouds; helicopters failed and the mission was called off. A collision on the ground killed eight servicemen. The failure hurt President Carter.
+[Operation Eagle Claw](https://en.wikipedia.org/wiki/Operation_Eagle_Claw)
+
+### 44. Air Florida Flight 90, 13 January 1982
+A plane took off from Washington in a snowstorm with ice on it and without engine anti-ice switched on. It hit a bridge and fell into the Potomac; 78 people died.
+[Air Florida Flight 90](https://en.wikipedia.org/wiki/Air_Florida_Flight_90)
+
+### 45. Delta Flight 191, 2 August 1985
+A sudden downburst from a thunderstorm brought down the airliner while landing at Dallas. It led to better wind shear warnings.
+[Delta Air Lines Flight 191](https://en.wikipedia.org/wiki/Delta_Air_Lines_Flight_191)
+
+### 46. Challenger, 28 January 1986
+The shuttle was launched after a freezing night. A rubber seal, stiff from cold, failed, and the craft broke apart; seven died. Engineers had warned.
+[Space Shuttle Challenger disaster](https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster)
+
+### 47. Great Storm, 15–16 October 1987
+A violent storm hit southern England and France, felling some 15 million trees in England. Its strength over England was poorly forecast, which led to changes at the Met Office.
+[Great storm of 1987](https://en.wikipedia.org/wiki/Great_storm_of_1987)
+
+### 48. Chicago heatwave, July 1995
+Several days of extreme heat and humidity killed about 700 people, mostly old and poor people.
+[1995 Chicago heat wave](https://en.wikipedia.org/wiki/1995_Chicago_heat_wave)
+
+### 49. Hurricane Katrina, August 2005
+The storm surge broke levees and flooded most of New Orleans. Well over 1,000 people died, and the response was heavily criticised.
+[Hurricane Katrina](https://en.wikipedia.org/wiki/Hurricane_Katrina)
+
+### 50. Greensburg tornado, 4 May 2007
+A very powerful tornado destroyed almost the whole Kansas town. It was rebuilt with an emphasis on sustainability.
+[2007 Greensburg tornado](https://en.wikipedia.org/wiki/2007_Greensburg_tornado)
+
+### 51. Iowa flood, June 2008
+Heavy rain after a snowy winter caused record flooding; Cedar Rapids was badly hit.
+[Iowa flood of 2008](https://en.wikipedia.org/wiki/Iowa_flood_of_2008)
+
+### 52. Sweden's drought and fires, summer 2018
+A very warm, dry summer led to large forest fires, especially in July, the worst in modern Swedish history. Harvests and grazing failed, and help with firefighting came from other European countries.
+[2018 Sweden wildfires](https://en.wikipedia.org/wiki/2018_Sweden_wildfires)

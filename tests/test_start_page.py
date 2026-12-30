@@ -128,7 +128,7 @@ def test_the_fallback_is_plain_undated_and_the_same_as_the_lookups(real_graph, s
     assert len(pool) == 90 and re.findall(r'data-fallback="(\d+)"', home) == [str(n) for n in range(90)]
     v = vocab(real_graph.base)
     parts = re.findall(r'data-fallback="\d+" hidden>(.*?)</article>', home, re.S)
-    for on in (date(2026, 12, 27), date(2027, 3, 3)):
+    for on in (date(2026, 12, 27), date(2027, 5, 3)):
         found = items_for(real_graph.data, on, real_graph.base)
         assert not found.scheduled and found.event is None
         assert found.saying == pool[fallback_number(on, len(pool))]
