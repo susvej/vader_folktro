@@ -227,3 +227,629 @@ slot:2027-01-31
     :scheduledSaying saying:bridget-s-feast-day-white-every-7bb87f ;
     :slotFit "near"^^xsd:token ;
     :approvedBy agent:susanne .
+
+slot:2027-02-01
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-01"^^xsd:date ;
+    :scheduledSaying saying:sa-lange-larkan-sjunger-fore-kyndelsmessodagen-2e64f4 ;
+    :scheduledEvent event:1709-stora-frostvintern ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-02
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-02"^^xsd:date ;
+    :scheduledSaying saying:de-gamle-sade-att-om-det-fae99e ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-03
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-03"^^xsd:date ;
+    :scheduledSaying saying:ar-blasius-klar-da-blir-det-8e0759 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-04
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-04"^^xsd:date ;
+    :scheduledSaying saying:ar-ansgarius-regnfri-blir-ett-vackert-e4b275 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-05
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-05"^^xsd:date ;
+    :scheduledSaying saying:der-fuchs-ist-weis-nach-lichtme-21058b ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-06
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-06"^^xsd:date ;
+    :scheduledSaying saying:a-sante-agate-si-l-aigue-596a92 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-07
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-07"^^xsd:date ;
+    :scheduledSaying saying:oen-he-nl-va14l-trapfl-an-0684e4 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-08
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-08"^^xsd:date ;
+    :scheduledSaying saying:wenn-im-februar-tanzen-die-mucken-a02bb3 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-09
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-09"^^xsd:date ;
+    :scheduledSaying saying:om-istapparne-aro-langa-vid-fastlagsnatten-f6b7ff ;
+    :scheduledEvent event:1658-crossing-of-the-belts ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-10
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-10"^^xsd:date ;
+    :scheduledSaying saying:wenn-s-an-aschermittwoch-schneit-schneit-216ce9 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-11
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-11"^^xsd:date ;
+    :scheduledSaying saying:wenn-es-im-februar-kalt-und-fccf8d ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-12
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-12"^^xsd:date ;
+    :scheduledSaying saying:si-le-soleil-rit-le-jour-49a329 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-13
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-13"^^xsd:date ;
+    :scheduledSaying saying:trockene-fasten-gutes-jahr-3cccf7 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-14
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-14"^^xsd:date ;
+    :scheduledSaying saying:an-st-valentinstag-ist-der-fruhling-0d65c1 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-15
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-15"^^xsd:date ;
+    :scheduledSaying saying:sigfrid-sant-vader-blir-det-i-1dc6aa ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-16
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-16"^^xsd:date ;
+    :scheduledSaying saying:16-2-juliana-ar-den-dagen-7ae0d1 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-17
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-17"^^xsd:date ;
+    :scheduledSaying saying:to-i-vintertid-synnerligen-i-borjan-9d1687 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-18
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-18"^^xsd:date ;
+    :scheduledSaying saying:starka-nordanvindar-i-februari-bebada-guds-56dc79 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-19
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-19"^^xsd:date ;
+    :scheduledSaying saying:im-februar-muss-die-lerche-auf-3a133d ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-20
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-20"^^xsd:date ;
+    :scheduledSaying saying:februari-sa-det-att-om-han-441136 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-21
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-21"^^xsd:date ;
+    :scheduledSaying saying:when-the-north-wind-does-not-a8090f ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-22
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-22"^^xsd:date ;
+    :scheduledSaying saying:um-petri-stuhlfeier-sucht-der-storch-552dec ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-23
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-23"^^xsd:date ;
+    :scheduledSaying saying:s-il-tonne-en-fevrier-il-4c317c ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-24
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-24"^^xsd:date ;
+    :scheduledSaying saying:februar-regnerisch-glanzender-sommer-17d6b9 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-25
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-25"^^xsd:date ;
+    :scheduledSaying saying:if-it-freezes-on-saint-matthews-b4a16c ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-26
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-26"^^xsd:date ;
+    :scheduledSaying saying:after-matthews-no-fox-will-run-66b034 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-27
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-27"^^xsd:date ;
+    :scheduledSaying saying:a-fog-in-february-indicates-a-39255f ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-02-28
+    a :ScheduleSlot ;
+    :scheduledOn "2027-02-28"^^xsd:date ;
+    :scheduledSaying saying:februar-nicht-na-ueberall-gras-6598f5 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-01
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-01"^^xsd:date ;
+    :scheduledSaying saying:mars-om-askan-hordes-ga-den-1133bf ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-02
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-02"^^xsd:date ;
+    :scheduledSaying saying:bygger-storken-och-kommer-vildgasen-till-f70110 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-03
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-03"^^xsd:date ;
+    :scheduledSaying saying:wenn-s-donnert-um-kunigund-und-035c57 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-04
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-04"^^xsd:date ;
+    :scheduledSaying saying:det-sades-att-den-larkan-som-7df2f7 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-05
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-05"^^xsd:date ;
+    :scheduledSaying saying:san-matias-marzo-al-quinto-dia-7d4354 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-06
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-06"^^xsd:date ;
+    :scheduledSaying saying:om-det-inte-blir-frost-den-f60fc0 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-07
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-07"^^xsd:date ;
+    :scheduledSaying saying:om-perpetua-sig-visar-gron-blir-bca09e ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-08
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-08"^^xsd:date ;
+    :scheduledSaying saying:wenn-s-im-marz-donnern-thut-936bf8 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-09
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-09"^^xsd:date ;
+    :scheduledSaying saying:den-9-mars-var-de-40-96c54f ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-10
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-10"^^xsd:date ;
+    :scheduledSaying saying:viel-regen-im-marz-macht-einen-84ac53 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-11
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-11"^^xsd:date ;
+    :scheduledSaying saying:so-viel-nebel-im-marz-so-6bee2d ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-12
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-12"^^xsd:date ;
+    :scheduledSaying saying:na-swietego-grzegorza-szuka-kawka-oza-afde01 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-13
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-13"^^xsd:date ;
+    :scheduledSaying saying:marz-nicht-zu-trocken-und-nicht-c0d879 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-14
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-14"^^xsd:date ;
+    :scheduledSaying saying:when-march-has-april-weather-april-f0aebd ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-15
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-15"^^xsd:date ;
+    :scheduledSaying saying:gertrud-fla14gt-de-swalke-at-da-2016db ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-16
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-16"^^xsd:date ;
+    :scheduledSaying saying:marsblom-ar-ej-bra-aprilblom-ar-3beb80 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-17
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-17"^^xsd:date ;
+    :scheduledSaying saying:friert-s-an-gertrud-der-winter-036c37 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-18
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-18"^^xsd:date ;
+    :scheduledSaying saying:mars-vata-kommer-mangen-att-grata-a8ab21 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-19
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-19"^^xsd:date ;
+    :scheduledSaying saying:hat-matthias-seine-hacke-verloren-wird-dd1e05 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-20
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-20"^^xsd:date ;
+    :scheduledSaying saying:dagarne-omkring-vardagjamningen-aro-vanligen-sto-0f03bd ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-21
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-21"^^xsd:date ;
+    :scheduledSaying saying:om-det-ar-solsken-pa-palmsondagen-b0109c ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-22
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-22"^^xsd:date ;
+    :scheduledSaying saying:om-dymmeldagarna-ar-vata-ma-hela-ae56a4 ;
+    :scheduledEvent event:1809-overgangen-over-kvarken ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-23
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-23"^^xsd:date ;
+    :scheduledSaying saying:mot-borjan-eller-slutet-serverar-mars-0b7019 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-24
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-24"^^xsd:date ;
+    :scheduledSaying saying:om-det-kommer-en-to-fore-997441 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-25
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-25"^^xsd:date ;
+    :scheduledSaying saying:sadan-som-onsdagen-varit-fore-vafferda-7bc1b5 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-26
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-26"^^xsd:date ;
+    :scheduledSaying saying:ragn-pa-langfredag-badade-en-torr-2b14b6 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-27
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-27"^^xsd:date ;
+    :scheduledSaying saying:ist-an-rupertus-der-himmel-rein-71cb5e ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-28
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-28"^^xsd:date ;
+    :scheduledSaying saying:om-thet-paskadagh-litet-regna-wil-3d58ea ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-29
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-29"^^xsd:date ;
+    :scheduledSaying saying:vackert-vader-annandag-pask-betydde-vackert-90a078 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-30
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-30"^^xsd:date ;
+    :scheduledSaying saying:om-det-fryser-annandags-och-tredjedagsnatten-a23662 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-03-31
+    a :ScheduleSlot ;
+    :scheduledOn "2027-03-31"^^xsd:date ;
+    :scheduledSaying saying:nar-mars-kommer-med-ny-i-104bc1 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-01
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-01"^^xsd:date ;
+    :scheduledSaying saying:if-it-thunders-on-all-fools-bbbf18 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-02
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-02"^^xsd:date ;
+    :scheduledSaying saying:klart-mansken-i-april-skadar-fruktblommorna-0ba3b2 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-03
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-03"^^xsd:date ;
+    :scheduledSaying saying:bringt-rosamunde-sturm-und-wind-so-db6562 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-04
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-04"^^xsd:date ;
+    :scheduledSaying saying:wenn-im-april-die-maikafer-fliegen-64f081 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-05
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-05"^^xsd:date ;
+    :scheduledSaying saying:april-sno-krogarns-mo-halla-sig-e3a74d ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-06
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-06"^^xsd:date ;
+    :scheduledSaying saying:natten-till-sjatte-april-benamnes-gamla-63f923 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-07
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-07"^^xsd:date ;
+    :scheduledSaying saying:om-grodrommen-i-april-ligger-i-7e54cb ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-08
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-08"^^xsd:date ;
+    :scheduledSaying saying:pa-en-vat-april-foljer-en-fbf33e ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-09
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-09"^^xsd:date ;
+    :scheduledSaying saying:wenn-sich-im-april-ein-rabe-e4bd89 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-10
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-10"^^xsd:date ;
+    :scheduledSaying saying:von-ezechiel-bis-jurgen-23-april-022900 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-11
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-11"^^xsd:date ;
+    :scheduledSaying saying:efter-sadesarlans-hitkomst-nagon-av-de-0f81ec ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-12
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-12"^^xsd:date ;
+    :scheduledSaying saying:natterna-till-d-12-13-o-3efc88 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-13
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-13"^^xsd:date ;
+    :scheduledSaying saying:if-the-first-three-days-in-a124e3 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-14
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-14"^^xsd:date ;
+    :scheduledSaying saying:wenn-maximus-tritt-in-die-hall-1d9152 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-15
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-15"^^xsd:date ;
+    :scheduledSaying saying:this-day-is-called-swallow-day-c493e9 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-16
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-16"^^xsd:date ;
+    :scheduledSaying saying:regnet-s-stark-zu-albinus-machts-9499f2 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-17
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-17"^^xsd:date ;
+    :scheduledSaying saying:scholing-der-im-april-treibt-bringt-20df21 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-18
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-18"^^xsd:date ;
+    :scheduledSaying saying:april-gemaigt-und-mai-trocken-getreide-bee731 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-19
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-19"^^xsd:date ;
+    :scheduledSaying saying:ja-det-berodde-pa-hurudan-april-7c942a ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-20
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-20"^^xsd:date ;
+    :scheduledSaying saying:der-april-soll-dem-mai-halb-330320 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-21
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-21"^^xsd:date ;
+    :scheduledSaying saying:sieben-mal-den-tag-regnet-s-60588e ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-22
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-22"^^xsd:date ;
+    :scheduledSaying saying:een-drooge-maart-en-natte-april-727e97 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-23
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-23"^^xsd:date ;
+    :scheduledSaying saying:ni-dage-for-st-jorgens-dag-18c3b3 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-24
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-24"^^xsd:date ;
+    :scheduledSaying saying:in-sa-vigilia-de-sanctu-marcu-5ac085 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-25
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-25"^^xsd:date ;
+    :scheduledSaying saying:den-25-markus-ar-vanligen-kall-a0963c ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-26
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-26"^^xsd:date ;
+    :scheduledSaying saying:regen-zwischen-april-und-mai-ist-dc8815 ;
+    :slotFit "month"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-27
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-27"^^xsd:date ;
+    :scheduledSaying saying:luddrer-kallas-de-tre-sista-natterna-394929 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-28
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-28"^^xsd:date ;
+    :scheduledSaying saying:om-det-ar-varmt-pa-korsmass-f8bef4 ;
+    :slotFit "day"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-29
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-29"^^xsd:date ;
+    :scheduledSaying saying:varma-sommardagar-fore-valborg-bada-kalla-af61f2 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
+
+slot:2027-04-30
+    a :ScheduleSlot ;
+    :scheduledOn "2027-04-30"^^xsd:date ;
+    :scheduledSaying saying:hoar-frost-on-the-1st-of-5e89f5 ;
+    :slotFit "near"^^xsd:token ;
+    :approvedBy agent:susanne .
