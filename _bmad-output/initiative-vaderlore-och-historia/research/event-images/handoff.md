@@ -22,3 +22,11 @@ push and merge only when the owner asks. No reviewer agents. Scripts read the da
    numbered as in the page (events in date order, as in `candidates.json`).
 3. Then: download, show on the event pages (`src/vaderlore/site.py`), model the
    picture in the graph, add tests.
+
+## Update 13:15
+`candidates.json` and `pick.html` are done and sent to the owner (84 events). No candidate
+for 15: 8, 13, 16, 17, 19, 20, 22, 27, 29, 42, 45, 48, 61, 76, 77. Search these by other
+words (mostly older Swedish events). Then wait for the owner's choices.
+
+The push of 6.4 to `main` (run 52805714370) was still waiting for a GitHub runner at
+13:15: check `gh run list` and then https://vader.vejdemo.se/.
