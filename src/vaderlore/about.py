@@ -440,7 +440,7 @@ samma sak, så att man kan se att bönder i Polen, Island och Småland har titta
 <p>Sajten är en vanlig webbplats utan inloggning, kakor eller spårning. Startsidan har två små egna skript:
 ett läser dagens datum i din webbläsare för att visa dagens ordspråk, det andra hämtar dagens väder från en
 fil på den här webbplatsen (din webbläsare kontaktar inte SMHI). Sidan Alla ordspråk har ett skript som
-filtrerar listan. Inget av dem sparar något eller skickar uppgifter om dig, och din gissning och dina val
+filtrerar listan, och sidan Väderhistoria ett som filtrerar händelserna. Inget av dem sparar något eller skickar uppgifter om dig, och din gissning och dina val
 stannar på sidan. Den ligger på
 {link("https://pages.github.com/", "GitHub Pages")}: GitHub (USA) för vanliga serverloggar med besökarnas
 IP-adresser, som vi själva inte ser.</p>

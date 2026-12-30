@@ -219,7 +219,7 @@ uv run vaderlore-site --out DIR  # or another directory
 
 The builder loads the graph and runs the same check as `vaderlore-check`; if the graph
 fails, it prints the problems, exits 1 and writes nothing. Otherwise it writes plain
-HTML with three scripts of its own and no third-party resources:
+HTML with four scripts of its own and no third-party resources:
 
 | Path | Page |
 |---|---|
@@ -227,7 +227,8 @@ HTML with three scripts of its own and no third-party resources:
 | `today.js` | Shows the block for the visitor's own date; stores and sends nothing |
 | `weather.js` | Shows today's weather beside the same date in earlier years, under "Dagens väder"; reads only this site's `vader/` files and hides when they are missing or over six hours old |
 | `vader/MM-DD.json` | The history of each date for Stockholm and Uppsala (`vader/idag.json`, today's weather, is written by `uv run vaderlore-weather`, not by the build) |
-| `alla/index.html` | Links to every saying and event, with a filter panel for the sayings: topic, month, day, day name, source, language and free text in the wording and translation. Month and day cover only sayings with a calendar day. Translations show under their wording; the events are hidden while a filter is on |
+| `alla/index.html` | Links to every saying, with a filter panel: topic, month, day, day name, source, language and free text in the wording and translation. Month and day cover only sayings with a calendar day. Translations show under their wording |
+| `historia/index.html` | Every event on one timeline, oldest first, with filters (`events.js`) for free text, month and year. A season event matches its months; a year or range event is hidden while a month is chosen |
 | `filter.js` | Shows the panel and hides the lines that do not match; without it the whole list shows. Stores and sends nothing |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
 | `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
