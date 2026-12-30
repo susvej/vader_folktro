@@ -1,0 +1,42 @@
+# Event: The Great Smog of London (story 6.4). Claims and quotes: row 40 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1952-den-stora-smogen-i-london
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora smogen i London"@sv , "The Great Smog of London"@en ;
+    :hasText "Den 5–9 december 1952 låg en tjock smog över London. Ovanligt kallt väder, ett högtryck och vindstilla samlade föroreningarna, mest från koleldning, i ett lager över staden. Smogen skingrades snabbt när vädret slog om. Under veckorna därefter räknade sjukvården med att dimman hade dödat 4 000 människor. Händelsen ledde till nya regler, bland annat en lag om ren luft 1956."@sv ;
+    :hasDate "1952-12-05"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "fog"@en , "cold"@en ;
+    dct:source source:wikipedia-great-smog-of-london ;
+    :hasWeatherClaim claim:1952-den-stora-smogen-i-london-1 , claim:1952-den-stora-smogen-i-london-2 .
+
+claim:1952-den-stora-smogen-i-london-1
+    a :WeatherClaim ;
+    :hasText "Smogen skingrades snabbt när vädret slog om."@sv ;
+    :quotation "It lasted from Friday, 5 December, to Tuesday, 9 December 1952, then dispersed quickly when the weather changed."@en ;
+    dct:source source:wikipedia-great-smog-of-london .
+
+claim:1952-den-stora-smogen-i-london-2
+    a :WeatherClaim ;
+    :hasText "Ovanlig kyla, högtryck och vindstilla samlade kolröken över staden."@sv ;
+    :quotation "A period of unusually cold weather, combined with an anticyclone and windless conditions, collected airborne pollutants—mostly arising from the use of coal—to form a thick layer of smog over the city."@en ;
+    dct:source source:wikipedia-great-smog-of-london .

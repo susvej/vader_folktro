@@ -20,6 +20,8 @@ from check_sheet import ROOT, rows
 
 PREFIXES = """@prefix :               <https://example.org/vaderlore/> .
 @prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
 @prefix source:         <https://example.org/vaderlore/source/> .
 @prefix agent:          <https://example.org/vaderlore/agent/> .
 @prefix claim:          <https://example.org/vaderlore/weather-claim/> .
@@ -61,7 +63,15 @@ def event_ttl(row):
     if claims:
         lines[-1] += " ;"
         lines.append("    :hasWeatherClaim " + " , ".join(name for name, _ in claims))
+    context = row.get("climate")
+    if context:
+        name = f"climatecontext:{row['slug']}-{context['period']}"
+        lines[-1] += " ;"
+        lines.append(f"    :hasClimateContext {name}")
     lines[-1] += " ."
+    if context:
+        lines.append(f"\n{name}\n    a :ClimateContext ;\n    :climatePeriod climateperiod:{context['period']} ;\n"
+                     f"    :citedSource source:{context['source']} ;\n    :uncertainty {s(context['uncertainty'], 'sv')} .")
     for name, c in claims:
         lines.append(f"\n{name}\n    a :WeatherClaim ;\n    :hasText {s(c['public'], 'sv')} ;\n"
                      f"    :quotation {s(c['quote'], langs[c['source']])} ;\n    dct:source source:{c['source']} .")

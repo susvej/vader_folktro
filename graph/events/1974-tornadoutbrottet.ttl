@@ -1,0 +1,42 @@
+# Event: The 1974 Super Outbreak (story 6.4). Claims and quotes: row 42 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1974-tornadoutbrottet
+    a :WeatherRelatedEvent ;
+    rdfs:label "Tornadoutbrottet i april 1974"@sv , "The 1974 Super Outbreak"@en ;
+    :hasText "Den 3–4 april 1974 inträffade ett av de häftigaste tornadoutbrott man känner till. Under 18 timmar avlöste tornadorna varandra nästan utan uppehåll. Sammanlagt 148 tornador dödade 319 människor och skadade 5 484."@sv ;
+    :hasDate "1974-04-03"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-1974-super-outbreak ;
+    :hasWeatherClaim claim:1974-tornadoutbrottet-1 , claim:1974-tornadoutbrottet-2 .
+
+claim:1974-tornadoutbrottet-1
+    a :WeatherClaim ;
+    :hasText "Under 18 timmar avlöste tornadorna varandra nästan utan uppehåll."@sv ;
+    :quotation "There were 18 hours of nearly continuous tornado activity"@en ;
+    dct:source source:wikipedia-1974-super-outbreak .
+
+claim:1974-tornadoutbrottet-2
+    a :WeatherClaim ;
+    :hasText "148 tornador dödade 319 människor."@sv ;
+    :quotation "A total of 319 were killed in 148 tornadoes from April 3 through April 4 and 5,484 were injured."@en ;
+    dct:source source:wikipedia-1974-super-outbreak .

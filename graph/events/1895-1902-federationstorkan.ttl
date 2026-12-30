@@ -1,0 +1,48 @@
+# Event: The Federation Drought (story 6.4). Claims and quotes: row 58 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1895-1902-federationstorkan
+    a :WeatherRelatedEvent ;
+    rdfs:label "Federationstorkan i Australien"@sv , "The Federation Drought"@en ;
+    :hasText "Från 1895 till 1902 drabbades östra Australien av en lång torka, som fått namn efter att den inträffade kring 1901, när den australiska federationen bildades. År 1902 blev rekordtorrt. Får och nötkreatur svalt, och enligt vissa uppskattningar gick hälften av alla får förlorade. Veteskörden blev en av de sämsta någonsin."@sv ;
+    :hasDate "1895/1902"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "heat"@en ;
+    dct:source source:wikipedia-federation-drought ;
+    :hasWeatherClaim claim:1895-1902-federationstorkan-1 , claim:1895-1902-federationstorkan-2 , claim:1895-1902-federationstorkan-3 .
+
+claim:1895-1902-federationstorkan-1
+    a :WeatherClaim ;
+    :hasText "Torkan började sprida sig över New South Wales och Victoria 1895."@sv ;
+    :quotation "Though Sydney had heavy rainfall in January and February 1895, from March that year drought began spreading widely across New South Wales and Victoria."@en ;
+    dct:source source:wikipedia-federation-drought .
+
+claim:1895-1902-federationstorkan-2
+    a :WeatherClaim ;
+    :hasText "1902 var ett rekordtorrt år."@sv ;
+    :quotation "Though often thought of as a long drought, until the record dry year of 1902 the period was actually one of a number of very dry spells interspersed with wetter weather."@en ;
+    dct:source source:wikipedia-federation-drought .
+
+claim:1895-1902-federationstorkan-3
+    a :WeatherClaim ;
+    :hasText "Torkan var så utbredd att får och nötkreatur svalt."@sv ;
+    :quotation "Sheep and cattle over the inland pastoral districts were already starving, and so extensive was the drought that agistment was not available in any place to which transport could be arranged."@en ;
+    dct:source source:wikipedia-federation-drought .

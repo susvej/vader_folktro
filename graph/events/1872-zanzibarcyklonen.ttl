@@ -1,0 +1,44 @@
+# Event: The Zanzibar cyclone (story 6.4). Claims and quotes: row 67 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1872-zanzibarcyklonen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Zanzibarcyklonen"@sv , "The Zanzibar cyclone"@en ;
+    :hasText "Den 15 april 1872 drabbades Zanzibar av en tropisk cyklon, på en ö som ligger norr om cyklonernas vanliga område. Minst två tredjedelar av nejlik- och kokosodlingarna förstördes, och eftersom nya träd dröjer flera år med att bära frukt blev förlusten svår. Nästan alla fartyg i hamnen sänktes eller drevs i land, liksom omkring 150 arabiska och indiska båtar, och sultanens flotta fick stora skador. Efter stormen planterades fler nejlikträd på grannön Pemba."@sv ;
+    :hasDate "1872-04-15"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en , "rain"@en ;
+    dct:source source:pdavis-zanzibar-1872 ,
+        source:msemo-2021-tanzania ,
+        source:codesria-zanzibar-slavery ;
+    :hasWeatherClaim claim:1872-zanzibarcyklonen-1 , claim:1872-zanzibarcyklonen-2 .
+
+claim:1872-zanzibarcyklonen-1
+    a :WeatherClaim ;
+    :hasText "Cyklonen 1872 gick i land i dagens Tanzania."@sv ;
+    :quotation "This paper brings to light tropical cyclones that made landfall in Tanzania in 1872 and 1952."@en ;
+    dct:source source:msemo-2021-tanzania .
+
+claim:1872-zanzibarcyklonen-2
+    a :WeatherClaim ;
+    :hasText "Minst två tredjedelar av nejlik- och kokosodlingarna förstördes."@sv ;
+    :quotation "At least two-thirds of their clove and coconut plantations had been destroyed; and, since new trees would not bear fruit for many years, the loss was incalculable."@en ;
+    dct:source source:pdavis-zanzibar-1872 .

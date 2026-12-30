@@ -237,7 +237,7 @@ def test_real_graph_passes(capsys):
     # story 3.1 had 2,646 sayings and 3,585 attestations; story 3.4 and later only add
     assert int(m[1]) >= 2646 and int(m[2]) >= 3585
     # 3 hand-written verdicts (Matt. 16) plus at least story 4.1's 135 external ones and 78 of ours
-    assert int(re.search(r", (\d+) verdicts, 58 events, 2 climate periods", out)[1]) >= 216
+    assert int(re.search(r", (\d+) verdicts, 84 events, 2 climate periods", out)[1]) >= 216
 
 
 def test_real_graph_variants_are_symmetric(real_graph):
@@ -984,7 +984,7 @@ def test_verify_case_1658_belts_event_returns_date_precision_calendar_and_eviden
     # event file of the real graph, so the check and its event count are run on it.
     assert check_graph(load(small_graph)) == []
     assert main([str(small_graph), "--shapes", str(small_graph / "shapes")]) == 0
-    assert "58 events" in capsys.readouterr().out
+    assert "84 events" in capsys.readouterr().out
 
 
 def test_verify_case_removing_the_cited_source_fails_naming_the_1658_event(small_graph):

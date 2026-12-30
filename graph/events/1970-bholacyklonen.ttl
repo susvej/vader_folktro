@@ -1,0 +1,37 @@
+# Event: The Bhola cyclone (story 6.4). Claims and quotes: row 62 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1970-bholacyklonen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Bholacyklonen"@sv , "The Bhola cyclone"@en ;
+    :hasText "Den 12 november 1970 nådde Bholacyklonen Östpakistan, dagens Bangladesh. Stormfloden sköljde över de låga öarna i Gangesdeltat, och minst 300 000 människor dog, kanske så många som 500 000. Många i Östpakistan ansåg att regeringen i Västpakistan skötte hjälpen dåligt. Missnöjet bidrog till att Awamiförbundet vann en jordskredsseger i valet kort därefter. Året därpå utbröt kriget som ledde till att Bangladesh blev självständigt."@sv ;
+    :hasDate "1970-11-12"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "storm surge"@en , "wind"@en ;
+    dct:source source:wikipedia-bangladesh-liberation-war ,
+        source:wikipedia-1970-bhola-cyclone ;
+    :hasWeatherClaim claim:1970-bholacyklonen-1 .
+
+claim:1970-bholacyklonen-1
+    a :WeatherClaim ;
+    :hasText "Minst 300 000 dog, främst av stormfloden över de låga öarna."@sv ;
+    :quotation "At least 300,000 people died in the storm, possibly as many as 500,000, primarily as a result of the storm surge that flooded much of the low-lying islands of the Ganges Delta."@en ;
+    dct:source source:wikipedia-1970-bhola-cyclone .

@@ -1,0 +1,36 @@
+# Event: Cyclone Tracy (story 6.4). Claims and quotes: row 63 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1974-cyklonen-tracy
+    a :WeatherRelatedEvent ;
+    rdfs:label "Cyklonen Tracy"@sv , "Cyclone Tracy"@en ;
+    :hasText "Julen 1974 ödelade cyklonen Tracy staden Darwin i norra Australien. 66 människor dog, och mer än 70 procent av byggnaderna förstördes, däribland 80 procent av bostadshusen. Staden byggdes sedan upp igen enligt strängare byggregler, anpassade för cykloner."@sv ;
+    :hasDate "1974-12-25"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en , "rain"@en ;
+    dct:source source:wikipedia-cyclone-tracy ;
+    :hasWeatherClaim claim:1974-cyklonen-tracy-1 .
+
+claim:1974-cyklonen-tracy-1
+    a :WeatherClaim ;
+    :hasText "Vinden tilltog och det regnade kraftigt på julafton."@sv ;
+    :quotation "Many residents continued to prepare for Christmas, and many attended Christmas parties despite the increasing winds and heavy rain."@en ;
+    dct:source source:wikipedia-cyclone-tracy .

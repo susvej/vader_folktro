@@ -1,0 +1,42 @@
+# Event: The dust cloud in Iran (story 6.4). Claims and quotes: row 43 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1980-operation-eagle-claw
+    a :WeatherRelatedEvent ;
+    rdfs:label "Dammolnet i Iran"@sv , "The dust cloud in Iran"@en ;
+    :hasText "Den 24 april 1980 försökte USA befria 52 ambassadanställda som hölls fångna i Iran. Helikoptrarna flög in i en haboob, ett nästan ogenomskinligt moln av fint damm. En av dem vände när instrumenten slutade fungera och det inte gick att flyga utan sikt. Befälet rådde president Carter att avbryta. Vid en kollision på marken dog sedan åtta soldater. Carter skyllde senare sitt valnederlag främst på att gisslan inte hade fritagits."@sv ;
+    :hasDate "1980-04-24"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-operation-eagle-claw ;
+    :hasWeatherClaim claim:1980-operation-eagle-claw-1 , claim:1980-operation-eagle-claw-2 .
+
+claim:1980-operation-eagle-claw-1
+    a :WeatherClaim ;
+    :hasText "Helikoptrarna flög in i ett nästan ogenomskinligt moln av fint damm, en haboob."@sv ;
+    :quotation "The remaining helicopters ran into an unexpected weather phenomenon known as a haboob (an enormous, nearly opaque cloud of fine dust)."@en ;
+    dct:source source:wikipedia-operation-eagle-claw .
+
+claim:1980-operation-eagle-claw-2
+    a :WeatherClaim ;
+    :hasText "En helikopter vände i dammet när instrumenten slutade fungera."@sv ;
+    :quotation "Bluebeard 5 flew into the haboob, but abandoned the mission and returned to the Nimitz when electrical problems disabled flight instruments and flying without visual references proved impossible."@en ;
+    dct:source source:wikipedia-operation-eagle-claw .

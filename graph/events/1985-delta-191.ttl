@@ -1,0 +1,42 @@
+# Event: Delta Flight 191 (story 6.4). Claims and quotes: row 45 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1985-delta-191
+    a :WeatherRelatedEvent ;
+    rdfs:label "Fallvinden i Dallas 1985"@sv , "Delta Flight 191"@en ;
+    :hasText "Den 2 augusti 1985 mötte Deltas flight 191 en kraftig fallvind från ett åskmoln under inflygningen till Dallas och störtade. Haveriutredarna ansåg att orsaken var piloternas beslut att flyga genom ett åskväder, i kombination med extrema väderförhållanden. Efteråt krävdes att amerikanska trafikflygplan skulle ha utrustning som varnar för vindskjuvning, plötsliga ändringar i vinden."@sv ;
+    :hasDate "1985-08-02"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en , "rain"@en ;
+    dct:source source:wikipedia-delta-air-lines-flight-191 ;
+    :hasWeatherClaim claim:1985-delta-191-1 , claim:1985-delta-191-2 .
+
+claim:1985-delta-191-1
+    a :WeatherClaim ;
+    :hasText "Planet mötte en kraftig fallvind under inflygningen."@sv ;
+    :quotation "On August 2, 1985, the Lockheed L-1011 TriStar operating Flight 191 encountered a strong microburst while on approach to land at DFW."@en ;
+    dct:source source:wikipedia-delta-air-lines-flight-191 .
+
+claim:1985-delta-191-2
+    a :WeatherClaim ;
+    :hasText "Haveriutredarna pekade på beslutet att flyga genom åskvädret och på extrema väderförhållanden."@sv ;
+    :quotation "After a long investigation, the NTSB deemed the cause of the crash to be attributable to pilot error (for their decision to fly through a thunderstorm), combined with extreme weather phenomena associated with microburst-induced wind shear."@en ;
+    dct:source source:wikipedia-delta-air-lines-flight-191 .

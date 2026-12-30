@@ -1,0 +1,48 @@
+# Event: Air Florida Flight 90 (story 6.4). Claims and quotes: row 44 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1982-air-florida-90
+    a :WeatherRelatedEvent ;
+    rdfs:label "Flygolyckan i Potomac 1982"@sv , "Air Florida Flight 90"@en ;
+    :hasText "Den 13 januari 1982 lyfte Air Floridas flight 90 från Washington i tätt snöfall. Det var långt under noll, snö och is hade samlats på vingarna, och besättningen hade inte slagit på motorernas isskydd. Planet slog i en bro och störtade i den iskalla Potomacfloden. Av de 79 ombord överlevde fem. Även fyra bilister på bron dödades."@sv ;
+    :hasDate "1982-01-13"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "snow"@en , "ice"@en , "cold"@en ;
+    dct:source source:wikipedia-air-florida-flight-90 ;
+    :hasWeatherClaim claim:1982-air-florida-90-1 , claim:1982-air-florida-90-2 , claim:1982-air-florida-90-3 .
+
+claim:1982-air-florida-90-1
+    a :WeatherClaim ;
+    :hasText "Det snöade tätt när planet startade."@sv ;
+    :quotation "Heavy snow was falling during their takeoff roll at 3:59 pm EST."@en ;
+    dct:source source:wikipedia-air-florida-flight-90 .
+
+claim:1982-air-florida-90-2
+    a :WeatherClaim ;
+    :hasText "Snö och is hade samlats på vingarna."@sv ;
+    :quotation "More snow and ice accumulated on the wings during that period"@en ;
+    dct:source source:wikipedia-air-florida-flight-90 .
+
+claim:1982-air-florida-90-3
+    a :WeatherClaim ;
+    :hasText "Motorernas isskydd slogs inte på trots kylan."@sv ;
+    :quotation "Though the outside temperature was well below freezing and snow was falling, the crew did not activate the engine anti-ice systems."@en ;
+    dct:source source:wikipedia-air-florida-flight-90 .

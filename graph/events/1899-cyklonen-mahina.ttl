@@ -1,0 +1,42 @@
+# Event: Cyclone Mahina (story 6.4). Claims and quotes: row 57 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1899-cyklonen-mahina
+    a :WeatherRelatedEvent ;
+    rdfs:label "Cyklonen Mahina"@sv , "Cyclone Mahina"@en ;
+    :hasText "Den 4 mars 1899 drog cyklonen Mahina in över Bathurst Bay på Kap Yorkhalvön i Queensland. Vinden och en väldig stormflod slog sönder pärlfiskeflottan som låg där. Fler än 300 människor dog, de flesta invandrade besättningsmän som inte kom från Europa."@sv ;
+    :hasDate "1899-03-04"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "storm surge"@en , "wind"@en ;
+    dct:source source:wikipedia-cyclone-mahina ;
+    :hasWeatherClaim claim:1899-cyklonen-mahina-1 , claim:1899-cyklonen-mahina-2 .
+
+claim:1899-cyklonen-mahina-1
+    a :WeatherClaim ;
+    :hasText "Vinden och stormfloden dödade fler än 300 människor."@sv ;
+    :quotation "Mahina struck Bathurst Bay, Cape York Peninsula, colonial Queensland, on 4 March 1899, and its winds and enormous storm surge combined to cause the deaths of more than 300 people."@en ;
+    dct:source source:wikipedia-cyclone-mahina .
+
+claim:1899-cyklonen-mahina-2
+    a :WeatherClaim ;
+    :hasText "En stor stormflod förstörde det som fanns kvar av pärlfiskeflottan."@sv ;
+    :quotation "A large storm surge, reportedly 13 metres (43 ft) high, swept across Princess Charlotte Bay and then inland about 5 kilometres (3.1 mi), destroying anything left of the Bathurst Bay pearling fleet and the settlement."@en ;
+    dct:source source:wikipedia-cyclone-mahina .

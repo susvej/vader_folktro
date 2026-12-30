@@ -1,0 +1,42 @@
+# Event: The Black Saturday bushfires (story 6.4). Claims and quotes: row 64 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2009-svarta-lordagen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Skogsbränderna på Svarta lördagen"@sv , "The Black Saturday bushfires"@en ;
+    :hasText "Lördagen den 7 februari 2009 härjade skogsbränder i delstaten Victoria under extremt brandfarligt väder. Flera orter, däribland Melbourne, uppmätte sina högsta temperaturer sedan mätningarna började 1859. 173 människor dog, fler än i någon annan skogsbrand i Australiens historia."@sv ;
+    :hasDate "2009-02-07"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "heat"@en , "drought"@en , "wind"@en ;
+    dct:source source:wikipedia-black-saturday-bushfires ;
+    :hasWeatherClaim claim:2009-svarta-lordagen-1 , claim:2009-svarta-lordagen-2 .
+
+claim:2009-svarta-lordagen-1
+    a :WeatherClaim ;
+    :hasText "Flera orter, däribland Melbourne, fick sina högsta temperaturer sedan 1859."@sv ;
+    :quotation "The February fires commenced on a day when several localities across the state, including Melbourne, recorded their highest temperatures since records began in 1859."@en ;
+    dct:source source:wikipedia-black-saturday-bushfires .
+
+claim:2009-svarta-lordagen-2
+    a :WeatherClaim ;
+    :hasText "Bränderna rasade under extremt brandfarligt väder."@sv ;
+    :quotation "The fires occurred during extreme bushfire weather conditions and resulted in Australia's highest-ever loss of human life from a bushfire, with 173 fatalities."@en ;
+    dct:source source:wikipedia-black-saturday-bushfires .

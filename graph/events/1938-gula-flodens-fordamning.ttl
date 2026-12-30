@@ -1,0 +1,43 @@
+# Event: The breaching of the Yellow River dikes (story 6.4). Claims and quotes: row 60 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1938-gula-flodens-fordamning
+    a :WeatherRelatedEvent ;
+    rdfs:label "Sprängningen av Gula flodens fördämning"@sv , "The breaching of the Yellow River dikes"@en ;
+    :hasText "I juni 1938, under kriget mot Japan, öppnade kinesiska regeringstrupper medvetet Gula flodens fördämning vid Huayuankou för att stoppa den japanska framryckningen. Den 9 juni strömmade vattnet ut. Först rörde det sig långsamt, men när sommarregnen kom spred det sig över landskapet. Japanerna kunde inte ta järnvägsknuten Zhengzhou, men mellan 30 000 och 89 000 civila drunknade, och floden rann i en ny bana till 1947."@sv ;
+    :hasDate "1938-06-09"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "flood"@en , "rain"@en ;
+    dct:source source:wikipedia-1938-yellow-river-flood ,
+        source:disasterhistory-yellow-river ;
+    :hasWeatherClaim claim:1938-gula-flodens-fordamning-1 , claim:1938-gula-flodens-fordamning-2 .
+
+claim:1938-gula-flodens-fordamning-1
+    a :WeatherClaim ;
+    :hasText "Vattnet rörde sig först långsamt, eftersom floden ännu inte svällt av sommarregnen."@sv ;
+    :quotation "IMMEDIATE CONSEQUENCES The river’s turbid waters, not yet swollen by yearly summer rains, moved slowly at first."@en ;
+    dct:source source:disasterhistory-yellow-river .
+
+claim:1938-gula-flodens-fordamning-2
+    a :WeatherClaim ;
+    :hasText "När regnen föll spred sig vattnet över landskapet."@sv ;
+    :quotation "As rains fell and the river cascaded onward, its waters spread across the landscape."@en ;
+    dct:source source:disasterhistory-yellow-river .

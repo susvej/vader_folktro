@@ -1,0 +1,42 @@
+# Event: The 1931 China floods (story 6.4). Claims and quotes: row 59 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1931-oversvamningarna-i-kina
+    a :WeatherRelatedEvent ;
+    rdfs:label "Översvämningarna i Kina 1931"@sv , "The 1931 China floods"@en ;
+    :hasText "Sommaren 1931 drabbades Kina av enorma översvämningar längs floderna Yangtze och Huai. Efter flera års torka hade en hård vinter lämnat stora mängder snö och is i bergen. Den 19 augusti nådde vattnet i Hankou, i dagens Wuhan, sin högsta nivå, 16 meter över det normala. Den 25 augusti spolades fördämningar vid Gaoyousjön bort av vatten som forsade genom Kejsarkanalen. Bara i Gaoyou drunknade 18 000 människor, och året därpå dog 58 000 av svält och sjukdomar."@sv ;
+    :hasDate "1931-08-25"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "flood"@en , "rain"@en , "snow"@en , "storm"@en ;
+    dct:source source:wikipedia-1931-china-floods ;
+    :hasWeatherClaim claim:1931-oversvamningarna-i-kina-1 , claim:1931-oversvamningarna-i-kina-2 .
+
+claim:1931-oversvamningarna-i-kina-1
+    a :WeatherClaim ;
+    :hasText "Vintern 1930–31 var hård och lämnade mycket snö och is i bergen."@sv ;
+    :quotation "The subsequent winter of 1930–31 was particularly harsh, creating large deposits of snow and ice in mountainous areas."@en ;
+    dct:source source:wikipedia-1931-china-floods .
+
+claim:1931-oversvamningarna-i-kina-2
+    a :WeatherClaim ;
+    :hasText "Den 19 augusti stod vattnet i Hankou 16 meter över medelnivån."@sv ;
+    :quotation "The high-water mark recorded on 19 August at Hankou in Wuhan showed water levels 16 m (53 ft) above the average, an average of 1.7 m (5.6 ft) above the Shanghai Bund."@en ;
+    dct:source source:wikipedia-1931-china-floods .

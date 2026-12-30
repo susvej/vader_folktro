@@ -1,0 +1,42 @@
+# Event: The Greensburg tornado (story 6.4). Claims and quotes: row 50 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2007-tornadon-i-greensburg
+    a :WeatherRelatedEvent ;
+    rdfs:label "Tornadon i Greensburg"@sv , "The Greensburg tornado"@en ;
+    :hasText "På kvällen den 4 maj 2007 drog en mycket kraftig tornado fram genom södra Kansas. I den lilla staden Greensburg skadades eller förstördes 95 procent. Återuppbyggnaden blev omfattande, och delstatliga och federala myndigheter samarbetade för att göra Greensburg till en grön stad."@sv ;
+    :hasDate "2007-05-04"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-2007-greensburg-tornado ;
+    :hasWeatherClaim claim:2007-tornadon-i-greensburg-1 , claim:2007-tornadon-i-greensburg-2 .
+
+claim:2007-tornadon-i-greensburg-1
+    a :WeatherClaim ;
+    :hasText "En mycket kraftig tornado drog fram genom södra Kansas."@sv ;
+    :quotation "In the evening hours of Friday, May 4, 2007, amid a severe weather outbreak across the central United States, a massive and violent tornado moved through Kiowa County in southwest Kansas, before impacting the city of Greensburg and causing widespread devastation."@en ;
+    dct:source source:wikipedia-2007-greensburg-tornado .
+
+claim:2007-tornadon-i-greensburg-2
+    a :WeatherClaim ;
+    :hasText "95 procent av Greensburg skadades eller förstördes."@sv ;
+    :quotation "Overall, 95% of Greensburg was damaged or destroyed."@en ;
+    dct:source source:wikipedia-2007-greensburg-tornado .

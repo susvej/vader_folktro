@@ -1,0 +1,43 @@
+# Event: The fall of the Ming dynasty (story 6.4). Claims and quotes: row 54 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1644-mingdynastins-fall
+    a :WeatherRelatedEvent ;
+    rdfs:label "Mingdynastins fall"@sv , "The fall of the Ming dynasty"@en ;
+    :hasText "År 1644 föll Mingdynastin i Kina. Under de sista åren hade riket drabbats av svält, översvämningar, ekonomiskt kaos och uppror. Den 24 april intog en upprorsarmé under Li Zicheng huvudstaden Peking. Därefter tog manchuerna makten. Forskare har hävdat att torka och svält under den så kallade lilla istiden delvis bidrog till dynastins fall."@sv ;
+    :hasDate "1644"^^edtf:EDTF ;
+    :hasDatePrecision precision:year ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "cold"@en , "drought"@en , "harvest failure"@en ;
+    dct:source source:wikipedia-transition-from-ming-to-qing ;
+    :hasWeatherClaim claim:1644-mingdynastins-fall-1 ;
+    :hasClimateContext climatecontext:1644-mingdynastins-fall-little-ice-age .
+
+climatecontext:1644-mingdynastins-fall-little-ice-age
+    a :ClimateContext ;
+    :climatePeriod climateperiod:little-ice-age ;
+    :citedSource source:wikipedia-transition-from-ming-to-qing ;
+    :uncertainty "Källan, engelska Wikipedia, skriver att forskare har hävdat att lilla istidens torka och svält delvis kan ha bidragit till Mingdynastins fall. Den säger inte hur stor del klimatet hade."@sv .
+
+claim:1644-mingdynastins-fall-1
+    a :WeatherClaim ;
+    :hasText "Forskare har hävdat att torka och svält under lilla istiden delvis bidrog till dynastins fall."@sv ;
+    :quotation "Scholars have argued that the fall of the Ming dynasty may have been partially caused by the droughts and famines caused by the Little Ice Age."@en ;
+    dct:source source:wikipedia-transition-from-ming-to-qing .

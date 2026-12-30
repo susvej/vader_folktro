@@ -1,0 +1,36 @@
+# Event: Australia's Black Summer (story 6.4). Claims and quotes: row 65 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2019-2020-den-svarta-sommaren
+    a :WeatherRelatedEvent ;
+    rdfs:label "Australiens svarta sommar"@sv , "Australia's Black Summer"@en ;
+    :hasText "Under brandsäsongen 2019–2020 brann det i stora delar av Australien. Rekordhöga temperaturer och långvarig torka förvärrade bränderna, och i december 2019 utlyste delstaten New South Wales undantagstillstånd. Mer än 24 miljoner hektar brann, över 3 000 byggnader förstördes och 33 människor dödades direkt av bränderna. Uppskattningsvis tre miljarder ryggradsdjur dog eller drevs på flykt."@sv ;
+    :hasDate "2019/2020"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "heat"@en , "drought"@en ;
+    dct:source source:wikipedia-2019%e2%80%9320-australian-bushfire-season ;
+    :hasWeatherClaim claim:2019-2020-den-svarta-sommaren-1 .
+
+claim:2019-2020-den-svarta-sommaren-1
+    a :WeatherClaim ;
+    :hasText "Rekordhöga temperaturer och långvarig torka förvärrade bränderna."@sv ;
+    :quotation "In December 2019 the New South Wales Government declared a state of emergency after record-breaking temperatures and prolonged drought exacerbated the bushfires."@en ;
+    dct:source source:wikipedia-2019%e2%80%9320-australian-bushfire-season .

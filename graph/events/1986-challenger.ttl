@@ -1,0 +1,42 @@
+# Event: The cold and Challenger (story 6.4). Claims and quotes: row 46 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1986-challenger
+    a :WeatherRelatedEvent ;
+    rdfs:label "Kylan och Challenger"@sv , "The cold and Challenger"@en ;
+    :hasText "Den 28 januari 1986 sköts rymdfärjan Challenger upp efter en natt med minusgrader. Kylan hade gjort gummiringarna som tätade startraketernas fogar stela, så att de tätade sämre. Efter 73 sekunder bröts färjan sönder, och alla sju ombord dog. Ingenjörer hade varnat för att skjuta upp i låga temperaturer, men cheferna på Nasa lyssnade inte och förde inte varningarna vidare."@sv ;
+    :hasDate "1986-01-28"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "cold"@en , "frost"@en ;
+    dct:source source:wikipedia-space-shuttle-challenger-disaster ;
+    :hasWeatherClaim claim:1986-challenger-1 , claim:1986-challenger-2 .
+
+claim:1986-challenger-1
+    a :WeatherClaim ;
+    :hasText "Temperaturen väntades falla till omkring 8 minusgrader under natten."@sv ;
+    :quotation "The air temperature was forecast to drop to 18 °F (−8 °C) overnight before rising to 22 °F (−6 °C) at 6:00 a.m. and 26 °F (−3 °C) at the scheduled launch time of 9:38 a.m."@en ;
+    dct:source source:wikipedia-space-shuttle-challenger-disaster .
+
+claim:1986-challenger-2
+    a :WeatherClaim ;
+    :hasText "Rekordkylan gjorde gummiringarna stela så att de tätade sämre."@sv ;
+    :quotation "The record-low temperatures on the morning of the launch had stiffened the rubber O-rings, reducing their ability to seal the joints."@en ;
+    dct:source source:wikipedia-space-shuttle-challenger-disaster .

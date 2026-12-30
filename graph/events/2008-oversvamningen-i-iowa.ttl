@@ -1,0 +1,42 @@
+# Event: The Iowa flood of 2008 (story 6.4). Claims and quotes: row 51 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2008-oversvamningen-i-iowa
+    a :WeatherRelatedEvent ;
+    rdfs:label "Översvämningen i Iowa 2008"@sv , "The Iowa flood of 2008"@en ;
+    :hasText "I juni 2008 svämmade de flesta floderna i östra Iowa över. Vintern hade varit särskilt sträng i delstatens nordöstra del, med ett tjockt snötäcke som på många håll låg kvar till vårregnen kom. Från slutet av april följde häftiga regn, ofta med åska, som mättade marken. Staden Cedar Rapids hörde till dem som drabbades hårdast."@sv ;
+    :hasDate "2008-06"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "flood"@en , "rain"@en , "snow"@en ;
+    dct:source source:wikipedia-iowa-flood-of-2008 ;
+    :hasWeatherClaim claim:2008-oversvamningen-i-iowa-1 , claim:2008-oversvamningen-i-iowa-2 .
+
+claim:2008-oversvamningen-i-iowa-1
+    a :WeatherClaim ;
+    :hasText "Ett tjockt snötäcke låg på många håll kvar till vårregnen."@sv ;
+    :quotation "The conditions that allow a storm to develop there are the conditions that move the storm to Iowa.\" The 2007–2008 winter was particularly severe in northeast Iowa, with a heavy snow cover that persisted in many areas until the early spring rains."@en ;
+    dct:source source:wikipedia-iowa-flood-of-2008 .
+
+claim:2008-oversvamningen-i-iowa-2
+    a :WeatherClaim ;
+    :hasText "Häftiga regn från slutet av april mättade marken."@sv ;
+    :quotation "From the last week in April, the state experienced heavy rain, particularly in the form of thunderstorms, which saturated the soils."@en ;
+    dct:source source:wikipedia-iowa-flood-of-2008 .

@@ -1,0 +1,43 @@
+# Event: The decline of Angkor (story 6.4). Claims and quotes: row 53 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1300-1500-angkors-nedgang
+    a :WeatherRelatedEvent ;
+    rdfs:label "Angkors nedgång"@sv , "The decline of Angkor"@en ;
+    :hasText "Angkor, huvudstaden i Khmerriket i dagens Kambodja, var beroende av ett stort system av kanaler och vattenreservoarer. Årsringar i träd visar att trakten under 1300- och 1400-talen drabbades av årtionden av torka, omväxlande med mycket häftiga monsunregn. Torkan drabbade vattenförsörjningen och jordbruket, och regnen skadade vattenanläggningarna. Klimatet var en av flera orsaker till att staden gick under. År 1431 plundrades Angkor av Ayutthaya, ett rike i dagens Thailand."@sv ;
+    :hasDate "1300/1499"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "rain"@en , "flood"@en ;
+    dct:source source:wikipedia-angkor ,
+        source:buckley-2010-angkor ;
+    :hasWeatherClaim claim:1300-1500-angkors-nedgang-1 , claim:1300-1500-angkors-nedgang-2 .
+
+claim:1300-1500-angkors-nedgang-1
+    a :WeatherClaim ;
+    :hasText "Årtionden av torka och häftiga monsuner bidrog, tillsammans med annat, till Angkors undergång."@sv ;
+    :quotation "The \"hydraulic city\" of Angkor, the capitol of the Khmer Empire in Cambodia, experienced decades-long drought interspersed with intense monsoons in the fourteenth and fifteenth centuries that, in combination with other factors, contributed to its eventual demise."@en ;
+    dct:source source:buckley-2010-angkor .
+
+claim:1300-1500-angkors-nedgang-2
+    a :WeatherClaim ;
+    :hasText "Torkan drabbade vattenförsörjningen och jordbruket, och monsunregnen skadade vattenanläggningarna."@sv ;
+    :quotation "The Angkor droughts were of a duration and severity that would have impacted the sprawling city's water supply and agricultural productivity, while high-magnitude monsoon years damaged its water control infrastructure."@en ;
+    dct:source source:buckley-2010-angkor .

@@ -166,31 +166,31 @@ From 27 October 1948 a poisonous smog lay over Donora, Pennsylvania, for several
 [1948 Donora smog](https://en.wikipedia.org/wiki/1948_Donora_smog)
 
 ### 40. Great Smog of London, 5–9 December 1952
-Cold, still air trapped coal smoke. Thousands died in the following weeks. Britain passed the Clean Air Act in 1956.
+From 5 to 9 December 1952 a thick smog lay over London. Unusually cold weather, a high-pressure system and still air held pollution, mostly from coal fires, over the city until the weather changed. Medical services estimated 4,000 deaths in the following weeks. The event led to new rules, including the Clean Air Act 1956.
 [Great Smog of London](https://en.wikipedia.org/wiki/Great_Smog_of_London)
 
 ### 41. North Sea flood, 31 January – 1 February 1953
-A severe storm and spring tide sent a surge over the coasts of the Netherlands, England and Belgium. Over 2,000 people died, most in the Netherlands, which then built the Delta Works.
+On the night of 31 January 1953 a high spring tide coincided with a severe storm and the North Sea flooded the land. More than 2,000 people died on land and hundreds more at sea; the Netherlands lost 1,836 and went on to build the Delta Works.
 [North Sea flood of 1953](https://en.wikipedia.org/wiki/North_Sea_flood_of_1953)
 
 ### 42. Super Outbreak, 3–4 April 1974
-148 tornadoes struck the US and Canada within about a day, killing over 300 people.
+On 3-4 April 1974 one of the most intense tornado outbreaks on record struck. In 18 hours 148 tornadoes killed 319 people and injured 5,484.
 [1974 Super Outbreak](https://en.wikipedia.org/wiki/1974_Super_Outbreak)
 
 ### 43. Operation Eagle Claw, 24–25 April 1980
-The US attempt to rescue hostages in Iran ran into thick dust clouds; helicopters failed and the mission was called off. A collision on the ground killed eight servicemen. The failure hurt President Carter.
+A dust cloud in the Iranian desert hampered Operation Eagle Claw, the American attempt to free the hostages in April 1980.
 [Operation Eagle Claw](https://en.wikipedia.org/wiki/Operation_Eagle_Claw)
 
 ### 44. Air Florida Flight 90, 13 January 1982
-A plane took off from Washington in a snowstorm with ice on it and without engine anti-ice switched on. It hit a bridge and fell into the Potomac; 78 people died.
+In January 1982 Air Florida Flight 90 crashed into a bridge over the Potomac shortly after take-off in snowy, freezing weather.
 [Air Florida Flight 90](https://en.wikipedia.org/wiki/Air_Florida_Flight_90)
 
 ### 45. Delta Flight 191, 2 August 1985
-A sudden downburst from a thunderstorm brought down the airliner while landing at Dallas. It led to better wind shear warnings.
+On 2 August 1985 Delta Air Lines Flight 191 crashed at Dallas after flying into a microburst.
 [Delta Air Lines Flight 191](https://en.wikipedia.org/wiki/Delta_Air_Lines_Flight_191)
 
 ### 46. Challenger, 28 January 1986
-The shuttle was launched after a freezing night. A rubber seal, stiff from cold, failed, and the craft broke apart; seven died. Engineers had warned.
+Unusually low temperatures on the morning of 28 January 1986 affected the seals of a booster rocket, and Challenger broke apart shortly after launch.
 [Space Shuttle Challenger disaster](https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster)
 
 ### 47. Great Storm, 15–16 October 1987
@@ -198,21 +198,89 @@ A violent storm hit southern England and France, felling some 15 million trees i
 [Great storm of 1987](https://en.wikipedia.org/wiki/Great_storm_of_1987)
 
 ### 48. Chicago heatwave, July 1995
-Several days of extreme heat and humidity killed about 700 people, mostly old and poor people.
+A heat wave struck Chicago in July 1995 and hundreds of people died.
 [1995 Chicago heat wave](https://en.wikipedia.org/wiki/1995_Chicago_heat_wave)
 
 ### 49. Hurricane Katrina, August 2005
-The storm surge broke levees and flooded most of New Orleans. Well over 1,000 people died, and the response was heavily criticised.
+Hurricane Katrina struck the US Gulf Coast in August 2005; levee failures flooded most of New Orleans.
 [Hurricane Katrina](https://en.wikipedia.org/wiki/Hurricane_Katrina)
 
 ### 50. Greensburg tornado, 4 May 2007
-A very powerful tornado destroyed almost the whole Kansas town. It was rebuilt with an emphasis on sustainability.
+On 4 May 2007 a very strong tornado destroyed most of Greensburg, Kansas, which was rebuilt with a focus on sustainability.
 [2007 Greensburg tornado](https://en.wikipedia.org/wiki/2007_Greensburg_tornado)
 
 ### 51. Iowa flood, June 2008
-Heavy rain after a snowy winter caused record flooding; Cedar Rapids was badly hit.
+Heavy rain after a snowy winter brought record floods to Iowa in June 2008; Cedar Rapids was hit hard.
 [Iowa flood of 2008](https://en.wikipedia.org/wiki/Iowa_flood_of_2008)
 
 ### 52. Sweden's drought and fires, summer 2018
 A very warm, dry summer led to large forest fires, the worst in modern Swedish history. The grain harvest was the smallest since 1959, grazing failed, and help with firefighting came from other European countries.
 [2018 Sweden wildfires](https://en.wikipedia.org/wiki/2018_Sweden_wildfires)
+
+### 53. The decline of Angkor, 1300/1499
+Angkor depended on a large system of canals and reservoirs. In the 14th and 15th centuries decades of drought alternated with intense monsoons. Climate was one of several causes of the city's decline. Ayutthaya sacked Angkor in 1431.
+[Angkor](https://en.wikipedia.org/wiki/Angkor)
+[Climate as a contributing factor in the demise of Angkor, Cambodia](https://doi.org/10.1073/pnas.0910827107)
+
+### 54. The fall of the Ming dynasty, 1644
+The Ming dynasty fell in 1644 after years of famine, floods, economic chaos and rebellion. Scholars have argued that droughts and famines of the Little Ice Age were partly to blame.
+[Transition from Ming to Qing](https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing)
+
+### 55. The Great Bengal famine, 1769/1770
+A famine struck Bengal and Bihar in 1769-1770 after the monsoon failed in 1768 and crops failed. About 30 million people were affected and seven to ten million are thought to have died.
+[Great Bengal famine of 1770](https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770)
+
+### 56. The Great Famine in India and China, 1876/1878
+From 1876 to 1878 severe drought, linked among other things to a strong El Niño, brought crop failure and famine to India and northern China. Millions died.
+[Great Famine of 1876–1878](https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878)
+[Northern Chinese Famine of 1876–1879](https://en.wikipedia.org/wiki/Northern_Chinese_Famine_of_1876%E2%80%931879)
+
+### 57. Cyclone Mahina, 1899-03-04
+On 4 March 1899 Cyclone Mahina struck Bathurst Bay in Queensland. Wind and a huge storm surge wrecked the pearling fleet and killed more than 300 people.
+[Cyclone Mahina](https://en.wikipedia.org/wiki/Cyclone_Mahina)
+
+### 58. The Federation Drought, 1895/1902
+From 1895 to 1902 eastern Australia suffered a long drought. 1902 was record dry, livestock starved and the wheat harvest was among the worst.
+[Federation Drought](https://en.wikipedia.org/wiki/Federation_Drought)
+
+### 59. The 1931 China floods, 1931-08-25
+In summer 1931 huge floods struck along the Yangtze and Huai. The water at Hankou peaked on 19 August, and on 25 August dikes near Gaoyou Lake were washed away.
+[1931 China floods](https://en.wikipedia.org/wiki/1931_China_floods)
+
+### 60. The breaching of the Yellow River dikes, 1938-06-09
+In June 1938 Chinese government troops deliberately breached the Yellow River dike at Huayuankou to stop the Japanese advance. Summer rains then spread the water.
+[1938 Yellow River flood](https://en.wikipedia.org/wiki/1938_Yellow_River_flood)
+[Yellow River flood, 1938-47](https://disasterhistory.org/yellow-river-flood-1938-47)
+
+### 61. The Black Friday bushfires, 1939-01-13
+On 13 January 1939 enormous bushfires swept Victoria after extreme heat and years of drought. 71 people died.
+[Black Friday bushfires](https://en.wikipedia.org/wiki/Black_Friday_bushfires)
+
+### 62. The Bhola cyclone, 1970-11-12
+On 12 November 1970 the Bhola cyclone struck East Pakistan; at least 300,000 people died. Discontent with the government's response fed into the election result and the independence of Bangladesh.
+[Bangladesh Liberation War](https://en.wikipedia.org/wiki/Bangladesh_Liberation_War)
+[1970 Bhola cyclone](https://en.wikipedia.org/wiki/1970_Bhola_cyclone)
+
+### 63. Cyclone Tracy, 1974-12-25
+At Christmas 1974 Cyclone Tracy devastated Darwin. 66 people died and more than 70 percent of buildings were destroyed.
+[Cyclone Tracy](https://en.wikipedia.org/wiki/Cyclone_Tracy)
+
+### 64. The Black Saturday bushfires, 2009-02-07
+On 7 February 2009 bushfires swept Victoria in extreme fire weather; 173 people died.
+[Black Saturday bushfires](https://en.wikipedia.org/wiki/Black_Saturday_bushfires)
+
+### 65. Australia's Black Summer, 2019/2020
+In the 2019-2020 season record heat and long drought fed bushfires across much of Australia; more than 24 million hectares burned.
+[2019–20 Australian bushfire season](https://en.wikipedia.org/wiki/2019%E2%80%9320_Australian_bushfire_season)
+
+### 66. The Nepal–Tibet flood of 2026, 2026-08-26
+On 26 August 2026 part of a glacier collapsed into the Lhende valley on the Nepal-Tibet border, causing a deadly flood. Scientists say warming made the collapse more likely but was not necessarily the only cause.
+[2026 Nepal–Tibet floods](https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods)
+[Satellite images show destruction from Nepal-Tibet floods](https://www.aljazeera.com/news/2026/8/27/satellite-images-show-destruction-from-nepal-tibet-floods)
+[Why scientists fear Nepal's disaster is just a glimpse of the carnage climate change could cause](https://www.cbc.ca/news/climate/nepal-tibet-glacier-flood-climate-disaster-9.7323295)
+
+### 67. The Zanzibar cyclone, 1872-04-15
+On 15 April 1872 a tropical cyclone struck Zanzibar, destroying at least two-thirds of the clove and coconut plantations and sinking or wrecking most ships in the harbour.
+[The 1872 Zanzibar hurricane](https://www.pdavis.nl/Storm.htm)
+[Forgotten accounts of tropical cyclones making landfall in Tanzania](https://doi.org/10.1002/wea.3921)
+[Emancipation and Post-emancipation in Zanzibar](https://books.codesria.org/index.php/pub/catalog/download/37/124/286?inline=1)

@@ -1,0 +1,42 @@
+# Event: The Great Bengal famine (story 6.4). Claims and quotes: row 55 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1769-1770-hungersnoden-i-bengalen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Hungersnöden i Bengalen"@sv , "The Great Bengal famine"@en ;
+    :hasText "Åren 1769–1770 drabbades Bengalen och Bihar av en svår hungersnöd. Monsunregnen hade svikit 1768, och skörden slog fel både på hösten 1768 och sommaren 1769. Ungefär 30 miljoner människor berördes, och mellan sju och tio miljoner tros ha dött. Också en smittkoppsepidemi och det brittiska Ostindiska kompaniets styre räknas bland förklaringarna."@sv ;
+    :hasDate "1769/1770"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "harvest failure"@en ;
+    dct:source source:wikipedia-great-bengal-famine-of-1770 ;
+    :hasWeatherClaim claim:1769-1770-hungersnoden-i-bengalen-1 , claim:1769-1770-hungersnoden-i-bengalen-2 .
+
+claim:1769-1770-hungersnoden-i-bengalen-1
+    a :WeatherClaim ;
+    :hasText "Monsunregnen svek i Bengalen och Bihar 1768."@sv ;
+    :quotation "A failure of monsoon in Bengal and Bihar had led to partial shortfall of produce in 1768; market prices were higher than usual in early 1769."@en ;
+    dct:source source:wikipedia-great-bengal-famine-of-1770 .
+
+claim:1769-1770-hungersnoden-i-bengalen-2
+    a :WeatherClaim ;
+    :hasText "Skörden slog fel hösten 1768 och sommaren 1769."@sv ;
+    :quotation "Crop failure in autumn 1768 and summer 1769 and an accompanying smallpox epidemic were thought to be the manifest reasons for the famine."@en ;
+    dct:source source:wikipedia-great-bengal-famine-of-1770 .

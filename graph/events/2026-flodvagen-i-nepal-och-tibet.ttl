@@ -1,0 +1,44 @@
+# Event: The Nepal–Tibet flood of 2026 (story 6.4). Claims and quotes: row 66 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2026-flodvagen-i-nepal-och-tibet
+    a :WeatherRelatedEvent ;
+    rdfs:label "Glaciärraset och flodvågen i Nepal och Tibet"@sv , "The Nepal–Tibet flood of 2026"@en ;
+    :hasText "Den 26 augusti 2026 rasade en del av en glaciär ned i dalen Lhende på gränsen mellan Tibet och Nepal. Is, sten och vatten forsade ned längs floderna och förstörde bosättningar, broar och gränsstationen Gyirong, en viktig handelsväg mellan länderna. Fler än tusen människor dog eller saknades. Forskare menar att uppvärmningen av klimatet gjorde raset mer sannolikt, men inte att den var den enda orsaken."@sv ;
+    :hasDate "2026-08-26"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "flood"@en , "heat"@en ;
+    dct:source source:wikipedia-2026-nepal%e2%80%93tibet-floods ,
+        source:aljazeera-nepal-tibet-2026 ,
+        source:cbc-nepal-tibet-2026 ;
+    :hasWeatherClaim claim:2026-flodvagen-i-nepal-och-tibet-1 , claim:2026-flodvagen-i-nepal-och-tibet-2 .
+
+claim:2026-flodvagen-i-nepal-och-tibet-1
+    a :WeatherClaim ;
+    :hasText "Katastrofforskare säger att klimatförändringen gjorde raset mer sannolikt."@sv ;
+    :quotation "Disaster scientists say human-caused climate change made the collapse all the more likely. (Rajesh Kumar Singh/The Associated Press) By Nick Logan · CBC News Aug. 29, 2026 Geoscientist Jakob Steiner says it looks like \"someone took a knife,\" cut a 1,300-metre-wide chunk from the lower part of a glacier on Nepal's Himalayas and \"dropped it off the mountain cliff.\" The researcher at the University of Graz in Austria says the \"blast\" of ice, rock and sediment that came crashing down 1.2 km, from a height of 5,000 metres above sea level, temporarily dammed the river below and created a lake."@en ;
+    dct:source source:cbc-nepal-tibet-2026 .
+
+claim:2026-flodvagen-i-nepal-och-tibet-2
+    a :WeatherClaim ;
+    :hasText "Vissa klimatforskare varnar för att förtidigt peka ut uppvärmningen som den enda orsaken."@sv ;
+    :quotation "\"They are proven right every year, again and again.\" Some climate scientists are cautious about prematurely linking human caused-climate change as the sole trigger of this specific collapse."@en ;
+    dct:source source:cbc-nepal-tibet-2026 .

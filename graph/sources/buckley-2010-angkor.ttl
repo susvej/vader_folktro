@@ -1,0 +1,34 @@
+# Source: Buckley m.fl. 2010, PNAS: klimatet och Angkors undergång (story 6.4).
+#
+# Tier: T1, peer-reviewed article, abstract read.
+# Confirmed by the owner, 2026-12-30.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+source:buckley-2010-angkor
+    a :Source ;
+    rdfs:label "Buckley m.fl. 2010, PNAS: klimatet och Angkors undergång"@sv ;
+    :hasTitle "Climate as a contributing factor in the demise of Angkor, Cambodia"@en ;
+    :hasEdition "PNAS 2010, abstract"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:buckley ;
+    dct:source <https://doi.org/10.1073/pnas.0910827107> ;
+    :accessedOn "2026-12-29"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:buckley
+    a prov:Agent ;
+    rdfs:label "Brendan M. Buckley et al."@en .

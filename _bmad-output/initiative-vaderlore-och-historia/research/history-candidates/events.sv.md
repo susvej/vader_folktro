@@ -166,31 +166,31 @@ Från den 27 oktober 1948 låg en giftig smog i flera dagar över bruksorten Don
 [Smogen i Donora (på engelska)](https://en.wikipedia.org/wiki/1948_Donora_smog)
 
 ### 40. Den stora smogen i London, 5–9 december 1952
-Kall, stillastående luft höll kvar koleldningens rök. Tusentals dog under de följande veckorna. Storbritannien antog en lag om ren luft 1956.
+Den 5–9 december 1952 låg en tjock smog över London. Ovanligt kallt väder, ett högtryck och vindstilla samlade föroreningarna, mest från koleldning, i ett lager över staden. Smogen skingrades snabbt när vädret slog om. Under veckorna därefter räknade sjukvården med att dimman hade dödat 4 000 människor. Händelsen ledde till nya regler, bland annat en lag om ren luft 1956.
 [Londonsmogen 1952 (på engelska)](https://en.wikipedia.org/wiki/Great_Smog_of_London)
 
 ### 41. Nordsjöfloden, 31 januari–1 februari 1953
-En svår storm och springflod drev havet in över kusterna i Nederländerna, England och Belgien. Över 2 000 människor dog, de flesta i Nederländerna, som därefter byggde Deltaverken.
+Natten mellan den 31 januari och den 1 februari 1953 sammanföll en hög springflod med en svår storm, och Nordsjön trängde in över land. Mer än 2 000 människor dog på land, och hundratals till till sjöss. Värst drabbades Nederländerna, med 1 836 döda. Där beslutade regeringen att bygga ett omfattande system av översvämningsskydd, Deltaverken, som började uppföras på 1960-talet.
 [Nordsjöfloden 1953](https://sv.wikipedia.org/wiki/Stormfloden_i_Nordsj%C3%B6n_1953)
 
 ### 42. Superutbrottet av tornador, 3–4 april 1974
-148 tornador drabbade USA och Kanada inom ungefär ett dygn och dödade över 300 människor.
+Den 3–4 april 1974 inträffade ett av de häftigaste tornadoutbrott man känner till. Under 18 timmar avlöste tornadorna varandra nästan utan uppehåll. Sammanlagt 148 tornador dödade 319 människor och skadade 5 484.
 [Superutbrottet 1974 (på engelska)](https://en.wikipedia.org/wiki/1974_Super_Outbreak)
 
 ### 43. Operation Eagle Claw, 24–25 april 1980
-USA:s försök att befria gisslan i Iran råkade in i täta dammoln; helikoptrar slogs ut och uppdraget avbröts. En kollision på marken dödade åtta soldater. Misslyckandet skadade president Carter.
+Den 24 april 1980 försökte USA befria 52 ambassadanställda som hölls fångna i Iran. Helikoptrarna flög in i en haboob, ett nästan ogenomskinligt moln av fint damm. En av dem vände när instrumenten slutade fungera och det inte gick att flyga utan sikt. Befälet rådde president Carter att avbryta. Vid en kollision på marken dog sedan åtta soldater. Carter skyllde senare sitt valnederlag främst på att gisslan inte hade fritagits.
 [Operation Eagle Claw](https://sv.wikipedia.org/wiki/Operation_Eagle_Claw)
 
 ### 44. Air Floridas flight 90, 13 januari 1982
-Ett plan lyfte från Washington i snöstorm, med is på vingarna och motorernas avisning avstängd. Det slog i en bro och störtade i Potomac; 78 människor dog.
+Den 13 januari 1982 lyfte Air Floridas flight 90 från Washington i tätt snöfall. Det var långt under noll, snö och is hade samlats på vingarna, och besättningen hade inte slagit på motorernas isskydd. Planet slog i en bro och störtade i den iskalla Potomacfloden. Av de 79 ombord överlevde fem. Även fyra bilister på bron dödades.
 [Air Floridas flight 90](https://sv.wikipedia.org/wiki/Air_Florida_Flight_90)
 
 ### 45. Deltas flight 191, 2 augusti 1985
-En plötslig, kraftig fallvind från ett åskmoln fick trafikplanet att störta vid landningen i Dallas. Olyckan ledde till bättre varningar för vindskjuvning.
+Den 2 augusti 1985 mötte Deltas flight 191 en kraftig fallvind från ett åskmoln under inflygningen till Dallas och störtade. Haveriutredarna ansåg att orsaken var piloternas beslut att flyga genom ett åskväder, i kombination med extrema väderförhållanden. Efteråt krävdes att amerikanska trafikflygplan skulle ha utrustning som varnar för vindskjuvning, plötsliga ändringar i vinden.
 [Deltas flight 191 (på engelska)](https://en.wikipedia.org/wiki/Delta_Air_Lines_Flight_191)
 
 ### 46. Challenger, 28 januari 1986
-Rymdfärjan sköts upp efter en natt med minusgrader. En gummitätning som stelnat i kylan gav efter, farkosten bröts sönder och sju människor dog. Ingenjörer hade varnat.
+Den 28 januari 1986 sköts rymdfärjan Challenger upp efter en natt med minusgrader. Kylan hade gjort gummiringarna som tätade startraketernas fogar stela, så att de tätade sämre. Efter 73 sekunder bröts färjan sönder, och alla sju ombord dog. Ingenjörer hade varnat för att skjuta upp i låga temperaturer, men cheferna på Nasa lyssnade inte och förde inte varningarna vidare.
 [Challengerolyckan (på engelska)](https://en.wikipedia.org/wiki/Space_Shuttle_Challenger_disaster)
 
 ### 47. Den stora stormen, 15–16 oktober 1987
@@ -198,21 +198,89 @@ Natten mellan den 15 och 16 oktober 1987 drog en våldsam storm in över England
 [Stormen 1987](https://sv.wikipedia.org/wiki/Stora_stormen_i_V%C3%A4steuropa_1987)
 
 ### 48. Värmeböljan i Chicago, juli 1995
-Flera dagar med extrem hetta och fukt dödade omkring 700 människor, mest äldre och fattiga.
+I juli 1995 drabbades Chicago av en värmebölja med hög luftfuktighet. Under fem dagar dog 739 människor till följd av hettan. De flesta var äldre och fattiga, som saknade luftkonditionering eller inte hade råd att använda den.
 [Värmeböljan i Chicago 1995 (på engelska)](https://en.wikipedia.org/wiki/1995_Chicago_heat_wave)
 
 ### 49. Orkanen Katrina, augusti 2005
-Stormfloden bröt igenom vallarna och satte större delen av New Orleans under vatten. Långt över 1 000 människor dog, och räddningsinsatsen fick skarp kritik.
+I slutet av augusti 2005 drabbade orkanen Katrina sydöstra USA och särskilt New Orleans. Stormfloden orsakade mer än 50 brott i de vallar som federala myndigheter byggt för att skydda staden, och omkring 80 procent av staden översvämmades. Orkanen dödade 1 392 människor. Inom några dagar efter att den nått land började en debatt om hur myndigheterna hade förberett sig och agerat.
 [Orkanen Katrina](https://sv.wikipedia.org/wiki/Orkanen_Katrina)
 
 ### 50. Tornadon i Greensburg, 4 maj 2007
-En mycket kraftig tornado förstörde nästan hela den lilla staden i Kansas. Den byggdes upp igen med inriktning på hållbarhet.
+På kvällen den 4 maj 2007 drog en mycket kraftig tornado fram genom södra Kansas. I den lilla staden Greensburg skadades eller förstördes 95 procent. Återuppbyggnaden blev omfattande, och delstatliga och federala myndigheter samarbetade för att göra Greensburg till en grön stad.
 [Tornadon i Greensburg (på engelska)](https://en.wikipedia.org/wiki/2007_Greensburg_tornado)
 
 ### 51. Översvämningen i Iowa, juni 2008
-Häftigt regn efter en snörik vinter gav rekordstora översvämningar; staden Cedar Rapids drabbades hårt.
+I juni 2008 svämmade de flesta floderna i östra Iowa över. Vintern hade varit särskilt sträng i delstatens nordöstra del, med ett tjockt snötäcke som på många håll låg kvar till vårregnen kom. Från slutet av april följde häftiga regn, ofta med åska, som mättade marken. Staden Cedar Rapids hörde till dem som drabbades hårdast.
 [Översvämningen i Iowa 2008 (på engelska)](https://en.wikipedia.org/wiki/Iowa_flood_of_2008)
 
 ### 52. Torkan och skogsbränderna i Sverige, sommaren 2018
 Sommaren 2018 var ovanligt varm och torr i Sverige. Många bränder, främst skogsbränder, härjade i stora delar av landet, enligt Myndigheten för samhällsskydd och beredskap de allvarligaste i modern tid. Sverige bad grannländerna och EU om hjälp. Torkan slog också hårt mot jordbruket. Spannmålsskörden blev 45 procent mindre än året före, den minsta sedan 1959, och bristen på bete gjorde att vinterfodret fick börja användas redan på sommaren.
 [Skogsbränderna i Sverige 2018](https://sv.wikipedia.org/wiki/Skogsbr%C3%A4nderna_i_Sverige_2018)
+
+### 53. Angkors nedgång, 1300/1499
+Angkor, huvudstaden i Khmerriket i dagens Kambodja, var beroende av ett stort system av kanaler och vattenreservoarer. Årsringar i träd visar att trakten under 1300- och 1400-talen drabbades av årtionden av torka, omväxlande med mycket häftiga monsunregn. Torkan drabbade vattenförsörjningen och jordbruket, och regnen skadade vattenanläggningarna. Klimatet var en av flera orsaker till att staden gick under. År 1431 plundrades Angkor av Ayutthaya, ett rike i dagens Thailand.
+[Angkor](https://en.wikipedia.org/wiki/Angkor)
+[Climate as a contributing factor in the demise of Angkor, Cambodia](https://doi.org/10.1073/pnas.0910827107)
+
+### 54. Mingdynastins fall, 1644
+År 1644 föll Mingdynastin i Kina. Under de sista åren hade riket drabbats av svält, översvämningar, ekonomiskt kaos och uppror. Den 24 april intog en upprorsarmé under Li Zicheng huvudstaden Peking. Därefter tog manchuerna makten. Forskare har hävdat att torka och svält under den så kallade lilla istiden delvis bidrog till dynastins fall.
+[Transition from Ming to Qing](https://en.wikipedia.org/wiki/Transition_from_Ming_to_Qing)
+
+### 55. Hungersnöden i Bengalen, 1769/1770
+Åren 1769–1770 drabbades Bengalen och Bihar av en svår hungersnöd. Monsunregnen hade svikit 1768, och skörden slog fel både på hösten 1768 och sommaren 1769. Ungefär 30 miljoner människor berördes, och mellan sju och tio miljoner tros ha dött. Också en smittkoppsepidemi och det brittiska Ostindiska kompaniets styre räknas bland förklaringarna.
+[Great Bengal famine of 1770](https://en.wikipedia.org/wiki/Great_Bengal_famine_of_1770)
+
+### 56. Den stora svälten i Indien och Kina, 1876/1878
+Åren 1876–1878 ledde svår torka till missväxt och svält i både Indien och norra Kina. Torkan hängde bland annat samman med ett ovanligt starkt inslag av väderfenomenet El Niño. I Indien började det med missväxt på Deccanplatån, och uppskattningsvis 5,6 till 9,6 miljoner människor dog. I Kina dog mellan 9,5 och 13 miljoner, flest i provinsen Shanxi.
+[Great Famine of 1876–1878](https://en.wikipedia.org/wiki/Great_Famine_of_1876%E2%80%931878)
+[Northern Chinese Famine of 1876–1879](https://en.wikipedia.org/wiki/Northern_Chinese_Famine_of_1876%E2%80%931879)
+
+### 57. Cyklonen Mahina, 1899-03-04
+Den 4 mars 1899 drog cyklonen Mahina in över Bathurst Bay på Kap Yorkhalvön i Queensland. Vinden och en väldig stormflod slog sönder pärlfiskeflottan som låg där. Fler än 300 människor dog, de flesta invandrade besättningsmän som inte kom från Europa.
+[Cyclone Mahina](https://en.wikipedia.org/wiki/Cyclone_Mahina)
+
+### 58. Federationstorkan i Australien, 1895/1902
+Från 1895 till 1902 drabbades östra Australien av en lång torka, som fått namn efter att den inträffade kring 1901, när den australiska federationen bildades. År 1902 blev rekordtorrt. Får och nötkreatur svalt, och enligt vissa uppskattningar gick hälften av alla får förlorade. Veteskörden blev en av de sämsta någonsin.
+[Federation Drought](https://en.wikipedia.org/wiki/Federation_Drought)
+
+### 59. Översvämningarna i Kina 1931, 1931-08-25
+Sommaren 1931 drabbades Kina av enorma översvämningar längs floderna Yangtze och Huai. Efter flera års torka hade en hård vinter lämnat stora mängder snö och is i bergen. Den 19 augusti nådde vattnet i Hankou, i dagens Wuhan, sin högsta nivå, 16 meter över det normala. Den 25 augusti spolades fördämningar vid Gaoyousjön bort av vatten som forsade genom Kejsarkanalen. Bara i Gaoyou drunknade 18 000 människor, och året därpå dog 58 000 av svält och sjukdomar.
+[1931 China floods](https://en.wikipedia.org/wiki/1931_China_floods)
+
+### 60. Sprängningen av Gula flodens fördämning, 1938-06-09
+I juni 1938, under kriget mot Japan, öppnade kinesiska regeringstrupper medvetet Gula flodens fördämning vid Huayuankou för att stoppa den japanska framryckningen. Den 9 juni strömmade vattnet ut. Först rörde det sig långsamt, men när sommarregnen kom spred det sig över landskapet. Japanerna kunde inte ta järnvägsknuten Zhengzhou, men mellan 30 000 och 89 000 civila drunknade, och floden rann i en ny bana till 1947.
+[1938 Yellow River flood](https://en.wikipedia.org/wiki/1938_Yellow_River_flood)
+[Yellow River flood, 1938-47](https://disasterhistory.org/yellow-river-flood-1938-47)
+
+### 61. Skogsbränderna på Svarta fredagen, 1939-01-13
+Fredagen den 13 januari 1939 härjade väldiga skogs- och gräsbränder i delstaten Victoria i Australien. Säsongen hade förvärrats av extrem hetta efter flera torra år. Nästan 2 miljoner hektar brann i Victoria, 71 människor dog och flera orter utplånades. Delstatens regering tillsatte en undersökningskommission, som ledde till stora förändringar i skogsskötseln.
+[Black Friday bushfires](https://en.wikipedia.org/wiki/Black_Friday_bushfires)
+
+### 62. Bholacyklonen, 1970-11-12
+Den 12 november 1970 nådde Bholacyklonen Östpakistan, dagens Bangladesh. Stormfloden sköljde över de låga öarna i Gangesdeltat, och minst 300 000 människor dog, kanske så många som 500 000. Många i Östpakistan ansåg att regeringen i Västpakistan skötte hjälpen dåligt. Missnöjet bidrog till att Awamiförbundet vann en jordskredsseger i valet kort därefter. Året därpå utbröt kriget som ledde till att Bangladesh blev självständigt.
+[Bangladesh Liberation War](https://en.wikipedia.org/wiki/Bangladesh_Liberation_War)
+[1970 Bhola cyclone](https://en.wikipedia.org/wiki/1970_Bhola_cyclone)
+
+### 63. Cyklonen Tracy, 1974-12-25
+Julen 1974 ödelade cyklonen Tracy staden Darwin i norra Australien. 66 människor dog, och mer än 70 procent av byggnaderna förstördes, däribland 80 procent av bostadshusen. Staden byggdes sedan upp igen enligt strängare byggregler, anpassade för cykloner.
+[Cyclone Tracy](https://en.wikipedia.org/wiki/Cyclone_Tracy)
+
+### 64. Skogsbränderna på Svarta lördagen, 2009-02-07
+Lördagen den 7 februari 2009 härjade skogsbränder i delstaten Victoria under extremt brandfarligt väder. Flera orter, däribland Melbourne, uppmätte sina högsta temperaturer sedan mätningarna började 1859. 173 människor dog, fler än i någon annan skogsbrand i Australiens historia.
+[Black Saturday bushfires](https://en.wikipedia.org/wiki/Black_Saturday_bushfires)
+
+### 65. Australiens svarta sommar, 2019/2020
+Under brandsäsongen 2019–2020 brann det i stora delar av Australien. Rekordhöga temperaturer och långvarig torka förvärrade bränderna, och i december 2019 utlyste delstaten New South Wales undantagstillstånd. Mer än 24 miljoner hektar brann, över 3 000 byggnader förstördes och 33 människor dödades direkt av bränderna. Uppskattningsvis tre miljarder ryggradsdjur dog eller drevs på flykt.
+[2019–20 Australian bushfire season](https://en.wikipedia.org/wiki/2019%E2%80%9320_Australian_bushfire_season)
+
+### 66. Glaciärraset och flodvågen i Nepal och Tibet, 2026-08-26
+Den 26 augusti 2026 rasade en del av en glaciär ned i dalen Lhende på gränsen mellan Tibet och Nepal. Is, sten och vatten forsade ned längs floderna och förstörde bosättningar, broar och gränsstationen Gyirong, en viktig handelsväg mellan länderna. Fler än tusen människor dog eller saknades. Forskare menar att uppvärmningen av klimatet gjorde raset mer sannolikt, men inte att den var den enda orsaken.
+[2026 Nepal–Tibet floods](https://en.wikipedia.org/wiki/2026_Nepal%E2%80%93Tibet_floods)
+[Satellite images show destruction from Nepal-Tibet floods](https://www.aljazeera.com/news/2026/8/27/satellite-images-show-destruction-from-nepal-tibet-floods)
+[Why scientists fear Nepal's disaster is just a glimpse of the carnage climate change could cause](https://www.cbc.ca/news/climate/nepal-tibet-glacier-flood-climate-disaster-9.7323295)
+
+### 67. Zanzibarcyklonen, 1872-04-15
+Den 15 april 1872 drabbades Zanzibar av en tropisk cyklon, på en ö som ligger norr om cyklonernas vanliga område. Minst två tredjedelar av nejlik- och kokosodlingarna förstördes, och eftersom nya träd dröjer flera år med att bära frukt blev förlusten svår. Nästan alla fartyg i hamnen sänktes eller drevs i land, liksom omkring 150 arabiska och indiska båtar, och sultanens flotta fick stora skador. Efter stormen planterades fler nejlikträd på grannön Pemba.
+[The 1872 Zanzibar hurricane](https://www.pdavis.nl/Storm.htm)
+[Forgotten accounts of tropical cyclones making landfall in Tanzania](https://doi.org/10.1002/wea.3921)
+[Emancipation and Post-emancipation in Zanzibar](https://books.codesria.org/index.php/pub/catalog/download/37/124/286?inline=1)

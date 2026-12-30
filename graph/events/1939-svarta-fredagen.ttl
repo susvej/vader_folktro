@@ -1,0 +1,36 @@
+# Event: The Black Friday bushfires (story 6.4). Claims and quotes: row 61 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1939-svarta-fredagen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Skogsbränderna på Svarta fredagen"@sv , "The Black Friday bushfires"@en ;
+    :hasText "Fredagen den 13 januari 1939 härjade väldiga skogs- och gräsbränder i delstaten Victoria i Australien. Säsongen hade förvärrats av extrem hetta efter flera torra år. Nästan 2 miljoner hektar brann i Victoria, 71 människor dog och flera orter utplånades. Delstatens regering tillsatte en undersökningskommission, som ledde till stora förändringar i skogsskötseln."@sv ;
+    :hasDate "1939-01-13"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "heat"@en , "drought"@en , "wind"@en ;
+    dct:source source:wikipedia-black-friday-bushfires ;
+    :hasWeatherClaim claim:1939-svarta-fredagen-1 .
+
+claim:1939-svarta-fredagen-1
+    a :WeatherClaim ;
+    :hasText "Bränderna förvärrades av extrem hetta efter flera års torka."@sv ;
+    :quotation "However, the 1938-9 bushfire season was exacerbated by a period of extreme heat, following several years of drought."@en ;
+    dct:source source:wikipedia-black-friday-bushfires .

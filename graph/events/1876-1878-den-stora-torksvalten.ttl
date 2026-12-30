@@ -1,0 +1,49 @@
+# Event: The Great Famine in India and China (story 6.4). Claims and quotes: row 56 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1876-1878-den-stora-torksvalten
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora svälten i Indien och Kina"@sv , "The Great Famine in India and China"@en ;
+    :hasText "Åren 1876–1878 ledde svår torka till missväxt och svält i både Indien och norra Kina. Torkan hängde bland annat samman med ett ovanligt starkt inslag av väderfenomenet El Niño. I Indien började det med missväxt på Deccanplatån, och uppskattningsvis 5,6 till 9,6 miljoner människor dog. I Kina dog mellan 9,5 och 13 miljoner, flest i provinsen Shanxi."@sv ;
+    :hasDate "1876/1878"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "harvest failure"@en ;
+    dct:source source:wikipedia-great-famine-of-1876%e2%80%931878 ,
+        source:wikipedia-northern-chinese-famine-of-1876%e2%80%931879 ;
+    :hasWeatherClaim claim:1876-1878-den-stora-torksvalten-1 , claim:1876-1878-den-stora-torksvalten-2 , claim:1876-1878-den-stora-torksvalten-3 .
+
+claim:1876-1878-den-stora-torksvalten-1
+    a :WeatherClaim ;
+    :hasText "En intensiv torka gav missväxt på Deccanplatån 1876."@sv ;
+    :quotation "It began in 1876 after an intense drought resulted in crop failure in the Deccan Plateau."@en ;
+    dct:source source:wikipedia-great-famine-of-1876%e2%80%931878 .
+
+claim:1876-1878-den-stora-torksvalten-2
+    a :WeatherClaim ;
+    :hasText "Torkan i Indien och Kina hängde samman med El Niño och förhållanden i Indiska oceanen."@sv ;
+    :quotation "This was part of a larger pattern of drought and crop failure across India, China, South America and parts of Africa caused by an interplay between the 1877–1878 El Niño and an active Indian Ocean Dipole that led to between 19 and 50 million deaths."@en ;
+    dct:source source:wikipedia-great-famine-of-1876%e2%80%931878 .
+
+claim:1876-1878-den-stora-torksvalten-3
+    a :WeatherClaim ;
+    :hasText "Också i norra Kina gav torkan missväxt och svält."@sv ;
+    :quotation "The Northern Chinese Famine of 1876–1879 (Chinese: 丁戊奇荒), also known as the Dingwu Famine, was marked by drought-induced crop failures and subsequent widespread starvation."@en ;
+    dct:source source:wikipedia-northern-chinese-famine-of-1876%e2%80%931879 .

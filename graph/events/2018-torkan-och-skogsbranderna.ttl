@@ -3,6 +3,8 @@
 
 @prefix :               <https://example.org/vaderlore/> .
 @prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
 @prefix source:         <https://example.org/vaderlore/source/> .
 @prefix agent:          <https://example.org/vaderlore/agent/> .
 @prefix claim:          <https://example.org/vaderlore/weather-claim/> .

@@ -1,0 +1,36 @@
+# Event: The North Sea flood of 1953 (story 6.4). Claims and quotes: row 41 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1953-nordsjofloden
+    a :WeatherRelatedEvent ;
+    rdfs:label "Nordsjöfloden 1953"@sv , "The North Sea flood of 1953"@en ;
+    :hasText "Natten mellan den 31 januari och den 1 februari 1953 sammanföll en hög springflod med en svår storm, och Nordsjön trängde in över land. Mer än 2 000 människor dog på land, och hundratals till till sjöss. Värst drabbades Nederländerna, med 1 836 döda. Där beslutade regeringen att bygga ett omfattande system av översvämningsskydd, Deltaverken, som började uppföras på 1960-talet."@sv ;
+    :hasDate "1953-01-31"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "storm surge"@en , "flood"@en ;
+    dct:source source:wikipedia-north-sea-flood-of-1953 ;
+    :hasWeatherClaim claim:1953-nordsjofloden-1 .
+
+claim:1953-nordsjofloden-1
+    a :WeatherClaim ;
+    :hasText "En hög springflod och en svår storm gav en stormflod i Nordsjön."@sv ;
+    :quotation "A combination of a high spring tide and a severe European windstorm caused a storm tide of the North Sea."@en ;
+    dct:source source:wikipedia-north-sea-flood-of-1953 .

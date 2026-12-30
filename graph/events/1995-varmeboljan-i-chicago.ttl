@@ -1,0 +1,42 @@
+# Event: The 1995 Chicago heat wave (story 6.4). Claims and quotes: row 48 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1995-varmeboljan-i-chicago
+    a :WeatherRelatedEvent ;
+    rdfs:label "Värmeböljan i Chicago 1995"@sv , "The 1995 Chicago heat wave"@en ;
+    :hasText "I juli 1995 drabbades Chicago av en värmebölja med hög luftfuktighet. Under fem dagar dog 739 människor till följd av hettan. De flesta var äldre och fattiga, som saknade luftkonditionering eller inte hade råd att använda den."@sv ;
+    :hasDate "1995-07"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "heat"@en ;
+    dct:source source:wikipedia-1995-chicago-heat-wave ;
+    :hasWeatherClaim claim:1995-varmeboljan-i-chicago-1 , claim:1995-varmeboljan-i-chicago-2 .
+
+claim:1995-varmeboljan-i-chicago-1
+    a :WeatherClaim ;
+    :hasText "739 människor dog av hettan under fem dagar."@sv ;
+    :quotation "The July 1995 Chicago heat wave led to 739 heat-related deaths in Chicago over a period of five days."@en ;
+    dct:source source:wikipedia-1995-chicago-heat-wave .
+
+claim:1995-varmeboljan-i-chicago-2
+    a :WeatherClaim ;
+    :hasText "Den höga luftfuktigheten gjorde hettan betydligt värre."@sv ;
+    :quotation "The humidity made a large difference for the heat in this heat wave when compared to the majority of those of the 1930s, 1954–56, 1976–78, and 1988, which were powered by extremely hot, dry, bare soil and/or air masses which had originated in the desert Southwest."@en ;
+    dct:source source:wikipedia-1995-chicago-heat-wave .

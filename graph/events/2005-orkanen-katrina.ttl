@@ -1,0 +1,42 @@
+# Event: Hurricane Katrina (story 6.4). Claims and quotes: row 49 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix climatecontext: <https://example.org/vaderlore/climate-context/> .
+@prefix climateperiod:  <https://example.org/vaderlore/climate-period/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:2005-orkanen-katrina
+    a :WeatherRelatedEvent ;
+    rdfs:label "Orkanen Katrina"@sv , "Hurricane Katrina"@en ;
+    :hasText "I slutet av augusti 2005 drabbade orkanen Katrina sydöstra USA och särskilt New Orleans. Stormfloden orsakade mer än 50 brott i de vallar som federala myndigheter byggt för att skydda staden, och omkring 80 procent av staden översvämmades. Orkanen dödade 1 392 människor. Inom några dagar efter att den nått land började en debatt om hur myndigheterna hade förberett sig och agerat."@sv ;
+    :hasDate "2005-08-29"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:instrumental , evidence:documentary ;
+    :hasTopic "storm"@en , "storm surge"@en , "flood"@en ;
+    dct:source source:wikipedia-hurricane-katrina ;
+    :hasWeatherClaim claim:2005-orkanen-katrina-1 , claim:2005-orkanen-katrina-2 .
+
+claim:2005-orkanen-katrina-1
+    a :WeatherClaim ;
+    :hasText "Stormfloden gav mer än 50 brott i vallarna runt New Orleans."@sv ;
+    :quotation "Katrina's storm surge caused more than 50 levee breaches in the federally built levee system protecting metro New Orleans."@en ;
+    dct:source source:wikipedia-hurricane-katrina .
+
+claim:2005-orkanen-katrina-2
+    a :WeatherClaim ;
+    :hasText "Omkring 80 procent av staden översvämmades."@sv ;
+    :quotation "Surge and waves pushed against or overtopped the region's flood protection, causing more than 50 breaches, and approximately 80% of the city was flooded."@en ;
+    dct:source source:wikipedia-hurricane-katrina .

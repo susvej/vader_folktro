@@ -1,0 +1,34 @@
+# Source: CODESRIA: bokkapitel om Zanzibar efter slaveriet (story 6.4).
+#
+# Tier: T2, academic publisher's book.
+# Confirmed by the owner, 2026-12-30.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+source:codesria-zanzibar-slavery
+    a :Source ;
+    rdfs:label "CODESRIA: bokkapitel om Zanzibar efter slaveriet"@sv ;
+    :hasTitle "Emancipation and Post-emancipation in Zanzibar"@en ;
+    :hasEdition "Book chapter, PDF"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:codesria ;
+    dct:source <https://books.codesria.org/index.php/pub/catalog/download/37/124/286?inline=1> ;
+    :accessedOn "2026-12-29"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:codesria
+    a prov:Agent ;
+    rdfs:label "CODESRIA"@en .
