@@ -78,47 +78,47 @@ A great hailstorm in July 1788 destroyed crops, and a severe winter followed. Br
 [Causes of the French Revolution](https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution)
 
 ### 18. Gabriel's rebellion, 30 August 1800
-An enslaved blacksmith, Gabriel, planned an uprising near Richmond, Virginia. A violent rainstorm flooded roads and bridges and postponed it. Meanwhile the plan was betrayed. Gabriel and about two dozen others were hanged.
+The enslaved blacksmith Gabriel planned an uprising near Richmond, Virginia, for 30 August 1800. That day heavy rain flooded the streets and creeks. The plan had also been betrayed. Gabriel, his two brothers and 23 other enslaved people were hanged.
 [Gabriel's Rebellion](https://en.wikipedia.org/wiki/Gabriel%27s_Rebellion)
 
 ### 19. Napoleon's retreat from Russia, October–December 1812
-Napoleon left Moscow late. Severe cold struck during the retreat, on top of hunger, disease and Russian attacks. Only a small part of the army returned. Much of it had been lost already before the frost, in summer heat and from disease.
+In 1812 Napoleon stayed in Moscow while the weather was still mild in October. On the retreat bitter cold came on top of shortages, disease and attacks. Only a small part of the army returned, though the losses had been greatest in summer and autumn.
 [French invasion of Russia](https://en.wikipedia.org/wiki/French_invasion_of_Russia)
 
 ### 20. Storm after the burning of Washington, August 1814
-British troops set fire to the White House and Capitol. The next day a violent storm with a tornado hit the city, damaged buildings, killed soldiers and civilians and damped the fires. The British soon left.
+In August 1814 British troops set fire to the White House, the Capitol and other public buildings. Within a day a violent thunderstorm, possibly a hurricane, put out the fires and caused further damage; a tornado killed soldiers and civilians. The British returned to their ships.
 [Burning of Washington](https://en.wikipedia.org/wiki/Burning_of_Washington)
 
 ### 21. Waterloo, 18 June 1815
-Heavy rain the previous day and night left the ground soft. Napoleon delayed his attack to let it dry, which gave the Prussians time to arrive. The claim that the Tambora eruption caused this rain is disputed.
+Heavy rain fell the night before Waterloo, 18 June 1815, and Napoleon delayed the battle because of the sodden ground. Clausewitz held that a morning attack would probably have decided it before the Prussians arrived. A link to the Tambora eruption has been proposed, but it is far from certain that the weather decided the battle.
 [Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo)
 
 ### 22. Year without a summer, 1816
-The eruption of Tambora in 1815 cooled the Northern Hemisphere. Summer snow and frost in North America and cold rain in western Europe ruined harvests, causing hunger and migration. Harvests in Scandinavia seem to have been close to normal.
+Tambora's eruption in 1815 lowered temperatures, and 1816 is called the year without a summer. Snow fell in June in the north-eastern United States and frost killed crops; harvests failed in Britain and Ireland. In Scandinavia they were almost normal.
 [Year Without a Summer](https://en.wikipedia.org/wiki/Year_Without_a_Summer)
 
 ### 23. Harrison's inauguration, 4 March 1841
-President William Henry Harrison spoke for well over an hour on a cold, wet day without coat or hat. He died a month later. The popular story blames pneumonia from that day; newer research suggests contaminated water.
+William Henry Harrison took the oath on 4 March 1841, a cold and wet day, without overcoat or hat, and gave the longest inaugural address. He died a month later. The weather was long blamed; a later study points to contaminated water.
 [William Henry Harrison](https://en.wikipedia.org/wiki/William_Henry_Harrison)
 
 ### 24. Irish Great Famine, 1845–1852
-Potato blight, favoured by mild, wet weather, destroyed the main food of the poor. About a million people died and more than a million emigrated. British policy and land conditions made it a catastrophe.
+In the famine of 1845-1852 the immediate cause was potato blight, which thrives in damp, mild weather and spread fast in the wet summer of 1845. About a million people died and more than a million emigrated. Absentee landlords and dependence on one crop made it worse.
 [Great Famine (Ireland)](https://en.wikipedia.org/wiki/Great_Famine_(Ireland))
 
 ### 25. The Great Stink, London, summer 1858
-Hot weather made the sewage-filled Thames stink so badly that Parliament was disturbed. It quickly passed a law funding Joseph Bazalgette's sewer system, which also reduced cholera.
+In the summer of 1858 hot weather made the untreated waste along the Thames stink so badly that Parliament was disturbed. A law followed on 2 August. Joseph Bazalgette's sewers ended the dumping and the cholera outbreaks.
 [Great Stink](https://en.wikipedia.org/wiki/Great_Stink)
 
 ### 26. The Mud March, January 1863
-The Union general Burnside set out to outflank the Confederates in Virginia. Days of winter rain turned the roads into deep mud, the army bogged down and the offensive was abandoned. Burnside was replaced.
+In January 1863 General Burnside tried to cross the Rappahannock towards Richmond. Rain turned the ground to mud, guns and wagons stuck, and he gave up. Lincoln replaced him on 26 January.
 [Mud March](https://en.wikipedia.org/wiki/Mud_March_(American_Civil_War))
 
 ### 27. Gettysburg, 1–3 July 1863
-The three-day battle was fought in summer heat. Heavy rain from 4 July slowed the Confederate retreat and swelled the Potomac. The weather did not decide the battle.
+After the battle of Gettysburg, 1-3 July 1863, rain had swollen the Potomac and a pontoon bridge had been destroyed, so Lee's army was trapped for a time and delayed on its retreat.
 [Battle of Gettysburg](https://en.wikipedia.org/wiki/Battle_of_Gettysburg)
 
 ### 28. Great Chicago Fire, 8–10 October 1871
-After a very dry summer and autumn, a strong southwest wind drove a fire through the largely wooden city. About 300 people died and 100,000 lost their homes.
+Chicago burned on 8-10 October 1871. The cause was never established, but the fast spread is explained by the summer's long drought, strong south-west winds and the destroyed water pumps. About 300 people died and more than 100,000 became homeless.
 [Great Chicago Fire](https://en.wikipedia.org/wiki/Great_Chicago_Fire)
 
 ### 29. Galveston hurricane, 8 September 1900

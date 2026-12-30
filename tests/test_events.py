@@ -40,6 +40,17 @@ SEEDS |= {
     "1776-overgangen-av-delawarefloden",
     "1780-den-stora-orkanen",
     "1781-stormbyn-vid-yorktown",
+    "1800-gabriels-uppror",
+    "1812-napoleons-atertag",
+    "1814-ovadret-over-washington",
+    "1815-waterloo",
+    "1816-aret-utan-sommar",
+    "1841-harrisons-installation",
+    "1845-1852-svalten-pa-irland",
+    "1858-den-stora-stanken",
+    "1863-lermarschen",
+    "1863-regnet-efter-gettysburg",
+    "1871-stora-branden-i-chicago",
 }
 MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
 # Words that name a climate period in a text; a text may use them only when the event

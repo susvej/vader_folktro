@@ -1,0 +1,46 @@
+# Event: Napoleon's retreat from Russia (story 6.4). Claims and quotes: row 19 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1812-napoleons-atertag
+    a :WeatherRelatedEvent ;
+    rdfs:label "Napoleons återtåg från Ryssland"@sv , "Napoleon's retreat from Russia"@en ;
+    :hasText "År 1812 dröjde Napoleon kvar i Moskva medan vädret ännu var milt in i oktober. Under återtåget slog den bittra kylan till, ovanpå brist på mat och vinterkläder, sjukdomar och anfall från ryska bönder och kosacker. Bara en liten del av armén kom tillbaka. Mycket hade ändå gått förlorat före kölden: förlusterna var störst på sommaren och hösten, när underhållet sviktade och sjukdomar härjade."@sv ;
+    :hasDate "1812"^^edtf:EDTF ;
+    :hasDatePrecision precision:year ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "frost"@en , "snow"@en ;
+    dct:source source:wikipedia-french-invasion-of-russia ;
+    :hasWeatherClaim claim:1812-napoleons-atertag-1 , claim:1812-napoleons-atertag-2 , claim:1812-napoleons-atertag-3 .
+
+claim:1812-napoleons-atertag-1
+    a :WeatherClaim ;
+    :hasText "Vädret var fint och varmt in i oktober, och Napoleon stannade för länge."@sv ;
+    :quotation "encouraged because the weather remained fine and warm into October, Napoleon stayed too long."@en ;
+    dct:source source:wikipedia-french-invasion-of-russia .
+
+claim:1812-napoleons-atertag-2
+    a :WeatherClaim ;
+    :hasText "På några dagar dukade ytterligare 20 000 under för sträng kyla och sjukdomar."@sv ;
+    :quotation "Within a few days, an additional 20,000 people succumbed to the bitter cold and diseases carried by lice."@en ;
+    dct:source source:wikipedia-french-invasion-of-russia .
+
+claim:1812-napoleons-atertag-3
+    a :WeatherClaim ;
+    :hasText "Förlusterna var störst på sommaren och hösten, före den stränga kylan."@sv ;
+    :quotation "the French losses were highest in the summer and autumn due to inadequate preparation of logistics resulting in insufficient supplies, while many troops were also killed by disease."@en ;
+    dct:source source:wikipedia-french-invasion-of-russia .

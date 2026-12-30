@@ -1,0 +1,41 @@
+# Event: The Great Famine in Ireland (story 6.4). Claims and quotes: row 24 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1845-1852-svalten-pa-irland
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora svälten på Irland"@sv , "The Great Famine in Ireland"@en ;
+    :hasText "Åren 1845–1852 drabbades Irland av svält. Den närmaste orsaken var potatisbladmögel, som trivs i fuktigt och milt väder och spred sig mycket snabbt den särskilt fuktiga sommaren 1845. Nästan hela skörden slog fel 1846. Omkring en miljon människor dog, och över en miljon utvandrade. Att följderna blev så svåra berodde bland annat på jordägare som bodde på annat håll och på beroendet av en enda gröda."@sv ;
+    :hasDate "1845/1852"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en , "harvest failure"@en ;
+    dct:source source:wikipedia-great-famine-ireland ,
+        source:rte-blight-map ;
+    :hasWeatherClaim claim:1845-1852-svalten-pa-irland-1 , claim:1845-1852-svalten-pa-irland-2 .
+
+claim:1845-1852-svalten-pa-irland-1
+    a :WeatherClaim ;
+    :hasText "Potatisbladmöglet trivs i fuktigt och milt väder."@sv ;
+    :quotation "thrives in damp, mild weather conditions."@en ;
+    dct:source source:rte-blight-map .
+
+claim:1845-1852-svalten-pa-irland-2
+    a :WeatherClaim ;
+    :hasText "Möglet spred sig mycket snabbt den särskilt fuktiga sommaren 1845."@sv ;
+    :quotation "the blight spread extremely rapidly in the particularly damp summer of 1845."@en ;
+    dct:source source:rte-blight-map .

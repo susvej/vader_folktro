@@ -1,0 +1,54 @@
+# Event: The rain before Waterloo (story 6.4). Claims and quotes: row 21 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1815-waterloo
+    a :WeatherRelatedEvent ;
+    rdfs:label "Regnet före Waterloo"@sv , "The rain before Waterloo"@en ;
+    :hasText "Natten före slaget vid Waterloo den 18 juni 1815 regnade det häftigt. Napoleon väntade med att börja slaget, eftersom den uppblötta marken försvårade för kavalleri och artilleri. Den preussiske militärteoretikern Clausewitz menade att slaget troligen hade varit avgjort innan preussarna kom fram, om Napoleon hade anfallit på morgonen. Forskaren Matthew Genge har föreslagit att aska från vulkanen Tamboras utbrott bidrog till regnet, men att ovädret avgjorde slaget är långt ifrån säkert."@sv ;
+    :hasDate "1815-06-18"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en ;
+    dct:source source:wikipedia-battle-of-waterloo ,
+        source:imperial-2018-tambora-waterloo ,
+        source:smithsonian-2018-tambora-waterloo ;
+    :hasWeatherClaim claim:1815-waterloo-1 , claim:1815-waterloo-2 , claim:1815-waterloo-3 , claim:1815-waterloo-4 .
+
+claim:1815-waterloo-1
+    a :WeatherClaim ;
+    :hasText "Natten före slaget regnade det häftigt."@sv ;
+    :quotation "The roads were in poor condition after the night's heavy rain"@en ;
+    dct:source source:wikipedia-battle-of-waterloo .
+
+claim:1815-waterloo-2
+    a :WeatherClaim ;
+    :hasText "Napoleon väntade med slaget på grund av den uppblötta marken."@sv ;
+    :quotation "Napoleon had delayed the start of the battle owing to the sodden ground, which would have made manoeuvring cavalry and artillery difficult."@en ;
+    dct:source source:wikipedia-battle-of-waterloo .
+
+claim:1815-waterloo-3
+    a :WeatherClaim ;
+    :hasText "Det har föreslagits att aska från Tambora bidrog till molnbildningen."@sv ;
+    :quotation "suggests that the Tambora eruption short-circuited the ionosphere, ultimately leading to a pulse of cloud formation."@en ;
+    dct:source source:imperial-2018-tambora-waterloo .
+
+claim:1815-waterloo-4
+    a :WeatherClaim ;
+    :hasText "Det är långt ifrån säkert att ovädret avgjorde slaget."@sv ;
+    :quotation "it is far from certain that stormy skies caused Napoleon"@en ;
+    dct:source source:smithsonian-2018-tambora-waterloo .

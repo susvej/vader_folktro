@@ -1,0 +1,34 @@
+# Event: The downpour and Gabriel's Rebellion (story 6.4). Claims and quotes: row 18 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1800-gabriels-uppror
+    a :WeatherRelatedEvent ;
+    rdfs:label "Skyfallet och Gabriels uppror"@sv , "The downpour and Gabriel's Rebellion"@en ;
+    :hasText "Den förslavade smeden Gabriel planerade ett uppror nära Richmond i Virginia till den 30 augusti 1800. Just den dagen översvämmade ett häftigt regn gatorna i Richmond och vattendragen i mellersta Virginia. Upproret hade samtidigt förråtts: två förslavade berättade om planerna för sin ägare. Gabriel, hans två bröder och 23 andra förslavade hängdes."@sv ;
+    :hasDate "1800-08-30"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en , "storm"@en ;
+    dct:source source:wikipedia-gabriels-rebellion ;
+    :hasWeatherClaim claim:1800-gabriels-uppror-1 .
+
+claim:1800-gabriels-uppror-1
+    a :WeatherClaim ;
+    :hasText "Den planerade dagen översvämmade häftigt regn gatorna i Richmond och vattendragen."@sv ;
+    :quotation "But on August 30, 1800, the planned day of the attack, heavy rain flooded the streets of Richmond and the creeks in central Virginia."@en ;
+    dct:source source:wikipedia-gabriels-rebellion .

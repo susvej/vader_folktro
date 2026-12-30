@@ -1,0 +1,40 @@
+# Event: The storm after the burning of Washington (story 6.4). Claims and quotes: row 20 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1814-ovadret-over-washington
+    a :WeatherRelatedEvent ;
+    rdfs:label "Ovädret efter Washingtons brand"@sv , "The storm after the burning of Washington"@en ;
+    :hasText "I augusti 1814 satte brittiska trupper eld på Vita huset, Kapitolium och andra offentliga byggnader i Washington. Inom ett dygn drog ett häftigt åskväder, möjligen en orkan, in över staden och släckte bränderna, men förstörde också mer. En tornado gick genom centrum, lyfte två kanoner och dödade både brittiska soldater och amerikanska civila. Efter ovädret drog sig britterna tillbaka till sina fartyg, varav många var svårt skadade."@sv ;
+    :hasDate "1814-08-25"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en , "rain"@en ;
+    dct:source source:wikipedia-burning-of-washington ;
+    :hasWeatherClaim claim:1814-ovadret-over-washington-1 , claim:1814-ovadret-over-washington-2 .
+
+claim:1814-ovadret-over-washington-1
+    a :WeatherClaim ;
+    :hasText "Inom ett dygn släckte ett häftigt åskväder, möjligen en orkan, bränderna."@sv ;
+    :quotation "Less than a day after the attack began, a sudden, very heavy thunderstorm—possibly a hurricane—put out the fires."@en ;
+    dct:source source:wikipedia-burning-of-washington .
+
+claim:1814-ovadret-over-washington-2
+    a :WeatherClaim ;
+    :hasText "En tornado gick genom centrum och dödade både soldater och civila."@sv ;
+    :quotation "It also spun off a tornado that passed through the center of the capital, setting down on Constitution Avenue and lifting two cannons before dropping them several yards away and killing British troops and American civilians alike."@en ;
+    dct:source source:wikipedia-burning-of-washington .

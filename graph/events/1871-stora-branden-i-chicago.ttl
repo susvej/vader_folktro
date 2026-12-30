@@ -1,0 +1,34 @@
+# Event: The Great Chicago Fire (story 6.4). Claims and quotes: row 28 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1871-stora-branden-i-chicago
+    a :WeatherRelatedEvent ;
+    rdfs:label "Stora branden i Chicago"@sv , "The Great Chicago Fire"@en ;
+    :hasText "Den 8–10 oktober 1871 härjade en storbrand i Chicago. Orsaken till att den bröt ut har aldrig fastställts, men att den spred sig så snabbt förklaras av sommarens långa torka, starka sydvästliga vindar och att vattenpumparna förstördes. Omkring 300 människor dog, 17 000 byggnader förstördes och över 100 000 invånare blev hemlösa."@sv ;
+    :hasDate "1871-10-08"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "wind"@en ;
+    dct:source source:wikipedia-great-chicago-fire ;
+    :hasWeatherClaim claim:1871-stora-branden-i-chicago-1 .
+
+claim:1871-stora-branden-i-chicago-1
+    a :WeatherClaim ;
+    :hasText "Sommarens långa torka och starka sydvästliga vindar förklarar den snabba spridningen."@sv ;
+    :quotation "but the rapid spread of the fire due to a long drought in that year's summer, strong winds from the southwest, and the rapid destruction of the water pumping system explain"@en ;
+    dct:source source:wikipedia-great-chicago-fire .

@@ -1,0 +1,40 @@
+# Event: The Mud March, 1863 (story 6.4). Claims and quotes: row 26 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1863-lermarschen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Lermarschen 1863"@sv , "The Mud March, 1863"@en ;
+    :hasText "I januari 1863, under det amerikanska inbördeskriget, försökte nordstaternas general Ambrose Burnside ta sig över floden Rappahannock för att nå Richmond. Natten till den 21 januari började det regna, och nästa dag tilltog ovädret. Kanoner och vagnar körde fast i leran. Burnside gav till slut upp; att gå över och få en svällande flod i ryggen hade varit mycket riskabelt. Den 26 januari ersatte president Lincoln honom med Joseph Hooker."@sv ;
+    :hasDate "1863-01"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en , "storm"@en ;
+    dct:source source:wikipedia-mud-march-american-civil-war ;
+    :hasWeatherClaim claim:1863-lermarschen-1 , claim:1863-lermarschen-2 .
+
+claim:1863-lermarschen-1
+    a :WeatherClaim ;
+    :hasText "Natten till den 21 januari började det regna."@sv ;
+    :quotation "During the night of the 20th, the rain began, and by the morning of the 21st, the earth was soaked"@en ;
+    dct:source source:wikipedia-mud-march-american-civil-war .
+
+claim:1863-lermarschen-2
+    a :WeatherClaim ;
+    :hasText "Kanoner och vagnar körde fast i leran."@sv ;
+    :quotation "the 22nd only added to the storm, and the artillery, caissons and even wagons were swamped in the mud."@en ;
+    dct:source source:wikipedia-mud-march-american-civil-war .

@@ -1,0 +1,34 @@
+# Event: The Great Stink in London (story 6.4). Claims and quotes: row 25 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1858-den-stora-stanken
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora stanken i London"@sv , "The Great Stink in London"@en ;
+    :hasText "Sommaren 1858 förvärrade hettan stanken från det orenade avfallet längs Themsen i London. Redan i juni stördes arbetet i parlamentet, där gardinerna mot floden dränktes i klorkalk. Ett lagförslag debatterades i slutet av juli och blev lag den 2 augusti. Ingenjören Joseph Bazalgettes avloppsarbete gjorde att avfallet inte längre tömdes längs floden och satte stopp för koleraepidemierna."@sv ;
+    :hasDate "1858-22"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "heat"@en ;
+    dct:source source:wikipedia-great-stink ;
+    :hasWeatherClaim claim:1858-den-stora-stanken-1 .
+
+claim:1858-den-stora-stanken-1
+    a :WeatherClaim ;
+    :hasText "Det varma vädret förvärrade stanken längs Themsen."@sv ;
+    :quotation "in which the hot weather exacerbated the smell of untreated human waste and industrial effluent that was present on the banks of the River Thames."@en ;
+    dct:source source:wikipedia-great-stink .

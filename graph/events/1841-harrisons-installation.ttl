@@ -1,0 +1,46 @@
+# Event: Harrison's cold inauguration (story 6.4). Claims and quotes: row 23 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1841-harrisons-installation
+    a :WeatherRelatedEvent ;
+    rdfs:label "Harrisons installation i kylan"@sv , "Harrison's cold inauguration"@en ;
+    :hasText "Den 4 mars 1841, en kall och våt dag, svor William Henry Harrison eden som USA:s president. Han avstod från överrock och hatt och höll det längsta installationstalet i landets historia. Precis en månad senare dog han. Länge skyllde man sjukdomen på vädret vid installationen. Två forskare har senare dragit slutsatsen att orsaken snarare var förorenat vatten i Vita huset."@sv ;
+    :hasDate "1841-03-04"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "cold"@en , "rain"@en ;
+    dct:source source:wikipedia-william-henry-harrison ;
+    :hasWeatherClaim claim:1841-harrisons-installation-1 , claim:1841-harrisons-installation-2 , claim:1841-harrisons-installation-3 .
+
+claim:1841-harrisons-installation-1
+    a :WeatherClaim ;
+    :hasText "Installationsdagen var kall och våt."@sv ;
+    :quotation "He took the oath of office on March 4, 1841, a cold and wet day."@en ;
+    dct:source source:wikipedia-william-henry-harrison .
+
+claim:1841-harrisons-installation-2
+    a :WeatherClaim ;
+    :hasText "Samtiden skyllde sjukdomen på det dåliga vädret."@sv ;
+    :quotation "The prevailing theory at the time was that his illness had been caused by the bad weather at his inauguration three weeks earlier."@en ;
+    dct:source source:wikipedia-william-henry-harrison .
+
+claim:1841-harrisons-installation-3
+    a :WeatherClaim ;
+    :hasText "Senare forskning pekar i stället på förorenat vatten."@sv ;
+    :quotation "Jane McHugh and Philip A. Mackowiak did an analysis in Clinical Infectious Diseases (2014), examining Miller's notes and records showing that the White House water supply was downstream of public sewage, and they concluded that he likely died of septic shock due to \"enteric fever\" (typhoid or paratyphoid fever)."@en ;
+    dct:source source:wikipedia-william-henry-harrison .

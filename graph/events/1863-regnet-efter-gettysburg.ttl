@@ -1,0 +1,34 @@
+# Event: The rain after Gettysburg (story 6.4). Claims and quotes: row 27 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1863-regnet-efter-gettysburg
+    a :WeatherRelatedEvent ;
+    rdfs:label "Regnet efter Gettysburg"@sv , "The rain after Gettysburg"@en ;
+    :hasText "Slaget vid Gettysburg stod den 1–3 juli 1863 under det amerikanska inbördeskriget. Efter slaget hade regnet fått Potomacfloden att svälla, och pontonbron vid Falling Waters var förstörd. Sydstatsgeneralen Robert E. Lees armé blev därför instängd en tid och försenad på sitt återtåg över floden."@sv ;
+    :hasDate "1863-07-04"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en ;
+    dct:source source:wikipedia-battle-of-gettysburg ;
+    :hasWeatherClaim claim:1863-regnet-efter-gettysburg-1 .
+
+claim:1863-regnet-efter-gettysburg-1
+    a :WeatherClaim ;
+    :hasText "Regnet fick Potomacfloden att svälla och försenade Lees återtåg."@sv ;
+    :quotation "Lee's army was trapped and delayed from crossing the Potomac River because rainy weather had caused the river to swell, and the pontoon bridge at Falling Waters had been destroyed."@en ;
+    dct:source source:wikipedia-battle-of-gettysburg .

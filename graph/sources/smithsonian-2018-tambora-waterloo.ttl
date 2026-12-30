@@ -1,0 +1,34 @@
+# Source: Smithsonian Magazine 2018: Tambora och Waterloo (story 6.4).
+#
+# Tier: T3, magazine journalism.
+# Confirmed by the owner, 2026-12-30.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+source:smithsonian-2018-tambora-waterloo
+    a :Source ;
+    rdfs:label "Smithsonian Magazine 2018: Tambora och Waterloo"@sv ;
+    :hasTitle "Can Napoleon's Defeat at Waterloo Be Traced to a Volcanic Eruption in Indonesia?"@en ;
+    :hasEdition "Web page, read 2026-12-30"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:smithsonian-magazine ;
+    dct:source <https://www.smithsonianmag.com/smart-news/can-napoleons-defeat-waterloo-be-traced-volcanic-eruption-indonesia-180970211/> ;
+    :accessedOn "2026-12-29"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:smithsonian-magazine
+    a prov:Agent ;
+    rdfs:label "Smithsonian Magazine"@en .

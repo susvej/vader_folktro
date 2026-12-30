@@ -78,47 +78,47 @@ Den 13 juli 1788 drog våldsamma hagelskurar över Frankrike och slog sönder gr
 [Franska revolutionens orsaker (på engelska)](https://en.wikipedia.org/wiki/Causes_of_the_French_Revolution)
 
 ### 18. Gabriels uppror, 30 augusti 1800
-Den förslavade smeden Gabriel planerade ett uppror nära Richmond i Virginia. Ett våldsamt skyfall översvämmade vägar och broar och sköt upp det. Under tiden förråddes planen. Gabriel och omkring två dussin andra hängdes.
+Den förslavade smeden Gabriel planerade ett uppror nära Richmond i Virginia till den 30 augusti 1800. Just den dagen översvämmade ett häftigt regn gatorna i Richmond och vattendragen i mellersta Virginia. Upproret hade samtidigt förråtts: två förslavade berättade om planerna för sin ägare. Gabriel, hans två bröder och 23 andra förslavade hängdes.
 [Gabriels uppror (på engelska)](https://en.wikipedia.org/wiki/Gabriel%27s_Rebellion)
 
 ### 19. Napoleons återtåg från Ryssland, oktober–december 1812
-Napoleon lämnade Moskva sent. Svår kyla slog till under återtåget, ovanpå hunger, sjukdomar och ryska anfall. Bara en liten del av armén kom tillbaka. Mycket hade gått förlorat redan före kölden, i sommarhettan och genom sjukdomar.
+År 1812 dröjde Napoleon kvar i Moskva medan vädret ännu var milt in i oktober. Under återtåget slog den bittra kylan till, ovanpå brist på mat och vinterkläder, sjukdomar och anfall från ryska bönder och kosacker. Bara en liten del av armén kom tillbaka. Mycket hade ändå gått förlorat före kölden: förlusterna var störst på sommaren och hösten, när underhållet sviktade och sjukdomar härjade.
 [Napoleons ryska fälttåg](https://sv.wikipedia.org/wiki/Napoleons_ryska_f%C3%A4ltt%C3%A5g)
 
 ### 20. Ovädret efter Washingtons brand, augusti 1814
-Brittiska trupper satte eld på Vita huset och Kapitolium. Dagen efter drog ett våldsamt oväder med en tornado in över staden, skadade byggnader, dödade soldater och civila och dämpade bränderna. Britterna gav sig snart av.
+I augusti 1814 satte brittiska trupper eld på Vita huset, Kapitolium och andra offentliga byggnader i Washington. Inom ett dygn drog ett häftigt åskväder, möjligen en orkan, in över staden och släckte bränderna, men förstörde också mer. En tornado gick genom centrum, lyfte två kanoner och dödade både brittiska soldater och amerikanska civila. Efter ovädret drog sig britterna tillbaka till sina fartyg, varav många var svårt skadade.
 [Washingtons brand](https://sv.wikipedia.org/wiki/Nedbr%C3%A4nningen_av_staden_Washington)
 
 ### 21. Waterloo, 18 juni 1815
-Häftigt regn dagen och natten före gjorde marken uppblött. Napoleon väntade med sitt anfall för att den skulle torka, vilket gav preussarna tid att komma fram. Att utbrottet av Tambora orsakade just det här regnet är omtvistat.
+Natten före slaget vid Waterloo den 18 juni 1815 regnade det häftigt. Napoleon väntade med att börja slaget, eftersom den uppblötta marken försvårade för kavalleri och artilleri. Den preussiske militärteoretikern Clausewitz menade att slaget troligen hade varit avgjort innan preussarna kom fram, om Napoleon hade anfallit på morgonen. Forskaren Matthew Genge har föreslagit att aska från vulkanen Tamboras utbrott bidrog till regnet, men att ovädret avgjorde slaget är långt ifrån säkert.
 [Slaget vid Waterloo](https://sv.wikipedia.org/wiki/Slaget_vid_Waterloo)
 
 ### 22. Året utan sommar, 1816
-Utbrottet av vulkanen Tambora 1815 kylde ner norra halvklotet. Snö och frost mitt i sommaren i Nordamerika och kallt regn i Västeuropa förstörde skördarna och ledde till hunger och utvandring. Skördarna i Skandinavien tycks ha varit nästan normala.
+Sommaren 1816 var så avvikande att året kallas året utan sommar. Vulkanen Tamboras utbrott 1815 sänkte temperaturen på jorden. I nordöstra USA föll snö i juni och frosten förstörde grödor, och många familjer flyttade västerut för att hitta bättre jord. I Storbritannien och på Irland slog skördarna fel av kyla och kraftigt regn. I Skandinavien blev skördarna däremot nästan normala.
 [Året utan sommar](https://sv.wikipedia.org/wiki/%C3%85ret_utan_sommar)
 
 ### 23. Harrisons installation, 4 mars 1841
-President William Henry Harrison talade i över en timme en kall och våt dag utan rock och hatt. Han dog en månad senare. Den vanliga berättelsen skyller på lunginflammation från den dagen; nyare forskning pekar på förorenat vatten.
+Den 4 mars 1841, en kall och våt dag, svor William Henry Harrison eden som USA:s president. Han avstod från överrock och hatt och höll det längsta installationstalet i landets historia. Precis en månad senare dog han. Länge skyllde man sjukdomen på vädret vid installationen. Två forskare har senare dragit slutsatsen att orsaken snarare var förorenat vatten i Vita huset.
 [William Henry Harrison](https://sv.wikipedia.org/wiki/William_Henry_Harrison)
 
 ### 24. Den stora svälten på Irland, 1845–1852
-Potatisbladmögel, gynnat av milt och vått väder, förstörde de fattigas viktigaste föda. Omkring en miljon människor dog och över en miljon utvandrade. Den brittiska politiken och jordägarförhållandena gjorde det till en katastrof.
+Åren 1845–1852 drabbades Irland av svält. Den närmaste orsaken var potatisbladmögel, som trivs i fuktigt och milt väder och spred sig mycket snabbt den särskilt fuktiga sommaren 1845. Nästan hela skörden slog fel 1846. Omkring en miljon människor dog, och över en miljon utvandrade. Att följderna blev så svåra berodde bland annat på jordägare som bodde på annat håll och på beroendet av en enda gröda.
 [Stora svälten på Irland](https://sv.wikipedia.org/wiki/Den_stora_sv%C3%A4lten_p%C3%A5_Irland)
 
 ### 25. Den stora stanken i London, sommaren 1858
-Hettan fick den kloakfyllda Themsen att stinka så att parlamentet stördes. Det antog snabbt en lag som bekostade Joseph Bazalgettes avloppssystem, vilket också minskade koleran.
+Sommaren 1858 förvärrade hettan stanken från det orenade avfallet längs Themsen i London. Redan i juni stördes arbetet i parlamentet, där gardinerna mot floden dränktes i klorkalk. Ett lagförslag debatterades i slutet av juli och blev lag den 2 augusti. Ingenjören Joseph Bazalgettes avloppsarbete gjorde att avfallet inte längre tömdes längs floden och satte stopp för koleraepidemierna.
 [Den stora stanken](https://sv.wikipedia.org/wiki/Great_Stink)
 
 ### 26. Lermarschen, januari 1863
-Nordstaternas general Burnside försökte kringgå sydstatsarmén i Virginia. Flera dagars vinterregn gjorde vägarna till djup lera, armén körde fast och offensiven avbröts. Burnside byttes ut.
+I januari 1863, under det amerikanska inbördeskriget, försökte nordstaternas general Ambrose Burnside ta sig över floden Rappahannock för att nå Richmond. Natten till den 21 januari började det regna, och nästa dag tilltog ovädret. Kanoner och vagnar körde fast i leran. Burnside gav till slut upp; att gå över och få en svällande flod i ryggen hade varit mycket riskabelt. Den 26 januari ersatte president Lincoln honom med Joseph Hooker.
 [Lermarschen (på engelska)](https://en.wikipedia.org/wiki/Mud_March_(American_Civil_War))
 
 ### 27. Gettysburg, 1–3 juli 1863
-Det tre dagar långa slaget utkämpades i sommarhetta. Häftigt regn från den 4 juli försenade sydstaternas återtåg och fick Potomacfloden att svälla. Vädret avgjorde inte själva slaget.
+Slaget vid Gettysburg stod den 1–3 juli 1863 under det amerikanska inbördeskriget. Efter slaget hade regnet fått Potomacfloden att svälla, och pontonbron vid Falling Waters var förstörd. Sydstatsgeneralen Robert E. Lees armé blev därför instängd en tid och försenad på sitt återtåg över floden.
 [Slaget vid Gettysburg](https://sv.wikipedia.org/wiki/Slaget_vid_Gettysburg)
 
 ### 28. Stora branden i Chicago, 8–10 oktober 1871
-Efter en mycket torr sommar och höst drev en stark sydvästlig vind en eldsvåda genom staden, som till stor del var byggd av trä. Omkring 300 människor dog och 100 000 blev hemlösa.
+Den 8–10 oktober 1871 härjade en storbrand i Chicago. Orsaken till att den bröt ut har aldrig fastställts, men att den spred sig så snabbt förklaras av sommarens långa torka, starka sydvästliga vindar och att vattenpumparna förstördes. Omkring 300 människor dog, 17 000 byggnader förstördes och över 100 000 invånare blev hemlösa.
 [Stora branden i Chicago](https://sv.wikipedia.org/wiki/Stora_Chicagobranden)
 
 ### 29. Orkanen i Galveston, 8 september 1900
