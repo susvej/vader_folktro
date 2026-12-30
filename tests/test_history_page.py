@@ -54,6 +54,14 @@ def test_every_event_is_on_the_timeline_once_and_oldest_first(site, page):
     assert "events-d" not in page  # no filter by day
 
 
+def test_further_reading_follows_the_timeline(page):
+    after = page.partition("</ol>")[2]
+    assert "<h2>Fördjupningsmaterial</h2>" in after
+    for title in ("Klimatet och människan under 12 000 år", "Istider och värmeböljor som format vår historia",
+                  "The Weather Factor", "When Weather Changed History"):
+        assert f"<em>{title}</em></a>" in after
+
+
 def test_the_list_of_sayings_has_no_events(site):
     alla = (site / "alla" / "index.html").read_text(encoding="utf-8")
     assert "<h1>Alla ordspråk</h1>" in alla

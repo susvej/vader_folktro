@@ -313,6 +313,38 @@ def event_start(value: str) -> tuple[int, int, int]:
     return (years[0] if years else 0), (months[0] if months else 0), day
 
 
+# Further reading on "Väderhistoria", from the owner's own suggestions (story 6.4). These are
+# not the sources of the event texts. The paragraph about the two books is the owner's.
+def _title(url: str, title: str) -> str:
+    return external_link(URIRef(url), f"<em>{e(title)}</em>")
+
+
+def further_reading() -> str:
+    climate = _title("https://www.su.se/profiles/f/fchar", "Klimatet och människan under 12 000 år")
+    ice = _title("https://opal.se/bocker/istider-och-varmeboljor-som-format-var-historia/",
+                 "Istider och värmeböljor som format vår historia")
+    others = [
+        "David M. Ludlum, "
+        + _title("https://link.springer.com/book/10.1007/978-1-935704-21-8", "The Weather Factor")
+        + " (1984), på engelska: hur vädret har påverkat krig, val, idrott och flygning, främst i USA.",
+        "Tv-serien " + _title("https://en.wikipedia.org/wiki/When_Weather_Changed_History",
+                              "When Weather Changed History") + " från The Weather Channel.",
+        "Old Farmer's Almanac, "
+        + _title("https://www.almanac.com/ways-weather-changed-history", "Ways Weather Changed History")
+        + ", en populär översikt på engelska.",
+        "Loveexploring, "
+        + _title("https://www.loveexploring.com/gallerylist/329000/30-world-weather-events-that-changed-the-course-of-history",
+                 "30 world weather events that changed the course of history")
+        + ", ett bildgalleri på engelska.",
+    ]
+    return ('<section>\n<h2>Fördjupningsmaterial</h2>\n'
+            f"<p>Fredrik Charpentier Ljungqvist ger i boken {climate} historiska perspektiv på hur "
+            f"klimatförändringar präglat samhällen och historiska skeenden. Mats Vänehems bok {ice} är ett "
+            "illustrerat verk på samma tema, med ett format som uppmuntrar till samtal över "
+            "generationsgränser om hur vi kan skapa ett hållbart samhälle.</p>\n"
+            "<ul>\n" + "".join(f"<li>{x}</li>\n" for x in others) + "</ul>\n</section>\n")
+
+
 # --- the site ----------------------------------------------------------------------------
 
 class Site:
@@ -1470,6 +1502,7 @@ class Site:
             "<h1>Väderhistoria</h1>\n"
             "<p>Väder som ändrade historien, i tidsordning med det äldsta först.</p>\n"
             + (panel + f'<ol id="events" class="timeline">\n{listed}</ol>\n' if listed else "")
+            + further_reading()
             + '<script src="/events.js" defer></script>\n'
         )
         return self.page("historia", f"Väderhistoria – {SITE_NAME}", body)
