@@ -115,13 +115,12 @@ const fields = {};
 for (const key of ["q", "w", "m", "d", "n", "k", "l", "clear", "count"])
   fields["filter-" + key] = on({value: "", textContent: ""});
 const panel = on({hidden: true, querySelectorAll: () => boxes});
-const events = {hidden: false};
-global.document = {getElementById: id => ({filter: panel, sayings: {children: items}, events, ...fields})[id]};
+global.document = {getElementById: id => ({filter: panel, sayings: {children: items}, ...fields})[id]};
 global.window = on({});
 eval(script);
 const state = () => ({shown: items.flatMap((x, i) => x.hidden ? [] : [i]),
                       count: fields["filter-count"].textContent, panel: !panel.hidden,
-                      checked: boxes.filter(b => b.checked).length, events: !events.hidden});
+                      checked: boxes.filter(b => b.checked).length});
 const out = [state()];
 for (const a of actions) {
   if (a.clear) fields["filter-clear"].on.click();
@@ -163,14 +162,6 @@ def test_no_choice_shows_all_and_the_panel():  # F1
     [start] = run(LINES, [])
     assert start["shown"] == [0, 1, 2, 3] and start["panel"]
     assert start["count"] == "Visar 4 av 4 ordspråk."
-
-
-@node
-def test_events_show_only_when_no_filter_is_on():
-    start, *after = run(LINES, [{"set": {"q": "regn"}}, {"set": {"q": "finns inte"}}, {"clear": True},
-                                {"set": {"m": "02"}}])
-    assert start["events"]
-    assert [x["events"] for x in after] == [False, False, True, False]
 
 
 @node

@@ -5,7 +5,6 @@
   "use strict";
   var panel = document.getElementById("filter");
   var list = document.getElementById("sayings");
-  var events = document.getElementById("events");
   if (!panel || !list) return;
 
   function field(key) { return document.getElementById("filter-" + key); }
@@ -44,8 +43,6 @@
     var search = fold(field("q").value.trim());
     var found = finder(search, field("w").value);
     var shown = 0;
-    // The filters are about sayings, so the events show only when none is on.
-    if (events) events.hidden = !!(topics.length || month || day || name || source || language || search);
     lines.forEach(function (line) {
       var match = (!topics.length || topics.some(function (t) { return line.topics.indexOf(t) >= 0; })) &&
         (!month || line.day.slice(0, 2) === month) &&
