@@ -99,11 +99,11 @@ def flat(text):
     return re.sub(r"\W+", " ", text).strip().lower()
 
 
-def ask(title, body, source):
+def ask(title, body, source, prompt=PROMPT, schema=SCHEMA):
     content = f"ENTRY\n{title}\n{body}\n\nARTICLE\n{source}"
-    request = {"systemInstruction": {"parts": [{"text": PROMPT}]},
+    request = {"systemInstruction": {"parts": [{"text": prompt}]},
                "contents": [{"role": "user", "parts": [{"text": content}]}],
-               "generationConfig": {"responseMimeType": "application/json", "responseJsonSchema": SCHEMA,
+               "generationConfig": {"responseMimeType": "application/json", "responseJsonSchema": schema,
                                     "thinkingConfig": {"thinkingLevel": "low"}}}
     problem = None
     for wait in (5, 20, 60, 0):

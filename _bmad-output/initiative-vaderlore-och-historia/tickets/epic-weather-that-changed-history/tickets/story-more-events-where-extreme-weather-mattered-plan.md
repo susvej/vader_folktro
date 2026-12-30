@@ -3,7 +3,11 @@ title: 'More events where extreme weather mattered: all 52 candidates'
 type: 'feature'
 ticket: story-more-events-where-extreme-weather-mattered (id 4)
 created: '2026-12-29'
-status: 'draft'  # ready-for-dev once the owner has decided the three points under "Owner decisions"
+status: 'in-progress'
+baseline_revision: 'd7369d8b'
+route: 'full'
+route_source: 'auto'
+risk: 'medium'  # public claims on the site; a wrong one misleads readers
 ---
 
 ## Intent
@@ -81,8 +85,32 @@ Gemini cost: round 1 was $0.43 for all 52. Expect about the same per full re-che
 - [ ] The owner has approved each batch and confirmed the tiers.
 - [ ] `uv run vaderlore-check` and `uv run pytest -q` pass.
 
-## Owner decisions
+## Owner decisions (2026-12-29)
 
-1. Source finding: Claude (proposed) or Gemini with search?
-2. Approval in batches of about 11, after a pilot of 8 (proposed)?
-3. Session model: Sonnet (proposed, cheaper) or a stronger model for the research and texts?
+1. Claude finds the missing sources (web search). Good secondary sources are enough.
+2. A pilot of 8, then batches of 11. Stop for the owner's review after the pilot.
+3. No reviewer agents; no push or merge without being asked.
+
+## Code Map
+
+- `src/vaderlore/check.py`: `_EDTF_FORMS`, `edtf_form`, `event_year` (negative years).
+- `src/vaderlore/site.py`: `swedish_date`, `event_date`, `event_span`, `event_start` (near line 244),
+  `event_page`, the year select of the timeline (near line 1400).
+- `src/vaderlore/schedule.py`: `read_events` splits `:hasDate` on "-" (breaks on negative years).
+- `graph/events/*.ttl`, `graph/sources/*.ttl`: copy `1709-stora-frostvintern.ttl` and
+  `anusik-2020-*.ttl`. Tier and reason are comments in the source file.
+- `tests/test_events.py` (`SEEDS`), `tests/test_check.py` ("17 events", twice): grow with each batch.
+- Sayings link to events by shared `:hasTopic`; nothing else to do for task 6.
+- `tools/verify-events/verify.py`: round 1, one Wikipedia article per entry.
+
+## Progress
+
+- 2026-12-29: date model done (task 1); 612 tests pass.
+- 2026-12-29: pilot batch of 8 (entries 1, 3, 8, 9, 14, 17, 47, 52) in `sheet.jsonl`, quotes checked
+  (`tools/verify-events/check_sheet.py`), review page `research/history-candidates/review-batch-1.html`.
+  A trial import into a copy of `graph/` passes `vaderlore-check`. **Waiting for the owner's review.**
+- After approval: `build_events.py import` (limit it to the approved rows), add the slugs to
+  `tests/test_events.py` `SEEDS`, raise "17 events" in `tests/test_check.py`, and put the pilot's
+  corrections into `events.sv.md` and `events.md`.
+- `sheet.jsonl` is now the source of truth for texts and claims; edit it directly.
+

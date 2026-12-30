@@ -249,37 +249,54 @@ def swedish_date(value: str) -> str:
     return value
 
 
+def year_name(year: int) -> str:
+    """A year in Swedish. ``-479`` (astronomical) is ``480 f.Kr.``."""
+    return f"{1 - year} f.Kr." if year <= 0 else str(year)
+
+
 def event_date(value: str, precision: str | None) -> str:
-    """An EDTF event date (always Gregorian) in Swedish, at its precision."""
-    if m := re.fullmatch(r"(\d{4})-(\d{2})-(\d{2})", value):
-        return swedish_date(value)
-    if (m := re.fullmatch(r"(\d{4})-(\d{2})", value)) is not None:
-        year, part = m.groups()
+    """An EDTF event date (Gregorian) in Swedish, at its precision. Years before 1000 are
+    written without leading zeros, and as ``år 9`` where the number could be read as a day."""
+    def year_text(year: int) -> str:
+        return f"år {year}" if 0 < year < 1000 else year_name(year)
+
+    if m := re.fullmatch(r"(-?\d{4})-(\d{2})-(\d{2})", value):
+        year, month, day = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if 1 <= month <= 12:
+            return f"{day} {MONTHS[month - 1]} {year_text(year)}"
+    if (m := re.fullmatch(r"(-?\d{4})-(\d{2})", value)) is not None:
+        year, part = int(m.group(1)), m.group(2)
         if part in SEASONS:
             if part == "24":  # a winter takes the year of its January
-                return f"vintern {int(year) - 1}–{year}"
-            return f"{SEASONS[part]} {year}"
+                return f"vintern {year_name(year - 1).removesuffix(' f.Kr.')}–{year_name(year)}"
+            return f"{SEASONS[part]} {year_text(year)}"
         if 1 <= int(part) <= 12:
-            return f"{MONTHS[int(part) - 1]} {year}"
-    if (m := re.fullmatch(r"(\d{4})/(\d{4})", value)) is not None:
-        return f"{m.group(1)}–{m.group(2)}"  # a range of years, with an en dash
+            return f"{MONTHS[int(part) - 1]} {year_text(year)}"
+    if (m := re.fullmatch(r"(-?\d{4})/(-?\d{4})", value)) is not None:
+        first, last = int(m.group(1)), int(m.group(2))
+        start = year_name(first)
+        if first <= 0 and last <= 0:
+            start = start.removesuffix(" f.Kr.")
+        return f"{start}–{year_name(last)}"  # a range of years, with an en dash
     if (m := re.fullmatch(r"(\d{3})X", value)) is not None:
         return f"{m.group(1)}0-talet"  # a decade: 175X is 1750-talet
+    if re.fullmatch(r"-?\d{4}", value):
+        return year_name(int(value))
     return value
 
 
 def event_span(value: str) -> tuple[list[int], list[int]]:
     """The years and the months an EDTF event date covers. A date of a year or more names
     no month. A winter (``1709-24``) is December to February, over two years."""
-    if m := re.fullmatch(r"(\d{4})-(\d{2})-\d{2}", value):
+    if m := re.fullmatch(r"(-?\d{4})-(\d{2})-\d{2}", value):
         return [int(m.group(1))], [int(m.group(2))]
-    if m := re.fullmatch(r"(\d{4})-(\d{2})", value):
+    if m := re.fullmatch(r"(-?\d{4})-(\d{2})", value):
         year, part = int(m.group(1)), m.group(2)
         if part in EDTF_SEASONS:
             years = [year - 1, year] if EDTF_SEASONS[part] == "winter" else [year]
             return years, list(SEASON_MONTHS[EDTF_SEASONS[part]])
         return [year], [int(part)]
-    if m := re.fullmatch(r"(\d{4})/(\d{4})", value):
+    if m := re.fullmatch(r"(-?\d{4})/(-?\d{4})", value):
         return list(range(int(m.group(1)), int(m.group(2)) + 1)), []
     if m := re.fullmatch(r"(\d{3})X", value):
         return list(range(int(m.group(1)) * 10, int(m.group(1)) * 10 + 10)), []
@@ -291,7 +308,7 @@ def event_start(value: str) -> tuple[int, int, int]:
     """The first year, month and day an EDTF event date covers, to sort the timeline by;
     0 where the date does not say. A winter starts in December of the year before."""
     years, months = event_span(value)
-    day = int(value[8:]) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value) else 0
+    day = int(value[-2:]) if re.fullmatch(r"-?\d{4}-\d{2}-\d{2}", value) else 0
     return (years[0] if years else 0), (months[0] if months else 0), day
 
 
@@ -1220,7 +1237,9 @@ class Site:
         source_date = " ".join(text(x) for x in _swedish(g, event, v.sourceDate))
         story = "".join(f'<p class="story">{text(t)}</p>\n' for t in _swedish(g, event, v.hasText))
         body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{story}" + self.dl([
-            ("Datum", ", ".join(e(event_date(d, precision_local)) + " (gregorianska kalendern)" for d in dates)),
+            ("Datum", ", ".join(e(event_date(d, precision_local))
+                                # a calendar note says nothing about a date before year 1
+                                + ("" if d.startswith("-") else " (gregorianska kalendern)") for d in dates)),
             ("Precision", self.label(precision) if precision is not None else ""),
             ("Datum i källorna", source_date),
             ("Källornas kalender", self.label(calendar) if calendar is not None else ""),
@@ -1416,7 +1435,7 @@ class Site:
             '<p><label for="events-q">Sök i rubrik och text</label>\n'
             '<input type="search" id="events-q"></p>\n'
             + select("m", "Månad", [(f"{i:02d}", name) for i, name in enumerate(MONTHS, 1)])
-            + select("y", "År", [(str(y), str(y)) for y in sorted(all_years)])
+            + select("y", "År", [(str(y), year_name(y)) for y in sorted(all_years)])
             + "</div>\n"
             '<p class="meta">En händelse som bara är daterad till år visas inte när en månad är vald. '
             'En händelse som är daterad till en årstid visas för årstidens månader.</p>\n'

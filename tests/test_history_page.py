@@ -74,13 +74,14 @@ def test_the_years_offered_are_those_an_event_covers(page):
     ("1695/1697", [1695, 1696, 1697], []),
     ("1722", [1722], []),
     ("175X", list(range(1750, 1760)), []),
+    ("-0479-09", [-479], [9]),
 ])
 def test_what_an_event_date_covers(value, years, months):
     assert site_module.event_span(value) == (years, months)
 
 
 def test_the_timeline_order_is_by_the_first_date_covered():
-    oldest_first = ["1708", "1708-11-30", "1709-24", "1708-12-31", "1709-01-01", "1709-03", "1709-22",
+    oldest_first = ["-0479-09", "0009-09", "1708", "1708-11-30", "1709-24", "1708-12-31", "1709-01-01", "1709-03", "1709-22",
                     "1709-12-24"]
     assert sorted(reversed(oldest_first), key=site_module.event_start) == oldest_first
 

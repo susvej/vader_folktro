@@ -722,7 +722,11 @@ def test_bad_event_date_fails_naming_the_event(fixture, expected):
         ("1658-00", None), ("winter 1658", None), ("58", None),
         # story 6.2: ranges of whole years (start before end) and decades
         ("1867/1869", "years"), ("1869/1867", None), ("1867/1867", None), ("1867/69", None),
-        ("1867-05/1869", None), ("175X", "decade"), ("17X5", None), ("17XX", None), ("175x", None),
+        ("1867-05/1869", None), ("175X", "decade"),
+        # story 6.4: years before year 1 (480 BC is -0479)
+        ("-0479", "year"), ("-0479-09", "month"), ("-0479-09-29", "day"), ("-0479-24", "season"),
+        ("-0479/-0477", "years"), ("-0479/0009", "years"), ("-0477/-0479", None), ("-479", None),
+        ("-0479-02-30", None), ("17X5", None), ("17XX", None), ("175x", None),
         ("１６５８", None),  # full-width digits are not EDTF
         ("1658-02-09\n", None), ("1658\n", None),  # no trailing newline
     ],

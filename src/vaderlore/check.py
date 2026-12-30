@@ -79,12 +79,13 @@ NON_TEXT_DATATYPES = frozenset(
 # decade with an unspecified last digit, such as 175X (story 6.2). A date outside these
 # forms (other intervals, uncertainty marks, sub-year groupings other than the four
 # seasons) is not supported and fails the check.
+# A year before year 1 has a minus sign and counts astronomically: 480 BC is -0479.
 _EDTF_FORMS = {
-    "day": re.compile(r"^([0-9]{4})-([0-9]{2})-([0-9]{2})$"),
-    "month": re.compile(r"^([0-9]{4})-([0-9]{2})$"),
-    "season": re.compile(r"^([0-9]{4})-(2[1-4])$"),
-    "year": re.compile(r"^([0-9]{4})$"),
-    "years": re.compile(r"^([0-9]{4})/([0-9]{4})$"),
+    "day": re.compile(r"^(-?[0-9]{4})-([0-9]{2})-([0-9]{2})$"),
+    "month": re.compile(r"^(-?[0-9]{4})-([0-9]{2})$"),
+    "season": re.compile(r"^(-?[0-9]{4})-(2[1-4])$"),
+    "year": re.compile(r"^(-?[0-9]{4})$"),
+    "years": re.compile(r"^(-?[0-9]{4})/(-?[0-9]{4})$"),
     "decade": re.compile(r"^([0-9]{3})X$"),
 }
 # How a form is named in a failure message.
@@ -191,7 +192,8 @@ def edtf_form(value: str) -> str | None:
             return form if year < int(match.group(2)) else None
         if form == "day":
             try:
-                date(year, int(match.group(2)), int(match.group(3)))
+                # The Gregorian calendar repeats every 400 years; date() takes no year < 1.
+                date(2000 + year % 400, int(match.group(2)), int(match.group(3)))
             except ValueError:
                 return None
         elif form == "month" and not 1 <= int(match.group(2)) <= 12:
@@ -239,7 +241,7 @@ def event_year(value: str) -> int | None:
         return None
     if form == "decade":
         return int(value[:3]) * 10
-    return int(value[:4])
+    return int(_EDTF_FORMS[form].fullmatch(value).group(1))
 
 
 def instrumental_problems(data: Graph, base: str | None = None) -> list[Problem]:

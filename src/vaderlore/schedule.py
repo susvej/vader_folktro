@@ -207,7 +207,7 @@ def read_events(loaded: LoadedGraph) -> dict[str, Event]:
         precision = str(g.value(node, v.hasDatePrecision)).rsplit("/", 1)[-1]
         if precision not in EVENT_ORDER:
             continue
-        parts = str(g.value(node, v.hasDate)).split("-")
+        parts = re.match(r"(-?\d+)(?:-(\d+))?(?:-(\d+))?", str(g.value(node, v.hasDate))).groups()
         eid = _local(node, loaded.base, "event")
         label = next((str(x) for x in g.objects(node, RDFS.label) if x.language == "sv"), eid)
         out[eid] = Event(

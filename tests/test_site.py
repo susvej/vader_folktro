@@ -379,6 +379,11 @@ def test_bad_graph_leaves_an_earlier_build_untouched(tmp_path, small_graph):
     ("1722", "year", "1722"),
     ("1867/1869", "years", "1867–1869"),
     ("175X", "decade", "1750-talet"),
+    ("-0479-09", "month", "september 480 f.Kr."),
+    ("-0479", "year", "480 f.Kr."),
+    ("-0479/-0477", "years", "480–478 f.Kr."),
+    ("0009-09", "month", "september år 9"),
+    ("0800/0950", "years", "800–950"),
 ])
 def test_event_dates_in_swedish(value, precision, expected):
     assert event_date(value, precision) == expected
