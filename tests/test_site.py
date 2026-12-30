@@ -256,8 +256,9 @@ def test_every_saying_page_ends_with_the_ways_to_report_an_error(site):
 
 def test_no_scripts_or_third_party_resources(site):
     """The only scripts are the site's own: ``today.js`` (story 7.3) and ``weather.js``
-    (story 7.6) on the start page, and ``filter.js`` on "Alla ordspråk"."""
-    scripts = {site / "index.html": ("today.js", "weather.js"), site / "alla" / "index.html": ("filter.js",)}
+    (story 7.6) on the start page, ``filter.js`` on "Alla ordspråk" and ``events.js`` on "Väderhistoria"."""
+    scripts = {site / "index.html": ("today.js", "weather.js"), site / "alla" / "index.html": ("filter.js",),
+               site / "historia" / "index.html": ("events.js",)}
     for page in html_pages(site):
         content = read(page)
         for script in scripts.get(page, ()):
@@ -300,7 +301,7 @@ def test_every_page_is_swedish(site):
     for page in html_pages(site):
         content = read(page)
         assert content.startswith('<!DOCTYPE html>\n<html lang="sv">'), page
-        assert '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav>' in content, page
+        assert '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/historia">Väderhistoria</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav>' in content, page
         assert "Skicka en rättelse" in content, page
 
 

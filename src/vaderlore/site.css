@@ -239,3 +239,10 @@ th, td { border-bottom: 1px solid var(--line); padding: 0.35rem 0.6rem; text-ali
 
 /* The text to copy into a report (saying pages). */
 .report-text { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; }
+
+/* The timeline on "Väderhistoria" (story 6.3): a line with a mark at each event. */
+.timeline { list-style: none; padding: 0; margin: 1.5rem 0 0 0.5rem; }
+.timeline li { position: relative; border-left: 2px solid var(--line); padding: 0 0 1.25rem 1.25rem; }
+.timeline li::before { content: ""; position: absolute; left: -0.45rem; top: 0.4rem; width: 0.55rem; height: 0.55rem; border-radius: 50%; background: var(--heading); border: 2px solid var(--bg); }
+.timeline a { display: inline-block; padding: 0.35rem 0; }
+.timeline .when { display: block; font-size: 0.9rem; color: var(--muted); }

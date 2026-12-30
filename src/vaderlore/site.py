@@ -11,8 +11,8 @@ fails ``vaderlore-check``, and writes plain HTML (NFR-PRIV-01):
   FR-WEB-02), with ``today.js``, which shows the visitor's date, and ``weather.js``, which
   shows today's weather from ``vader/idag.json`` (written by ``vaderlore-weather``, not by
   this build) beside ``vader/MM-DD.json`` (FR-WEB-05);
-* ``alla/index.html``, every saying and event, with ``filter.js``, the filter panel for
-  the sayings;
+* ``alla/index.html``, every saying, with ``filter.js``, the filter panel for them;
+* ``historia/index.html``, every event on a timeline, with ``events.js``, its filter panel;
 * ``404.html`` and ``site.css``.
 
 Every page is in Swedish (``<html lang="sv">``, NFR-LANG-01), shows its sources and
@@ -41,14 +41,15 @@ from rdflib.namespace import DCTERMS, PROV, SKOS, SOSA, TIME
 from rdflib.term import Node
 
 from vaderlore import about
-from vaderlore.check import check_graph
+from vaderlore.check import check_graph, event_year
 from vaderlore import diary
 from vaderlore.weather_history import HistoryError, history_files
 from vaderlore.daynames import is_weekday
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab,
                              assessed_by_motif, assessed_mates)
-from vaderlore.schedule import fallback_sayings
+from vaderlore.schedule import EDTF_SEASONS, fallback_sayings
+from vaderlore.schedule import SEASONS as SEASON_MONTHS
 
 # The Swedish name: "folktro" replaces "lore" in Swedish (builder, 2026-12-24).
 SITE_NAME = "Väderfolktro & väderhistoria"
@@ -57,6 +58,7 @@ DEFAULT_CORRECTIONS_EMAIL = "susanne+vader@vejdemo.se"
 CSS_FILE = Path(__file__).with_name("site.css")
 SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
+EVENTS_FILE = Path(__file__).with_name("events.js")
 WEATHER_FILE = Path(__file__).with_name("weather.js")
 # The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
 LOGO_FILE = Path(__file__).with_name("logo.png")
@@ -266,6 +268,33 @@ def event_date(value: str, precision: str | None) -> str:
     return value
 
 
+def event_span(value: str) -> tuple[list[int], list[int]]:
+    """The years and the months an EDTF event date covers. A date of a year or more names
+    no month. A winter (``1709-24``) is December to February, over two years."""
+    if m := re.fullmatch(r"(\d{4})-(\d{2})-\d{2}", value):
+        return [int(m.group(1))], [int(m.group(2))]
+    if m := re.fullmatch(r"(\d{4})-(\d{2})", value):
+        year, part = int(m.group(1)), m.group(2)
+        if part in EDTF_SEASONS:
+            years = [year - 1, year] if EDTF_SEASONS[part] == "winter" else [year]
+            return years, list(SEASON_MONTHS[EDTF_SEASONS[part]])
+        return [year], [int(part)]
+    if m := re.fullmatch(r"(\d{4})/(\d{4})", value):
+        return list(range(int(m.group(1)), int(m.group(2)) + 1)), []
+    if m := re.fullmatch(r"(\d{3})X", value):
+        return list(range(int(m.group(1)) * 10, int(m.group(1)) * 10 + 10)), []
+    year = event_year(value)
+    return ([year] if year is not None else []), []
+
+
+def event_start(value: str) -> tuple[int, int, int]:
+    """The first year, month and day an EDTF event date covers, to sort the timeline by;
+    0 where the date does not say. A winter starts in December of the year before."""
+    years, months = event_span(value)
+    day = int(value[8:]) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", value) else 0
+    return (years[0] if years else 0), (months[0] if months else 0), day
+
+
 # --- the site ----------------------------------------------------------------------------
 
 class Site:
@@ -342,7 +371,7 @@ class Site:
             "</head>\n"
             + (f'<body class="{kind}">\n' if kind else "<body>\n") +
             f'<header><a class="site-name" href="/"><img src="/logo.png" alt="" width="{LOGO_SIZE[0]}" height="{LOGO_SIZE[1]}">{e(SITE_NAME)}</a>\n'
-            '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
+            '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/historia">Väderhistoria</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav></header>\n'
             f"<main>\n{body}</main>\n"
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
@@ -1327,7 +1356,7 @@ class Site:
         body = (
             "<h1>Dagens ordspråk</h1>\n"
             '<noscript><p>Dagens ordspråk väljs med ett litet skript, som är avstängt i din webbläsare. '
-            'Se <a href="/alla">alla ordspråk och händelser</a>.</p></noscript>\n'
+            'Se <a href="/alla">alla ordspråk</a> eller <a href="/historia">väderhistorien</a>.</p></noscript>\n'
             + "".join(blocks)
             # weather.js fills this and moves it under the shown "Dagens väder" heading.
             + '<div id="vader" class="weather" hidden></div>\n'
@@ -1341,22 +1370,67 @@ class Site:
 
     def all_page(self) -> str:
         panel, lines = self.filtered_sayings()
-        events = []
-        for ev in self.events:
-            precision = self.g.value(ev, self.v.hasDatePrecision)
-            local = str(precision).rstrip("/").rsplit("/", 1)[-1] if precision is not None else None
-            dates = sorted(str(d) for d in self.g.objects(ev, self.v.hasDate))
-            events.append(self.link(ev) + (f" <span class=\"meta\">({e(event_date(dates[0], local))})</span>" if dates else ""))
         body = (
-            "<h1>Alla ordspråk och händelser</h1>\n"
-            "<p>Väderspråk och bondepraktika prövade mot källor och mätningar, och väder som "
-            "ändrade historien. Sajten byggs upp steg för steg.</p>\n"
+            "<h1>Alla ordspråk</h1>\n"
+            "<p>Väderspråk och bondepraktika prövade mot källor och mätningar. Sajten byggs upp "
+            'steg för steg. Väder som ändrade historien finns under <a href="/historia">Väderhistoria</a>.</p>\n'
             + self.section("Ordspråk", (TRANSLATIONS_NOTE if 'class="translation"' in lines else "") + panel + lines)
-            # Events cannot be filtered: filter.js hides them while a filter is on.
-            + f'<div id="events">\n{self.section("Händelser", self.ul(events))}</div>\n'
             + '<script src="/filter.js" defer></script>\n'
         )
-        return self.page("alla", f"Alla ordspråk och händelser – {SITE_NAME}", body)
+        return self.page("alla", f"Alla ordspråk – {SITE_NAME}", body)
+
+    def history_page(self) -> str:
+        """Every event on one timeline, oldest first (story 6.3). Each entry carries what it
+        can be filtered on as ``data-`` attributes; ``events.js`` shows the filter panel,
+        which is hidden without it."""
+        g, v = self.g, self.v
+        entries, all_years = [], set()
+        for ev in self.events:
+            precision = g.value(ev, v.hasDatePrecision)
+            local = str(precision).rstrip("/").rsplit("/", 1)[-1] if precision is not None else None
+            dates = sorted(str(d) for d in g.objects(ev, v.hasDate))
+            months: set[int] = set()
+            years: set[int] = set()
+            for value in dates:
+                found_years, found_months = event_span(value)
+                years.update(found_years)
+                months.update(found_months)
+            all_years |= years
+            story = " ".join(str(t) for t in _swedish(g, ev, v.hasText))
+            attrs = [("m", " ".join(f"{m:02d}" for m in sorted(months))),
+                     ("y", " ".join(str(y) for y in sorted(years))),
+                     ("x", story)]
+            data = "".join(f' data-{key}="{e(value)}"' for key, value in attrs if value)
+            shown = ", ".join(e(event_date(d, local)) for d in dates)
+            entries.append(((min(map(event_start, dates), default=(0, 0, 0)), self.page_path(ev)),
+                            f'<li{data}><span class="when">{shown}</span>{self.link(ev)}</li>\n'))
+
+        def select(key: str, heading: str, choices: list[tuple[str, str]]) -> str:
+            found = "".join(f'<option value="{e(value)}">{e(shown)}</option>\n' for value, shown in choices)
+            return (f'<p><label for="events-{key}">{e(heading)}</label>\n<select id="events-{key}">\n'
+                    f'<option value="">Alla</option>\n{found}</select></p>\n')
+
+        panel = (
+            '<div id="events-filter" class="filter" hidden>\n'
+            '<div class="filter-fields">\n'
+            '<p><label for="events-q">Sök i rubrik och text</label>\n'
+            '<input type="search" id="events-q"></p>\n'
+            + select("m", "Månad", [(f"{i:02d}", name) for i, name in enumerate(MONTHS, 1)])
+            + select("y", "År", [(str(y), str(y)) for y in sorted(all_years)])
+            + "</div>\n"
+            '<p class="meta">En händelse som bara är daterad till år visas inte när en månad är vald. '
+            'En händelse som är daterad till en årstid visas för årstidens månader.</p>\n'
+            '<p><button type="button" id="events-clear">Rensa</button></p>\n'
+            '<p id="events-count" role="status"></p>\n</div>\n'
+        )
+        listed = "".join(entry for _, entry in sorted(entries))
+        body = (
+            "<h1>Väderhistoria</h1>\n"
+            "<p>Väder som ändrade historien, i tidsordning med det äldsta först.</p>\n"
+            + (panel + f'<ol id="events" class="timeline">\n{listed}</ol>\n' if listed else "")
+            + '<script src="/events.js" defer></script>\n'
+        )
+        return self.page("historia", f"Väderhistoria – {SITE_NAME}", body)
 
     def filtered_sayings(self) -> tuple[str, str]:
         """The filter panel and the list of every saying on "Alla ordspråk". Each line carries
@@ -1515,6 +1589,7 @@ class Site:
         out: dict[str, str] = {
             "index.html": self.home_page(),
             "alla/index.html": self.all_page(),
+            "historia/index.html": self.history_page(),
             "om-sajten/index.html": self.about_page(),
             "kallor/index.html": self.sources_page(),
             "404.html": self.not_found_page(),
@@ -1537,6 +1612,7 @@ class Site:
         files["site.css"] = CSS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["today.js"] = SCRIPT_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["filter.js"] = FILTER_FILE.read_bytes().replace(b"\r\n", b"\n")
+        files["events.js"] = EVENTS_FILE.read_bytes().replace(b"\r\n", b"\n")
         files["weather.js"] = WEATHER_FILE.read_bytes().replace(b"\r\n", b"\n")
         try:
             files.update(history_files(self.g, self.base))
