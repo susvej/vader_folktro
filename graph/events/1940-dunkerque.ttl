@@ -1,0 +1,34 @@
+# Event: The clouds over Dunkirk (story 6.4). Claims and quotes: row 35 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1940-dunkerque
+    a :WeatherRelatedEvent ;
+    rdfs:label "Molnen över Dunkerque"@sv , "The clouds over Dunkirk"@en ;
+    :hasText "Mellan den 26 maj och den 4 juni 1940 evakuerades mer än 338 000 allierade soldater från Dunkerque. Vid flera tillfällen höll låga moln det tyska flygvapnets verksamhet nere till ett minimum."@sv ;
+    :hasDate "1940-05-26"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "cloud"@en ;
+    dct:source source:wikipedia-dunkirk-evacuation ;
+    :hasWeatherClaim claim:1940-dunkerque-1 .
+
+claim:1940-dunkerque-1
+    a :WeatherClaim ;
+    :hasText "Låga moln höll tidvis det tyska flyget nere."@sv ;
+    :quotation "Once more, low clouds kept Luftwaffe activity to a minimum."@en ;
+    dct:source source:wikipedia-dunkirk-evacuation .

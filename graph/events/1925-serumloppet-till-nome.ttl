@@ -1,0 +1,40 @@
+# Event: The serum run to Nome (story 6.4). Claims and quotes: row 31 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1925-serumloppet-till-nome
+    a :WeatherRelatedEvent ;
+    rdfs:label "Serumloppet till Nome"@sv , "The serum run to Nome"@en ;
+    :hasText "I januari och februari 1925 hotade difteri staden Nome i Alaska. Motgiftet fördes dit med hundspann i stafett. Flygplanen med öppna förarplatser och vattenkylda motorer ansågs olämpliga för resan. Hundförarna mötte sträng kyla, ned till omkring 46 minusgrader när en av dem gav sig av, och delar av leden saknade skydd mot stormar och snöyra."@sv ;
+    :hasDate "1925-01"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "cold"@en , "storm"@en , "snow"@en ;
+    dct:source source:wikipedia-1925-serum-run-to-nome ;
+    :hasWeatherClaim claim:1925-serumloppet-till-nome-1 , claim:1925-serumloppet-till-nome-2 .
+
+claim:1925-serumloppet-till-nome-1
+    a :WeatherClaim ;
+    :hasText "Det var omkring 46 minusgrader när en av hundförarna gav sig av."@sv ;
+    :quotation "Despite a temperature of −50 °F (−46 °C), Shannon left immediately"@en ;
+    dct:source source:wikipedia-1925-serum-run-to-nome .
+
+claim:1925-serumloppet-till-nome-2
+    a :WeatherClaim ;
+    :hasText "Delar av leden saknade skydd mot stormar och snöyra."@sv ;
+    :quotation "with no protection from gales and blizzards"@en ;
+    dct:source source:wikipedia-1925-serum-run-to-nome .

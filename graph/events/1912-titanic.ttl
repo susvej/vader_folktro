@@ -1,0 +1,41 @@
+# Event: Titanic and the ice of 1912 (story 6.4). Claims and quotes: row 30 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1912-titanic
+    a :WeatherRelatedEvent ;
+    rdfs:label "Titanic och isen 1912"@sv , "Titanic and the ice of 1912"@en ;
+    :hasText "Kvällen den 14 april 1912 var klar, lugn och mycket kall när Titanic gick på ett isberg. Fartyget sjönk tidigt nästa morgon, och omkring 1 500 människor dog. En mild vinter hade gjort att ovanligt många isberg lossnat och drivit väster om Grönland. Utredningarna pekade samtidigt på för få livbåtar och på att kaptenen inte tagit isvarningarna på tillräckligt allvar."@sv ;
+    :hasDate "1912-04-15"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "ice"@en , "cold"@en ;
+    dct:source source:wikipedia-titanic ,
+        source:wikipedia-sinking-of-the-titanic ;
+    :hasWeatherClaim claim:1912-titanic-1 , claim:1912-titanic-2 .
+
+claim:1912-titanic-1
+    a :WeatherClaim ;
+    :hasText "Kvällen var klar, lugn och mycket kall."@sv ;
+    :quotation "by the evening of Sunday 14 April, it became clear, calm, and very cold."@en ;
+    dct:source source:wikipedia-titanic .
+
+claim:1912-titanic-2
+    a :WeatherClaim ;
+    :hasText "En mild vinter gjorde att många isberg drev ut väster om Grönland."@sv ;
+    :quotation "These conditions were attributed to a mild winter that caused large numbers of icebergs to shift off the west coast of Greenland."@en ;
+    dct:source source:wikipedia-sinking-of-the-titanic .

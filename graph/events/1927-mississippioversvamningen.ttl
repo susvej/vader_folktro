@@ -1,0 +1,40 @@
+# Event: The Great Mississippi Flood of 1927 (story 6.4). Claims and quotes: row 32 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1927-mississippioversvamningen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Mississippiöversvämningen 1927"@sv , "The Great Mississippi Flood of 1927"@en ;
+    :hasText "Översvämningen började efter häftiga regn i flodens mellersta avrinningsområde sommaren 1926. År 1927 brast skyddsvallarna på minst 145 ställen, och omkring 70 000 kvadratkilometer sattes under vatten. Hundratusentals blev hemlösa, däribland över 200 000 afroamerikaner. Många av dem flyttade sedan till städerna i norr. Efteråt byggdes genom en lag 1928 världens längsta system av skyddsvallar."@sv ;
+    :hasDate "1927"^^edtf:EDTF ;
+    :hasDatePrecision precision:year ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en , "flood"@en ;
+    dct:source source:wikipedia-great-mississippi-flood-of-1927 ;
+    :hasWeatherClaim claim:1927-mississippioversvamningen-1 , claim:1927-mississippioversvamningen-2 .
+
+claim:1927-mississippioversvamningen-1
+    a :WeatherClaim ;
+    :hasText "Översvämningen började efter häftiga regn sommaren 1926."@sv ;
+    :quotation "Flooding began due to heavy rainfall in summer 1926 across the river's central basin."@en ;
+    dct:source source:wikipedia-great-mississippi-flood-of-1927 .
+
+claim:1927-mississippioversvamningen-2
+    a :WeatherClaim ;
+    :hasText "Omkring 70 000 kvadratkilometer sattes under vatten."@sv ;
+    :quotation "with 27,000 square miles (70,000 km2) inundated"@en ;
+    dct:source source:wikipedia-great-mississippi-flood-of-1927 .

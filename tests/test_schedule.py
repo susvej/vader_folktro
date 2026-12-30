@@ -145,7 +145,7 @@ def test_a_season_event_is_proposed_on_the_first_of_its_months(proposal):
     for on in ("2027-01-01", "2027-02-01", "2027-12-01"):
         # month events of January or February come before the winter seasons
         assert proposal[on]["events"][-2:] == ["1709-stora-frostvintern", "1779-1780-harda-vintern-i-nordamerika"]
-    assert sum(bool(day["events"]) for day in proposal.values()) == 31  # each day event, and the firsts of the months and seasons
+    assert sum(bool(day["events"]) for day in proposal.values()) == 37  # each day event, and the firsts of the months and seasons
 
 
 # --- ranking by Gemini (faked) -----------------------------------------------------------

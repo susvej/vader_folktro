@@ -122,47 +122,47 @@ Den 8–10 oktober 1871 härjade en storbrand i Chicago. Orsaken till att den br
 [Stora branden i Chicago](https://sv.wikipedia.org/wiki/Stora_Chicagobranden)
 
 ### 29. Orkanen i Galveston, 8 september 1900
-En orkan med stormflod svepte över den låga östaden i Texas. Mellan 6 000 och 12 000 människor dog. Det är fortfarande den dödligaste naturkatastrofen i USA:s historia.
+Den 8 september 1900 drog en orkan in över Texas kust. Den förde med sig en stormflod på över fyra och en halv meter som sköljde över hela den låga ön Galveston. Mellan 6 000 och 12 000 människor dog, och den siffra som oftast nämns i officiella rapporter är 8 000. Orkanen är fortfarande den dödligaste naturkatastrofen i USA:s historia.
 [Orkanen i Galveston 1900](https://sv.wikipedia.org/wiki/Orkanen_Galveston)
 
 ### 30. Titanic, 14–15 april 1912
-Fartyget gick på ett isberg en lugn, klar och månlös natt, under en säsong med ovanligt mycket is långt söderut. Omkring 1 500 människor dog. Farten och bristen på livbåtar var avgörande.
+Kvällen den 14 april 1912 var klar, lugn och mycket kall när Titanic gick på ett isberg. Fartyget sjönk tidigt nästa morgon, och omkring 1 500 människor dog. En mild vinter hade gjort att ovanligt många isberg lossnat och drivit väster om Grönland. Utredningarna pekade samtidigt på för få livbåtar och på att kaptenen inte tagit isvarningarna på tillräckligt allvar.
 [Titanic](https://sv.wikipedia.org/wiki/RMS_Titanic)
 
 ### 31. Serumloppet till Nome, januari–februari 1925
-Difteri hotade Nome i Alaska. Flyg ansågs inte pålitligt i vinterkylan, så hundspann i stafett förde fram motgiftet omkring 1 085 kilometer på under sex dygn.
+I januari och februari 1925 hotade difteri staden Nome i Alaska. Motgiftet fördes dit med hundspann i stafett. Flygplanen med öppna förarplatser och vattenkylda motorer ansågs olämpliga för resan. Hundförarna mötte sträng kyla, ned till omkring 46 minusgrader när en av dem gav sig av, och delar av leden saknade skydd mot stormar och snöyra.
 [Serumloppet till Nome](https://sv.wikipedia.org/wiki/Serumtransporten_till_Nome)
 
 ### 32. Den stora Mississippiöversvämningen, 1927
-Månader av häftigt regn fick skyddsvallarna att brista, och väldiga områden översvämmades. Hundratusentals fick lämna sina hem, många av dem svarta lantarbetare, vilket skyndade på flytten norrut och ändrade den federala översvämningspolitiken.
+Översvämningen började efter häftiga regn i flodens mellersta avrinningsområde sommaren 1926. År 1927 brast skyddsvallarna på minst 145 ställen, och omkring 70 000 kvadratkilometer sattes under vatten. Hundratusentals blev hemlösa, däribland över 200 000 afroamerikaner. Många av dem flyttade sedan till städerna i norr. Efteråt byggdes genom en lag 1928 världens längsta system av skyddsvallar.
 [Mississippiöversvämningen 1927](https://sv.wikipedia.org/wiki/Mississippiflodens_%C3%B6versv%C3%A4mning_1927)
 
 ### 33. Dust Bowl, 1930-talet
-Torka på de stora slätterna, efter att gräsmarken plöjts upp, gav väldiga sandstormar. Gårdar gick under och många familjer flyttade västerut.
+Under 1930-talet drabbades de stora slätterna i USA av svår torka och sandstormar. Orsaken var både naturlig och mänsklig: torkan och ett jordbruk som förstörde matjorden utan att skydda den mot vinden. När gräset var borta lyfte slätternas starka vindar jorden i väldiga dammstormar. Tiotusentals fattiga familjer fick överge sina gårdar, och många begav sig västerut.
 [Dust Bowl](https://sv.wikipedia.org/wiki/Dust_Bowl)
 
 ### 34. Hindenburg, 6 maj 1937
-Det tyska luftskeppet fattade eld när det skulle landa i Lakehurst, New Jersey, efter att åskväder dragit förbi. Den troligaste förklaringen är att en elektrostatisk gnista tände läckande vätgas. 36 människor dog.
+Den 6 maj 1937 fattade det tyska luftskeppet Hindenburg eld när det skulle förtöja i Lakehurst, New Jersey. Åskvädren hade då dragit förbi. Under resan hade skeppet passerat en väderfront med hög luftfuktighet och stark elektrisk laddning. Utredningarna drog slutsatsen att statisk elektricitet troligen antände läckande vätgas. Olyckan krävde 36 liv.
 [Hindenburgolyckan (på engelska)](https://en.wikipedia.org/wiki/Hindenburg_disaster)
 
 ### 35. Dunkerque, 26 maj–4 juni 1940
-Över 330 000 allierade soldater evakuerades. Småbåtar arbetade från stränderna, och låga moln höll tidvis tillbaka de tyska flygplanen.
+Mellan den 26 maj och den 4 juni 1940 evakuerades mer än 338 000 allierade soldater från Dunkerque. Vid flera tillfällen höll låga moln det tyska flygvapnets verksamhet nere till ett minimum.
 [Evakueringen från Dunkerque](https://sv.wikipedia.org/wiki/Operation_Dynamo)
 
 ### 36. Framför Moskva, oktober–december 1941
-Höstleran bromsade den tyska framryckningen, och sedan slog sträng kyla mot trupper utan vinterutrustning. Långa underhållslinjer och det sovjetiska motståndet var lika viktiga.
+I oktober 1941 föll den första snön framför Moskva. Den smälte snabbt och förvandlade vägar och fält till djup lera, rasputitsa, som bromsade de tyska pansarförbanden så att sovjetiska styrkor kunde dra sig tillbaka och omgruppera. Senare kom sträng kyla, och de tyska trupperna frös utan vinterkläder. Även allvarliga underhållsproblem tvingade tyskarna att tillfälligt stoppa anfallen.
 [Slaget om Moskva](https://sv.wikipedia.org/wiki/Slaget_om_Moskva)
 
 ### 37. Ardenneroffensiven, december 1944
-Den tyska offensiven i Ardennerna började under låga moln och dimma som höll de allierade flygplanen på marken. När det klarnade omkring den 23 december kunde de anfalla. Soldaterna led av snö och kyla.
+I december 1944 gick tyska styrkor till anfall i Ardennerna. Planen räknade med dåligt väder, tät dimma och låga moln, som skulle minska de allierades övertag i luften. Tunga moln höll länge flyget på marken, och delar av området drabbades av kraftiga snöstormar. Den 23 december började vädret bli bättre, så att det allierade flyget kunde anfalla.
 [Ardenneroffensiven](https://sv.wikipedia.org/wiki/Ardenneroffensiven)
 
 ### 38. Kokura och Nagasaki, 9 augusti 1945
-Den andra atombomben var avsedd för Kokura, men dis och rök dolde målet. Planet flög vidare till Nagasaki, där tiotusentals människor dödades.
+Den 9 augusti 1945 var staden Kokura det främsta målet för den andra atombomben. Moln och rök täckte då omkring 70 procent av området och dolde siktpunkten. Med ont om bränsle, efter förseningar och dåligt väder, flög planen vidare till reservmålet Nagasaki. Av stadens 250 000 till 270 000 invånare beräknas 60 000 till 80 000 ha dött före årets slut.
 [Atombombningarna av Hiroshima och Nagasaki](https://sv.wikipedia.org/wiki/Atombomberna_%C3%B6ver_Hiroshima_och_Nagasaki)
 
 ### 39. Smogen i Donora, oktober 1948
-Ett lager varmare luft stängde i flera dagar in fabriksutsläppen över en bruksort i Pennsylvania. Omkring 20 människor dog och tusentals blev sjuka. Händelsen bidrog till USA:s lagar om ren luft.
+Från den 27 oktober 1948 låg en giftig smog i flera dagar över bruksorten Donora i Pennsylvania. Under en inversion, då varmare luft ligger som ett lock över kallare, stängdes utsläpp från stadens zink- och stålverk in. Tjugo människor dog, och över 6 000 av 14 000 invånare fick besvär med andningen. Händelsen anses ha bidragit till rörelsen för renare luft i USA.
 [Smogen i Donora (på engelska)](https://en.wikipedia.org/wiki/1948_Donora_smog)
 
 ### 40. Den stora smogen i London, 5–9 december 1952

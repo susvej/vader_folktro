@@ -51,6 +51,17 @@ SEEDS |= {
     "1863-lermarschen",
     "1863-regnet-efter-gettysburg",
     "1871-stora-branden-i-chicago",
+    "1900-orkanen-i-galveston",
+    "1912-titanic",
+    "1925-serumloppet-till-nome",
+    "1927-mississippioversvamningen",
+    "1930-1940-dust-bowl",
+    "1937-hindenburg",
+    "1940-dunkerque",
+    "1941-framfor-moskva",
+    "1944-ardenneroffensiven",
+    "1945-kokura-och-nagasaki",
+    "1948-smogen-i-donora",
 }
 MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
 # Words that name a climate period in a text; a text may use them only when the event

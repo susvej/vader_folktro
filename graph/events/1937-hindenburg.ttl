@@ -1,0 +1,46 @@
+# Event: The Hindenburg disaster (story 6.4). Claims and quotes: row 34 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1937-hindenburg
+    a :WeatherRelatedEvent ;
+    rdfs:label "Hindenburg i Lakehurst"@sv , "The Hindenburg disaster"@en ;
+    :hasText "Den 6 maj 1937 fattade det tyska luftskeppet Hindenburg eld när det skulle förtöja i Lakehurst, New Jersey. Åskvädren hade då dragit förbi. Under resan hade skeppet passerat en väderfront med hög luftfuktighet och stark elektrisk laddning. Utredningarna drog slutsatsen att statisk elektricitet troligen antände läckande vätgas. Olyckan krävde 36 liv."@sv ;
+    :hasDate "1937-05-06"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "rain"@en ;
+    dct:source source:wikipedia-hindenburg-disaster ;
+    :hasWeatherClaim claim:1937-hindenburg-1 , claim:1937-hindenburg-2 , claim:1937-hindenburg-3 .
+
+claim:1937-hindenburg-1
+    a :WeatherClaim ;
+    :hasText "Åskvädren hade dragit förbi när skeppet skulle landa."@sv ;
+    :quotation "After being notified at 6:22 p.m. that the storms had passed, Pruss directed the airship back to Lakehurst to make its landing almost half a day late."@en ;
+    dct:source source:wikipedia-hindenburg-disaster .
+
+claim:1937-hindenburg-2
+    a :WeatherClaim ;
+    :hasText "Skeppet hade passerat en fuktig väderfront med stark elektrisk laddning."@sv ;
+    :quotation "the Hindenburg passed through a weather front of high humidity and high electrical charge."@en ;
+    dct:source source:wikipedia-hindenburg-disaster .
+
+claim:1937-hindenburg-3
+    a :WeatherClaim ;
+    :hasText "Statisk elektricitet antände troligen läckande vätgas."@sv ;
+    :quotation "the most likely cause was the ignition of leaking hydrogen by static electricity."@en ;
+    dct:source source:wikipedia-hindenburg-disaster .

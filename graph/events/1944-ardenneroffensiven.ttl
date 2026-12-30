@@ -1,0 +1,52 @@
+# Event: The Battle of the Bulge (story 6.4). Claims and quotes: row 37 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1944-ardenneroffensiven
+    a :WeatherRelatedEvent ;
+    rdfs:label "Ardenneroffensiven"@sv , "The Battle of the Bulge"@en ;
+    :hasText "I december 1944 gick tyska styrkor till anfall i Ardennerna. Planen räknade med dåligt väder, tät dimma och låga moln, som skulle minska de allierades övertag i luften. Tunga moln höll länge flyget på marken, och delar av området drabbades av kraftiga snöstormar. Den 23 december började vädret bli bättre, så att det allierade flyget kunde anfalla."@sv ;
+    :hasDate "1944-12"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "fog"@en , "snow"@en ;
+    dct:source source:wikipedia-battle-of-the-bulge ;
+    :hasWeatherClaim claim:1944-ardenneroffensiven-1 , claim:1944-ardenneroffensiven-2 , claim:1944-ardenneroffensiven-3 , claim:1944-ardenneroffensiven-4 .
+
+claim:1944-ardenneroffensiven-1
+    a :WeatherClaim ;
+    :hasText "Den tyska planen räknade med tät dimma och låga moln."@sv ;
+    :quotation "The plan banked on unfavorable weather, including thick fog and low-lying clouds, which would minimize the Allied air advantage."@en ;
+    dct:source source:wikipedia-battle-of-the-bulge .
+
+claim:1944-ardenneroffensiven-2
+    a :WeatherClaim ;
+    :hasText "Tunga moln höll länge det allierade flyget på marken."@sv ;
+    :quotation "heavy clouds that grounded the Allies' superior air forces for an extended period."@en ;
+    dct:source source:wikipedia-battle-of-the-bulge .
+
+claim:1944-ardenneroffensiven-3
+    a :WeatherClaim ;
+    :hasText "Kraftiga snöstormar drog över delar av Ardennerna."@sv ;
+    :quotation "Heavy snowstorms engulfed parts of the Ardennes area."@en ;
+    dct:source source:wikipedia-battle-of-the-bulge .
+
+claim:1944-ardenneroffensiven-4
+    a :WeatherClaim ;
+    :hasText "Den 23 december blev vädret bättre och flyget kunde anfalla."@sv ;
+    :quotation "On 23 December, the weather conditions started improving, allowing the Allied air forces to attack."@en ;
+    dct:source source:wikipedia-battle-of-the-bulge .

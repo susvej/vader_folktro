@@ -122,47 +122,47 @@ Chicago burned on 8-10 October 1871. The cause was never established, but the fa
 [Great Chicago Fire](https://en.wikipedia.org/wiki/Great_Chicago_Fire)
 
 ### 29. Galveston hurricane, 8 September 1900
-A hurricane and storm surge swept over the low island city in Texas. Between 6,000 and 12,000 people died. It remains the deadliest natural disaster in US history.
+On 8 September 1900 a hurricane struck the Texas coast, with a storm surge of more than 4.5 metres washing over the low island of Galveston. Between 6,000 and 12,000 people died, 8,000 being the number most cited. It remains the deadliest natural disaster in US history.
 [1900 Galveston hurricane](https://en.wikipedia.org/wiki/1900_Galveston_hurricane)
 
 ### 30. Titanic, 14–15 April 1912
-The liner struck an iceberg on a calm, clear, moonless night, in a season with unusually much ice far south. About 1,500 people died. Speed and too few lifeboats were decisive.
+The evening of 14 April 1912 was clear, calm and very cold when Titanic struck an iceberg; she sank early the next morning and about 1,500 people died. A mild winter had sent unusually many icebergs adrift. The inquiries pointed to too few lifeboats and to ice warnings not taken seriously enough.
 [Titanic](https://en.wikipedia.org/wiki/Titanic)
 
 ### 31. Serum run to Nome, January–February 1925
-Diphtheria threatened Nome, Alaska. Flying was not considered reliable in the winter cold, so relays of dog sleds carried antitoxin about 1,085 km in under six days.
+In January and February 1925 diphtheria threatened Nome, and dog-sled relays brought the antitoxin. Planes with open cockpits and water-cooled engines were judged unfit. The mushers met severe cold, and parts of the route had no shelter from gales and blizzards.
 [1925 serum run to Nome](https://en.wikipedia.org/wiki/1925_serum_run_to_Nome)
 
 ### 32. Great Mississippi Flood, 1927
-Months of heavy rain burst the levees and flooded vast areas. Hundreds of thousands were displaced, many of them Black farm workers, which sped up migration north and changed federal flood policy.
+The flood began with heavy rain in the summer of 1926. In 1927 the levees broke in at least 145 places and about 70,000 square kilometres were flooded. Hundreds of thousands were made homeless, among them over 200,000 African Americans, many of whom later moved north. The law of 1928 led to the world's longest system of levees.
 [Great Mississippi Flood of 1927](https://en.wikipedia.org/wiki/Great_Mississippi_Flood_of_1927)
 
 ### 33. Dust Bowl, the 1930s
-Drought on the Great Plains, after ploughing up of the grassland, produced huge dust storms. Farms failed and many families moved west.
+In the 1930s the Great Plains suffered severe drought and dust storms, caused both by nature and by farming that left the soil unprotected. Strong winds lifted the topsoil. Tens of thousands of families had to leave their farms, many going west.
 [Dust Bowl](https://en.wikipedia.org/wiki/Dust_Bowl)
 
 ### 34. Hindenburg, 6 May 1937
-The German airship caught fire while landing at Lakehurst, New Jersey, after thunderstorms had passed. The likeliest explanation is an electrostatic spark igniting leaking hydrogen. 36 people died.
+On 6 May 1937 the German airship Hindenburg caught fire while docking at Lakehurst, New Jersey, after thunderstorms had passed. It had flown through a humid, highly charged weather front. Investigators concluded that static electricity probably ignited leaking hydrogen. 36 people died.
 [Hindenburg disaster](https://en.wikipedia.org/wiki/Hindenburg_disaster)
 
 ### 35. Dunkirk, 26 May – 4 June 1940
-More than 330,000 Allied soldiers were evacuated. Small boats worked off the beaches, and low cloud at times held back German aircraft.
+Between 26 May and 4 June 1940 more than 338,000 Allied soldiers were evacuated from Dunkirk. At times low clouds kept German air activity to a minimum.
 [Dunkirk evacuation](https://en.wikipedia.org/wiki/Dunkirk_evacuation)
 
 ### 36. Before Moscow, October–December 1941
-Autumn mud slowed the German advance, and severe frost then struck troops without winter equipment. Stretched supplies and Soviet resistance were just as important.
+In October 1941 the first snow before Moscow melted into deep mud that slowed the German armoured forces. Later severe cold came, and German troops froze without winter clothing. Serious supply problems also forced a pause in the attacks.
 [Battle of Moscow](https://en.wikipedia.org/wiki/Battle_of_Moscow)
 
 ### 37. Battle of the Bulge, December 1944
-The German offensive in the Ardennes began under low cloud and fog that grounded Allied aircraft. Clearing weather around 23 December let them attack. Soldiers suffered in snow and cold.
+In December 1944 German forces attacked in the Ardennes, counting on fog and low cloud to reduce Allied air superiority. Clouds grounded the planes for long, and snowstorms hit parts of the area. The weather improved on 23 December and the Allied air forces attacked.
 [Battle of the Bulge](https://en.wikipedia.org/wiki/Battle_of_the_Bulge)
 
 ### 38. Kokura and Nagasaki, 9 August 1945
-The second atomic bomb was meant for Kokura, but haze and smoke hid the target. The aircraft flew on to Nagasaki, where tens of thousands were killed.
+On 9 August 1945 Kokura was the primary target of the second atomic bomb, but cloud and smoke covered about 70 percent of the area. Short of fuel after delays and bad weather, the aircraft flew on to Nagasaki, where 60,000 to 80,000 people are estimated to have died by the end of the year.
 [Atomic bombings of Hiroshima and Nagasaki](https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki)
 
 ### 39. Donora smog, October 1948
-A temperature inversion trapped factory pollution over a Pennsylvania mill town for days. About 20 people died and thousands fell ill. It helped lead to US clean air laws.
+From 27 October 1948 a poisonous smog lay over Donora, Pennsylvania, for several days, with emissions from the zinc and steel works trapped by a temperature inversion. Twenty people died and over 6,000 had breathing problems. The event is credited with helping the movement for clean air.
 [1948 Donora smog](https://en.wikipedia.org/wiki/1948_Donora_smog)
 
 ### 40. Great Smog of London, 5–9 December 1952

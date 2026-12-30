@@ -1,0 +1,40 @@
+# Event: The Galveston hurricane (story 6.4). Claims and quotes: row 29 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1900-orkanen-i-galveston
+    a :WeatherRelatedEvent ;
+    rdfs:label "Orkanen i Galveston"@sv , "The Galveston hurricane"@en ;
+    :hasText "Den 8 september 1900 drog en orkan in över Texas kust. Den förde med sig en stormflod på över fyra och en halv meter som sköljde över hela den låga ön Galveston. Mellan 6 000 och 12 000 människor dog, och den siffra som oftast nämns i officiella rapporter är 8 000. Orkanen är fortfarande den dödligaste naturkatastrofen i USA:s historia."@sv ;
+    :hasDate "1900-09-08"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en , "storm surge"@en ;
+    dct:source source:wikipedia-1900-galveston-hurricane ;
+    :hasWeatherClaim claim:1900-orkanen-i-galveston-1 , claim:1900-orkanen-i-galveston-2 .
+
+claim:1900-orkanen-i-galveston-1
+    a :WeatherClaim ;
+    :hasText "Orkanen nådde land på kvällen den 8 september."@sv ;
+    :quotation "The cyclone made landfall around 8:00 p.m CST on September 8"@en ;
+    dct:source source:wikipedia-1900-galveston-hurricane .
+
+claim:1900-orkanen-i-galveston-2
+    a :WeatherClaim ;
+    :hasText "En stormflod på över fyra och en halv meter sköljde över hela ön."@sv ;
+    :quotation "The hurricane brought with it a storm surge of over 15 ft (4.6 m) that washed over the entire island."@en ;
+    dct:source source:wikipedia-1900-galveston-hurricane .

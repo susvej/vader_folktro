@@ -1,0 +1,34 @@
+# Event: The Donora smog (story 6.4). Claims and quotes: row 39 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1948-smogen-i-donora
+    a :WeatherRelatedEvent ;
+    rdfs:label "Smogen i Donora"@sv , "The Donora smog"@en ;
+    :hasText "Från den 27 oktober 1948 låg en giftig smog i flera dagar över bruksorten Donora i Pennsylvania. Under en inversion, då varmare luft ligger som ett lock över kallare, stängdes utsläpp från stadens zink- och stålverk in. Tjugo människor dog, och över 6 000 av 14 000 invånare fick besvär med andningen. Händelsen anses ha bidragit till rörelsen för renare luft i USA."@sv ;
+    :hasDate "1948-10-27"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "fog"@en ;
+    dct:source source:wikipedia-1948-donora-smog ;
+    :hasWeatherClaim claim:1948-smogen-i-donora-1 .
+
+claim:1948-smogen-i-donora-1
+    a :WeatherClaim ;
+    :hasText "En inversion stängde in fabrikernas utsläpp."@sv ;
+    :quotation "from U.S. Steel's Donora Zinc Works and its American Steel & Wire plant during an atmospheric temperature inversion."@en ;
+    dct:source source:wikipedia-1948-donora-smog .

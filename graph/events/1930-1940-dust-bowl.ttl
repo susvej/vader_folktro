@@ -1,0 +1,40 @@
+# Event: The Dust Bowl (story 6.4). Claims and quotes: row 33 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1930-1940-dust-bowl
+    a :WeatherRelatedEvent ;
+    rdfs:label "Dust Bowl på de stora slätterna"@sv , "The Dust Bowl"@en ;
+    :hasText "Under 1930-talet drabbades de stora slätterna i USA av svår torka och sandstormar. Orsaken var både naturlig och mänsklig: torkan och ett jordbruk som förstörde matjorden utan att skydda den mot vinden. När gräset var borta lyfte slätternas starka vindar jorden i väldiga dammstormar. Tiotusentals fattiga familjer fick överge sina gårdar, och många begav sig västerut."@sv ;
+    :hasDate "1930/1940"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "wind"@en ;
+    dct:source source:wikipedia-dust-bowl ;
+    :hasWeatherClaim claim:1930-1940-dust-bowl-1 , claim:1930-1940-dust-bowl-2 .
+
+claim:1930-1940-dust-bowl-1
+    a :WeatherClaim ;
+    :hasText "Både svår torka och människans jordbruk låg bakom."@sv ;
+    :quotation "The phenomenon was caused by a combination of natural factors, including severe drought, and human behavior"@en ;
+    dct:source source:wikipedia-dust-bowl .
+
+claim:1930-1940-dust-bowl-2
+    a :WeatherClaim ;
+    :hasText "Utan gräs lyfte de starka vindarna matjorden i väldiga dammstormar."@sv ;
+    :quotation "Without indigenous grasses in place, the plains' high winds picked up the topsoil and created massive dust storms."@en ;
+    dct:source source:wikipedia-dust-bowl .
