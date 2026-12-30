@@ -1,0 +1,34 @@
+# Event: The squall at Yorktown (story 6.4). Claims and quotes: row 16 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1781-stormbyn-vid-yorktown
+    a :WeatherRelatedEvent ;
+    rdfs:label "Stormbyn vid Yorktown"@sv , "The squall at Yorktown"@en ;
+    :hasText "I oktober 1781 var den brittiske generalen Cornwallis helt omringad i Yorktown av amerikanska och franska styrkor. Han försökte föra över sina trupper till andra sidan York River. En första omgång båtar kom över, men när de vände tillbaka för att hämta fler slog en stormby till och gjorde flykten omöjlig. Den 19 oktober kapitulerade britterna. Då var läget redan mycket svårt, och stormbyn stängde en sista utväg."@sv ;
+    :hasDate "1781-10-16"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-siege-of-yorktown ;
+    :hasWeatherClaim claim:1781-stormbyn-vid-yorktown-1 .
+
+claim:1781-stormbyn-vid-yorktown-1
+    a :WeatherClaim ;
+    :hasText "En stormby slog till när båtarna vände för att hämta fler soldater och gjorde flykten omöjlig."@sv ;
+    :quotation "One wave of boats made it across, but a squall hit when they returned to take more soldiers, making the evacuation impossible."@en ;
+    dct:source source:wikipedia-siege-of-yorktown .

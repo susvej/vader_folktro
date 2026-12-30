@@ -1,0 +1,49 @@
+# Event: The Great Fire of London (story 6.4). Claims and quotes: row 10 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1666-stora-branden-i-london
+    a :WeatherRelatedEvent ;
+    rdfs:label "Stora branden i London"@sv , "The Great Fire of London"@en ;
+    :hasText "London led av torka efter en lång, torr sommar 1666. Den 12 september (2 september, tio dagar tidigare, i Englands julianska kalender) bröt en brand ut som spred sig snabbt, hjälpt av en stark östlig vind. Branden varade till den 15 september och härjade ut den medeltida staden innanför den gamla romerska muren. Många blev hemlösa och slog läger på fälten norr om staden. Elden kunde till slut hejdas när vinden mojnade och brandgator sprängdes med krut."@sv ;
+    :hasDate "1666-09-12"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "2 september 1666 (g.s.)"@sv ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "drought"@en , "wind"@en ;
+    dct:source source:london-fire-brigade-great-fire ,
+        source:wikipedia-great-fire-of-london ;
+    :hasWeatherClaim claim:1666-stora-branden-i-london-1 , claim:1666-stora-branden-i-london-2 , claim:1666-stora-branden-i-london-3 .
+
+claim:1666-stora-branden-i-london-1
+    a :WeatherClaim ;
+    :hasText "Efter en lång, torr sommar rådde torka i staden."@sv ;
+    :quotation "Following a long, dry summer the city was suffering a drought."@en ;
+    dct:source source:london-fire-brigade-great-fire .
+
+claim:1666-stora-branden-i-london-2
+    a :WeatherClaim ;
+    :hasText "Elden spred sig snabbt, hjälpt av en stark östlig vind."@sv ;
+    :quotation "It spread rapidly, helped by a strong wind from the east."@en ;
+    dct:source source:london-fire-brigade-great-fire .
+
+claim:1666-stora-branden-i-london-3
+    a :WeatherClaim ;
+    :hasText "Vinden mojnade, vilket bidrog till att elden kunde hejdas."@sv ;
+    :quotation "the strong east wind dropped, and the Tower of London garrison used gunpowder to create effective firebreaks, halting further spread eastward."@en ;
+    dct:source source:wikipedia-great-fire-of-london .

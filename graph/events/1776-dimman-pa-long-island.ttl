@@ -1,0 +1,34 @@
+# Event: The fog after the Battle of Long Island (story 6.4). Claims and quotes: row 12 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1776-dimman-pa-long-island
+    a :WeatherRelatedEvent ;
+    rdfs:label "Dimman efter slaget på Long Island"@sv , "The fog after the Battle of Long Island"@en ;
+    :hasText "Efter nederlaget på Long Island i augusti 1776 var George Washingtons armé omringad på Brooklyn Heights med East River i ryggen. Natten till den 30 augusti förde han hela armén över till Manhattan utan att förlora ett liv. En dimma lade sig och dolde reträtten för britterna. Armén kunde fortsätta kriget, även om Washington sedan förlorade nya slag."@sv ;
+    :hasDate "1776-08-30"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "fog"@en ;
+    dct:source source:wikipedia-battle-of-long-island ;
+    :hasWeatherClaim claim:1776-dimman-pa-long-island-1 .
+
+claim:1776-dimman-pa-long-island-1
+    a :WeatherClaim ;
+    :hasText "En dimma lade sig och dolde reträtten för britterna."@sv ;
+    :quotation "A fog settled in and concealed the evacuation from the British."@en ;
+    dct:source source:wikipedia-battle-of-long-island .

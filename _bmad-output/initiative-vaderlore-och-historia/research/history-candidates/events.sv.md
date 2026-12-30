@@ -14,7 +14,7 @@ I september 480 f.Kr. möttes en grekisk flotta och en mycket större persisk i 
 [Slaget vid Salamis](https://sv.wikipedia.org/wiki/Slaget_vid_Salamis)
 
 ### 2. Teutoburgerskogen, september år 9
-Germanska krigare under Arminius överföll tre romerska legioner som marscherade genom skogig och sumpig terräng. Ett skyfall gjorde det svårt för romarna att ta sig fram. Legionerna förintades, och Rom gav upp att erövra Germanien och stannade vid Rhen.
+I september år 9 överföll germanska krigare under Arminius tre romerska legioner som marscherade genom tät skog. Ett skyfall gjorde det ännu svårare för romarna att ta sig fram. Nya förband fick skickas till Rhen för att ersätta de förlorade legionerna. Nederlaget avskräckte romarna från att erövra det så kallade Magna Germania, och Rhen blev gränsen mellan romarriket och resten av Germanien. Vädret var en försvårande omständighet i ett väl förberett bakhåll.
 [Slaget i Teutoburgerskogen](https://sv.wikipedia.org/wiki/Slaget_vid_Teutoburgerskogen)
 
 ### 3. Torkan i Mayariket, omkring år 800–1000
@@ -22,19 +22,19 @@ Ungefär mellan år 800 och 1000 drabbades Yucatán av svår torka, visar borrk�
 [Mayakulturens kollaps (på engelska)](https://en.wikipedia.org/wiki/Classic_Maya_collapse)
 
 ### 4. Tyfonerna mot de mongoliska flottorna, 1274 och 1281
-Khubilai khan sände två invasionsflottor mot Japan. Båda träffades av stormar; tyfonen 1281 förstörde en stor del av den andra flottan. Japanerna kallade dem *kamikaze*, gudarnas vind. Det japanska motståndet och dåligt byggda skepp bidrog också.
+År 1274 och 1281 sände Khubilai khan flottor för att erövra Japan. Båda gångerna förknippas misslyckandet med storm. Det är osäkert var stormen 1274 drabbade flottan, men den 15 augusti 1281 slog en stor tyfon mot flottan där den låg för ankar och ödelade den. Japanerna kallade tyfonen kamikaze, gudarnas vind. Meteorologen Arakawa Hidetoshi har framhållit att dåliga skepp och förluster i strid också bidrog.
 [Mongolernas invasioner av Japan](https://sv.wikipedia.org/wiki/Mongolernas_invasion_av_Japan)
 
 ### 5. Belägringen av Wien, september–oktober 1529
-Suleimans armé marscherade genom en ovanligt våt säsong. Mycket av det tunga artilleriet blev kvar i leran, och sjukdomar spreds. Belägringen misslyckades och osmanerna drog sig tillbaka i mitten av oktober när kylan närmade sig.
+Sultan Suleimans armé marscherade mot Wien under ett ovanligt regnigt år. Vårregnen orsakade översvämningar i Bulgarien, och många grova kanoner körde fast i leran och fick lämnas kvar. Sjukdomar spreds bland soldaterna. I september och oktober 1529 belägrade armén staden i drygt två veckor. Mer regn föll, anfallen misslyckades, och när förråden tröt och vintern närmade sig gav sultanen order om återtåg. Ett ovanligt kraftigt snöfall gjorde sedan förhållandena ännu värre.
 [Belägringen av Wien](https://sv.wikipedia.org/wiki/Bel%C3%A4gringen_av_Wien)
 
 ### 6. Den spanska armadan, augusti–september 1588
-Efter engelska angrepp i Engelska kanalen seglade den spanska flottan hem norrut runt Skottland och Irland. Svåra stormar på Atlanten förliste många skepp, och tusentals män drunknade, svalt ihjäl eller dödades i land. England firade stormarna som Guds hjälp.
+År 1588 seglade den spanska armadan mot England. Efter striderna i Engelska kanalen återstod bara att ta sig hem norr om Skottland och väster om Irland. Nordatlanten var det året ovanligt stormig, och många skepp förliste mot Irlands klippiga västkust. Omkring 5 000 man drunknade, svalt eller dödades när skeppen drivit i land i Skottland och på Irland. Fler skepp och sjömän gick förlorade i kyla och storm än i strid. Efteråt präglades medaljer med en latinsk inskrift som betyder att Gud blåste och fienden skingrades.
 [Den spanska armadan](https://sv.wikipedia.org/wiki/Spanska_armadan)
 
 ### 7. Mayflower når Cape Cod, november 1620
-Pilgrimerna var på väg till kolonin Virginia, som då sträckte sig till Hudsonfloden. Efter en stormig höstöverfart siktade de Cape Cod, försökte segla söderut, mötte grov vintersjö och vände. Kolonin grundades i Plymouth.
+Pilgrimerna på Mayflower hade tänkt sig till kolonin Virginia. Överfarten blev stormig, med ihållande nordostliga stormar och höga vågor. Den 21 november 1620 (11 november, tio dagar tidigare, i den julianska kalender som de använde) ankrade skeppet vid Cape Cod. Därifrån försökte de i flera dagar segla söderut, men den grova vintersjön tvingade dem tillbaka. Kolonin grundades i stället i Plymouth.
 [Mayflower](https://sv.wikipedia.org/wiki/Mayflower)
 
 ### 8. Vasa sjunker, 10 augusti 1628
@@ -46,19 +46,19 @@ Prästen Johannes Campanius, född i Stockholm, kom 1643 till den svenska koloni
 [Johannes Campanius](https://sv.wikipedia.org/wiki/Johannes_Campanius)
 
 ### 10. Stora branden i London, 2–6 september 1666
-En lång, het och torr sommar hade gjort trästaden snustorr. En brand i ett bageri på Pudding Lane drevs på av en stark östlig vind och förstörde större delen av den gamla staden. Tiotusentals blev hemlösa.
+London led av torka efter en lång, torr sommar 1666. Den 12 september (2 september, tio dagar tidigare, i Englands julianska kalender) bröt en brand ut som spred sig snabbt, hjälpt av en stark östlig vind. Branden varade till den 15 september och härjade ut den medeltida staden innanför den gamla romerska muren. Många blev hemlösa och slog läger på fälten norr om staden. Elden kunde till slut hejdas när vinden mojnade och brandgator sprängdes med krut.
 [Stora branden i London](https://sv.wikipedia.org/wiki/Stora_branden_i_London)
 
 ### 11. Britterna lämnar Boston, mars 1776
-Washington befäste Dorchester Heights ovanför det brittiskhållna Boston. Britterna planerade ett anfall över vattnet, men en våldsam sydostlig storm natten till den 6 mars stoppade det. De lämnade Boston den 17 mars.
+I början av mars 1776 ställde George Washingtons trupper kanoner på Dorchester Heights, med utsikt över det brittiskhållna Boston och hamnen. Britterna planerade att anfalla över vattnet, men den 5 mars blåste det för hårt för roddbåtarna, och sent samma dag kom en snöstorm som stoppade all strid i flera dagar. När stormen lagt sig övervägde befälhavaren Howe saken igen och valde att spara armén. Den 17 mars lämnade britterna Boston och seglade till Halifax.
 [Befästningen av Dorchester Heights (på engelska)](https://en.wikipedia.org/wiki/Fortification_of_Dorchester_Heights)
 
 ### 12. Dimman efter slaget på Long Island, 29–30 augusti 1776
-Den besegrade amerikanska armén var instängd mot East River. Under natten fördes armén över till Manhattan. En tät dimma i gryningen dolde de sista båtarna. Armén överlevde och kunde kämpa vidare.
+Efter nederlaget på Long Island i augusti 1776 var George Washingtons armé omringad på Brooklyn Heights med East River i ryggen. Natten till den 30 augusti förde han hela armén över till Manhattan utan att förlora ett liv. En dimma lade sig och dolde reträtten för britterna. Armén kunde fortsätta kriget, även om Washington sedan förlorade nya slag.
 [Slaget på Long Island](https://sv.wikipedia.org/wiki/Slaget_vid_Long_Island)
 
 ### 13. Övergången av Delawarefloden, 25–26 december 1776
-Washingtons armé tog sig över den isfyllda floden om natten i snöblandat regn. Isflak försenade överfarten, men ovädret bidrog till att anfallet kom som en överraskning. Segern vid Trenton gav amerikanerna nytt mod.
+På juldagens kväll 1776 förde George Washington sin armé över Delawarefloden för att överraska fienden i Trenton. Vädret försämrades under kvällen, från duggregn till regn, snöblandat regn och snö. Isflak försenade överfarten av artilleriet till klockan tre på natten. Ovädret bidrog samtidigt till att den tyske befälhavaren Rall inte väntade sig något allvarligare anfall. Segern vid Trenton stärkte moralen i Washingtons armé.
 [Washingtons övergång av Delawarefloden (på engelska)](https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River)
 
 ### 14. Den hårda vintern, 1779–1780
@@ -66,11 +66,11 @@ Vintern 1779–80 var en av de kallaste man känner till i östra Nordamerika. I
 [Morristown National Historical Park (på engelska)](https://en.wikipedia.org/wiki/Morristown_National_Historical_Park)
 
 ### 15. Den stora orkanen, oktober 1780
-Den dödligaste kända atlantorkanen drabbade Barbados, Martinique, Saint Lucia och andra öar och dödade omkring 20 000 människor eller fler. Den brittiska flottan i kriget förlorade många skepp. Två andra stora orkaner slog till samma månad.
+I oktober 1780 drog den dödligaste kända atlantorkanen fram över Små Antillerna. Barbados, Martinique, Saint Lucia och Sint Eustatius drabbades, och uppskattningsvis minst 22 000 människor dog. Orkanen kom mitt under det amerikanska frihetskriget och vållade svåra förluster för den brittiska flottan, vilket försvagade britternas kontroll över Atlanten. Två andra dödliga stormar inträffade samma månad.
 [1780 års orkan](https://sv.wikipedia.org/wiki/Stora_orkanen_1780)
 
 ### 16. Yorktown, oktober 1781
-Belägrad av amerikanska och franska styrkor försökte general Cornwallis natten till den 17 oktober föra över sina trupper på York River. En plötslig stormby skingrade båtarna. Han kapitulerade den 19 oktober.
+I oktober 1781 var den brittiske generalen Cornwallis helt omringad i Yorktown av amerikanska och franska styrkor. Han försökte föra över sina trupper till andra sidan York River. En första omgång båtar kom över, men när de vände tillbaka för att hämta fler slog en stormby till och gjorde flykten omöjlig. Den 19 oktober kapitulerade britterna. Då var läget redan mycket svårt, och stormbyn stängde en sista utväg.
 [Belägringen av Yorktown](https://sv.wikipedia.org/wiki/Bel%C3%A4gringen_av_Yorktown)
 
 ### 17. Frankrike före revolutionen, 1788–1789

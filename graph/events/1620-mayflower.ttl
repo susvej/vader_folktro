@@ -1,0 +1,42 @@
+# Event: The Mayflower reaches Cape Cod (story 6.4). Claims and quotes: row 7 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1620-mayflower
+    a :WeatherRelatedEvent ;
+    rdfs:label "Mayflower når Cape Cod"@sv , "The Mayflower reaches Cape Cod"@en ;
+    :hasText "Pilgrimerna på Mayflower hade tänkt sig till kolonin Virginia. Överfarten blev stormig, med ihållande nordostliga stormar och höga vågor. Den 21 november 1620 (11 november, tio dagar tidigare, i den julianska kalender som de använde) ankrade skeppet vid Cape Cod. Därifrån försökte de i flera dagar segla söderut, men den grova vintersjön tvingade dem tillbaka. Kolonin grundades i stället i Plymouth."@sv ;
+    :hasDate "1620-11-21"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasCalendar calendar:julian ;
+    :sourceDate "11 november 1620 (g.s.)"@sv ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-mayflower ;
+    :hasWeatherClaim claim:1620-mayflower-1 , claim:1620-mayflower-2 .
+
+claim:1620-mayflower-1
+    a :WeatherClaim ;
+    :hasText "Under överfarten kom ihållande nordostliga stormar med höga vågor."@sv ;
+    :quotation "Then the weather changed, with continuous northeasterly storms and huge waves constantly crashing against the topside deck."@en ;
+    dct:source source:wikipedia-mayflower .
+
+claim:1620-mayflower-2
+    a :WeatherClaim ;
+    :hasText "Grov vintersjö tvingade skeppet att vända."@sv ;
+    :quotation "However, the strong winter seas forced them to return to the harbor at Cape Cod hook"@en ;
+    dct:source source:wikipedia-mayflower .

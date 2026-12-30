@@ -14,7 +14,7 @@ The Greek fleet met the much larger Persian fleet in the narrow strait between S
 [Battle of Salamis](https://en.wikipedia.org/wiki/Battle_of_Salamis)
 
 ### 2. Teutoburg Forest, September AD 9
-Germanic warriors under Arminius ambushed three Roman legions marching through wooded, boggy country. A downpour made it hard for the Romans to advance. The legions were destroyed, and Rome gave up conquering Germania and stayed at the Rhine.
+Germanic warriors under Arminius ambushed three Roman legions marching through thick forest, and a downpour made the Romans' position worse. The defeat deterred Rome from conquering Magna Germania, and the Rhine became the border.
 [Battle of the Teutoburg Forest](https://en.wikipedia.org/wiki/Battle_of_the_Teutoburg_Forest)
 
 ### 3. Maya droughts, about AD 800–1000
@@ -22,19 +22,19 @@ Lake sediments show a severe drought from about AD 800 to 1000, and cave deposit
 [Classic Maya collapse](https://en.wikipedia.org/wiki/Classic_Maya_collapse)
 
 ### 4. Typhoons against the Mongol fleets, 1274 and 1281
-Kublai Khan sent two invasion fleets against Japan. Both were hit by storms; the typhoon of 1281 destroyed much of the second fleet. The Japanese called it *kamikaze*, the divine wind. Japanese resistance and poorly built ships also contributed.
+Kublai Khan sent fleets to conquer Japan in 1274 and 1281. It is uncertain where the storm of 1274 struck; a great typhoon devastated the fleet at anchor on 15 August 1281. The Japanese called it kamikaze. Poor ships and losses in battle also played a part.
 [Mongol invasions of Japan](https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan)
 
 ### 5. Siege of Vienna, September–October 1529
-Suleiman's army marched through an unusually wet season. Much of the heavy artillery was left behind in the mud, and disease spread. The siege failed and the Ottomans withdrew in mid-October as cold weather approached.
+Suleiman's army marched in an unusually rainy year, and many heavy guns were left in the mud. Disease spread. The siege lasted just over two weeks in September and October 1529; more rain fell, the assaults failed, and with supplies low and winter near the army withdrew. Heavy snow then made things worse.
 [Siege of Vienna](https://en.wikipedia.org/wiki/Siege_of_Vienna_(1529))
 
 ### 6. The Spanish Armada, August–September 1588
-After English attacks in the Channel, the Spanish fleet sailed home north around Scotland and Ireland. Severe Atlantic storms wrecked many ships, and thousands of men drowned, starved or were killed ashore. England celebrated the storms as God's help.
+After the fighting in the Channel the Armada could only return north of Scotland and west of Ireland. The North Atlantic was unusually stormy in 1588, and many ships were wrecked on Ireland's west coast. About 5,000 men drowned, starved or were killed. More ships and sailors were lost to cold and storm than in combat.
 [Spanish Armada](https://en.wikipedia.org/wiki/Spanish_Armada)
 
 ### 7. The Mayflower reaches Cape Cod, November 1620
-The Pilgrims were bound for the Colony of Virginia, which then reached the Hudson River. After a stormy autumn crossing they sighted Cape Cod, tried to sail south, met rough winter seas and turned back. The colony was founded at Plymouth.
+The Pilgrims were bound for the Colony of Virginia. After a stormy crossing the Mayflower anchored off Cape Cod on 21 November 1620 (11 November in the Julian calendar). Strong winter seas forced back their attempts to sail south, and the colony was founded at Plymouth.
 [Mayflower](https://en.wikipedia.org/wiki/Mayflower)
 
 ### 8. Vasa sinks, 10 August 1628
@@ -46,19 +46,19 @@ Pastor John Campanius, from Stockholm, arrived in New Sweden, in today's Delawar
 [John Campanius](https://en.wikipedia.org/wiki/John_Campanius)
 
 ### 10. Great Fire of London, 2–6 September 1666
-A long, hot, dry summer had left the timber city tinder dry. A fire in a bakery in Pudding Lane was driven by a strong east wind and destroyed most of the old city, leaving tens of thousands homeless.
+After a long, dry summer London was suffering a drought. A fire that began on 12 September 1666 (2 September in the Julian calendar), helped by a strong east wind, gutted the medieval City inside the Roman wall. It was halted when the wind dropped and firebreaks were blown with gunpowder.
 [Great Fire of London](https://en.wikipedia.org/wiki/Great_Fire_of_London)
 
 ### 11. Evacuation of Boston, March 1776
-Washington fortified Dorchester Heights overlooking British-held Boston. The British planned an attack across the water, but a violent southeasterly storm on the night of 5 March stopped it. They left Boston on 17 March.
+Washington's troops placed cannon on Dorchester Heights above British-held Boston. On 5 March 1776 the wind was too strong for the British to row across to attack, and a snowstorm then halted any battle for several days. Howe decided to save his army, and left Boston on 17 March.
 [Fortification of Dorchester Heights](https://en.wikipedia.org/wiki/Fortification_of_Dorchester_Heights)
 
 ### 12. Fog after the Battle of Long Island, 29–30 August 1776
-The defeated American army was trapped against the East River. During the night it was ferried to Manhattan. A thick fog at dawn hid the last boats. The army survived to fight on.
+Surrounded on Brooklyn Heights, Washington took his whole army across the East River to Manhattan on the night of 29-30 August 1776. A fog settled and concealed the retreat from the British.
 [Battle of Long Island](https://en.wikipedia.org/wiki/Battle_of_Long_Island)
 
 ### 13. Crossing of the Delaware, 25–26 December 1776
-Washington's army crossed the ice-filled river at night in sleet and snow. Ice floes delayed the crossing, but the bad weather helped keep the attack a surprise. The victory at Trenton revived American morale.
+On the night of 25-26 December 1776 Washington's army crossed the Delaware as drizzle turned to rain, sleet and snow. Ice delayed the artillery until 3 am. The storm helped keep the attack on Trenton a surprise, and the victory lifted morale.
 [Washington's crossing of the Delaware River](https://en.wikipedia.org/wiki/George_Washington%27s_crossing_of_the_Delaware_River)
 
 ### 14. The hard winter, 1779–1780
@@ -66,11 +66,11 @@ One of the coldest winters on record in eastern North America. The Hudson and Ch
 [Morristown National Historical Park](https://en.wikipedia.org/wiki/Morristown_National_Historical_Park)
 
 ### 15. The Great Hurricane, October 1780
-The deadliest known Atlantic hurricane struck Barbados, Martinique, St Lucia and other islands, killing around 20,000 people or more. The British fleet in the war lost many ships. Two other major hurricanes hit that month.
+In October 1780 the deadliest known Atlantic hurricane crossed the Lesser Antilles, killing an estimated 22,000 people or more. The British fleet suffered heavy losses. Two other deadly storms occurred that month.
 [Great Hurricane of 1780](https://en.wikipedia.org/wiki/Great_Hurricane_of_1780)
 
 ### 16. Yorktown, October 1781
-Besieged by American and French forces, General Cornwallis tried on the night of 16 October to ferry his troops across the York River. A sudden squall scattered the boats. He surrendered on 19 October.
+Surrounded at Yorktown in October 1781, Cornwallis tried to take his troops across the York River. A squall hit as the boats returned for more men and made the escape impossible. He surrendered on 19 October.
 [Siege of Yorktown](https://en.wikipedia.org/wiki/Siege_of_Yorktown)
 
 ### 17. France before the Revolution, 1788–1789

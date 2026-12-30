@@ -1,0 +1,34 @@
+# Source: London Fire Brigade: The Great Fire of London (story 6.4).
+#
+# Tier: T2, the fire service's museum pages.
+# Confirmed by the owner, 2026-12-30.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+source:london-fire-brigade-great-fire
+    a :Source ;
+    rdfs:label "London Fire Brigade: The Great Fire of London"@sv ;
+    :hasTitle "The Great Fire of London"@en ;
+    :hasEdition "Web page, read 2026-12-30"@en ;
+    dct:language lang:en ;
+    prov:wasAttributedTo agent:london-fire-brigade ;
+    dct:source <https://www.london-fire.gov.uk/museum/history-and-stories/the-great-fire-of-london> ;
+    :accessedOn "2026-12-29"^^xsd:date ;
+    dct:license <http://rightsstatements.org/vocab/CNE/1.0/> .
+
+agent:london-fire-brigade
+    a prov:Agent ;
+    rdfs:label "London Fire Brigade"@en .

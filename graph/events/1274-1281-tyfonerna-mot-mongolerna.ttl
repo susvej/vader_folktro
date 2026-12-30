@@ -1,0 +1,46 @@
+# Event: Typhoons against the Mongol fleets (story 6.4). Claims and quotes: row 4 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1274-1281-tyfonerna-mot-mongolerna
+    a :WeatherRelatedEvent ;
+    rdfs:label "Tyfonerna mot de mongoliska flottorna"@sv , "Typhoons against the Mongol fleets"@en ;
+    :hasText "År 1274 och 1281 sände Khubilai khan flottor för att erövra Japan. Båda gångerna förknippas misslyckandet med storm. Det är osäkert var stormen 1274 drabbade flottan, men den 15 augusti 1281 slog en stor tyfon mot flottan där den låg för ankar och ödelade den. Japanerna kallade tyfonen kamikaze, gudarnas vind. Meteorologen Arakawa Hidetoshi har framhållit att dåliga skepp och förluster i strid också bidrog."@sv ;
+    :hasDate "1274/1281"^^edtf:EDTF ;
+    :hasDatePrecision precision:years ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-mongol-invasions-of-japan ;
+    :hasWeatherClaim claim:1274-1281-tyfonerna-mot-mongolerna-1 , claim:1274-1281-tyfonerna-mot-mongolerna-2 , claim:1274-1281-tyfonerna-mot-mongolerna-3 .
+
+claim:1274-1281-tyfonerna-mot-mongolerna-1
+    a :WeatherClaim ;
+    :hasText "Tyfoner har fått äran av att ha förstört de mongoliska flottorna."@sv ;
+    :quotation "first used to describe the typhoons that destroyed the Mongol invasion fleets in the 13th century."@en ;
+    dct:source source:wikipedia-mongol-invasions-of-japan .
+
+claim:1274-1281-tyfonerna-mot-mongolerna-2
+    a :WeatherClaim ;
+    :hasText "Det är osäkert var stormen 1274 drabbade flottan."@sv ;
+    :quotation "It is not certain whether the storm occurred at Hakata Bay or if the fleet had already set sail for Korea"@en ;
+    dct:source source:wikipedia-mongol-invasions-of-japan .
+
+claim:1274-1281-tyfonerna-mot-mongolerna-3
+    a :WeatherClaim ;
+    :hasText "Den 15 augusti 1281 ödelade en stor tyfon flottan där den låg för ankar."@sv ;
+    :quotation "On 15 August, a great typhoon, known in Japanese as kamikaze, struck the fleet at anchor from the west and devastated it."@en ;
+    dct:source source:wikipedia-mongol-invasions-of-japan .

@@ -1,0 +1,46 @@
+# Event: The Spanish Armada (story 6.4). Claims and quotes: row 6 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1588-spanska-armadan
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den spanska armadan"@sv , "The Spanish Armada"@en ;
+    :hasText "År 1588 seglade den spanska armadan mot England. Efter striderna i Engelska kanalen återstod bara att ta sig hem norr om Skottland och väster om Irland. Nordatlanten var det året ovanligt stormig, och många skepp förliste mot Irlands klippiga västkust. Omkring 5 000 man drunknade, svalt eller dödades när skeppen drivit i land i Skottland och på Irland. Fler skepp och sjömän gick förlorade i kyla och storm än i strid. Efteråt präglades medaljer med en latinsk inskrift som betyder att Gud blåste och fienden skingrades."@sv ;
+    :hasDate "1588"^^edtf:EDTF ;
+    :hasDatePrecision precision:year ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-spanish-armada ;
+    :hasWeatherClaim claim:1588-spanska-armadan-1 , claim:1588-spanska-armadan-2 , claim:1588-spanska-armadan-3 .
+
+claim:1588-spanska-armadan-1
+    a :WeatherClaim ;
+    :hasText "Nordatlanten hade ovanligt kraftiga stormar 1588."@sv ;
+    :quotation "The late sixteenth century and especially 1588 was marked by unusually strong North Atlantic storms"@en ;
+    dct:source source:wikipedia-spanish-armada .
+
+claim:1588-spanska-armadan-2
+    a :WeatherClaim ;
+    :hasText "De flesta av de 28 skepp som gick förlorade i stormarna förliste vid Irlands västkust."@sv ;
+    :quotation "Most of the 28 ships lost in the storms were along the jagged steep rocks of the western coast of Ireland."@en ;
+    dct:source source:wikipedia-spanish-armada .
+
+claim:1588-spanska-armadan-3
+    a :WeatherClaim ;
+    :hasText "Fler skepp och sjömän gick förlorade i kyla och storm än i strid."@sv ;
+    :quotation "More ships and sailors were lost to cold and stormy weather than in direct combat."@en ;
+    dct:source source:wikipedia-spanish-armada .

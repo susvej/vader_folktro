@@ -1,0 +1,40 @@
+# Event: The snowstorm at Boston, 1776 (story 6.4). Claims and quotes: row 11 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1776-britterna-lamnar-boston
+    a :WeatherRelatedEvent ;
+    rdfs:label "Snöstormen vid Boston 1776"@sv , "The snowstorm at Boston, 1776"@en ;
+    :hasText "I början av mars 1776 ställde George Washingtons trupper kanoner på Dorchester Heights, med utsikt över det brittiskhållna Boston och hamnen. Britterna planerade att anfalla över vattnet, men den 5 mars blåste det för hårt för roddbåtarna, och sent samma dag kom en snöstorm som stoppade all strid i flera dagar. När stormen lagt sig övervägde befälhavaren Howe saken igen och valde att spara armén. Den 17 mars lämnade britterna Boston och seglade till Halifax."@sv ;
+    :hasDate "1776-03-05"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "snow"@en , "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-fortification-of-dorchester-heights ;
+    :hasWeatherClaim claim:1776-britterna-lamnar-boston-1 , claim:1776-britterna-lamnar-boston-2 .
+
+claim:1776-britterna-lamnar-boston-1
+    a :WeatherClaim ;
+    :hasText "Den 5 mars blåste det för hårt för att ro över anfallstrupperna."@sv ;
+    :quotation "Shuldham reported the wind was too strong on March 5 for boats to row Howe's 2,000 men to attack the rebel fortifications."@en ;
+    dct:source source:wikipedia-fortification-of-dorchester-heights .
+
+claim:1776-britterna-lamnar-boston-2
+    a :WeatherClaim ;
+    :hasText "Sent den 5 mars kom en snöstorm som hindrade strid i flera dagar."@sv ;
+    :quotation "a snow storm began late on March 5 and halted any chance of a battle for several days."@en ;
+    dct:source source:wikipedia-fortification-of-dorchester-heights .

@@ -1,0 +1,46 @@
+# Event: The crossing of the Delaware (story 6.4). Claims and quotes: row 13 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1776-overgangen-av-delawarefloden
+    a :WeatherRelatedEvent ;
+    rdfs:label "Övergången av Delawarefloden"@sv , "The crossing of the Delaware"@en ;
+    :hasText "På juldagens kväll 1776 förde George Washington sin armé över Delawarefloden för att överraska fienden i Trenton. Vädret försämrades under kvällen, från duggregn till regn, snöblandat regn och snö. Isflak försenade överfarten av artilleriet till klockan tre på natten. Ovädret bidrog samtidigt till att den tyske befälhavaren Rall inte väntade sig något allvarligare anfall. Segern vid Trenton stärkte moralen i Washingtons armé."@sv ;
+    :hasDate "1776-12-25"^^edtf:EDTF ;
+    :hasDatePrecision precision:day ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "sleet"@en , "snow"@en , "ice"@en , "storm"@en ;
+    dct:source source:wikipedia-george-washingtons-crossing-of-the-delaware-river ;
+    :hasWeatherClaim claim:1776-overgangen-av-delawarefloden-1 , claim:1776-overgangen-av-delawarefloden-2 , claim:1776-overgangen-av-delawarefloden-3 .
+
+claim:1776-overgangen-av-delawarefloden-1
+    a :WeatherClaim ;
+    :hasText "Duggregn blev till regn, snöblandat regn och snö."@sv ;
+    :quotation "As the evening progressed, the weather became progressively worse, turning from drizzle to rain and then to sleet and snow."@en ;
+    dct:source source:wikipedia-george-washingtons-crossing-of-the-delaware-river .
+
+claim:1776-overgangen-av-delawarefloden-2
+    a :WeatherClaim ;
+    :hasText "Isflak i floden försenade överfarten."@sv ;
+    :quotation "The amount of ice on the river prevented the artillery from finishing the crossing until 3 am on December 26."@en ;
+    dct:source source:wikipedia-george-washingtons-crossing-of-the-delaware-river .
+
+claim:1776-overgangen-av-delawarefloden-3
+    a :WeatherClaim ;
+    :hasText "Överste Rall räknade inte med något allvarligt anfall när stormen och snön kom."@sv ;
+    :quotation "As a storm and heavy snowfall began Christmas night, Colonel Rall assumed there would be no attack of any consequence to worry about."@en ;
+    dct:source source:wikipedia-george-washingtons-crossing-of-the-delaware-river .

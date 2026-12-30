@@ -29,6 +29,17 @@ SEEDS |= {
     "1788-1789-frankrike-fore-revolutionen",
     "1987-stora-stormen",
     "2018-torkan-och-skogsbranderna",
+    "0009-teutoburgerskogen",
+    "1274-1281-tyfonerna-mot-mongolerna",
+    "1529-belagringen-av-wien",
+    "1588-spanska-armadan",
+    "1620-mayflower",
+    "1666-stora-branden-i-london",
+    "1776-britterna-lamnar-boston",
+    "1776-dimman-pa-long-island",
+    "1776-overgangen-av-delawarefloden",
+    "1780-den-stora-orkanen",
+    "1781-stormbyn-vid-yorktown",
 }
 MAX_WORDS = 110  # NFR-UX-01: about 100 words; the test fails above 110
 # Words that name a climate period in a text; a text may use them only when the event

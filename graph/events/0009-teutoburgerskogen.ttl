@@ -1,0 +1,34 @@
+# Event: The Battle of the Teutoburg Forest (story 6.4). Claims and quotes: row 2 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:0009-teutoburgerskogen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Slaget i Teutoburgerskogen"@sv , "The Battle of the Teutoburg Forest"@en ;
+    :hasText "I september år 9 överföll germanska krigare under Arminius tre romerska legioner som marscherade genom tät skog. Ett skyfall gjorde det ännu svårare för romarna att ta sig fram. Nya förband fick skickas till Rhen för att ersätta de förlorade legionerna. Nederlaget avskräckte romarna från att erövra det så kallade Magna Germania, och Rhen blev gränsen mellan romarriket och resten av Germanien. Vädret var en försvårande omständighet i ett väl förberett bakhåll."@sv ;
+    :hasDate "0009-09"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en ;
+    dct:source source:wikipedia-battle-of-the-teutoburg-forest ;
+    :hasWeatherClaim claim:0009-teutoburgerskogen-1 .
+
+claim:0009-teutoburgerskogen-1
+    a :WeatherClaim ;
+    :hasText "Ett skyfall gjorde romarnas svåra läge ännu värre."@sv ;
+    :quotation "The Romans' luck went from bad to worse as a torrential downpour began."@en ;
+    dct:source source:wikipedia-battle-of-the-teutoburg-forest .

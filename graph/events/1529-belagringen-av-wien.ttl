@@ -1,0 +1,52 @@
+# Event: The Siege of Vienna, 1529 (story 6.4). Claims and quotes: row 5 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1529-belagringen-av-wien
+    a :WeatherRelatedEvent ;
+    rdfs:label "Belägringen av Wien 1529"@sv , "The Siege of Vienna, 1529"@en ;
+    :hasText "Sultan Suleimans armé marscherade mot Wien under ett ovanligt regnigt år. Vårregnen orsakade översvämningar i Bulgarien, och många grova kanoner körde fast i leran och fick lämnas kvar. Sjukdomar spreds bland soldaterna. I september och oktober 1529 belägrade armén staden i drygt två veckor. Mer regn föll, anfallen misslyckades, och när förråden tröt och vintern närmade sig gav sultanen order om återtåg. Ett ovanligt kraftigt snöfall gjorde sedan förhållandena ännu värre."@sv ;
+    :hasDate "1529-23"^^edtf:EDTF ;
+    :hasDatePrecision precision:season ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "rain"@en , "snow"@en , "frost"@en ;
+    dct:source source:wikipedia-siege-of-vienna-1529 ;
+    :hasWeatherClaim claim:1529-belagringen-av-wien-1 , claim:1529-belagringen-av-wien-2 , claim:1529-belagringen-av-wien-3 , claim:1529-belagringen-av-wien-4 .
+
+claim:1529-belagringen-av-wien-1
+    a :WeatherClaim ;
+    :hasText "Vårregnen var ovanligt kraftiga och gjorde delar av marschvägen knappt framkomlig."@sv ;
+    :quotation "The spring rains that are characteristic of south-eastern Europe and the Balkans were particularly heavy that year, causing flooding in Bulgaria and rendering parts of the route used by the army barely passable."@en ;
+    dct:source source:wikipedia-siege-of-vienna-1529 .
+
+claim:1529-belagringen-av-wien-2
+    a :WeatherClaim ;
+    :hasText "Många grova kanoner körde fast och fick överges."@sv ;
+    :quotation "Many large-calibre cannons and artillery pieces became hopelessly mired or bogged down, leaving Suleiman no choice but to abandon them"@en ;
+    dct:source source:wikipedia-siege-of-vienna-1529 .
+
+claim:1529-belagringen-av-wien-3
+    a :WeatherClaim ;
+    :hasText "Mer regn föll den 11 oktober."@sv ;
+    :quotation "More rain fell on 11 October, and with the Ottomans failing to breach the walls, the prospect of victory began to fade."@en ;
+    dct:source source:wikipedia-siege-of-vienna-1529 .
+
+claim:1529-belagringen-av-wien-4
+    a :WeatherClaim ;
+    :hasText "Ett ovanligt kraftigt snöfall försämrade förhållandena."@sv ;
+    :quotation "With unusually heavy snowfall, conditions deteriorated."@en ;
+    dct:source source:wikipedia-siege-of-vienna-1529 .

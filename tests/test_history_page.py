@@ -144,7 +144,7 @@ def test_a_month_shows_day_and_season_events_only(page):  # E2, E3, E4
     months = ["11", "06", "07", "08", "12", "01", "02"]
     states = run(entries, [{"m": m} for m in months])[1:]
     shown = {m: slugs(entries, s["shown"]) for m, s in zip(months, states)}
-    assert {s[:4] for s in shown["11"]} == {"1632", "1872"}
+    assert {s[:4] for s in shown["11"]} == {"1529", "1620", "1632", "1872"}
     for summer in ("06", "07", "08"):
         assert any(s.startswith("1601") for s in shown[summer])
     for winter in ("12", "01", "02"):

@@ -1,0 +1,46 @@
+# Event: The Great Hurricane of 1780 (story 6.4). Claims and quotes: row 15 of
+# research/history-candidates/sheet.jsonl.
+
+@prefix :               <https://example.org/vaderlore/> .
+@prefix event:          <https://example.org/vaderlore/event/> .
+@prefix source:         <https://example.org/vaderlore/source/> .
+@prefix agent:          <https://example.org/vaderlore/agent/> .
+@prefix claim:          <https://example.org/vaderlore/weather-claim/> .
+@prefix precision:      <https://example.org/vaderlore/precision/> .
+@prefix evidence:       <https://example.org/vaderlore/evidence-type/> .
+@prefix calendar:       <https://example.org/vaderlore/calendar/> .
+@prefix dct:            <http://purl.org/dc/terms/> .
+@prefix prov:           <http://www.w3.org/ns/prov#> .
+@prefix rdfs:           <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:            <http://www.w3.org/2001/XMLSchema#> .
+@prefix lang:           <http://id.loc.gov/vocabulary/iso639-1/> .
+@prefix edtf:           <http://id.loc.gov/datatypes/edtf/> .
+
+event:1780-den-stora-orkanen
+    a :WeatherRelatedEvent ;
+    rdfs:label "Den stora orkanen 1780"@sv , "The Great Hurricane of 1780"@en ;
+    :hasText "I oktober 1780 drog den dödligaste kända atlantorkanen fram över Små Antillerna. Barbados, Martinique, Saint Lucia och Sint Eustatius drabbades, och uppskattningsvis minst 22 000 människor dog. Orkanen kom mitt under det amerikanska frihetskriget och vållade svåra förluster för den brittiska flottan, vilket försvagade britternas kontroll över Atlanten. Två andra dödliga stormar inträffade samma månad."@sv ;
+    :hasDate "1780-10"^^edtf:EDTF ;
+    :hasDatePrecision precision:month ;
+    :hasEvidenceType evidence:documentary ;
+    :hasTopic "storm"@en , "wind"@en ;
+    dct:source source:wikipedia-great-hurricane-of-1780 ;
+    :hasWeatherClaim claim:1780-den-stora-orkanen-1 , claim:1780-den-stora-orkanen-2 , claim:1780-den-stora-orkanen-3 .
+
+claim:1780-den-stora-orkanen-1
+    a :WeatherClaim ;
+    :hasText "Uppskattningsvis 22 000 till 28 500 människor dog."@sv ;
+    :quotation "Estimates of the death toll from the hurricane range from 22,000 to about 28,500, making it the deadliest hurricane in the recorded history of the Atlantic hurricane basin."@en ;
+    dct:source source:wikipedia-great-hurricane-of-1780 .
+
+claim:1780-den-stora-orkanen-2
+    a :WeatherClaim ;
+    :hasText "Orkanen drog fram över Barbados, Martinique, Saint Lucia och Sint Eustatius."@sv ;
+    :quotation "before moving past Martinique, Saint Lucia, and Sint Eustatius, and causing thousands of deaths on those islands."@en ;
+    dct:source source:wikipedia-great-hurricane-of-1780 .
+
+claim:1780-den-stora-orkanen-3
+    a :WeatherClaim ;
+    :hasText "Den brittiska flottan led svåra förluster."@sv ;
+    :quotation "the storm caused heavy losses to the British fleet contesting for control of the area, significantly weakening British control over the Atlantic."@en ;
+    dct:source source:wikipedia-great-hurricane-of-1780 .
