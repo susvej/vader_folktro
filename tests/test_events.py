@@ -2,12 +2,14 @@
 pages (FR-HIS-01..08, NFR-UX-01, INV-1..4)."""
 
 import re
+import shutil
 import pytest
 from rdflib import RDF, RDFS
 from rdflib.namespace import DCTERMS
 
 from vaderlore.check import FIRST_INSTRUMENTAL_YEAR, check_graph, event_year
 from vaderlore.graph import GRAPH_DIR, load, vocab
+from vaderlore import site
 from vaderlore.site import main as site_main
 
 # The confirmed or revised seeds of the signed-off seed sheet (FR-HIS-08), by event slug.
@@ -211,3 +213,31 @@ def test_weather_claims_are_closed_on_the_page_with_quote_and_source(event_site)
     assert "top-heavy" not in claims  # only the claims about the weather
     assert '<details class="claims" open' not in page
 
+
+
+def test_a_picture_is_shown_with_its_licence_and_source(tmp_path, small_graph, monkeypatch):
+    graph = tmp_path / "graph"
+    shutil.copytree(small_graph, graph)
+    (graph / "images").mkdir(exist_ok=True)
+    (graph / "images" / "test.ttl").write_text(
+        '@prefix : <https://example.org/vaderlore/> .\n'
+        '@prefix event: <https://example.org/vaderlore/event/> .\n'
+        '@prefix dct: <http://purl.org/dc/terms/> .\n'
+        '@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n'
+        'event:1628-vasa-sjunker :hasPicture <https://example.org/vaderlore/picture/test> .\n'
+        '<https://example.org/vaderlore/picture/test> a :Picture ; :fileName "test-picture.jpg"^^xsd:anyURI ;\n'
+        '    :hasText "Skeppet Vasa"@sv ; :altText "Ett skepp"@sv ; dct:creator "A. Målare"@und ;\n'
+        '    dct:license <https://creativecommons.org/licenses/by-sa/3.0/> ;\n'
+        '    dct:source <https://commons.wikimedia.org/wiki/File:Test.jpg> .\n', encoding="utf-8")
+    pictures = tmp_path / "pictures"
+    pictures.mkdir()
+    (pictures / "test-picture.jpg").write_bytes(b"jpg")
+    monkeypatch.setattr(site, "EVENT_PICTURES", pictures)
+    out = tmp_path / "site"
+    assert site_main([str(graph), "--shapes", str(graph / "shapes"), "--out", str(out)]) == 0
+    page = (out / "event" / "1628-vasa-sjunker" / "index.html").read_text(encoding="utf-8")
+    figure = page.partition('<figure class="event-picture">')[2].partition("</figure>")[0]
+    assert '<img src="/bild/test-picture.jpg" alt="Ett skepp">' in figure
+    assert "Skeppet Vasa" in figure and "A. Målare" in figure and "CC BY-SA 3.0" in figure
+    assert 'href="https://commons.wikimedia.org/wiki/File:Test.jpg"' in figure
+    assert (out / "bild" / "test-picture.jpg").read_bytes() == b"jpg"

@@ -2,7 +2,8 @@
 
     uv run --with httpx python tools/event-images/candidates.py OUT_DIR
 
-Writes OUT_DIR/candidates.json and OUT_DIR/pick.html. Only freely licensed files are
+Writes OUT_DIR/candidates.json and OUT_DIR/pick.html. OUT_DIR/hints.json, if present, adds
+searches and chooses the first suggestion. Only freely licensed files are
 offered: public domain, CC0, CC BY, CC BY-SA and GFDL.
 """
 import html, json, re, sys, time, urllib.parse
@@ -17,7 +18,7 @@ V = Namespace("https://example.org/vaderlore/")
 HEADERS = {"User-Agent": "vaderlore-images/1.0"}
 FREE = re.compile(r"(?i)^(public domain|pd|cc0|cc by(-sa)? [\d.]+|gfdl|no restrictions)")
 SKIP = re.compile(r"(?i)flag|logo|icon|locator|\bmap\b|_map|map_|karta|coat[ _]of[ _]arms|signature|commons-|wiki|"
-                  r"symbol|\.svg|\.ogg|\.webm|\.pdf|\.gif|question|edit-|graph|chart|diagram")
+                  r"symbol|\.svg|\.ogg|\.webm|\.pdf|\.gif|\.djvu|question|edit-|graph|chart|diagram")
 PAINTED = re.compile(r"(?i)painting|oil on|engraving|lithograph|woodcut|drawing|sketch|illustrat|målning")
 EXTRA = {"1872-zanzibarcyklonen": [{
     "title": "Effects of the Hurricane at Zanzibar (Lieut. Henn, Illustrated London News, 1 June 1872)",
@@ -46,8 +47,11 @@ def get(client, host, params):
         r = client.get(f"https://{host}/w/api.php", params=params | {"action": "query", "format": "json"})
         if r.status_code != 429:
             r.raise_for_status()
-            return r.json()
-    r.raise_for_status()
+            data = r.json()
+            # a busy search answers 200 with an error: not the same as finding nothing
+            if "error" not in data:
+                return data
+    raise RuntimeError(f"{host} keeps refusing: {r.status_code} {r.text[:200]}")
 
 
 INFO = {"prop": "imageinfo", "iiprop": "url|extmetadata|size", "iiurlwidth": 330}
@@ -94,6 +98,23 @@ def candidates(client, event):
     return EXTRA.get(event["slug"], []) + unique[:5]
 
 
+def hinted(client, row, hint):
+    """Second pass from hints.json: extra Commons searches, added after the pictures already
+    there, so that a number the owner has picked keeps meaning the same picture."""
+    extra = []
+    for words in hint.get("search", []):
+        extra += list(files(get(client, "commons.wikimedia.org",
+                                INFO | {"generator": "search", "gsrsearch": words, "gsrnamespace": 6, "gsrlimit": 8})))[:3]
+    unique = list({c["title"]: c for c in row["candidates"] + extra}.values())
+    return row | {"candidates": unique[:max(8, len(row["candidates"]))], "hint": hint}
+
+
+def preselected(row):
+    """The number of the suggestion shown as chosen: the first title matching the hint."""
+    first = row.get("hint", {}).get("first", "").lower()
+    return next((i for i, c in enumerate(row["candidates"], 1) if first and first in c["title"].lower()), 1)
+
+
 def pick_page(rows):
     e = html.escape
     parts = ['<!DOCTYPE html>\n<html lang="sv"><head><meta charset="utf-8"><title>Välj bilder</title><style>'
@@ -109,7 +130,7 @@ def pick_page(rows):
         parts.append(f"<fieldset data-n={n}><legend>{n}. {e(row['sv'])} ({e(row['date'])})</legend>")
         for i, c in enumerate(row["candidates"], 1):
             pic = f'<img loading=lazy src="{e(c["thumb"])}" alt="">' if c["thumb"] else "<b>(skiss på källsidan)</b>"
-            parts.append(f'<label><input type=radio name=e{n} value={i}{" checked" if i == 1 else ""}> {i}{pic}'
+            parts.append(f'<label><input type=radio name=e{n} value={i}{" checked" if i == preselected(row) else ""}> {i}{pic}'
                          f'{e(c["title"][:90])}<br>{e(c["licence"])} · <a href="{e(c["page"])}" target=_blank>källa</a></label>')
         parts.append(f'<label><input type=radio name=e{n} value=0{"" if row["candidates"] else " checked"}> '
                      "Ingen bild</label></fieldset>")
@@ -124,10 +145,15 @@ def pick_page(rows):
 def main(out):
     path = out / "candidates.json"
     done = {r["slug"]: r for r in json.loads(path.read_text(encoding="utf-8"))} if path.exists() else {}
+    hint_path = out / "hints.json"
+    hints = json.loads(hint_path.read_text(encoding="utf-8")) if hint_path.exists() else {}
     rows = []
     with httpx.Client(headers=HEADERS, timeout=60) as client:
         for event in events():
             row = done.get(event["slug"]) or event | {"candidates": candidates(client, event)}
+            hint = hints.get(row["slug"])
+            if hint and row.get("hint") != hint:
+                row = hinted(client, row, hint)
             rows.append(row)
             done[row["slug"]] = row
             # saved after every event, so a stopped run continues where it was
