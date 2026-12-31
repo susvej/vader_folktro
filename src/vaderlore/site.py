@@ -455,6 +455,13 @@ class Site:
                 if inner else "")
 
     @staticmethod
+    def fold_all(sections: str) -> str:
+        """Every section in ``sections``, folded: a heading that the reader opens."""
+        return re.sub(r'<section([^>]*)>\n<h2>(.*?)</h2>\n(.*?)</section>\n',
+                      r'<section\1>\n<details class="fold">\n<summary><h2>\2</h2></summary>\n\3</details>\n</section>\n',
+                      sections, flags=re.S)
+
+    @staticmethod
     def dl(rows: list[tuple[str, str]]) -> str:
         rows = [(k, v) for k, v in rows if v]
         if not rows:
@@ -1274,7 +1281,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{about.saying_picture(self, saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
@@ -1285,14 +1292,14 @@ class Site:
             ("Licens för texten", self.licences(saying)),
             ("Granskning", self.review(saying)),
         ])
-        body += self.widespread(saying)
-        body += self.verdicts_section(saying)
-        body += self.section("Hur det kan testas", self.test_methods(saying))
-        body += self.section("Källa", self.saying_sources(saying))
-        body += self.climate_contexts(saying)
-        body += self.variants(saying)
-        body += self.related(saying)
-        body += self.report(path)
+        body += self.fold_all(self.widespread(saying)
+                              + self.verdicts_section(saying)
+                              + self.section("Hur det kan testas", self.test_methods(saying))
+                              + self.section("Källa", self.saying_sources(saying))
+                              + self.climate_contexts(saying)
+                              + self.variants(saying)
+                              + self.related(saying)
+                              + self.report(path))
         return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
 
     # event pages (FR-WEB-03)
