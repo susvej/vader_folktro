@@ -17,7 +17,8 @@
 saying:nar-det-om-sommaren-regnar-medan-b92a78
     a :Saying ;
     :hasID "nar-det-om-sommaren-regnar-medan-b92a78"^^xsd:token ;
-    :hasText "När det om sommaren regnar, medan solen tillika skiner klar, heter det nemligen, att «{ daff är det stort gästahud i htmmelen.»"@sv ;
+    :hasText "När det om sommaren regnar, medan solen tillika skiner klar, heter det nemligen, att «i dag är det stort gästabud i himmelen.»"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:hylten-cavallius-1921 ;
     :hasTopic "rain"@en ;
     :observable true ;

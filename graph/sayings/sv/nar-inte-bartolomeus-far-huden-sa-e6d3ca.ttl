@@ -17,7 +17,8 @@
 saying:nar-inte-bartolomeus-far-huden-sa-e6d3ca
     a :Saying ;
     :hasID "nar-inte-bartolomeus-far-huden-sa-e6d3ca"^^xsd:token ;
-    :hasText "När inte Bartolomeus får huden ###, så får inte bonden sin nek torr."@sv ;
+    :hasText "När inte Bartolomeus får huden torr, så får inte bonden sin nek torr."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

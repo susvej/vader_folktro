@@ -17,7 +17,8 @@
 saying:da-bad-bannt-om-ovader-och-7ab826
     a :Saying ;
     :hasID "da-bad-bannt-om-ovader-och-7ab826"^^xsd:token ;
-    :hasText "Då bad Bännt om oväder; och det blef ock ett Herrans väder, så att Sanct Garrtru på fyra dagar ej kunde gå från honom: och derföre är det ännu alltid oväder emellan den 17:de och den 2I:sta Mars eller Sanct Gertruds- och Bengts-dagen hvarje år."@sv ;
+    :hasText "Då bad Bännt om oväder; och det blef ock ett Herrans väder, så att Sanct Garrtru på fyra dagar ej kunde gå från honom: och derföre är det ännu alltid oväder emellan den 17:de och den 21:sta Mars eller Sanct Gertruds- och Bengts-dagen hvarje år."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "calendar days"@en ;
     :observable false ;
