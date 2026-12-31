@@ -17,7 +17,8 @@
 saying:galer-han-pa-bar-kvist-saga-b94aae
     a :Saying ;
     :hasID "galer-han-pa-bar-kvist-saga-b94aae"^^xsd:token ;
-    :hasText "Galer han på bar kvist, säga vi skogsboar, att det blir sen gröda det årCt."@sv ;
+    :hasText "Galer han på bar kvist, säga vi skogsboar, att det blir sen gröda det året."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:wigstrom-1881 ;
     :hasTopic "animals"@en ;
     :observable true ;

@@ -17,7 +17,9 @@
 saying:nar-adalsbleka-visar-sig-blir-det-75632c
     a :Saying ;
     :hasID "nar-adalsbleka-visar-sig-blir-det-75632c"^^xsd:token ;
-    :hasText "När Ådalsbleka (#########) visar sig, blir det snart regn."@sv ;
+    :hasText "När Ådalsbleka visar sig, blir det snart regn."@sv ;
+    :hasSayingComment "På uppteckningskortet står här också det lokala uttalet i ljudskrift, som inte kan återges."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

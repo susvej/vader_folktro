@@ -183,8 +183,8 @@ saying:a-da-sa-att-tovera-anne-56cf59
     :modernTextBy agent:gemini .
 
 saying:a-gror-solen-lyser-svagt-och-59c83b
-    :modernText "\"Det gror\" (solen lyser svagt och grumligt genom molnen). \"Det väntas nederbörd\" (=nederbörd)."@sv ;
-    :modernTextBy agent:gemini ;
+    :modernText "”Det gror” (solen lyser svagt och grumligt genom molnen). ”Det väntas nederbörd.”"@sv ;
+    :modernTextBy agent:claude ;
     :explanationText "Att det gror sägs här om disigt väder där solen lyser svagt. Det ansågs bebåda regn eller snö."@sv ;
     :explanationBy agent:claude ;
     :explanationIsInterpretation true .
@@ -206,8 +206,8 @@ saying:a-om-orren-borjar-spela-tidigt-273824
     :modernTextBy agent:gemini .
 
 saying:a-om-roten-rotmanaden-gar-torr-a6ca91
-    :modernText "Och om rötmånaden (= rötmånaden) går torr in, så går den våt ut, sade alltid de gamla."@sv ;
-    :modernTextBy agent:gemini ;
+    :modernText "Och om rötmånaden går torr in, så går den våt ut, sade alltid de gamla."@sv ;
+    :modernTextBy agent:claude ;
     :explanationText "Rötmånaden är tiden från slutet av juli till slutet av augusti, då mat lätt blev förstörd."@sv ;
     :explanationBy agent:claude .
 
@@ -5335,8 +5335,8 @@ saying:markus-nodrop-kunde-horas-som-ett-bfe9f8
     :explanationIsInterpretation true .
 
 saying:mars-kajrar-tade-mars-kor-godsel-0a240c
-    :modernText "'Mars kör gödsel' (mars kör gödsel = snön göder)."@sv ;
-    :modernTextBy agent:gemini ;
+    :modernText "”Mars kör gödsel” (snön göder)."@sv ;
+    :modernTextBy agent:claude ;
     :wordNote "”tade” är ett dialektord för ”gödsel”."@sv ;
     :wordNoteBy agent:gemini ;
     :explanationText "Gödsel kördes ut i mars. Raden liknar snön i mars vid gödsel för åkern."@sv ;
@@ -5737,8 +5737,8 @@ saying:men-regnade-det-dartill-pa-larsmasdagen-0ed7fd
     :explanationBy agent:claude .
 
 saying:men-sa-finns-det-ett-annat-08c53a
-    :modernText "Men så finns det ett annat slags nytändning som ligger mer på kant och inte har några horn (#); det ska ha med sig mulen och regnig väderlek."@sv ;
-    :modernTextBy agent:gemini ;
+    :modernText "Men så finns det ett annat slags nymåne som ligger mer på kant och inte har några horn; det ska ha med sig mulen och regnig väderlek."@sv ;
+    :modernTextBy agent:claude ;
     :explanationText "Det gäller nymånen: hornen är månskärans spetsar."@sv ;
     :explanationBy agent:claude .
 
@@ -6024,9 +6024,8 @@ saying:nar-aar-sjoar-eller-karr-om-ef5172
     :modernTextBy agent:gemini .
 
 saying:nar-adalsbleka-visar-sig-blir-det-75632c
-    :explanationText "Ådalsbleka är troligen ett lokalt namn på ett blekt dis."@sv ;
-    :explanationBy agent:claude ;
-    :explanationIsInterpretation true .
+    :explanationText "Ådalsbleka är enligt uppteckningen ett ljust moln som ibland stiger upp i riktning mot Ådalsliden."@sv ;
+    :explanationBy agent:claude .
 
 saying:nar-aftradeshusen-och-dypolar-lukta-starkt-a27675
     :modernText "När utedassen och dypölarna luktar starkt, blir det även mildväder."@sv ;
@@ -6789,7 +6788,7 @@ saying:nar-inte-bartolomeus-far-huden-sa-e6d3ca
     :explanationIsInterpretation true .
 
 saying:nar-jag-var-barn-horde-jag-5e9e75
-    :explanationText "En gast är i folktron anden efter en död människa."@sv ;
+    :explanationText "Gasten var enligt berättaren en konstig fågel som man sällan fick se."@sv ;
     :explanationBy agent:claude .
 
 saying:nar-jorden-ar-bar-och-icke-455e11
@@ -8780,8 +8779,8 @@ saying:om-det-blir-ny-pa-en-11735c
     :modernTextBy agent:gemini .
 
 saying:om-det-blir-regn-i-standdygnen-fe7d3c
-    :modernText "Om det blir regn under stånddygnen (#########), så kommer det rost på kornet (säden)."@sv ;
-    :modernTextBy agent:gemini .
+    :modernText "Om det blir regn under stånddygnen, så kommer det rost på kornet (säden)."@sv ;
+    :modernTextBy agent:claude .
 
 saying:om-det-blir-rim-fore-jul-a298fc
     :modernText "Om det blir rimfrost före jul betyder det ett gott år. Då blir det regn före midsommar."@sv ;
@@ -10327,8 +10326,8 @@ saying:om-roken-slog-ned-i-backen-543399
     :explanationBy agent:claude .
 
 saying:om-roken-slor-ner-ot-backen-b1d777
-    :modernText "Om röken slår ner mot marken, blir det oväder (= oväder)."@sv ;
-    :modernTextBy agent:gemini .
+    :modernText "Om röken slår ner mot marken, blir det oväder."@sv ;
+    :modernTextBy agent:claude .
 
 saying:om-roken-steg-ratt-upp-i-ad2b8b
     :modernText "Om röken steg rätt upp i luften skulle det bli vackert väder, men om den slog ned i marken blev det fult."@sv ;
@@ -13200,7 +13199,7 @@ saying:ta-vil-tvart-om-vinteren-blifva-ff87b1
     :explanationBy agent:claude .
 
 saying:taga-pa-ny-ger-skidda-a-66e07f
-    :modernText "Dimma vid nymåne ger uselt väder och regn (= Tjocka vid nymåne ger uselt väder och regn.)"@sv ;
+    :modernText "Dimma vid nymåne ger uselt väder och regn."@sv ;
     :modernTextBy agent:claude .
 
 saying:tager-man-akerhonan-jungfru-mariae-nyckelpiga-cf2cd6

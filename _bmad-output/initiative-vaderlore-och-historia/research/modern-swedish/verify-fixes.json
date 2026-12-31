@@ -196,7 +196,8 @@
   "modern": "Om det är tätt med stjärnor, så skall det bli kallt."
  },
  "om-det-blir-regn-i-standdygnen-fe7d3c": {
-  "explanation": ""
+  "explanation": "",
+  "modern": "Om det blir regn under stånddygnen, så kommer det rost på kornet (säden)."
  },
  "om-det-droppar-fran-traden-pa-f095ea": {
   "explanation": "Lenväder betyder mildväder då snön smälter."
@@ -307,7 +308,7 @@
   "modern": ""
  },
  "taga-pa-ny-ger-skidda-a-66e07f": {
-  "modern": "Dimma vid nymåne ger uselt väder och regn (= Tjocka vid nymåne ger uselt väder och regn.)"
+  "modern": "Dimma vid nymåne ger uselt väder och regn."
  },
  "torbosen-torndyfveln-hjelptes-alltid-upp-pa-d92303": {
   "modern": "«Torbosen» (tordyveln) hjälptes alltid upp på sina ben då han kommit på ryggen, ty av den kunde männen om våren få råd om de för nattfrostens skull borde så tidigt eller sent. Hade han sina löss under frambenen skulle där sås tidigt, satt de under bakbenen blev våren sen."
@@ -358,5 +359,27 @@
    "”EtterKoppar” är ett äldre ord för ”spindlar”.",
    "”Helfoot” är ett äldre ord för ”dödlig sjukdom”."
   ]
+ },
+ "men-sa-finns-det-ett-annat-08c53a": {
+  "modern": "Men så finns det ett annat slags nymåne som ligger mer på kant och inte har några horn; det ska ha med sig mulen och regnig väderlek."
+ },
+ "nar-adalsbleka-visar-sig-blir-det-75632c": {
+  "explanation": "Ådalsbleka är enligt uppteckningen ett ljust moln som ibland stiger upp i riktning mot Ådalsliden.",
+  "interpretation": false
+ },
+ "nar-jag-var-barn-horde-jag-5e9e75": {
+  "explanation": "Gasten var enligt berättaren en konstig fågel som man sällan fick se."
+ },
+ "a-gror-solen-lyser-svagt-och-59c83b": {
+  "modern": "”Det gror” (solen lyser svagt och grumligt genom molnen). ”Det väntas nederbörd.”"
+ },
+ "a-om-roten-rotmanaden-gar-torr-a6ca91": {
+  "modern": "Och om rötmånaden går torr in, så går den våt ut, sade alltid de gamla."
+ },
+ "om-roken-slor-ner-ot-backen-b1d777": {
+  "modern": "Om röken slår ner mot marken, blir det oväder."
+ },
+ "mars-kajrar-tade-mars-kor-godsel-0a240c": {
+  "modern": "”Mars kör gödsel” (snön göder)."
  }
 }

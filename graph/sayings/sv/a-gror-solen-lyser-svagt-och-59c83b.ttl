@@ -17,7 +17,8 @@
 saying:a-gror-solen-lyser-svagt-och-59c83b
     a :Saying ;
     :hasID "a-gror-solen-lyser-svagt-och-59c83b"^^xsd:token ;
-    :hasText "Ä gror” (solen lyser svagt och grumligt genom molnen). ”ä wänter uvobår” (=nederbörd)."@sv ;
+    :hasText "”Ä gror” (solen lyser svagt och grumligt genom molnen). ”ä wänter uvobår” (=nederbörd)."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
