@@ -17,7 +17,9 @@
 saying:men-sa-finns-det-ett-annat-08c53a
     a :Saying ;
     :hasID "men-sa-finns-det-ett-annat-08c53a"^^xsd:token ;
-    :hasText "Men så finns det ett annat slags ny som ligger mera på kant och inte har några horn (#); det skall ha med sig mulen och regnig väderlek."@sv ;
+    :hasText "Men så finns det ett annat slags ny som ligger mera på kant och inte har några horn; det skall ha med sig mulen och regnig väderlek."@sv ;
+    :hasSayingComment "På uppteckningskortet står här en liten teckning av månskäran."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

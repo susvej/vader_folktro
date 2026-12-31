@@ -17,7 +17,9 @@
 saying:om-det-blir-regn-i-standdygnen-fe7d3c
     a :Saying ;
     :hasID "om-det-blir-regn-i-standdygnen-fe7d3c"^^xsd:token ;
-    :hasText "Om det blir regn i stånddygnen (#########), så kommer det rost på kornet (säden)."@sv ;
+    :hasText "Om det blir regn i stånddygnen, så kommer det rost på kornet (säden)."@sv ;
+    :hasSayingComment "På uppteckningskortet står här också det lokala uttalet i ljudskrift, som inte kan återges."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;

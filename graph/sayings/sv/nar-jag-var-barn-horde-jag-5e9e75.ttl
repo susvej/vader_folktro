@@ -17,7 +17,8 @@
 saying:nar-jag-var-barn-horde-jag-5e9e75
     a :Saying ;
     :hasID "nar-jag-var-barn-horde-jag-5e9e75"^^xsd:token ;
-    :hasText "När jag var barn hörde jag allt att det var tal om \"gasten\". Om den ### så skulle det bli styggt väder."@sv ;
+    :hasText "När jag var barn hörde jag allt att det var tal om \"gasten\". Om den skrek så skulle det bli styggt väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:isof-folke-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;
