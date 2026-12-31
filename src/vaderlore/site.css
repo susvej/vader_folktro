@@ -96,7 +96,10 @@ p.translation { font-size: 1.15rem; margin: -0.5rem 0 1rem; }
 summary { cursor: pointer; padding: 0.35rem 0; font-weight: 600; }
 .fold { margin-top: 1.5rem; }
 .fold > summary { border-bottom: 1px solid var(--line); }
-.fold summary h2 { display: inline; margin: 0; border: 0; }
+.fold summary h2, .fold summary h3, .fold summary h4 { display: inline; margin: 0; border: 0; }
+/* Smaller headings have no line under them, and the smallest sit closer to the text. */
+.fold > summary:has(> h3, > h4) { border-bottom: 0; }
+.fold:has(> summary > h4) { margin-top: 0.75rem; }
 .fold[open] > summary { margin-bottom: 0.75rem; }
 
 dl { display: grid; grid-template-columns: minmax(7rem, max-content) 1fr; gap: 0.35rem 1rem; margin: 0.75rem 0; }

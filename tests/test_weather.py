@@ -200,9 +200,21 @@ global.fetch = url => { asked.push(url);
                           json: () => Promise.resolve().then(() => JSON.parse(files[url]))}); };
 function text(n) { return [n.textContent, n.attributes["aria-label"] || "", ...n.children.map(text)].join(" "); }
 function count(n, cls) { return (n.attributes.class === cls ? 1 : 0) + n.children.reduce((s, c) => s + count(c, cls), 0); }
+function folds(n) {
+  const own = n.tag === "details" && n.attributes.class === "fold"
+    ? [{heading: text(n.children[0]).trim(), level: n.children[0].children[0].tag,
+        open: "open" in n.attributes || !!n.open, text: n.children.slice(1).map(text).join(" ")}] : [];
+  return own.concat(...n.children.map(folds));
+}
+// What the reader sees before opening anything: a closed details shows only its summary.
+function visible(n) {
+  const children = n.tag === "details" ? n.children.slice(0, 1) : n.children;
+  return [n.textContent, ...children.map(visible)].join(" ");
+}
 eval(script);
 setTimeout(() => console.log(JSON.stringify({hidden: corner.hidden, moved: heading.moved === corner,
-  text: text(corner), today: count(corner, "today"), asked})), 50);
+  text: text(corner), visible: visible(corner), folds: folds(corner),
+  today: count(corner, "today"), asked})), 50);
 """
 NODE = pytest.mark.skipif(shutil.which("node") is None, reason="Node is not installed")
 
@@ -233,6 +245,31 @@ def test_fresh_data_shows_the_corner_under_the_heading(files):
                   "Stockholms temperaturserie", "Uppsalas temperaturserie", "1756–2025", "Ingen snö",
                   "som har ett mätvärde", "Solen 29 december", "Södertälje"):
         assert words in shown["text"], words
+
+
+@NODE
+def test_the_details_are_folded_and_closed(files):
+    shown = run(files, NIGHT)
+    found = {f["heading"]: f for f in shown["folds"]}
+    assert [(f["heading"], f["level"]) for f in shown["folds"]] == [
+        ("Termer", "h4"), ("Metod", "h4"), ("Uppsala", "h4"), ("Solen 29 december", "h3")]
+    assert not any(f["open"] for f in shown["folds"])
+    for heading, words in (("Termer", "Risk: högsta risken"), ("Metod", "Ungefärlig jämförelse"),
+                           ("Metod", "I diagrammen är varje prick"), ("Uppsala", "1722–2025"),
+                           ("Solen 29 december", "Dagens längd")):
+        assert words in found[heading]["text"], words
+        assert words not in shown["visible"], words
+        assert shown["text"].count(words) == found[heading]["text"].count(words), words  # moved, not copied
+    for words in ("Prognos för 29 december", "Stockholm", "Uppsala", "Källa: SMHI", "1756–2025"):
+        assert words in shown["visible"], words
+
+
+@NODE
+def test_the_part_of_a_day_note_stays_visible(files):
+    data = json.loads(files["/vader/idag.json"])
+    data["orter"][0]["prognos"]["heldag"] = False
+    shown = run({**files, "/vader/idag.json": json.dumps(data)}, NIGHT)
+    assert "* Gäller bara en del av dagen." in shown["visible"]
 
 
 @NODE

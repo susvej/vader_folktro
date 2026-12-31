@@ -29,6 +29,14 @@
     return node;
   }
 
+  // A part that shows only its heading until the reader opens it, as on the other pages.
+  function fold(level, heading) {
+    var details = el("details", undefined, "fold"), summary = el("summary");
+    summary.append(el(level, heading));
+    details.append(summary);
+    return details;
+  }
+
   function table(heads, rows) {
     var out = el("table"), head = el("tr"), body = el("tbody"), top = el("thead");
     heads.forEach(function (h) { var th = el("th", h); th.setAttribute("scope", "col"); head.append(th); });
@@ -58,8 +66,10 @@
     }));
     numbers.setAttribute("class", "table-scroll forecast");
     box.append(numbers);
-    box.append(el("p", "Risk: högsta risken för regn eller snö någon timme. Moln: hur många åttondelar av himlen som är molntäckta.", "meta"));
     if (partly) box.append(el("p", "* Gäller bara en del av dagen.", "meta"));
+    var terms = fold("h4", "Termer");
+    terms.append(el("p", "Risk: högsta risken för regn eller snö någon timme. Moln: hur många åttondelar av himlen som är molntäckta.", "meta"));
+    box.append(terms);
   }
 
   // The dot-per-year graph of one town: every year's mean on the date, the mean of all years
@@ -119,10 +129,12 @@
     var shown = towns.filter(function (t) { return t.historik && past && past.orter[t.id] && past.orter[t.id].temp; });
     if (!shown.length) return;
     box.append(el("h3", "Den " + day(date) + " genom åren"));
-    box.append(el("p", "Ungefärlig jämförelse: mätplatser och mätmetoder har ändrats genom åren. " +
+    var method = fold("h4", "Metod");
+    method.append(el("p", "Ungefärlig jämförelse: mätplatser och mätmetoder har ändrats genom åren. " +
       "Kallast och varmast är rekord för dygnets medeltemperatur.", "meta"));
-    box.append(el("p", "I diagrammen är varje prick ett år, den streckade linjen medel för alla år, de tydligaste " +
+    method.append(el("p", "I diagrammen är varje prick ett år, den streckade linjen medel för alla år, de tydligaste " +
       "prickarna det kallaste och varmaste året och den stora färgade pricken dagens prognos.", "meta"));
+    box.append(method);
     // One temperature scale for both towns.
     var all = [];
     shown.forEach(function (t) {
@@ -134,7 +146,10 @@
     shown.forEach(function (t) {
       var town = past.orter[t.id], h = town.temp, rain = town.nederbord, snow = town.sno;
       var p = t.prognos;
-      box.append(el("h4", t.namn));
+      // Uppsala's whole block waits behind its heading; the other towns' stay open.
+      var block = box;
+      if (t.id === "uppsala") box.append(block = fold("h4", t.namn));
+      else box.append(el("h4", t.namn));
       var list = el("ul");
       list.append(el("li", (num(p.medel) ? "Prognos " + day(date) + ": " + deg(p.medel) + ". " : "") +
         "Medel för datumet " + h.fran + "–" + h.till + ": " + deg(h.medel) + " (" + h.station + ")."));
@@ -164,8 +179,8 @@
           at.snoar + " av " + at.ar + " år; " + at.station + ")." +
           (at.ar < 0.9 * (at.till - at.fran + 1) ? " Många år saknar värde, så snö kan vara ovanligare än så." : "") : "")));
       }
-      box.append(list);
-      graph(box, t, town, date, range, width);
+      block.append(list);
+      graph(block, t, town, date, range, width);
     });
   }
 
@@ -179,10 +194,11 @@
     var date = data.datum;
     forecast(corner, towns, date);
     compare(corner, towns, histories, date, Math.max(280, Math.min(640, corner.clientWidth || 360)));
-    corner.append(el("h3", "Solen " + day(date)));
-    corner.append(table(["Ort", "Upp", "Ner", "Dagens längd"], towns.map(function (t) {
+    var sun = fold("h3", "Solen " + day(date));
+    sun.append(table(["Ort", "Upp", "Ner", "Dagens längd"], towns.map(function (t) {
       return [t.namn, t.sol.upp, t.sol.ner, t.sol.langd];
     })));
+    corner.append(sun);
     var fetched = new Date(towns[0].hamtad);
     var credit = el("p", "Källa: SMHI (prognos och mätningar, CC BY 4.0). Historik för Stockholm även " +
       "Stockholm Historical Weather Observations, A. Moberg, Bolin Centre (ODC-By). Uppsalas " +
