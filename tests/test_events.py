@@ -192,6 +192,9 @@ def test_verify_case_1658_belts_page(event_site):
     assert "Dahlbergh hävdade senare" in story  # his role as his own claim
     assert "9 februari 1658" in page and "Dag" in page  # date and precision
     assert "Dokument eller krönika" in page and "Proxy eller rekonstruktion" in page
+    for heading in ("Källor", "Ordspråk på samma ämne"):
+        assert f'<details class="fold">\n<summary><h2>{heading}</h2></summary>' in page
+    assert '<details class="fold" open' not in page
     sources = page.split("<h2>Källor</h2>", 1)[1].split("</section>", 1)[0]
     assert sources.count("<cite>") == 5 and sources.count("<dt>Licens</dt>") == 5
     related = page.split("<h2>Ordspråk på samma ämne</h2>", 1)[1].split("</section>", 1)[0]

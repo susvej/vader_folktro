@@ -439,7 +439,7 @@ class Site:
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
             f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
-            '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
+            '<p><a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
             f"{logo}"
             "</footer>\n</body>\n</html>\n"
         )
@@ -447,6 +447,19 @@ class Site:
     @staticmethod
     def section(heading: str, inner: str) -> str:
         return f"<section>\n<h2>{e(heading)}</h2>\n{inner}</section>\n" if inner else ""
+
+    @staticmethod
+    def folded(heading: str, inner: str) -> str:
+        """A section that shows only its heading until the reader opens it."""
+        return (f'<section>\n<details class="fold">\n<summary><h2>{e(heading)}</h2></summary>\n{inner}</details>\n</section>\n'
+                if inner else "")
+
+    @staticmethod
+    def fold_all(sections: str) -> str:
+        """Every section in ``sections``, folded: a heading that the reader opens."""
+        return re.sub(r'<section([^>]*)>\n<h2>(.*?)</h2>\n(.*?)</section>\n',
+                      r'<section\1>\n<details class="fold">\n<summary><h2>\2</h2></summary>\n\3</details>\n</section>\n',
+                      sections, flags=re.S)
 
     @staticmethod
     def dl(rows: list[tuple[str, str]]) -> str:
@@ -536,7 +549,7 @@ class Site:
         return ('<details class="claims">\n<summary>Vad källorna säger om vädret</summary>\n'
                 + self.ul(items) + "</details>\n")
 
-    def climate_contexts(self, node: Node) -> str:
+    def climate_contexts(self, node: Node, fold: bool = False) -> str:
         items = []
         for ctx in _sorted_nodes(self.g.objects(node, self.v.hasClimateContext)):
             period = self.g.value(ctx, self.v.climatePeriod)
@@ -546,7 +559,7 @@ class Site:
             rows.append(("Osäkerhet", " ".join(text(u) for u in _swedish(self.g, ctx, self.v.uncertainty))))
             items.append(self.dl(rows) + "<p>Källa för kopplingen:</p>\n"
                          + self.sources_list(self.g.objects(ctx, self.v.citedSource)))
-        return self.section("Klimatsammanhang", self.ul(items))
+        return (self.folded if fold else self.section)("Klimatsammanhang", self.ul(items))
 
     def capped_sayings(self, nodes: list[Node]) -> tuple[list[Node], int]:
         """At most ``RELATED_SAYINGS`` of the sayings in ``nodes`` (in order), and how many
@@ -574,8 +587,8 @@ class Site:
         sayings = [self.link(n) for n in shown]
         events = [self.link(n) for n in shared if n in self.event_set]
         inner = (self.ul(sayings) + self.more(more)) if sayings else "<p>Inget ordspråk på samma ämne finns på sajten ännu.</p>\n"
-        return (self.section("Ordspråk på samma ämne", inner)
-                + self.section("Händelser på samma ämne", self.ul(events)))
+        return (self.folded("Ordspråk på samma ämne", inner)
+                + self.folded("Händelser på samma ämne", self.ul(events)))
 
     # saying pages (FR-WEB-03)
 
@@ -1268,7 +1281,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{about.saying_picture(self, saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Översättning", self.translation_note(saying)),
@@ -1279,14 +1292,14 @@ class Site:
             ("Licens för texten", self.licences(saying)),
             ("Granskning", self.review(saying)),
         ])
-        body += self.widespread(saying)
-        body += self.verdicts_section(saying)
-        body += self.section("Hur det kan testas", self.test_methods(saying))
-        body += self.section("Källa", self.saying_sources(saying))
-        body += self.climate_contexts(saying)
-        body += self.variants(saying)
-        body += self.related(saying)
-        body += self.report(path)
+        body += self.fold_all(self.widespread(saying)
+                              + self.verdicts_section(saying)
+                              + self.section("Hur det kan testas", self.test_methods(saying))
+                              + self.section("Källa", self.saying_sources(saying))
+                              + self.climate_contexts(saying)
+                              + self.variants(saying)
+                              + self.related(saying)
+                              + self.report(path))
         return self.page(path, f"{self.title_plain(saying)} – {SITE_NAME}", body)
 
     # event pages (FR-WEB-03)
@@ -1327,8 +1340,8 @@ class Site:
             ("Ämnen", self.topics(event)),
         ])
         body += self.weather_claims(event)
-        body += self.section("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
-        body += self.climate_contexts(event)
+        body += self.folded("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
+        body += self.climate_contexts(event, fold=True)
         body += self.event_related(event)
         plain = str(name[0]) if name else self.title_plain(event)
         return self.page(path, f"{plain} – {SITE_NAME}", body)
@@ -1431,9 +1444,10 @@ class Site:
                 continue
             on = f"{int(month_day[3:])} {MONTHS[int(month_day[:2]) - 1]}"
             items = self.ul([f"<strong>{n.year}:</strong> <q>{e(n.text)}</q>" for n in notes])
-            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2 class="page-heading">Dagens väder</h2>\n<h3>Ur Årstafruns dagbok</h3>\n'
+            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2 class="page-heading">Dagens väder</h2>\n'
+                          '<details class="fold">\n<summary><h3>Ur Årstafruns dagbok</h3></summary>\n'
                           f"<p>Vad Märta Helena Reenstierna på Årsta noterade om vädret den {on}:</p>\n"
-                          f'{items}<p class="meta">{credit}</p>\n</div>\n')
+                          f'{items}<p class="meta">{credit}</p>\n</details>\n</div>\n')
         return "".join(blocks)
 
     def scheduled_days(self) -> list[tuple[str, Node, Node | None]]:

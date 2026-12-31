@@ -153,7 +153,7 @@ def label_block(site, loaded, saying: str) -> str:
 def test_a_marked_page_shows_label_anecdote_variants_basis_and_uncertainty(site, loaded):
     page = site.saying_page(node(loaded, f"saying/{SPIDERS}"))
     block = label_block(site, loaded, SPIDERS)
-    assert block in page and site_module.WIDESPREAD_LABEL in block
+    assert site.fold_all(block) in page and site_module.WIDESPREAD_LABEL in block
     assert '<p class="anecdote">En flitig spindel' in block and "inte granskad av en person" in block
     assert "Fler ordspråk med märkningen (3)" in block
     assert "<dt>Osäkerhet</dt>" in block and "<dt>Vår analys</dt>" in block
