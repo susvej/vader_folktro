@@ -449,6 +449,12 @@ class Site:
         return f"<section>\n<h2>{e(heading)}</h2>\n{inner}</section>\n" if inner else ""
 
     @staticmethod
+    def folded(heading: str, inner: str) -> str:
+        """A section that shows only its heading until the reader opens it."""
+        return (f'<section>\n<details class="fold">\n<summary><h2>{e(heading)}</h2></summary>\n{inner}</details>\n</section>\n'
+                if inner else "")
+
+    @staticmethod
     def dl(rows: list[tuple[str, str]]) -> str:
         rows = [(k, v) for k, v in rows if v]
         if not rows:
@@ -536,7 +542,7 @@ class Site:
         return ('<details class="claims">\n<summary>Vad källorna säger om vädret</summary>\n'
                 + self.ul(items) + "</details>\n")
 
-    def climate_contexts(self, node: Node) -> str:
+    def climate_contexts(self, node: Node, fold: bool = False) -> str:
         items = []
         for ctx in _sorted_nodes(self.g.objects(node, self.v.hasClimateContext)):
             period = self.g.value(ctx, self.v.climatePeriod)
@@ -546,7 +552,7 @@ class Site:
             rows.append(("Osäkerhet", " ".join(text(u) for u in _swedish(self.g, ctx, self.v.uncertainty))))
             items.append(self.dl(rows) + "<p>Källa för kopplingen:</p>\n"
                          + self.sources_list(self.g.objects(ctx, self.v.citedSource)))
-        return self.section("Klimatsammanhang", self.ul(items))
+        return (self.folded if fold else self.section)("Klimatsammanhang", self.ul(items))
 
     def capped_sayings(self, nodes: list[Node]) -> tuple[list[Node], int]:
         """At most ``RELATED_SAYINGS`` of the sayings in ``nodes`` (in order), and how many
@@ -574,8 +580,8 @@ class Site:
         sayings = [self.link(n) for n in shown]
         events = [self.link(n) for n in shared if n in self.event_set]
         inner = (self.ul(sayings) + self.more(more)) if sayings else "<p>Inget ordspråk på samma ämne finns på sajten ännu.</p>\n"
-        return (self.section("Ordspråk på samma ämne", inner)
-                + self.section("Händelser på samma ämne", self.ul(events)))
+        return (self.folded("Ordspråk på samma ämne", inner)
+                + self.folded("Händelser på samma ämne", self.ul(events)))
 
     # saying pages (FR-WEB-03)
 
@@ -1327,8 +1333,8 @@ class Site:
             ("Ämnen", self.topics(event)),
         ])
         body += self.weather_claims(event)
-        body += self.section("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
-        body += self.climate_contexts(event)
+        body += self.folded("Källor", self.sources_list(g.objects(event, DCTERMS.source)))
+        body += self.climate_contexts(event, fold=True)
         body += self.event_related(event)
         plain = str(name[0]) if name else self.title_plain(event)
         return self.page(path, f"{plain} – {SITE_NAME}", body)
