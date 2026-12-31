@@ -1099,3 +1099,35 @@ shape:ExplanationTextShape
         sh:class prov:Person ;
         sh:message ":explanationCheckedBy must point to a prov:Person."@en
     ] .
+
+# Story 6.5: a picture names its file, says what it shows and may be reused.
+shape:PictureShape
+    a sh:NodeShape ;
+    sh:targetClass :Picture ;
+    sh:targetObjectsOf :hasPicture ;
+    sh:property [
+        sh:path :fileName ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:pattern "^[a-z0-9-]+[.](jpg|png)$" ;
+        sh:message "A picture needs one :fileName, lower case, ending .jpg or .png."@en
+    ] , [
+        sh:path :hasText ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A picture needs one Swedish caption in :hasText."@en
+    ] , [
+        sh:path :altText ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:languageIn ( "sv" ) ;
+        sh:message "A picture needs one Swedish :altText."@en
+    ] , [
+        sh:path dct:license ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "A picture needs a licence: dct:license <IRI> (INV-2)."@en
+    ] , [
+        sh:path dct:source ;
+        sh:minCount 1 ;
+        sh:nodeKind sh:IRI ;
+        sh:message "A picture needs the page it was taken from: dct:source <IRI> (INV-1)."@en
+    ] .

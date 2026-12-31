@@ -62,6 +62,8 @@ EVENTS_FILE = Path(__file__).with_name("events.js")
 WEATHER_FILE = Path(__file__).with_name("weather.js")
 # The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
 LOGO_FILE = Path(__file__).with_name("logo.png")
+# The pictures on the event pages (story 6.5), copied to bild/ in the built site.
+EVENT_PICTURES = Path(__file__).with_name("eventimg")
 LOGO_SIZE = (480, 480)
 # Written into every output directory, so a later build knows it may replace it.
 MARKER = ".vaderlore-site"
@@ -79,6 +81,17 @@ LICENCE_LABELS = {
     "creativecommons.org/publicdomain/mark/1.0": "Fri från upphovsrätt (Public Domain Mark 1.0)",
     "creativecommons.org/publicdomain/zero/1.0": "CC0 1.0 (avstår upphovsrätt)",
     "creativecommons.org/licenses/by/4.0": "CC BY 4.0",
+    "creativecommons.org/licenses/by/1.0": "CC BY 1.0",
+    "creativecommons.org/licenses/by/2.0": "CC BY 2.0",
+    "creativecommons.org/licenses/by/2.5": "CC BY 2.5",
+    "creativecommons.org/licenses/by/3.0": "CC BY 3.0",
+    "creativecommons.org/licenses/by-sa/1.0": "CC BY-SA 1.0",
+    "creativecommons.org/licenses/by-sa/2.0": "CC BY-SA 2.0",
+    "creativecommons.org/licenses/by-sa/2.5": "CC BY-SA 2.5",
+    "creativecommons.org/licenses/by-sa/3.0": "CC BY-SA 3.0",
+    "creativecommons.org/licenses/by-sa/3.0/de": "CC BY-SA 3.0 Tyskland",
+    "creativecommons.org/licenses/by-sa/2.0/de": "CC BY-SA 2.0 Tyskland",
+    "www.gnu.org/licenses/fdl-1.3.html": "GNU FDL 1.3",
     "creativecommons.org/licenses/by-sa/4.0": "CC BY-SA 4.0",
     "creativecommons.org/licenses/by-nc/4.0": "CC BY-NC 4.0",
     "creativecommons.org/licenses/by-nc-nd/4.0": "CC BY-NC-ND 4.0",
@@ -1278,6 +1291,20 @@ class Site:
 
     # event pages (FR-WEB-03)
 
+    def event_pictures(self, event: Node) -> str:
+        """The event's picture with its caption, maker, licence and file page (story 6.5)."""
+        g, v = self.g, self.v
+        out = ""
+        for picture in _sorted_nodes(g.objects(event, v.hasPicture)):
+            alt = " ".join(str(t) for t in _swedish(g, picture, v.altText))
+            caption = " ".join(text(t) for t in _swedish(g, picture, v.hasText))
+            maker = ", ".join(text(t) for t in sorted(g.objects(picture, DCTERMS.creator), key=str))
+            pages = "".join(f" · {external_link(url, 'källa')}" for url in _sorted_nodes(g.objects(picture, DCTERMS.source)))
+            credit = f"Bild: {maker or 'okänd upphovsperson'} · {self.licences(picture)}{pages}"
+            out += (f'<figure class="event-picture"><img src="/bild/{e(str(g.value(picture, v.fileName)))}" alt="{e(alt)}">\n'
+                    f'<figcaption>{caption}<span class="meta">{credit}</span></figcaption></figure>\n')
+        return out
+
     def event_page(self, event: Node) -> str:
         g, v = self.g, self.v
         path = self.page_path(event)
@@ -1289,7 +1316,7 @@ class Site:
         calendar = g.value(event, v.hasCalendar)
         source_date = " ".join(text(x) for x in _swedish(g, event, v.sourceDate))
         story = "".join(f'<p class="story">{text(t)}</p>\n' for t in _swedish(g, event, v.hasText))
-        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{story}" + self.dl([
+        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{self.event_pictures(event)}{story}" + self.dl([
             ("Datum", ", ".join(e(event_date(d, precision_local))
                                 # a calendar note says nothing about a date before year 1
                                 + ("" if d.startswith("-") else " (gregorianska kalendern)") for d in dates)),
@@ -1696,6 +1723,11 @@ class Site:
         files["logo.png"] = LOGO_FILE.read_bytes()
         for picture in sorted(about.PICTURES.glob("*.jpg")):
             files[f"om/{picture.name}"] = picture.read_bytes()
+        for name in sorted(str(x) for x in self.g.objects(None, self.v.fileName)):
+            path = EVENT_PICTURES / name
+            if not path.is_file():
+                raise SiteError(f"{path}: the picture named in the graph is not there")
+            files[f"bild/{name}"] = path.read_bytes()
         files[MARKER] = b"Built by vaderlore-site; this directory is replaced on every build.\n"
         return dict(sorted(files.items()))
 

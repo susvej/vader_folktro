@@ -68,7 +68,7 @@
 
 :hasText
     a owl:DatatypeProperty ;
-    rdfs:domain [ a owl:Class ; owl:unionOf ( :Saying :WeatherRelatedEvent ) ] ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( :Saying :WeatherRelatedEvent :Picture ) ] ;
     rdfs:range rdf:langString ;
     rdfs:label "har text"@sv , "has text"@en ;
     rdfs:comment "On a :Saying, the saying's wording, with its language tag; the verbatim first-hand wording lives on each :Attestation, and this is the form the site shows. On a :WeatherRelatedEvent, the short factual text about the event, in Swedish (@sv), at most one per event and about 100 words, in our own words and resting only on the event's sources (FR-HIS-01, NFR-UX-01, INV-1, INV-3, INV-4). The domain was widened to events in epic 6 story 2."@en .
@@ -934,3 +934,30 @@
     rdfs:range prov:Person ;
     rdfs:label "förklaringen granskad av"@sv , "explanation checked by"@en ;
     rdfs:comment "The person who checked the explanation. Absent until someone has."@en .
+
+# Story 6.5: pictures on the event pages.
+
+:Picture
+    a owl:Class ;
+    rdfs:label "Bild"@sv , "Picture"@en ;
+    rdfs:comment "A freely licensed picture of or about an event: a painting, sketch or photo. It has a resized copy in the site, a Swedish caption (:hasText) and alt text, its maker as given at the source (dct:creator), a licence and the page it was taken from (dct:source)."@en .
+
+:hasPicture
+    a owl:ObjectProperty ;
+    rdfs:domain :WeatherRelatedEvent ;
+    rdfs:range :Picture ;
+    rdfs:label "har bild"@sv , "has picture"@en .
+
+:fileName
+    a owl:DatatypeProperty ;
+    rdfs:domain :Picture ;
+    rdfs:range xsd:anyURI ;
+    rdfs:label "filnamn"@sv , "file name"@en ;
+    rdfs:comment "The name of the picture's copy in src/vaderlore/eventimg/."@en .
+
+:altText
+    a owl:DatatypeProperty ;
+    rdfs:domain :Picture ;
+    rdfs:range rdf:langString ;
+    rdfs:label "alternativtext"@sv , "alt text"@en ;
+    rdfs:comment "What the picture shows, in Swedish, for those who do not see it."@en .

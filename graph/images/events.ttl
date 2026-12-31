@@ -1,0 +1,823 @@
+# Pictures on the event pages (story 6.5). Written by tools/event-images/download.py.
+
+@prefix :      <https://example.org/vaderlore/> .
+@prefix event: <https://example.org/vaderlore/event/> .
+@prefix image: <https://example.org/vaderlore/picture/> .
+@prefix dct:   <http://purl.org/dc/terms/> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+event:480-fkr-slaget-vid-salamis :hasPicture image:480-fkr-slaget-vid-salamis .
+
+image:480-fkr-slaget-vid-salamis
+    a :Picture ;
+    :fileName "480-fkr-slaget-vid-salamis.png"^^xsd:anyURI ;
+    :hasText "Flottornas rörelser vid Salamis år 480 f.Kr. Modern karta med engelsk text."@sv ;
+    :altText "Karta över sundet vid Salamis med pilar som visar den persiska och den grekiska flottan"@sv ;
+    dct:creator "The Department of History, United States Military Academy"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Battle_of_salamis.png> .
+
+event:0009-teutoburgerskogen :hasPicture image:0009-teutoburgerskogen .
+
+image:0009-teutoburgerskogen
+    a :Picture ;
+    :fileName "0009-teutoburgerskogen.jpg"^^xsd:anyURI ;
+    :hasText "Arminius i slaget i Teutoburgerskogen. Målning av Peter Janssen, 1873."@sv ;
+    :altText "Krigare i våldsam närstrid, anförda av en man på en vit häst"@sv ;
+    dct:creator "Peter Janssen"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Hermann_(Arminius)_at_the_battle_of_the_Teutoburg_Forest_in_9_CE_by_Peter_Jannsen,_1873,_with_painting_creases_and_damage_removed.jpg> .
+
+event:0800-1000-torkan-i-mayariket :hasPicture image:0800-1000-torkan-i-mayariket .
+
+image:0800-1000-torkan-i-mayariket
+    a :Picture ;
+    :fileName "0800-1000-torkan-i-mayariket.png"^^xsd:anyURI ;
+    :hasText "En sida ur en mayahandskrift, Grolierkodexen, med en almanacka för planeten Venus."@sv ;
+    :altText "Tecknad figur med spjut bredvid en kolumn av kalendertecken"@sv ;
+    dct:creator "Lacambalam"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Codex_Lacambalam_l%C3%A1mina_15.png> .
+
+event:1274-1281-tyfonerna-mot-mongolerna :hasPicture image:1274-1281-tyfonerna-mot-mongolerna .
+
+image:1274-1281-tyfonerna-mot-mongolerna
+    a :Picture ;
+    :fileName "1274-1281-tyfonerna-mot-mongolerna.jpg"^^xsd:anyURI ;
+    :hasText "Den mongoliska flottan går under i en tyfon. Målning av Kikuchi Yōsai, 1847."@sv ;
+    :altText "Japansk rullmålning med stormvågor och skepp som slås sönder"@sv ;
+    dct:creator "Kikuchi Yoosai / (of the reproduction) Tokyo National Museum"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Kikuchi_Yoosai_-_Mongol_Invasion_(m%C5%8Dko_sh%C5%ABrai)_-_Tokyo_National_Museum.jpg> .
+
+event:1300-1500-angkors-nedgang :hasPicture image:1300-1500-angkors-nedgang .
+
+image:1300-1500-angkors-nedgang
+    a :Picture ;
+    :fileName "1300-1500-angkors-nedgang.jpg"^^xsd:anyURI ;
+    :hasText "Templet Chau Say Tevoda i Angkor, byggt på 1100-talet. Foto från 2009."@sv ;
+    :altText "Stenruiner av ett tempel med träd bakom"@sv ;
+    dct:creator "Allie Caulfield"@und ;
+    dct:license <https://creativecommons.org/licenses/by/2.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Angkor_Chau_Say_Tevoda_2009.jpg> .
+
+event:1529-belagringen-av-wien :hasPicture image:1529-belagringen-av-wien .
+
+image:1529-belagringen-av-wien
+    a :Picture ;
+    :fileName "1529-belagringen-av-wien.jpg"^^xsd:anyURI ;
+    :hasText "Belägringen av Wien 1529, med belägrarnas tält runt staden."@sv ;
+    :altText "Svartvitt stick av en befäst stad omgiven av ett stort tältläger"@sv ;
+    dct:creator "Bartel Beham"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Siegeofvienna1529.jpg> .
+
+event:1588-spanska-armadan :hasPicture image:1588-spanska-armadan .
+
+image:1588-spanska-armadan
+    a :Picture ;
+    :fileName "1588-spanska-armadan.jpg"^^xsd:anyURI ;
+    :hasText "Spanska armadans väg runt de brittiska öarna. Karta av Robert Adams och Augustine Ryther."@sv ;
+    :altText "Gammal karta över de brittiska öarna med flottans väg inritad"@sv ;
+    dct:creator "Robert Adams, Augustine Ryther"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Armadaroute.jpg> .
+
+event:1601-finland-efter-huaynaputina :hasPicture image:1601-finland-efter-huaynaputina .
+
+image:1601-finland-efter-huaynaputina
+    a :Picture ;
+    :fileName "1601-finland-efter-huaynaputina.png"^^xsd:anyURI ;
+    :hasText "Området i Peru som drabbades av askan från vulkanen Huaynaputina år 1600. Modern karta med engelsk text."@sv ;
+    :altText "Karta över södra Peru med zoner för askfall runt vulkanen"@sv ;
+    dct:creator "Mr. Feliz oficial"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:445_2019_1340_Fig2_HTML.png> .
+
+event:1620-mayflower :hasPicture image:1620-mayflower .
+
+image:1620-mayflower
+    a :Picture ;
+    :fileName "1620-mayflower.jpg"^^xsd:anyURI ;
+    :hasText "”Mayflower till havs”. Vykort från Plymouth i Massachusetts."@sv ;
+    :altText "Ett segelfartyg i grov sjö under en mörk himmel"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Copyrighted_and_Published_by_A_S_Burbank,_The_Mayflower_at_Sea_(NBY_21340).jpg> .
+
+event:1628-vasa-sjunker :hasPicture image:1628-vasa-sjunker .
+
+image:1628-vasa-sjunker
+    a :Picture ;
+    :fileName "1628-vasa-sjunker.jpg"^^xsd:anyURI ;
+    :hasText "Modell på Vasamuseet av Vasa i Stockholms hamn 1628."@sv ;
+    :altText "Modell av ett örlogsskepp med segel och flaggor i ett museum"@sv ;
+    dct:license <https://creativecommons.org/licenses/by-sa/2.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Vasa_(5721929224).jpg> .
+
+event:1632-slaget-vid-lutzen :hasPicture image:1632-slaget-vid-lutzen .
+
+image:1632-slaget-vid-lutzen
+    a :Picture ;
+    :fileName "1632-slaget-vid-lutzen.jpg"^^xsd:anyURI ;
+    :hasText "Gustav II Adolf stupar vid Lützen. Målning av Carl Wahlbom."@sv ;
+    :altText "Ryttare i strid i krutrök, med den fallande kungen i mitten"@sv ;
+    dct:creator "Carl Wahlbom"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Death_of_King_Gustav_II_Adolf_of_Sweden_at_the_Battle_of_L%C3%BCtzen_(Carl_Wahlbom)_-_Nationalmuseum_-_18031.tif> .
+
+event:1644-mingdynastins-fall :hasPicture image:1644-mingdynastins-fall .
+
+image:1644-mingdynastins-fall
+    a :Picture ;
+    :fileName "1644-mingdynastins-fall.jpg"^^xsd:anyURI ;
+    :hasText "Kejsaren av Kina i högtidsdräkt och vardagsdräkt, ur Du Haldes beskrivning av Kina. Bilden visar en kejsare av Qingdynastin, som tog över efter Ming."@sv ;
+    :altText "Stick av två män i långa kejserliga dräkter"@sv ;
+    dct:creator "Jean-Baptiste Du Halde"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Du_Halde_-_Description_de_la_Chine_-_Vol_2_feuille_113.jpg> .
+
+event:1658-crossing-of-the-belts :hasPicture image:1658-crossing-of-the-belts .
+
+image:1658-crossing-of-the-belts
+    a :Picture ;
+    :fileName "1658-crossing-of-the-belts.png"^^xsd:anyURI ;
+    :hasText "Karl X Gustav efter slaget vid Iversnäs på Fyn 1658. Målning av Johann Philipp Lemke."@sv ;
+    :altText "En ryttare blickar ut över trupper på ett snötäckt landskap"@sv ;
+    dct:creator "Johann Philipp Lemke"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:T%C3%A5get_%C3%B6ver_b%C3%A4lt2_cropped.png> .
+
+event:1666-stora-branden-i-london :hasPicture image:1666-stora-branden-i-london .
+
+image:1666-stora-branden-i-london
+    a :Picture ;
+    :fileName "1666-stora-branden-i-london.jpg"^^xsd:anyURI ;
+    :hasText "Londons brand sedd från Themsen. Målning av okänd konstnär."@sv ;
+    :altText "Nattlig stad i lågor bakom en bro över en flod"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Great_Fire_London.jpg> .
+
+event:1695-1697-stora-svalten :hasPicture image:1695-1697-stora-svalten .
+
+image:1695-1697-stora-svalten
+    a :Picture ;
+    :fileName "1695-1697-stora-svalten.jpg"^^xsd:anyURI ;
+    :hasText "Barkbröd från den finska hungersnöden på 1860-talet. Sådant nödbröd bakades även under tidigare svältår."@sv ;
+    :altText "Tre bitar mörkt, grovt bröd i en museimonter"@sv ;
+    dct:creator "Antti Leppänen"@und ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Bark_bread_Museum_Flame.jpg> .
+
+event:1719-armfeldts-karoliner :hasPicture image:1719-armfeldts-karoliner .
+
+image:1719-armfeldts-karoliner
+    a :Picture ;
+    :fileName "1719-armfeldts-karoliner.jpg"^^xsd:anyURI ;
+    :hasText "Armémuseets utställning om karolinernas dödsmarsch."@sv ;
+    :altText "Museiscen med frusna soldater i snö"@sv ;
+    dct:creator "Manxruler"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Carolean_Death_March_exhibition_at_the_Swedish_Army_Museum_in_Stockholm.jpg> .
+
+event:1722-uppsalaserien-borjar :hasPicture image:1722-uppsalaserien-borjar .
+
+image:1722-uppsalaserien-borjar
+    a :Picture ;
+    :fileName "1722-uppsalaserien-borjar.jpg"^^xsd:anyURI ;
+    :hasText "Anders Celsius, astronom i Uppsala. Porträtt av Olof Arenius."@sv ;
+    :altText "Porträtt av en man i vit peruk"@sv ;
+    dct:creator "Olof Arenius"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Anders-Celsius-Head.jpg> .
+
+event:1743-1748-nigardsbreen :hasPicture image:1743-1748-nigardsbreen .
+
+image:1743-1748-nigardsbreen
+    a :Picture ;
+    :fileName "1743-1748-nigardsbreen.jpg"^^xsd:anyURI ;
+    :hasText "Nigardsbreen och sjön Nigardsbrevatnet i Norge i vår tid."@sv ;
+    :altText "En glaciär mellan branta fjäll ovanför en turkos sjö"@sv ;
+    dct:creator "Szczepcia20"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Nigardsbreen_lodowiec.jpg> .
+
+event:1769-1770-hungersnoden-i-bengalen :hasPicture image:1769-1770-hungersnoden-i-bengalen .
+
+image:1769-1770-hungersnoden-i-bengalen
+    a :Picture ;
+    :fileName "1769-1770-hungersnoden-i-bengalen.jpg"^^xsd:anyURI ;
+    :hasText "”Scarcity in India” (Brist i Indien), ett brittiskt tryck efter Henry Singleton."@sv ;
+    :altText "Stick med några människor samlade under en palm"@sv ;
+    dct:creator "Charles Knight; Henry Singleton"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Scarcity_in_India_RMG_PZ4974_(cropped).jpg> .
+
+event:1771-1773-svalten-i-sverige :hasPicture image:1771-1773-svalten-i-sverige .
+
+image:1771-1773-svalten-i-sverige
+    a :Picture ;
+    :fileName "1771-1773-svalten-i-sverige.jpg"^^xsd:anyURI ;
+    :hasText "Innerbark av tall torkas för att bli barkmjöl. Foto från vår tid."@sv ;
+    :altText "Barkflak hänger till tork på en ställning över en eld"@sv ;
+    dct:creator "Ulltand1"@und ;
+    dct:license <https://creativecommons.org/licenses/by/3.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Barkbrod.jpg> .
+
+event:1776-britterna-lamnar-boston :hasPicture image:1776-britterna-lamnar-boston .
+
+image:1776-britterna-lamnar-boston
+    a :Picture ;
+    :fileName "1776-britterna-lamnar-boston.jpg"^^xsd:anyURI ;
+    :hasText "Boston med omgivningar 1775. Utsnitt ur en karta av J. De Costa."@sv ;
+    :altText "Gammal karta över Boston, hamnen och höjderna runt staden"@sv ;
+    dct:creator "J. DeCosta"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Boston_1775.jpg> .
+
+event:1776-dimman-pa-long-island :hasPicture image:1776-dimman-pa-long-island .
+
+image:1776-dimman-pa-long-island
+    a :Picture ;
+    :fileName "1776-dimman-pa-long-island.jpg"^^xsd:anyURI ;
+    :hasText "Slaget på Long Island. Modern målning av Domenick D'Andrea."@sv ;
+    :altText "Soldater skjuter med musköter bakom stenar under en fana"@sv ;
+    dct:creator "Domenick D'Andrea"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:BattleofLongisland.jpg> .
+
+event:1776-overgangen-av-delawarefloden :hasPicture image:1776-overgangen-av-delawarefloden .
+
+image:1776-overgangen-av-delawarefloden
+    a :Picture ;
+    :fileName "1776-overgangen-av-delawarefloden.jpg"^^xsd:anyURI ;
+    :hasText "Washington går över Delawarefloden. Målning av George Caleb Bingham, 1856–1871."@sv ;
+    :altText "Washington till häst på en flatbottnad båt full av soldater"@sv ;
+    dct:creator "George Caleb Bingham"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Washington_Crossing_the_Delaware_1856-71_George_Caleb_BinghamFXD.jpg> .
+
+event:1780-den-stora-orkanen :hasPicture image:1780-den-stora-orkanen .
+
+image:1780-den-stora-orkanen
+    a :Picture ;
+    :fileName "1780-den-stora-orkanen.png"^^xsd:anyURI ;
+    :hasText "Öar som drabbades av den stora orkanen 1780 (i rött). Modern karta."@sv ;
+    :altText "Karta över Västindien med drabbade öar markerade i rött"@sv ;
+    dct:creator "from en:Image:LocationLesserAntilles.png"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/3.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Great_Hurricane_(1780)_areas_affected.png> .
+
+event:1781-stormbyn-vid-yorktown :hasPicture image:1781-stormbyn-vid-yorktown .
+
+image:1781-stormbyn-vid-yorktown
+    a :Picture ;
+    :fileName "1781-stormbyn-vid-yorktown.jpg"^^xsd:anyURI ;
+    :hasText "Britterna ger upp vid Yorktown. Målning av John Trumbull."@sv ;
+    :altText "Uppställda officerare och ryttare under flaggor och mörka moln"@sv ;
+    dct:creator "John Trumbull"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg> .
+
+event:1788-1789-frankrike-fore-revolutionen :hasPicture image:1788-1789-frankrike-fore-revolutionen .
+
+image:1788-1789-frankrike-fore-revolutionen
+    a :Picture ;
+    :fileName "1788-1789-frankrike-fore-revolutionen.jpg"^^xsd:anyURI ;
+    :hasText "Stormningen av Bastiljen 1789. Målning av okänd konstnär."@sv ;
+    :altText "Folkmassa och kanoner framför en borg med höga torn"@sv ;
+    dct:creator "Unidentified painter"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Anonymous_-_Prise_de_la_Bastille.jpg> .
+
+event:1809-overgangen-over-kvarken :hasPicture image:1809-overgangen-over-kvarken .
+
+image:1809-overgangen-over-kvarken
+    a :Picture ;
+    :fileName "1809-overgangen-over-kvarken.jpg"^^xsd:anyURI ;
+    :hasText "Ryska trupper går över Kvarkens is 1809. Efter en målning av Aleksandr Kotzebue."@sv ;
+    :altText "Soldater och hästar kämpar sig fram över uppbruten is i snöyra"@sv ;
+    dct:creator "« ВЭС ». ( СПб ; 1913 год )."@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:%D0%A0%D0%B8%D1%81%D1%83%D0%BD%D0%BE%D0%BA_%D0%BA_%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B5_%C2%AB%D0%9A%D0%B2%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%C2%BB._%D0%92%D0%BE%D0%B5%D0%BD%D0%BD%D0%B0%D1%8F_%D1%8D%D0%BD%D1%86%D0%B8%D0%BA%D0%BB%D0%BE%D0%BF%D0%B5%D0%B4%D0%B8%D1%8F_%D0%A1%D1%8B%D1%82%D0%B8%D0%BD%D0%B0_(%D0%A1%D0%B0%D0%BD%D0%BA%D1%82-%D0%9F%D0%B5%D1%82%D0%B5%D1%80%D0%B1%D1%83%D1%80%D0%B3,_1911-1915).jpg> .
+
+event:1812-napoleons-atertag :hasPicture image:1812-napoleons-atertag .
+
+image:1812-napoleons-atertag
+    a :Picture ;
+    :fileName "1812-napoleons-atertag.jpg"^^xsd:anyURI ;
+    :hasText "Fjärde armékåren i Napoleons armé under fälttåget i Ryssland 1812. Bild av Albrecht Adam."@sv ;
+    :altText "En officer till häst framför marscherande soldater"@sv ;
+    dct:creator "Albrecht Adam"@und ;
+    dct:license <https://creativecommons.org/publicdomain/zero/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:IV_corpo_durante_la_campagna_di_Russia.jpg> .
+
+event:1814-ovadret-over-washington :hasPicture image:1814-ovadret-over-washington .
+
+image:1814-ovadret-over-washington
+    a :Picture ;
+    :fileName "1814-ovadret-over-washington.jpg"^^xsd:anyURI ;
+    :hasText "Britterna intar Washington 1814. Samtida engelskt stick."@sv ;
+    :altText "Soldater marscherar medan byggnader brinner"@sv ;
+    dct:creator "Cundee, J. (James), publisher"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Capture_of_the_city_of_Washington_LCCN2007683564_(cropped).tif> .
+
+event:1815-waterloo :hasPicture image:1815-waterloo .
+
+image:1815-waterloo
+    a :Picture ;
+    :fileName "1815-waterloo.png"^^xsd:anyURI ;
+    :hasText "Slaget vid Waterloo. Målning av William Sadler."@sv ;
+    :altText "Vidsträckt slagfält med stora truppmassor och krutrök"@sv ;
+    dct:creator "William Sadler"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Battle_of_Waterloo_1815.PNG> .
+
+event:1816-aret-utan-sommar :hasPicture image:1816-aret-utan-sommar .
+
+image:1816-aret-utan-sommar
+    a :Picture ;
+    :fileName "1816-aret-utan-sommar.png"^^xsd:anyURI ;
+    :hasText "Sommaren 1816 jämförd med normala somrar 1971–2000: blått är kallare, gult varmare. Modern karta med engelsk text."@sv ;
+    :altText "Karta över Europa där väster är mörkblått och öster gult"@sv ;
+    dct:creator "Giorgiogp2"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/3.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:1816_summer.png> .
+
+event:1841-harrisons-installation :hasPicture image:1841-harrisons-installation .
+
+image:1841-harrisons-installation
+    a :Picture ;
+    :fileName "1841-harrisons-installation.jpg"^^xsd:anyURI ;
+    :hasText "William Henry Harrison, porträtterad av Albert Gallatin Hoit."@sv ;
+    :altText "Porträtt av en äldre man i mörk rock"@sv ;
+    dct:creator "Albert Gallatin Hoit"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:William_Henry_Harrison_crop.jpg> .
+
+event:1845-1852-svalten-pa-irland :hasPicture image:1845-1852-svalten-pa-irland .
+
+image:1845-1852-svalten-pa-irland
+    a :Picture ;
+    :fileName "1845-1852-svalten-pa-irland.jpg"^^xsd:anyURI ;
+    :hasText "Svälten på Irland. Teckning av James Mahony för Illustrated London News, 1847."@sv ;
+    :altText "Två barn i trasor letar i jorden efter potatis"@sv ;
+    dct:creator "James Mahony"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Skibbereen_by_James_Mahony,_1847.JPG> .
+
+event:1858-den-stora-stanken :hasPicture image:1858-den-stora-stanken .
+
+image:1858-den-stora-stanken
+    a :Picture ;
+    :fileName "1858-den-stora-stanken.jpg"^^xsd:anyURI ;
+    :hasText "”Dirty Father Thames”: skämtteckning ur tidskriften Punch om den förorenade Themsen."@sv ;
+    :altText "En smutsig gubbe vadar i en flod full av skräp och döda fiskar"@sv ;
+    dct:creator "Punch Magazine"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Dirty_father_Thames.jpg> .
+
+event:1863-lermarschen :hasPicture image:1863-lermarschen .
+
+image:1863-lermarschen
+    a :Picture ;
+    :fileName "1863-lermarschen.jpg"^^xsd:anyURI ;
+    :hasText "Lermarschen 1863. Teckning av Alfred R. Waud."@sv ;
+    :altText "Soldater sliter med en pontonbåt i lera och regn"@sv ;
+    dct:creator "Waud, Alfred R. (Alfred Rudolph), 1828-1891, artist"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Winter_campaigning_mud_march.jpg> .
+
+event:1863-regnet-efter-gettysburg :hasPicture image:1863-regnet-efter-gettysburg .
+
+image:1863-regnet-efter-gettysburg
+    a :Picture ;
+    :fileName "1863-regnet-efter-gettysburg.jpg"^^xsd:anyURI ;
+    :hasText "Slaget vid Gettysburg. Tryck efter en målning av Thure de Thulstrup."@sv ;
+    :altText "Strid med kanoner, ryttare och soldatled på ett fält"@sv ;
+    dct:creator "Thure de Thulstrup / Adam Cuerden"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg> .
+
+event:1871-stora-branden-i-chicago :hasPicture image:1871-stora-branden-i-chicago .
+
+image:1871-stora-branden-i-chicago
+    a :Picture ;
+    :fileName "1871-stora-branden-i-chicago.jpg"^^xsd:anyURI ;
+    :hasText "Chicago i lågor. Litografi av Currier & Ives, 1871."@sv ;
+    :altText "Människor flyr över en bro medan höga hus brinner"@sv ;
+    dct:creator "Currier and Ives"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Chicago_in_Flames_by_Currier_%26_Ives,_1871_(cropped).jpg> .
+
+event:1872-zanzibarcyklonen :hasPicture image:1872-zanzibarcyklonen .
+
+image:1872-zanzibarcyklonen
+    a :Picture ;
+    :fileName "1872-zanzibarcyklonen.jpg"^^xsd:anyURI ;
+    :hasText "Förödelsen efter orkanen på Zanzibar. Teckning efter löjtnant Henn i Illustrated London News, 1 juni 1872."@sv ;
+    :altText "Skadade hus längs stranden och ett strandat segelfartyg"@sv ;
+    dct:creator "Lieutenant Henn, Livingstone expedition"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://www.pdavis.nl/Storm.htm> .
+
+event:1872-backafloden :hasPicture image:1872-backafloden .
+
+image:1872-backafloden
+    a :Picture ;
+    :fileName "1872-backafloden.jpg"^^xsd:anyURI ;
+    :hasText "Stormfloden i Östersjön i november 1872. Tysk teckning."@sv ;
+    :altText "Höga vågor slår mot hus som håller på att rasa"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Ostseesturmflut-1872.jpg> .
+
+event:1876-1878-den-stora-torksvalten :hasPicture image:1876-1878-den-stora-torksvalten .
+
+image:1876-1878-den-stora-torksvalten
+    a :Picture ;
+    :fileName "1876-1878-den-stora-torksvalten.jpg"^^xsd:anyURI ;
+    :hasText "Hungersnöder i Indien 1800–1878. Karta från Stanfords förlag."@sv ;
+    :altText "Karta över Indien med områden inramade i olika färger"@sv ;
+    dct:creator "Stanford's Geog. Etab. London"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:FaminesMapOfIndia1800-1885.jpg> .
+
+event:1895-1902-federationstorkan :hasPicture image:1895-1902-federationstorkan .
+
+image:1895-1902-federationstorkan
+    a :Picture ;
+    :fileName "1895-1902-federationstorkan.jpg"^^xsd:anyURI ;
+    :hasText "”The spirit of the drought” (Torkans ande). Målning av Arthur Streeton."@sv ;
+    :altText "En naken kvinnogestalt på en solbränd slätt med djurskelett"@sv ;
+    dct:creator "Arthur Streeton"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Arthur_Streeton_-_The_spirit_of_the_drought_-_Google_Art_Project.jpg> .
+
+event:1897-andrees-ballongfard :hasPicture image:1897-andrees-ballongfard .
+
+image:1897-andrees-ballongfard
+    a :Picture ;
+    :fileName "1897-andrees-ballongfard.jpg"^^xsd:anyURI ;
+    :hasText "Andrées ballong Örnen lyfter från Danskön den 11 juli 1897. Foto från expeditionens start."@sv ;
+    :altText "En ballong stiger över havet, monterat fotografi med handskriven text"@sv ;
+    dct:creator "Wilhelm Svedenborg (also known as Vilhelm Swedenborg, 1869–1943), attributed by Grenna Museum"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Andree_Polar_Expedition_1897_launch_of_the_hydrogen_balloon_Oernen_from_Danes_Island_Svalbard_on_11_July_1897.jpg> .
+
+event:1899-cyklonen-mahina :hasPicture image:1899-cyklonen-mahina .
+
+image:1899-cyklonen-mahina
+    a :Picture ;
+    :fileName "1899-cyklonen-mahina.jpg"^^xsd:anyURI ;
+    :hasText "Cyklonen Mahinas bana 1899. Karta av Clement Wragge."@sv ;
+    :altText "Svartvit karta över norra Australien med stormbanor inritade"@sv ;
+    dct:creator "Clement Lindley Wragge"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Storm_path_of_Cyclone_Mahina,_1899.jpg> .
+
+event:1900-orkanen-i-galveston :hasPicture image:1900-orkanen-i-galveston .
+
+image:1900-orkanen-i-galveston
+    a :Picture ;
+    :fileName "1900-orkanen-i-galveston.png"^^xsd:anyURI ;
+    :hasText "Galvestonorkanens bana 1900. Modern karta."@sv ;
+    :altText "Karta över Nordamerika och Atlanten med stormens väg som en punktlinje"@sv ;
+    dct:creator "Flux55"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:1900_Galveston_hurricane_path.png> .
+
+event:1912-titanic :hasPicture image:1912-titanic .
+
+image:1912-titanic
+    a :Picture ;
+    :fileName "1912-titanic.jpg"^^xsd:anyURI ;
+    :hasText "Titanic sjunker. Teckning av Willy Stöwer."@sv ;
+    :altText "Ett stort fartyg med aktern i vädret och livbåtar bland isberg"@sv ;
+    dct:creator "Willy Stöwer"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:St%C3%B6wer_Titanic.jpg> .
+
+event:1925-serumloppet-till-nome :hasPicture image:1925-serumloppet-till-nome .
+
+image:1925-serumloppet-till-nome
+    a :Picture ;
+    :fileName "1925-serumloppet-till-nome.jpg"^^xsd:anyURI ;
+    :hasText "”Hundspann i kapplöpning med döden”: tidningsteckning om difterin i Nome, 1925."@sv ;
+    :altText "Tre tecknade rutor med ett sjukt barn, medicin och ett hundspann"@sv ;
+    dct:creator "Rosenberg"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Dog_sled_serum_delivery_to_Nome.jpg> .
+
+event:1927-mississippioversvamningen :hasPicture image:1927-mississippioversvamningen .
+
+image:1927-mississippioversvamningen
+    a :Picture ;
+    :fileName "1927-mississippioversvamningen.jpg"^^xsd:anyURI ;
+    :hasText "Höns och kreatur på en skyddsvall under Mississippiöversvämningen 1927."@sv ;
+    :altText "En smal vall med djur och bråte omgiven av vatten"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Poultry_and_livestock_sit_on_levee_out_of_floodwaters_-_NARA_-_285965.jpg> .
+
+event:1930-1940-dust-bowl :hasPicture image:1930-1940-dust-bowl .
+
+image:1930-1940-dust-bowl
+    a :Picture ;
+    :fileName "1930-1940-dust-bowl.jpg"^^xsd:anyURI ;
+    :hasText "En bonde och hans söner i en dammstorm i Oklahoma. Foto av Arthur Rothstein."@sv ;
+    :altText "En man och två barn går mot ett skjul i yrande damm"@sv ;
+    dct:creator "Arthur Rothstein"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Farmer_walking_in_dust_storm_Cimarron_County_Oklahoma2.jpg> .
+
+event:1931-oversvamningarna-i-kina :hasPicture image:1931-oversvamningarna-i-kina .
+
+image:1931-oversvamningarna-i-kina
+    a :Picture ;
+    :fileName "1931-oversvamningarna-i-kina.jpg"^^xsd:anyURI ;
+    :hasText "Stadshuset i Hankou under översvämningen 1931."@sv ;
+    :altText "En man stakar en flotte framför en översvämmad byggnad"@sv ;
+    dct:creator "新浪博客「武汉一中老校友」（轉載讀者稿件）"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Hankow_city_hall.jpg> .
+
+event:1937-hindenburg :hasPicture image:1937-hindenburg .
+
+image:1937-hindenburg
+    a :Picture ;
+    :fileName "1937-hindenburg.jpg"^^xsd:anyURI ;
+    :hasText "Luftskeppet Hindenburg brinner vid Lakehurst den 6 maj 1937. Foto av Sam Shere."@sv ;
+    :altText "Ett luftskepp i lågor intill förtöjningsmasten"@sv ;
+    dct:creator "Sam Shere"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Hindenburg_disaster.jpg> .
+
+event:1938-gula-flodens-fordamning :hasPicture image:1938-gula-flodens-fordamning .
+
+image:1938-gula-flodens-fordamning
+    a :Picture ;
+    :fileName "1938-gula-flodens-fordamning.jpg"^^xsd:anyURI ;
+    :hasText "Soldater i vattnet efter att Gula flodens fördämning sprängts 1938."@sv ;
+    :altText "Beväpnade soldater vadar i midjedjupt vatten"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:1938_Yellow_River_flood.jpg> .
+
+event:1939-svarta-fredagen :hasPicture image:1939-svarta-fredagen .
+
+image:1939-svarta-fredagen
+    a :Picture ;
+    :fileName "1939-svarta-fredagen.jpg"^^xsd:anyURI ;
+    :hasText "Områden i Victoria som härjades av skogsbränder i januari 1939. Samtida karta."@sv ;
+    :altText "Karta över delstaten Victoria med brända områden i rött"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Black_Friday_1939.jpg> .
+
+event:1940-dunkerque :hasPicture image:1940-dunkerque .
+
+image:1940-dunkerque
+    a :Picture ;
+    :fileName "1940-dunkerque.jpg"^^xsd:anyURI ;
+    :hasText "Brittiska soldater väntar på stranden i Dunkerque på att evakueras, maj 1940."@sv ;
+    :altText "Långa köer av soldater på en sandstrand"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Dunkirk_26-29_May_1940_NYP68075.jpg> .
+
+event:1941-framfor-moskva :hasPicture image:1941-framfor-moskva .
+
+image:1941-framfor-moskva
+    a :Picture ;
+    :fileName "1941-framfor-moskva.jpg"^^xsd:anyURI ;
+    :hasText "Luftvärnssoldater på taket till hotell Moskva under försvaret av Moskva. Foto av Oleg Knorring."@sv ;
+    :altText "Soldater vid en luftvärnskanon högt över staden"@sv ;
+    dct:creator "Knorring / Олег Кнорринг"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/3.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:RIAN_archive_887721_Defense_of_Moscow.jpg> .
+
+event:1944-ardenneroffensiven :hasPicture image:1944-ardenneroffensiven .
+
+image:1944-ardenneroffensiven
+    a :Picture ;
+    :fileName "1944-ardenneroffensiven.jpg"^^xsd:anyURI ;
+    :hasText "Amerikanska soldater passerar en utslagen stridsvagn på väg mot Sankt Vith i januari 1945."@sv ;
+    :altText "Soldater går i snö förbi en stridsvagn"@sv ;
+    dct:creator "U.S. Army"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:117th_Infantry_North_Carolina_NG_at_St._Vith_1945.jpg> .
+
+event:1945-kokura-och-nagasaki :hasPicture image:1945-kokura-och-nagasaki .
+
+image:1945-kokura-och-nagasaki
+    a :Picture ;
+    :fileName "1945-kokura-och-nagasaki.jpg"^^xsd:anyURI ;
+    :hasText "Svampmolnen över Hiroshima (till vänster) och Nagasaki (till höger), augusti 1945."@sv ;
+    :altText "Två flygfoton av höga svampformade moln"@sv ;
+    dct:creator "George R. Caron / Charles Levy"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Atomic_bombing_of_Japan.jpg> .
+
+event:1948-smogen-i-donora :hasPicture image:1948-smogen-i-donora .
+
+image:1948-smogen-i-donora
+    a :Picture ;
+    :fileName "1948-smogen-i-donora.jpg"^^xsd:anyURI ;
+    :hasText "Tråddrageriet i Donora, Pennsylvania. Äldre fotografi."@sv ;
+    :altText "Fabriksbyggnader med rykande skorstenar vid en flod"@sv ;
+    dct:creator "Miscellaneous Items in High Demand, PPOC, Library of Congress"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:The_wire_mill,_Donora,_PA._LCCN2002713075.tif> .
+
+event:1952-den-stora-smogen-i-london :hasPicture image:1952-den-stora-smogen-i-london .
+
+image:1952-den-stora-smogen-i-london
+    a :Picture ;
+    :fileName "1952-den-stora-smogen-i-london.jpg"^^xsd:anyURI ;
+    :hasText "Nelsonkolonnen i London i smogen, december 1952. Foto av N. T. Stobbs."@sv ;
+    :altText "En hög staty och kala träd i tjockt dis"@sv ;
+    dct:creator "N T Stobbs"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/2.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg> .
+
+event:1953-nordsjofloden :hasPicture image:1953-nordsjofloden .
+
+image:1953-nordsjofloden
+    a :Picture ;
+    :fileName "1953-nordsjofloden.jpg"^^xsd:anyURI ;
+    :hasText "Översvämmade bygder i Nederländerna 1953, sedda från en amerikansk helikopter."@sv ;
+    :altText "Flygfoto av hus omgivna av vatten"@sv ;
+    dct:creator "Agency for International Development"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Watersnoodramp_1953.jpg> .
+
+event:1970-bholacyklonen :hasPicture image:1970-bholacyklonen .
+
+image:1970-bholacyklonen
+    a :Picture ;
+    :fileName "1970-bholacyklonen.png"^^xsd:anyURI ;
+    :hasText "Cyklonen över Bengaliska viken den 12 november 1970, fotograferad från satelliten ITOS 1."@sv ;
+    :altText "Svartvit satellitbild av en molnvirvel"@sv ;
+    dct:creator "NOAA"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:15B_1970-11-12_0956Z.png> .
+
+event:1974-tornadoutbrottet :hasPicture image:1974-tornadoutbrottet .
+
+image:1974-tornadoutbrottet
+    a :Picture ;
+    :fileName "1974-tornadoutbrottet.jpg"^^xsd:anyURI ;
+    :hasText "Förödelse i Decatur, Illinois, efter en tornado den 3 april 1974."@sv ;
+    :altText "Flygfoto av sönderslagna hus"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:1974_Decatur,_Illinois_damage.jpg> .
+
+event:1974-cyklonen-tracy :hasPicture image:1974-cyklonen-tracy .
+
+image:1974-cyklonen-tracy
+    a :Picture ;
+    :fileName "1974-cyklonen-tracy.png"^^xsd:anyURI ;
+    :hasText "Cyklonen Tracy den 25 december 1974, fotograferad från satelliten ESSA-8."@sv ;
+    :altText "Svartvit satellitbild av en tät molnvirvel"@sv ;
+    dct:creator "NASA"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Cyclone_Tracy_25_December_1974_ESSA-8.png> .
+
+event:1980-operation-eagle-claw :hasPicture image:1980-operation-eagle-claw .
+
+image:1980-operation-eagle-claw
+    a :Picture ;
+    :fileName "1980-operation-eagle-claw.png"^^xsd:anyURI ;
+    :hasText "Vrak vid landningsplatsen Desert One i den iranska öknen, april 1980."@sv ;
+    :altText "Helikoptrar och flygplansvrak i ett ökenlandskap"@sv ;
+    dct:creator "U.S. military"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Eagle_Claw_wrecks_at_Desert_One.png> .
+
+event:1982-air-florida-90 :hasPicture image:1982-air-florida-90 .
+
+image:1982-air-florida-90
+    a :Picture ;
+    :fileName "1982-air-florida-90.jpg"^^xsd:anyURI ;
+    :hasText "Stjärtpartiet från Air Florida 90 bärgas ur Potomacfloden."@sv ;
+    :altText "En flygplansfena lyfts upp med kran intill en bro"@sv ;
+    dct:creator "FAA"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Air_Florida_Flight_90_tail_section_recovery.jpg> .
+
+event:1985-delta-191 :hasPicture image:1985-delta-191 .
+
+image:1985-delta-191
+    a :Picture ;
+    :fileName "1985-delta-191.jpg"^^xsd:anyURI ;
+    :hasText "Resterna av Delta Air Lines plan efter haveriet i Dallas 1985."@sv ;
+    :altText "Sönderslaget stjärtparti med en amerikansk flagga"@sv ;
+    dct:creator "National Transportation Safety Board"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:N726DA.jpg> .
+
+event:1986-challenger :hasPicture image:1986-challenger .
+
+image:1986-challenger
+    a :Picture ;
+    :fileName "1986-challenger.jpg"^^xsd:anyURI ;
+    :hasText "Rymdfärjan Challenger sprängs efter starten den 28 januari 1986."@sv ;
+    :altText "Vita rökstrimmor grenar sig mot en svart himmel"@sv ;
+    dct:creator "Kennedy Space Center"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Challenger_explosion.jpg> .
+
+event:1987-stora-stormen :hasPicture image:1987-stora-stormen .
+
+image:1987-stora-stormen
+    a :Picture ;
+    :fileName "1987-stora-stormen.jpg"^^xsd:anyURI ;
+    :hasText "Stormen över Europa i oktober 1987, satellitbild."@sv ;
+    :altText "Satellitbild av molnvirvlar över Västeuropa"@sv ;
+    dct:creator "Pierre cb"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Temp%C3%AAte_Europe_1987.jpg> .
+
+event:1995-varmeboljan-i-chicago :hasPicture image:1995-varmeboljan-i-chicago .
+
+image:1995-varmeboljan-i-chicago
+    a :Picture ;
+    :fileName "1995-varmeboljan-i-chicago.png"^^xsd:anyURI ;
+    :hasText "Dygnets högsta (rött) och lägsta (blått) temperatur i Chicago i juli 1995, i grader Fahrenheit."@sv ;
+    :altText "Linjediagram med en topp omkring den 13 juli"@sv ;
+    dct:creator "Robertson713325"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:1995HeatWaveChicago.png> .
+
+event:2005-stormen-gudrun :hasPicture image:2005-stormen-gudrun .
+
+image:2005-stormen-gudrun
+    a :Picture ;
+    :fileName "2005-stormen-gudrun.jpg"^^xsd:anyURI ;
+    :hasText "Skador på Grötviksvägen efter stormen Gudrun, 9 januari 2005. Foto av Johan Sölve."@sv ;
+    :altText "Människor går på en väg täckt av uppkastade stenar"@sv ;
+    dct:creator "Johan Sölve"@und ;
+    dct:license <https://creativecommons.org/licenses/by/2.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Skador_p%C3%A5_Gr%C3%B6tviksv%C3%A4gen_efter_stormen_Gudrun_2005-01-09_(4270722447).jpg> .
+
+event:2005-orkanen-katrina :hasPicture image:2005-orkanen-katrina .
+
+image:2005-orkanen-katrina
+    a :Picture ;
+    :fileName "2005-orkanen-katrina.jpg"^^xsd:anyURI ;
+    :hasText "Orkanen Katrina den 28 augusti 2005, satellitbild."@sv ;
+    :altText "Satellitbild av en stor orkan med tydligt öga över Mexikanska golfen"@sv ;
+    dct:creator "NASA"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Katrina_2005-08-28_1700Z.jpg> .
+
+event:2007-tornadon-i-greensburg :hasPicture image:2007-tornadon-i-greensburg .
+
+image:2007-tornadon-i-greensburg
+    a :Picture ;
+    :fileName "2007-tornadon-i-greensburg.jpg"^^xsd:anyURI ;
+    :hasText "Tornadon vid Greensburg, Kansas, den 4 maj 2007, sedd från landsvägen. Foto av Craig Wedges."@sv ;
+    :altText "Mörk kvällshimmel med en bred tornado vid horisonten"@sv ;
+    dct:creator "Craig Wedges"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:2007_Greensburg,_KS_tornado_from_Highway_148.jpg> .
+
+event:2008-oversvamningen-i-iowa :hasPicture image:2008-oversvamningen-i-iowa .
+
+image:2008-oversvamningen-i-iowa
+    a :Picture ;
+    :fileName "2008-oversvamningen-i-iowa.jpg"^^xsd:anyURI ;
+    :hasText "En översvämmad gata i Cedar Rapids, Iowa, 2008."@sv ;
+    :altText "Brunt vatten fyller en gata mellan hus och träd"@sv ;
+    dct:creator "Matt Herzberger"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/2.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:3rd_Ave_Cedar_Rapids_from_Skywalk_-_Iowa_flood.jpg> .
+
+event:2009-svarta-lordagen :hasPicture image:2009-svarta-lordagen .
+
+image:2009-svarta-lordagen
+    a :Picture ;
+    :fileName "2009-svarta-lordagen.jpg"^^xsd:anyURI ;
+    :hasText "Ett nedbrunnet hus i Steels Creek i Victoria, februari 2009."@sv ;
+    :altText "Förvridna takplåtar och en kvarstående skorsten"@sv ;
+    dct:creator "Nick carson at English Wikipedia"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:09_vic_bushfire_damage_Steels_Creek_01.JPG> .
+
+event:2018-torkan-och-skogsbranderna :hasPicture image:2018-torkan-och-skogsbranderna .
+
+image:2018-torkan-och-skogsbranderna
+    a :Picture ;
+    :fileName "2018-torkan-och-skogsbranderna.jpg"^^xsd:anyURI ;
+    :hasText "Markytans temperatur 1–15 juli 2018 jämfört med 2000–2015: rött är varmare, blått kallare. Karta från Nasa."@sv ;
+    :altText "Karta över norra Europa där Skandinavien är mörkrött"@sv ;
+    dct:creator "NASA"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Scandinavia_temperature_anomaly_2018.jpg> .
+
+event:2019-2020-den-svarta-sommaren :hasPicture image:2019-2020-den-svarta-sommaren .
+
+image:2019-2020-den-svarta-sommaren
+    a :Picture ;
+    :fileName "2019-2020-den-svarta-sommaren.png"^^xsd:anyURI ;
+    :hasText "Bilder från Australiens skogsbränder 2019–2020."@sv ;
+    :altText "Sex foton av rök, eld och brandskador"@sv ;
+    dct:creator "Montage created by Patrickgom0"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:2019-20_Australia_Bushfires_season_montage.png> .

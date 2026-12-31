@@ -270,6 +270,8 @@ def test_no_scripts_or_third_party_resources(site):
         content = re.sub(r'<img (?:class="(?:footer-)?logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+"(?: loading="lazy")?>', "", content)
         if page == site / "om-sajten" / "index.html":  # and its own pictures (story 7.10)
             content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*" loading="lazy">', "", content)
+        if page.parent.parent == site / "event":  # and its copy of a free picture (story 6.5)
+            content = re.sub(r'<img src="/bild/[a-z0-9-]+\.(?:jpg|png)" alt="[^"]*">', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
         assert re.search(r"<[^>]*\son[a-z]+\s*=", content, re.I) is None, page  # no inline handlers (in tags; saying text may hold "Onsdags=")
