@@ -272,7 +272,7 @@ def test_no_scripts_or_third_party_resources(site):
             content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*" loading="lazy">', "", content)
         if page.parent.parent == site / "saying":  # and its painting from "Om sajten"
             content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*">', "", content)
-        if page.parent.parent == site / "event":  # and its copy of a free picture (story 6.5)
+        if page.parent.parent in (site / "event", site / "saying"):  # and its copy of a free picture (story 6.5)
             content = re.sub(r'<img src="/bild/[a-z0-9-]+\.(?:jpg|png)" alt="[^"]*">', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
         assert "<iframe" not in content.lower() and "<img" not in content.lower(), page
@@ -688,6 +688,19 @@ def test_bird_saying_page_shows_its_painting(real_graph):
     assert f'<img src="/om/{picture}.jpg" alt="{alt}">' in shown
     assert credit in shown and "commons.wikimedia.org/wiki/File:" in shown
     assert site_module.about.saying_picture(site, URIRef(f"{real_graph.base}saying/{SJUSOVARE}")) == ""
+
+
+def test_a_saying_shows_its_saint_plant_and_animal_pictures(real_graph):
+    """At most one saint, one plant and one animal (tools/saying-pictures/apply.py)."""
+    v = vocab(real_graph.base)
+    site = site_module.Site(real_graph, site_module.Config(real_graph.base, EMAIL))
+    pictured = [s for s in real_graph.data.subjects(RDF.type, v.Saying) if (s, v.hasPicture, None) in real_graph.data]
+    assert pictured
+    for saying in pictured:
+        names = [str(p).rsplit("/", 1)[-1].split("-", 1)[0] for p in real_graph.data.objects(saying, v.hasPicture)]
+        assert len(names) == len(set(names)) <= 3, saying
+    shown = site.pictures(sorted(pictured)[0])
+    assert '<img src="/bild/' in shown and '<span class="meta">Bild: ' in shown and "creativecommons.org" in shown
 
 
 def test_about_page_bird_sayings_are_in_the_real_graph(real_graph):

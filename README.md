@@ -232,7 +232,7 @@ HTML with four scripts of its own and no third-party resources:
 | `filter.js` | Shows the panel and hides the lines that do not match; without it the whole list shows. Stores and sends nothing |
 | `saying/<id>/index.html` | One page per saying, at the path of its IRI: text, language, topics, source and licence, verdicts, attestations, climate context, variants, same-topic links |
 | `event/<id>/index.html` | One page per event: Swedish name, date with precision and the calendar of the sources, evidence types, sources and licences, climate context |
-| `om-sajten/index.html` | Om sajten (`about.py`): the dedication, numbers and graphs from the graph, bird sayings with paintings (`om/`, also shown on each of those sayings' own pages), how the site was made and tested, and SMHI's *Kuriosa om väder* as precedent |
+| `om-sajten/index.html` | Om sajten (`about.py`): the dedication, numbers and graphs from the graph, bird sayings with paintings (`om/`, also shown on each of those sayings' own pages). A saying that names a saint, a particular plant or an animal also shows a picture of it (`graph/images/sayings.ttl`, written by `tools/saying-pictures/apply.py`), how the site was made and tested, and SMHI's *Kuriosa om väder* as precedent |
 | `kallor/index.html` | Källor: every source and dataset with its licence |
 | `404.html`, `site.css` | The not-found page and the one stylesheet |
 

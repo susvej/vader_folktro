@@ -1,0 +1,794 @@
+{
+ "plant:råg": {
+  "sv": "Råg. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av råg med strån, ax och korn"
+ },
+ "plant:vinranka": {
+  "sv": "Vinranka med höstfärgade blad.",
+  "alt": "Röda och gröna vinblad på en vinranka"
+ },
+ "plant:havre": {
+  "sv": "Havre. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av havre med vippor och korn"
+ },
+ "plant:vete": {
+  "sv": "Vete. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch med tre veteax"
+ },
+ "plant:lin": {
+  "sv": "Lin. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av lin med blå blommor och frökapslar"
+ },
+ "plant:ek": {
+  "sv": "Ek. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av ek med blad, blommor och ekollon"
+ },
+ "plant:korn (sädesslaget)": {
+  "sv": "Korn. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av korn med ax och långa borst"
+ },
+ "plant:ärtor och bönor": {
+  "sv": "Ärt. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av ärtplanta med blommor och skidor"
+ },
+ "plant:äpple": {
+  "sv": "Apel med blommor och frukt. Plansch ur Thomés flora.",
+  "alt": "Botanisk plansch av apel med blommor och ett äpple"
+ },
+ "plant:törne och slån": {
+  "sv": "Slån. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av slån med vita blommor och blå bär"
+ },
+ "plant:kål och rovor": {
+  "sv": "Brysselkål. Ur Iduns kokbok.",
+  "alt": "Teckning av en brysselkålsplanta"
+ },
+ "plant:hassel": {
+  "sv": "Hassel med hängen.",
+  "alt": "Gulgröna hanhängen på en hasselgren"
+ },
+ "plant:rönn": {
+  "sv": "Rönn. Ur Otto Wilhelm Thomés flora.",
+  "alt": "Botanisk plansch av rönn med blad, blommor och röda bär"
+ },
+ "plant:björk": {
+  "sv": "Knopp på vårtbjörk.",
+  "alt": "Teckning av en kvist med en bladknopp"
+ },
+ "plant:klöver": {
+  "sv": "Rödklöver. Plansch ur Thomés flora.",
+  "alt": "Botanisk plansch av rödklöver"
+ },
+ "plant:körsbär": {
+  "sv": "Fågelbär, vildkörsbär. Ur C. A. M. Lindmans flora.",
+  "alt": "Botanisk plansch av körsbärskvist med blommor och mörka bär"
+ },
+ "plant:potatis": {
+  "sv": "Potatis. Plansch av Amédée Masclef.",
+  "alt": "Botanisk plansch av potatisplanta med blommor och knölar"
+ },
+ "plant:bok": {
+  "sv": "Bok med bokollon.",
+  "alt": "Bokgren med blad och taggiga fruktskålar"
+ },
+ "plant:lök": {
+  "sv": "Lök. Träsnitt från 1547.",
+  "alt": "Handkolorerat träsnitt av en lök med blast"
+ },
+ "plant:humle": {
+  "sv": "Humle med kottar.",
+  "alt": "Gröna humlekottar på en reva"
+ },
+ "plant:ask": {
+  "sv": "Ask. Plansch av Jacob Sturm.",
+  "alt": "Botanisk plansch av ask med blad, blommor och frön"
+ },
+ "plant:ros": {
+  "sv": "Stenros, en vildros. Ur Otto Wilhelm Thomés flora.",
+  "alt": "Botanisk plansch av vildros med blommor och nypon"
+ },
+ "plant:gran": {
+  "sv": "Gran. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av gran med barr och kottar"
+ },
+ "plant:maskros": {
+  "sv": "Maskros. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av maskros med gula blommor och fröboll"
+ },
+ "plant:päron": {
+  "sv": "Päron. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av päronkvist med blommor och frukt"
+ },
+ "plant:sälg och vide": {
+  "sv": "Sälg. Plansch ur Thomés flora.",
+  "alt": "Botanisk plansch av sälg med blad och videkissar"
+ },
+ "plant:tistel": {
+  "sv": "Brudborste, en tistel. Plansch av Jacob Sturm.",
+  "alt": "Botanisk plansch av en tistel med lila blomkorg"
+ },
+ "plant:asp": {
+  "sv": "Asp. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av asp med blad och hängen"
+ },
+ "plant:plommon": {
+  "sv": "Plommon. Plansch av Alois Lunzer, 1909.",
+  "alt": "Målade plommon i gult, rött och blått"
+ },
+ "plant:al": {
+  "sv": "Al med hängen och kottar.",
+  "alt": "Algren med gula hängen och bruna kottar"
+ },
+ "plant:lönn": {
+  "sv": "Lönn med flikiga blad. Äldre botanisk plansch.",
+  "alt": "Plansch av lönnblad, blommor och knoppar"
+ },
+ "plant:fläder": {
+  "sv": "Fläder. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av fläder med vita blomklasar och svarta bär"
+ },
+ "plant:ljung": {
+  "sv": "Ljung. Plansch av Anton Hartinger.",
+  "alt": "Botanisk plansch av en blommande ljungkvist"
+ },
+ "plant:viol": {
+  "sv": "Luktviol. Plansch av Jacob Sturm.",
+  "alt": "Botanisk plansch av violer"
+ },
+ "plant:en": {
+  "sv": "En. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av en med barr och enbär"
+ },
+ "plant:lind": {
+  "sv": "Skogslind med frukter.",
+  "alt": "Lindblad och små runda frukter mot blå himmel"
+ },
+ "plant:tall och fur": {
+  "sv": "Tall. Ur Otto Wilhelm Thomés flora, 1885.",
+  "alt": "Botanisk plansch av tall med barr och kottar"
+ },
+ "plant:vitsippa och blåsippa": {
+  "sv": "Vitsippa och gulsippa. Plansch av Jacob Sturm.",
+  "alt": "Botanisk plansch med vita och gula sippor"
+ },
+ "saint:Jungfru Maria": {
+  "sv": "Frambärandet i templet, som firas på kyndelsmässodagen. Målning av Hans Holbein d.ä.",
+  "alt": "Maria räcker Jesusbarnet till prästen i templet"
+ },
+ "saint:Mårten": {
+  "sv": "Den helige Martin av Tours, på svenska Mårten. Målning av Simone Martini.",
+  "alt": "Biskop med gloria och mitra, försjunken i tankar"
+ },
+ "saint:Jakob": {
+  "sv": "Aposteln Jakob. Målning av Peter Paul Rubens.",
+  "alt": "Porträtt av aposteln Jakob"
+ },
+ "saint:Mikael": {
+  "sv": "Ärkeängeln Mikael. Ikon från slutet av 1700-talet.",
+  "alt": "Ängel med flammande svärd i en förgylld ram"
+ },
+ "saint:Bartolomeus": {
+  "sv": "Aposteln Bartolomeus, staty på Helsingfors domkyrka.",
+  "alt": "Vit staty av en skäggig man mot blå himmel"
+ },
+ "saint:Mattias (Matts)": {
+  "sv": "Aposteln Mattias. Målning av Peter Paul Rubens.",
+  "alt": "Gråskäggig man i blågrön mantel med en yxa"
+ },
+ "saint:Urban": {
+  "sv": "Påven Urban I. Fresk av Rafael och hans verkstad i Vatikanen.",
+  "alt": "Påve på en tron mellan allegoriska kvinnofigurer"
+ },
+ "saint:Laurentius (Lars)": {
+  "sv": "Den helige Laurentius, på svenska Lars, med gallret. Glasmålning i Omaha.",
+  "alt": "Glasmålning av en ung diakon med halstergaller"
+ },
+ "saint:Paulus (Pål)": {
+  "sv": "Paulus predikar i Efesos. Målning av Eustache Le Sueur.",
+  "alt": "Paulus talar till en folkmassa som bränner böcker"
+ },
+ "saint:Göran (Georg)": {
+  "sv": "Sankt Göran och draken. Målning från 1512.",
+  "alt": "Riddare på vit häst strider mot draken"
+ },
+ "saint:Medardus": {
+  "sv": "Den helige Medardus, staty i Saint-Médard-d'Eyrans i Frankrike.",
+  "alt": "Vit staty av en biskop i en nisch"
+ },
+ "saint:Vitus": {
+  "sv": "Den helige Vitus martyrium. Altarmålning i Flein, 1500-talet.",
+  "alt": "Ung man i en gryta med het olja"
+ },
+ "saint:Gallus": {
+  "sv": "Den helige Gallus med björnen. Väggmålning i Pfärrenbach.",
+  "alt": "Munk med stav och bröd, en björn vid fötterna"
+ },
+ "saint:Margareta": {
+  "sv": "Den heliga Margareta besegrar draken. Målning av Barna da Siena, omkring 1340.",
+  "alt": "Kvinna i röd dräkt slår en svart demon med hammare"
+ },
+ "saint:Simon och Judas": {
+  "sv": "Aposteln Judas Taddeus. Målning av Anthonis van Dyck.",
+  "alt": "Porträtt av en skäggig apostel"
+ },
+ "saint:Matteus": {
+  "sv": "Evangelisten Matteus skriver. Ur Ebbos evangeliebok, 800-talet.",
+  "alt": "Matteus sitter och skriver med fjäderpenna"
+ },
+ "saint:Petrus (Per)": {
+  "sv": "Aposteln Petrus. Målning av Dirck van Baburen.",
+  "alt": "Gammal man med knäppta händer"
+ },
+ "saint:Johannes döparen": {
+  "sv": "Johannes döparen. Målning av Leonardo da Vinci.",
+  "alt": "Ung man med lockigt hår pekar uppåt"
+ },
+ "saint:Markus": {
+  "sv": "Evangelisten Markus martyrium. Bokmålning från 1400-talet.",
+  "alt": "Markus överfalls vid altaret av beväpnade män"
+ },
+ "saint:Gregorius": {
+  "sv": "Påven Gregorius den store. Glasmålning.",
+  "alt": "Glasmålning av en påve i röd och blå skrud"
+ },
+ "saint:Pankratius, Servatius, Bonifatius": {
+  "sv": "Den helige Servatius får biskopsstav och mitra av en ängel. Blockbok från 1400-talet.",
+  "alt": "Kolorerad teckning av en biskopsvigning"
+ },
+ "saint:Andreas (Anders)": {
+  "sv": "Aposteln Andreas. Förlaga till glasmålning av Hans Holbein d.y.",
+  "alt": "Teckning av en skäggig apostel med sitt kors"
+ },
+ "saint:Katarina": {
+  "sv": "Den heliga Katarinas mystiska trolovning. Målning av Anthonis van Dyck.",
+  "alt": "Jesusbarnet sätter en ring på Katarinas finger"
+ },
+ "saint:Vincent": {
+  "sv": "Den helige Vincentius. Träsnitt ur en helgonlegend, 1497.",
+  "alt": "Träsnitt av en fängslad man bakom galler"
+ },
+ "saint:Agnes": {
+  "sv": "Den heliga Agnes. Träsnitt ur en helgonlegend, 1497.",
+  "alt": "Träsnitt av en kvinna omgiven av lågor"
+ },
+ "saint:Sjusovarna": {
+  "sv": "De sju sovarna i Efesos. Sydtysk målning från 1800-talet.",
+  "alt": "Sju sovande män i en murad grotta"
+ },
+ "saint:Gertrud": {
+  "sv": "Den heliga Gertrud. Glasfönster i Währings kyrka i Wien.",
+  "alt": "Färgrikt fönster med en abbedissa"
+ },
+ "saint:Lucia": {
+  "sv": "Den heliga Lucia med ögonen på ett fat. Målning på Metropolitan Museum.",
+  "alt": "Kvinna i röd mönstrad dräkt"
+ },
+ "saint:Nikolaus": {
+  "sv": "Biskop Nikolaus. Målning av Giotto, omkring 1301.",
+  "alt": "Biskop med stav och röd bok"
+ },
+ "saint:Antonius": {
+  "sv": "Den helige Antonius möter den helige Paulus. Målning av Mästaren av Osservanza, 1430-talet.",
+  "alt": "Två gamla eremiter omfamnar varandra vid en grotta"
+ },
+ "saint:Maria Magdalena": {
+  "sv": "Den uppståndne Kristus visar sig för Maria Magdalena. Målning av Aleksandr Ivanov.",
+  "alt": "Maria Magdalena på knä framför Kristus"
+ },
+ "saint:Valentin": {
+  "sv": "Den helige Valentin. Målning av Matija Bradaška.",
+  "alt": "Biskop med stav i rosa och röd skrud"
+ },
+ "saint:Josef": {
+  "sv": "Josef med två duvor. Fresk i Panagia Amasgou på Cypern.",
+  "alt": "Fresk av en gråhårig man med två fåglar"
+ },
+ "saint:Barnabas": {
+  "sv": "Aposteln Barnabas. Mosaik eller fresk i klostret Hosios Loukas i Grekland.",
+  "alt": "Skäggig man i en rund medaljong med grekisk text"
+ },
+ "saint:Egidius": {
+  "sv": "Den helige Egidius med hinden. Målning av Bartolomé Román.",
+  "alt": "Munk i mörk dräkt med en hind vid fötterna"
+ },
+ "saint:Valborg": {
+  "sv": "Den heliga Valborg. Skulptur i Contern i Luxemburg.",
+  "alt": "Målad träskulptur av en abbedissa"
+ },
+ "saint:Klemens": {
+  "sv": "Påven Klemens I. Mosaik från Sofiakatedralen i Kiev, 1000-talet.",
+  "alt": "Mosaik av en gråskäggig påve"
+ },
+ "saint:Barbara": {
+  "sv": "Den heliga Barbaras halshuggning. Målning av Giulio Quaglio d.y.",
+  "alt": "Soldat höjer svärdet mot en knäböjande kvinna"
+ },
+ "saint:Blasius": {
+  "sv": "Den helige Blasius martyrium. Fresk i klostret Dionysiou på Athos.",
+  "alt": "Bysantinsk fresk av en halshuggning"
+ },
+ "saint:Lukas": {
+  "sv": "Evangelisten Lukas. Målning av James Tissot.",
+  "alt": "Skäggig man i ljus huvudduk"
+ },
+ "saint:Olof": {
+  "sv": "Olof den helige. Skulptur i kyrkan i Sankt Olof på Österlen.",
+  "alt": "Målad träskulptur av en krönt kung med yxa"
+ },
+ "saint:Anna": {
+  "sv": "Den heliga Annas födelse. Altarmålning av Adriaen van Overbeke och hans verkstad.",
+  "alt": "Barnsängskammare med kvinnor och ett nyfött barn"
+ },
+ "saint:Erik": {
+  "sv": "Erik den helige. Medeltida målning.",
+  "alt": "Krönt ung kung"
+ },
+ "saint:Filip och Jakob": {
+  "sv": "Aposteln Jakob den yngre. Målning av Peter Paul Rubens.",
+  "alt": "Skäggig man i gul mantel med huva"
+ },
+ "saint:Gorgonius": {
+  "sv": "Den helige Gorgonius martyrium. Bokmålning från 1300-talet.",
+  "alt": "Man med höjt svärd över knäböjande helgon"
+ },
+ "saint:Swithin": {
+  "sv": "Den helige Swithin av Winchester. Ur den helige Æthelwolds välsignelsebok, 900-talet.",
+  "alt": "Bokmålning av en biskop under en utsmyckad valvbåge"
+ },
+ "saint:Adalbert": {
+  "sv": "Den helige Adalbert av Prag. Målning av Mihály Kovács.",
+  "alt": "Vitskäggig biskop i röd skrud"
+ },
+ "saint:Agata": {
+  "sv": "Domen över den heliga Agata. Glasmålning från 1515 i Saint-Lô.",
+  "alt": "Glasmålning av en kvinna inför en domare"
+ },
+ "saint:Dorotea": {
+  "sv": "Den heliga Dorotea med blomkorgen. Målning från Lucas Cranach d.ä:s verkstad, omkring 1530.",
+  "alt": "Ung kvinna med en korg rosor"
+ },
+ "saint:Stefan (Staffan)": {
+  "sv": "Stefanus martyrium. Målning av Giovanni Battista Lucini.",
+  "alt": "Man i diakonskrud stenas"
+ },
+ "saint:Knut": {
+  "sv": "Knut den helige. Altarskulptur från omkring 1500, Nationalmuseet i Köpenhamn.",
+  "alt": "Förgylld skulptur av en krönt kung"
+ },
+ "saint:Tomas": {
+  "sv": "Aposteln Tomas. Målning av Peter Paul Rubens.",
+  "alt": "Gammal man med bok och spjut"
+ },
+ "saint:Benedictus (Bengt)": {
+  "sv": "Den helige Benedikt skriver sin klosterregel. Målning i klostret Heiligenkreuz i Österrike.",
+  "alt": "Munk vid ett skrivbord"
+ },
+ "saint:Dionysius": {
+  "sv": "Den helige Dionysius (Saint Denis) med sitt huvud i händerna. Bokmålning av Jean Bourdichon.",
+  "alt": "Halshuggen biskop håller sitt huvud, två änglar bredvid"
+ },
+ "saint:Sebastian": {
+  "sv": "Den helige Sebastian får hjälp av änglar. Målning tillskriven Peter Paul Rubens.",
+  "alt": "Änglar drar pilar ur den bundne Sebastian"
+ },
+ "saint:Eulalias": {
+  "sv": "Den heliga Eulalia. Målning av John William Waterhouse, 1885.",
+  "alt": "Död kvinna på ett snöigt torg med duvor"
+ },
+ "saint:Gervasius": {
+  "sv": "Den helige Gervasius. Mosaik i San Vitale i Ravenna.",
+  "alt": "Mosaik av en ung man med gloria"
+ },
+ "saint:Kasimir": {
+  "sv": "Jan Długosz och den helige Kasimir. Målning av Florian Cynk.",
+  "alt": "Ung man på knä i bön bredvid en lärare"
+ },
+ "saint:Ursula": {
+  "sv": "Den heliga Ursula. Målning av Bernardo Cavallino.",
+  "alt": "Kvinna med baner och pil"
+ },
+ "saint:Ambrosius": {
+  "sv": "Den helige Ambrosius. Mosaik i Milano.",
+  "alt": "Närbild av ett ansikte i mosaik"
+ },
+ "saint:Eudokia": {
+  "sv": "Den heliga Eudokia. Rysk ikon från 1800-talet.",
+  "alt": "Ikon av en kvinna i mörk klosterdräkt"
+ },
+ "saint:Priska": {
+  "sv": "Den heliga Priska. Kopparstick på Rijksmuseum.",
+  "alt": "Kopparstick av en kvinna med ett lejon"
+ },
+ "saint:Rochus": {
+  "sv": "Den helige Rochus. Målning av Francesco Francia.",
+  "alt": "Pilgrim med stav i ett landskap"
+ },
+ "saint:Birgitta": {
+  "sv": "Heliga Birgitta, skulptur i Vadstena klosterkyrka.",
+  "alt": "Träskulptur av en sittande kvinna med bok"
+ },
+ "saint:David": {
+  "sv": "Den helige David av Wales. Glasmålning i ett kapell i Wales.",
+  "alt": "Biskop med en duva på axeln"
+ },
+ "saint:Franciskus": {
+  "sv": "Den helige Franciskus talar med vargen. Stick av Carl Weidemeyer-Worpswede.",
+  "alt": "Munk sträcker handen mot en varg"
+ },
+ "saint:Hyacint": {
+  "sv": "Den helige Hyacint. Målning i ett korstolsverk i Antwerpen.",
+  "alt": "Dominikanmunk bär en monstrans och en staty"
+ },
+ "saint:Julianus": {
+  "sv": "Den helige Julianus. Målning av Taddeo Gaddi.",
+  "alt": "Ung man i röd dräkt med svärd"
+ },
+ "saint:Lambert": {
+  "sv": "Den helige Lamberts martyrium. Målning från omkring 1490.",
+  "alt": "Beväpnade män anfaller en biskop"
+ },
+ "saint:Simeon": {
+  "sv": "Simeon med Jesusbarnet. Målning av Aleksej Jegorov.",
+  "alt": "Gammal man håller ett spädbarn"
+ },
+ "saint:Teresa": {
+  "sv": "Den heliga Teresa lämnar hemmet som barn. Kopparstick av Arnold van Westerhout, 1719.",
+  "alt": "Två barn går iväg under änglar"
+ },
+ "saint:Vitalis": {
+  "sv": "Den helige Vitalis begravs levande. Etsning av Jan Luyken.",
+  "alt": "Män skottar igen en grop under en palm"
+ },
+ "saint:Alexander": {
+  "sv": "Påven Alexander I. Fresk från 700-talet i Santa Maria Antiqua i Rom.",
+  "alt": "Vittrad fresk av en påve"
+ },
+ "saint:Aubin": {
+  "sv": "Den helige Aubin (Albinus) vid kyrkomötet i Orléans. Medeltida bokmålning.",
+  "alt": "Biskop och munkar under ett draperi"
+ },
+ "saint:Augustinus": {
+  "sv": "Den helige Augustinus. Målning av Antonio Rodríguez.",
+  "alt": "Biskop vid ett skrivbord med röd duk"
+ },
+ "saint:Bernhard": {
+  "sv": "Den helige Bernhard av Clairvaux och djävulen. Målning av Marcello Baschenis, 1885.",
+  "alt": "Munk i vit dräkt med en besegrad djävul"
+ },
+ "saint:Bibiana": {
+  "sv": "Den heliga Bibiana. Skulptur av Bernini i Rom.",
+  "alt": "Vit skulptur i ett altare"
+ },
+ "saint:Calixtus": {
+  "sv": "Påven Calixtus I. Mosaik i Santa Maria in Trastevere i Rom.",
+  "alt": "Mosaik på guldgrund av en gråskäggig påve med bok"
+ },
+ "saint:Chad": {
+  "sv": "Den helige Chad. Glasmålning i Wrexham i Wales.",
+  "alt": "Glasmålning av en biskop med en kyrkomodell"
+ },
+ "saint:Crispinus": {
+  "sv": "Helgonen Crispinus och Crispinianus martyrium. Målning av Aert van den Bossche.",
+  "alt": "Bred målning med många gestalter i ett landskap"
+ },
+ "saint:Cyriacus": {
+  "sv": "Den helige Cyriacus (till höger) och Pantaleon. Glasfönster i Weitnau.",
+  "alt": "Två helgon i ett glasfönster"
+ },
+ "saint:Cyricus": {
+  "sv": "Julitta och barnet Cyricus. Altarmålning i Villamelendro i Spanien.",
+  "alt": "Kvinna och barn inför en härskare"
+ },
+ "saint:Domicela": {
+  "sv": "Den heliga Agnes och den heliga Domitilla. Målning av Andrea di Bonaiuto, 1365.",
+  "alt": "Två kvinnliga helgon på guldgrund"
+ },
+ "saint:Dominicus": {
+  "sv": "Den helige Dominicus. Målning av Claudio Coello.",
+  "alt": "Munk i vit och svart dräkt"
+ },
+ "saint:Dunstan": {
+  "sv": "Den helige Dunstan ber vid Kristi fötter. Teckning som tillskrivs Dunstan själv, 900-talet.",
+  "alt": "Teckning av Kristus och en liten knäböjande munk"
+ },
+ "saint:Elias": {
+  "sv": "Elia far upp i en vagn av eld. Målning av Giuseppe Angeli.",
+  "alt": "Profet i en vagn bland eld och moln"
+ },
+ "saint:Elmos": {
+  "sv": "Den helige Erasmus (Elmo) pinas. Medeltida kalkmålning i Mariakyrkan i Båstad.",
+  "alt": "Kalkmålning i rött av ett martyrium"
+ },
+ "saint:Florian": {
+  "sv": "Den helige Florian släcker en brand. Staty i Ino i Wisconsin.",
+  "alt": "Staty av en soldat som häller vatten på ett hus"
+ },
+ "saint:Fortunatus": {
+  "sv": "Venantius Fortunatus läser sina dikter för Radegunda. Målning av Lawrence Alma-Tadema.",
+  "alt": "Kvinnor lyssnar på en man i ett romerskt rum"
+ },
+ "saint:Gengulfs": {
+  "sv": "Den helige Gangolf. Målning av Mästaren från Messkirch.",
+  "alt": "Skäggig man med palmblad och svärd"
+ },
+ "saint:Hedvig": {
+  "sv": "Den heliga Hedvigs död. Altarskåp i Brandenburg, 1457.",
+  "alt": "Döende kvinna med gloria och en liten madonnabild"
+ },
+ "saint:Henrik": {
+  "sv": "Biskop Henrik av Finland. Målning i Tövsala kyrka, omkring 1450.",
+  "alt": "Biskop med stav står på en liggande man"
+ },
+ "saint:Homobonus": {
+  "sv": "Den helige Homobonus med penningpungen. Medeltida italiensk målning.",
+  "alt": "Man i mörk dräkt och blå huvudbonad"
+ },
+ "saint:Isidor": {
+  "sv": "Den helige Isidor, böndernas skyddshelgon. Målning från 1700-talet.",
+  "alt": "Bonde på knä i bön"
+ },
+ "saint:Karl": {
+  "sv": "Karl den store och påven Hadrianus I. Bokmålning från Antoine Vérards verkstad.",
+  "alt": "Kung till häst möter en knäböjande påve"
+ },
+ "saint:Kilian": {
+  "sv": "Den helige Kilian, staty på Gamla bron i Würzburg.",
+  "alt": "Staty av en biskop med förgyllt svärd"
+ },
+ "saint:Ludvig": {
+  "sv": "Ludvig IX av Frankrike. Glasmålning från 1890 i Wexford på Irland.",
+  "alt": "Glasmålning av en krönt kung"
+ },
+ "saint:Maiolus": {
+  "sv": "Den helige Maiolus. Staty i klostret i Souvigny.",
+  "alt": "Vit staty av en abbot"
+ },
+ "saint:Mokius": {
+  "sv": "Den helige Mocius. Mosaik i klostret Hosios Loukas i Grekland.",
+  "alt": "Mosaik av en gråskäggig man med bok"
+ },
+ "saint:Niketas": {
+  "sv": "Den helige Niketas. Rysk ikon från 1500-talet.",
+  "alt": "Ikon av en krigare omgiven av små bilder"
+ },
+ "saint:Norbert": {
+  "sv": "Den helige Norbert. Målning av Marten Pepijn.",
+  "alt": "Man i vit dräkt knäböjer framför ett altare"
+ },
+ "saint:Patricks": {
+  "sv": "Den helige Patrick på ett gammalt gratulationskort.",
+  "alt": "Biskop i grönt omgiven av treklöver"
+ },
+ "saint:Pharaildis": {
+  "sv": "Den heliga Pharaildis. Bild från 1800-talet.",
+  "alt": "Kvinna i gul mantel med en gås vid fötterna"
+ },
+ "saint:Scholastikas": {
+  "sv": "Den heliga Scholastika. Målning av Johann Jakob Zeiller, 1748.",
+  "alt": "Nunnor bland moln och änglar"
+ },
+ "saint:Sofia": {
+  "sv": "Den heliga Sofia med döttrarna Tro, Hopp och Kärlek. Rysk ikon.",
+  "alt": "Ikon av en mor med tre döttrar"
+ },
+ "saint:Victors": {
+  "sv": "Helgonen Victor, Nikolaus och Göran. Altarskåp i Nikolaikyrkan i Tallinn.",
+  "alt": "Tre helgon, en av dem i rustning"
+ },
+ "saint:Wenzels": {
+  "sv": "Den helige Wenceslaus. Skulptur tillskriven Peter Parler i Vituskatedralen i Prag.",
+  "alt": "Skulptur av en furste i rustning med lans"
+ },
+ "animal:and och svan": {
+  "sv": "Knölsvan.",
+  "alt": "Vit svan simmar nära en grön strand"
+ },
+ "animal:bi och humla": {
+  "sv": "Honungsbi på en rapsblomma.",
+  "alt": "Närbild av ett bi på en gul blomma"
+ },
+ "animal:björn": {
+  "sv": "Brunbjörn. Äldre kopparstick efter Nicolas Maréchal.",
+  "alt": "Kolorerat stick av en brunbjörn"
+ },
+ "animal:bofink": {
+  "sv": "Bofink, hona. Plansch av W. von Wright.",
+  "alt": "Målad fågel på en trästubbe"
+ },
+ "animal:domherre": {
+  "sv": "Bruno Liljefors, Vinterlandskap med domherrar, 1891.",
+  "alt": "Domherrar med röda bröst bland snötyngda kvistar"
+ },
+ "animal:duva": {
+  "sv": "Ringduvor. Plansch av Edward Lear.",
+  "alt": "Två målade duvor på en gren"
+ },
+ "animal:ekorre": {
+  "sv": "Ekorre i Helsingfors.",
+  "alt": "Ekorre sitter på bakbenen på en snöig sten"
+ },
+ "animal:fisk": {
+  "sv": "Gädda. Teckning av Timothy Knepp.",
+  "alt": "Tecknad gädda sedd från sidan"
+ },
+ "animal:får och get": {
+  "sv": "Får. Teckning av Nicolaes Berchem, 1600-talet.",
+  "alt": "Kritteckning av liggande får"
+ },
+ "animal:groda och padda": {
+  "sv": "Groda bland grodrom.",
+  "alt": "Groda simmar i ett kluster av ägg"
+ },
+ "animal:grävling": {
+  "sv": "Grävling. Äldre stick.",
+  "alt": "Teckning av två grävlingar i skogen"
+ },
+ "animal:gås": {
+  "sv": "Grågäss.",
+  "alt": "Grågäss med ungar på en gräsmatta"
+ },
+ "animal:gök": {
+  "sv": "Gök. Äldre färgplansch.",
+  "alt": "Målade gökar på en gren"
+ },
+ "animal:hackspett": {
+  "sv": "Gröngöling. Träsnitt ur en äldre bok.",
+  "alt": "Svartvit bild av en hackspett vid en stam"
+ },
+ "animal:hare": {
+  "sv": "Ung hare. Akvarell av Albrecht Dürer, 1502.",
+  "alt": "Sittande hare med långa öron"
+ },
+ "animal:hund": {
+  "sv": "En gråfläckig jakthund. Målning av John Wootton.",
+  "alt": "Fläckig hund står i ett landskap"
+ },
+ "animal:häst": {
+  "sv": "Hästar. Målning av Francis Picabia, 1911.",
+  "alt": "Målade hästar i brunt och grått"
+ },
+ "animal:höna och tupp": {
+  "sv": "Höns vid en parkurna. Målning av Albertus Verhoesen.",
+  "alt": "Tupp och hönor pickar på marken"
+ },
+ "animal:igelkott": {
+  "sv": "Igelkott. Plansch ur ett franskt naturverk.",
+  "alt": "Kolorerad teckning av en igelkott"
+ },
+ "animal:kaja": {
+  "sv": "Kajor. Bildmontage ur Richard Crossleys fågelguide.",
+  "alt": "Flera kajor på skorstenar och i luften"
+ },
+ "animal:katt": {
+  "sv": "Sovande katt. Målning av Franz Marc.",
+  "alt": "Vit katt hoprullad på en kudde"
+ },
+ "animal:ko och oxe": {
+  "sv": "Betande nötkreatur av rasen angus.",
+  "alt": "Svarta kor betar på en äng"
+ },
+ "animal:korp": {
+  "sv": "Korpar. Bildmontage ur Richard Crossleys fågelguide.",
+  "alt": "Flera korpar på en klippa och i luften"
+ },
+ "animal:kråka": {
+  "sv": "Gråkråka och svartkråka. Äldre plansch.",
+  "alt": "Två målade kråkor på en snöig stubbe"
+ },
+ "animal:lom": {
+  "sv": "Storlom med unge.",
+  "alt": "Lom och unge simmar i en sjö"
+ },
+ "animal:lärka": {
+  "sv": "Sånglärka. Plansch av W. von Wright.",
+  "alt": "Målad lärka på en sten"
+ },
+ "animal:mask och snigel": {
+  "sv": "Skogssniglar.",
+  "alt": "Två svarta sniglar på marken"
+ },
+ "animal:mullvad": {
+  "sv": "Mullvad. Äldre stick.",
+  "alt": "Teckning av en mullvad i sin gång"
+ },
+ "animal:mus och råtta": {
+  "sv": "Husmus.",
+  "alt": "Brun mus mot vit bakgrund"
+ },
+ "animal:mygg och fluga": {
+  "sv": "En mygga bevarad i bärnsten från Dominikanska republiken.",
+  "alt": "Mygga innesluten i gul bärnsten"
+ },
+ "animal:myra": {
+  "sv": "Röd skogsmyra.",
+  "alt": "Närbild av en myra"
+ },
+ "animal:mås": {
+  "sv": "Fiskmås på sitt bo.",
+  "alt": "Vit mås ligger på ett bo"
+ },
+ "animal:orm": {
+  "sv": "Huggorm.",
+  "alt": "Huggorm bland torrt gräs"
+ },
+ "animal:orre och tjäder": {
+  "sv": "Bruno Liljefors, Vinterlandskap med fåglar, 1929.",
+  "alt": "Orrar som söker mat i djup snö"
+ },
+ "animal:rapphöna och ripa": {
+  "sv": "Rapphöns i snö. Målning av Archibald Thorburn.",
+  "alt": "Fem rapphöns vid en grästuva"
+ },
+ "animal:räv": {
+  "sv": "Räv i vinterlandskap. Målning av Bruno Liljefors.",
+  "alt": "Räv springer i snön bland granar"
+ },
+ "animal:sidensvans": {
+  "sv": "Ferdinand von Wright, Sidensvans.",
+  "alt": "Akvarell av en sidensvans på en kvist"
+ },
+ "animal:skata": {
+  "sv": "Claude Monet, Skatan, 1868–1869.",
+  "alt": "En skata på en grind i ett soligt snölandskap"
+ },
+ "animal:sparv": {
+  "sv": "Gråsparvar. Målning av Bruno Liljefors.",
+  "alt": "Sparvar bland kvistar"
+ },
+ "animal:spindel": {
+  "sv": "Korsspindelns nät.",
+  "alt": "Spindelnät med en spindel i mitten"
+ },
+ "animal:spov": {
+  "sv": "Storspov. Äldre färgplansch.",
+  "alt": "Målade spovar vid vatten"
+ },
+ "animal:stare": {
+  "sv": "Stare.",
+  "alt": "Stare med skimrande fjädrar på en gren"
+ },
+ "animal:stork": {
+  "sv": "Storkens flykt. Teckning av flygpionjären Otto Lilienthal.",
+  "alt": "Tekniska skisser av en stork och dess vinge"
+ },
+ "animal:svala": {
+  "sv": "Ferdinand von Wright, Ladusvala.",
+  "alt": "Akvarell av en ladusvala"
+ },
+ "animal:svin": {
+  "sv": "Griskulting.",
+  "alt": "En liten gris hålls i händerna"
+ },
+ "animal:sädesärla": {
+  "sv": "Sädesärlans huvud. Teckning av John Gerrard Keulemans.",
+  "alt": "Två svartvita fågelhuvuden i profil"
+ },
+ "animal:talgoxe och mes": {
+  "sv": "Talgoxe. Målning på en oval platta.",
+  "alt": "Målad talgoxe på en gren"
+ },
+ "animal:tofsvipa": {
+  "sv": "Tofsvipor. Bildmontage ur Richard Crossleys fågelguide.",
+  "alt": "Många vipor på ett fält och i luften"
+ },
+ "animal:trana": {
+  "sv": "Bruno Liljefors, Tranor i skymningen, 1921.",
+  "alt": "Tranor vid en myr i skymningen"
+ },
+ "animal:trast": {
+  "sv": "Koltrastar vid boet. Ur Nozemans Nederlandsche vogelen.",
+  "alt": "Plansch av två koltrastar och ett bo"
+ },
+ "animal:uggla": {
+  "sv": "Kattugglor. Äldre färgplansch.",
+  "alt": "Två målade ugglor på en gren"
+ },
+ "animal:varg": {
+  "sv": "Polarvarg i Québec.",
+  "alt": "Vit varg ligger i snön"
+ },
+ "animal:älg och hjort": {
+  "sv": "Älgar. Teckning av Richard Friese.",
+  "alt": "Stick av en älgtjur och en älgko"
+ }
+}

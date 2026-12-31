@@ -1286,7 +1286,7 @@ class Site:
         h1 = "<br>\n".join(text(t) for t in texts)
         testability = ", ".join(self.label(c) for c in _sorted_nodes(g.objects(saying, v.hasTestabilityClass)))
         translation = "".join(f'<p class="translation">{text(t)}</p>\n' for t in _swedish(g, saying, v.swedishText))
-        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{about.saying_picture(self, saying)}" + self.dl([
+        body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{about.saying_picture(self, saying)}{self.pictures(saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
             ("Avskriften", self.correction_note(saying)),
@@ -1310,11 +1310,12 @@ class Site:
 
     # event pages (FR-WEB-03)
 
-    def event_pictures(self, event: Node) -> str:
-        """The event's picture with its caption, maker, licence and file page (story 6.5)."""
+    def pictures(self, node: Node) -> str:
+        """An event's or a saying's pictures, each with its caption, maker, licence and file page
+        (story 6.5; on sayings, one for the saint and one for the plant it names)."""
         g, v = self.g, self.v
         out = ""
-        for picture in _sorted_nodes(g.objects(event, v.hasPicture)):
+        for picture in _sorted_nodes(g.objects(node, v.hasPicture)):
             alt = " ".join(str(t) for t in _swedish(g, picture, v.altText))
             caption = " ".join(text(t) for t in _swedish(g, picture, v.hasText))
             maker = ", ".join(text(t) for t in sorted(g.objects(picture, DCTERMS.creator), key=str))
@@ -1335,7 +1336,7 @@ class Site:
         calendar = g.value(event, v.hasCalendar)
         source_date = " ".join(text(x) for x in _swedish(g, event, v.sourceDate))
         story = "".join(f'<p class="story">{text(t)}</p>\n' for t in _swedish(g, event, v.hasText))
-        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{self.event_pictures(event)}{story}" + self.dl([
+        body = f"<p class=\"kind\">Händelse</p>\n<h1>{h1}</h1>\n{self.pictures(event)}{story}" + self.dl([
             ("Datum", ", ".join(e(event_date(d, precision_local))
                                 # a calendar note says nothing about a date before year 1
                                 + ("" if d.startswith("-") else " (gregorianska kalendern)") for d in dates)),
