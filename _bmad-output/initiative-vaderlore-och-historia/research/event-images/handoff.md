@@ -34,4 +34,4 @@ The push of 6.4 to `main` (run 52805714370) was still waiting for a GitHub runne
 ## Update: pictures added
 The owner chose (`choices.txt`); 75 pictures are on the event pages (`captions.json`,
 `src/vaderlore/eventimg/`, `graph/images/events.ttl`). No picture for events 13, 17, 27, 29,
-31, 42, 61, 76, 84 (numbering of `pick.html`). Not pushed or merged: waits for the owner.
+31, 42, 61, 76, 84 (numbering of `pick.html`). Pushed, merged and live on 2026-12-31, with captions smaller and in italics.
