@@ -17,7 +17,8 @@
 saying:pingstregn-skulle-ju-torka-bade-aker-b9ad0e
     a :Saying ;
     :hasID "pingstregn-skulle-ju-torka-bade-aker-b9ad0e"^^xsd:token ;
-    :hasText "Pingstregn skulle ju torka både åker å äng, och regnade det den första söndan i Trefaldighet ja då regnade det alla söndagarna i Trefaldighet, till stort men för champande ungdomv Juli."@sv ;
+    :hasText "Pingstregn skulle ju torka både åker å äng, och regnade det den första söndan i Trefaldighet ja då regnade det alla söndagarna i Trefaldighet, till stort men för champande ungdom."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

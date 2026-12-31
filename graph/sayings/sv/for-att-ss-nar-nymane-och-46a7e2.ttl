@@ -17,7 +17,8 @@
 saying:for-att-ss-nar-nymane-och-46a7e2
     a :Saying ;
     :hasID "for-att-ss-nar-nymane-och-46a7e2"^^xsd:token ;
-    :hasText "för att ss när nymåne och nedan innftUll det ansågs att vädret gjorde ändring, och detta märke användes ännu i dag av vissa msdelåldriga personer-, är Nytändningen txp: mycket Kall, så väntar man.omslag till mildare väder:på nedan, eller då, det blir halvt ny och så tvärt om."@sv ;
+    :hasText "för att se[?] när nymåne och nedan inföll[?] det ansågs att vädret gjorde ändring, och detta märke användes ännu i dag av vissa medelåldriga personer, är Nytändningen t.ex.[?] mycket kall, så väntar man omslag till mildare väder på nedan, eller då det blir halvt ny och så tvärt om."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

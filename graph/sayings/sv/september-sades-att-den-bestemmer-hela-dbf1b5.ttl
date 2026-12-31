@@ -17,7 +17,8 @@
 saying:september-sades-att-den-bestemmer-hela-dbf1b5
     a :Saying ;
     :hasID "september-sades-att-den-bestemmer-hela-dbf1b5"^^xsd:token ;
-    :hasText "September sades att den bestemmer _., hela månadens väder."@sv ;
+    :hasText "Egidiusdagen den första September sades att den bestemmer hela månadens väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

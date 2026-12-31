@@ -17,7 +17,8 @@
 saying:som-forut-namts-hade-ocksa-andersmass-00340d
     a :Saying ;
     :hasID "som-forut-namts-hade-ocksa-andersmass-00340d"^^xsd:token ;
-    :hasText "Som förut nämts hade också Andersmäss tö, Helgomäss vinter, å jul sommar, en återverkan på nästa (följande års) årsgröda å väderlek, så det blev Påsk sn45, mälta säd, å rutte hö."@sv ;
+    :hasText "Som förut nämts hade också Andersmäss tö, Helgomäss vinter, å jul sommar, en återverkan på nästa (följande års) årsgröda å väderlek, så det blev Påsk snö[?], mälta säd, å rutte hö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

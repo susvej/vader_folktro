@@ -17,7 +17,8 @@
 saying:men-ar-den-mulenjoch-faller-sno-a5b5c5
     a :Saying ;
     :hasID "men-ar-den-mulenjoch-faller-sno-a5b5c5"^^xsd:token ;
-    :hasText "Men är den mulenJoch faller snö Så blir det hunger och mycken död."@sv ;
+    :hasText "Är Paulidagen klar, Godt år vi då att vänta ha. Men är den mulen och faller snö Så blir det hunger och mycken död. Om stormen tager an. Så blir det krig till vatten och land."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

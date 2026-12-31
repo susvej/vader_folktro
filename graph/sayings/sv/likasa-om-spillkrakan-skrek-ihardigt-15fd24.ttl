@@ -17,7 +17,8 @@
 saying:likasa-om-spillkrakan-skrek-ihardigt-15fd24
     a :Saying ;
     :hasID "likasa-om-spillkrakan-skrek-ihardigt-15fd24"^^xsd:token ;
-    :hasText "likaså om spillkråkan skrek ihärdigt"@sv ;
+    :hasText "Grät Spåstina blev[?] det regn, likaså om spillkråkan skrek ihärdigt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

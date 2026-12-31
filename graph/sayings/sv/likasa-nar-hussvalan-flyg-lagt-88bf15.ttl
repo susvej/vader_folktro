@@ -17,7 +17,8 @@
 saying:likasa-nar-hussvalan-flyg-lagt-88bf15
     a :Saying ;
     :hasID "likasa-nar-hussvalan-flyg-lagt-88bf15"^^xsd:token ;
-    :hasText "likaså när hussvalan flyg lågt."@sv ;
+    :hasText "När bergesvalan komme fram vånte vi regn likaså när hussvalan flyg lågt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

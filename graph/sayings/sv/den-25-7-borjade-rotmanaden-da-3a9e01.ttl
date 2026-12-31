@@ -17,7 +17,8 @@
 saying:den-25-7-borjade-rotmanaden-da-3a9e01
     a :Saying ;
     :hasID "den-25-7-borjade-rotmanaden-da-3a9e01"^^xsd:token ;
-    :hasText "Den 25 7: började rötmånaden då det blev rått väder, då skulle höt vara _ bärgat."@sv ;
+    :hasText "Den 25 / 7: började rötmånaden då det blev rått väder, då skulle höt vara bärgat."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable false ;

@@ -17,7 +17,8 @@
 saying:om-pa-michael-blaser-nordlig-vind-836304
     a :Saying ;
     :hasID "om-pa-michael-blaser-nordlig-vind-836304"^^xsd:token ;
-    :hasText "Om på Michael blåser nordlig, vind eller ostlig, blir ej sträng vinter"@sv ;
+    :hasText "Om på Michael blåser nordlig vind eller ostlig, blir ej sträng vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

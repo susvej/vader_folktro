@@ -17,7 +17,8 @@
 saying:i-november-heterl-det-att-om-6ee20a
     a :Saying ;
     :hasID "i-november-heterl-det-att-om-6ee20a"^^xsd:token ;
-    :hasText "I november:heterl ' det att om det är vånter vid Helgamäss 1 november blir det Andersmässtö 1 december, jul sommar och påsk snö."@sv ;
+    :hasText "I november heter det att om det är vinter vid Helgamäss 1 november blir det Andersmässtö 1 december, jul sommar och påsk snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

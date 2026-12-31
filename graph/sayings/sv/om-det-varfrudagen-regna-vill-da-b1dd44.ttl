@@ -17,7 +17,8 @@
 saying:om-det-varfrudagen-regna-vill-da-b1dd44
     a :Saying ;
     :hasID "om-det-varfrudagen-regna-vill-da-b1dd44"^^xsd:token ;
-    :hasText "Om det Vårfrudagen regna vill, då Maria, besöker sin fränka till, då skall detta regn sig försträcka, och bonden skall det förskräcka, ty i fyra veckor skall det räcka \"."@sv ;
+    :hasText "Om det Vårfrudagen regna vill, då Maria, besöker sin fränka till, då skall detta regn sig försträcka, och bonden skall det förskräcka, ty i fyra veckor skall det räcka."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

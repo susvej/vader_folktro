@@ -17,7 +17,8 @@
 saying:t-ex-om-manen-vid-nytandning-bd376b
     a :Saying ;
     :hasID "t-ex-om-manen-vid-nytandning-bd376b"^^xsd:token ;
-    :hasText "t.ex. om månen vid nytändning eller första kvarteret stod upprätt betydde det vackert väder och ingen nederbörd men låg den på rygg liksom en skopa, var det"@sv ;
+    :hasText "t.ex. om månen vid nytändning eller första kvarteret stod upprätt betydde det vackert väder och ingen nederbörd men låg den på rygg liksom en skopa, var det nederbörd att vänta."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

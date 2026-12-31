@@ -17,7 +17,8 @@
 saying:efter-ett-skarycnorrsken-har-man-inom-6c26c2
     a :Saying ;
     :hasID "efter-ett-skarycnorrsken-har-man-inom-6c26c2"^^xsd:token ;
-    :hasText "Efter ett skaryCnorrsken har man inom 3 dyng (dygn) oväder."@sv ;
+    :hasText "Efter ett skarpt[?] norrsken har man inom 3 dyng (dygn) oväder att vänta."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

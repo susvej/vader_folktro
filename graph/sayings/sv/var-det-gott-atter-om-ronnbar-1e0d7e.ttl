@@ -17,7 +17,8 @@
 saying:var-det-gott-atter-om-ronnbar-1e0d7e
     a :Saying ;
     :hasID "var-det-gott-atter-om-ronnbar-1e0d7e"^^xsd:token ;
-    :hasText "Var det gott ätter (om) rönnbär., som satt kvar, när löven föll av, skulle det bli sträng (kall) å envis vinter, med sträng-kylaå mycke; snö."@sv ;
+    :hasText "Var det gott ätter (om) rönnbär, som satt kvar, när löven föll av, skulle det bli sträng (kall) å envis vinter, med sträng-kyla å mycke snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

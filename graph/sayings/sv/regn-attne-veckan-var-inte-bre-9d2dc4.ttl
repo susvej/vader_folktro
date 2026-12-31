@@ -17,7 +17,8 @@
 saying:regn-attne-veckan-var-inte-bre-9d2dc4
     a :Saying ;
     :hasID "regn-attne-veckan-var-inte-bre-9d2dc4"^^xsd:token ;
-    :hasText "Regn \" åttne \" veckan var inte bre.."@sv ;
+    :hasText "Regn \"åttne\" veckan var inte bre."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

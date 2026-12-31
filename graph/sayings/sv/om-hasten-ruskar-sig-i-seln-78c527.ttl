@@ -17,7 +17,8 @@
 saying:om-hasten-ruskar-sig-i-seln-78c527
     a :Saying ;
     :hasID "om-hasten-ruskar-sig-i-seln-78c527"^^xsd:token ;
-    :hasText "Om hästen ruskar sig i seln (med selen på sig) blir det snö eller regn och blåstL (ruskväder) strax efteråt."@sv ;
+    :hasText "Om hästen ruskar sig i seln (med selen på sig) blir det snö eller regn och blåst (ruskväder) strax efteråt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

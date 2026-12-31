@@ -17,7 +17,8 @@
 saying:i-slutet-av-september-blev-det-599da0
     a :Saying ;
     :hasID "i-slutet-av-september-blev-det-599da0"^^xsd:token ;
-    :hasText "I slutet av september blev det vanligtvis några dagars storm och havresnesarnes surhet blåste bort, - nu kömmer Tuna haver t6rrtjen - sade de gamla."@sv ;
+    :hasText "I slutet av september blev det vanligtvis några dagars storm och havresnesarnes surhet blåste bort, - nu kömmer Tuna haver törrtjen - sade de gamla."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable false ;

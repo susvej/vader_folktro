@@ -17,7 +17,8 @@
 saying:010-h-trefaldighet-27-5-visar-8054aa
     a :Saying ;
     :hasID "010-h-trefaldighet-27-5-visar-8054aa"^^xsd:token ;
-    :hasText "010 H.Trefaldighet 27 5 visar vädret på sommaren å är det förmiddagsny \" i den vevan \" brukar det bli fint väder."@sv ;
+    :hasText "H.Trefaldighet 27/5 visar vädret på sommaren å är det förmiddagsny \" i den vevan \" brukar det bli fint väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

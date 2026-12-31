@@ -17,7 +17,8 @@
 saying:da-orren-hors-spela-forstagangen-pa-338c3d
     a :Saying ;
     :hasID "da-orren-hors-spela-forstagangen-pa-338c3d"^^xsd:token ;
-    :hasText "Då orren hörs spela förstagången på hösten skall det bli snö inom 7 veckor.."@sv ;
+    :hasText "Då orren hörs spela förstagången på hösten skall det bli snö inom 7 veckor."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

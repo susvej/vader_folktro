@@ -17,7 +17,8 @@
 saying:om-derimot5nymanen-gick-in-i-fesken-5c8361
     a :Saying ;
     :hasID "om-derimot5nymanen-gick-in-i-fesken-5c8361"^^xsd:token ;
-    :hasText "om derimot5nymånen gick in i fesken skulle det bli mycket snö"@sv ;
+    :hasText "om derimot nymånen gick in i fesken skulle det bli mycket snö"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable false ;

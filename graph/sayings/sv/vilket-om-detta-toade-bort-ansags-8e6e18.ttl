@@ -17,7 +17,8 @@
 saying:vilket-om-detta-toade-bort-ansags-8e6e18
     a :Saying ;
     :hasID "vilket-om-detta-toade-bort-ansags-8e6e18"^^xsd:token ;
-    :hasText "(vilket, om detta töade bort ansågs betyda att det skulle komma regn den 10 maj nästa år, eller, som det sades, lika långt före eller efter Julen som rimfrostet är och töar bort, lika långt före eller efter Midsommar skulle regnet komma.)"@sv ;
+    :hasText "i 1834 års almanack, påträffas anteckning om att första rimfrosten inträffade den 10 november (vilket, om detta töade bort ansågs betyda att det skulle komma regn den 10 maj nästa år, eller, som det sades, lika långt före eller efter Julen som rimfrostet är och töar bort, lika långt före eller efter Midsommar skulle regnet komma.)"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

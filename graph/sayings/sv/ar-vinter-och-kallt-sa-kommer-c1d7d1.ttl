@@ -17,7 +17,8 @@
 saying:ar-vinter-och-kallt-sa-kommer-c1d7d1
     a :Saying ;
     :hasID "ar-vinter-och-kallt-sa-kommer-c1d7d1"^^xsd:token ;
-    :hasText "är vinter och kallt så kommer det till att töa under julen."@sv ;
+    :hasText "Om det den 30 nov. är vinter och kallt så kommer det till att töa under julen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

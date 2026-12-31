@@ -17,7 +17,8 @@
 saying:man-trodde-namligen-att-det-ofta-4d5625
     a :Saying ;
     :hasID "man-trodde-namligen-att-det-ofta-4d5625"^^xsd:token ;
-    :hasText "Man trodde nämligen, att det ofta blev ombyte pä väder vid månskifte."@sv ;
+    :hasText "Man trodde nämligen, att det ofta blev ombyte på väder vid månskifte."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

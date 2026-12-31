@@ -17,7 +17,8 @@
 saying:nyarsdagen-mulen-blir-det9en-bedrovlig-inter-124a06
     a :Saying ;
     :hasID "nyarsdagen-mulen-blir-det9en-bedrovlig-inter-124a06"^^xsd:token ;
-    :hasText "Nyårsdagen mulen blir det9en bedrövlig, inter blåsig; vår, gamlw.menniskor dö i mengd, även husdjuren lida nöd och farligheter: Blåser det julotta."@sv ;
+    :hasText "Nyårsdagen mulen blir det en bedrövlig, vinter[?] blåsig; vår, gamla menniskor dö i mengd, även husdjuren lida nöd och farligheter: Blåser det julotta blir det stor herre död."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

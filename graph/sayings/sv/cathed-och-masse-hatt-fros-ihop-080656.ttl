@@ -17,7 +17,8 @@
 saying:cathed-och-masse-hatt-fros-ihop-080656
     a :Saying ;
     :hasID "cathed-och-masse-hatt-fros-ihop-080656"^^xsd:token ;
-    :hasText "Cathed) och Masse hatt frös ihop blef det en lång och kall vår."@sv ;
+    :hasText "Om Pelle Catt (Pet. Cathed) och Masse hatt frös ihop blef det en lång och kall vår."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:om-det-forsta-gangen-pa-varen-4f4bc2
     a :Saying ;
     :hasID "om-det-forsta-gangen-pa-varen-4f4bc2"^^xsd:token ;
-    :hasText "Om det första gången på våren åskan höra; inte kommer: ågot regn, blir det torr sommar."@sv ;
+    :hasText "Om det första gången på våren åskan hörs[?], inte kommer något regn, blir det torr sommar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

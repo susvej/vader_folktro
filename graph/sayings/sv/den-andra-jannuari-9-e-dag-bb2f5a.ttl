@@ -17,7 +17,8 @@
 saying:den-andra-jannuari-9-e-dag-bb2f5a
     a :Saying ;
     :hasID "den-andra-jannuari-9-e-dag-bb2f5a"^^xsd:token ;
-    :hasText "Den andra Jannuari, 9:e dag Jul (Ni6nnedån); Sådant som vädret var denda dag, skulle det vara i 9 veckor därefter eller t.o.m. den 6 Mars; (detta slår något så när in)."@sv ;
+    :hasText "Den andra Jannuari, 9:e dag Jul (Nionnedan[?]); Sådant som vädret var denna dag, skulle det vara i 9 veckor därefter eller t.o.m. den 6 Mars; (detta slår något så när in)."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:mycke-sno-pa-traden-i-advent-133058
     a :Saying ;
     :hasID "mycke-sno-pa-traden-i-advent-133058"^^xsd:token ;
-    :hasText "mycke snö på träden i advent då blir dät ett gott år män om träden står: kala. dåligtAr betyder dålig; skörd under nästkommande sommar)"@sv ;
+    :hasText "mycke snö på träden i advent då blir dät ett gott år män om träden står kala ( bara ) i advent blir det ett dåligt år."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

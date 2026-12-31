@@ -17,7 +17,8 @@
 saying:blir-det-rik-vaxtlighet-nasta-ar-f7d775
     a :Saying ;
     :hasID "blir-det-rik-vaxtlighet-nasta-ar-f7d775"^^xsd:token ;
-    :hasText "blir det rik växtlighet nästa år, och tvärtom - \" Om det regnar på S:t Calle, kan man så korn på berg och haller \", och \" om det på den dagen torkar, kan det sås, där det vanligt står vatten \", Om ej vintern lindrigt börjar Allhelgonadagen, 10 nov."@sv ;
+    :hasText "Regnar det Gallus, 16 okt. blir det rik växtlighet nästa år, och tvärtom - \"Om det regnar på S:t Calle, kan man så korn på berg och haller\", och \"om det på den dagen torkar, kan det sås, där det vanligt står vatten\", Om ej vintern lindrigt börjar Allhelgonadagen, 10 nov. som det hette: \"Om vintern ej kommer på Helgemess ridande, så kommer han till Mårtensmeås skridande\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

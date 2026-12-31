@@ -17,7 +17,8 @@
 saying:sno-medan-overflod-av-bokollon-och-78a444
     a :Saying ;
     :hasID "sno-medan-overflod-av-bokollon-och-78a444"^^xsd:token ;
-    :hasText "snö medan överflöd av bokollon och nötter spår sträng kyla."@sv ;
+    :hasText "Fruktträdsblom i oktober varslar en mild vinter med föga snö medan överflöd av bokollon och nötter spår sträng kyla."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

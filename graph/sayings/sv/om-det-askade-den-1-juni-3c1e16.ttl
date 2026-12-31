@@ -17,7 +17,8 @@
 saying:om-det-askade-den-1-juni-3c1e16
     a :Saying ;
     :hasID "om-det-askade-den-1-juni-3c1e16"^^xsd:token ;
-    :hasText "Om det åskade den 1 juni, så skulle det bli ettt gott år men sommaren.skulle bli regnig och kall."@sv ;
+    :hasText "Om det åskade den 1 juni, så skulle det bli ett gott år men sommaren skulle bli regnig och kall."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

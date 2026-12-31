@@ -17,7 +17,8 @@
 saying:regn-under-den-veckan-ansags-bada-460f0b
     a :Saying ;
     :hasID "regn-under-den-veckan-ansags-bada-460f0b"^^xsd:token ;
-    :hasText "Regn under den.veckan ansågs båda midsommartorka."@sv ;
+    :hasText "Regn under den veckan ansågs båda midsommartorka."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

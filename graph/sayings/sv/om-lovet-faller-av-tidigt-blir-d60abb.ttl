@@ -17,7 +17,8 @@
 saying:om-lovet-faller-av-tidigt-blir-d60abb
     a :Saying ;
     :hasID "om-lovet-faller-av-tidigt-blir-d60abb"^^xsd:token ;
-    :hasText "Om lövet; faller av tidigt blir det en vacker efterhöst."@sv ;
+    :hasText "Om lövet faller av tidigt blir det en vacker efterhöst."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

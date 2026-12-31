@@ -17,7 +17,8 @@
 saying:darfor-tyckte-man-alltid-bra-om-24235f
     a :Saying ;
     :hasID "darfor-tyckte-man-alltid-bra-om-24235f"^^xsd:token ;
-    :hasText "Därför: tyckte; man alltid bra om att det var mulet och grått i adventet, men om det var mycket dimma i de.första av adventets veckor, så skulle detta inte vara bra för gräsväxten under det nya året."@sv ;
+    :hasText "Därför tyckte man alltid bra om att det var mulet och grått i adventet, men om det var mycket dimma i de första av adventets veckor, så skulle detta inte vara bra för gräsväxten under det nya året."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

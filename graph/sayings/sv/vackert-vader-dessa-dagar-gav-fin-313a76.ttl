@@ -17,7 +17,8 @@
 saying:vackert-vader-dessa-dagar-gav-fin-313a76
     a :Saying ;
     :hasID "vackert-vader-dessa-dagar-gav-fin-313a76"^^xsd:token ;
-    :hasText "Vackert väder dessa dagar gav fin sommare, dåligt väder dålig sommare.)"@sv ;
+    :hasText "\"Urbanus, vilhelmina och Beda, ska hela sommaren leda\". Vackert väder dessa dagar gav fin sommare, dåligt väder dålig sommare."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

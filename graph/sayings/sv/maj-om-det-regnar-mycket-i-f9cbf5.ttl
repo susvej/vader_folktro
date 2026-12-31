@@ -17,7 +17,8 @@
 saying:maj-om-det-regnar-mycket-i-f9cbf5
     a :Saying ;
     :hasID "maj-om-det-regnar-mycket-i-f9cbf5"^^xsd:token ;
-    :hasText "Maj: Om det regnar mycket i maj skall det regna."@sv ;
+    :hasText "Maj: Om det regnar mycket i maj skall det regna litet i september och tvärtom."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

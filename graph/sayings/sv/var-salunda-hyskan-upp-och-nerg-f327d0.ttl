@@ -17,7 +17,8 @@
 saying:var-salunda-hyskan-upp-och-nerg-f327d0
     a :Saying ;
     :hasID "var-salunda-hyskan-upp-och-nerg-f327d0"^^xsd:token ;
-    :hasText "- Vår sålunda; \" hyskan \" upp och nerg blevvdet regn."@sv ;
+    :hasText "Var sålunda \"hyskan\" upp och ner blev det regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

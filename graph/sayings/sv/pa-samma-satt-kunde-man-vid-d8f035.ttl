@@ -17,7 +17,8 @@
 saying:pa-samma-satt-kunde-man-vid-d8f035
     a :Saying ;
     :hasID "pa-samma-satt-kunde-man-vid-d8f035"^^xsd:token ;
-    :hasText "På samma sätt kunde man vid svinslakten på hösten av mjältens form och färg förutsäga följande vinters väderlek. kall och denandra blidare; vilken dal som blevvkall _ eller blid var beroende på vilken ände av mjälten somvar tjock eller smal, varvid man _ räknade från dess fäste:"@sv ;
+    :hasText "På samma sätt kunde man vid svinslakten på hösten av mjältens form och färg förutsäga följande vinters väderlek. kall och den andra blidare; vilken del[?] som blev kall eller blid var beroende på vilken ände av mjälten som var tjock eller smal, varvid man räknade från dess fäste: Var[?] svinmjälten[?] ljus och smal blev det blidvinter, men var den jämntjock och mörk hade man en jämn och stadig vinter att vänta."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

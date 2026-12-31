@@ -17,7 +17,8 @@
 saying:vidare-var-det-nastan-det-forsta-d75fa9
     a :Saying ;
     :hasID "vidare-var-det-nastan-det-forsta-d75fa9"^^xsd:token ;
-    :hasText "Vidare var det nästan det första.gubbarnal såg efter när de fått hem en ny almanacka: hur många:onsdags- eller söndagstungel det blev under året, ty dessa:betecknade ju svår väderlek under motsvarande tider."@sv ;
+    :hasText "Vidare var det nästan det första gubbarna såg efter när de fått hem en ny almanacka: hur många onsdags- eller söndagstungel det blev under året, ty dessa betecknade ju svår väderlek under motsvarande tider."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;

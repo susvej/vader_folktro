@@ -17,7 +17,9 @@
 saying:regnar-det-da-sa-kommer-det-02db48
     a :Saying ;
     :hasID "regnar-det-da-sa-kommer-det-02db48"^^xsd:token ;
-    :hasText "Regnar det då så kommer det regn i sju Veckor framöver."@sv ;
+    :hasText "Regnar det då så kommer det regn i sju veckor framöver."@sv ;
+    :hasSayingComment "Dagen det gäller är sjusovardagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

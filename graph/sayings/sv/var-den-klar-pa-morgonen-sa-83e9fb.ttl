@@ -17,7 +17,9 @@
 saying:var-den-klar-pa-morgonen-sa-83e9fb
     a :Saying ;
     :hasID "var-den-klar-pa-morgonen-sa-83e9fb"^^xsd:token ;
-    :hasText "Var den klar på morgonen, så blev den fasta sädestiden klar och fin, och blev det mulet på eftermidda ' n, så blev slutet på sädestiden därefter."@sv ;
+    :hasText "Var den klar på morgonen, så blev den fasta sädestiden klar och fin, och blev det mulet på eftermidda'n, så blev slutet på sädestiden därefter."@sv ;
+    :hasSayingComment "Dagen det gäller är Benediktus, den 22 mars."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

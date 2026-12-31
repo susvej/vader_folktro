@@ -17,7 +17,8 @@
 saying:alla-mina-gamla-sagesman-talte-om-669979
     a :Saying ;
     :hasID "alla-mina-gamla-sagesman-talte-om-669979"^^xsd:token ;
-    :hasText "Alla mina gamla sagesmän talte - om trettondås urn, ett svårt urrvår (yrväder), men mycken snö å sträng."@sv ;
+    :hasText "Alla mina gamla sagesmän talte - om trettondås urn, ett svårt urrvår (yrväder), men mycken snö å sträng kyla, som bruka komma vid trettondags tiden."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable false ;

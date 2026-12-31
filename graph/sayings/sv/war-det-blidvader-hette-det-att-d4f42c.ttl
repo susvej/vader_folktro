@@ -17,7 +17,8 @@
 saying:war-det-blidvader-hette-det-att-d4f42c
     a :Saying ;
     :hasID "war-det-blidvader-hette-det-att-d4f42c"^^xsd:token ;
-    :hasText "War det blidväder hette det att \"katten blöter sina klor\", och blev det kallt sades det att \"Petter Katt sätter på sin hatt och den ligger till froe natt\" Mars."@sv ;
+    :hasText "War det blidväder hette det att \"katten blöter sina klor\", och blev det kallt sades det att \"Petter Katt sätter på sin hatt och den ligger till froe natt\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

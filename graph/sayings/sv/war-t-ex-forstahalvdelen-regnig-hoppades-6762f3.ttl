@@ -17,7 +17,8 @@
 saying:war-t-ex-forstahalvdelen-regnig-hoppades-6762f3
     a :Saying ;
     :hasID "war-t-ex-forstahalvdelen-regnig-hoppades-6762f3"^^xsd:token ;
-    :hasText "War t.ex. förstahalvdelen regnig, hoppades man på.bättre väder under,: sednare hälften. D.v.s. va=ars3förstalhälfttruskig:och bister:så blev, det vackert och soligt under sednarahälften, och via, e3 versa"@sv ;
+    :hasText "War t.ex. första halvdelen regnig, hoppades man på bättre väder under sednare hälften. D.v.s. var[?] dess[?] första hälft ruskig och bister så blev det vackert och soligt under sednare hälften, och vice[?] versa"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

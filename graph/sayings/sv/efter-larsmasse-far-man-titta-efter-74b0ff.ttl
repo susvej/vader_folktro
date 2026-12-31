@@ -17,7 +17,8 @@
 saying:efter-larsmasse-far-man-titta-efter-74b0ff
     a :Saying ;
     :hasID "efter-larsmasse-far-man-titta-efter-74b0ff"^^xsd:token ;
-    :hasText "Efter.Larsmässe får man _ titta, efter torken i norr"@sv ;
+    :hasText "Efter Larsmässe får man titta efter torken i norr."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

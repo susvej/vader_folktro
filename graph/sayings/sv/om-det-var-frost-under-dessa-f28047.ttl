@@ -17,7 +17,8 @@
 saying:om-det-var-frost-under-dessa-f28047
     a :Saying ;
     :hasID "om-det-var-frost-under-dessa-f28047"^^xsd:token ;
-    :hasText "Om det var frost under dessa.nätteni så skulle den efterföljande vintern bli mild."@sv ;
+    :hasText "Om det var frost under dessa nätter, så skulle den efterföljande vintern bli mild."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

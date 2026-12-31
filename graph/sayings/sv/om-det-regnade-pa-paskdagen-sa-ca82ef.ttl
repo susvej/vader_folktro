@@ -17,7 +17,8 @@
 saying:om-det-regnade-pa-paskdagen-sa-ca82ef
     a :Saying ;
     :hasID "om-det-regnade-pa-paskdagen-sa-ca82ef"^^xsd:token ;
-    :hasText "Om det regnade på Påskdagen, så skulle det bli dåligt år och mycket liten skörd, som inte räckte till att föda, de3 djur man hade, utan regnade det nu så tog de flesta redan nu och gallrade ut de sämsta djuren och sålde eller slaktade dem."@sv ;
+    :hasText "Om det regnade på Påskdagen, så skulle det bli dåligt år och mycket liten skörd, som inte räckte till att föda, de djur man hade, utan regnade det nu så tog de flesta redan nu och gallrade ut de sämsta djuren och sålde eller slaktade dem."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

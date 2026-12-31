@@ -17,7 +17,8 @@
 saying:s-3-har-det-varit-mycket-c32ae9
     a :Saying ;
     :hasID "s-3-har-det-varit-mycket-c32ae9"^^xsd:token ;
-    :hasText "s.3 Har det varit mycket torrt en tid, så blir det säkert en riktig rotblöta efter det."@sv ;
+    :hasText "Har det varit mycket torrt en tid, så blir det säkert en riktig rotblöta efter det."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

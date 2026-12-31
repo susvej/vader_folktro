@@ -17,7 +17,8 @@
 saying:dat-sagesjochsa-att-sa-mangaltimmar-som-882bdc
     a :Saying ;
     :hasID "dat-sagesjochsa-att-sa-mangaltimmar-som-882bdc"^^xsd:token ;
-    :hasText "dät sägesJochså att så mångaltimmar som solen skiner:i advent så många dagar bliver dät snö yrväder i januari och februari månad."@sv ;
+    :hasText "dät säges ochså att så många timmar som solen skiner i advent så många dagar bliver dät snö yrväder i januari och februari månad."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

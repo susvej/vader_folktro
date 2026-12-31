@@ -17,7 +17,8 @@
 saying:hade-sno-i-haret-sa-skulle-c5c780
     a :Saying ;
     :hasID "hade-sno-i-haret-sa-skulle-c5c780"^^xsd:token ;
-    :hasText "hade \" snö i håret \", så skulle det bli en mycket sen vår."@sv ;
+    :hasText "Men om Perpetua hade \"snö i håret\", så skulle det bli en mycket sen vår."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:vidare-sa-kunde-det-handa-att-6ecce6
     a :Saying ;
     :hasID "vidare-sa-kunde-det-handa-att-6ecce6"^^xsd:token ;
-    :hasText "Vidare så kunde det hända att göken låtit höra sig den 10 maj medan isarna låg kvar på sjöarna och det var lika farligt som då åskan gick över is - Så tidigt galande var ju rent ut sakt hämskt, ty då galde= (\" gol göken ti toomme kvisten \") - det fans icke \" tillstymmelse \" till löv - Hu, hu!"@sv ;
+    :hasText "Vidare så kunde det hända att göken låtit höra sig den 10 maj medan isarna låg kvar på sjöarna och det var lika farligt som då åskan gick över is - Så tidigt galande var ju rent ut sakt hämskt, ty då galde (\"gol göken ti toomme kvisten\") - det fans icke \"tillstymmelse\" till löv - Hu, hu! Då var det bara att emotse ett svagår - med svält och nöd."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

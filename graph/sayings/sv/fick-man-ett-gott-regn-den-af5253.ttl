@@ -18,6 +18,7 @@ saying:fick-man-ett-gott-regn-den-af5253
     a :Saying ;
     :hasID "fick-man-ett-gott-regn-den-af5253"^^xsd:token ;
     :hasText "Fick man ett gott regn den dagen, ansåg man sig få rik skörd, för då fick man även ett gott midsommarregn."@sv ;
+    :hasSayingComment "Dagen det gäller är Urbanusdagen."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

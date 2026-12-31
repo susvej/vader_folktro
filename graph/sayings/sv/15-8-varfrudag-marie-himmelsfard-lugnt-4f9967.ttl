@@ -17,7 +17,8 @@
 saying:15-8-varfrudag-marie-himmelsfard-lugnt-4f9967
     a :Saying ;
     :hasID "15-8-varfrudag-marie-himmelsfard-lugnt-4f9967"^^xsd:token ;
-    :hasText "15 8, Vårfrudag, \" Marie himmelsfärd \": Lugnt och klart väder bebådar tjänligt och godt skördeväder."@sv ;
+    :hasText "15/8, Vårfrudag, \" Marie himmelsfärd \": Lugnt och klart väder bebådar tjänligt och godt skördeväder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

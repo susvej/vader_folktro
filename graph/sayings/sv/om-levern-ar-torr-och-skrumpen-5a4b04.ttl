@@ -17,7 +17,8 @@
 saying:om-levern-ar-torr-och-skrumpen-5a4b04
     a :Saying ;
     :hasID "om-levern-ar-torr-och-skrumpen-5a4b04"^^xsd:token ;
-    :hasText "Om levern är torr och skrumpen på ett ställe, så betyder det, att under denAiden blir det kallt."@sv ;
+    :hasText "Om levern är torr och skrumpen på ett ställe, så betyder det, att under den tiden blir det kallt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

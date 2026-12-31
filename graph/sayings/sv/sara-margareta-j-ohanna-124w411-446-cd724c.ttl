@@ -17,7 +17,8 @@
 saying:sara-margareta-j-ohanna-124w411-446-cd724c
     a :Saying ;
     :hasID "sara-margareta-j-ohanna-124w411-446-cd724c"^^xsd:token ;
-    :hasText "Sara, Margareta, J ohanna.., 124w411.446:7 Emma, Kristina och Marthal var myckeett respekterad, enär det då gärna ville regna."@sv ;
+    :hasText "Sara, Margareta, Johanna, Emma, Kristina och Martha var mycket respekterad, enär det då gärna ville regna."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

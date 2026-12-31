@@ -17,7 +17,8 @@
 saying:ar-petrusfiagen-mycket-varm-blir-i-0fac61
     a :Saying ;
     :hasID "ar-petrusfiagen-mycket-varm-blir-i-0fac61"^^xsd:token ;
-    :hasText "Är Petrusfiagen mycket varm, blir i dass ställe-; en sträng köld på juldagen."@sv ;
+    :hasText "Är Petrusdagen [?] mycket varm, blir i dess ställe en sträng köld på juldagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

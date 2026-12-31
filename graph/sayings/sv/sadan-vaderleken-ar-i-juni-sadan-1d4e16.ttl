@@ -17,7 +17,8 @@
 saying:sadan-vaderleken-ar-i-juni-sadan-1d4e16
     a :Saying ;
     :hasID "sadan-vaderleken-ar-i-juni-sadan-1d4e16"^^xsd:token ;
-    :hasText "Sådan väderleken är i juni sådan blir den i december '."@sv ;
+    :hasText "Sådan väderleken är i juni sådan blir den i december."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

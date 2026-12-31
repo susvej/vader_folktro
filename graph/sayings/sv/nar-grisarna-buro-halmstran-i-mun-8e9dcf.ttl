@@ -17,7 +17,8 @@
 saying:nar-grisarna-buro-halmstran-i-mun-8e9dcf
     a :Saying ;
     :hasID "nar-grisarna-buro-halmstran-i-mun-8e9dcf"^^xsd:token ;
-    :hasText "när grisarna buro halmstrån i mun betydde det oväder strax4 En försenad vårdag, ansågs som fjorton sagor försenad skörd."@sv ;
+    :hasText "när grisarna buro halmstrån i mun betydde det oväder strax. En försenad vårdag, ansågs som fjorton dagar försenad skörd."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:advent-ansags-motsvara-juni-manad-mycke-b2e47f
     a :Saying ;
     :hasID "advent-ansags-motsvara-juni-manad-mycke-b2e47f"^^xsd:token ;
-    :hasText "Advent ansågs motsvara Juni månad mycke rimfrost i Advent som föll av genom töväder beiydde regn mellan våren och slåttern alltså under Juni månad."@sv ;
+    :hasText "Advent ansågs motsvara Juni månad mycke rimfrost i Advent som föll av genom töväder betydde regn mellan våren och slåttern alltså under Juni månad."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

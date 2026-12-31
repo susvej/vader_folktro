@@ -17,7 +17,8 @@
 saying:en-bemarkelsedag-for-man-sade-att-492b43
     a :Saying ;
     :hasID "en-bemarkelsedag-for-man-sade-att-492b43"^^xsd:token ;
-    :hasText "en bemärkelsedag, för man sade att vinter, med snö, ' stark kyla vid Helgomäss betydde ett besvärligt år det-följande."@sv ;
+    :hasText "en bemärkelsedag, för man sade att vinter, med snö, stark kyla vid Helgomäss betydde ett besvärligt år det följande."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

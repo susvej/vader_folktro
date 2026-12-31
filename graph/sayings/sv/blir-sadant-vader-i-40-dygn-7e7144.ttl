@@ -17,7 +17,8 @@
 saying:blir-sadant-vader-i-40-dygn-7e7144
     a :Saying ;
     :hasID "blir-sadant-vader-i-40-dygn-7e7144"^^xsd:token ;
-    :hasText "blir sådant väder i 40 dygn, allså tidig sommar i motsadd, fall, sen sommar."@sv ;
+    :hasText "Om nätterna äro varma, mot Julius, Tiburtius, Markus blir sådant väder i 40 dygn, allså tidig sommar i motsadd fall, sen sommar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

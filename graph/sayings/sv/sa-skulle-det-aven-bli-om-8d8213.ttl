@@ -17,7 +17,8 @@
 saying:sa-skulle-det-aven-bli-om-8d8213
     a :Saying ;
     :hasID "sa-skulle-det-aven-bli-om-8d8213"^^xsd:token ;
-    :hasText "Så skulle det även bli om det regnade den 7 juli."@sv ;
+    :hasText "Om det regnade den 2 juli, så skulle det bli ett evinnerligt regnande hela sommaren. Så skulle det även bli om det regnade den 7 juli."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

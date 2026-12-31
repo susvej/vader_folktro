@@ -17,7 +17,8 @@
 saying:det-blir-nog-regn-i-morgon-23cd5b
     a :Saying ;
     :hasID "det-blir-nog-regn-i-morgon-23cd5b"^^xsd:token ;
-    :hasText "Det blir nog regn i morgon sade far för solen gömmer sig bakom molnen i kv 11."@sv ;
+    :hasText "Det blir nog regn i morgon sade far för solen gömmer sig bakom molnen i kväll [?]."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

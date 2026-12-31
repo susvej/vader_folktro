@@ -17,7 +17,8 @@
 saying:sa-blev-det-dalia-vinter-blitt-8f6e96
     a :Saying ;
     :hasID "sa-blev-det-dalia-vinter-blitt-8f6e96"^^xsd:token ;
-    :hasText "så blev det \"dåliä\" vinter (= blitt väder, utan snö) var dagen klar och vacker, blev det snö och köld."@sv ;
+    :hasText "Regnade det om kyndelsmässan (den 2 Feb.) så blev det \"dåliä\" vinter (= blitt väder, utan snö) var dagen klar och vacker, blev det snö och köld."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

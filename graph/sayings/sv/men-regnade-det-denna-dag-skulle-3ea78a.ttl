@@ -17,7 +17,9 @@
 saying:men-regnade-det-denna-dag-skulle-3ea78a
     a :Saying ;
     :hasID "men-regnade-det-denna-dag-skulle-3ea78a"^^xsd:token ;
-    :hasText "Men regnade det denna dag, skulle det bli regn hela:.månaden."@sv ;
+    :hasText "Men regnade det denna dag, skulle det bli regn hela månaden."@sv ;
+    :hasSayingComment "Dagen det gäller är Egidiusdagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

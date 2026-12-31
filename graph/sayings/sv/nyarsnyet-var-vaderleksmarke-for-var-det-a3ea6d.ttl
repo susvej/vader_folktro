@@ -17,7 +17,8 @@
 saying:nyarsnyet-var-vaderleksmarke-for-var-det-a3ea6d
     a :Saying ;
     :hasID "nyarsnyet-var-vaderleksmarke-for-var-det-a3ea6d"^^xsd:token ;
-    :hasText "Nyårsnyet var väderleksmärke, för, var det milt under tiden så höftade det efter 2 ny men var det ' vasst ' kallt blevo de andra likadana Samtl."@sv ;
+    :hasText "Nyårsnyet var väderleksmärke, för, var det milt under tiden så höftade det efter 2 ny men var det ' vasst ' kallt blevo de andra likadana."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:nar-sahalvskappan-blir-halv-av-sno-f4e9f1
     a :Saying ;
     :hasID "nar-sahalvskappan-blir-halv-av-sno-f4e9f1"^^xsd:token ;
-    :hasText "\" När såhalvskäppan blir halv av snö, dä.ä goa mark \" När rågharven ryker och kornharven dryper, dä ä goa mark \" (Därmed menas att om första tiden av våren är torr och slutet blir våt, så blir god skörd.)"@sv ;
+    :hasText "\" När såhalvskäppan blir halv av snö, dä ä goa mark \" När rågharven ryker och kornharven dryper, dä ä goa mark \" (Därmed menas att om första tiden av våren är torr och slutet blir våt, så blir god skörd.)"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

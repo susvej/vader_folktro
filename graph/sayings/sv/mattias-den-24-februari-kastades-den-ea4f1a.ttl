@@ -17,7 +17,8 @@
 saying:mattias-den-24-februari-kastades-den-ea4f1a
     a :Saying ;
     :hasID "mattias-den-24-februari-kastades-den-ea4f1a"^^xsd:token ;
-    :hasText "Mattias den 24 februari, kastades den heta stenen och sedan frätte det såväl _ under som ovan på isen och snön."@sv ;
+    :hasText "Mattias den 24 februari, kastades den heta stenen och sedan frätte det såväl under som ovan på isen och snön."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable false ;

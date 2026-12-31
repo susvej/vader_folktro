@@ -10,7 +10,7 @@
 # other motifs are not reviewed by a person.
 # Story 3.5: Gemini (gemini-3.8-flash) grouped the sayings that were in no group, dated or
 # not, into the motifs that say prov:wasAttributedTo agent:gemini, wrote their labels and
-# kinds, joined some sayings to Claude's motifs (522 links) and gave those motifs the
+# kinds, joined some sayings to Claude's motifs (506 links) and gave those motifs the
 # kinds they lacked (research/content-volume/digests/undated-motifs-*.jsonl).
 # Story 3.8: parent motifs (ids fam-*) gather motifs and sayings in no such motif that share
 # a broader idea; each child motif points to its parent with :broaderMotif, and the sayings
@@ -18,7 +18,7 @@
 # by the agent it is attributed to and approved by the owner
 # (research/content-volume/digests/parent-motifs-*.jsonl): 85 parents, 162 child
 # motifs, 835 sayings in a family.
-# 2316 motifs (1249 from groups, 982 by Gemini, 85 parents), 9872 :hasMotif links.
+# 2299 motifs (1239 from groups, 975 by Gemini, 85 parents), 9753 :hasMotif links.
 
 @prefix :            <https://example.org/vaderlore/> .
 @prefix saying:      <https://example.org/vaderlore/saying/> .
@@ -502,11 +502,6 @@ motif:aug-augusti-jarnnatterna-ger-frost
 motif:aug-augusti-mognar-september-skordar
     a :Motif ;
     rdfs:label "Augusti: augusti mognar, september skördar"@sv ;
-    :hasMotifKind motif-kind:image .
-
-motif:aug-augusti-natterna-mognar-saden
-    a :Motif ;
-    rdfs:label "Augusti: ljusa sensommarnätter mognar säden"@sv ;
     :hasMotifKind motif-kind:image .
 
 motif:aug-augusti-nordanvind-stadigt-vader
@@ -2104,11 +2099,6 @@ motif:host-dimmig-host-snorik-vinter
     rdfs:label "Hösten: dimmig höst ger snörik vinter"@sv ;
     :hasMotifKind motif-kind:prediction .
 
-motif:host-gron-nek-battre-an-frusen
-    a :Motif ;
-    rdfs:label "Hösten: bättre en grön nek än en frusen"@sv ;
-    :hasMotifKind motif-kind:advice .
-
 motif:host-hostnatten-ombytlig
     a :Motif ;
     rdfs:label "Hösten: höstnatten är ombytlig"@sv ;
@@ -2203,11 +2193,6 @@ motif:host-tistlar-vacker-host
     a :Motif ;
     rdfs:label "Hösten: många storhövdade tistlar bådar vacker höst"@sv ;
     :hasMotifKind motif-kind:prediction .
-
-motif:host-torr-skordevind
-    a :Motif ;
-    rdfs:label "Hösten: torr vind kommer vid skörden"@sv ;
-    :hasMotifKind motif-kind:image .
 
 motif:host-torr-varm-host-gott-ar
     a :Motif ;
@@ -5105,12 +5090,6 @@ motif:odat-asken-fore-eken-ger-torka-eken-fore-asken-ger-regn
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
-motif:odat-askmoln-kallas-hattar-eller-gubbar
-    a :Motif ;
-    rdfs:label "Åskmoln kallas hattar eller gubbar"@sv ;
-    :hasMotifKind motif-kind:image ;
-    prov:wasAttributedTo agent:gemini .
-
 motif:odat-asnan-nyser-eller-spetsar-oronen-badar-vaderomslag
     a :Motif ;
     rdfs:label "Åsnan nyser eller spetsar öronen bådar väderomslag"@sv ;
@@ -5426,12 +5405,6 @@ motif:odat-dagg-bildas-bara-i-vindstilla-och-lugnt-vader
 motif:odat-dagg-i-mars-vata-i-april-och-badadera-i-maj-ger-go
     a :Motif ;
     rdfs:label "Dagg i mars, väta i april och bådadera i maj ger gott bete och hö"@sv ;
-    :hasMotifKind motif-kind:prediction ;
-    prov:wasAttributedTo agent:gemini .
-
-motif:odat-daligt-vader-under-grodans-rykning-blomning-ger-da
-    a :Motif ;
-    rdfs:label "Dåligt väder under grödans rykning (blomning) ger dålig skörd"@sv ;
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
@@ -7121,12 +7094,6 @@ motif:odat-krakor-som-kraxar-badar-regn
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
-motif:odat-kroppsligt-obehag-eller-huvudvark-forebadar-aska
-    a :Motif ;
-    rdfs:label "Kroppsligt obehag eller huvudvärk förebådar åska"@sv ;
-    :hasMotifKind motif-kind:prediction ;
-    prov:wasAttributedTo agent:gemini .
-
 motif:odat-kvallsdimma-over-vatten-eller-angar-badar-en-vacke
     a :Motif ;
     rdfs:label "Kvällsdimma över vatten eller ängar bådar en vacker dag"@sv ;
@@ -8147,12 +8114,6 @@ motif:odat-nord-och-syd-ger-torka-ost-och-vast-ger-storm
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
-motif:odat-nordanvind-ar-gynnsam-vid-sadd
-    a :Motif ;
-    rdfs:label "Nordanvind är gynnsam vid sådd"@sv ;
-    :hasMotifKind motif-kind:advice ;
-    prov:wasAttributedTo agent:gemini .
-
 motif:odat-nordanvind-for-med-sig-sno
     a :Motif ;
     rdfs:label "Nordanvind för med sig snö"@sv ;
@@ -8427,12 +8388,6 @@ motif:odat-overksamma-spindlar-badar-regn
     a :Motif ;
     rdfs:label "Overksamma spindlar bådar regn"@sv ;
     :hasMotifKind motif-kind:prediction ;
-    prov:wasAttributedTo agent:gemini .
-
-motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm
-    a :Motif ;
-    rdfs:label "Övermogen och drösande säd bör skördas i dagg, dimma eller fuktigt väder"@sv ;
-    :hasMotifKind motif-kind:advice ;
     prov:wasAttributedTo agent:gemini .
 
 motif:odat-oxar-slickar-sig-mothars-badar-regn
@@ -8925,12 +8880,6 @@ motif:odat-regnets-bo
     a :Motif ;
     rdfs:label "Regnets bo"@sv ;
     :hasMotifKind motif-kind:image ;
-    prov:wasAttributedTo agent:gemini .
-
-motif:odat-regnigt-och-kallt-vader-fordrojer-sadens-mognad-oc
-    a :Motif ;
-    rdfs:label "Regnigt och kallt väder fördröjer sädens mognad och skörd"@sv ;
-    :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
 motif:odat-reumatisk-vark-badar-ovader
@@ -10601,12 +10550,6 @@ motif:odat-vatten-som-stiger-i-kallor-badar-regn
     :hasMotifKind motif-kind:prediction ;
     prov:wasAttributedTo agent:gemini .
 
-motif:odat-vid-frosthot-ar-det-sakrast-att-skara-saden-i-fort
-    a :Motif ;
-    rdfs:label "Vid frosthot är det säkrast att skära säden i förtid"@sv ;
-    :hasMotifKind motif-kind:advice ;
-    prov:wasAttributedTo agent:gemini .
-
 motif:odat-vid-gard-eller-halo-badar-nara-forestaende-ovader
     a :Motif ;
     rdfs:label "Vid gård eller halo bådar nära förestående oväder"@sv ;
@@ -10831,11 +10774,6 @@ motif:okt-birgitta-brittsommar
     rdfs:label "Birgitta: brittsommar, milt och vackert väder"@sv ;
     :hasMotifKind motif-kind:image .
 
-motif:okt-brittsommar
-    a :Motif ;
-    rdfs:label "Oktober: vackert soligt väder i oktober kallas brittsommar"@sv ;
-    :hasMotifKind motif-kind:image .
-
 motif:okt-calixtus-torr-blasig-dalig-skord
     a :Motif ;
     rdfs:label "Calixtus: torr och blåsig dag ger dåligt år, regnig och stilla ger god skörd"@sv ;
@@ -10920,11 +10858,6 @@ motif:okt-hedvig-teresas-sommar
     a :Motif ;
     rdfs:label "Teresa: Teresas sommar, några vackra dagar"@sv ;
     :hasMotifKind motif-kind:image .
-
-motif:okt-hoststorm-i-oktober
-    a :Motif ;
-    rdfs:label "Oktober: en höststorm kommer i oktober"@sv ;
-    :hasMotifKind motif-kind:prediction .
 
 motif:okt-lovet-sitter-kvar-kall-vinter
     a :Motif ;
@@ -11861,35 +11794,15 @@ motif:sommar-ekapplen-torra-torr-sommar
     rdfs:label "Sommaren: torra ekäpplen ger torr sommar"@sv ;
     :hasMotifKind motif-kind:prediction .
 
-motif:sommar-hetta-ragblomning-mjoldryga
-    a :Motif ;
-    rdfs:label "Sommaren: hetta vid rågens blomning ger mjöldryga"@sv ;
-    :hasMotifKind motif-kind:prediction .
-
 motif:sommar-ingen-dagg-regn
     a :Motif ;
     rdfs:label "Sommaren: ingen dagg på morgonen ger regn, riklig dagg vackert väder"@sv ;
-    :hasMotifKind motif-kind:prediction .
-
-motif:sommar-jarnnatter-frost-rag
-    a :Motif ;
-    rdfs:label "Sommaren: järnnätterna ger frost när rågen går i ax"@sv ;
     :hasMotifKind motif-kind:prediction .
 
 motif:sommar-kall-sommar-full-lada
     a :Motif ;
     rdfs:label "Sommaren: kall sommar ger varm och full lada"@sv ;
     :hasMotifKind motif-kind:prediction .
-
-motif:sommar-kornblixt-avlagset-askvader
-    a :Motif ;
-    rdfs:label "Sommaren: kornblixten är ett avlägset åskväder"@sv ;
-    :hasMotifKind motif-kind:image .
-
-motif:sommar-kornblixt-inte-aska
-    a :Motif ;
-    rdfs:label "Sommaren: kornblixten är inte åska"@sv ;
-    :hasMotifKind motif-kind:image .
 
 motif:sommar-kornblixt-mognar-saden
     a :Motif ;
@@ -11924,11 +11837,6 @@ motif:sommar-mycket-blommor-regnsommar
 motif:sommar-ostanvind-ihallande-regn
     a :Motif ;
     rdfs:label "Sommaren: ihållande ostlig vind ger regn"@sv ;
-    :hasMotifKind motif-kind:prediction .
-
-motif:sommar-ovader-ragblomning-skadar
-    a :Motif ;
-    rdfs:label "Sommaren: dåligt väder när rågen blommar skadar axen"@sv ;
     :hasMotifKind motif-kind:prediction .
 
 motif:sommar-regn-i-skordetid-skadligt
@@ -12886,7 +12794,6 @@ saying:010-sadant-vadret-var-hela-november-75463b :hasMotif motif:odat-genvader-
 saying:0u1sparven-gulspinken-nar-den-kommer-fram-a30347 :hasMotif motif:vinter-smafaglar-vid-husen-ger-sno .
 saying:1-8-petri-fang-regnar-det-cab3ed :hasMotif motif:aug-petri-fangelse-regn-varar-lange .
 saying:1-den-forsta-ar-waren-dragz-164c44 :hasMotif motif:feb-petter-katt-varen-till-urban .
-saying:1-latter-vi-bara-saa-sta-29340a :hasMotif motif:okt-hoststorm-i-oktober .
 saying:148-slow-and-steady-fall-in-8be0b7 :hasMotif motif:odat-langsamt-och-stadigt-fall-i-barometern-badar-regn .
 saying:15-8-varfrudag-marie-himmelsfard-lugnt-4f9967 :hasMotif motif:aug-varfrudag-klart-ger-gott-ar .
 saying:19-juli-ville-det-garna-skvatta-2166c0 :hasMotif motif:jul-fruntimmersveckan-ar-regnig .
@@ -13552,7 +13459,6 @@ saying:annee-seiche-n-apovrit-son-maistre-b6f905 :hasMotif motif:ovrigt-aret-tor
 saying:annee-venteuse-annee-fruiteuse-calvados-bd4f5d :hasMotif motif:odat-blasigt-ar-ger-rikligt-med-frukt .
 saying:annee-venteuse-annee-pommeuse-a76a8b :hasMotif motif:odat-blasigt-ar-ger-rikligt-med-frukt .
 saying:anno-di-neve-anno-di-bene-a80337 :hasMotif motif:ovrigt-aret-snoar-gott-ar .
-saying:anser-man-det-ar-fara-for-d2d3e6 :hasMotif motif:odat-vid-frosthot-ar-det-sakrast-att-skara-saden-i-fort .
 saying:ants-are-very-busy-gnats-bite-374f08 :hasMotif motif:odat-mygg-som-biter-badar-regn .
 saying:ants-withdraw-into-their-nests-and-419b39 :hasMotif motif:odat-nar-myrorna-bar-pa-sina-agg-vantas-ovader .
 saying:apres-la-saint-urbain-plus-ne-1899f7 :hasMotif motif:maj-urbanus-ingen-frost-efter .
@@ -13636,7 +13542,6 @@ saying:ar-det-klart-tidigt-pa-morgonen-b8014f :hasMotif motif:mar-varfru-klar-da
 saying:ar-det-klart-vader-pa-palmsondagen-483adc :hasMotif motif:rorlig-palmsondagen-klar-torr-fin-sommar .
 saying:ar-det-mycket-spindelvav-pa-buskarna-bf4c55 :hasMotif motif:host-spindelvav-vackert-vader .
 saying:ar-det-ny-noltant-blir-det-7c6feb :hasMotif motif:odat-nymane-langt-i-norr-badar-kyla .
-saying:ar-det-ragnigt-vader-under-ragblommningen-4b87e7 :hasMotif motif:sommar-ovader-ragblomning-skadar .
 saying:ar-det-rimfrost-fjarde-veckan-fore-e85a53 :hasMotif motif:vinter-rimfrost-i-advent-god-skord .
 saying:ar-det-rimfrost-om-jul-och-4cdde5 :hasMotif motif:dec-december-rimfrost-fore-jul-regn-midsommar .
 saying:ar-det-rusk-i-senare-halvan-c702de :hasMotif motif:rorlig-advent-ruskig-vat-gott-ar .
@@ -13730,9 +13635,6 @@ saying:aro-ollonen-manga-och-tidigt-komna-f53a33 :hasMotif motif:sep-mickelsmass
 saying:aro-skyarna-smaknottriga-hvita-och-hoga-44d742 :hasMotif motif:odat-latta-ulliga-moln-badar-vackert-vader .
 saying:arras-gorri-de-castilla-calentar-te-d7a757 :hasMotif motif:odat-aftonrodnad-ger-vackert-vader .
 saying:arsol-garu-og-sky-undir-ollstorregn-e71183 :hasMotif motif:odat-morka-och-tunga-moln-om-morgonen-badar-nordanstorm .
-saying:arter-borde-sas-i-sunnanvader-halst-e4ae9e :hasMotif motif:var-varen-arter-i-sunnanvind .
-saying:arter-i-fiskarveckan-fiskarnas-stjarnbild-i-3f0dc1 :hasMotif motif:var-varen-arter-i-sunnanvind .
-saying:arter-skulle-sas-i-nedan-vid-ee8980 :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:arterna-skulle-sas-den-19-maj-14fbcd :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:artor-skulle-sas-vid-nolavar-daedce :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:as-a-rule-the-barometer-is-484e14 :hasMotif motif:odat-hog-eller-stigande-barometer-och-klart-vader-foreb .
@@ -13883,12 +13785,10 @@ saying:aven-da-korpen-lat-hora-sin-cc75ff :hasMotif motif:odat-korpen-forebadar-
 saying:aven-da-skorstensroken-slar-ned-ar-5ea865 :hasMotif motif:odat-rok-som-slar-ner-mot-marken-badar-regn-eller-ovade .
 saying:aven-da-skorstensroken-slar-ned-ar-5ea865 :hasMotif motif:odat-rok-som-stiger-ger-vackert-vader-rok-som-slar-ner .
 saying:aven-da-skorstensroken-slar-ned-ar-5ea865 :hasMotif motif:odat-rok-som-stiger-rakt-upp-badar-vackert-vader .
-saying:aven-horde-jag-sagas-att-vid-b5e061 :hasMotif motif:aug-augusti-natterna-mognar-saden .
 saying:aven-tecknen-hade-sin-betydelse-t-13d29d :hasMotif motif:rorlig-sondag-regn-i-oppen-bok-hela-veckan .
 saying:avendrod-mackt-wedder-god-4c423f :hasMotif motif:odat-aftonrodnad-ger-vackert-vader .
 saying:avff-liechtmess-schaner-schein-der-sonnen-ecfe7c :hasMotif motif:kyndelsmass-sol-ger-gott-lin .
 saying:avff-s-georg-vnd-marci-gut-71f4a1 :hasMotif motif:apr-georg-goran-och-markus-elaka-dagar .
-saying:avmejande-af-saden-nar-den-spildes-4a6d0a :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:avril-a-trente-jours-s-il-b8579f :hasMotif motif:apr-april-trettio-dagar-regn-skadar-ej .
 saying:avril-al-na-trenta-sel-ne-8085e8 :hasMotif motif:apr-april-trettio-dagar-regn-skadar-ej .
 saying:avril-entrant-comme-un-agneau-s-abea04 :hasMotif motif:odat-april-kommer-in-som-ett-lamm-och-gar-ut-som-ett-le .
@@ -13905,7 +13805,6 @@ saying:badar-regn-nar-solen-drar-vatten-6e2be2 :hasMotif motif:odat-solen-drar-v
 saying:banns-of-gehannestak-gitt-raa-da-562fa4 :hasMotif motif:jun-midsommar-regn-varar-lange .
 saying:baptistae-fuerit-quum-lux-pluviosa-johannis-93c10a :hasMotif motif:jun-midsommar-regn-skadar-skorden .
 saying:bar-asparna-rikligt-med-palmer-pa-e115c4 :hasMotif motif:var-varen-rika-knoppar-gott-ar .
-saying:bara-sjalva-atmosfaren-fore-ett-askvader-b02b0d :hasMotif motif:sommar-kvav-hetta-aska .
 saying:barbara-baut-die-brucken-sara-5-bc37bc :hasMotif motif:dec-barbara-bygger-isbroar .
 saying:barbara-bruht-sara-hartet-und-nikola-a83f86 :hasMotif motif:dec-barbara-bygger-isbroar .
 saying:barbara-makes-bridges-of-ice-sara-7ce6ef :hasMotif motif:dec-barbara-bygger-isbroar .
@@ -13943,7 +13842,6 @@ saying:bed-om-regn-fore-midsommar-efterat-633e22 :hasMotif motif:jun-midsommar-b
 saying:bees-early-at-work-will-not-cd0d2e :hasMotif motif:odat-bin-som-borjar-arbeta-tidigt-arbetar-inte-hela-dag .
 saying:bees-early-at-work-will-not-e426c0 :hasMotif motif:odat-bin-som-borjar-arbeta-tidigt-arbetar-inte-hela-dag .
 saying:bees-returning-hastily-and-in-large-dcd356 :hasMotif motif:odat-nar-bina-haller-sig-nara-kupan-eller-vander-hem-bl .
-saying:befarades-frost-var-det-battre-att-538162 :hasMotif motif:odat-vid-frosthot-ar-det-sakrast-att-skara-saden-i-fort .
 saying:before-heavy-rains-the-birds-whose-fcd79e :hasMotif motif:fam-vattenfaglar-bygger-boet-hogre-infor-oversvamning .
 saying:before-rain-glow-worms-numerous-clear-c23400 :hasMotif motif:odat-lysande-lysmaskar-badar-regn-och-fukt .
 saying:before-rain-the-leaves-of-the-7bcaf3 :hasMotif motif:odat-lovens-undersida-vands-upp-fore-regn-och-storm .
@@ -13976,7 +13874,6 @@ saying:bengt-bestammer-varens-vaderlek-4c17eb :hasMotif motif:mar-bengt-som-vadr
 saying:bengt-med-oket-bengt-med-plogen-d6aecd :hasMotif motif:mar-bengt-varbruket-borjar .
 saying:bennt-kom-till-gertrud-att-fria-732802 :hasMotif motif:mar-gertrud-storm-mellan-gertrud-och-bengt .
 saying:bergamesque-sheep-bleat-in-a-deep-49ee73 :hasMotif motif:odat-far-som-braker-badar-sno .
-saying:beroende-av-vadret-ar-jag-pgr-f4bd13 :hasMotif motif:odat-reumatisk-vark-badar-ovader .
 saying:berries-in-the-hedges-often-forebode-8ec51a :hasMotif motif:vinter-rik-fruktsattning-ger-strang-vinter .
 saying:bertelsmisse-24de-august-eller-bartolomaeus-dag-433065 :hasMotif motif:aug-bartelsmassa-storm-slar-ned-saden .
 saying:beschrankt-sich-die-wetterwechselnde-eigenschaft-025c6a :hasMotif motif:odat-skottar-under-skottar-slar-vadret-alltid-om-pa-fre .
@@ -14033,7 +13930,6 @@ saying:blasser-mond-bringt-regen-rother-wind-2a50bf :hasMotif motif:odat-vit-ell
 saying:blast-der-wind-am-stephanitag-recht-94e4f1 :hasMotif motif:dec-staffan-blast-daligt-vin .
 saying:blef-det-mycket-sno-sa-blef-4e2cc6 :hasMotif motif:apr-april-sno-ar-godsel .
 saying:blef-det-storm-pa-mattiasdagen-brot-c5c92d :hasMotif motif:feb-mattias-storm-bryter-isen .
-saying:blef-sad-ofvermogen-mejades-den-gerna-71e41d :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:bleibt-der-april-recht-sonnig-warm-f7b904 :hasMotif motif:apr-april-klar-torr-gott-ar .
 saying:bleibt-der-winter-zu-fern-nachwintert-402410 :hasMotif motif:vinter-mild-forvinter-hard-eftervinter .
 saying:bleibt-vor-martin-schnee-schon-liegen-c9dca3 :hasMotif motif:nov-marten-frost-fore-marten-mild-vinter .
@@ -14076,25 +13972,21 @@ saying:blir-spiseln-rod-blir-det-lenvader-8c4017 :hasMotif motif:odat-rod-eldsta
 saying:blitzen-im-westen-regen-nachher-18fb95 :hasMotif motif:odat-blixt-i-vaster-badar-regn .
 saying:bliver-frost-midsommarnatten-da-far-kronan-4f2afd :hasMotif motif:jun-midsommar-frost-ingen-groda .
 saying:blodiglar-halla-sig-emot-vackert-vader-2fa007 :hasMotif motif:odat-blodigeln-soker-sig-uppat-i-karlet-fore-regn-eller .
-saying:blott-i-det-fall-att-havren-cda184 :hasMotif motif:sep-september-torkvind-for-saden .
 saying:blue-fish-pike-and-other-fish-b1d91c :hasMotif motif:odat-fiskar-hoppar-at-det-hall-vinden-eller-stormen-kom .
 saying:bluht-im-juni-der-stock-im-b031fc :hasMotif motif:jun-juni-vinet-blommar-fullmane .
 saying:boa-de-wint-hiarka14emt-van-karfridach-543c2f :hasMotif motif:rorlig-langfredagen-vinden-till-pask-kvartal .
 saying:boj-sie-w-styczniu-wiosny-bo-469e4a :hasMotif motif:jan-januari-mild-kall-var .
 saying:bon-aqua-de-febrar-empieniss-el-84f0fb :hasMotif motif:feb-regn-fyller-ladorna .
 saying:boneskrikan-notvackan-kommer-fram-till-husen-15234d :hasMotif motif:fam-faglar-nar-de-soker-sig-fram-till-husen-badar-det .
-saying:bonorna-skulle-inte-sas-forr-an-87f79b :hasMotif motif:jun-juni-jarnnatter-frost .
 saying:bonsondagen-om-det-regna-denna-dag-b3c77f :hasMotif motif:rorlig-bonsondagen-regn-skadligt .
 saying:borjar-det-regna-tidigt-pa-morgonen-6b9120 :hasMotif motif:odat-regn-som-borjar-tidigt-pa-morgonen-upphor-vid-midd .
 saying:botolfsregn-ger-skord-som-ar-battre-e5f9cb :hasMotif motif:jun-botolf-regn-ger-skord .
 saying:bourbes-en-may-espies-en-aoust-1817e2 :hasMotif motif:maj-lera-i-maj-ax-i-augusti .
 saying:bourgeon-qui-pousse-en-avril-met-6e41db :hasMotif motif:apr-april-vinskott-lite-vin .
 saying:boze-narodzenie-biae-wielkanoc-zielona-boze-3ed7ca :hasMotif motif:dec-jul-gron-jul-vit-pask .
-saying:bra-att-skorda-kornet-vid-daggig-934329 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:brachmonat-warm-na-kuhl-und-trocken-cc7010 :hasMotif motif:jun-juni-lagom-ger-overflod .
 saying:brachmond-juni-nass-leert-scheuer-und-cbcce2 :hasMotif motif:jun-juni-for-vat-tommer-ladan .
 saying:brasch-la14sent-segnal-de-vent-b8046e :hasMotif motif:odat-eld-eller-glod-som-brinner-hetare-eller-klarare-fo .
-saying:bratt-var-det-att-fa-in-390ca1 :hasMotif motif:jul-fruntimmersveckan-ar-regnig .
 saying:breast-bone-of-goose-dark-coloured-95e8ff :hasMotif motif:odat-gasbrostben-morkt-eller-rodflackigt-ben-badar-kall .
 saying:brebis-qui-paroissent-es-cieux-font-2bf0a0 :hasMotif motif:odat-lammullsmoln-far-pa-himlen-badar-regn-eller-vind .
 saying:brick-walls-become-damp-before-a-28099f :hasMotif motif:odat-fuktiga-vaggar-badar-regn .
@@ -14110,7 +14002,6 @@ saying:bringt-maria-reinigung-sonnenschein-wird-die-662d71 :hasMotif motif:kynde
 saying:bringt-sanct-gorgon-regen-folgt-ein-8cdafb :hasMotif motif:sep-augusta-regn-dalig-host .
 saying:brisk-winds-from-the-south-for-24ad9a :hasMotif motif:odat-friska-sydliga-vindar-i-flera-dagar-forebadar-nord .
 saying:britmassa-skulle-det-vara-vackert-vader-ca4e08 :hasMotif motif:okt-birgitta-brittsommar .
-saying:brittsommar-kallades-tiden-fran-7-oktober-6bbae3 :hasMotif motif:okt-brittsommar .
 saying:brostbenet-i-marten-gas-ar-brunt-55fafa :hasMotif motif:nov-marten-gasbenet-brunt-sno-vitt-kold .
 saying:brouillard-dans-la-vallae-bonhomme-va-797da4 :hasMotif motif:odat-dimma-pa-bergstoppar-badar-regn .
 saying:brouillard-dans-le-croissant-c-est-3c0fb8 :hasMotif motif:odat-dimma-vid-tilltagande-mane-badar-vackert-vader .
@@ -14296,7 +14187,6 @@ saying:czeste-w-maju-grzmoty-rozpraszaja-chopom-4cbbc7 :hasMotif motif:maj-aska-
 saying:czym-gebiej-na-jesien-waza-pedraki-c79883 :hasMotif motif:odat-djur-som-graver-djupt-eller-kastar-upp-hogt-om-hos .
 saying:d-er-best-hava-vinter-naar-8f32a8 :hasMotif motif:vinter-vinter-nar-vinter-ska-vara .
 saying:d-er-godt-aa-hava-vetter-2598b5 :hasMotif motif:vinter-vinter-nar-vinter-ska-vara .
-saying:d-v-s-havre-i-solsken-399642 :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:da-arken-star-i-nvso-och-bf66c9 :hasMotif motif:odat-skeppsformade-moln-arken-forebadar-regn-eller-tork .
 saying:da-bad-bannt-om-ovader-och-7ab826 :hasMotif motif:mar-gertrud-storm-mellan-gertrud-och-bengt .
 saying:da-blev-det-regn-lika-manga-b827bb :hasMotif motif:dec-december-rimfrost-fore-jul-regn-midsommar .
@@ -14324,7 +14214,6 @@ saying:da-kastade-han-den-heta-stenen-ce2501 :hasMotif motif:feb-petter-katt-var
 saying:da-katten-sover-pa-hjarnan-blir-8308c8 :hasMotif motif:odat-katten-sover-pa-huvudet-badar-regn-eller-ovader .
 saying:da-katten-tvattar-sig-sa-kommer-695036 :hasMotif motif:odat-vinden-ska-blasa-fran-det-hall-katten-vander-sig-n .
 saying:da-kommt-der-februar-der-uns-8b4fe6 :hasMotif motif:odat-februari-ar-farlig-for-herden-och-faren .
-saying:da-korn-blixten-lyste-om-ostarna-b33b67 :hasMotif motif:sommar-kornblixt-mognar-saden .
 saying:da-lommen-skriker-i-sjon-blir-79aa5e :hasMotif motif:odat-nar-lommen-skriker-blir-det-regn .
 saying:da-man-am-rhein-auf-ein-19dcac :hasMotif motif:rorlig-pingst-smultron-gott-vinar .
 saying:da-man-hittar-en-marie-nyckelpiga-2a5810 :hasMotif motif:odat-nyckelpiga-som-flyger-badar-vackert-vader .
@@ -14355,7 +14244,6 @@ saying:da-svanar-och-gragass-om-varen-ec8e1c :hasMotif motif:var-varen-flyttfagl
 saying:da-tajla-spillkrakan-tviar-u-spyttar-db2c07 :hasMotif motif:odat-spillkrakan-skriker-fore-regn .
 saying:da-tuppen-galer-mitt-pa-natten-e29576 :hasMotif motif:odat-tuppen-gal-i-otid-eller-om-natten-badar-vaderomsla .
 saying:da-vaderleken-var-sadan-att-vaxtlighet-b245f2 :hasMotif motif:mar-marsgrodor-blir-aldrig-nagot .
-saying:da-varande-skorde-mannen-sade-det-fc85aa :hasMotif motif:host-gron-nek-battre-an-frusen .
 saying:da-wenn-es-am-pfingstmontage-regnet-ed7453 :hasMotif motif:rorlig-pingst-regn-sju-sondagar .
 saying:da14rrer-april-stellt-die-ma14hle-still-2dd07b :hasMotif motif:apr-april-torr-skadar-regn-ger-skord .
 saying:dagarna-efter-jul-spaddes-vader-for-a6e29a :hasMotif motif:dec-jul-tolv-dagar-visar-tolv-manader .
@@ -14411,10 +14299,8 @@ saying:de-e-bra-nar-de-ar-2b4386 :hasMotif motif:odat-korsmassan-3-maj-kallt-vad
 saying:de-eerste-dag-zegt-niets-de-73e950 :hasMotif motif:odat-forsta-dagen-sager-inget-de-foljande-dagarna-besta .
 saying:de-eerste-en-de-laatste-koude-583bc8 :hasMotif motif:odat-den-forsta-och-sista-frosten-eller-kylan-ar-varst .
 saying:de-galli-hocket-ufem-stei-wenn-d1ad43 :hasMotif motif:okt-gallus-allt-inbargat .
-saying:de-gamla-folket-pasta-att-artsattningen-84c923 :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:de-gamle-brukade-ha-det-till-3a4af9 :hasMotif motif:jan-trettondag-stjarnklar-natt-gott-ar .
 saying:de-gamle-brukade-saga-att-om-ba5aee :hasMotif motif:odat-solen-skiner-sa-lange-att-man-hinner-sadla-en-hast .
-saying:de-gamle-sade-att-da-de-ec0843 :hasMotif motif:sommar-jarnnatter-frost-rag .
 saying:de-gamle-sade-att-om-det-fae99e :hasMotif motif:kyndelsmass-takdropp .
 saying:de-gamle-sade-att-om-det-fae99e :hasMotif motif:kyndelsmass-vata-ger-tidig-var .
 saying:de-gamle-sade-att-om-goken-a4683b :hasMotif motif:var-varen-gok-bar-kvist-daligt-ar .
@@ -14435,7 +14321,6 @@ saying:de-mart-rohrt-de-stert-c41dbb :hasMotif motif:mar-mars-viftar-pa-svansen 
 saying:de-mei-of-lente-koel-en-d46390 :hasMotif motif:maj-sval-maj-fyller-ladorna .
 saying:de-merz-is-der-lammer-scherz-713916 :hasMotif motif:mar-lammens-skamt .
 saying:de-mist-heeft-vorst-in-de-040c48 :hasMotif motif:vinter-dimma-ger-frost .
-saying:de-namnda-jarnnatterna-medforde-forr-alltid-ba60b5 :hasMotif motif:sommar-jarnnatter-frost-rag .
 saying:de-sa-la-inte-gasten-med-55a798 :hasMotif motif:odat-gast-eller-gengangare-ropar-fore-ovader .
 saying:de-sag-pa-arka-det-ar-9c22f6 :hasMotif motif:odat-noaks-ark-i-norr-och-soder-ger-torrt-eller-vackert .
 saying:de-saint-paul-la-claire-journee-d2fc20 :hasMotif motif:jan-palsmass-blast-ger-krig .
@@ -14446,7 +14331,6 @@ saying:de-saint-paul-lou-beau-temps-e6aca2 :hasMotif motif:jun-petrus-vackert-go
 saying:de-schaapkens-in-de-lucht-zijn-69a649 :hasMotif motif:odat-lammullsmoln-far-pa-himlen-badar-regn-eller-vind .
 saying:de-sen-laourens-a-nostro-damo-800d5d :hasMotif motif:aug-larsmass-regn-annu-i-tid .
 saying:de-sik-wahrt-vor-marzens-sunn-b66558 :hasMotif motif:mar-akta-marssol-och-aprilvind .
-saying:de-sjuksomar-som-forekommit-pa-seden-118712 :hasMotif motif:sommar-ovader-ragblomning-skadar .
 saying:de-skulle-ha-foder-inne-till-11ca85 :hasMotif motif:maj-korsmassa-alltid-ovader .
 saying:de-sneeuw-is-goed-als-ze-5128ef :hasMotif motif:host-sno-i-ratt-tid-fruktbart-ar .
 saying:de-spadde-den-narmaste-vaderleken-efter-d7b7af :hasMotif motif:odat-vadret-kring-nymanen-bestar-hela-manaden-eller-til .
@@ -14455,7 +14339,6 @@ saying:de-sunne-geiht-under-den-huddick-d072eb :hasMotif motif:odat-solen-gar-ne
 saying:de-sunne-geit-in-n-swalk-2f65a6 :hasMotif motif:odat-solen-gar-ner-i-moln-badar-regn .
 saying:de-sunne-het-noch-keinen-bueren-51391a :hasMotif motif:odat-solen-har-aldrig-skinit-en-bonde-ut-ur-landet .
 saying:de-svarta-sniglarna-kommer-fram-inemot-d635d9 :hasMotif motif:sommar-djur-kryper-fram-regn .
-saying:de-sydvastliga-torra-vindar-som-bruka-10d6ac :hasMotif motif:host-torr-skordevind .
 saying:de-tre-sista-dagarna-i-april-142558 :hasMotif motif:apr-ture-naddar-sista-och-forsta-dagarna .
 saying:de-trodde-det-bada-styggt-vader-63c617 :hasMotif motif:odat-gast-eller-gengangare-ropar-fore-ovader .
 saying:de-vackert-tros-det-bli-bra-5b9f57 :hasMotif motif:feb-ansgarius-klart-fruktbart-ar .
@@ -14504,7 +14387,6 @@ saying:den-andra-i-ordningen-ar-margaretha-3227c8 :hasMotif motif:jul-margareta-
 saying:den-andra-jannuari-9-e-dag-bb2f5a :hasMotif motif:jan-abel-set-vadret-varar-nio-veckor .
 saying:den-andreas-sieht-man-lieber-da14rr-e167d8 :hasMotif motif:nov-anders-klar-torr-gott-ar .
 saying:den-blast-som-borjar-om-dagen-894edf :hasMotif motif:odat-vind-som-borjar-om-dagen-ar-starkare-och-varar-lan .
-saying:den-dar-s-k-brittsommaren-blir-49c6aa :hasMotif motif:okt-brittsommar .
 saying:den-fierde-tid-ar-vinteren-som-7b5903 :hasMotif motif:vinter-vintern-kall .
 saying:den-ganzen-april-hindurch-decke-dich-b0c9ee :hasMotif motif:apr-april-sla-inte-av-klader .
 saying:den-grona-hackspetten-vannsvallpan-lat-tillavent-819356 :hasMotif motif:odat-hackspettens-skrik-badar-regn-eller-ovader .
@@ -14704,14 +14586,12 @@ saying:des-mai-s-mitte-hat-fur-248e44 :hasMotif motif:maj-vinterns-svans-mitt-i-
 saying:des-neiges-et-un-bon-hiver-c8b8f6 :hasMotif motif:vinter-snorik-vinter-ger-gott-ar .
 saying:des-winters-schnee-zerrinnt-nicht-zum-5adacd :hasMotif motif:vinter-vintern-uteblir-aldrig .
 saying:dess-sommers-sol-man-sich-winterlich-5a3666 :hasMotif motif:sommar-sommaren-har-kalla-dagar .
-saying:dessa-411-blixstrar-trodde-man-ej-a43dbd :hasMotif motif:sommar-kornblixt-inte-aska .
 saying:deszcz-na-nawiedzenie-panny-potrwa-pewno-249822 :hasMotif motif:jul-mariebesok-regn-ger-langt-regn .
 saying:deszcz-na-pierwszym-maju-chyba-w-7cca99 :hasMotif motif:maj-filippus-regn-ger-fruktbart-ar .
 saying:deszcz-na-sw-jakobana-pszeniczke-pewna-f48c96 :hasMotif motif:jul-jakob-regn-skadar-saden .
 saying:deszcz-na-wita-zle-z-jeczmiony-480a38 :hasMotif motif:jun-vitus-regn-skadar-saden .
 saying:deszcz-swietego-jana-obiecuje-mokre-zniwa-0f06e4 :hasMotif motif:jun-midsommar-regn-vat-skordetid .
 saying:deszcz-we-zniwa-pacz-przy-obiedzie-ada30e :hasMotif motif:sommar-regn-i-skordetid-skadligt .
-saying:det-ansags-nyttigt-om-det-var-3a60c6 :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:det-ar-aldrig-bra-om-goken-39105d :hasMotif motif:var-varen-gok-bar-kvist-daligt-ar .
 saying:det-ar-bra-nar-det-ar-b23e02 :hasMotif motif:mar-varfru-frost-bada-natterna-skadar-inte .
 saying:det-ar-ett-gott-marke-om-8b63c9 :hasMotif motif:var-varen-kall-sadd-god-skord .
@@ -14728,7 +14608,6 @@ saying:det-blir-annat-vader-sa-pappa-ec6962 :hasMotif motif:odat-havsfrun-eller-
 saying:det-blir-nog-regn-i-morgon-23cd5b :hasMotif motif:odat-solen-gar-ner-i-moln-badar-regn .
 saying:det-blir-ondt-wader-nar-de-163ec3 :hasMotif motif:odat-gamla-katter-leker-badar-ovader .
 saying:det-blir-regn-nar-svalan-flyger-42cde4 :hasMotif motif:odat-svalor-som-flyger-lagt-badar-regn .
-saying:det-bruka-en-allt-saga-att-9e8d68 :hasMotif motif:host-gron-nek-battre-an-frusen .
 saying:det-brukade-bli-svart-vader-efter-42fd98 :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-ovader .
 saying:det-brukade-inte-sla-fel-utan-e09f8d :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-ovader .
 saying:det-brukar-ofta-omkring-den-10-ad2d64 :hasMotif motif:maj-vinterns-svans-mitt-i-maj .
@@ -14738,12 +14617,9 @@ saying:det-er-imod-haard-vinter-naar-4ba561 :hasMotif motif:vinter-ravar-skaller
 saying:det-fanns-ett-gammalt-rim-som-7bbb0b :hasMotif motif:nov-allhelgona-bestammer-vintern .
 saying:det-gor-ocksa-musvraken-nar-han-b0ab77 :hasMotif motif:host-orren-spelar-vatt-vader .
 saying:det-har-varit-den-flygande-hollandaren-cbf2d1 :hasMotif motif:odat-den-flygande-hollandaren-forebadar-hart-vader .
-saying:det-hette-en-ska-sau-raj-65e71f :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:det-kan-ej-bli-4-lordagar-b7d75d :hasMotif motif:odat-lordag-solen-skiner-sa-lange-att-man-hinner-torka .
-saying:det-klagades-allmant-att-akerna-inte-b678fc :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:det-lar-vara-olika-manga-ljusa-e4542e :hasMotif motif:host-vintergatan-snoig-mycken-sno .
 saying:det-mycket-askvader-under-sommaren-ty-0f713b :hasMotif motif:var-varen-forsta-askans-riktning .
-saying:det-namnda-ordstavet-betyder-alltsa-man-bff86d :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:det-nedan-som-kommer-efter-forsta-5e0ba6 :hasMotif motif:odat-i-kraknedanet-ska-man-tacka-hus-sa-att-vinden-inte .
 saying:det-ovadret-har-jag-haft-i-828a7f :hasMotif motif:odat-haft-ovadret-i-ryggen-eller-kroppen-lange .
 saying:det-ovadret-har-jag-haft-i-834b44 :hasMotif motif:odat-haft-ovadret-i-ryggen-eller-kroppen-lange .
@@ -14752,7 +14628,6 @@ saying:det-regner-om-petri-fang-sa-b2dc17 :hasMotif motif:aug-petri-fangelse-reg
 saying:det-roda-morgon-maln-som-loper-c7e153 :hasMotif motif:odat-aftonrodnad-ger-vackert-vader .
 saying:det-roda-morgon-maln-som-loper-c7e153 :hasMotif motif:odat-aftonrodnad-ger-vackert-vader-morgonrodnad-regn .
 saying:det-roda-morgon-maln-som-loper-c7e153 :hasMotif motif:odat-morgonrodnad-badar-regn-och-ovader .
-saying:det-sades-aven-har-att-det-5efa71 :hasMotif motif:sep-september-stormar-mitten .
 saying:det-skriket-efter-barnet-horde-vi-62a4d9 :hasMotif motif:odat-gasten-skriker-forebadar-vaderombyte .
 saying:det-skroar-danar-i-isen-4c0e6c :hasMotif motif:odat-dan-eller-skroande-i-isen-badar-kold .
 saying:det-skulle-alltid-vara-lite-ruskigt-121627 :hasMotif motif:rorlig-paskveckan-alltid-ruskigt .
@@ -14762,20 +14637,17 @@ saying:det-skulle-vara-mot-daligt-vader-0b8b1a :hasMotif motif:odat-gast-eller-g
 saying:det-skulle-vara-styggt-vader-med-d8245e :hasMotif motif:maj-korsmassa-alltid-ovader .
 saying:det-troddes-aven-att-nar-sjojungfru-cc33b9 :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-ovader .
 saying:det-troddes-aven-att-nar-sjojungfru-cc33b9 :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-vaderom .
-saying:det-troddes-vara-askvader-langt-utanfor-a5b89b :hasMotif motif:sommar-kornblixt-avlagset-askvader .
 saying:det-vader-det-ar-den-27-6fae18 :hasMotif motif:jul-sjusovare-regn-ger-sju-veckors-regn .
 saying:det-vader-som-ar-annandagpask-skall-8fb4b5 :hasMotif motif:rorlig-pask-vadret-till-pingst .
 saying:det-vader-som-var-pa-karl-2df179 :hasMotif motif:jan-karl-vadret-sju-veckor .
 saying:det-vader-vi-har-pa-fredan-3f7d4f :hasMotif motif:rorlig-fredag-som-fredag-sa-sondag .
 saying:det-vaderstrek-eller-den-vind-som-2418b2 :hasMotif motif:odat-vinden-fjarde-och-femte-dagen-efter-nymane-rader-h .
-saying:det-var-bra-att-sa-korn-df3e9c :hasMotif motif:odat-nordanvind-ar-gynnsam-vid-sadd .
 saying:det-var-en-allman-tro-har-79493c :hasMotif motif:odat-nar-lommen-skriker-blir-det-regn .
 saying:det-var-en-kand-sak-att-5cca7c :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-ovader .
 saying:det-var-en-viss-natt-pa-5b60fb :hasMotif motif:maj-frost-skadar-blom .
 saying:det-var-ett-gammalt-tal-att-95fe46 :hasMotif motif:maj-korsmassa-alltid-kallt .
 saying:det-var-inte-bra-om-det-05b002 :hasMotif motif:odat-sno-pa-otjalad-mark-skadar-ragen .
 saying:det-var-inte-bra-om-det-479c2f :hasMotif motif:dec-nyarsafton-blast-daligt-ar .
-saying:det-var-tid-att-sa-nar-09e773 :hasMotif motif:var-varen-sadesarlan-satid .
 saying:det-var-under-havreskorden-nagon-gang-30f47b :hasMotif motif:host-bjorntorka .
 saying:detsamma-galde-aven-om-nymanen-och-868c09 :hasMotif motif:rorlig-nyarsnyet-vadret-foljande-nyar .
 saying:detsamma-galler-om-man-hinner-sadla-d159b9 :hasMotif motif:jan-palsmass-sol-sadla-hast-gott-ar .
@@ -14881,7 +14753,6 @@ saying:dolphins-pursuing-one-another-in-calm-28832c :hasMotif motif:odat-delfine
 saying:dolphins-sporting-in-a-calm-sea-6b3680 :hasMotif motif:odat-delfiner-som-leker-i-stiltje-badar-vind-men-i-stor .
 saying:dom-gamle-trodde-att-om-istapparna-d9f2ef :hasMotif motif:rorlig-fastlagen-langa-istappar-langt-lin .
 saying:dom-sade-att-det-blef-regn-0813ae :hasMotif motif:odat-tappad-smorgas-eller-brod-med-smorsidan-eller-ovan .
-saying:dom-sprakade-ock-sade-gud-ska-56960d :hasMotif motif:okt-hoststorm-i-oktober .
 saying:domestic-fowls-dress-their-feathers-when-b2fd83 :hasMotif motif:odat-hons-som-putsar-fjadrarna-under-regn-badar-uppklar .
 saying:domherrar-och-talgoxar-nara-husen-badar-e61a7c :hasMotif motif:vinter-smafaglar-vid-husen-ger-sno .
 saying:domherren-badar-kold-och-oftast-afven-5d27ce :hasMotif motif:odat-domherren-badar-kold-och-sno .
@@ -14914,7 +14785,6 @@ saying:drei-nebel-machen-einen-regen-drei-9fa0f5 :hasMotif motif:odat-tre-dimmor
 saying:drei-nebel-machen-einen-regen-drei-9fa0f5 :hasMotif motif:odat-tre-dimmor-ger-regn-tre-regn-ger-oversvamning .
 saying:dreikonigsabend-hell-und-klar-verspricht-ein-a9c60d :hasMotif motif:jan-simeon-klar-sol-fruktbart-ar .
 saying:dricker-honan-denna-dag-i-takdroppet-7cad54 :hasMotif motif:feb-mattias-takdropp-god-var .
-saying:drojde-det-att-fa-saden-skuren-a8168c :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:drop-det-av-kyrktaket-pa-kyndelsmass-8da4a4 :hasMotif motif:kyndelsmass-takdropp .
 saying:drop-det-av-kyrktaket-pa-kyndelsmass-8da4a4 :hasMotif motif:kyndelsmass-to-ger-gott-ar .
 saying:drop-det-en-droppe-fran-kyrktaket-fddf36 :hasMotif motif:feb-petter-katt-takdropp-tidig-var .
@@ -15118,14 +14988,12 @@ saying:en-avril-s-il-tonne-c-e19691 :hasMotif motif:apr-april-aska-bador-gott-ar
 saying:en-bisvarm-i-maj-ar-likasa-8c81fc :hasMotif motif:maj-bisvarm-vard-ett-lass-ho .
 saying:en-brukade-ta-henne-pa-handen-486dae :hasMotif motif:odat-rim-till-gullhonan-att-flyga-och-spa-vackert-vader .
 saying:en-dag-efter-vilken-man-tog-a7d967 :hasMotif motif:feb-petter-katt-vackert-sa-tidigt .
-saying:en-del-pastod-att-kornblixten-harrorde-942604 :hasMotif motif:sommar-kornblixt-avlagset-askvader .
 saying:en-dolk-betydde-nederbord-var-den-bb9f74 :hasMotif motif:odat-flack-pa-vintergatans-norra-sida-badar-sno-pa-sodr .
 saying:en-ensam-skata-i-december-forkunnar-8490c8 :hasMotif motif:odat-en-ensam-skata-bebadar-daligt-vader .
 saying:en-feck-hore-gasten-mot-ane-f1a9ad :hasMotif motif:odat-gasten-skriker-forebadar-vaderombyte .
 saying:en-fevrier-s-il-grele-et-a69932 :hasMotif motif:feb-aska-gott-ar .
 saying:en-gron-jul-bringer-snehvid-paaske-08fa6c :hasMotif motif:dec-jul-gron-jul-vit-pask .
 saying:en-gron-jul-giver-en-fed-567ac6 :hasMotif motif:dec-jul-gron-jul-fet-kyrkogard .
-saying:en-gulaktig-farg-pa-sadeshalmen-badade-fb336f :hasMotif motif:host-gron-nek-battre-an-frusen .
 saying:en-hiver-au-lit-ou-aupres-5bbc2d :hasMotif motif:vinter-vid-elden-om-vintern .
 saying:en-hiver-comme-en-ete-jamais-f2db9c :hasMotif motif:rorlig-lordag-alltid-lite-sol .
 saying:en-kold-maj-giver-et-varmt-f1a02d :hasMotif motif:maj-sval-maj-fyller-ladorna .
@@ -15216,7 +15084,6 @@ saying:et-ward-nig-vor-sommer-bet-9b8d3a :hasMotif motif:rorlig-himmelsfard-somm
 saying:etoiles-plus-brillantes-que-de-coutume-13e5ac :hasMotif motif:odat-overdrivet-tindrande-stjarnor-badar-dagg-regn-elle .
 saying:ett-alldeles-sarskilt-gott-tecken-pa-ea3f58 :hasMotif motif:odat-domherren-badar-kold-och-sno .
 saying:ett-gammalt-marke-var-010-ocksa-2ab011 :hasMotif motif:mar-varfru-sno-pa-taken-ger-sno-pa-marken .
-saying:ett-godt-tecken-var-om-akern-fdf05e :hasMotif motif:var-varen-spindelvav-vackert-vader .
 saying:ett-gott-tecken-om-det-regnar-5ed6da :hasMotif motif:aug-petri-fangelse-regn-gott-tecken .
 saying:ett-gott-tecken-var-det-om-60535a :hasMotif motif:odat-manens-vassa-horn-badar-vackert-eller-torrt-vader .
 saying:ett-moln-i-vaster-tyder-pa-a818a8 :hasMotif motif:odat-molnbank-i-vaster-badar-regn .
@@ -15330,7 +15197,6 @@ saying:fevrier-fevriot-si-tu-geles-t-b62fe5 :hasMotif motif:feb-fryser-du-frys-i
 saying:fevrier-qui-donne-neige-bel-ete-7978b5 :hasMotif motif:feb-sno-vacker-sommar .
 saying:fick-de-en-gullhona-pa-sig-33a207 :hasMotif motif:odat-nyckelpiga-som-flyger-badar-vackert-vader .
 saying:fick-de-en-gullhona-pa-sig-33a207 :hasMotif motif:odat-rim-till-gullhonan-att-flyga-och-spa-vackert-vader .
-saying:fick-det-ej-skordas-utan-det-704fc0 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:field-larks-congregating-in-flocks-indicate-29e51d :hasMotif motif:fam-faglar-flockning-forebadar-kyla .
 saying:fierdenatt-det-ahr-skal-stoor-hunger-16a57a :hasMotif motif:dec-menlosa-storm-fjarde-natten-hunger .
 saying:fimta-dag-ef-fult-skin-veitir-4cda43 :hasMotif motif:dec-tomas-biskop-sol-vintersaden-trivs .
@@ -15409,7 +15275,6 @@ saying:for-alltid-kom-det-en-tid-c277a1 :hasMotif motif:okt-birgitta-brittsommar
 saying:for-anglers-in-spring-it-is-3f6d6c :hasMotif motif:var-varen-ensam-skata-otur .
 saying:for-anglers-in-spring-it-is-997db5 :hasMotif motif:var-varen-ensam-skata-otur .
 saying:for-att-borja-vid-nyaret-sa-c01f9f :hasMotif motif:jan-abel-set-vadret-varar-nio-veckor .
-saying:for-att-ej-riskera-att-mycken-bf609a :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:for-att-kunna-veta-sommarens-beskaffenhet-546488 :hasMotif motif:sommar-mullox-ljus-torka-mork-regn .
 saying:for-att-ss-nar-nymane-och-46a7e2 :hasMotif motif:odat-manskifte-eller-ny-och-fullmane-medfor-vaderomslag .
 saying:for-ere-the-rising-winds-begin-711124 :hasMotif motif:odat-sus-i-skogen-och-ljud-fran-bergen-forebadar-vind .
@@ -15424,7 +15289,6 @@ saying:for-wheat-a-peck-of-dust-cf05d7 :hasMotif motif:mar-dammig-mars-ar-guld-v
 saying:for-when-they-to-the-north-40b287 :hasMotif motif:odat-ljud-som-hors-fran-norr-badar-klart-vader-fran-sod .
 saying:fore-en-kall-vinter-brukar-det-0c7b06 :hasMotif motif:vinter-vintergatan-ljus-strang-vinter .
 saying:fore-uppehallsvader-ar-manen-vit-fore-29d900 :hasMotif motif:odat-vit-eller-klar-mane-badar-vackert-vader .
-saying:forekomst-av-mjoldrygor-boxhorn-ansags-dock-0d4163 :hasMotif motif:sommar-hetta-ragblomning-mjoldryga .
 saying:forekomsten-av-spindelnat-pa-akern-var-757d8d :hasMotif motif:var-varen-spindelvav-vackert-vader .
 saying:forkunnar-har-for-bonden-varen-och-2fee75 :hasMotif motif:var-varen-flyttfaglar-bebadar-varen .
 saying:forr-i-varlden-hade-en-alltid-dd95e3 :hasMotif motif:odat-rimfrost-forebadar-regn .
@@ -15488,7 +15352,6 @@ saying:frost-year-fruit-year-2346fa :hasMotif motif:ovrigt-aret-frostar-god-skor
 saying:frost-year-good-year-snow-year-5da632 :hasMotif motif:ovrigt-aret-frostar-god-skord .
 saying:frost-year-good-year-snow-year-5da632 :hasMotif motif:ovrigt-aret-snoar-gott-ar .
 saying:frost-year-wheat-year-65d786 :hasMotif motif:ovrigt-aret-frostar-god-skord .
-saying:frosten-kunde-aven-ta-ragen-om-d32021 :hasMotif motif:sommar-jarnnatter-frost-rag .
 saying:frostjahr-getreidejahr-1cc916 :hasMotif motif:ovrigt-aret-frostar-god-skord .
 saying:frostjahr-kornjahr-1d0189 :hasMotif motif:vinter-kall-vinter-gott-ar .
 saying:froze-janiveer-leader-of-the-year-1a5fc6 :hasMotif motif:jan-januari-kall-gott-ar .
@@ -15785,7 +15648,6 @@ saying:haben-zu-lichtmess-die-ganse-nass-25129c :hasMotif motif:kyndelsmass-vata
 saying:habet-wohl-acht-auf-den-tag-16c1c0 :hasMotif motif:feb-ansgarius-klart-fruktbart-ar .
 saying:hackspatten-benamningar-hackspatt-ragnspatt-spil-57ab15 :hasMotif motif:odat-hackspettens-skrik-badar-regn-eller-ovader .
 saying:hackspetten-ansags-bada-regn-1e2171 :hasMotif motif:odat-hackspettens-skrik-badar-regn-eller-ovader .
-saying:hade-akern-fatt-sa-for-lange-f5e579 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:hade-manen-vid-nytandning-en-liggande-2a3096 :hasMotif motif:odat-manen-pa-rygg-eller-med-hornen-uppat-badar-torrt-e .
 saying:haf-frun-som-haller-pa-med-330c9a :hasMotif motif:odat-sjofrun-tvattar-byk-fore-ovader .
 saying:hagel-bringt-kei-tha14ri-aber-hie-3bd444 :hasMotif motif:odat-hagel-ger-ingen-allman-dyrtid-men-gor-den-drabbade .
@@ -15816,7 +15678,6 @@ saying:hardt-veder-stend-ikkje-lenge-paa-10a6f3 :hasMotif motif:odat-haftiga-ell
 saying:hark-from-the-little-village-below-635e20 :hasMotif motif:odat-infor-regn-vaxer-molnen-och-blir-storre-eller-tata .
 saying:hark-how-the-chairs-and-tables-daa173 :hasMotif motif:odat-mobler-som-knakar-badar-regn .
 saying:hark-i-hear-the-asses-bray-0b6360 :hasMotif motif:odat-asnan-skriar-badar-regn-eller-daligt-vader .
-saying:hassjan-bor-dock-vandas-sa-att-d7b135 :hasMotif motif:odat-sydlig-vind-ger-regn .
 saying:hasta-pasado-mayo-no-te-quites-6ea24c :hasMotif motif:maj-behall-rocken-maj-ut .
 saying:hat-aber-der-wind-von-aquilone-ad7d95 :hasMotif motif:dec-julnatt-nordanvind-gott-ar .
 saying:hat-aber-der-wind-von-aufgang-b5ce8e :hasMotif motif:dec-julnatt-ostanvind-boskap-dor .
@@ -15840,7 +15701,6 @@ saying:hats-zu-sankt-peter-nicht-gefroren-b67ddb :hasMotif motif:feb-petter-katt
 saying:haufige-gewitter-im-mai-zerstreuen-den-6206cd :hasMotif motif:maj-aska-ger-gott-ar .
 saying:haufiger-regen-im-januar-dungt-des-b5b415 :hasMotif motif:jan-januari-regn-godslar-kyrkogarden .
 saying:have-rivers-much-water-in-january-19ee4e :hasMotif motif:jan-januari-vat-lite-vin-torr-mycket .
-saying:havren-rinne-ure-rinner-ur-om-4cde99 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:havsfrua-har-de-talat-om-det-e86769 :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-ovader .
 saying:haze-and-western-sky-purple-indicate-9f1370 :hasMotif motif:odat-purpurfargad-vasterhimmel-eller-solnedgang-ger-vac .
 saying:hazy-and-smoky-atmosphere-indicates-rain-9a7447 :hasMotif motif:odat-lovens-undersida-vands-upp-fore-regn-och-storm .
@@ -15887,7 +15747,6 @@ saying:helle-metten-dunkle-scheuern-finstere-metten-98cc3f :hasMotif motif:dec-j
 saying:helle-weihnacht-schwere-garben-3f93e4 :hasMotif motif:dec-jul-ljus-jul-tunga-karvar .
 saying:heller-mondschein-im-april-d-h-939a75 :hasMotif motif:apr-april-klart-mansken-skadar-blom .
 saying:heller-morgen-hat-oft-truben-abend-5878dd :hasMotif motif:odat-alltfor-klar-morgon-badar-mulen-dag-eller-ovader .
-saying:helst-saddes-saden-i-torrt-och-13fa29 :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:hen-scarts-and-filly-tails-make-89c875 :hasMotif motif:odat-makrillmoln-och-stosvansar-manar-till-revade-segel .
 saying:her-er-kyndelmisse-knude-tilbage-endnu-aa024d :hasMotif motif:kyndelsmass-kallaste-tiden .
 saying:her-i-ejde-geck-dimma-ta-ea2126 :hasMotif motif:odat-dimma-skyddar-mot-frost .
@@ -15962,7 +15821,6 @@ saying:hundedagarne-hava-det-so-er-den-40c528 :hasMotif motif:sommar-torr-forst-
 saying:hundstage-hell-und-klar-zeigen-ein-6f8096 :hasMotif motif:jul-anatolius-klar-rotmanad-ger-gott-ar .
 saying:hur-daligt-vader-det-an-ar-a7d417 :hasMotif motif:odat-lordag-solen-skiner-sa-lange-att-man-hinner-torka .
 saying:hur-daligt-vader-det-an-ar-a7d417 :hasMotif motif:rorlig-lordag-alltid-lite-sol .
-saying:hur-man-langt-tillbaka-i-tiden-22b2bc :hasMotif motif:sommar-kornblixt-avlagset-askvader .
 saying:hurudan-sommarn-var-skulle-vintern-i-f0a613 :hasMotif motif:sommar-varm-sommar-kall-vinter .
 saying:hurudan-sommarn-var-skulle-vintern-i-f0a613 :hasMotif motif:sommar-vat-sommar-strang-vinter .
 saying:hvad-blosus-blasius-bratat-perpetua-forstor-74a133 :hasMotif motif:mar-perpetua-isen-blir-osaker .
@@ -15980,7 +15838,6 @@ saying:i-andra-sjoar-visar-sig-fore-d7b600 :hasMotif motif:odat-havsfrun-eller-s
 saying:i-augusti-fanns-det-vissa-natter-b75d5d :hasMotif motif:aug-augusti-jarnnatterna-ger-frost .
 saying:i-bjare-harad-sages-ocksa-att-28b9df :hasMotif motif:rorlig-paskdagen-solen-dansar .
 saying:i-bland-hande-det-att-en-04475b :hasMotif motif:odat-dimma-som-stiger-ger-regn .
-saying:i-bland-sager-min-kropp-eller-dc4212 :hasMotif motif:odat-kroppsligt-obehag-eller-huvudvark-forebadar-aska .
 saying:i-borjan-och-slutet-dryper-mars-6e75e7 :hasMotif motif:mar-gift-i-borjan-eller-slutet .
 saying:i-fru-karlssons-hem-i-morlanda-c95389 :hasMotif motif:odat-mobler-som-knakar-eller-knarrar-forebadar-nordanvi .
 saying:i-juni-manad-infaller-alltid-ett-21604f :hasMotif motif:jun-juni-jarnnatter-frost .
@@ -16733,14 +16590,9 @@ saying:ingen-loverdag-uden-sol-2-283-79f3a7 :hasMotif motif:rorlig-lordag-alltid
 saying:ingen-vecka-pa-hela-aret-ar-82cb0b :hasMotif motif:rorlig-lordag-alltid-lite-sol .
 saying:ingleichen-zeigen-spate-rosen-einen-schonen-cf934c :hasMotif motif:host-sena-blommor-mild-vinter .
 saying:injriad-an-marenriad-kem-eg-altidj-4f13df :hasMotif motif:odat-aftonrodnad-och-morgonrodnad-stammer-inte-overens .
-saying:innan-forsta-september-skars-dock-saden-75a1b5 :hasMotif motif:odat-vid-frosthot-ar-det-sakrast-att-skara-saden-i-fort .
 saying:innan-korsmasse-vecka-har-varit-far-358ddc :hasMotif motif:maj-korsmassa-inget-gott-vader-fore .
-saying:innan-man-sadde-nagon-sad-borde-5e31f8 :hasMotif motif:var-varen-varoxen-bebadar-varme .
 saying:innehaltender-marz-ist-gold-werth-55e0af :hasMotif motif:mar-kall-mars-ar-bra .
 saying:ins-reil-an-miarrensreil-kum-ek-04bee5 :hasMotif motif:odat-aftonrodnad-och-morgonrodnad-stammer-inte-overens .
-saying:insaddes-hofro-som-borjades-omkring-1860-b640fa :hasMotif motif:aug-augusti-jarnnatterna-ger-frost .
-saying:intraffade-av-vissa-orsaker-att-nagon-4436de :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
-saying:intraffade-det-saden-maste-sta-for-f85415 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:inverna-sut-dry-d-esta-bon-fdce73 :hasMotif motif:odat-torr-vinter-ger-god-frukt-om-sommaren .
 saying:is-january-wet-remains-empty-the-056235 :hasMotif motif:jan-januari-vat-lite-vin-torr-mycket .
 saying:is-s-naojar-ano-sturm-un-6c4ed0 :hasMotif motif:jan-nyar-klart-vader-fruktbart-ar .
@@ -16891,7 +16743,6 @@ saying:ja-sogar-in-sachsen-erst-am-b3f4b6 :hasMotif motif:apr-georg-storken-komm
 saying:jackdaws-are-unusually-clamorous-before-rain-181bdd :hasMotif motif:odat-kajans-skrik-badar-regn .
 saying:jacobi-klar-und-rein-wird-s-2ffb8a :hasMotif motif:jul-jakob-sol-ger-kall-vinter .
 saying:jag-har-for-mig-att-det-b00f25 :hasMotif motif:sep-september-vintergatan-visar-vintern .
-saying:jag-mar-inte-bra-fore-ett-f0397c :hasMotif motif:odat-kroppsligt-obehag-eller-huvudvark-forebadar-aska .
 saying:jahr-mit-schnee-jahr-mit-essen-a33bf5 :hasMotif motif:ovrigt-aret-snoar-gott-ar .
 saying:jak-ciepy-sw-jakob-tak-zimne-9b5a26 :hasMotif motif:jul-jakob-sol-ger-kall-vinter .
 saying:jak-dugo-zaby-przed-markiem-krzecza-7a6b9d :hasMotif motif:apr-markus-grodor-kvaker-tiger-efter .
@@ -16953,7 +16804,6 @@ saying:january-wet-no-wine-you-get-dcab92 :hasMotif motif:jan-januari-vat-lite-v
 saying:janvier-a-quatre-bonnets-919719 :hasMotif motif:jan-januari-manga-mossor .
 saying:janvier-et-febvrier-comblent-ou-vuident-57e6b9 :hasMotif motif:jan-januari-februari-fyller-eller-tommer .
 saying:janvier-le-fier-froid-et-frilleux-77451b :hasMotif motif:odat-kall-januari-fuktig-februari-dammig-mars-regnig-ap .
-saying:jarnnatterna-i-juli-manad-har-alltid-3c64bd :hasMotif motif:jul-olof-jarnnatter-ar-farliga .
 saying:jaskoki-przyniosy-sniegu-niecuki-097d13 :hasMotif motif:fam-flyttfaglar-bar-med-sig-sno-och-frost .
 saying:jasna-gromniczka-za-oredowniczka-2df825 :hasMotif motif:kyndelsmass-klart-ger-daligt-ar .
 saying:jasny-dzien-podczas-gromnice-lnu-przyczynia-b5cdd3 :hasMotif motif:kyndelsmass-sol-ger-gott-lin .
@@ -17057,7 +16907,6 @@ saying:kalter-februar-bringt-ein-gutes-jahr-06e3bd :hasMotif motif:feb-kall-gott
 saying:kalter-juni-regen-bringt-wein-und-0a8b92 :hasMotif motif:jun-juni-kall-vat-forstor-aret .
 saying:kalter-winter-heier-sommer-285536 :hasMotif motif:vinter-kall-vinter-ger-varm-sommar .
 saying:kan-man-under-maltiden-ata-rent-7e743b :hasMotif motif:odat-all-mat-uppaten-ger-vackert-vader .
-saying:kanner-man-sig-tung-i-huvudet-a9cc59 :hasMotif motif:odat-kroppsligt-obehag-eller-huvudvark-forebadar-aska .
 saying:kattera-rifver-regn-3e3711 :hasMotif motif:odat-katten-kloser-pa-trad-eller-vagg-badar-regn .
 saying:kehrt-die-sonne-noch-einmal-zuruck-66f02d :hasMotif motif:odat-solen-som-ser-eller-vander-tillbaka-vid-nedgangen .
 saying:kein-reif-nach-servaz-kein-schnee-533ffa :hasMotif motif:maj-servatius-ingen-frost-efter .
@@ -17161,15 +17010,6 @@ saying:komt-wind-voor-regen-dan-is-dae2d4 :hasMotif motif:odat-regn-fore-vind-be
 saying:komt-wind-voor-regen-dan-is-dae2d4 :hasMotif motif:odat-regn-fore-vind-berga-seglen-vind-fore-regn-satt-se .
 saying:komt-wind-voor-regen-dan-is-dae2d4 :hasMotif motif:odat-vind-fore-regn-satt-segel-igen .
 saying:kopparormar-brukar-ocksa-komma-fram-och-44d1d8 :hasMotif motif:sommar-djur-kryper-fram-regn .
-saying:korn-klarade-sig-bast-sad-med-a6d088 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
-saying:kornblixtarnas-invarkan-pa-skorden-troddes-att-7b5f3e :hasMotif motif:sommar-kornblixt-inte-aska .
-saying:kornblixtarnas-invarkan-pa-skorden-troddes-att-7b5f3e :hasMotif motif:sommar-kornblixt-mognar-saden .
-saying:kornblixten-eller-kornmon-som-den-kallades-27f7f9 :hasMotif motif:sommar-kornblixt-inte-aska .
-saying:kornblixten-eller-kornmon-som-den-kallades-27f7f9 :hasMotif motif:sommar-kornblixt-mognar-saden .
-saying:kornblixten-eller-kornskymten-som-den-har-eefd3a :hasMotif motif:sommar-kornblixt-mognar-saden .
-saying:kornblixten-stod-ej-i-nagot-forhallande-6384d1 :hasMotif motif:sommar-kornblixt-inte-aska .
-saying:kornets-mognad-sattes-ofta-i-forening-29d09e :hasMotif motif:sommar-kornblixt-inte-aska .
-saying:kornets-mognad-sattes-ofta-i-forening-29d09e :hasMotif motif:sommar-kornblixt-mognar-saden .
 saying:korp-badar-ont-vader-9ab1db :hasMotif motif:odat-korpen-forebadar-ont-vader-eller-ovader .
 saying:korpen-det-blev-alltid-ont-vader-579ea7 :hasMotif motif:odat-korpen-forebadar-ont-vader-eller-ovader .
 saying:korsmass-3-5-det-blev-allid-d6ebe5 :hasMotif motif:maj-korsmassa-alltid-ovader .
@@ -17415,7 +17255,6 @@ saying:likasa-om-grodor-aro-framme-mer-01dcfd :hasMotif motif:sommar-djur-kryper
 saying:likasa-om-solen-skiner-pa-sigfrid-0f02c0 :hasMotif motif:feb-sigfrid-vackert-gott-ar .
 saying:likasa-om-spillkrakan-skrek-ihardigt-15fd24 :hasMotif motif:odat-hackspettens-skrik-badar-regn-eller-ovader .
 saying:likasa-pa-nymanen-som-sista-torsdan-70ab79 :hasMotif motif:odat-torsdagen-fore-nymanen-bestammer-det-kommande-nyet .
-saying:likasa-skulle-man-ej-sa-arter-9d4eaa :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:likasom-vi-nyss-fortaljt-om-haf-338245 :hasMotif motif:odat-sjofrun-tvattar-byk-fore-ovader .
 saying:liksa-tupparne-da-de-gala-om-d53301 :hasMotif motif:odat-tuppen-gal-pa-kvallen-badar-regn .
 saying:liksom-pa-varen-aro-ej-jarnnatterna-33f6e8 :hasMotif motif:jun-juni-jarnnatter-frost .
@@ -17423,10 +17262,8 @@ saying:liktornar-klia-mot-sno-och-rusk-26b755 :hasMotif motif:odat-liktornar-som
 saying:liktornar-och-gamla-arr-klia-mot-dbb951 :hasMotif motif:odat-liktornar-som-varker-eller-kliar-badar-regn-eller .
 saying:linder-hornung-ist-ein-lauer-sagt-77cf99 :hasMotif motif:feb-mild-kall-var .
 saying:lindrigt-regn-om-paskdagen-badade-litet-686b9d :hasMotif motif:rorlig-paskdagen-regn-lite-foder-sol-smor .
-saying:lite-huvudvark-fore-aska-b9859c :hasMotif motif:odat-kroppsligt-obehag-eller-huvudvark-forebadar-aska .
 saying:liten-mangard-stort-ovader-stor-mangard-e01bcd :hasMotif motif:odat-liten-ring-kring-manen-ger-stort-ovader-stor-ring .
 saying:liti-frost-og-snjor-i-januarius-7d912c :hasMotif motif:vinter-mild-forvinter-hard-eftervinter .
-saying:ljusa-och-klara-dagar-med-solsken-ed22f7 :hasMotif motif:aug-augusti-natterna-mognar-saden .
 saying:ljusa-sma-knottriga-och-hoga-skyar-68fa05 :hasMotif motif:odat-morka-moln-ger-regn-ljusa-moln-uppehall-eller-lite .
 saying:ljusa-vagar-pa-sjon-betyda-regn-9a0071 :hasMotif motif:odat-vagar-pa-sjon-badar-regn .
 saying:lognsnjor-mikill-a-gou-veit-a-6a43b6 :hasMotif motif:vinter-snorik-vinter-ger-gott-ar .
@@ -17458,7 +17295,6 @@ saying:loud-quack-the-ducks-the-peacocks-5233ce :hasMotif motif:odat-god-sikt-oc
 saying:loud-quack-the-ducks-the-peacocks-5233ce :hasMotif motif:odat-pafagelns-skrik-badar-regn .
 saying:loud-sonorous-asses-bray-frequent-crows-83a871 :hasMotif motif:odat-asnan-skriar-badar-regn-eller-daligt-vader .
 saying:lovisa-25-8-var-en-farlig-076b4e :hasMotif motif:aug-lovisa-kall-natt .
-saying:lovskake-kallades-hard-vind-som-kom-dbe476 :hasMotif motif:host-storm-vid-skorden .
 saying:low-oer-the-grass-the-swallow-6f25c2 :hasMotif motif:odat-svalor-som-flyger-lagt-badar-regn .
 saying:low-oer-the-grass-the-swallow-6f25c2 :hasMotif motif:odat-svalor-som-flyger-lagt-over-graset-och-syrsor-som .
 saying:luces-crescentes-faciunt-decrescere-sepes-8bad11 :hasMotif motif:jan-januari-dagen-vaxer-kolden-vaxer .
@@ -17542,9 +17378,6 @@ saying:maji-maaneds-kuld-fylder-bondens-lader-d7a31e :hasMotif motif:maj-sval-ma
 saying:majmaaneds-regn-er-mere-vaerd-end-1f97d2 :hasMotif motif:maj-regn-i-maj-ger-brod .
 saying:majus-kallt-och-junius-vatt-uppfyller-acd40b :hasMotif motif:maj-sval-maj-vat-juni-gott .
 saying:mamertus-pankratius-servatius-bringen-oft-kalte-6cc7ee :hasMotif motif:maj-mamertus-isdagarna-ger-kold .
-saying:man-antog-att-dessa-blixtar-voro-829f4a :hasMotif motif:sommar-kornblixt-mognar-saden .
-saying:man-avvaktade-inte-sarskild-hostvind-eller-e196b7 :hasMotif motif:okt-hoststorm-i-oktober .
-saying:man-bor-se-till-att-man-9172c3 :hasMotif motif:host-gron-nek-battre-an-frusen .
 saying:man-bruevet-kuuftic-weter-an-dem-37b340 :hasMotif motif:odat-vadret-kanner-man-pa-vinden .
 saying:man-hade-inget-gott-vader-att-51086b :hasMotif motif:maj-korsmassa-inget-gott-vader-fore .
 saying:man-har-har-lange-hallit-pa-75488d :hasMotif motif:odat-fredag-vadret-slar-om-pa-fredagar .
@@ -17554,21 +17387,16 @@ saying:man-kan-borja-och-lasa-for-6a5f2e :hasMotif motif:okt-vintergatan-flackar
 saying:man-litade-pa-att-vaderleken-skulle-1ff08d :hasMotif motif:odat-manskifte-eller-ny-och-fullmane-medfor-vaderomslag .
 saying:man-meint-wenn-der-erste-fallende-72ba68 :hasMotif motif:vinter-forsta-snon-toar-mild-vinter .
 saying:man-mot-den-april-namen-as-4a126f :hasMotif motif:apr-april-ombytlig-gor-som-han-vill .
-saying:man-raknade-med-att-skorden-av-d0d69b :hasMotif motif:odat-regnigt-och-kallt-vader-fordrojer-sadens-mognad-oc .
-saying:man-sade-blev-det-inte-vackert-f04e93 :hasMotif motif:odat-daligt-vader-under-grodans-rykning-blomning-ger-da .
 saying:man-sade-nar-goken-gal-i-7372f1 :hasMotif motif:odat-gal-goken-pa-satan-blir-det-missvaxt-eller-regn .
 saying:man-schliet-wie-das-wetter-vom-17814b :hasMotif motif:dec-jul-tolv-dagar-visar-tolv-manader .
 saying:man-skall-fa-se-vintergatan-nu-98be45 :hasMotif motif:aug-larsmass-vintergatan-visar-vintern .
-saying:man-skar-inte-sadan-sad-i-9d6217 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:man-skulle-halla-dem-pa-fingret-65a863 :hasMotif motif:odat-nyckelpiga-som-flyger-badar-vackert-vader .
 saying:man-skulle-halla-dem-pa-fingret-65a863 :hasMotif motif:odat-nyckelpiga-som-sitter-kvar-badar-regn .
 saying:man-skulle-halla-dem-pa-fingret-65a863 :hasMotif motif:odat-rim-till-gullhonan-att-flyga-och-spa-vackert-vader .
 saying:man-skulle-lagga-marke-till-den-145f68 :hasMotif motif:vinter-rimfrost-regn-sex-manader .
-saying:man-trodde-att-de-under-sensommarnatterna-1ce441 :hasMotif motif:aug-augusti-natterna-mognar-saden .
 saying:man-trodde-att-om-det-regnade-f9d197 :hasMotif motif:feb-petter-katt-vadret-varar .
 saying:man-trodde-att-vaderleken-vid-jultiden-5470dc :hasMotif motif:fam-jul-och-midsommar-sno-vid-jul-motsvarar-regn-vid-m .
 saying:man-trodde-namligen-att-det-ofta-4d5625 :hasMotif motif:odat-manskifte-eller-ny-och-fullmane-medfor-vaderomslag .
-saying:man-tror-att-det-ar-aska-bbe66f :hasMotif motif:sommar-kornblixt-avlagset-askvader .
 saying:man-ville-ej-garna-klippa-ett-41aef7 :hasMotif motif:odat-sjunde-veckan-for-med-sig-ruskvader-och-ovader .
 saying:man-will-auch-noch-bemerkt-haben-1f8a3d :hasMotif motif:nov-november-aska-fullmane-berg-slatt .
 saying:mandagen-krank-ruskvader-blir-hela-veckan-6a0f54 :hasMotif motif:odat-mandag-daligt-vader-pa-mandag-ger-vackert-vader-re .
@@ -17579,7 +17407,6 @@ saying:mane-rubens-caelum-tempus-signat-pluviale-11ee2f :hasMotif motif:odat-mor
 saying:manens-horn-aro-morka-och-trubbiga-d24d1b :hasMotif motif:odat-trubbiga-horn-pa-manen-badar-regn-eller-ovader .
 saying:manens-horn-aro-skarpa-bc4779 :hasMotif motif:odat-manens-vassa-horn-badar-vackert-eller-torrt-vader .
 saying:manga-ronnbar-bada-vit-host-3b6f61 :hasMotif motif:ovrigt-hosten-mycket-bar-ollon-hard-vinter .
-saying:manga-trodde-att-de-harrorde-fran-632487 :hasMotif motif:sommar-kornblixt-avlagset-askvader .
 saying:mangard-kallar-vi-det-den-betyder-b9fdb7 :hasMotif motif:odat-ovadret-eller-vinden-kommer-fran-det-hall-dar-ring .
 saying:mangard-kallar-vi-det-den-betyder-b9fdb7 :hasMotif motif:odat-stor-ring-kring-manen-ger-stort-ovader-liten-ring .
 saying:manskifte-medfor-andring-i-vaderleken-c3f282 :hasMotif motif:odat-manskifte-eller-ny-och-fullmane-medfor-vaderomslag .
@@ -17954,7 +17781,6 @@ saying:morning-rain-and-women-s-tears-e2b499 :hasMotif motif:odat-morgonregn-var
 saying:morning-red-foul-weather-and-great-d674e6 :hasMotif motif:jan-nyar-morgonrodnad-krig-ovader .
 saying:most-other-kinds-of-fish-when-8fb209 :hasMotif motif:odat-fiskar-som-vakar-eller-hoppar-badar-regn .
 saying:mot-borjan-eller-slutet-serverar-mars-0b7019 :hasMotif motif:mar-gift-i-borjan-eller-slutet .
-saying:mot-frost-under-de-sa-kallade-a86f47 :hasMotif motif:sommar-jarnnatter-frost-rag .
 saying:mot-regn-kommer-krakorna-och-skriker-1bb1cf :hasMotif motif:odat-krakor-som-kraxar-badar-regn .
 saying:motes-af-moln-som-dela-sig-3357f6 :hasMotif motif:odat-solens-stralar-delar-sig-mot-norr-och-soder-vid-up .
 saying:mrozne-gody-wczesne-wody-a-jak-346acf :hasMotif motif:odat-kall-jul-ger-tidig-var-eller-to .
@@ -18122,14 +17948,11 @@ saying:nagot-tecken-hurudant-vadret-komme-att-0fe4f2 :hasMotif motif:var-varen-v
 saying:nagra-sarskilda-tecken-for-varsaddens-utforande-c9f744 :hasMotif motif:sommar-djur-kryper-fram-regn .
 saying:nagra-sarskilda-tecken-for-varsaddens-utforande-c9f744 :hasMotif motif:var-varen-spindelvav-vackert-vader .
 saying:najahr-ist-kaltjahr-und-notjahr-2d34f5 :hasMotif motif:ovrigt-aret-regnigt-ar-daligt-ar .
-saying:namn-pa-vind-som-brukade-forekomma-6640ee :hasMotif motif:sep-september-torkvind-for-saden .
 saying:nar-aar-sjoar-eller-karr-om-ef5172 :hasMotif motif:odat-kvallsdimma-over-vatten-eller-angar-badar-en-vacke .
 saying:nar-aftradeshusen-och-dypolar-lukta-starkt-a27675 :hasMotif motif:fam-lukt-tilltagande-eller-stark-lukt-forebadar-regn .
 saying:nar-andersmass-natt-a-stubben-bar-ba8405 :hasMotif motif:nov-anders-stubben-bar-hatt-snon-ligger .
 saying:nar-april-blaser-i-sitt-horn-65fc6c :hasMotif motif:apr-april-blaser-i-sitt-horn .
-saying:nar-ask-moln-uppstiga-pa-himlen-e0ca66 :hasMotif motif:odat-askmoln-kallas-hattar-eller-gubbar .
 saying:nar-askan-gick-sent-pa-hosten-1e4d8e :hasMotif motif:host-sen-aska-mild-vinter .
-saying:nar-askmolna-borja-synas-vid-horisonten-005a69 :hasMotif motif:odat-askmoln-kallas-hattar-eller-gubbar .
 saying:nar-ater-svarta-blaroda-och-gronaktiga-043cb5 :hasMotif motif:odat-ring-kring-stjarnorna-badar-daligt-vader .
 saying:nar-bjorkar-och-pilar-lange-behalla-c0fb34 :hasMotif motif:vinter-bjorkens-topp-gron-tidig-vinter .
 saying:nar-bladdror-sta-pa-regnvattnet-blir-32a43b :hasMotif motif:odat-bubblor-pa-vattnet-vid-regn-badar-langvarigt-regn .
@@ -18588,7 +18411,6 @@ saying:now-clouds-combine-and-spread-o-e90b7b :hasMotif motif:odat-infor-regn-va
 saying:now-look-our-weather-glass-is-8ebb88 :hasMotif motif:odat-rodarven-sluter-sina-blommor-fore-regn .
 saying:now-mark-where-high-upon-the-1535df :hasMotif motif:odat-praesepe-och-aselli-dolda-forebadar-nederbord-och .
 saying:now-on-saint-swithins-feast-the-e16279 :hasMotif motif:jul-swithun-regn-ger-fyrtio-dagars-regn .
-saying:nu-ar-ratta-tiden-att-plocka-3454aa :hasMotif motif:sep-mickelsmass-efter-ar-sno-att-vanta .
 saying:nu-ar-regnbogen-uppe-sa-nu-45c4b7 :hasMotif motif:odat-regnbagen-badar-vackert-vader .
 saying:nu-blir-det-dali-var-daligt-aba215 :hasMotif motif:odat-vittran-ar-glad-forebadar-daligt-vader .
 saying:nu-blir-det-styggt-var-nar-b397e9 :hasMotif motif:odat-sjofrun-tvattar-byk-fore-ovader .
@@ -18687,7 +18509,6 @@ saying:om-da-fros-varfenatta-5-6-1e44c9 :hasMotif motif:apr-irene-vafrunatt-fros
 saying:om-da-regner-pa-sondan-ve-fa636c :hasMotif motif:rorlig-sondag-regn-i-oppen-bok-hela-veckan .
 saying:om-da-syns-gula-flackar-oftast-8fff6d :hasMotif motif:odat-bisolar-solulvar-forebadar-regn-eller-ovader .
 saying:om-daggmaskarna-borjade-krypa-upp-ur-21b3c1 :hasMotif motif:sommar-djur-kryper-fram-regn .
-saying:om-daligt-vader-intraffade-under-rykningen-55b23b :hasMotif motif:odat-daligt-vader-under-grodans-rykning-blomning-ger-da .
 saying:om-daligt-vader-intraffar-sa-kommer-595b59 :hasMotif motif:mar-viktoria-ovader-ger-gott-vader-efter .
 saying:om-de-fick-en-gullhona-pa-5f958b :hasMotif motif:odat-nyckelpiga-som-flyger-badar-vackert-vader .
 saying:om-de-fick-en-gullhona-pa-5f958b :hasMotif motif:odat-rim-till-gullhonan-att-flyga-och-spa-vackert-vader .
@@ -18702,7 +18523,6 @@ saying:om-den-fryser-och-gar-upp-cbb6d7 :hasMotif motif:host-sju-vintrar-fore-ju
 saying:om-den-ofre-spetsen-af-manan-8d134f :hasMotif motif:odat-morka-partier-pa-nymanen-visar-nar-ovader-intraffa .
 saying:om-den-uppgaende-solen-motes-af-0fb1ff :hasMotif motif:odat-moln-trycker-pa-solen-vid-uppgang-ger-blast-vid-mi .
 saying:om-den-var-ljus-hela-da-afb55d :hasMotif motif:vinter-vintergatan-ljus-strang-vinter .
-saying:om-dessa-blixtar-som-lyste-ibland-2d9f2c :hasMotif motif:sommar-kornblixt-inte-aska .
 saying:om-det-ar-blidt-och-gott-713054 :hasMotif motif:dec-jul-mild-jul-kold-in-pa-varen .
 saying:om-det-ar-dimmigt-fran-jul-b89299 :hasMotif motif:odat-dimma-mellan-jul-och-trettondagen-badar-sjukdom-un .
 saying:om-det-ar-en-gard-kring-98870c :hasMotif motif:odat-mangard-som-klarnar-bort-badar-vackert-vader .
@@ -18845,8 +18665,6 @@ saying:om-dimman-steg-upp-i-luften-26eeac :hasMotif motif:odat-dimma-som-stiger-
 saying:om-domherrar-och-sana-dar-smafaglar-d69e98 :hasMotif motif:vinter-djur-soker-sig-till-husen .
 saying:om-du-pa-manan-marcka-vill-3f38d0 :hasMotif motif:odat-manens-fjarde-och-femte-dag-visar-manadens-vader .
 saying:om-dymmeldagarna-ar-vata-ma-hela-ae56a4 :hasMotif motif:rorlig-dymmelveckan-vata-dagar-manga-grater .
-saying:om-en-aker-fatt-sta-oskuren-956f9c :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
-saying:om-en-aker-statt-for-lange-ac188e :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:om-en-ar-ute-och-gar-13f71a :hasMotif motif:odat-tordyveln-som-surrar-om-kvallen-badar-vackert-vade .
 saying:om-en-katt-lagger-upp-tassen-e567e1 :hasMotif motif:odat-katten-tvattar-sig-over-eller-bakom-oronen-badar-r .
 saying:om-en-stjarna-foljer-nara-manen-39cc79 :hasMotif motif:odat-en-stjarna-nara-manen-forebadar-storm-eller-ovader .
@@ -18923,7 +18741,6 @@ saying:om-huskatten-vill-ty-sig-till-0ed459 :hasMotif motif:odat-katten-soker-si
 saying:om-i-luften-om-vintern-ar-ce1d38 :hasMotif motif:vinter-milder-kold-ger-sno .
 saying:om-inte-alla-frostnatterna-gick-ut-3aafd7 :hasMotif motif:fam-varfrost-utebliven-frost-tas-ut-under-sommaren .
 saying:om-inte-daggen-faller-om-natterna-cb2fd1 :hasMotif motif:odat-utebliven-dagg-badar-regn .
-saying:om-inte-handelsevis-insaller-sig-mullen-373687 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:om-isen-fick-ligga-stilla-och-0691e0 :hasMotif motif:var-varen-isen-ruttnar-skorden-ruttnar .
 saying:om-isen-fryser-upp-i-backar-71cb19 :hasMotif motif:vinter-istappar-ger-aska .
 saying:om-istapparne-aro-langa-vid-fastlagsnatten-f6b7ff :hasMotif motif:rorlig-fastlagen-langa-istappar-langt-lin .
@@ -19020,7 +18837,6 @@ saying:om-roken-ur-skorstenen-steg-ratt-3c38c6 :hasMotif motif:odat-rok-som-stig
 saying:om-rotmanan-gar-torr-in-gar-e3efa6 :hasMotif motif:jul-rotmanad-vat-borjan-torrt-slut .
 saying:om-s-bengtz-dagh-ar-waat-6687cd :hasMotif motif:mar-bengt-som-vadret-sa-varen .
 saying:om-s-t-gullicks-eller-gallii-3bf8d5 :hasMotif motif:okt-gallus-som-nasta-sommar .
-saying:om-saden-visade-sarskild-benagenhet-att-d1fbf2 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:om-sara-och-margareta-holl-tatt-624879 :hasMotif motif:jul-fruntimmersveckan-ar-regnig .
 saying:om-skarp-vinter-begynnes-om-caroli-af724e :hasMotif motif:jan-karl-kold-till-pask .
 saying:om-skatan-bygger-bona-hogt-blir-338c36 :hasMotif motif:sommar-skata-bygger-hogt-vat-lagt-torr .
@@ -19144,7 +18960,6 @@ saying:op-maria-lichtmis-valt-er-in-c12611 :hasMotif motif:kyndelsmass-snart-var
 saying:op-maria-s-geboort-trekken-de-bd5204 :hasMotif motif:sep-mormassa-svalorna-flyttar .
 saying:opt-vera-hostug-ihlaup-me-snjokomum-86096a :hasMotif motif:odat-koldknappar-fore-vintern-kallas-kalvar-haustkalfar .
 saying:ordsprak-72d905 :hasMotif motif:odat-demokritos-vadret-vid-bruma-visar-vinterns-vaderle .
-saying:ordspraket-om-hur-dan-vaderleken-skulle-a2fe24 :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:ordstav-april-sno-ar-faragol-alltsa-d26d85 :hasMotif motif:apr-april-sno-ar-godsel .
 saying:ostanvind-ar-regnvind-aa2015 :hasMotif motif:odat-ostanvind-ar-regnvind .
 saying:ostenveir-og-kvindetraebe-laegges-sjelden-uden-69714c :hasMotif motif:odat-vind-och-kvinnogral-slutar-med-vata .
@@ -19435,10 +19250,7 @@ saying:raar-det-om-morgonen-nar-solen-c6f6a0 :hasMotif motif:odat-morgonrodnad-b
 saying:rabbits-seek-the-woods-before-a-92c44f :hasMotif motif:odat-djur-soker-sig-till-skogen-fore-storm .
 saying:radde-stark-torka-vid-midsommar-sa-dd7152 :hasMotif motif:jul-kilian-torka-skadar-saden .
 saying:radowa-sie-starzec-kiedy-mina-marzec-88d643 :hasMotif motif:mar-gamla-dor-i-mars .
-saying:rag-borde-sas-1-i-torrt-29833d :hasMotif motif:var-varen-rag-torrt-korn-vatt .
-saying:rag-hostrag-var-mest-omtalig-ifraga-04e797 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:ragen-kan-aven-ga-bort-eller-7d9081 :hasMotif motif:odat-sno-pa-otjalad-mark-skadar-ragen .
-saying:ragen-skulle-sas-i-torrt-vader-d98e5f :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:ragent-et-abends-na-sesse-in-ed08ce :hasMotif motif:odat-regnbage-efter-klockan-sex-pa-kvallen-badar-regn-n .
 saying:ragn-pa-langfredag-badade-en-torr-2b14b6 :hasMotif motif:rorlig-langfredagen-regn-torr-sommar .
 saying:ragnar-det-i-krakenedanet-derefter-kommer-c7210d :hasMotif motif:rorlig-kraknedan-regn-ger-ogras .
@@ -19489,7 +19301,6 @@ saying:rainy-may-marries-peasants-63aec7 :hasMotif motif:maj-regn-i-maj-ger-brod
 saying:rainy-year-fruit-dear-d5d756 :hasMotif motif:ovrigt-aret-regnigt-ar-daligt-ar .
 saying:ranne-sonce-nie-cay-dzien-swieci-a257a0 :hasMotif motif:odat-morgonsol-varar-inte-hela-dagen .
 saying:ratta-savekan-var-och-kanske-ar-873bbe :hasMotif motif:odat-attonde-veckan-sa-djupt-som-regnet-tranger-ner-sa .
-saying:ratta-vinden-nar-man-sadde-var-afda6e :hasMotif motif:odat-nordanvind-ar-gynnsam-vid-sadd .
 saying:rauher-montag-glatte-woche-6f4f30 :hasMotif motif:odat-mandag-daligt-vader-pa-mandag-ger-vackert-vader-re .
 saying:rautt-ef-ykir-a-tilsyndar-a-ef3285 :hasMotif motif:odat-rod-mane-badar-vind-eller-storm .
 saying:rays-of-the-sun-appearing-in-8c89e6 :hasMotif motif:odat-solen-drar-vatten-forebadar-regn .
@@ -19861,7 +19672,6 @@ saying:sadant-vadret-ar-om-fredagen-sadant-87a4cd :hasMotif motif:rorlig-fredag-
 saying:sadant-vadret-var-den-15-febr-9ce03f :hasMotif motif:feb-sigfrid-vadret-varar-veckor .
 saying:sadant-vadret-var-den-dagen-sadant-208980 :hasMotif motif:jul-sjusovare-regn-ger-sju-veckors-regn .
 saying:sadant-vadret-var-hogasondag-trefaldighetssondag-42a6cb :hasMotif motif:rorlig-trefaldighet-vadret-hela-sommaren .
-saying:saddes-de-i-sydhg-vind-blev-d0a7db :hasMotif motif:var-varen-arter-i-sunnanvind .
 saying:saepe-etiam-stellas-vento-impendente-videbis-19ab0e :hasMotif motif:odat-stjarnfall-badar-blast .
 saying:sag-bjork-och-andra-lovtrad-rodaktiga-ed9ee5 :hasMotif motif:vinter-rodaktig-bjork-ger-to .
 saying:sag-man-en-katt-stalla-sig-4b7b5b :hasMotif motif:odat-katten-har-klada-i-klorna-badar-regn .
@@ -19981,7 +19791,6 @@ saying:sara-margareta-o-s-v-bir-5465fb :hasMotif motif:jul-fruntimmersveckan-ar-
 saying:saraveckan-16-7-24-7-kallade-b2fecc :hasMotif motif:jul-fruntimmersveckan-ar-regnig .
 saying:sarskilt-frestande-var-jernnatterna-3-dyng-9b38f7 :hasMotif motif:jun-juni-jarnnatter-frost .
 saying:sarskilt-hostvind-var-om-dat-var-831984 :hasMotif motif:host-bjorntorka .
-saying:sasom-daligt-vader-ansags-storm-och-d10669 :hasMotif motif:odat-regn-under-sadens-blomning-skadar-axen .
 saying:sasom-de-12-dagar-i-julhelgen-2beeca :hasMotif motif:dec-jul-tolv-dagar-visar-tolv-manader .
 saying:sasom-isen-ligger-och-ruttnar-bort-b33527 :hasMotif motif:var-varen-isen-ruttnar-skorden-ruttnar .
 saying:sasom-the-12-dagarna-i-juule-e9cf6d :hasMotif motif:dec-jul-tolv-dagar-visar-tolv-manader .
@@ -20147,7 +19956,6 @@ saying:sex-manader-efter-forsta-rimfrosten-och-171d03 :hasMotif motif:vinter-rim
 saying:sharp-horns-do-threaten-windy-weather-d8eb97 :hasMotif motif:odat-manens-horn-ar-vassa-badar-blast .
 saying:sheep-and-herds-fighting-for-their-ba07b1 :hasMotif motif:fam-djur-slass-om-fodan-storm-i-antagande .
 saying:sheep-bleat-and-seek-shelter-before-c195b8 :hasMotif motif:odat-far-som-braker-badar-sno .
-saying:sheet-lightning-without-thunder-during-the-70b8e4 :hasMotif motif:sommar-kornblixt-inte-aska .
 saying:shooting-stars-as-they-are-termed-ee0bec :hasMotif motif:odat-stjarnfall-visar-vindens-riktning .
 saying:should-the-sun-shine-out-at-600b0f :hasMotif motif:kyndelsmass-klart-ger-mer-vinter .
 saying:showers-generally-allay-the-winds-especially-b824ee :hasMotif motif:odat-regn-stillar-vinden .
@@ -20247,12 +20055,8 @@ saying:sjottu-nott-ef-sendist-bylur-saelu-eb68ab :hasMotif motif:dec-david-storm
 saying:sjounda-skin-sult-hallaeri-samt-aflagang-2f4e85 :hasMotif motif:dec-nyarsafton-sol-hunger-dyr-sad .
 saying:sjoundu-nott-me-gust-metur-meoalar-20ada3 :hasMotif motif:dec-david-storm-sjunde-natten-medelar .
 saying:sju-sovares-dag-badade-sju-dagars-729dd6 :hasMotif motif:jul-sjusovare-regn-ger-sju-veckors-regn .
-saying:sjukdomar-o-rag-aro-de-vanliga-09b0f7 :hasMotif motif:sommar-hetta-ragblomning-mjoldryga .
-saying:sjukdomar-o-rag-aro-de-vanliga-09b0f7 :hasMotif motif:sommar-ovader-ragblomning-skadar .
-saying:sjukdommarna-ansags-varst-after-mild-vinter-106999 :hasMotif motif:vinter-mild-vinter-dalig-skord .
 saying:skaer-palsdagur-beztur-biur-blasi-vindur-7a6891 :hasMotif motif:jan-palsmass-dimma-boskapsdod-sjukdom .
 saying:skaer-palsdagur-beztur-biur-blasi-vindur-7a6891 :hasMotif motif:jan-palsmass-klart-gott-ar .
-saying:skall-det-bli-blast-eller-aska-32d277 :hasMotif motif:odat-kroppsligt-obehag-eller-huvudvark-forebadar-aska .
 saying:skatan-spar-vaderleken-for-om-hon-46a12d :hasMotif motif:sommar-skata-bygger-hogt-torr-lagt-regnig .
 saying:skate-jump-in-the-direction-that-2b39de :hasMotif motif:odat-fiskar-hoppar-at-det-hall-vinden-eller-stormen-kom .
 saying:skijn-solen-jwledagh-fullkomligh-klaar-thet-41d4ff :hasMotif motif:dec-jul-sol-pa-juldagen-fruktbart-ar .
@@ -20277,7 +20081,6 @@ saying:sky-red-in-the-morning-is-0a2114 :hasMotif motif:odat-aftonrodnad-ger-vac
 saying:sky-red-in-the-morning-is-0a2114 :hasMotif motif:odat-morgonrodnad-badar-regn-och-ovader .
 saying:skyner-han-rodh-ta-kommer-stoort-a047c6 :hasMotif motif:odat-rod-mane-badar-vind-eller-storm .
 saying:skyner-solen-pa-s-jacobs-dagh-039612 :hasMotif motif:jul-jakob-sol-ger-kall-vinter .
-saying:slar-han-inte-nar-det-regnar-4d1eac :hasMotif motif:odat-sla-i-regn-barga-i-vackert-vader .
 saying:sma-runda-hagel-vid-vinterns-borjan-a21fa4 :hasMotif motif:odat-sma-runda-hagel-forebadar-ihallande-kold .
 saying:small-black-scuds-clouds-drifting-from-b778db :hasMotif motif:odat-sma-blacksvarta-moln-badar-regn .
 saying:small-inky-looking-clouds-foretell-rain-6a761a :hasMotif motif:odat-sma-blacksvarta-moln-badar-regn .
@@ -20297,7 +20100,6 @@ saying:snakes-expose-themselves-on-the-approach-4c6c3b :hasMotif motif:sommar-dj
 saying:snart-sagt-allt-av-vikt-skulle-5cdf35 :hasMotif motif:odat-nyarsnyet-visar-vadret-for-hela-aret .
 saying:sneeuw-op-slik-geeft-ijs-dun-18540e :hasMotif motif:vinter-snoar-det-pa-dyn-blir-det-frost .
 saying:snei-dunget-ee2e3a :hasMotif motif:vinter-snorik-vinter-ger-gott-ar .
-saying:snestorkan-kallades-den-lampliga-torra-vinden-0ecf2d :hasMotif motif:host-torr-skordevind .
 saying:snieg-kwietniowy-trawie-i-konikowi-zdrowy-a2e86a :hasMotif motif:apr-april-sno-ar-godsel .
 saying:snieg-marcowy-owcom-niezdrowy-60d61b :hasMotif motif:mar-marssno-skadar .
 saying:snieg-w-gody-niesie-urody-427375 :hasMotif motif:dec-jul-sno-julnatt-god-skord .
@@ -20386,7 +20188,6 @@ saying:som-forste-sondan-atter-pask-va-40054d :hasMotif motif:rorlig-sondagarna-
 saying:som-forut-namts-hade-ocksa-andersmass-00340d :hasMotif motif:nov-allhelgona-vinter-anderston-julsommar .
 saying:som-hundedagene-taendes-saa-skal-de-7ab6d8 :hasMotif motif:jul-anatolius-hundagarna-slutar-som-de-borjar .
 saying:som-nyarsnyet-var-skulle-tva-ny-371926 :hasMotif motif:jan-nyar-nymanen-tre-nymanar .
-saying:som-snesvind-a-lofskaka-den-kommer-f9c80e :hasMotif motif:sep-september-torkvind-for-saden .
 saying:som-vadret-ar-pa-ny-blir-3ac471 :hasMotif motif:odat-vadret-vid-nymane-varar-till-halvmanen .
 saying:som-vadret-ar-sjusofvaredagen-blir-det-eb1b41 :hasMotif motif:jul-sjusovare-regn-ger-sju-veckors-regn .
 saying:som-vadret-var-om-trefaldigsondagen-sa-3bd40b :hasMotif motif:rorlig-trefaldighet-vadret-hela-sommaren .
@@ -20656,7 +20457,6 @@ saying:symphor-der-herbst-anhebt-sanct-clemens-c180ef :hasMotif motif:aug-henrie
 saying:synes-manan-pa-tredje-4-de-c42f49 :hasMotif motif:odat-klar-mane-tredje-till-femte-dagen-i-nyet-badar-vac .
 saying:synes-manan-pa-tredje-4-de-c42f49 :hasMotif motif:odat-manens-vassa-horn-badar-vackert-eller-torrt-vader .
 saying:synes-manan-pa-tredje-4-de-c42f49 :hasMotif motif:odat-vit-eller-klar-mane-badar-vackert-vader .
-saying:synnerligen-fallmogen-sad-skars-vid-mulet-f800ce :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:syntes-roda-moln-vid-soluppgangen-sa-8e08dd :hasMotif motif:odat-morgonrodnad-badar-regn-och-ovader .
 saying:systunsoko-dag-2-juli-set-skyi-12ff49 :hasMotif motif:jul-mariebesok-vadret-varar-till-olsmass .
 saying:syysrusko-kesan-jatko-926f8c :hasMotif motif:host-hostrodnad-varme .
@@ -20849,7 +20649,6 @@ saying:the-north-wind-doth-blow-and-3f2159 :hasMotif motif:odat-nordanvind-for-m
 saying:the-north-wind-drives-away-rain-e1b0d0 :hasMotif motif:odat-nordanvinden-driver-bort-regn .
 saying:the-north-wind-driveth-away-rain-a2d033 :hasMotif motif:odat-nordanvinden-driver-bort-regn .
 saying:the-north-wind-if-it-should-686ebe :hasMotif motif:odat-nordanvind-som-blaser-upp-om-natten-varar-inte-tre .
-saying:the-north-wind-is-best-for-278317 :hasMotif motif:odat-nordanvind-ar-gynnsam-vid-sadd .
 saying:the-north-winds-cease-commonly-after-b8d89c :hasMotif motif:odat-boran-varar-i-en-tre-fem-sju-eller-nio-dagar .
 saying:the-northwest-wind-is-a-gentleman-8f9d17 :hasMotif motif:odat-vastanvinden-eller-nordvastvinden-lagger-sig-om-kv .
 saying:the-number-of-august-fogs-indicate-037256 :hasMotif motif:aug-augusti-dimmor-lika-manga-pa-vintern .
@@ -21172,7 +20971,6 @@ saying:unbestannigen-wind-bestannig-wadder-342dfe :hasMotif motif:odat-ostadig-v
 saying:und-bringen-kommen-sie-in-der-3d5b77 :hasMotif motif:sep-september-sent-ovader-starka-vindar .
 saying:und-was-der-marz-nicht-will-fb3947 :hasMotif motif:mar-vad-mars-inte-gor-gor-april .
 saying:under-manga-ar-framat-kunde-folk-03ba4c :hasMotif motif:odat-gast-eller-gengangare-ropar-fore-ovader .
-saying:under-stormvader-som-forekom-alltid-innan-0d0e24 :hasMotif motif:host-storm-vid-skorden .
 saying:ungefar-i-mitten-av-augustimanad-kan-564df1 :hasMotif motif:aug-augusti-vintergatan-visar-vintern .
 saying:ungestumer-regen-kommt-aus-vorubergehendem-wind-dc6a33 :hasMotif motif:odat-efter-vind-kommer-regn .
 saying:unsteadiness-of-the-wind-is-an-b70e13 :hasMotif motif:odat-ostadig-vind-forebadar-ombytligt-vader .
@@ -21201,8 +20999,6 @@ saying:vackert-vader-andra-sondan-efter-pask-87eb1e :hasMotif motif:rorlig-sonda
 saying:vackert-vader-annandag-pask-betydde-vackert-90a078 :hasMotif motif:rorlig-pask-paskdagarna-visar-slatter-och-skord .
 saying:vackert-vader-for-solens-upgang-om-2d44f2 :hasMotif motif:jul-jakob-klart-fore-soluppgang-ger-goda-tider .
 saying:vackert-vader-pa-vincentiusdagen-betydde-gott-06c4fe :hasMotif motif:jan-vincentius-sol-mycket-vin .
-saying:vackertsoligt-vader-i-october-kallas-for-54690c :hasMotif motif:okt-brittsommar .
-saying:vad-vadret-betraffar-for-sadden-far-eb271c :hasMotif motif:var-varen-rag-torrt-korn-vatt .
 saying:vaderleken-iaktogs-noga-den-dagen-for-acc58a :hasMotif motif:rorlig-pask-vadret-till-pingst .
 saying:vaderleken-pa-julaftonen-af-hvilka-hvar-f143f7 :hasMotif motif:dec-jul-tolv-dagar-visar-tolv-manader .
 saying:vaderleken-pa-karl-dagen-huvudvader-till-0a1357 :hasMotif motif:jan-karl-kold-till-pask .
@@ -21252,10 +21048,7 @@ saying:var-karl-kall-sa-blev-det-2bd0b0 :hasMotif motif:jan-karl-vadret-sju-veck
 saying:var-luften-mycket-disig-om-hosten-11e963 :hasMotif motif:host-dimmig-host-snorik-vinter .
 saying:var-manens-horn-klara-och-skarpa-d82e82 :hasMotif motif:vinter-vassa-nymanehorn-ger-kold .
 saying:var-ragen-sadd-i-god-tid-7b28b8 :hasMotif motif:maj-eriksmassa-erik-ger-ax-olof-kaka .
-saying:var-saden-overmogen-och-risk-for-f9a6a2 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:var-salunda-hyskan-upp-och-nerg-f327d0 :hasMotif motif:odat-manens-horn-vanda-nedat-badar-regn-eller-daligt-va .
-saying:var-vaderleken-kall-och-regnig-tog-1d2898 :hasMotif motif:odat-regnigt-och-kallt-vader-fordrojer-sadens-mognad-oc .
-saying:var-vaderleken-mycket-torr-och-varm-f92784 :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:var-vadret-vackert-och-klart-da-04d4b4 :hasMotif motif:mar-klar-mars-ger-gott-ar .
 saying:varenatterna-froso-ihop-d-v-s-7ed825 :hasMotif motif:mar-varfru-frost-ger-40-frostnatter .
 saying:varfrudagen-25-wackert-vader-denna-dagen-bc8b8d :hasMotif motif:mar-varfru-frost-ger-40-frostnatter .
@@ -21288,7 +21081,6 @@ saying:vff-vnser-frowen-liechtmes-tag-schynt-b879ee :hasMotif motif:kyndelsmass-
 saying:vi-far-sno-i-vart-har-03c81c :hasMotif motif:mar-krakvintern-kommer .
 saying:viben-kommer-og-storken-kommer-men-2e2d92 :hasMotif motif:sommar-svalan-kommer-sommar .
 saying:vid-dorothea-tiden-faller-mesta-snon-dcd5ed :hasMotif motif:feb-dorotea-mest-sno .
-saying:vid-hart-a-torrt-var-vader-09c62c :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:vid-jacobsmasso-tiden-hores-merendels-torndon-a6cc38 :hasMotif motif:jul-jakob-askan-gar-kring-jakob .
 saying:vid-jultid-tog-di-marke-pa-b3d6b5 :hasMotif motif:dec-jul-tolv-dagar-visar-tolv-manader .
 saying:vid-klemens-och-katarina-dagarna-den-20bd74 :hasMotif motif:nov-klemens-katarina-sno-och-kold .
@@ -21300,11 +21092,9 @@ saying:vid-manskifte-blir-det-ombyte-pa-c826c0 :hasMotif motif:odat-manskifte-el
 saying:vid-manskifte-vantade-man-alltid-vaderombyte-b33345 :hasMotif motif:odat-manskifte-eller-ny-och-fullmane-medfor-vaderomslag .
 saying:vid-mickaeli-borde-havren-och-aven-7b8b29 :hasMotif motif:sep-mickelsmass-efter-ar-sno-att-vanta .
 saying:vid-midsommartiden-borjade-jarnnatternaoch-varad-022d48 :hasMotif motif:jun-juni-jarnnatter-frost .
-saying:vid-morgondagg-eller-dimmigt-vader-brukade-acdd2f :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:vid-nymane-och-fullmane-kan-ofta-6d557a :hasMotif motif:odat-manskifte-eller-ny-och-fullmane-medfor-vaderomslag .
 saying:vid-nytandning-i-synnerhet-nyarsny-kan-726401 :hasMotif motif:odat-uppratt-nymane-badar-kall-vinter-liggande-mild-vin .
 saying:vid-ombyte-av-vader-kom-sjoraa-44f324 :hasMotif motif:odat-havsfrun-eller-sjoraet-visar-sig-forebadar-vaderom .
-saying:vid-skord-af-sadan-sad-onskade-4a56cd :hasMotif motif:odat-overmogen-och-drosande-sad-bor-skordas-i-dagg-dimm .
 saying:vidare-sa-kunde-det-handa-att-6ecce6 :hasMotif motif:var-varen-gok-bar-kvist-daligt-ar .
 saying:vidare-sades-att-om-solen-sken-f5b683 :hasMotif motif:odat-solen-skiner-pa-moln-i-vaster-ger-regn .
 saying:vidare-studerades-skatorna-byggande-byggde-dessa-2b0527 :hasMotif motif:sommar-skata-bygger-hogt-vat-lagt-torr .
@@ -21354,7 +21144,6 @@ saying:vind-fran-vast-a-sydvast-har-2fd8e3 :hasMotif motif:odat-vastlig-vind-ger
 saying:vind-og-vaeta-vil-fylgjast-aat-d7fcdf :hasMotif motif:fam-vind-blast-foljs-av-regn .
 saying:vindarne-aro-ganska-foranderliga-samt-ask-67c568 :hasMotif motif:aug-augusti-askans-manad .
 saying:vinden-ifran-solens-nedgang-ar-regnets-ad0f60 :hasMotif motif:odat-vind-fran-solnedgangen-ar-regnets-uppgang .
-saying:vinden-spelade-nog-in-ocksa-det-6e2e43 :hasMotif motif:odat-nordanvind-ar-gynnsam-vid-sadd .
 saying:vine-that-buds-in-april-will-e4fb19 :hasMotif motif:apr-april-vinskott-lite-vin .
 saying:vinter-laegger-loft-paa-vande-da-8bf33e :hasMotif motif:vinter-vintern-bygger-bro .
 saying:vinteren-siger-hellemisse-allehelgens-dag-1ste-2ef143 :hasMotif motif:nov-marten-vintern-senast-vid-helgondag .

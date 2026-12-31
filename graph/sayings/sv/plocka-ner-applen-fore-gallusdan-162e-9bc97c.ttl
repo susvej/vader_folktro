@@ -17,7 +17,8 @@
 saying:plocka-ner-applen-fore-gallusdan-162e-9bc97c
     a :Saying ;
     :hasID "plocka-ner-applen-fore-gallusdan-162e-9bc97c"^^xsd:token ;
-    :hasText "Plocka ner äpplen före Gallusdan 162e Annersfår dom frost."@sv ;
+    :hasText "Plocka ner äpplen före Gallusdan 16:e Anners får dom frost."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable false ;

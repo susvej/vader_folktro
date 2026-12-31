@@ -17,7 +17,8 @@
 saying:pa-andra-satt-var-den-ock-517908
     a :Saying ;
     :hasID "pa-andra-satt-var-den-ock-517908"^^xsd:token ;
-    :hasText "På andra sätt var den ock en kritisk vecka ty så långt den veckans regn trängde ner."@sv ;
+    :hasText "På andra sätt var den ock en kritisk vecka ty så långt den veckans regn trängde ner, så långt skulle midsommarstorkan äfven gå."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

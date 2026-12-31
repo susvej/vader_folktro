@@ -17,7 +17,8 @@
 saying:kvallsrott-betydde-stormig-natt-morronrott-skva-292182
     a :Saying ;
     :hasID "kvallsrott-betydde-stormig-natt-morronrott-skva-292182"^^xsd:token ;
-    :hasText "Kvällsrött betydde stormig natt, morronrött skvä t hatt."@sv ;
+    :hasText "Kvällsrött betydde stormig natt, morronrött skvätt[?] hatt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

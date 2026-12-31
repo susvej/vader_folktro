@@ -17,7 +17,8 @@
 saying:man-trodde-att-om-det-regnade-f9d197
     a :Saying ;
     :hasID "man-trodde-att-om-det-regnade-f9d197"^^xsd:token ;
-    :hasText "man trodde: att om det regnade på petter ' dagen. (Petter katt 22 februari) så blev det ett långvarigt regn."@sv ;
+    :hasText "man trodde: att om det regnade på petter'dagen (Petter katt 22 februari) så blev det ett långvarigt regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

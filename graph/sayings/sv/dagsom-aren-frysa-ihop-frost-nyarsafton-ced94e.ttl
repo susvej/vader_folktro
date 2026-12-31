@@ -17,7 +17,8 @@
 saying:dagsom-aren-frysa-ihop-frost-nyarsafton-ced94e
     a :Saying ;
     :hasID "dagsom-aren-frysa-ihop-frost-nyarsafton-ced94e"^^xsd:token ;
-    :hasText "- dagsOm åren frysa, ihop (frost nyårsafton och nyårsnaften) blir: det sträng vinter."@sv ;
+    :hasText "Om åren frysa ihop (frost nyårsafton och nyårsnatten) blir det sträng vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

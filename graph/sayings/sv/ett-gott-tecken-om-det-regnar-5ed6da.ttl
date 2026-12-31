@@ -17,7 +17,8 @@
 saying:ett-gott-tecken-om-det-regnar-5ed6da
     a :Saying ;
     :hasID "ett-gott-tecken-om-det-regnar-5ed6da"^^xsd:token ;
-    :hasText "ett gott tecken om det regnar \"Petri fäng\" det är den förste Augusti och dagen heter nu Per."@sv ;
+    :hasText "ej heller är det ett gott tecken om det regnar \"Petri fäng\" det är den förste Augusti och dagen heter nu Per."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable false ;

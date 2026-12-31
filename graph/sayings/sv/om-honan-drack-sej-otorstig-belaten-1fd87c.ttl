@@ -17,7 +17,8 @@
 saying:om-honan-drack-sej-otorstig-belaten-1fd87c
     a :Saying ;
     :hasID "om-honan-drack-sej-otorstig-belaten-1fd87c"^^xsd:token ;
-    :hasText "om \" hönan drack sej otörstig (belåten) i takdröppe, på norra sidan av ett hus, Mattiasdagen d."@sv ;
+    :hasText "om \" hönan drack sej otörstig (belåten) i takdröppe, på norra sidan av ett hus, Mattiasdagen d. 24 febr., skulle oxen dricka ur öppen bäck, på Vårfrudan d. 25 mars\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

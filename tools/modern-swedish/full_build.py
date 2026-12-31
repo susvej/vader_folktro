@@ -8,7 +8,7 @@ own reading, "?number|reason" where none could be written). Writes the graph fil
 full-owner-list.md, the parts left out.
 
 Corrections replace those texts: verify-fixes.json (Claude, after the proofreading in verify.py),
-then full-corrections.json (the owner's download from full-review.html). Both are
+then korp-modern.json (Gemini, for wordings repaired by tools/korp-repair), then full-corrections.json (the owner's download from full-review.html). Both are
 {id: {modern, wordNotes, explanation, interpretation}}; an empty value removes the text."""
 import json
 import re
@@ -82,7 +82,8 @@ def explanations(flagged):
 def corrections():
     """{id: {field: (value, agent)}}; the owner's file wins over Claude's."""
     out = {}
-    for name, agent in (("verify-fixes.json", "claude"), ("full-corrections.json", "susanne")):
+    for name, agent in (("verify-fixes.json", "claude"), ("korp-modern.json", "gemini"),
+                        ("full-corrections.json", "susanne")):
         path = OUT / name
         if path.exists():
             for saying, fields in json.loads(path.read_text(encoding="utf-8")).items():
@@ -113,6 +114,8 @@ def main():
     count = {"modern": 0, "words": 0, "explanation": 0, "interpretation": 0}
     for row in read(OUT / "full-gemini.jsonl"):
         saying, pairs_ = row["id"], []
+        if not (ROOT / "graph" / "sayings" / "sv" / f"{saying}.ttl").exists():  # removed since
+            continue
         modern = "" if saying in wrong else modern_text(texts[saying], row["modern"])
         notes = [] if saying in wrong else word_notes(row, texts[saying], modern or texts[saying], passed)
         value, interpretation = found.get(saying, ("", False))

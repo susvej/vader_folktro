@@ -17,7 +17,8 @@
 saying:majsno-gor-frukten-ve-hette-det-8e32e3
     a :Saying ;
     :hasID "majsno-gor-frukten-ve-hette-det-8e32e3"^^xsd:token ;
-    :hasText "\" Majsnö gör frukten ve \", hette det efter gammalt, dels blir de späda blomknopparna kanske iblandförfrusna, dels går den våta tunga snön illa åt trädens grenar och kvistar."@sv ;
+    :hasText "\"Majsnö gör frukten ve\", hette det efter gammalt, dels blir de späda blomknopparna kanske ibland förfrusna, dels går den våta tunga snön illa åt trädens grenar och kvistar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable false ;

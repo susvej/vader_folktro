@@ -17,7 +17,8 @@
 saying:010-nar-vildgass-tranor-etc-borjade-bccaf1
     a :Saying ;
     :hasID "010-nar-vildgass-tranor-etc-borjade-bccaf1"^^xsd:token ;
-    :hasText "010 När vildgäss, tranor etc, började sträcka norrut var det ett säkert tecken till att våren var i antågande."@sv ;
+    :hasText "När vildgäss, tranor etc, började sträcka norrut var det ett säkert tecken till att våren var i antågande."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

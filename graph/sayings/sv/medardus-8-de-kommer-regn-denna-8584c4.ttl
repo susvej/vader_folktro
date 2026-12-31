@@ -17,7 +17,8 @@
 saying:medardus-8-de-kommer-regn-denna-8584c4
     a :Saying ;
     :hasID "medardus-8-de-kommer-regn-denna-8584c4"^^xsd:token ;
-    :hasText "Medardus 8 de - Kommer regn denna dag brukar detta bli långvarigt således försvårande höbergningen och derf öre icke önskvärt."@sv ;
+    :hasText "Medardus 8 de - Kommer regn denna dag brukar detta bli långvarigt således försvårande höbergningen och derföre icke önskvärt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

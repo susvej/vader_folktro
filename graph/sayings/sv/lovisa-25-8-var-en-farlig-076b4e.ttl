@@ -17,7 +17,8 @@
 saying:lovisa-25-8-var-en-farlig-076b4e
     a :Saying ;
     :hasID "lovisa-25-8-var-en-farlig-076b4e"^^xsd:token ;
-    :hasText "Lovisa (25 8) var en farlig kall natt."@sv ;
+    :hasText "Lovisa (25/8) var en farlig kall natt. Om det inte frös då, så kunde det inte frysa förrän i september."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable false ;

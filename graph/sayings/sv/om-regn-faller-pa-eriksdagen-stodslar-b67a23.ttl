@@ -17,7 +17,8 @@
 saying:om-regn-faller-pa-eriksdagen-stodslar-b67a23
     a :Saying ;
     :hasID "om-regn-faller-pa-eriksdagen-stodslar-b67a23"^^xsd:token ;
-    :hasText "Om regn faller på Eriksdagen \" stödslar rågen drängar \" d.v.s. bestockningen blir riklig och det ena axet efter det andra kommer fram Som förut nämnt var inhemskt 6 radigt korn det förhärskande och gaf goda skördar men man var också synnerligen mån om beredningen af kornjorden ty kornmjölet fick i de flästa fall ersätta hvetemjölet både vid bak och matlagning."@sv ;
+    :hasText "Om regn faller på Eriksdagen \"stödslar rågen drängar\" d.v.s. bestockningen blir riklig och det ena axet efter det andra kommer fram."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

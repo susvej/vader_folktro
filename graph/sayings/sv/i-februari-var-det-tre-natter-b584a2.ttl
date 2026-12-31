@@ -17,7 +17,8 @@
 saying:i-februari-var-det-tre-natter-b584a2
     a :Saying ;
     :hasID "i-februari-var-det-tre-natter-b584a2"^^xsd:token ;
-    :hasText "I februari var det tre nätter, vilkas väderlek tillmättes.. stor betydelse: De kallades \" lådingsnätter! ' Frös dat alla dessa nätter blev det varmt för Erik och rågen som då \" skre \" (gick i ax) skadas ej av frost."@sv ;
+    :hasText "I februari var det tre nätter, vilkas väderlek tillmättes stor betydelse: De kallades \"lådingsnätter\" och voro nätterna före den 15, 22 och 24 febr. Frös det alla dessa nätter blev det varmt för Erik och rågen som då \"skre\" (gick i ax) skadas ej av frost."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

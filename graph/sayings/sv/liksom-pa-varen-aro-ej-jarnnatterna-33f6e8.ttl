@@ -17,7 +17,8 @@
 saying:liksom-pa-varen-aro-ej-jarnnatterna-33f6e8
     a :Saying ;
     :hasID "liksom-pa-varen-aro-ej-jarnnatterna-33f6e8"^^xsd:token ;
-    :hasText "liksom på våren äro ej järnnätterna över förr än den 6, te juni"@sv ;
+    :hasText "liksom på våren äro ej järnnätterna över förr än den 6:te juni"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable false ;

@@ -18,6 +18,7 @@ saying:sa-langt-regnet-gar-ned-i-149fa1
     a :Saying ;
     :hasID "sa-langt-regnet-gar-ned-i-149fa1"^^xsd:token ;
     :hasText "Så långt regnet går ned i jorden den dagen så långt går torkan på sommaren."@sv ;
+    :hasSayingComment "Dagen det gäller är långfredagen."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

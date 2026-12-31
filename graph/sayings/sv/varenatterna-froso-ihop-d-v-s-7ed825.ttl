@@ -17,7 +17,8 @@
 saying:varenatterna-froso-ihop-d-v-s-7ed825
     a :Saying ;
     :hasID "varenatterna-froso-ihop-d-v-s-7ed825"^^xsd:token ;
-    :hasText "\"varenätterna\" \"fröso ihop\" d.v.s. am det var frost natten tilLden, 25, mars, och frost natten till 6, april (' gamla varfenatten \"), så blev detfrost, i 40 nätter."@sv ;
+    :hasText "Om[?] \"varenätterna\" \"fröso ihop\" d.v.s. om[?] det var frost natten till den 25 mars, och frost natten till 6 april (gamla varfenatten), så blev det frost i 40 nätter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

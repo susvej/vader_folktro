@@ -17,7 +17,8 @@
 saying:19-juli-ville-det-garna-skvatta-2166c0
     a :Saying ;
     :hasID "19-juli-ville-det-garna-skvatta-2166c0"^^xsd:token ;
-    :hasText "(19 juli) ville; det gärna, \" skvätta å regna \", veckan kallades _ därför:oftast för \" pesseveka \"."@sv ;
+    :hasText "I \"fruntimmersveckan\" som börja med Sara (19 juli) ville det gärna, \"skvätta å regna\", veckan kallades därför oftast för \"pesseveka\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

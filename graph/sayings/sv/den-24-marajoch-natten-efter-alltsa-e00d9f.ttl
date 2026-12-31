@@ -17,7 +17,8 @@
 saying:den-24-marajoch-natten-efter-alltsa-e00d9f
     a :Saying ;
     :hasID "den-24-marajoch-natten-efter-alltsa-e00d9f"^^xsd:token ;
-    :hasText "Den 24 maraJoch natten efter, alltså \"vårfrudagsnatten\", tog man märke på, ty var det frost den natten, så skulle det bli frost och kallt i fyrtio nätter därefter."@sv ;
+    :hasText "Den 24 mars[?] och natten efter, alltså \"vårfrudagsnatten\", tog man märke på, ty var det frost den natten, så skulle det bli frost och kallt i fyrtio nätter därefter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:den-8-juni4-salomonsdagen-skulle-det-3c0a7b
     a :Saying ;
     :hasID "den-8-juni4-salomonsdagen-skulle-det-3c0a7b"^^xsd:token ;
-    :hasText "Den 8 juni4 Salomonsdagen, skulle det vara vackert väden annars blev det inget gott år."@sv ;
+    :hasText "Den 8 juni Salomonsdagen, skulle det vara vackert väder annars blev det inget gott år."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

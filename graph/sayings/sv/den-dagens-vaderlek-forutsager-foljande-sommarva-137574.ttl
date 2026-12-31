@@ -18,6 +18,7 @@ saying:den-dagens-vaderlek-forutsager-foljande-sommarva-137574
     a :Saying ;
     :hasID "den-dagens-vaderlek-forutsager-foljande-sommarva-137574"^^xsd:token ;
     :hasText "Den dagens väderlek förutsäger följande sommarväder."@sv ;
+    :hasSayingComment "Dagen det gäller är Gallusdagen."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

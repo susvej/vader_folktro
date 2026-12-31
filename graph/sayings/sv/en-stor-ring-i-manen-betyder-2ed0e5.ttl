@@ -17,7 +17,8 @@
 saying:en-stor-ring-i-manen-betyder-2ed0e5
     a :Saying ;
     :hasID "en-stor-ring-i-manen-betyder-2ed0e5"^^xsd:token ;
-    :hasText "En stor ring i månen betyder att det.blir liten snöväder, men om det är liten ring blir det större oVåder med mycke snö."@sv ;
+    :hasText "En stor ring i månen betyder att det blir liten snöväder, men om det är liten ring blir det större oväder med mycke snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

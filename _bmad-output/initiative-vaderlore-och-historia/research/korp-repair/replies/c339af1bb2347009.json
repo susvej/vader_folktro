@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "[\n  {\"i\": 931, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 932, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 933, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 934, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 935, \"label\": \"fix\", \"corrected\": \"Var vädret vackert och klart då så skulle det bli ett mycket gott år med god skörd.\", \"day\": \"Den 19 mars var Josefsdagen\"},\n  {\"i\": 936, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 937, \"label\": \"fix\", \"corrected\": \"Om [?] \\\"varenätterna\\\" \\\"fröso ihop\\\" d.v.s. om [?] det var frost natten till den 25 mars, och frost natten till 6 april ('gamla varfenatten\\\"), så blev det frost i 40 nätter.\", \"day\": \"\"},\n  {\"i\": 938, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 939, \"label\": \"fix\", \"corrected\": \"Varje storm kommer ju före väderleksskifte i större skala och när det varit lugnt o vackert en tid o börjar blåsa är det så az [?] dags att förbereda regn.\", \"day\": \"\"},\n  {\"i\": 940, \"label\": \"fix\", \"corrected\": \"vi får snö i vårt hår ty \\\"kråknedanet återstår\\\" vilket sades om vädret var vårligt och vackert i slutet av mars, därmed förstås att kråknedanet inföll i April.\", \"day\": \"\"}\n]",
+      "thoughtSignature": "Eq0BCqoBAVjVB3uMG8om3afWKi8jSbPG6X3DtLEaUDiE5TzoICj2AUncw6YTpg7WE3GBZLSAuFguukXRnj2n4AjkLeQ/p9f7xEdKjW3Ge+Yl0lWTNhaSjRuxQXto7K43aVjygTP9JQ4SRN7YeGhQ9GVQFN0qSnHuRy5CDDD+I7Nz8yhgHYhOc/RKkt0I9MygO2TTOXQxhIA5IH0ZwFaDPaFR2EAngFqAZ7/756mx03Y="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 2875,
+  "candidatesTokenCount": 448,
+  "totalTokenCount": 3323,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2875
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.8-flash",
+ "responseId": "JtI1a9y2EZSC1sgPpPHIGA"
+}

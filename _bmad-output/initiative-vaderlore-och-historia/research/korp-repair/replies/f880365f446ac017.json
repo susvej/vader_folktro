@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "[\n  {\"i\": 741, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 742, \"label\": \"fix\", \"corrected\": \"Regnar det då så kommer det regn i sju veckor framöver.\", \"day\": \"sjusovardagen\"},\n  {\"i\": 743, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 744, \"label\": \"fix\", \"corrected\": \"Regnar det kyndelsmässonatten skadar[?] det humlerötterna.\", \"day\": \"\"},\n  {\"i\": 745, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 746, \"label\": \"cut\", \"corrected\": \"Regnar det pingstdagen blir det mältasäd,\", \"day\": \"\"},\n  {\"i\": 747, \"label\": \"fix\", \"corrected\": \"\\\"Regnkråkan\\\" dvs spillkråkan skriker[?] ofelbart nån dag före regn\", \"day\": \"\"},\n  {\"i\": 748, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 749, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 750, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"}\n]",
+      "thoughtSignature": "Eq0BCqoBAVjVB3t5Szx8uWps6NhBDAlLNmG+a2NW+/jy4eFv1I2lcyWpen5Oz5qsMkmcVzkKvwvQNPcpzElxZpWPKdprsFaUmS7t+0d6ii340N3Z1pWGit7bxDYSmuCzSWRgt7Nfxrpg74lJw7GAuuvaYR8WuQDrN/NBzKKx7F9W2wJGY0QHvcvuRwXQz8X1FOy/DZhxImeXf5tlToOBJIVxYSBC8xB8MINDmVKLJt0="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 1969,
+  "candidatesTokenCount": 332,
+  "totalTokenCount": 2301,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1969
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.8-flash",
+ "responseId": "StE1a7XANZGtwbUPgLawuAY"
+}

@@ -17,7 +17,8 @@
 saying:sparrar-kattorna-ut-klorna-och-reser-9a6e92
     a :Saying ;
     :hasID "sparrar-kattorna-ut-klorna-och-reser-9a6e92"^^xsd:token ;
-    :hasText "Spärrar kattorna ut klorna och reser sig opp på bakbenen Och rifver.på en vägg en dörrpost, eller ett träd, blir det storm."@sv ;
+    :hasText "Spärrar kattorna ut klorna och reser sig opp på bakbenen och rifver på en vägg en dörrpost, eller ett träd, blir det storm."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

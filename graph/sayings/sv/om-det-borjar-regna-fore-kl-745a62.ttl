@@ -17,7 +17,8 @@
 saying:om-det-borjar-regna-fore-kl-745a62
     a :Saying ;
     :hasID "om-det-borjar-regna-fore-kl-745a62"^^xsd:token ;
-    :hasText "om det börjar regna före _ kl 7 på morgonen, så blir det ej långvarig regn, men om det börjar efter kl 7 kan den räcka hela dan"@sv ;
+    :hasText "om det börjar regna före kl 7 på morgonen, så blir det ej långvarig regn, men om det börjar efter kl 7 kan den räcka hela dan"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:urban-sadan-vader-det-ar-den-94a428
     a :Saying ;
     :hasID "urban-sadan-vader-det-ar-den-94a428"^^xsd:token ;
-    :hasText "Urban, sådan väder det är den dagen blir, ' hela sommaren och det brukar stämma ganska bra enligt nyäre, iaktagelser även."@sv ;
+    :hasText "Urban, sådan väder det är den dagen blir hela sommaren och det brukar stämma ganska bra enligt nyare iaktagelser även."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

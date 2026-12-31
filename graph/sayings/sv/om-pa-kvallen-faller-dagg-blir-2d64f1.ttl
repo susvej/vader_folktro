@@ -17,7 +17,8 @@
 saying:om-pa-kvallen-faller-dagg-blir-2d64f1
     a :Saying ;
     :hasID "om-pa-kvallen-faller-dagg-blir-2d64f1"^^xsd:token ;
-    :hasText "Om på kvällen faller dagg, blir det vackert väder nästa deg men om det ej"@sv ;
+    :hasText "Om på kvällen faller dagg, blir det vackert väder nästa dag, men om det ej syns eller käns dagg på kvällen blir det regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

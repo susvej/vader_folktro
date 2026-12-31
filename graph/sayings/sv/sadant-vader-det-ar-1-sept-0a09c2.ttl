@@ -17,7 +17,8 @@
 saying:sadant-vader-det-ar-1-sept-0a09c2
     a :Saying ;
     :hasID "sadant-vader-det-ar-1-sept-0a09c2"^^xsd:token ;
-    :hasText "Sådant väder det är 1 sept."@sv ;
+    :hasText "Sådant väder det är 1 sept. blir det hela månade."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

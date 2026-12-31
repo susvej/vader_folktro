@@ -17,7 +17,8 @@
 saying:middagsvilan-trot-sist-om-askan-gick-d949c1
     a :Saying ;
     :hasID "middagsvilan-trot-sist-om-askan-gick-d949c1"^^xsd:token ;
-    :hasText "Middagsvilan tröt sist Om åskan gick då och hon stannade i norr så blev vinter."@sv ;
+    :hasText "Om åskan gick då och hon stannade i norr så blev vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

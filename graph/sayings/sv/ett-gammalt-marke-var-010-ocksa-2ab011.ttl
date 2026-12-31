@@ -17,7 +17,8 @@
 saying:ett-gammalt-marke-var-010-ocksa-2ab011
     a :Saying ;
     :hasID "ett-gammalt-marke-var-010-ocksa-2ab011"^^xsd:token ;
-    :hasText "Ett gammalt märke var 010 också: Sommaren Lika mycket snö, som det var på hustaken Marie-Bebådelsedag:den 25 mara, lika mycket snö skulle det vara, på marken den 11 maj."@sv ;
+    :hasText "Ett gammalt märke var också: Sommaren Lika mycket snö, som det var på hustaken Marie-Bebådelsedag:den 25 mars, lika mycket snö skulle det vara, på marken den 11 maj."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

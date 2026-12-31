@@ -17,7 +17,8 @@
 saying:bartolomeus324-aug-var-en-av-hostens-9a6594
     a :Saying ;
     :hasID "bartolomeus324-aug-var-en-av-hostens-9a6594"^^xsd:token ;
-    :hasText "Bartolomeus324 aug, var en av höstens viktigaste märkesdagan och vädret den.dagen torde av många ännu i dag uppmärksammas. Blev det regn då, blev skörden förstörd."@sv ;
+    :hasText "Bartolomeus 24 aug, var en av höstens viktigaste märkesdagar och vädret den dagen torde av många ännu i dag uppmärksammas. Blev det regn då, blev skörden förstörd."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

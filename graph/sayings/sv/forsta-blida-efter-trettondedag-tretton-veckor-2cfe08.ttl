@@ -17,7 +17,8 @@
 saying:forsta-blida-efter-trettondedag-tretton-veckor-2cfe08
     a :Saying ;
     :hasID "forsta-blida-efter-trettondedag-tretton-veckor-2cfe08"^^xsd:token ;
-    :hasText "Första blida efter-trettondedag, tretton _ veckor därefter är såningsdag \"."@sv ;
+    :hasText "Första blida efter-trettondedag, tretton veckor därefter är såningsdag\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

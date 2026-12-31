@@ -17,7 +17,8 @@
 saying:eu-26931-det-ansag-vara-ett-5b4528
     a :Saying ;
     :hasID "eu-26931-det-ansag-vara-ett-5b4528"^^xsd:token ;
-    :hasText "EU 26931 Det ansåg vara ett gott märke om det var kallt på Kristihimmelsfärd-dagen."@sv ;
+    :hasText "Det ansåg vara ett gott märke om det var kallt på Kristihimmelsfärd-dagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

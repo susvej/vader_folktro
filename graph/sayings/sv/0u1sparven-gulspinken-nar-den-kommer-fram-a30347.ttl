@@ -17,7 +17,8 @@
 saying:0u1sparven-gulspinken-nar-den-kommer-fram-a30347
     a :Saying ;
     :hasID "0u1sparven-gulspinken-nar-den-kommer-fram-a30347"^^xsd:token ;
-    :hasText ".0u1sparven= gulspinken, när den kommer fram blir det snö"@sv ;
+    :hasText "Gulsparven[?]= gulspinken, när den kommer fram blir det snö"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:langa-pinnar-i-myrstackarna-sa-snart-8e6797
     a :Saying ;
     :hasID "langa-pinnar-i-myrstackarna-sa-snart-8e6797"^^xsd:token ;
-    :hasText "långa pinnar i myrstackarna så snart myrorna på våren börjat springa på stackens yta, en pinne för varje andtid; sprang myrorna kvickt till toppen av en viss pinne, blev det vackert väder den andtid som den pinnen var avsedd för."@sv ;
+    :hasText "Man brukade ock sticka 1 dm. långa pinnar i myrstackarna så snart myrorna på våren börjat springa på stackens yta, en pinne för varje andtid; sprang myrorna kvickt till toppen av en viss pinne, blev det vackert väder den andtid som den pinnen var avsedd för."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

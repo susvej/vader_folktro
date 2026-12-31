@@ -17,7 +17,8 @@
 saying:de-hade-lart-sig-ute-i-a80a5f
     a :Saying ;
     :hasID "de-hade-lart-sig-ute-i-a80a5f"^^xsd:token ;
-    :hasText "De hade lärt sig ute i naturens egen lärobok.Sem till ex. färgen på kvällshimlen den kunde betyda snö om det var på vintern, regn på sommaren."@sv ;
+    :hasText "De hade lärt sig ute i naturens egen lärobok. Som[?] till ex. färgen på kvällshimlen den kunde betyda snö om det var på vintern, regn på sommaren."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

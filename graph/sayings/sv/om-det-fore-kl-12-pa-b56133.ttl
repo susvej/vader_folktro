@@ -17,7 +17,8 @@
 saying:om-det-fore-kl-12-pa-b56133
     a :Saying ;
     :hasID "om-det-fore-kl-12-pa-b56133"^^xsd:token ;
-    :hasText "Om det före kl 12 på dagen är en så stor blå fläck på himlen, att det räcker att s.12 sy ett par sjömansbyxor"@sv ;
+    :hasText "Om det före kl 12 på dagen är en så stor blå fläck på himlen, att det räcker att sy ett par sjömansbyxor av, då blir det klart väder på eftermiddagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

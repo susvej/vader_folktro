@@ -17,7 +17,8 @@
 saying:det-bada-alltid-ombyte-i-vadret-8d1fa2
     a :Saying ;
     :hasID "det-bada-alltid-ombyte-i-vadret-8d1fa2"^^xsd:token ;
-    :hasText "Det båda alltId ombyte i vädret."@sv ;
+    :hasText "Om det inträffa två nytändningar i en månad kallades det sista \"trängeny\". Det båda alltid ombyte i vädret."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:september-blir-det-mycke-regn-i-e3b81a
     a :Saying ;
     :hasID "september-blir-det-mycke-regn-i-e3b81a"^^xsd:token ;
-    :hasText "September-Blir det mycke regn i septemberykomme=yeken snö i Februari följande år."@sv ;
+    :hasText "September - Blir det mycke regn i september kommer[?] mycken[?] snö i Februari följande år."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

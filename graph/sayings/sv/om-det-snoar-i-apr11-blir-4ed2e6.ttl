@@ -17,7 +17,8 @@
 saying:om-det-snoar-i-apr11-blir-4ed2e6
     a :Saying ;
     :hasID "om-det-snoar-i-apr11-blir-4ed2e6"^^xsd:token ;
-    :hasText "Om det snöar i apr11, blir det ett gott skördeår."@sv ;
+    :hasText "Om det snöar i april, blir det ett gott skördeår."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

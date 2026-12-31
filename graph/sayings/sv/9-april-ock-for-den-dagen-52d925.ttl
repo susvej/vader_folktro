@@ -17,7 +17,8 @@
 saying:9-april-ock-for-den-dagen-52d925
     a :Saying ;
     :hasID "9-april-ock-for-den-dagen-52d925"^^xsd:token ;
-    :hasText "9 april, ock för den dagen gålde regeln, som för andra fredagar \"att 010 fredagsväder är söndagsväder\", så blev det regn på Långfredag, så blev det lika Påskdagen."@sv ;
+    :hasText "9 april, ock för den dagen gålde regeln, som för andra fredagar \"att fredagsväder är söndagsväder\", så blev det regn på Långfredag, så blev det lika Påskdagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

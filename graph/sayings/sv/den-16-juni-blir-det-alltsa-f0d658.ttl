@@ -17,7 +17,8 @@
 saying:den-16-juni-blir-det-alltsa-f0d658
     a :Saying ;
     :hasID "den-16-juni-blir-det-alltsa-f0d658"^^xsd:token ;
-    :hasText "Den 16 juni blir det alltså regn."@sv ;
+    :hasText "Genväder: Den 16 december ett stort rim. Den 16 juni blir det alltså regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

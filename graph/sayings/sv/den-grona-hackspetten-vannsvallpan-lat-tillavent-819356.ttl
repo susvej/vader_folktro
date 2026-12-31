@@ -17,7 +17,8 @@
 saying:den-grona-hackspetten-vannsvallpan-lat-tillavent-819356
     a :Saying ;
     :hasID "den-grona-hackspetten-vannsvallpan-lat-tillavent-819356"^^xsd:token ;
-    :hasText "Den gröna hackspetten (\"vannsvallpan\") lät tilläventyrs höra sitt läte, varslande om regn och man ville försäkerhets skull hå säden i trava."@sv ;
+    :hasText "Den gröna hackspetten (\"vannsvallpan\") lät tilläventyrs höra sitt läte, varslande om regn och man ville för säkerhets skull hå säden i trava."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

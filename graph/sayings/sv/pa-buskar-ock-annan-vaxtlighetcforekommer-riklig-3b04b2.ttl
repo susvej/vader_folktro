@@ -17,7 +17,8 @@
 saying:pa-buskar-ock-annan-vaxtlighetcforekommer-riklig-3b04b2
     a :Saying ;
     :hasID "pa-buskar-ock-annan-vaxtlighetcforekommer-riklig-3b04b2"^^xsd:token ;
-    :hasText "på buskar ock annan _ växtlighetcförekommer rikligt på norgonen _ blir det vackert väder hela dagen."@sv ;
+    :hasText "Om gervsnät (spindelnät) på buskar ock annan växtlighet förekommer rikligt på morgonen, blir det vackert väder hela dagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

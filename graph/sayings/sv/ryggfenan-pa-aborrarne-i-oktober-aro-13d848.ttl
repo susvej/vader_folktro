@@ -17,7 +17,8 @@
 saying:ryggfenan-pa-aborrarne-i-oktober-aro-13d848
     a :Saying ;
     :hasID "ryggfenan-pa-aborrarne-i-oktober-aro-13d848"^^xsd:token ;
-    :hasText "ryggfenan.på aborrarne i oktober äro svarta blir det en 411 kall vinter."@sv ;
+    :hasText "Om ryggfenan på aborrarne i oktober äro svarta blir det en kall vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

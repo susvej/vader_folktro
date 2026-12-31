@@ -17,7 +17,8 @@
 saying:langt-fore-jul-vanta-ovanlig-strang-c50bdd
     a :Saying ;
     :hasID "langt-fore-jul-vanta-ovanlig-strang-c50bdd"^^xsd:token ;
-    :hasText "långt före jul vänta ovanlig sträng köld och om det; t.ex. regnade mycket efter midsommar skulle man lika lång tid.„efter:jul väntailnycken snö."@sv ;
+    :hasText "Om det före midsommar var ovanligt varmt, kunde man lika långt före jul vänta ovanlig sträng köld och om det, t.ex. regnade mycket efter midsommar skulle man lika lång tid efter jul vänta mycken[?] snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

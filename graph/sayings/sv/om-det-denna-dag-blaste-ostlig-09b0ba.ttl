@@ -18,6 +18,7 @@ saying:om-det-denna-dag-blaste-ostlig-09b0ba
     a :Saying ;
     :hasID "om-det-denna-dag-blaste-ostlig-09b0ba"^^xsd:token ;
     :hasText "Om det denna dag blåste ostlig vind blef det ingen sträng vinter, eller om det regnade utan blåst, blef det en mild vinter."@sv ;
+    :hasSayingComment "Dagen det gäller är Mikaelidagen, den 29 september."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;

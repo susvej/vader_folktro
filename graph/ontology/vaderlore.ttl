@@ -855,6 +855,13 @@
     rdfs:label "godkänt av"@sv , "approved by"@en ;
     rdfs:comment "The person who approved the slot. A slot is stored only with this decision."@en .
 
+:textCorrectedBy
+    a owl:ObjectProperty ;
+    rdfs:domain :Saying ;
+    rdfs:range prov:Agent ;
+    rdfs:label "avskriften rättad av"@sv , "text corrected by"@en ;
+    rdfs:comment "Who repaired machine-reading errors or a cut-off sentence in :hasText. The attestation's :originalText keeps the transcript as it was."@en .
+
 :hasSayingComment
     a owl:DatatypeProperty , owl:FunctionalProperty ;
     rdfs:domain :Saying ;

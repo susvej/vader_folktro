@@ -17,7 +17,8 @@
 saying:var-det-starkt-norrske-blev-det-9f8748
     a :Saying ;
     :hasID "var-det-starkt-norrske-blev-det-9f8748"^^xsd:token ;
-    :hasText "var det starkt norrske blev det ruskväder inom tre dygn.Nästan allt hade sin särskilda be FTWelse."@sv ;
+    :hasText "Var det starkt norrske blev det ruskväder inom tre dygn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

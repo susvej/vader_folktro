@@ -17,7 +17,8 @@
 saying:sadana-22-1-vincentius-klart-vader-3c2832
     a :Saying ;
     :hasID "sadana-22-1-vincentius-klart-vader-3c2832"^^xsd:token ;
-    :hasText "sådana: 22 1, Vincentius: Klart väder den dagen bådar god årsväxt."@sv ;
+    :hasText "sådana: 22/1, Vincentius: Klart väder den dagen bådar god årsväxt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

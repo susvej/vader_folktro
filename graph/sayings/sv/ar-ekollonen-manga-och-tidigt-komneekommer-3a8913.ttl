@@ -17,7 +17,8 @@
 saying:ar-ekollonen-manga-och-tidigt-komneekommer-3a8913
     a :Saying ;
     :hasID "ar-ekollonen-manga-och-tidigt-komneekommer-3a8913"^^xsd:token ;
-    :hasText "Är ekollonen _ många och tidigt komnEekommer dettmycket snö före jul der efter mycket kali., är det maskar i dom blir det ett gott år, äro de inuti våta."@sv ;
+    :hasText "Är ekollonen många och tidigt komne[?], kommer det mycket snö före jul, der efter mycket kallt[?], är det maskar i dom blir det ett gott år, äro de inuti våta blir det en rengnig sommar, äro de magra, blir sommaren torr och het."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

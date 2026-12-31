@@ -18,6 +18,7 @@ saying:sadan-vaderleken-var-den-dagen-blev-333f31
     a :Saying ;
     :hasID "sadan-vaderleken-var-den-dagen-blev-333f31"^^xsd:token ;
     :hasText "Sådan väderleken var den dagen blev den sedan i sju veckor efteråt."@sv ;
+    :hasSayingComment "Dagen det gäller är kyndelsmässodagen."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

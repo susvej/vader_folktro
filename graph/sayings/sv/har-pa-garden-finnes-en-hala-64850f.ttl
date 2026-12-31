@@ -17,7 +17,8 @@
 saying:har-pa-garden-finnes-en-hala-64850f
     a :Saying ;
     :hasID "har-pa-garden-finnes-en-hala-64850f"^^xsd:token ;
-    :hasText "Här: på gården finnes en håla i marken, som de gamla, sedan.. urminnes: tider \" spått \" sen, eller tidig: vår samt torr eller våt sommår. en halv; meter djup och ett par meter i diameterl är utan vatten blir det regnig väderlek, är den däremot full blir det torka."@sv ;
+    :hasText "Här på gården finnes en håla i marken, som de gamla, sedan urminnes tider \"spått\" sen, eller tidig vår samt torr eller våt sommar. Om denna håla, som ej är mer än cirka en halv meter djup och ett par meter i diameter är utan vatten blir det regnig väderlek, är den däremot full blir det torka."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:om-svalornaaflyga-lagt-lovaael-detta-regni-37d3b8
     a :Saying ;
     :hasID "om-svalornaaflyga-lagt-lovaael-detta-regni-37d3b8"^^xsd:token ;
-    :hasText "Om svalornaaflyga lågt; lovaäel detta regni vilket dock endast avsåg denärmaste timmarna eller dygnet."@sv ;
+    :hasText "Om svalorna flyga lågt; lovade [?] detta regn, vilket dock endast avsåg de närmaste timmarna eller dygnet."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

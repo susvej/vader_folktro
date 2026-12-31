@@ -17,7 +17,8 @@
 saying:hores-askan-i-november-betyder-det-2dbc0b
     a :Saying ;
     :hasID "hores-askan-i-november-betyder-det-2dbc0b"^^xsd:token ;
-    :hasText "Höres åskan i November betyder det sträng vinterl Är bröstbenet i Mårtens gås brunt så kommer mycken snö."@sv ;
+    :hasText "Höres åskan i November betyder det sträng vinter. Är bröstbenet i Mårtens gås brunt så kommer mycken snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

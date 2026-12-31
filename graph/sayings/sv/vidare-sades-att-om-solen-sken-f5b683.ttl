@@ -17,7 +17,8 @@
 saying:vidare-sades-att-om-solen-sken-f5b683
     a :Saying ;
     :hasID "vidare-sades-att-om-solen-sken-f5b683"^^xsd:token ;
-    :hasText "Vidare sades att om solen sken tidigt en morgon på de västra molnen blev det säkert regn under dagen, men om solen till ex gick ner klar och strålande på kvällen var man säker på vackert"@sv ;
+    :hasText "Vidare sades att om solen sken tidigt en morgon på de västra molnen blev det säkert regn under dagen, men om solen till ex gick ner klar och strålande på kvällen var man säker på vackert väder dagen därpå, gick solen däremot, i moln sades [?] \"solen går i säck\" väntades regn dagen därpå."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

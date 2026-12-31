@@ -17,7 +17,8 @@
 saying:lika-mycket-sno-som-det-var-ff6918
     a :Saying ;
     :hasID "lika-mycket-sno-som-det-var-ff6918"^^xsd:token ;
-    :hasText "Lika mycket snö, som det var på hustaken på vårfrudag, skulle det vara 010 på åkerrenarna den 1:a maj och i \"norrlutorna\" den 18 maj (Ers-mäss)."@sv ;
+    :hasText "Lika mycket snö, som det var på hustaken på vårfrudag, skulle det vara på åkerrenarna den 1:a maj och i \"norrlutorna\" den 18 maj (Ers-mäss)."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

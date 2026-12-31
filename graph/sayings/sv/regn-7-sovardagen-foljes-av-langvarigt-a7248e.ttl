@@ -17,7 +17,8 @@
 saying:regn-7-sovardagen-foljes-av-langvarigt-a7248e
     a :Saying ;
     :hasID "regn-7-sovardagen-foljes-av-langvarigt-a7248e"^^xsd:token ;
-    :hasText "Regn 7 (sovardagen.följes av långvarigt regn."@sv ;
+    :hasText "Regn 7-sovardagen följes av långvarigt regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;
