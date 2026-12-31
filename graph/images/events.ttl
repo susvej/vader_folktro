@@ -136,6 +136,16 @@ image:1644-mingdynastins-fall
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
     dct:source <https://commons.wikimedia.org/wiki/File:Du_Halde_-_Description_de_la_Chine_-_Vol_2_feuille_113.jpg> .
 
+event:1644-1645-campanius-vader-i-nya-sverige :hasPicture image:1644-1645-campanius-vader-i-nya-sverige .
+
+image:1644-1645-campanius-vader-i-nya-sverige
+    a :Picture ;
+    :fileName "1644-1645-campanius-vader-i-nya-sverige.jpg"^^xsd:anyURI ;
+    :hasText "”Novae Sveciae” (Nya Sverige i Amerika). Äldre kopparstick med latinsk rubrik."@sv ;
+    :altText "Stick av människor och hyddor i ett landskap under en latinsk rubrik"@sv ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:NouvSuede.jpg> .
+
 event:1658-crossing-of-the-belts :hasPicture image:1658-crossing-of-the-belts .
 
 image:1658-crossing-of-the-belts
@@ -167,6 +177,17 @@ image:1695-1697-stora-svalten
     dct:creator "Antti Leppänen"@und ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dct:source <https://commons.wikimedia.org/wiki/File:Bark_bread_Museum_Flame.jpg> .
+
+event:1709-stora-frostvintern :hasPicture image:1709-stora-frostvintern .
+
+image:1709-stora-frostvintern
+    a :Picture ;
+    :fileName "1709-stora-frostvintern.jpg"^^xsd:anyURI ;
+    :hasText "Den frusna lagunen i Venedig vintern 1708–09. Målning av Gabriele Bella."@sv ;
+    :altText "Människor går, leker och faller på isen framför en husrad"@sv ;
+    dct:creator "Gabriele Bella"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Venice_frozen_lagoon_1708.jpg> .
 
 event:1719-armfeldts-karoliner :hasPicture image:1719-armfeldts-karoliner .
 
@@ -277,6 +298,17 @@ image:1781-stormbyn-vid-yorktown
     dct:creator "John Trumbull"@und ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
     dct:source <https://commons.wikimedia.org/wiki/File:Surrender_of_Lord_Cornwallis.jpg> .
+
+event:1783-1785-laki-och-moduhardindin :hasPicture image:1783-1785-laki-och-moduhardindin .
+
+image:1783-1785-laki-och-moduhardindin
+    a :Picture ;
+    :fileName "1783-1785-laki-och-moduhardindin.jpg"^^xsd:anyURI ;
+    :hasText "Lakis kraterrad på Island i vår tid."@sv ;
+    :altText "Mossklädda kratrar och lavaberg i ett öde landskap"@sv ;
+    dct:creator "Chmee2 / Valtameri"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/3.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Laki_fissure_(2).jpg> .
 
 event:1788-1789-frankrike-fore-revolutionen :hasPicture image:1788-1789-frankrike-fore-revolutionen .
 
@@ -398,6 +430,17 @@ image:1863-regnet-efter-gettysburg
     dct:creator "Thure de Thulstrup / Adam Cuerden"@und ;
     dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
     dct:source <https://commons.wikimedia.org/wiki/File:Thure_de_Thulstrup_-_L._Prang_and_Co._-_Battle_of_Gettysburg_-_Restoration_by_Adam_Cuerden_(cropped).jpg> .
+
+event:1867-1869-nodaren :hasPicture image:1867-1869-nodaren .
+
+image:1867-1869-nodaren
+    a :Picture ;
+    :fileName "1867-1869-nodaren.jpg"^^xsd:anyURI ;
+    :hasText "Svält i norra Sverige. Teckning ur tidningen Fäderneslandet, 1867."@sv ;
+    :altText "En utsvulten familj med barn i en fattig stuga"@sv ;
+    dct:creator "Fäderneslandet, old Swedish newspaper"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Starvation_image_from_F%C3%A4derneslandet_1867.jpg> .
 
 event:1871-stora-branden-i-chicago :hasPicture image:1871-stora-branden-i-chicago .
 
@@ -591,6 +634,17 @@ image:1941-framfor-moskva
     dct:creator "Knorring / Олег Кнорринг"@und ;
     dct:license <https://creativecommons.org/licenses/by-sa/3.0/> ;
     dct:source <https://commons.wikimedia.org/wiki/File:RIAN_archive_887721_Defense_of_Moscow.jpg> .
+
+event:1944-d-dagen :hasPicture image:1944-d-dagen .
+
+image:1944-d-dagen
+    a :Picture ;
+    :fileName "1944-d-dagen.jpg"^^xsd:anyURI ;
+    :hasText "James Stagg, de allierades chefsmeteorolog inför D-dagen."@sv ;
+    :altText "Porträtt av en man med mustasch i flygvapnets uniform"@sv ;
+    dct:creator "Royal Air Force official photographer"@und ;
+    dct:license <https://creativecommons.org/publicdomain/mark/1.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Operation_Overlord_(the_Normandy_Landings)-_D-day_6_June_1944-_Personalities_CH14235.jpg> .
 
 event:1944-ardenneroffensiven :hasPicture image:1944-ardenneroffensiven .
 
@@ -821,3 +875,14 @@ image:2019-2020-den-svarta-sommaren
     dct:creator "Montage created by Patrickgom0"@und ;
     dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
     dct:source <https://commons.wikimedia.org/wiki/File:2019-20_Australia_Bushfires_season_montage.png> .
+
+event:2026-flodvagen-i-nepal-och-tibet :hasPicture image:2026-flodvagen-i-nepal-och-tibet .
+
+image:2026-flodvagen-i-nepal-och-tibet
+    a :Picture ;
+    :fileName "2026-flodvagen-i-nepal-och-tibet.jpg"^^xsd:anyURI ;
+    :hasText "Dalen vid Syaphru i Nepal med berget Lirung, sedd från Dhunche. Fotot är taget före flodvågen."@sv ;
+    :altText "En djup dal mellan branta berg med snötoppar i bakgrunden"@sv ;
+    dct:creator "Rajivkilanashrestha"@und ;
+    dct:license <https://creativecommons.org/licenses/by-sa/4.0/> ;
+    dct:source <https://commons.wikimedia.org/wiki/File:Mt._Lirung_from_Dhunche.jpg> .
