@@ -270,6 +270,8 @@ def test_no_scripts_or_third_party_resources(site):
         content = re.sub(r'<img (?:class="(?:footer-)?logo" )?src="/logo\.png" alt="[^"]*" width="\d+" height="\d+"(?: loading="lazy")?>', "", content)
         if page == site / "om-sajten" / "index.html":  # and its own pictures (story 7.10)
             content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*" loading="lazy">', "", content)
+        if page.parent.parent == site / "saying":  # and its painting from "Om sajten"
+            content = re.sub(r'<img src="/om/[a-z]+\.jpg" alt="[^"]*">', "", content)
         if page.parent.parent == site / "event":  # and its copy of a free picture (story 6.5)
             content = re.sub(r'<img src="/bild/[a-z0-9-]+\.(?:jpg|png)" alt="[^"]*">', "", content)
         assert re.search(r"\ssrc\s*=", content, re.I) is None, page
@@ -448,6 +450,9 @@ def test_kyndelsmass_page_shows_day_name_date_attestation_flag_and_class(site):
     assert "<dt>Testbarhet</dt><dd>Testbart på historiska data</dd>" in content
     # an attestation with its source and edition
     assert "<h2>Källa</h2>" in content
+    # every section waits behind its heading
+    assert content.count("<h2>") == content.count('<details class="fold">\n<summary><h2>')
+    assert '<details class="fold" open' not in content
     assert "Samling af bemärkelsedagar" in content and "Antiqvarisk tidskrift för Sverige 7:2" in content
     assert "<dt>Ställe</dt><dd>s. 36 (bild 142)</dd>" in content
     assert "ännu inte granskat av en person" in content
@@ -671,6 +676,15 @@ def test_about_page_pictures_are_the_sites_own_files(site):
     for name in re.findall(r'src="/(om/[^"]+)"', read(site / "om-sajten" / "index.html")):
         assert (site / name).is_file(), name
     assert {p.name for p in (site / "om").iterdir()} == {p.name for p in site_module.about.PICTURES.glob("*.jpg")}
+
+
+def test_bird_saying_page_shows_its_painting(real_graph):
+    site = site_module.Site(real_graph, site_module.Config(real_graph.base, EMAIL))
+    picture, alt, slug, credit, _ = site_module.about.BIRDS[0]
+    shown = site_module.about.saying_picture(site, URIRef(f"{real_graph.base}saying/{slug}"))
+    assert f'<img src="/om/{picture}.jpg" alt="{alt}">' in shown
+    assert credit in shown and "commons.wikimedia.org/wiki/File:" in shown
+    assert site_module.about.saying_picture(site, URIRef(f"{real_graph.base}saying/{SJUSOVARE}")) == ""
 
 
 def test_about_page_bird_sayings_are_in_the_real_graph(real_graph):

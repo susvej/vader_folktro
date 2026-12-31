@@ -231,6 +231,20 @@ def test_chart(tests: list[tuple[str, str, float, float, int]]) -> str:
 
 # --- sections ----------------------------------------------------------------------------
 
+def painting_credit(credit: str, commons: str) -> str:
+    """The painting's maker and title, linked to its file page on Wikimedia Commons."""
+    return "Bild: " + link("https://commons.wikimedia.org/wiki/File:" + quote(commons.replace(" ", "_")), escape(credit))
+
+
+def saying_picture(site: Site, saying: URIRef) -> str:
+    """The painting a saying has on "Om sajten", for its own page too."""
+    for picture, alt, slug, credit, commons in BIRDS:
+        if str(saying) == f"{site.base}saying/{slug}":
+            return (f'<figure class="saying-picture"><img src="/om/{picture}.jpg" alt="{escape(alt)}">\n'
+                    f'<figcaption class="meta">{painting_credit(credit, commons)}</figcaption></figure>\n')
+    return ""
+
+
 def bird_cards(site: Site) -> str:
     """Bird sayings with paintings. Each shows its wording from the graph, with its source
     and licence (INV-2), and our verdict when there is one."""
@@ -258,10 +272,9 @@ def bird_cards(site: Site) -> str:
             name = site.label(source)
             notes += (f'<p class="meta">Källa: {link(str(copies[0]), name) if copies else name}. '
                       f"Licens: {site.licences(source)}.</p>\n")
-        commons_page = "https://commons.wikimedia.org/wiki/File:" + quote(commons.replace(" ", "_"))
         out += (f'<figure class="bird"><img src="/om/{picture}.jpg" alt="{escape(alt)}" loading="lazy">\n'
                 f'<figcaption><q>{shown}</q>\n{notes}<p><a href="/{escape(site.page_path(saying))}">'
-                f'Mer om ordspråket</a></p>\n<p class="meta">Bild: {link(commons_page, escape(credit))}</p>'
+                f'Mer om ordspråket</a></p>\n<p class="meta">{painting_credit(credit, commons)}</p>'
                 "</figcaption></figure>\n")
     return out
 
