@@ -439,7 +439,7 @@ class Site:
             "<footer>\n"
             f'<p>Hittat ett fel? <a href="mailto:{e(self.config.email)}?subject={e(subject)}">'
             f"Skicka en rättelse med e-post</a> ({e(self.config.email)}).</p>\n"
-            '<p>Ingen inloggning, inga kakor, ingen spårning. <a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
+            '<p><a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>\n'
             f"{logo}"
             "</footer>\n</body>\n</html>\n"
         )
@@ -1450,9 +1450,10 @@ class Site:
                 continue
             on = f"{int(month_day[3:])} {MONTHS[int(month_day[:2]) - 1]}"
             items = self.ul([f"<strong>{n.year}:</strong> <q>{e(n.text)}</q>" for n in notes])
-            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2 class="page-heading">Dagens väder</h2>\n<h3>Ur Årstafruns dagbok</h3>\n'
+            blocks.append(f'<div class="diary" data-diary="{month_day}" hidden>\n<h2 class="page-heading">Dagens väder</h2>\n'
+                          '<details class="fold">\n<summary><h3>Ur Årstafruns dagbok</h3></summary>\n'
                           f"<p>Vad Märta Helena Reenstierna på Årsta noterade om vädret den {on}:</p>\n"
-                          f'{items}<p class="meta">{credit}</p>\n</div>\n')
+                          f'{items}<p class="meta">{credit}</p>\n</details>\n</div>\n')
         return "".join(blocks)
 
     def scheduled_days(self) -> list[tuple[str, Node, Node | None]]:

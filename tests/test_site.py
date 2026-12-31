@@ -306,6 +306,9 @@ def test_every_page_is_swedish(site):
         content = read(page)
         assert content.startswith('<!DOCTYPE html>\n<html lang="sv">'), page
         assert '<nav><a href="/">Dagens ordspråk</a> <a href="/alla">Alla ordspråk</a> <a href="/historia">Väderhistoria</a> <a href="/om-sajten">Om sajten</a> <a href="/kallor">Källor</a></nav>' in content, page
+        footer = content.split("<footer>", 1)[1]
+        assert '<p><a href="/om-sajten">Om sajten</a>. <a href="/kallor">Källor</a>.</p>' in footer, page
+        assert "Ingen inloggning" not in footer, page
         assert "Skicka en rättelse" in content, page
 
 
