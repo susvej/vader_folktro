@@ -17,7 +17,8 @@
 saying:pask-blaser-det-fran-norr-tredjedag-5ff30e
     a :Saying ;
     :hasID "pask-blaser-det-fran-norr-tredjedag-5ff30e"^^xsd:token ;
-    :hasText "Påsk Blåser det från norr tredjedag påsk skulle) det bli nolavän."@sv ;
+    :hasText "Påsk Blåser det från norr tredjedag påsk skulle det bli nolavän till tredjedag Pingst."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;

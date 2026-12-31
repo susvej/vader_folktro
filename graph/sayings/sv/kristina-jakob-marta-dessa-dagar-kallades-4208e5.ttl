@@ -17,7 +17,8 @@
 saying:kristina-jakob-marta-dessa-dagar-kallades-4208e5
     a :Saying ;
     :hasID "kristina-jakob-marta-dessa-dagar-kallades-4208e5"^^xsd:token ;
-    :hasText "Kristina Jakob Marta dessa dagar kallades \"pessa\" - vecka \" = den våta veckan då regnade det oftast och denna vecka oroade man sig för."@sv ;
+    :hasText "Kristina Jakob Marta dessa dagar kallades \"pessa\"-vecka = den våta veckan då regnade det oftast och denna vecka oroade man sig för."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

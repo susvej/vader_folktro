@@ -17,7 +17,8 @@
 saying:enensam-skata-bebadar-elakt-vader-542e56
     a :Saying ;
     :hasID "enensam-skata-bebadar-elakt-vader-542e56"^^xsd:token ;
-    :hasText "Enensam skata.. bebådar elakt väder"@sv ;
+    :hasText "En ensam skata bebådar elakt väder"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

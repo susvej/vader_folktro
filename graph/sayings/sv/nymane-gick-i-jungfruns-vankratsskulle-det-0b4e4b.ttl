@@ -17,7 +17,8 @@
 saying:nymane-gick-i-jungfruns-vankratsskulle-det-0b4e4b
     a :Saying ;
     :hasID "nymane-gick-i-jungfruns-vankratsskulle-det-0b4e4b"^^xsd:token ;
-    :hasText "nymåne gick i jungfruns:vänkratsskulle det bli litet snö men mycket kallt under den följande vintern"@sv ;
+    :hasText "om första nymåne gick i jungfruns vänkrats skulle det bli litet snö men mycket kallt under den följande vintern"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;

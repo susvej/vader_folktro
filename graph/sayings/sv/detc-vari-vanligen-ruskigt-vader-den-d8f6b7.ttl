@@ -17,7 +17,8 @@
 saying:detc-vari-vanligen-ruskigt-vader-den-d8f6b7
     a :Saying ;
     :hasID "detc-vari-vanligen-ruskigt-vader-den-d8f6b7"^^xsd:token ;
-    :hasText "Detc vari.vanligen ruskigt väder den _ veckan."@sv ;
+    :hasText "Det var vanligen ruskigt väder den veckan."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable false ;

@@ -18,6 +18,7 @@ saying:sadan-vaderleken-ar-denna-dag-sadan-af8080
     a :Saying ;
     :hasID "sadan-vaderleken-ar-denna-dag-sadan-af8080"^^xsd:token ;
     :hasText "Sådan väderleken är denna dag, sådan blir den överhuvud taget under hela månaden."@sv ;
+    :hasSayingComment "Dagen det gäller är Egidius, den 1 september."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

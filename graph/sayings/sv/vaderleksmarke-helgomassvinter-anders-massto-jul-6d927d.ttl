@@ -17,7 +17,8 @@
 saying:vaderleksmarke-helgomassvinter-anders-massto-jul-6d927d
     a :Saying ;
     :hasID "vaderleksmarke-helgomassvinter-anders-massto-jul-6d927d"^^xsd:token ;
-    :hasText "väderleksmärke \", Helgomässvinter = Anders, mässtö = jul sommar å påsk snö, ock då skulle det bli sen vårsådd det året."@sv ;
+    :hasText "Helgomässvinter = Andersmässtö = jul sommar å påsk snö, ock då skulle det bli sen vårsådd det året."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

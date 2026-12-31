@@ -17,7 +17,8 @@
 saying:snon-som-kom-lade-sig-i-d2c837
     a :Saying ;
     :hasID "snon-som-kom-lade-sig-i-d2c837"^^xsd:token ;
-    :hasText "snön som kom, lade sig i drivor, så skulle det bli hård vinter och mycket snö och frost, men lade sig snön jämt över markerna, så skulle den snart gå bort, och det skulle inte bli någon vidare vinter."@sv ;
+    :hasText "Om den första snön som kom, lade sig i drivor, så skulle det bli hård vinter och mycket snö och frost, men lade sig snön jämt över markerna, så skulle den snart gå bort, och det skulle inte bli någon vidare vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

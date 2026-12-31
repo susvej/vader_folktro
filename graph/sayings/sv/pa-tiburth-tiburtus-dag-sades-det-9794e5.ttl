@@ -17,7 +17,8 @@
 saying:pa-tiburth-tiburtus-dag-sades-det-9794e5
     a :Saying ;
     :hasID "pa-tiburth-tiburtus-dag-sades-det-9794e5"^^xsd:token ;
-    :hasText "På Tiburth (Tiburtus) dag sades det att björn jeek ur ide, att myggen börja dansa i solskenet, att imrorna feck å kom i farten, ock att ormarnaAcom framhöR9Weå värmde sej., om det 010 var solsken."@sv ;
+    :hasText "På Tiburth (Tiburtus) dag sades det att björn jeek ur ide, att myggen börja dansa i solskenet, att imrorna feck å kom i farten, ock att ormarna com fram och[?] värmde sej, om det var solsken."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:man-har-har-lange-hallit-pa-75488d
     a :Saying ;
     :hasID "man-har-har-lange-hallit-pa-75488d"^^xsd:token ;
-    :hasText "Man har här länge hållit på med att tro att om visst slags: väder länge varit rådande, och då sedan omslag äger rum, det 010 gärna då bliver på en fredag."@sv ;
+    :hasText "Man har här länge hållit på med att tro att om visst slags väder länge varit rådande, och då sedan omslag äger rum, det gärna då bliver på en fredag."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable false ;

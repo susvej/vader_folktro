@@ -21,7 +21,7 @@ from vaderlore.import_sayings import (
     HAND_WRITTEN,
     CNE, DEFAULT_INPUT, DIGESTS_DIR, GENERATED, GENERATED_32, MOTIF_KINDS, OTHER_REPORT, SOURCES, VariantGroup,
     build_motifs, motifs_turtle, read_input, read_parent_motifs, read_undated_grouping, read_variant_groups, read_rows, read_translations, report_other, resolve, resolve_other, run, saying_id,
-    repair_mojibake, saying_turtle, taken, write,
+    repair_mojibake, saying_turtle, taken, write, correct, read_corrections,
 )
 
 V = vocab(PLACEHOLDER_BASE)
@@ -904,3 +904,20 @@ def test_a_parent_whose_saying_is_not_imported_is_too_small(tmp_path):
     with pytest.raises(ValueError, match="fewer than two members in the graph"):
         build_motifs(resolve(rows, tmp_path).sayings, DATED, {f"u{i}" for i in range(1, 8)},
                      read_undated_grouping(tmp_path, DATED), read_parent_motifs(tmp_path))
+
+
+# --- Repaired transcripts (digests/corrections-*.jsonl) --------------------------------------
+
+def test_a_correction_changes_the_wording_and_keeps_the_id_and_the_original(tmp_path):
+    source = tmp_path / "sayings.jsonl"
+    source.write_text(json.dumps(row(text="Reg_n.", text_norm="Reg_n.")) + "\n", encoding="utf-8")
+    plain = resolve(read_input(source, tmp_path), tmp_path).sayings[0]
+    fix = tmp_path / "corrections-x.jsonl"
+    fix.write_text('{"unique_id": "u00001", "was": "Reg_n.", "text": "Regn."}\n', encoding="utf-8")
+    saying = resolve(read_input(source, tmp_path), tmp_path).sayings[0]
+    correct([saying], read_corrections(tmp_path, {"u00001"}))
+    assert saying.id == plain.id and saying.text == "Regn."
+    turtle = saying_turtle(saying)
+    assert ':textCorrectedBy agent:claude' in turtle and ':originalText "Reg_n."@sv' in turtle
+    with pytest.raises(ValueError, match="does not match"):
+        correct([saying], read_corrections(tmp_path, {"u00001"}))

@@ -17,7 +17,8 @@
 saying:t-ex-till-oss-skriver-ni-0ac247
     a :Saying ;
     :hasID "t-ex-till-oss-skriver-ni-0ac247"^^xsd:token ;
-    :hasText "T.ex. till oss skriver Ni om Kyndelsmässodagen: \" Om det dröpe vått från taket den dagen, så sade man, att \" jungfru 010 Maria har hängt ut sina.kyrkokläder:till tork! \""@sv ;
+    :hasText "T.ex. till oss skriver Ni om Kyndelsmässodagen: \" Om det dröpe vått från taket den dagen, så sade man, att \" jungfru Maria har hängt ut sina kyrkokläder till tork! \""@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

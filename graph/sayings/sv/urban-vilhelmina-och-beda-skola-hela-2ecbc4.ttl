@@ -17,7 +17,8 @@
 saying:urban-vilhelmina-och-beda-skola-hela-2ecbc4
     a :Saying ;
     :hasID "urban-vilhelmina-och-beda-skola-hela-2ecbc4"^^xsd:token ;
-    :hasText "\"Urban, Vilhelmina och Beda skola hela sommaren leda\" Äro dessa:Aagar vackra, blir sommaren vacker, och tvärtom."@sv ;
+    :hasText "\"Urban, Vilhelmina och Beda skola hela sommaren leda\" Äro dessa dagar [?] vackra, blir sommaren vacker, och tvärtom."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

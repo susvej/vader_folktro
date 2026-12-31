@@ -17,7 +17,8 @@
 saying:viktor-sager-far-min-var-alltid-a74f11
     a :Saying ;
     :hasID "viktor-sager-far-min-var-alltid-a74f11"^^xsd:token ;
-    :hasText "Viktor säger:: \" Far min var alltid noga med att se efter första _ ny på året, som vädret då var skulle det bli treJny till. \""@sv ;
+    :hasText "Viktor säger: \"Far min var alltid noga med att se efter första ny på året, som vädret då var skulle det bli tre ny till.\""@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

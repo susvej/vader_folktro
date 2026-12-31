@@ -17,7 +17,8 @@
 saying:far-sa-att-nar-vintern-var-1d1622
     a :Saying ;
     :hasID "far-sa-att-nar-vintern-var-1d1622"^^xsd:token ;
-    :hasText "\" Far sa att när vintern var riktigt svår och kall blev det ett bra fiskeår."@sv ;
+    :hasText "Far sa att när vintern var riktigt svår och kall blev det ett bra fiskeår."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:om-askan-gar-eller-goken-forsta-7cbc34
     a :Saying ;
     :hasID "om-askan-gar-eller-goken-forsta-7cbc34"^^xsd:token ;
-    :hasText "OM åskan går:eller göken första gången gal medan det ännu är is på sjöarna, blir dålig fiskesommar, våra fäder som fiskade mycke lade stor vikt på det, som också stämde bra ibland."@sv ;
+    :hasText "Om åskan går eller göken första gången gal medan det ännu är is på sjöarna, blir dålig fiskesommar, våra fäder som fiskade mycke lade stor vikt på det, som också stämde bra ibland."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

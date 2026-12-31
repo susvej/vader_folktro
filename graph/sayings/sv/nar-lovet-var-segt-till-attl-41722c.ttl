@@ -17,7 +17,8 @@
 saying:nar-lovet-var-segt-till-attl-41722c
     a :Saying ;
     :hasID "nar-lovet-var-segt-till-attl-41722c"^^xsd:token ;
-    :hasText "När lövet var segt till attL sitta på om hösten bådade det; sträng vinter."@sv ;
+    :hasText "När lövet var segt till att sitta på om hösten bådade det sträng vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

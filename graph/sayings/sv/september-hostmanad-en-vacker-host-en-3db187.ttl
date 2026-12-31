@@ -17,7 +17,8 @@
 saying:september-hostmanad-en-vacker-host-en-3db187
     a :Saying ;
     :hasID "september-hostmanad-en-vacker-host-en-3db187"^^xsd:token ;
-    :hasText "September:höstmånad en vacker höst en underlig vinter."@sv ;
+    :hasText "September: höstmånad en vacker höst en underlig vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

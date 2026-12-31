@@ -17,7 +17,8 @@
 saying:war-det-mulet-hela-dagen-blev-2d004c
     a :Saying ;
     :hasID "war-det-mulet-hela-dagen-blev-2d004c"^^xsd:token ;
-    :hasText "War det mulet hela dagen blev: sommaren regnig och det bästa tecknet van."@sv ;
+    :hasText "War det mulet hela dagen blev sommaren regnig och det bästa tecknet var när mulet och solsken omväxlade."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:var-bengts-dagen-den-21-mars-e10b93
     a :Saying ;
     :hasID "var-bengts-dagen-den-21-mars-e10b93"^^xsd:token ;
-    :hasText "Var Bengts-dagen (den 21 Mars Bendictus) klart och torrt:, vårväder att förvänta, och var den regnig blev det en våt vår."@sv ;
+    :hasText "Var Bengts-dagen (den 21 Mars Bendictus) klart och torrt, vårväder att förvänta, och var den regnig blev det en våt vår."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:var-ekapplet-tomt-inuti-sa-skulle-471cc5
     a :Saying ;
     :hasID "var-ekapplet-tomt-inuti-sa-skulle-471cc5"^^xsd:token ;
-    :hasText "Vår ekäpplet tomt inuti, så skulle det bli mycket, snö."@sv ;
+    :hasText "Var ekäpplet tomt inuti, så skulle det bli mycket snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

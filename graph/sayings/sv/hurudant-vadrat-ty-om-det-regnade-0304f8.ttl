@@ -17,7 +17,9 @@
 saying:hurudant-vadrat-ty-om-det-regnade-0304f8
     a :Saying ;
     :hasID "hurudant-vadrat-ty-om-det-regnade-0304f8"^^xsd:token ;
-    :hasText "hurudant.vädrat ty om det regnade.denna dag, så skulle det bli regn i sju vemkor (. '"@sv ;
+    :hasText "hurudant vädret ty om det regnade denna dag, så skulle det bli regn i sju veckor[?]."@sv ;
+    :hasSayingComment "Dagen det gäller är Sjusovaredagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

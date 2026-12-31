@@ -17,7 +17,8 @@
 saying:410-september-fora-mikaels-dag-kommer-bd9be7
     a :Saying ;
     :hasID "410-september-fora-mikaels-dag-kommer-bd9be7"^^xsd:token ;
-    :hasText "410 September) Föra:Mikaels dag kommer alltid snön."@sv ;
+    :hasText "Föra[?] Mikaels dag kommer alltid snön."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

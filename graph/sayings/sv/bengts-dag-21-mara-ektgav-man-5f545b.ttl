@@ -17,7 +17,8 @@
 saying:bengts-dag-21-mara-ektgav-man-5f545b
     a :Saying ;
     :hasID "bengts-dag-21-mara-ektgav-man-5f545b"^^xsd:token ;
-    :hasText "Bengts dag (21 mara) ektgav man om _ väderleken då var torr."@sv ;
+    :hasText "Bengts dag (21 mars) aktgav man om väderleken då var torr eller våt och därför rättade man utsädet."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

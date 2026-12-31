@@ -17,7 +17,8 @@
 saying:regnkrakan-dvs-spillkrakan-skiker-ofelbart-nan-373e6d
     a :Saying ;
     :hasID "regnkrakan-dvs-spillkrakan-skiker-ofelbart-nan-373e6d"^^xsd:token ;
-    :hasText "Regnkråkan \" dvs spillkråkan skiker ofelbart nån dag före regn"@sv ;
+    :hasText "\"Regnkråkan\" dvs spillkråkan skriker[?] ofelbart nån dag före regn"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

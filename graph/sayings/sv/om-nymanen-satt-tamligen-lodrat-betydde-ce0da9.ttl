@@ -17,7 +17,8 @@
 saying:om-nymanen-satt-tamligen-lodrat-betydde-ce0da9
     a :Saying ;
     :hasID "om-nymanen-satt-tamligen-lodrat-betydde-ce0da9"^^xsd:token ;
-    :hasText "om nymånen satt tämligen lodrät betydde det måttligt med nederbörd, men däremot stod han något sned ' betydde det dåligt väder."@sv ;
+    :hasText "Om nymånen satt tämligen lodrät betydde det måttligt med nederbörd, men däremot stod han något sned, betydde det dåligt väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

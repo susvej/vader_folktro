@@ -17,7 +17,8 @@
 saying:sa-var-det-den-1-aug-427434
     a :Saying ;
     :hasID "sa-var-det-den-1-aug-427434"^^xsd:token ;
-    :hasText "så var det (den 1 Aug) Petri fäng var också en bemärkelse dag om det rängnade då skulle det bliva, ostadigt i fyra."@sv ;
+    :hasText "så var det (den 1 Aug) Petri fäng var också en bemärkelse dag om det rängnade då skulle det bliva, ostadigt i fyra veckor[?]."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -4832,11 +4832,6 @@ method:recipe-5690dedc6d
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
-method:recipe-569d1ffd2a
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det blåste hårt på sommaren eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
-
 method:recipe-56a6b07a4f
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om djuren eller växterna betedde sig som ordspråket säger den 11 november (Mårten biskop) eller inte. Jämför sedan snön efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -6069,11 +6064,6 @@ method:recipe-714426f179
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
-method:recipe-715a2f9346
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det var frost på sommaren eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
-
 method:recipe-718026a040
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det åskade på sommaren eller inte. Jämför sedan temperaturen och nederbörden efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -6669,17 +6659,6 @@ method:recipe-7d8fd1df20
     :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature .
 
-method:recipe-7d95fe79c5
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om tecknet som ordspråket nämner syntes på hösten eller inte. Jämför sedan frosten efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
-
-method:recipe-7e1c1ac67c
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om tecknet som ordspråket nämner syntes på hösten eller inte. Jämför sedan regnet efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
-    :usesDataset dataset:uppsala-precipitation-97520 .
-
 method:recipe-7e32c26686
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det regnade den 9 september (Augusta) eller inte. Jämför sedan regnet efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -6718,11 +6697,6 @@ method:recipe-7f1033e780
     a :TestMethod , :TestRecipe ;
     :hasDescription "Ta fram uppgifter om vinden i mars för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
-
-method:recipe-7f1cf1f68b
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det snöade eller låg snö den 1 november (Allhelgonadagen) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
 
 method:recipe-7f2ae11b44
     a :TestMethod , :TestRecipe ;
@@ -7209,11 +7183,6 @@ method:recipe-8a33f9c7b9
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
 
-method:recipe-8a945b9235
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Ta fram uppgifter om frosten den 1 september (Egidius) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
-
 method:recipe-8aa771eb29
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var klart väder den 4 maj (Monika) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -7415,11 +7384,6 @@ method:recipe-8e022a3046
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var frost den 25 december (Juldagen) eller inte. Jämför sedan när djuren syntes och växterna blommade efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Anteckningar om när växter och djur visar sig år för år. Projektet har inga sådana."@sv .
-
-method:recipe-8e3b24d72d
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Ta fram uppgifter om frosten på våren för så många år som möjligt och räkna hur ofta det blev som ordspråket säger. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
 
 method:recipe-8e3d20d561
     a :TestMethod , :TestRecipe ;
@@ -7931,11 +7895,6 @@ method:recipe-99df5028d9
     :hasDescription "Ta fram uppgifter om temperaturen och nederbörden den 21 juli (Johanna) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Dygnsmedeltemperatur från Uppsala (från 1722) eller Stockholm (från 1756), som finns bland projektets mätserier. Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-temperature , dataset:stockholm-temperature , dataset:uppsala-precipitation-97520 .
-
-method:recipe-99eb3152e0
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om djuren eller växterna betedde sig som ordspråket säger på sommaren eller inte. Jämför sedan frosten efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
 
 method:recipe-99ee7db64d
     a :TestMethod , :TestRecipe ;
@@ -8514,12 +8473,6 @@ method:recipe-a75502ad79
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
 
-method:recipe-a766fa34d9
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det regnade den 8 juli (Kilian) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv ;
-    :usesDataset dataset:uppsala-precipitation-97520 .
-
 method:recipe-a7853d6b48
     a :TestMethod , :TestRecipe ;
     :hasDescription "Ta fram uppgifter om frosten den 1 oktober (Remigius) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -8979,11 +8932,6 @@ method:recipe-b1116da8f3
     :hasDescription "Ta fram uppgifter om frosten den 12 maj (Charlotta) för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
 
-method:recipe-b11f595262
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om himlen såg ut som ordspråket säger på sommaren eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
-
 method:recipe-b15fc5f0c3
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om tecknet som ordspråket nämner syntes den 10 november (Martin Luther) eller inte. Jämför sedan snön efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -9137,11 +9085,6 @@ method:recipe-b549933329
     :hasDescription "Dela upp så många år som möjligt efter om det regnade i februari eller inte. Jämför sedan regnet efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
-
-method:recipe-b571dd6441
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Ta fram uppgifter om frosten i juli för så många år som möjligt och jämför med veckorna före och efter. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
 
 method:recipe-b5800fea70
     a :TestMethod , :TestRecipe ;
@@ -9629,11 +9572,6 @@ method:recipe-c09056c1e6
     :hasDescription "Dela upp så många år som möjligt efter om det regnade den 11 juni (Barnabas) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Dygnsnederbörd från Uppsala, som finns bland projektets mätserier. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv ;
     :usesDataset dataset:uppsala-precipitation-97520 .
-
-method:recipe-c0b5716e28
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om det var mulet på våren eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
 
 method:recipe-c0bfb8ce7e
     a :TestMethod , :TestRecipe ;
@@ -11210,11 +11148,6 @@ method:recipe-de5da6f331
     :hasDescription "Dela upp så många år som möjligt efter om det var klart väder den 24 december (Julafton) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
 
-method:recipe-de95391c55
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Ta fram uppgifter om frosten på sommaren för så många år som möjligt och räkna hur ofta det blev som ordspråket säger. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem."@sv .
-
 method:recipe-deccd1e37f
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var frost på våren eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
@@ -12062,11 +11995,6 @@ method:recipe-f2dbc883e2
     a :TestMethod , :TestRecipe ;
     :hasDescription "Dela upp så många år som möjligt efter om det var klart väder den 20 juli (Margareta) eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
     :hasDataDescription "Observationer från SMHI:s öppna data. Projektet har inte hämtat dem. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
-
-method:recipe-f310df1963
-    a :TestMethod , :TestRecipe ;
-    :hasDescription "Dela upp så många år som möjligt efter om tecknet som ordspråket nämner syntes på sommaren eller inte. Jämför sedan skördens storlek efteråt i de två grupperna. Bestäm före räkningen vad som ska räknas som att ordspråket slog in."@sv ;
-    :hasDataDescription "Egna anteckningar, år för år, om tecknet. Det finns inga mätdata om det. Skördestatistik från Jordbruksverket eller SCB. Projektet har ingen skördestatistik."@sv .
 
 method:recipe-f313c177a7
     a :TestMethod , :TestRecipe ;
@@ -13086,7 +13014,6 @@ saying:allhelgona-natt-skall-alla-stumblar-fa-c8a206 :hasPossibleTestMethod meth
 saying:allhelgonadag-1-skall-man-i-skogen-d05940 :hasPossibleTestMethod method:recipe-ac3eef23cf .
 saying:allhelgonadag-bestammer-vinterns-vader-6d3539 :hasPossibleTestMethod method:recipe-0d08159505 .
 saying:allhelgonadag-heljemass-om-gott-vader-da-dd241e :hasPossibleTestMethod method:recipe-6c384f246e .
-saying:allt-som-raknades-som-jordbruksarbete-borde-dc3072 :hasPossibleTestMethod method:recipe-24f393c745 .
 saying:alltid-blev-det-styggt-vader-efterat-9ca6ae :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:alluding-to-the-wet-usually-prevalent-10fee9 :hasPossibleTestMethod method:recipe-d47f1fd870 .
 saying:alma-dei-genitrix-qua-luce-assumpta-432a53 :hasPossibleTestMethod method:recipe-4144d58503 .
@@ -13479,7 +13406,6 @@ saying:aro-ollonen-manga-och-tidigt-komna-f53a33 :hasPossibleTestMethod method:r
 saying:aro-skyarna-smaknottriga-hvita-och-hoga-44d742 :hasPossibleTestMethod method:protocol-35d9de792c .
 saying:arras-gorri-de-castilla-calentar-te-d7a757 :hasPossibleTestMethod method:protocol-b7a3570a43 .
 saying:arsol-garu-og-sky-undir-ollstorregn-e71183 :hasPossibleTestMethod method:protocol-0525960c40 .
-saying:arter-i-fiskarveckan-fiskarnas-stjarnbild-i-3f0dc1 :hasPossibleTestMethod method:protocol-575e018730 .
 saying:arterna-skulle-sas-den-19-maj-14fbcd :hasPossibleTestMethod method:recipe-66fa76f400 .
 saying:as-a-rule-northeast-rains-indicate-ede0d2 :hasPossibleTestMethod method:protocol-123fda2348 .
 saying:as-a-rule-the-barometer-is-484e14 :hasPossibleTestMethod method:protocol-cb4f468832 .
@@ -13567,7 +13493,6 @@ saying:att-det-brakade-och-small-i-4f6857 :hasPossibleTestMethod method:protocol
 saying:att-dromma-om-avlidna-kanda-personer-d77be6 :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:att-dromma-om-kanda-avlidna-personer-60f823 :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:att-man-var-glad-at-att-8ed92b :hasPossibleTestMethod method:recipe-2de04b4d49 .
-saying:att-nagot-samband-mellan-vind-o-148878 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:att-om-de-skriker-i-skogen-df3f87 :hasPossibleTestMethod method:protocol-d827118ae9 .
 saying:att-traden-blomma-annu-en-gang-6ba421 :hasPossibleTestMethod method:recipe-18ff2a75b7 .
 saying:attunda-dag-ef-sol-birtir-aflanaeg-efd71e :hasPossibleTestMethod method:recipe-76550f53aa .
@@ -13648,7 +13573,6 @@ saying:av-brota-vintergatan-kunde-man-pa-7f27b0 :hasPossibleTestMethod method:re
 saying:avant-bonne-dame-de-mars-autant-e28288 :hasPossibleTestMethod method:recipe-c2dc89bb71 .
 saying:aven-da-korpen-lat-hora-sin-cc75ff :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:aven-da-skorstensroken-slar-ned-ar-5ea865 :hasPossibleTestMethod method:protocol-cb4f468832 .
-saying:aven-horde-jag-sagas-att-vid-b5e061 :hasPossibleTestMethod method:recipe-4db4ab6233 .
 saying:aven-tecknen-hade-sin-betydelse-t-13d29d :hasPossibleTestMethod method:recipe-31122bc678 .
 saying:avendrod-mackt-wedder-god-4c423f :hasPossibleTestMethod method:protocol-b7a3570a43 .
 saying:avff-liechtmess-schaner-schein-der-sonnen-ecfe7c :hasPossibleTestMethod method:recipe-a1390ceeb2 .
@@ -13672,7 +13596,6 @@ saying:baddar-under-sig-vid-nedgangen-4cde0e :hasPossibleTestMethod method:proto
 saying:banns-of-gehannestak-gitt-raa-da-562fa4 :hasPossibleTestMethod method:recipe-df138cf4f3 .
 saying:baptistae-fuerit-quum-lux-pluviosa-johannis-93c10a :hasPossibleTestMethod method:recipe-85e0118ce7 .
 saying:bar-asparna-rikligt-med-palmer-pa-e115c4 :hasPossibleTestMethod method:recipe-63b0ff0468 .
-saying:bara-sjalva-atmosfaren-fore-ett-askvader-b02b0d :hasPossibleTestMethod method:protocol-df81db1b59 .
 saying:barbara-baut-die-brucken-sara-5-bc37bc :hasPossibleTestMethod method:recipe-1a55d88691 .
 saying:barbara-bruht-sara-hartet-und-nikola-a83f86 :hasPossibleTestMethod method:recipe-1a55d88691 .
 saying:barbara-makes-bridges-of-ice-sara-7ce6ef :hasPossibleTestMethod method:recipe-1a55d88691 .
@@ -13754,7 +13677,6 @@ saying:bells-are-heard-at-greater-distances-be11a6 :hasPossibleTestMethod method
 saying:benedict-macht-die-mohren-dick-72e68b :hasPossibleTestMethod method:recipe-72111ee44b .
 saying:bengt-bestammer-varens-vaderlek-4c17eb :hasPossibleTestMethod method:recipe-6362a7c86b .
 saying:bergamesque-sheep-bleat-in-a-deep-49ee73 :hasPossibleTestMethod method:protocol-006efc53a5 .
-saying:beroende-av-vadret-ar-jag-pgr-f4bd13 :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:berries-in-the-hedges-often-forebode-8ec51a :hasPossibleTestMethod method:recipe-18ff2a75b7 .
 saying:bertelsmisse-24de-august-eller-bartolomaeus-dag-433065 :hasPossibleTestMethod method:recipe-2de04b4d49 .
 saying:beschrankt-sich-die-wetterwechselnde-eigenschaft-025c6a :hasPossibleTestMethod method:protocol-2a8230d2b6 .
@@ -13864,13 +13786,11 @@ saying:bliver-frost-midsommarnatten-da-far-kronan-4f2afd :hasPossibleTestMethod 
 saying:blodiglar-halla-sig-emot-vackert-vader-2fa007 :hasPossibleTestMethod method:protocol-fc750976a9 .
 saying:blosi-vinter-stark-bratar-broar-sjo-09bb34 :hasPossibleTestMethod method:recipe-1db8486205 .
 saying:blossoms-in-may-are-not-good-d9214c :hasPossibleTestMethod method:recipe-7e4be8a2b6 .
-saying:blott-i-det-fall-att-havren-cda184 :hasPossibleTestMethod method:recipe-f6a01a298a .
 saying:bluht-im-juni-der-stock-im-b031fc :hasPossibleTestMethod method:recipe-db4ade591e .
 saying:boa-de-wint-hiarka14emt-van-karfridach-543c2f :hasPossibleTestMethod method:recipe-d0584f1c05 .
 saying:boj-sie-w-styczniu-wiosny-bo-469e4a :hasPossibleTestMethod method:recipe-bf6c9d0e67 .
 saying:bon-aqua-de-febrar-empieniss-el-84f0fb :hasPossibleTestMethod method:recipe-8bc248c1a4 .
 saying:boneskrikan-notvackan-kommer-fram-till-husen-15234d :hasPossibleTestMethod method:protocol-d827118ae9 .
-saying:bonorna-skulle-inte-sas-forr-an-87f79b :hasPossibleTestMethod method:recipe-e474ea23f0 .
 saying:bonsondagen-om-det-regna-denna-dag-b3c77f :hasPossibleTestMethod method:recipe-a5cbbf06ef .
 saying:boots-and-shoes-easy-to-pull-30f123 :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:borjar-det-regna-efter-middagen-sa-44aeff :hasPossibleTestMethod method:protocol-cb98c54080 .
@@ -13885,7 +13805,6 @@ saying:brachmond-juni-nass-leert-scheuer-und-cbcce2 :hasPossibleTestMethod metho
 saying:brachmonds-brach-und-augusts-rohr-gibt-352859 :hasPossibleTestMethod method:recipe-fadc47a4ef .
 saying:brasch-la14sent-segnal-de-vent-b8046e :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:brassy-colored-clouds-in-the-west-9443f4 :hasPossibleTestMethod method:protocol-b7a3570a43 .
-saying:bratt-var-det-att-fa-in-390ca1 :hasPossibleTestMethod method:recipe-e802b91b96 .
 saying:breasting-the-wind-in-flocks-the-1ed644 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:brebis-qui-paroissent-es-cieux-font-2bf0a0 :hasPossibleTestMethod method:protocol-35d9de792c .
 saying:brick-walls-become-damp-before-a-28099f :hasPossibleTestMethod method:protocol-cb4f468832 .
@@ -13904,7 +13823,6 @@ saying:bringt-rosamunde-sturm-und-wind-so-db6562 :hasPossibleTestMethod method:r
 saying:bringt-sanct-gorgon-regen-folgt-ein-8cdafb :hasPossibleTestMethod method:recipe-af799f9eaa .
 saying:brisk-winds-from-the-south-for-24ad9a :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
 saying:britmassa-skulle-det-vara-vackert-vader-ca4e08 :hasPossibleTestMethod method:protocol-54025c1ae6 .
-saying:brittsommar-kallades-tiden-fran-7-oktober-6bbae3 :hasPossibleTestMethod method:recipe-cda2792731 .
 saying:brostbenet-i-marten-gas-ar-brunt-55fafa :hasPossibleTestMethod method:recipe-4d4abbb340 .
 saying:brouillard-dans-la-vallae-bonhomme-va-797da4 :hasPossibleTestMethod method:protocol-04bd4c8e7d .
 saying:brouillard-dans-le-croissant-c-est-3c0fb8 :hasPossibleTestMethod method:protocol-04bd4c8e7d .
@@ -14145,7 +14063,6 @@ saying:da-kastade-han-den-heta-stenen-ce2501 :hasPossibleTestMethod method:recip
 saying:da-katten-sover-pa-hjarnan-blir-8308c8 :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:da-katten-tvattar-sig-sa-kommer-695036 :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:da-kommt-der-februar-der-uns-8b4fe6 :hasPossibleTestMethod method:recipe-bbe7f7d8d2 .
-saying:da-korn-blixten-lyste-om-ostarna-b33b67 :hasPossibleTestMethod method:protocol-d756e084d4 .
 saying:da-lommen-skriker-i-sjon-blir-79aa5e :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:da-luften-under-isen-pa-sjoar-e42615 :hasPossibleTestMethod method:recipe-eb992309e7 .
 saying:da-man-am-rhein-auf-ein-19dcac :hasPossibleTestMethod method:recipe-1ceb7cdafb .
@@ -14253,12 +14170,10 @@ saying:de-donder-moet-binnen-drie-dagen-60ed48 :hasPossibleTestMethod method:pro
 saying:de-e-bra-nar-de-ar-2b4386 :hasPossibleTestMethod method:recipe-14cb6f1749 .
 saying:de-eerste-dag-zegt-niets-de-73e950 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:de-galli-hocket-ufem-stei-wenn-d1ad43 :hasPossibleTestMethod method:recipe-221042b9da .
-saying:de-gamla-folket-pasta-att-artsattningen-84c923 :hasPossibleTestMethod method:recipe-103038860b .
 saying:de-gamla-trodde-om-nymanen-att-38b14d :hasPossibleTestMethod method:protocol-b4084f393f .
 saying:de-gamle-bruka-a-ga-ut-5820f7 :hasPossibleTestMethod method:recipe-311dc8ecbd .
 saying:de-gamle-brukade-ha-det-till-3a4af9 :hasPossibleTestMethod method:recipe-9a0cddc88c .
 saying:de-gamle-brukade-saga-att-om-ba5aee :hasPossibleTestMethod method:recipe-6398194fd4 .
-saying:de-gamle-sade-att-da-de-ec0843 :hasPossibleTestMethod method:recipe-99eb3152e0 .
 saying:de-gamle-sade-att-om-det-fae99e :hasPossibleTestMethod method:recipe-47cd0b7e0f .
 saying:de-gamle-sade-att-om-goken-a4683b :hasPossibleTestMethod method:recipe-fe5c17b6f7 .
 saying:de-gewitters-hebbet-aren-eigenen-wind-3254e3 :hasPossibleTestMethod method:protocol-df81db1b59 .
@@ -14288,7 +14203,6 @@ saying:de-saint-paul-lou-beau-temps-e6aca2 :hasPossibleTestMethod method:recipe-
 saying:de-sainte-pharailde-la-chaleur-c-5319eb :hasPossibleTestMethod method:recipe-ad748a213f .
 saying:de-schaapkens-in-de-lucht-zijn-69a649 :hasPossibleTestMethod method:protocol-35d9de792c .
 saying:de-sen-laourens-a-nostro-damo-800d5d :hasPossibleTestMethod method:recipe-cac32d36a9 .
-saying:de-sjuksomar-som-forekommit-pa-seden-118712 :hasPossibleTestMethod method:recipe-569d1ffd2a .
 saying:de-skulle-ha-foder-inne-till-11ca85 :hasPossibleTestMethod method:recipe-7b98dfd087 .
 saying:de-sneeuw-is-goed-als-ze-5128ef :hasPossibleTestMethod method:recipe-bb0b09bcbb .
 saying:de-spadde-den-narmaste-vaderleken-efter-d7b7af :hasPossibleTestMethod method:protocol-b4084f393f .
@@ -14297,7 +14211,6 @@ saying:de-sunne-follt-in-n-sump-e353aa :hasPossibleTestMethod method:protocol-b7
 saying:de-sunne-geiht-under-den-huddick-d072eb :hasPossibleTestMethod method:protocol-049a7f1bc7 .
 saying:de-sunne-geit-in-n-swalk-2f65a6 :hasPossibleTestMethod method:protocol-b7a3570a43 .
 saying:de-svarta-sniglarna-kommer-fram-inemot-d635d9 :hasPossibleTestMethod method:protocol-fc750976a9 .
-saying:de-sydvastliga-torra-vindar-som-bruka-10d6ac :hasPossibleTestMethod method:recipe-72fc2862e1 .
 saying:de-tre-sista-dagarna-i-april-142558 :hasPossibleTestMethod method:recipe-7090774e48 .
 saying:de-trodde-det-bada-styggt-vader-63c617 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:de-vackert-tros-det-bli-bra-5b9f57 :hasPossibleTestMethod method:recipe-172440d0fa .
@@ -14357,7 +14270,6 @@ saying:den-dagens-vaderlek-forutsager-foljande-sommarva-137574 :hasPossibleTestM
 saying:den-dar-s-k-brittsommaren-blir-49c6aa :hasPossibleTestMethod method:recipe-49bacd61b3 .
 saying:den-eersten-donder-in-maart-vat-7d4a42 :hasPossibleTestMethod method:recipe-a55f40bb5c .
 saying:den-fierde-tid-ar-vinteren-som-7b5903 :hasPossibleTestMethod method:recipe-5351f8bfc6 .
-saying:den-forsta-snon-eller-rimfrosten-efter-dc3f1f :hasPossibleTestMethod method:recipe-7f1cf1f68b .
 saying:den-forsta-snon-kommer-ofta-under-33fac6 :hasPossibleTestMethod method:recipe-24f393c745 .
 saying:den-ganzen-april-hindurch-decke-dich-b0c9ee :hasPossibleTestMethod method:recipe-d9e31598fb .
 saying:den-grona-hackspetten-vannsvallpan-lat-tillavent-819356 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
@@ -14547,7 +14459,6 @@ saying:der-winter-lasst-sich-nicht-abweisen-31f7d1 :hasPossibleTestMethod method
 saying:der-winter-scheidet-nicht-ohne-noch-68d275 :hasPossibleTestMethod method:recipe-5351f8bfc6 .
 saying:der-winter-verzieht-wol-zuweilen-aber-22e4c7 :hasPossibleTestMethod method:recipe-5351f8bfc6 .
 saying:der-zwolfte-pankratius-dreizehnte-servatius-und-ef7dad :hasPossibleTestMethod method:recipe-45e19ba60b .
-saying:deremot-under-vatar-blev-det-mjoldrygor-d90797 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:derijp-staat-drie-dagen-en-vergaat-e95423 :hasPossibleTestMethod method:protocol-9e1a1da655 .
 saying:dermed-forstas-att-om-frost-infaller-16e9fc :hasPossibleTestMethod method:recipe-58eb916baf .
 saying:dermed-forstods-att-om-roda-moln-4572fb :hasPossibleTestMethod method:protocol-b7a3570a43 .
@@ -14569,8 +14480,6 @@ saying:deszcz-na-wita-zle-z-jeczmiony-480a38 :hasPossibleTestMethod method:recip
 saying:deszcz-swietego-jana-obiecuje-mokre-zniwa-0f06e4 :hasPossibleTestMethod method:recipe-df138cf4f3 .
 saying:deszcz-w-sw-florjana-skrzynia-groszem-d7e880 :hasPossibleTestMethod method:recipe-948780ee50 .
 saying:deszcz-w-sw-marek-to-ziemia-8ad633 :hasPossibleTestMethod method:recipe-a870a00c03 .
-saying:det-ansags-att-det-regn-som-d971ae :hasPossibleTestMethod method:recipe-a766fa34d9 .
-saying:det-ansags-nyttigt-om-det-var-3a60c6 :hasPossibleTestMethod method:protocol-123fda2348 .
 saying:det-ar-aldrig-bra-om-goken-39105d :hasPossibleTestMethod method:recipe-fec9656184 .
 saying:det-ar-battre-att-det-regnar-839f93 :hasPossibleTestMethod method:protocol-123fda2348 .
 saying:det-ar-bra-nar-det-ar-b23e02 :hasPossibleTestMethod method:recipe-a2ad15ed45 .
@@ -14601,13 +14510,9 @@ saying:det-fanns-lyktegubbar-harnere-vid-an-9c36f3 :hasPossibleTestMethod method
 saying:det-gamla-pastaendet-att-om-goken-2c232a :hasPossibleTestMethod method:protocol-d1848797dc .
 saying:det-gor-ocksa-musvraken-nar-han-b0ab77 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:det-har-varit-den-flygande-hollandaren-cbf2d1 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
-saying:det-hette-en-ska-sau-raj-65e71f :hasPossibleTestMethod method:protocol-123fda2348 .
 saying:det-kjem-ikkje-alltid-uveder-um-d56d09 :hasPossibleTestMethod method:protocol-0525960c40 .
-saying:det-klagades-allmant-att-akerna-inte-b678fc :hasPossibleTestMethod method:recipe-103038860b .
 saying:det-lar-vara-olika-manga-ljusa-e4542e :hasPossibleTestMethod method:recipe-17d613b692 .
-saying:det-maste-vara-baris-var-det-7178ae :hasPossibleTestMethod method:recipe-bb0b09bcbb .
 saying:det-mycket-askvader-under-sommaren-ty-0f713b :hasPossibleTestMethod method:recipe-bd231f5359 .
-saying:det-namnda-ordstavet-betyder-alltsa-man-bff86d :hasPossibleTestMethod method:protocol-be2ebe8519 .
 saying:det-nedan-som-kommer-efter-forsta-5e0ba6 :hasPossibleTestMethod method:recipe-7214f0f4cc .
 saying:det-ovadret-har-jag-haft-i-828a7f :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:det-ovadret-har-jag-haft-i-834b44 :hasPossibleTestMethod method:protocol-cb4f468832 .
@@ -14615,14 +14520,12 @@ saying:det-plar-alltid-bli-regn-nar-256755 :hasPossibleTestMethod method:protoco
 saying:det-regner-om-petri-fang-sa-b2dc17 :hasPossibleTestMethod method:recipe-9acae55ec0 .
 saying:det-roda-morgon-maln-som-loper-c7e153 :hasPossibleTestMethod method:protocol-0525960c40 .
 saying:det-sades-att-den-larkan-som-7df2f7 :hasPossibleTestMethod method:recipe-6d01e6c21b .
-saying:det-sades-aven-har-att-det-5efa71 :hasPossibleTestMethod method:recipe-f6a01a298a .
 saying:det-skroar-danar-i-isen-4c0e6c :hasPossibleTestMethod method:protocol-85ea3e54b7 .
 saying:det-skulle-alltid-vara-lite-ruskigt-121627 :hasPossibleTestMethod method:recipe-9a1525b3fe .
 saying:det-skulle-bli-motsatt-vader-till-451a53 :hasPossibleTestMethod method:protocol-df043643d2 .
 saying:det-skulle-inte-vara-bra-det-1b7789 :hasPossibleTestMethod method:recipe-7a97ba0d39 .
 saying:det-skulle-regna-under-fruntimmersveckan-bdd340 :hasPossibleTestMethod method:protocol-df81db1b59 .
 saying:det-skulle-vara-styggt-vader-med-d8245e :hasPossibleTestMethod method:recipe-806c56af1c .
-saying:det-torde-saledes-berott-harpa-att-9be23a :hasPossibleTestMethod method:protocol-eb44d03112 .
 saying:det-troddes-aven-att-nar-sjojungfru-cc33b9 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:det-vackraste-vadret-brukar-intraffa-3-776ad8 :hasPossibleTestMethod method:recipe-cda2792731 .
 saying:det-vader-det-ar-den-27-6fae18 :hasPossibleTestMethod method:recipe-7c0b900da2 .
@@ -14632,7 +14535,6 @@ saying:det-vader-som-rader-dessa-dagar-0d0db0 :hasPossibleTestMethod method:prot
 saying:det-vader-vi-har-pa-fredan-3f7d4f :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:det-vaderstreck-ditat-krakorna-flyga-till-248cfe :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:det-vaderstrek-eller-den-vind-som-2418b2 :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
-saying:det-var-bra-att-sa-korn-df3e9c :hasPossibleTestMethod method:recipe-103038860b .
 saying:det-var-en-allman-tro-har-79493c :hasPossibleTestMethod method:protocol-233db42b90 .
 saying:det-var-en-kand-sak-att-5cca7c :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:det-var-en-viss-natt-pa-5b60fb :hasPossibleTestMethod method:recipe-0bcbe1c660 .
@@ -14724,7 +14626,6 @@ saying:divers-and-ducks-prune-their-feathers-f138cb :hasPossibleTestMethod metho
 saying:do-sw-mateusza-nie-zdejmuj-kapelusza-8eebe1 :hasPossibleTestMethod method:recipe-7d73d777c7 .
 saying:do-swietego-ducha-nie-skadaj-kozucha-c62dda :hasPossibleTestMethod method:recipe-d6f9a23e85 .
 saying:do-swietego-jana-woa-deszczu-kania-a826b6 :hasPossibleTestMethod method:recipe-b5faa09788 .
-saying:dock-om-det-var-bra-riatorka-477799 :hasPossibleTestMethod method:recipe-72fc2862e1 .
 saying:doftar-ovanligt-kraftigt-blir-det-regn-63c023 :hasPossibleTestMethod method:protocol-53e2e68947 .
 saying:dog-before-you-ll-have-no-912f94 :hasPossibleTestMethod method:protocol-2d75955059 .
 saying:dog-days-bright-and-clear-indicate-1c6d45 :hasPossibleTestMethod method:recipe-c7211548b3 .
@@ -14738,8 +14639,6 @@ saying:dolphins-pursuing-one-another-in-calm-28832c :hasPossibleTestMethod metho
 saying:dolphins-sporting-in-a-calm-sea-6b3680 :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:dom-gamle-trodde-att-om-istapparna-d9f2ef :hasPossibleTestMethod method:recipe-2f18ca58be .
 saying:dom-sade-att-det-blef-regn-0813ae :hasPossibleTestMethod method:protocol-2a8230d2b6 .
-saying:dom-sager-att-potatis-nar-den-cafc6f :hasPossibleTestMethod method:recipe-8e3b24d72d .
-saying:dom-sprakade-ock-sade-gud-ska-56960d :hasPossibleTestMethod method:recipe-aa84fb293e .
 saying:dom-trodde-att-sadan-vaderleken-var-01af0f :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:domestic-fowls-dress-their-feathers-when-b2fd83 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:domestic-fowls-look-toward-the-sky-93e3a1 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
@@ -15026,7 +14925,6 @@ saying:en-ensam-skata-i-december-forkunnar-8490c8 :hasPossibleTestMethod method:
 saying:en-feck-hore-gasten-mot-ane-f1a9ad :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:en-fevrier-s-il-grele-et-a69932 :hasPossibleTestMethod method:recipe-71e64c51ea .
 saying:en-gammal-gubbe-fran-hallso-brukade-2387cc :hasPossibleTestMethod method:protocol-2a8230d2b6 .
-saying:en-gammal-iakttagelse-ar-att-nar-34b1f7 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:en-gron-jul-bringer-snehvid-paaske-08fa6c :hasPossibleTestMethod method:recipe-4e9215b058 .
 saying:en-hiver-comme-en-ete-jamais-f2db9c :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:en-hyver-eau-ou-bruyne-vent-80dca4 :hasPossibleTestMethod method:recipe-b7b6395967 .
@@ -15131,7 +15029,6 @@ saying:etoiles-plus-brillantes-que-de-coutume-13e5ac :hasPossibleTestMethod meth
 saying:ett-alldeles-sarskilt-gott-tecken-pa-ea3f58 :hasPossibleTestMethod method:protocol-96c1cc74cb .
 saying:ett-annat-ordsprak-att-nar-juldag-6dd4d4 :hasPossibleTestMethod method:recipe-31ac5615a6 .
 saying:ett-gammalt-marke-var-010-ocksa-2ab011 :hasPossibleTestMethod method:recipe-0f787ea1b6 .
-saying:ett-godt-tecken-var-om-akern-fdf05e :hasPossibleTestMethod method:recipe-fe5c17b6f7 .
 saying:ett-gott-tecken-om-det-regnar-5ed6da :hasPossibleTestMethod method:recipe-9acae55ec0 .
 saying:ett-gott-tecken-var-det-om-60535a :hasPossibleTestMethod method:protocol-b4084f393f .
 saying:ett-moln-i-vaster-tyder-pa-a818a8 :hasPossibleTestMethod method:protocol-35d9de792c .
@@ -15354,7 +15251,6 @@ saying:for-when-they-to-the-north-40b287 :hasPossibleTestMethod method:protocol-
 saying:fore-en-kall-vinter-brukar-det-0c7b06 :hasPossibleTestMethod method:recipe-c765ab2c5f .
 saying:fore-uppehallsvader-ar-manen-vit-fore-29d900 :hasPossibleTestMethod method:protocol-2d75955059 .
 saying:foregaende-dags-iaktagelse-pa-vaderleksmarken-ia-c74dad :hasPossibleTestMethod method:protocol-35d9de792c .
-saying:forekomst-av-mjoldrygor-boxhorn-ansags-dock-0d4163 :hasPossibleTestMethod method:recipe-c1f8a22285 .
 saying:forekomsten-av-spindelnat-pa-akern-var-757d8d :hasPossibleTestMethod method:recipe-fec9656184 .
 saying:forkunnar-har-for-bonden-varen-och-2fee75 :hasPossibleTestMethod method:recipe-1aad23be07 .
 saying:formiddagsny-ar-skarpa-ny-1b9203 :hasPossibleTestMethod method:protocol-b4084f393f .
@@ -15435,7 +15331,6 @@ saying:frost-will-probably-occur-when-the-488c4d :hasPossibleTestMethod method:p
 saying:frost-year-fruit-year-2346fa :hasPossibleTestMethod method:recipe-342f396d10 .
 saying:frost-year-good-year-snow-year-5da632 :hasPossibleTestMethod method:protocol-13393ed71f .
 saying:frost-year-wheat-year-65d786 :hasPossibleTestMethod method:recipe-342f396d10 .
-saying:frosten-kunde-aven-ta-ragen-om-d32021 :hasPossibleTestMethod method:recipe-715a2f9346 .
 saying:frostjahr-kornjahr-1d0189 :hasPossibleTestMethod method:recipe-92cd86e0d1 .
 saying:froze-janiveer-leader-of-the-year-1a5fc6 :hasPossibleTestMethod method:recipe-0e1844d34b .
 saying:fruh-regen-und-fruh-bettelleute-machen-9772e7 :hasPossibleTestMethod method:protocol-cb98c54080 .
@@ -15694,7 +15589,6 @@ saying:gregorius-samma-vader-som-da-va-e9a5d6 :hasPossibleTestMethod method:reci
 saying:gregorius-to-a-batter-an-aanga-bfcdb3 :hasPossibleTestMethod method:recipe-f9279b9cb9 .
 saying:greta-vater-i-noten-regn-den-383119 :hasPossibleTestMethod method:recipe-1771acd446 .
 saying:grimmur-gour-skyldi-gou-dagurinn-fyrsti-771068 :hasPossibleTestMethod method:recipe-eb992309e7 .
-saying:grisagodseln-kordes-ut-och-tvarades-ner-5f4aa8 :hasPossibleTestMethod method:protocol-e28b62b106 .
 saying:grodorna-mycket-knarra-8a3486 :hasPossibleTestMethod method:protocol-eaf7b49d79 .
 saying:groe-kalte-im-januar-fullt-den-07a024 :hasPossibleTestMethod method:recipe-2907ef7475 .
 saying:groe-stille-ist-ein-zeichen-von-daff12 :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
@@ -15836,7 +15730,6 @@ saying:hel-ring-vid-nytandning-badar-godt-f7470f :hasPossibleTestMethod method:p
 saying:hela-hosten-formenes-skola-fa-lika-043268 :hasPossibleTestMethod method:recipe-cdb03f6163 .
 saying:hela-hoyrer-haustnatti-til-0095fc :hasPossibleTestMethod method:recipe-49bacd61b3 .
 saying:hela-septembris-manad-skal-vara-sadan-37d538 :hasPossibleTestMethod method:recipe-b4b707cce4 .
-saying:hela-sommaren-har-varitt-kylig-som-7b58e2 :hasPossibleTestMethod method:recipe-bc22a12f00 .
 saying:helgamess-1-novb-er-vetteren-viss-f146c8 :hasPossibleTestMethod method:recipe-cc97a1dc33 .
 saying:helgomassovinter-skridande-kommer-anders-med-mod-42c2b8 :hasPossibleTestMethod method:recipe-05b1400db8 .
 saying:hell-und-heiter-der-marz-ganz-64ff93 :hasPossibleTestMethod method:recipe-628e030d7e .
@@ -15950,10 +15843,8 @@ saying:hvitasunnu-regn-mun-sjaldan-syna-nema-1c3966 :hasPossibleTestMethod metho
 saying:i-andra-sjoar-visar-sig-fore-d7b600 :hasPossibleTestMethod method:protocol-687cc16081 .
 saying:i-augusti-fanns-det-vissa-natter-b75d5d :hasPossibleTestMethod method:recipe-cfb72e6269 .
 saying:i-bland-hande-det-att-en-04475b :hasPossibleTestMethod method:protocol-4bac924216 .
-saying:i-bland-sager-min-kropp-eller-dc4212 :hasPossibleTestMethod method:protocol-1ad3f30af7 .
 saying:i-borjan-och-slutet-dryper-mars-6e75e7 :hasPossibleTestMethod method:recipe-b760eb7fd8 .
 saying:i-de-flesta-fall-brukar-det-c8bbdd :hasPossibleTestMethod method:recipe-97fefa6170 .
-saying:i-ede-i-allmanhet-ingen-frost-a41933 :hasPossibleTestMethod method:recipe-7d95fe79c5 .
 saying:i-februari-var-det-tre-natter-b584a2 :hasPossibleTestMethod method:recipe-9e5bb594dd .
 saying:i-forna-tider-brukade-man-alltid-204a8a :hasPossibleTestMethod method:recipe-52cd5b185b .
 saying:i-fru-karlssons-hem-i-morlanda-c95389 :hasPossibleTestMethod method:protocol-cb4f468832 .
@@ -16882,13 +16773,10 @@ saying:ingen-loverdag-uden-sol-2-283-79f3a7 :hasPossibleTestMethod method:recipe
 saying:ingen-vecka-pa-hela-aret-ar-82cb0b :hasPossibleTestMethod method:recipe-049e03b48e .
 saying:ingleichen-zeigen-spate-rosen-einen-schonen-cf934c :hasPossibleTestMethod method:protocol-849c8892a0 .
 saying:injriad-an-marenriad-kem-eg-altidj-4f13df :hasPossibleTestMethod method:protocol-b7a3570a43 .
-saying:innan-forsta-september-skars-dock-saden-75a1b5 :hasPossibleTestMethod method:recipe-8a945b9235 .
 saying:innan-korsmasse-vecka-har-varit-far-358ddc :hasPossibleTestMethod method:recipe-7b98dfd087 .
-saying:innan-man-sadde-nagon-sad-borde-5e31f8 :hasPossibleTestMethod method:recipe-c0b5716e28 .
 saying:innehaltender-marz-ist-gold-werth-55e0af :hasPossibleTestMethod method:recipe-3cd7eabb69 .
 saying:inom-3-dagar-efter-frost-blir-3e10bc :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:ins-reil-an-miarrensreil-kum-ek-04bee5 :hasPossibleTestMethod method:protocol-b7a3570a43 .
-saying:insaddes-hofro-som-borjades-omkring-1860-b640fa :hasPossibleTestMethod method:recipe-cfb72e6269 .
 saying:insects-flying-in-numbers-just-at-cbd16a :hasPossibleTestMethod method:protocol-1aa4500f83 .
 saying:intraffar-varm-och-torr-vaderlek-under-d84bde :hasPossibleTestMethod method:recipe-0d480f355c .
 saying:inverna-sut-dry-d-esta-bon-fdce73 :hasPossibleTestMethod method:recipe-571f125c1d .
@@ -17067,7 +16955,6 @@ saying:jackdaws-if-they-come-late-home-8bb38e :hasPossibleTestMethod method:prot
 saying:jacobi-klar-und-rein-wird-s-2ffb8a :hasPossibleTestMethod method:recipe-806f78c3c9 .
 saying:jag-har-for-mig-att-det-b00f25 :hasPossibleTestMethod method:recipe-9d09cc5d9d .
 saying:jag-har-ocksa-hort-sjalv-hur-8dc7bf :hasPossibleTestMethod method:protocol-cb4f468832 .
-saying:jag-mar-inte-bra-fore-ett-f0397c :hasPossibleTestMethod method:protocol-1ad3f30af7 .
 saying:jak-bartomiej-nie-zasieje-nie-pokropi-d8e61f :hasPossibleTestMethod method:recipe-5e1baa5858 .
 saying:jak-ciepy-sw-jakob-tak-zimne-9b5a26 :hasPossibleTestMethod method:recipe-cdb4920603 .
 saying:jak-dugo-zaby-przed-markiem-krzecza-7a6b9d :hasPossibleTestMethod method:recipe-8cf80ba590 .
@@ -17144,7 +17031,6 @@ saying:january-warm-the-lord-have-mercy-a718b4 :hasPossibleTestMethod method:rec
 saying:january-wet-no-wine-you-get-dcab92 :hasPossibleTestMethod method:recipe-05a3991be0 .
 saying:janvier-a-quatre-bonnets-919719 :hasPossibleTestMethod method:recipe-38b42280d2 .
 saying:janvier-et-febvrier-comblent-ou-vuident-57e6b9 :hasPossibleTestMethod method:recipe-8729c364dc .
-saying:jarnnatterna-i-juli-manad-har-alltid-3c64bd :hasPossibleTestMethod method:recipe-b571dd6441 .
 saying:jaskoki-przyniosy-sniegu-niecuki-097d13 :hasPossibleTestMethod method:protocol-d1848797dc .
 saying:jasna-gromniczka-za-oredowniczka-2df825 :hasPossibleTestMethod method:recipe-c05a45807f .
 saying:jasny-dzien-podczas-gromnice-lnu-przyczynia-b5cdd3 :hasPossibleTestMethod method:recipe-e78bd69ed2 .
@@ -17376,7 +17262,6 @@ saying:kommer-hastigt-moln-pa-klar-himmel-80eefc :hasPossibleTestMethod method:p
 saying:kommer-maven-masen-upp-och-gar-3be614 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:kommer-ormarna-fram-pa-gardsplanerna-en-73b789 :hasPossibleTestMethod method:recipe-9596d7a84c .
 saying:kommer-regn-i-juni-blir-det-a2466e :hasPossibleTestMethod method:recipe-951d1e4a11 .
-saying:kommer-sa-sadesknappen-med-stark-varme-0a16cd :hasPossibleTestMethod method:recipe-c1f8a22285 .
 saying:kommer-sno-forran-lovet-fallit-av-c051c4 :hasPossibleTestMethod method:recipe-5ff08c428b .
 saying:kommer-strandmaagerne-fra-havet-til-landet-e5eabc :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:kommer-vintern-nu-skridande-kommer-han-0010e3 :hasPossibleTestMethod method:recipe-ab07e41913 .
@@ -17393,12 +17278,7 @@ saying:kommt-vor-allerheiligen-frost-so-kommt-48e687 :hasPossibleTestMethod meth
 saying:komt-wind-voor-regen-dan-is-dae2d4 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:kopparormar-brukar-ocksa-komma-fram-och-44d1d8 :hasPossibleTestMethod method:protocol-1aa4500f83 .
 saying:kornblixtarna-sellablekena-betydde-ombyte-pa-vad-d40f5c :hasPossibleTestMethod method:protocol-7b86fede41 .
-saying:kornblixtarnas-invarkan-pa-skorden-troddes-att-7b5f3e :hasPossibleTestMethod method:recipe-b11f595262 .
-saying:kornblixten-eller-kornmon-som-den-kallades-27f7f9 :hasPossibleTestMethod method:protocol-999066aa3e .
-saying:kornblixten-eller-kornskymten-som-den-har-eefd3a :hasPossibleTestMethod method:recipe-c1f8a22285 .
 saying:kornblixten-var-inte-nagott-forebud-for-a6b8d5 :hasPossibleTestMethod method:recipe-ab114b7ca8 .
-saying:kornet-var-mest-omtaligt-av-alla-50495a :hasPossibleTestMethod method:recipe-fe5c17b6f7 .
-saying:kornets-mognad-sattes-ofta-i-forening-29d09e :hasPossibleTestMethod method:recipe-505ceb7ad2 .
 saying:korp-badar-ont-vader-9ab1db :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:korpen-det-blev-alltid-ont-vader-579ea7 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:korpen-som-vaderleksspaman-da-tva-korpar-4807b0 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
@@ -17510,7 +17390,6 @@ saying:la-veglia-de-sant-juan-el-dd47c0 :hasPossibleTestMethod method:recipe-3b0
 saying:la-veille-de-la-chandeleur-l-09456f :hasPossibleTestMethod method:recipe-885b7195df .
 saying:la-venessa-o-la-spurca-o-01921d :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
 saying:lacht-der-januar-im-kommen-und-990335 :hasPossibleTestMethod method:recipe-d331759a4e .
-saying:laddja-blev-det-alltid-om-sadden-3d93c5 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:lag-ragen-bar-sa-skulle-det-a56e58 :hasPossibleTestMethod method:recipe-bb0b09bcbb .
 saying:lag-svala-ar-regn-hog-svala-ff31db :hasPossibleTestMethod method:protocol-233db42b90 .
 saying:lagt-byggda-skatbon-regnig-sommar-25d490 :hasPossibleTestMethod method:recipe-9596d7a84c .
@@ -17518,7 +17397,6 @@ saying:lake-ontario-black-bass-leave-shoal-2572ea :hasPossibleTestMethod method:
 saying:lamminta-sykysyrusko-9ebf6f :hasPossibleTestMethod method:recipe-ab114b7ca8 .
 saying:lamp-wicks-crackle-candles-burn-dim-66f47a :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:land-birds-are-observed-to-bathe-d60a5a :hasPossibleTestMethod method:protocol-bd7c1c8367 .
-saying:landagar-pa-varen-aprilla-prilla-sa-c30f1b :hasPossibleTestMethod method:recipe-02c43ceea8 .
 saying:langa-alhangen-spadde-grodeligt-ar-men-f57791 :hasPossibleTestMethod method:protocol-e28b62b106 .
 saying:langa-istappar-betyder-langt-lin-29303f :hasPossibleTestMethod method:recipe-343ab6c5c6 .
 saying:langa-pinnar-i-myrstackarna-sa-snart-8e6797 :hasPossibleTestMethod method:recipe-fec9656184 .
@@ -17676,7 +17554,6 @@ saying:likasa-om-grodor-aro-framme-mer-01dcfd :hasPossibleTestMethod method:prot
 saying:likasa-om-solen-skiner-pa-sigfrid-0f02c0 :hasPossibleTestMethod method:recipe-7269ed3c85 .
 saying:likasa-om-spillkrakan-skrek-ihardigt-15fd24 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:likasa-pa-nymanen-som-sista-torsdan-70ab79 :hasPossibleTestMethod method:protocol-cb98c54080 .
-saying:likasa-skulle-man-ej-sa-arter-9d4eaa :hasPossibleTestMethod method:recipe-103038860b .
 saying:likasom-vi-nyss-fortaljt-om-haf-338245 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:liksa-tupparne-da-de-gala-om-d53301 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:liksom-hogt-gaende-s-k-fjadermoln-379aab :hasPossibleTestMethod method:protocol-7e1879e920 .
@@ -17688,10 +17565,8 @@ saying:linder-hornung-ist-ein-lauer-sagt-77cf99 :hasPossibleTestMethod method:re
 saying:lindrig-kold-gor-strang-kold-i-750d90 :hasPossibleTestMethod method:recipe-67a7ea98b7 .
 saying:lindrigt-regn-om-paskdagen-badade-litet-686b9d :hasPossibleTestMethod method:recipe-1bb78590fc .
 saying:liscie-padaja-droge-scielaja-dla-marcina-1adca3 :hasPossibleTestMethod method:recipe-3f99236d48 .
-saying:lite-huvudvark-fore-aska-b9859c :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:liten-mangard-stort-ovader-stor-mangard-e01bcd :hasPossibleTestMethod method:protocol-2d75955059 .
 saying:liti-frost-og-snjor-i-januarius-7d912c :hasPossibleTestMethod method:recipe-66a835e95c .
-saying:ljusa-och-klara-dagar-med-solsken-ed22f7 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:ljusa-sma-knottriga-och-hoga-skyar-68fa05 :hasPossibleTestMethod method:protocol-35d9de792c .
 saying:ljusa-vagar-pa-sjon-betyda-regn-9a0071 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:local-showers-are-usually-preceded-by-c41894 :hasPossibleTestMethod method:protocol-35d9de792c .
@@ -17729,7 +17604,6 @@ saying:loud-and-long-singing-of-robins-4e928f :hasPossibleTestMethod method:prot
 saying:loud-quack-the-ducks-the-peacocks-5233ce :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:loud-sonorous-asses-bray-frequent-crows-83a871 :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:lovisa-25-8-var-en-farlig-076b4e :hasPossibleTestMethod method:recipe-910ba04350 .
-saying:lovskake-kallades-hard-vind-som-kom-dbe476 :hasPossibleTestMethod method:recipe-0a2dcef69a .
 saying:low-oer-the-grass-the-swallow-6f25c2 :hasPossibleTestMethod method:protocol-233db42b90 .
 saying:luces-crescentes-faciunt-decrescere-sepes-8bad11 :hasPossibleTestMethod method:recipe-8729c364dc .
 saying:lucia-hell-weihnachten-dunkel-d-h-489473 :hasPossibleTestMethod method:recipe-447c4b23a4 .
@@ -17813,8 +17687,6 @@ saying:majsno-gor-frukten-ve-hette-det-8e32e3 :hasPossibleTestMethod method:reci
 saying:majus-kallt-och-junius-vatt-uppfyller-acd40b :hasPossibleTestMethod method:recipe-d67c11f565 .
 saying:mamertus-pankratius-servatius-bringen-oft-kalte-6cc7ee :hasPossibleTestMethod method:recipe-a1e7e398af .
 saying:mammillate-cumulus-from-the-southeast-indicate-ce9a79 :hasPossibleTestMethod method:recipe-cb3c86ab9f .
-saying:man-antog-att-dessa-blixtar-voro-829f4a :hasPossibleTestMethod method:recipe-505ceb7ad2 .
-saying:man-avvaktade-inte-sarskild-hostvind-eller-e196b7 :hasPossibleTestMethod method:recipe-da4ec7e477 .
 saying:man-bruevet-kuuftic-weter-an-dem-37b340 :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
 saying:man-hade-inget-gott-vader-att-51086b :hasPossibleTestMethod method:recipe-7b98dfd087 .
 saying:man-holl-ocksa-reda-pa-rotma-826bbb :hasPossibleTestMethod method:recipe-7aa4f12eae .
@@ -17822,13 +17694,9 @@ saying:man-kan-aldrig-fa-nog-regn-dae7c4 :hasPossibleTestMethod method:recipe-85
 saying:man-kan-borja-och-lasa-for-6a5f2e :hasPossibleTestMethod method:recipe-b2454a1f31 .
 saying:man-kan-se-i-vintergatan-om-3e476d :hasPossibleTestMethod method:protocol-d756e084d4 .
 saying:man-litade-pa-att-vaderleken-skulle-1ff08d :hasPossibleTestMethod method:protocol-b4084f393f .
-saying:man-litade-pa-blast-och-dimma-a07307 :hasPossibleTestMethod method:protocol-72564ce137 .
 saying:man-meint-wenn-der-erste-fallende-72ba68 :hasPossibleTestMethod method:recipe-f9007927eb .
 saying:man-mot-den-april-namen-as-4a126f :hasPossibleTestMethod method:recipe-73843047e4 .
 saying:man-nimmt-an-da-bei-sonnenaufgang-17a3a9 :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
-saying:man-radfragade-ofta-gamla-mjolnare-vid-411215 :hasPossibleTestMethod method:recipe-7e1c1ac67c .
-saying:man-raknade-med-att-skorden-av-d0d69b :hasPossibleTestMethod method:recipe-69cce66f45 .
-saying:man-sade-blev-det-inte-vackert-f04e93 :hasPossibleTestMethod method:protocol-d11ae20906 .
 saying:man-sade-namligen-att-sa-mycken-a878da :hasPossibleTestMethod method:recipe-8c5caa06f8 .
 saying:man-sade-nar-goken-gal-i-7372f1 :hasPossibleTestMethod method:recipe-01c17724aa .
 saying:man-schliet-wie-das-wetter-vom-17814b :hasPossibleTestMethod method:recipe-46b6c37ec5 .
@@ -17836,7 +17704,6 @@ saying:man-skall-fa-se-vintergatan-nu-98be45 :hasPossibleTestMethod method:recip
 saying:man-skulle-halla-dem-pa-fingret-65a863 :hasPossibleTestMethod method:protocol-1aa4500f83 .
 saying:man-skulle-lagga-marke-till-den-145f68 :hasPossibleTestMethod method:protocol-13393ed71f .
 saying:man-spadde-den-narmaste-vaderleken-efter-7545ec :hasPossibleTestMethod method:protocol-cb98c54080 .
-saying:man-trodde-att-de-under-sensommarnatterna-1ce441 :hasPossibleTestMethod method:recipe-42cc2102f8 .
 saying:man-trodde-att-om-det-regnade-f9d197 :hasPossibleTestMethod method:recipe-e3b98f7d1e .
 saying:man-trodde-att-vaderleken-vid-jultiden-5470dc :hasPossibleTestMethod method:recipe-8dadbefd8d .
 saying:man-trodde-namligen-att-det-ofta-4d5625 :hasPossibleTestMethod method:protocol-b4084f393f .
@@ -18099,7 +17966,6 @@ saying:men-blek-eller-gul-ragn-och-851592 :hasPossibleTestMethod method:protocol
 saying:men-blifwer-then-samma-dagh-skont-63ca19 :hasPossibleTestMethod method:recipe-5e28277e00 .
 saying:men-blifwer-thet-klart-soolskijn-ar-6fd989 :hasPossibleTestMethod method:recipe-5e28277e00 .
 saying:men-blir-onsdagsny-pa-en-eftermiddag-d6e2df :hasPossibleTestMethod method:protocol-1c401cb87f .
-saying:men-darmed-icke-sagt-utan-att-217379 :hasPossibleTestMethod method:recipe-d79e0bdf00 .
 saying:men-de-gamla-sade-att-det-0c9dce :hasPossibleTestMethod method:recipe-9a1525b3fe .
 saying:men-de-gamla-sade-att-var-1af5a3 :hasPossibleTestMethod method:recipe-15c5d79a58 .
 saying:men-det-ar-bara-nar-det-c134c9 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
@@ -18267,7 +18133,6 @@ saying:morning-rain-and-women-s-tears-e2b499 :hasPossibleTestMethod method:proto
 saying:morning-red-foul-weather-and-great-d674e6 :hasPossibleTestMethod method:recipe-0605290724 .
 saying:morning-thunder-is-followed-by-a-bdb574 :hasPossibleTestMethod method:protocol-df81db1b59 .
 saying:most-other-kinds-of-fish-when-8fb209 :hasPossibleTestMethod method:protocol-60e8f46eb0 .
-saying:mot-frost-under-de-sa-kallade-a86f47 :hasPossibleTestMethod method:recipe-de95391c55 .
 saying:mot-regn-kommer-krakorna-och-skriker-1bb1cf :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:mot-vaderskifte-skallde-den-stora-hunden-36e3d6 :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:motes-af-moln-som-dela-sig-3357f6 :hasPossibleTestMethod method:protocol-35d9de792c .
@@ -18454,10 +18319,8 @@ saying:naddarna-valborgs-noran-eller-ludde-natterna-bc24e4 :hasPossibleTestMetho
 saying:nae-hurry-wi-your-corns-nae-d0d002 :hasPossibleTestMethod method:recipe-ce244e7dc7 .
 saying:nagon-sarskild-hoststorm-invantades-inte-men-28ae75 :hasPossibleTestMethod method:recipe-0a2dcef69a .
 saying:nagon-sarskild-vind-vantade-man-ej-2b522c :hasPossibleTestMethod method:recipe-2de04b4d49 .
-saying:nagot-regn-da-och-da-med-249007 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:nagot-tecken-hurudant-vadret-komme-att-0fe4f2 :hasPossibleTestMethod method:recipe-0f11ef3cd3 .
 saying:nagra-sarskilda-tecken-for-varsaddens-utforande-c9f744 :hasPossibleTestMethod method:protocol-eaf7b49d79 .
-saying:namn-pa-vind-som-brukade-forekomma-6640ee :hasPossibleTestMethod method:recipe-f6a01a298a .
 saying:nar-aar-sjoar-eller-karr-om-ef5172 :hasPossibleTestMethod method:protocol-4bac924216 .
 saying:nar-adalsbleka-visar-sig-blir-det-75632c :hasPossibleTestMethod method:protocol-35d9de792c .
 saying:nar-aftradeshusen-och-dypolar-lukta-starkt-a27675 :hasPossibleTestMethod method:protocol-85ea3e54b7 .
@@ -18631,7 +18494,6 @@ saying:nar-husen-sla-sig-blir-omslag-126e14 :hasPossibleTestMethod method:protoc
 saying:nar-ingen-sno-ar-om-jul-b55ed1 :hasPossibleTestMethod method:recipe-4e9215b058 .
 saying:nar-inte-bartolomeus-far-huden-sa-e6d3ca :hasPossibleTestMethod method:recipe-fdbd92dbd1 .
 saying:nar-jag-var-barn-horde-jag-5e9e75 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
-saying:nar-jag-var-barn-kunde-man-639ef7 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:nar-jorden-ar-bar-och-icke-455e11 :hasPossibleTestMethod method:recipe-e1ca49b834 .
 saying:nar-jul-kommer-emellan-ny-och-b51e62 :hasPossibleTestMethod method:recipe-64750f5d1d .
 saying:nar-kalkonerna-om-qvallarna-flyga-upp-f38c77 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
@@ -19040,7 +18902,6 @@ saying:novemberschnee-thut-der-saat-nicht-weh-b3d2bb :hasPossibleTestMethod meth
 saying:now-look-our-weather-glass-is-8ebb88 :hasPossibleTestMethod method:protocol-20979cc7ed .
 saying:now-mark-where-high-upon-the-1535df :hasPossibleTestMethod method:protocol-2f173f591d .
 saying:now-on-saint-swithins-feast-the-e16279 :hasPossibleTestMethod method:recipe-ddd7eece16 .
-saying:nu-ar-ratta-tiden-att-plocka-3454aa :hasPossibleTestMethod method:recipe-267ff8e4e2 .
 saying:nu-ar-regnbogen-uppe-sa-nu-45c4b7 :hasPossibleTestMethod method:protocol-2f173f591d .
 saying:nu-atminstone-slutar-vintern-87ef98 :hasPossibleTestMethod method:recipe-4221d9af23 .
 saying:nu-blir-det-dali-var-daligt-aba215 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
@@ -19191,7 +19052,6 @@ saying:om-den-fryser-och-gar-upp-cbb6d7 :hasPossibleTestMethod method:recipe-44a
 saying:om-den-ofre-spetsen-af-manan-8d134f :hasPossibleTestMethod method:protocol-b4084f393f .
 saying:om-den-uppgaende-solen-motes-af-0fb1ff :hasPossibleTestMethod method:protocol-0525960c40 .
 saying:om-den-var-ljus-hela-da-afb55d :hasPossibleTestMethod method:recipe-c765ab2c5f .
-saying:om-dessa-blixtar-som-lyste-ibland-2d9f2c :hasPossibleTestMethod method:protocol-7b86fede41 .
 saying:om-det-ar-blidt-och-gott-713054 :hasPossibleTestMethod method:recipe-e483133fa6 .
 saying:om-det-ar-dimma-i-augusti-925b77 :hasPossibleTestMethod method:recipe-ac9d0931b6 .
 saying:om-det-ar-en-gard-kring-98870c :hasPossibleTestMethod method:protocol-2d75955059 .
@@ -19350,7 +19210,6 @@ saying:om-det-var-rim-och-det-07e0f4 :hasPossibleTestMethod method:recipe-56b8ae
 saying:om-det-var-soligt-och-vackert-ff463f :hasPossibleTestMethod method:recipe-9fff3e68e5 .
 saying:om-det-var-solsken-da-sa-7e15f8 :hasPossibleTestMethod method:protocol-8ab951cbc1 .
 saying:om-det-var-solsken-och-stark-30045f :hasPossibleTestMethod method:protocol-09ee7ba0ef .
-saying:om-det-var-stilla-vader-julafton-474770 :hasPossibleTestMethod method:recipe-12c7766e7d .
 saying:om-det-var-stora-stjarnhopar-och-ab8526 :hasPossibleTestMethod method:recipe-737221020e .
 saying:om-det-var-torrtaen-dagen-sa-659e77 :hasPossibleTestMethod method:protocol-8ab951cbc1 .
 saying:om-det-var-tort-och-varmt-e4aa12 :hasPossibleTestMethod method:recipe-a3255d9184 .
@@ -19563,7 +19422,6 @@ saying:om-paskdagen-ar-regnig-blifver-det-051795 :hasPossibleTestMethod method:r
 saying:om-perpetua-sig-visar-gron-blir-bca09e :hasPossibleTestMethod method:recipe-8e9f30b939 .
 saying:om-pingst-kommer-sent-harma-mi-7d532c :hasPossibleTestMethod method:recipe-764131f0a6 .
 saying:om-polykarpusar-ren-och-skard-v-4759b9 :hasPossibleTestMethod method:recipe-6398194fd4 .
-saying:om-rag-var-fullt-mogen-och-0cda01 :hasPossibleTestMethod method:protocol-df81db1b59 .
 saying:om-raken-slar-ner-blir-det-62d932 :hasPossibleTestMethod method:protocol-85ea3e54b7 .
 saying:om-ravesa-skrek-i-skogen-sa-8dd0a9 :hasPossibleTestMethod method:protocol-bd7c1c8367 .
 saying:om-regn-faller-pa-eriksdagen-stodslar-b67a23 :hasPossibleTestMethod method:recipe-89452749e8 .
@@ -19770,7 +19628,6 @@ saying:pa-det-hallet-dar-solulven-forsvinner-4dbe29 :hasPossibleTestMethod metho
 saying:pa-en-torr-mars-foljer-vanligen-ffb19e :hasPossibleTestMethod method:recipe-7d387dcc9b .
 saying:pa-en-vat-april-foljer-en-fbf33e :hasPossibleTestMethod method:recipe-d88e7baf45 .
 saying:pa-en-vat-maj-foljer-en-a1614f :hasPossibleTestMethod method:recipe-2c96fbe1f3 .
-saying:pa-grund-av-risken-for-alvens-04bf9d :hasPossibleTestMethod method:protocol-e28b62b106 .
 saying:pa-manformorkelser-foljer-vanligen-blast-69573c :hasPossibleTestMethod method:protocol-2f173f591d .
 saying:pa-meckelsmassnean-tog-man-marken-hur-8afa13 :hasPossibleTestMethod method:recipe-4646cf901a .
 saying:pa-miltra-av-svin-spadde-di-a02ae3 :hasPossibleTestMethod method:recipe-653ef65a9a .
@@ -20072,8 +19929,6 @@ saying:raand-ed-sonndags-iwer-d-mossebuch-e83acb :hasPossibleTestMethod method:r
 saying:raar-det-om-morgonen-nar-solen-c6f6a0 :hasPossibleTestMethod method:protocol-0525960c40 .
 saying:rabbits-seek-the-woods-before-a-92c44f :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:radde-stark-torka-vid-midsommar-sa-dd7152 :hasPossibleTestMethod method:recipe-d634081e5a .
-saying:rag-borde-sas-1-i-torrt-29833d :hasPossibleTestMethod method:recipe-423ed25271 .
-saying:rag-och-havre-voro-mest-utsatta-bd8f54 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:ragen-kan-aven-ga-bort-eller-7d9081 :hasPossibleTestMethod method:recipe-bf23652a05 .
 saying:ragent-et-abends-na-sesse-in-ed08ce :hasPossibleTestMethod method:protocol-2f173f591d .
 saying:ragn-pa-langfredag-badade-en-torr-2b14b6 :hasPossibleTestMethod method:recipe-f0f2e36502 .
@@ -20694,7 +20549,6 @@ saying:sara-margareta-o-s-v-bir-5465fb :hasPossibleTestMethod method:recipe-e802
 saying:saraveckan-16-7-24-7-kallade-b2fecc :hasPossibleTestMethod method:recipe-e802b91b96 .
 saying:sarskilt-frestande-var-jernnatterna-3-dyng-9b38f7 :hasPossibleTestMethod method:recipe-e474ea23f0 .
 saying:sarskilt-hostvind-var-om-dat-var-831984 :hasPossibleTestMethod method:recipe-dafc72152b .
-saying:sasom-daligt-vader-ansags-storm-och-d10669 :hasPossibleTestMethod method:protocol-09ee7ba0ef .
 saying:sasom-de-12-dagar-i-julhelgen-2beeca :hasPossibleTestMethod method:recipe-46b6c37ec5 .
 saying:sasom-de-forsta-tva-eller-tre-a47482 :hasPossibleTestMethod method:protocol-8ab951cbc1 .
 saying:sasom-isen-ligger-och-ruttnar-bort-b33527 :hasPossibleTestMethod method:recipe-7483ac5296 .
@@ -20933,7 +20787,6 @@ saying:sieht-der-hase-wie-ein-pudel-669bf8 :hasPossibleTestMethod method:recipe-
 saying:sieht-die-ka14ste-heiter-aus-iss-3b5d98 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:sierpien-pogodny-winom-przygodny-316262 :hasPossibleTestMethod method:recipe-4db4ab6233 .
 saying:siette-natt-da-skole-wij-bade-d0be17 :hasPossibleTestMethod method:recipe-6e65738349 .
-saying:sig-pa-alla-dessa-buskar-men-bce7d0 :hasPossibleTestMethod method:recipe-1771acd446 .
 saying:sigfrid-da-marknad-i-vaxjo-sigfridsmassan-6c3600 :hasPossibleTestMethod method:recipe-d5afcd9876 .
 saying:sigfrid-sant-vader-blir-det-i-1dc6aa :hasPossibleTestMethod method:recipe-ed00f9add4 .
 saying:sign-too-of-rain-his-outstretched-9ad6a6 :hasPossibleTestMethod method:protocol-d4d2572a5f .
@@ -20982,10 +20835,7 @@ saying:sjottu-nott-ef-sendist-bylur-saelu-eb68ab :hasPossibleTestMethod method:r
 saying:sjounda-skin-sult-hallaeri-samt-aflagang-2f4e85 :hasPossibleTestMethod method:recipe-69706dca35 .
 saying:sjoundu-nott-me-gust-metur-meoalar-20ada3 :hasPossibleTestMethod method:recipe-af141315b6 .
 saying:sju-sovares-dag-badade-sju-dagars-729dd6 :hasPossibleTestMethod method:recipe-7c0b900da2 .
-saying:sjukdomar-o-rag-aro-de-vanliga-09b0f7 :hasPossibleTestMethod method:recipe-f310df1963 .
-saying:sjukdommarna-ansags-varst-after-mild-vinter-106999 :hasPossibleTestMethod method:recipe-8a05f2c120 .
 saying:skaer-palsdagur-beztur-biur-blasi-vindur-7a6891 :hasPossibleTestMethod method:recipe-b067283d56 .
-saying:skall-det-bli-blast-eller-aska-32d277 :hasPossibleTestMethod method:protocol-cb4f468832 .
 saying:skatan-spar-vaderleken-for-om-hon-46a12d :hasPossibleTestMethod method:recipe-9596d7a84c .
 saying:skate-jump-in-the-direction-that-2b39de :hasPossibleTestMethod method:protocol-d4d2572a5f .
 saying:skijn-solen-jwledagh-fullkomligh-klaar-thet-41d4ff :hasPossibleTestMethod method:recipe-4369fddbc8 .
@@ -21037,7 +20887,6 @@ saying:snakes-are-out-before-rain-and-062ab2 :hasPossibleTestMethod method:proto
 saying:snart-sagt-allt-av-vikt-skulle-5cdf35 :hasPossibleTestMethod method:protocol-d985184e2b .
 saying:sneeuw-op-slik-geeft-ijs-dun-18540e :hasPossibleTestMethod method:recipe-914ade93ed .
 saying:snei-dunget-ee2e3a :hasPossibleTestMethod method:recipe-bb0b09bcbb .
-saying:snestorkan-kallades-den-lampliga-torra-vinden-0ecf2d :hasPossibleTestMethod method:recipe-0a2dcef69a .
 saying:snieg-kwietniowy-trawie-i-konikowi-zdrowy-a2e86a :hasPossibleTestMethod method:recipe-679bec05d1 .
 saying:snieg-marcowy-owcom-niezdrowy-60d61b :hasPossibleTestMethod method:recipe-27f6707c99 .
 saying:snieg-w-gody-niesie-urody-427375 :hasPossibleTestMethod method:recipe-857af6e861 .
@@ -21136,7 +20985,6 @@ saying:som-forut-namts-hade-ocksa-andersmass-00340d :hasPossibleTestMethod metho
 saying:som-hundedagene-taendes-saa-skal-de-7ab6d8 :hasPossibleTestMethod method:protocol-df81db1b59 .
 saying:som-notterna-sigh-skicka-och-mogna-acbde5 :hasPossibleTestMethod method:recipe-164b9c84a3 .
 saying:som-nyarsnyet-var-skulle-tva-ny-371926 :hasPossibleTestMethod method:recipe-5221623ef5 .
-saying:som-snesvind-a-lofskaka-den-kommer-f9c80e :hasPossibleTestMethod method:recipe-f6a01a298a .
 saying:som-vaderleken-ar-3-veckor-fore-37b522 :hasPossibleTestMethod method:recipe-1e8f7f5266 .
 saying:som-vadret-ar-pa-ny-blir-3ac471 :hasPossibleTestMethod method:protocol-cb98c54080 .
 saying:som-vadret-var-om-trefaldigsondagen-sa-3bd40b :hasPossibleTestMethod method:recipe-b7d289c74f .
@@ -21915,7 +21763,6 @@ saying:tidigt-regn-racker-ej-till-kl-d5d9c5 :hasPossibleTestMethod method:protoc
 saying:tidligt-lovfald-bringer-tidlig-vinter-6ac09b :hasPossibleTestMethod method:recipe-653ef65a9a .
 saying:tijd-na-tijd-regen-na-wind-04ff82 :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
 saying:till-annersmass-blir-det-annersmassblien-82c77a :hasPossibleTestMethod method:recipe-24457b0f78 .
-saying:till-foljd-av-den-fuktiga-och-438baa :hasPossibleTestMethod method:recipe-cda2792731 .
 saying:till-haljamass-brukar-det-bli-ruskvader-5222ef :hasPossibleTestMethod method:recipe-0ed2c4c7ec .
 saying:till-mattesmass-blir-det-ett-blidvader-b25eeb :hasPossibleTestMethod method:recipe-ddd51a11c4 .
 saying:till-new-year-sweat-till-may-4d36ba :hasPossibleTestMethod method:recipe-63d53f0d06 .
@@ -22058,7 +21905,6 @@ saying:und-schliet-gleichzeitig-in-deutschland-vom-68eeae :hasPossibleTestMethod
 saying:und-schliet-wenn-er-die-eicheln-f55065 :hasPossibleTestMethod method:recipe-fd9ff80b0d .
 saying:und-was-der-marz-nicht-will-fb3947 :hasPossibleTestMethod method:recipe-c9023861c1 .
 saying:under-manga-ar-framat-kunde-folk-03ba4c :hasPossibleTestMethod method:protocol-c22cf60f7f .
-saying:under-stormvader-som-forekom-alltid-innan-0d0e24 :hasPossibleTestMethod method:recipe-0a2dcef69a .
 saying:ungefar-i-mitten-av-augustimanad-kan-564df1 :hasPossibleTestMethod method:recipe-830345ef8f .
 saying:unsteadiness-of-wind-shows-changing-weather-f83aaa :hasPossibleTestMethod method:protocol-aa7c2cb0e4 .
 saying:unter-dem-schnee-im-marz-schlagt-d9b2d5 :hasPossibleTestMethod method:recipe-d8b7b4e815 .
@@ -22077,7 +21923,6 @@ saying:urbanus-kallades-for-tone-lindag-och-398bb1 :hasPossibleTestMethod method
 saying:urbinet-le-pire-de-tous-quand-cfe599 :hasPossibleTestMethod method:recipe-082e214c09 .
 saying:urpo-suweksi-saantaa-3ade88 :hasPossibleTestMethod method:protocol-3207caceab .
 saying:utaf-maj-nida-regn-gar-torkan-4bcf77 :hasPossibleTestMethod method:recipe-2c96fbe1f3 .
-saying:uteblev-blasten-kunde-blomman-torka-fast-2bade4 :hasPossibleTestMethod method:protocol-5efdcc998a .
 saying:uti-mulna-och-ragnacktiga-veckor-synes-3dd2b8 :hasPossibleTestMethod method:recipe-3ae6503a1f .
 saying:vaade-peder-om-hosten-da-der-c2f6b2 :hasPossibleTestMethod method:recipe-dafc72152b .
 saying:vackert-pa-andra-sondagen-efter-pask-942264 :hasPossibleTestMethod method:recipe-5e28277e00 .
@@ -22087,7 +21932,6 @@ saying:vackert-vader-dessa-dagar-gav-fin-313a76 :hasPossibleTestMethod method:pr
 saying:vackert-vader-for-solens-upgang-om-2d44f2 :hasPossibleTestMethod method:recipe-c5e35d4d18 .
 saying:vackert-vader-pa-vincentiusdagen-betydde-gott-06c4fe :hasPossibleTestMethod method:recipe-c3d3e035f6 .
 saying:vackert-vader-sondag-efter-pask-betyder-e9c4da :hasPossibleTestMethod method:recipe-395d3cfff3 .
-saying:vaderlek-pa-en-bestamd-dag-eller-440ed3 :hasPossibleTestMethod method:protocol-13393ed71f .
 saying:vaderleken-iaktogs-noga-den-dagen-for-acc58a :hasPossibleTestMethod method:recipe-c84278371a .
 saying:vaderleken-pa-julaftonen-af-hvilka-hvar-f143f7 :hasPossibleTestMethod method:recipe-ffa17d60bf .
 saying:vaderleken-pa-karl-dagen-huvudvader-till-0a1357 :hasPossibleTestMethod method:recipe-ccb9b2f339 .
@@ -22283,7 +22127,6 @@ saying:visade-hon-framdelen-och-sitt-langa-a7e8e3 :hasPossibleTestMethod method:
 saying:visade-sig-norrsken-i-vaster-badade-4a10d8 :hasPossibleTestMethod method:protocol-6ad4a23ad1 .
 saying:visade-sig-varoxen-badade-det-varmare-e8d1bd :hasPossibleTestMethod method:recipe-110e9c8fbe .
 saying:visar-sig-en-sadan-solvarg-eller-5b10c8 :hasPossibleTestMethod method:protocol-c034aff737 .
-saying:vissa-xaderforstasejpaare-kan-forutse-morgondage-3f8ce8 :hasPossibleTestMethod method:protocol-b7a3570a43 .
 saying:vittren-brukar-visa-sej-fore-regnilar-a18499 :hasPossibleTestMethod method:protocol-2a8230d2b6 .
 saying:vitus-medfor-vanligen-regn-4a1c11 :hasPossibleTestMethod method:recipe-08275b7f39 .
 saying:vitusregen-den-hafer-verdirbt-d463fb :hasPossibleTestMethod method:recipe-23b35c2f4b .

@@ -17,7 +17,8 @@
 saying:ar-det-sol-och-vackert-vader-a68fa7
     a :Saying ;
     :hasID "ar-det-sol-och-vackert-vader-a68fa7"^^xsd:token ;
-    :hasText "Är det sol och vackert väder den sista november blir t regn och tö till jul och det är ju det mest vanliga i våra tr ter men i år har vi faktiskt haft en riktigt vacker vit jul som om så hänsynsfullt ett par dagar innan julafton."@sv ;
+    :hasText "Är det sol och vackert väder den sista november blir det[?] regn och tö till jul och det är ju det mest vanliga i våra trakter[?] men i år har vi faktiskt haft en riktigt vacker vit jul som kom[?] så hänsynsfullt ett par dagar innan julafton."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

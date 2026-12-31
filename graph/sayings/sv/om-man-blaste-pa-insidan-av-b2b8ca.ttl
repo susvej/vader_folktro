@@ -17,7 +17,9 @@
 saying:om-man-blaste-pa-insidan-av-b2b8ca
     a :Saying ;
     :hasID "om-man-blaste-pa-insidan-av-b2b8ca"^^xsd:token ;
-    :hasText "Om man blåste på insidan av bark010 stycket och det då blev fuktigt, så blev vintern mycket kall, men förblev barken torr, fastän man blåste på den, så skulle,: det bli en varm vinter."@sv ;
+    :hasText "Om man blåste på insidan av barkstycket och det då blev fuktigt, så blev vintern mycket kall, men förblev barken torr, fastän man blåste på den, så skulle det bli en varm vinter."@sv ;
+    :hasSayingComment "Dagen det gäller är Allhelgonadagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

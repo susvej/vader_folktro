@@ -17,7 +17,8 @@
 saying:det-mycket-askvader-under-sommaren-ty-0f713b
     a :Saying ;
     :hasID "det-mycket-askvader-under-sommaren-ty-0f713b"^^xsd:token ;
-    :hasText "det mycket åskväder under sommaren.. ty det var allmän sägen att där \" åskan börjar där:blir hon \"."@sv ;
+    :hasText "om åskan då var \" över oss \", så blev det mycket åskväder under sommaren, ty det var allmän sägen att där \" åskan börjar där blir hon \"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

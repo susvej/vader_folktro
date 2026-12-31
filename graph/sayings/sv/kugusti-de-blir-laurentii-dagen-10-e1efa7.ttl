@@ -17,7 +17,8 @@
 saying:kugusti-de-blir-laurentii-dagen-10-e1efa7
     a :Saying ;
     :hasID "kugusti-de-blir-laurentii-dagen-10-e1efa7"^^xsd:token ;
-    :hasText "kugusti de Blir Laurentii dagen 10- och Bartelsmeseedagen 24de - vackrat så blir hela månaden vacker me (Lbrabergningsväder."@sv ;
+    :hasText "Augusti de Blir Laurentii dagen 10- och Bartelsmeseedagen 24de - vackrat så blir hela månaden vacker med[?] bra bergningsväder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

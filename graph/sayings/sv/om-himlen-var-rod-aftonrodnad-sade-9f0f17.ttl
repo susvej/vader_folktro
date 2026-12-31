@@ -17,7 +17,8 @@
 saying:om-himlen-var-rod-aftonrodnad-sade-9f0f17
     a :Saying ;
     :hasID "om-himlen-var-rod-aftonrodnad-sade-9f0f17"^^xsd:token ;
-    :hasText "Om himlen var röd (aftonrodnad) sade man 01› \"Kvvällstrålning\" ger en klar natt"@sv ;
+    :hasText "Om himlen var röd (aftonrodnad) sade man \"Kvällstrålning\" ger en klar natt"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

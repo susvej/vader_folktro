@@ -17,7 +17,8 @@
 saying:om-det-var-kallt-katarinadagen-25-844ad7
     a :Saying ;
     :hasID "om-det-var-kallt-katarinadagen-25-844ad7"^^xsd:token ;
-    :hasText "Om det var kallt Katarinadagen 25 n. blev det snart,, mildväden; \"Katarinavinter blir sällan långvarig\", sades det."@sv ;
+    :hasText "Om det var kallt Katarinadagen 25 n. blev det snart mildväder; \"Katarinavinter blir sällan långvarig\", sades det."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

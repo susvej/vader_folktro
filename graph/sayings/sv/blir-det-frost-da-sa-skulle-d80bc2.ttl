@@ -18,6 +18,7 @@ saying:blir-det-frost-da-sa-skulle-d80bc2
     a :Saying ;
     :hasID "blir-det-frost-da-sa-skulle-d80bc2"^^xsd:token ;
     :hasText "Blir det frost då, så skulle det komma att frysa i fyrtio veckor."@sv ;
+    :hasSayingComment "Dagen det gäller är den 9 mars."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

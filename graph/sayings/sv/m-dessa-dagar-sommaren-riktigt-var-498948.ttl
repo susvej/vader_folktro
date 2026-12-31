@@ -17,7 +17,8 @@
 saying:m-dessa-dagar-sommaren-riktigt-var-498948
     a :Saying ;
     :hasID "m-dessa-dagar-sommaren-riktigt-var-498948"^^xsd:token ;
-    :hasText "m. dessa dagar sommaren riktigt var inne, eller och att dagarna bestäm-... de kommande sommares väderlek, så att sådant vädret var dessa dagar, sådant komme det att gestalta sig med väderleken på sommaren (genväder)."@sv ;
+    :hasText "Det kan antagas betyda, antingen att fr.o.m. dessa dagar sommaren riktigt var inne, eller och att dagarna bestämde kommande sommares väderlek, så att sådant vädret var dessa dagar, sådant komme det att gestalta sig med väderleken på sommaren (genväder)."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

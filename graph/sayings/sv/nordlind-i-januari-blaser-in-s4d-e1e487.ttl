@@ -17,7 +17,8 @@
 saying:nordlind-i-januari-blaser-in-s4d-e1e487
     a :Saying ;
     :hasID "nordlind-i-januari-blaser-in-s4d-e1e487"^^xsd:token ;
-    :hasText "Nordlind i januari blåser in s4d i landet."@sv ;
+    :hasText "Nordvind[?] i januari blåser in säd i landet."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;

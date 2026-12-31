@@ -17,7 +17,8 @@
 saying:aaaaii-vaderleken-var-nagra-dagar-fore-ab424f
     a :Saying ;
     :hasID "aaaaii-vaderleken-var-nagra-dagar-fore-ab424f"^^xsd:token ;
-    :hasText "äååaii väderleken var några dagar före, och några dagar efter sommarsolståndet, sådant skulle det blifva till \"Mikelsmässe\"."@sv ;
+    :hasText "Sådan[?] väderleken var några dagar före, och några dagar efter sommarsolståndet, sådant skulle det blifva till \"Mikelsmässe\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

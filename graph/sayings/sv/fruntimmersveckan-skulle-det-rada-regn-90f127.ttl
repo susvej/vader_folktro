@@ -17,7 +17,8 @@
 saying:fruntimmersveckan-skulle-det-rada-regn-90f127
     a :Saying ;
     :hasID "fruntimmersveckan-skulle-det-rada-regn-90f127"^^xsd:token ;
-    :hasText "\" Fruntimmersveckan \" skulle det råda regn."@sv ;
+    :hasText "\"Fruntimmersveckan\" skulle det råda regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

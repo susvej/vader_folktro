@@ -17,7 +17,8 @@
 saying:aska-i-maj-lossar-grasroten-sa-abb00b
     a :Saying ;
     :hasID "aska-i-maj-lossar-grasroten-sa-abb00b"^^xsd:token ;
-    :hasText "Åska i Maj lossar gräsroten så det, veAkr fort."@sv ;
+    :hasText "Åska i Maj lossar gräsroten så det växer[?] fort."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "thunder"@en ;
     :observable true ;

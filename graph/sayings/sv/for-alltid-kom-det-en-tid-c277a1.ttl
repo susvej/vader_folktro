@@ -17,7 +17,8 @@
 saying:for-alltid-kom-det-en-tid-c277a1
     a :Saying ;
     :hasID "for-alltid-kom-det-en-tid-c277a1"^^xsd:token ;
-    :hasText "För alltid kom det en tid på hösten då det blev lent och torrt, och oftast var det just då. \""@sv ;
+    :hasText "För alltid kom det en tid på hösten då det blev lent och torrt, och oftast var det just då."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable false ;

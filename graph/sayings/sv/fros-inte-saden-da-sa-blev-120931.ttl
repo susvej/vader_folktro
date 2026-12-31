@@ -17,7 +17,9 @@
 saying:fros-inte-saden-da-sa-blev-120931
     a :Saying ;
     :hasID "fros-inte-saden-da-sa-blev-120931"^^xsd:token ;
-    :hasText "Frös, inte.Säden då så blev: Sommaren vacker."@sv ;
+    :hasText "Frös inte Säden då så blev Sommaren vacker."@sv ;
+    :hasSayingComment "Dagarna det gäller är den 28, 29 och 30 april."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

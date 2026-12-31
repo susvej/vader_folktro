@@ -17,7 +17,8 @@
 saying:regnar-detpingstdagen-blir-det-malta-b5eb1b
     a :Saying ;
     :hasID "regnar-detpingstdagen-blir-det-malta-b5eb1b"^^xsd:token ;
-    :hasText "Regnar detpingstdagen _ blir det mälta."@sv ;
+    :hasText "Regnar det pingstdagen blir det mältasäd."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

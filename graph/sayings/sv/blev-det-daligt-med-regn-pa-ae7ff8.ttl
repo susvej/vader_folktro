@@ -17,7 +17,8 @@
 saying:blev-det-daligt-med-regn-pa-ae7ff8
     a :Saying ;
     :hasID "blev-det-daligt-med-regn-pa-ae7ff8"^^xsd:token ;
-    :hasText "Blev det dåligt; med regn på försommarn före: midsommarn, skulle vi få igen det när säden skulle bärjas in, för då skulle det bli gott ätter rägn."@sv ;
+    :hasText "Blev det dåligt med regn på försommarn före midsommarn, skulle vi få igen det när säden skulle bärjas in, för då skulle det bli gott ätter rägn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:kommer-sno-forran-lovet-fallit-av-c051c4
     a :Saying ;
     :hasID "kommer-sno-forran-lovet-fallit-av-c051c4"^^xsd:token ;
-    :hasText "Kommer snö förrän lövet fallit av så anser vi att vi. ha tö att vänta ty det gula lövet ska ner på bara marken."@sv ;
+    :hasText "Kommer snö förrän lövet fallit av så anser vi att vi ha tö att vänta ty det gula lövet ska ner på bara marken."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

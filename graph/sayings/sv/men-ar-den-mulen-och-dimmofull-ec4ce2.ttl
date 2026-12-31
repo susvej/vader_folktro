@@ -17,7 +17,8 @@
 saying:men-ar-den-mulen-och-dimmofull-ec4ce2
     a :Saying ;
     :hasID "men-ar-den-mulen-och-dimmofull-ec4ce2"^^xsd:token ;
-    :hasText "Men är den mulen och dimmofull Så torka väl din åkermull."@sv ;
+    :hasText "Är Benediktus Så din åker när den bar. Men är den mulen och dimmofull Så torka väl din åkermull."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

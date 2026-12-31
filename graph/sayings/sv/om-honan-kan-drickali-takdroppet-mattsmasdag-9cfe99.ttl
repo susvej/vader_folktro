@@ -17,7 +17,8 @@
 saying:om-honan-kan-drickali-takdroppet-mattsmasdag-9cfe99
     a :Saying ;
     :hasID "om-honan-kan-drickali-takdroppet-mattsmasdag-9cfe99"^^xsd:token ;
-    :hasText "Om hönan kan drickali takdroppet mattsmäsdag skall oxen drickaii bäcken v"@sv ;
+    :hasText "Om hönan kan dricka i takdroppet mattsmäsdag skall oxen dricka i bäcken vårfrudag"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

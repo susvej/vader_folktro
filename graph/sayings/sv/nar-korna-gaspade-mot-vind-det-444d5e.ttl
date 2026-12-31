@@ -17,7 +17,8 @@
 saying:nar-korna-gaspade-mot-vind-det-444d5e
     a :Saying ;
     :hasID "nar-korna-gaspade-mot-vind-det-444d5e"^^xsd:token ;
-    :hasText "När korna gäspade mot vind, det var disigt och kvavt % var det regn att vänta, kanske även åska."@sv ;
+    :hasText "När korna gäspade mot vind, det var disigt och kvavt, var det regn att vänta, kanske även åska."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

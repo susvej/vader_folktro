@@ -17,7 +17,8 @@
 saying:fins-det-inga-ronnbar-blir-det-218056
     a :Saying ;
     :hasID "fins-det-inga-ronnbar-blir-det-218056"^^xsd:token ;
-    :hasText "Fins det inga... rönnbär blir det ingen snö på vintern."@sv ;
+    :hasText "Fins det inga rönnbär blir det ingen snö på vintern."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

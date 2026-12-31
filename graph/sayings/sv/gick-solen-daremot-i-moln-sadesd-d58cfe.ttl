@@ -17,7 +17,8 @@
 saying:gick-solen-daremot-i-moln-sadesd-d58cfe
     a :Saying ;
     :hasID "gick-solen-daremot-i-moln-sadesd-d58cfe"^^xsd:token ;
-    :hasText "gick solen _ däremot, i ' moln _ sadesD \"solen går i säck\" väntades regn dagen därpå."@sv ;
+    :hasText "gick solen däremot i moln, sades [?] \"solen går i säck\" väntades regn dagen därpå."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

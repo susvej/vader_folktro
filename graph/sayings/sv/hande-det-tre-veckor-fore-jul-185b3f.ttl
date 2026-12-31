@@ -17,7 +17,8 @@
 saying:hande-det-tre-veckor-fore-jul-185b3f
     a :Saying ;
     :hasID "hande-det-tre-veckor-fore-jul-185b3f"^^xsd:token ;
-    :hasText "Hände det tre veckor före:-.jul så blev det regn tre veckor före midsommar t.ex. Till midsommar limmades skorstenen vit och det sattes upp björkar vid."@sv ;
+    :hasText "Hände det tre veckor före jul så blev det regn tre veckor före midsommar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

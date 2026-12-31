@@ -17,7 +17,8 @@
 saying:domherrens-ankomst-ar-ett-sakert-tecken-1d0f61
     a :Saying ;
     :hasID "domherrens-ankomst-ar-ett-sakert-tecken-1d0f61"^^xsd:token ;
-    :hasText "Domherrens, ankomst är ett säkert tecken till köld och oftast även till snö."@sv ;
+    :hasText "Domherrens ankomst är ett säkert tecken till köld och oftast även till snö."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

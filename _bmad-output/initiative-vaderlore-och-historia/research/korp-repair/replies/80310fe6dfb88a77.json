@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "[\n  {\"i\": 651, \"label\": \"fix\", \"corrected\": \"Om levern är torr och skrumpen på ett ställe, så betyder det, att under den tiden blir det kallt.\", \"day\": \"\"},\n  {\"i\": 652, \"label\": \"fix\", \"corrected\": \"Om lövet faller av tidigt blir det en vacker efterhöst.\", \"day\": \"\"},\n  {\"i\": 653, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 654, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 655, \"label\": \"fix\", \"corrected\": \"Om man blåste på insidan av barkstycket och det då blev fuktigt, så blev vintern mycket kall, men förblev barken torr, fastän man blåste på den, så skulle det bli en varm vinter.\", \"day\": \"Allhelgonadagen\"},\n  {\"i\": 656, \"label\": \"fix\", \"corrected\": \"Om månens första två [?] faser kom med uppehållsväder så inföll ochså hela tredje fasen med samma väderlek.\", \"day\": \"\"},\n  {\"i\": 657, \"label\": \"unreadable\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 658, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 659, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 660, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"}\n]",
+      "thoughtSignature": "Eq0BCqoBAVjVB3sCXeBwhJvddjI4ajXg2Cw4jzuu0eXK2qwA6QXCz4lnOy8I0NPTS0q/vMmkZ1zAdgyHQ6PT+XewP5LTiRZTlpXCIrwO4Vpszu7AvDmGeudmyj+TLddHhx2gBvBMwA/4ea0PjjlH/rnhJNYeMtXD0i8kN2tAhyAcF/xW9y3IOaglSHI/jbRO19V5CiLKxmH5rtWxdtAhz7Z5CzurY5P32BzJZqMaNXY="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 2504,
+  "candidatesTokenCount": 383,
+  "totalTokenCount": 2887,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2504
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.8-flash",
+ "responseId": "7tA1a7rPFv-3xdIPyp2AwA0"
+}

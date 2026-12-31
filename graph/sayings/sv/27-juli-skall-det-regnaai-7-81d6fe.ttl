@@ -17,7 +17,8 @@
 saying:27-juli-skall-det-regnaai-7-81d6fe
     a :Saying ;
     :hasID "27-juli-skall-det-regnaai-7-81d6fe"^^xsd:token ;
-    :hasText "27 juli skall det regnaai 7 veckorg är det vackert den dagen blir vackert i 7 veckor."@sv ;
+    :hasText "Regnar det sjusovardagen d. 27 juli skall det regna i 7 veckor, är det vackert den dagen blir vackert i 7 veckor."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

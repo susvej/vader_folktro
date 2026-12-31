@@ -17,7 +17,8 @@
 saying:marie-besokelsedag-troligen-2-dre-sadant-e03f11
     a :Saying ;
     :hasID "marie-besokelsedag-troligen-2-dre-sadant-e03f11"^^xsd:token ;
-    :hasText "Marie besökelsedag (troligen 2 dre -) Sådant vädret är på denna dagen, troddes detdungefär bli en hel månad derefter."@sv ;
+    :hasText "Marie besökelsedag (troligen 2 dre -) Sådant vädret är på denna dagen, troddes det ungefär bli en hel månad derefter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

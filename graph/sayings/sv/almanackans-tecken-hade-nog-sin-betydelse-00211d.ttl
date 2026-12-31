@@ -17,7 +17,8 @@
 saying:almanackans-tecken-hade-nog-sin-betydelse-00211d
     a :Saying ;
     :hasID "almanackans-tecken-hade-nog-sin-betydelse-00211d"^^xsd:token ;
-    :hasText "Almanackans tecken hade nog sin betydelse för olika sysslor, men större intresse hade Man _ för månskiftena och des3faser4 Onadagg.ny gav svår väderlek och söndagsny nästan ändå värre."@sv ;
+    :hasText "Almanackans tecken hade nog sin betydelse för olika sysslor, men större intresse hade man för månskiftena och dess faser. Onsdagsny [?] gav svår väderlek och söndagsny nästan ändå värre."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

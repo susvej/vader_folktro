@@ -17,7 +17,9 @@
 saying:om-det-var-solsken-da-sa-7e15f8
     a :Saying ;
     :hasID "om-det-var-solsken-da-sa-7e15f8"^^xsd:token ;
-    :hasText "Om det var solsken då så skulle:det bli god skörd och en sträng vinter."@sv ;
+    :hasText "Om det var solsken då så skulle det bli god skörd och en sträng vinter."@sv ;
+    :hasSayingComment "Dagen det gäller är Larsmässodagen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

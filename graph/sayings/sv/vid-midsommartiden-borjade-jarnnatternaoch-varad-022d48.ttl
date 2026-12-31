@@ -17,7 +17,8 @@
 saying:vid-midsommartiden-borjade-jarnnatternaoch-varad-022d48
     a :Saying ;
     :hasID "vid-midsommartiden-borjade-jarnnatternaoch-varad-022d48"^^xsd:token ;
-    :hasText "Vid, midsommartiden började, \" Järnnätternaoch varade i sex:dagar eller nätter, då man var rädd för frost."@sv ;
+    :hasText "Vid midsommartiden började \"Järnnätterna\" och varade i sex dagar eller nätter, då man var rädd för frost."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

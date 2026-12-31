@@ -17,7 +17,8 @@
 saying:foll-det-regn-pa-margareta-dagen-a8cf4b
     a :Saying ;
     :hasID "foll-det-regn-pa-margareta-dagen-a8cf4b"^^xsd:token ;
-    :hasText "Föll det regn på Margareta-dagen, så sa man: \" Nu pessa den loja Magreta i nöttånå."@sv ;
+    :hasText "Föll det regn på Margareta-dagen, så sa man: \"Nu pessa den loja Magreta i nöttånå. I ' auå fau vi lamenfett mä julanöttå\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

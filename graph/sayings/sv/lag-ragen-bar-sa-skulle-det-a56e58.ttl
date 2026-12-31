@@ -17,7 +17,8 @@
 saying:lag-ragen-bar-sa-skulle-det-a56e58
     a :Saying ;
     :hasID "lag-ragen-bar-sa-skulle-det-a56e58"^^xsd:token ;
-    :hasText "Låg rågen bar, så skulle det bli dålig skörd, men blev det mycket snö på rågen, så skulle den ge godskörd."@sv ;
+    :hasText "Låg rågen bar, så skulle det bli dålig skörd, men blev det mycket snö på rågen, så skulle den ge god skörd."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;

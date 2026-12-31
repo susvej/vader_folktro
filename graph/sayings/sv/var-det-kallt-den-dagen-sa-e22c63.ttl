@@ -17,7 +17,9 @@
 saying:var-det-kallt-den-dagen-sa-e22c63
     a :Saying ;
     :hasID "var-det-kallt-den-dagen-sa-e22c63"^^xsd:token ;
-    :hasText "Var: det kallt den dagen, så blev det kallt i 40 dagar efteråt."@sv ;
+    :hasText "Var det kallt den dagen, så blev det kallt i 40 dagar efteråt."@sv ;
+    :hasSayingComment "Dagen det gäller är de 40 martyrernas dag, den 9 mars."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

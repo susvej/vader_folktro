@@ -17,7 +17,8 @@
 saying:larsmassodagen-10-augusti-vax-ocksa-en-92bc63
     a :Saying ;
     :hasID "larsmassodagen-10-augusti-vax-ocksa-en-92bc63"^^xsd:token ;
-    :hasText "Larsmässodagen (10 Augusti) vax också en märkesdag, ty sådant vädret var den dagen, skulle höstens väderlek bliva."@sv ;
+    :hasText "Larsmässodagen (10 Augusti) var också en märkesdag, ty sådant vädret var den dagen, skulle höstens väderlek bliva."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

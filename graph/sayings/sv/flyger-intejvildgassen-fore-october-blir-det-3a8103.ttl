@@ -17,7 +17,8 @@
 saying:flyger-intejvildgassen-fore-october-blir-det-3a8103
     a :Saying ;
     :hasID "flyger-intejvildgassen-fore-october-blir-det-3a8103"^^xsd:token ;
-    :hasText "Flyger inteJvildgässen före October blir, det fint väder till Jul."@sv ;
+    :hasText "Flyger inte vildgässen före October blir det fint väder till Jul."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

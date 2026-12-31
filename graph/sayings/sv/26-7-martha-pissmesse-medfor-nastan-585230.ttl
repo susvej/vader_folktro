@@ -17,7 +17,8 @@
 saying:26-7-martha-pissmesse-medfor-nastan-585230
     a :Saying ;
     :hasID "26-7-martha-pissmesse-medfor-nastan-585230"^^xsd:token ;
-    :hasText "26 7, Martha, \" pissmesse medför nästan alltid regn, liksom hela den s.k. fruntimmersveckan /."@sv ;
+    :hasText "26/7, Martha, \"pissmesse\" medför nästan alltid regn, liksom hela den s.k. fruntimmersveckan."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:vidare-studerades-skatorna-byggande-byggde-dessa-2b0527
     a :Saying ;
     :hasID "vidare-studerades-skatorna-byggande-byggde-dessa-2b0527"^^xsd:token ;
-    :hasText "Vidare studerades skatorna byggande byggde dessathögt.sades att det skulle bliva, en våt sommar, ty att debyggde-högt berodde: på att de.voro rädda _ för \" takdropp \" = att det vid mycket regn droppade."@sv ;
+    :hasText "Vidare studerades skatorna byggande byggde dessa högt sades att det skulle bliva en våt sommar, ty att de byggde högt berodde på att de voro rädda för \"takdropp\" = att det vid mycket regn droppade från kvistarna in i deras bon, byggde de lågt blev det däremot tort och varmt och så skulle bladen skugga dem sades det."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

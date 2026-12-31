@@ -17,7 +17,8 @@
 saying:vanligen-var-det-vackert-och-mycketthett-d95753
     a :Saying ;
     :hasID "vanligen-var-det-vackert-och-mycketthett-d95753"^^xsd:token ;
-    :hasText "Vånligen var det vackert och mycketthett under dessaLdagar."@sv ;
+    :hasText "Vanligen var det vackert och mycket hett under dessa dagar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "drought"@en ;
     :observable false ;

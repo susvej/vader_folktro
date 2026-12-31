@@ -17,7 +17,9 @@
 saying:om-det-var-dimmigt-da-sa-513a60
     a :Saying ;
     :hasID "om-det-var-dimmigt-da-sa-513a60"^^xsd:token ;
-    :hasText "Om det var dimmigt då, så skulle vintern bli osta, dig och väderleken skulle ofta byta."@sv ;
+    :hasText "Om det var dimmigt då, så skulle vintern bli ostadig och väderleken skulle ofta byta om."@sv ;
+    :hasSayingComment "Dagen det gäller är Mårten."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

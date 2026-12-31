@@ -17,7 +17,8 @@
 saying:28-1-karldagens-vaderlek-skall-enligt-632f2e
     a :Saying ;
     :hasID "28-1-karldagens-vaderlek-skall-enligt-632f2e"^^xsd:token ;
-    :hasText "28 1, Karldagens väderlek skall enligt regeln fortfarwi sju veckor; men, säga en del, Gunnel kan ofta rubba."@sv ;
+    :hasText "28/1, Karldagens väderlek skall enligt regeln fortfara[?] i sju veckor; men, säga en del, Gunnel kan ofta rubba den ordningen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -18,6 +18,7 @@ saying:om-det-har-drypt-av-taken-94af17
     a :Saying ;
     :hasID "om-det-har-drypt-av-taken-94af17"^^xsd:token ;
     :hasText "Om det har drypt av taken, har det sku blivit en vacker vår."@sv ;
+    :hasSayingComment "Dagen det gäller är Mattiasdagen."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

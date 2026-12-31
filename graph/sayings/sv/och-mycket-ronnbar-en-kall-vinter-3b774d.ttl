@@ -17,7 +17,8 @@
 saying:och-mycket-ronnbar-en-kall-vinter-3b774d
     a :Saying ;
     :hasID "och-mycket-ronnbar-en-kall-vinter-3b774d"^^xsd:token ;
-    :hasText "och mycket rönnbär, ' en kall vinter."@sv ;
+    :hasText "och mycket rönnbär, en kall vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

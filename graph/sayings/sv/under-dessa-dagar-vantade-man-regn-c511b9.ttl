@@ -18,6 +18,7 @@ saying:under-dessa-dagar-vantade-man-regn-c511b9
     a :Saying ;
     :hasID "under-dessa-dagar-vantade-man-regn-c511b9"^^xsd:token ;
     :hasText "Under dessa dagar väntade man regn, o. ofta blev det åtminstone några regndagar utav de sex."@sv ;
+    :hasSayingComment "Dagarna det gäller är fruntimmersveckan, den 19–24 juli."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

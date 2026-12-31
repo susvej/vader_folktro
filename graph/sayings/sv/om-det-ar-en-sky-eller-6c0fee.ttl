@@ -17,7 +17,8 @@
 saying:om-det-ar-en-sky-eller-6c0fee
     a :Saying ;
     :hasID "om-det-ar-en-sky-eller-6c0fee"^^xsd:token ;
-    :hasText "Om det är en sky eller moln i norr på kvällen så solen går ned bakom den, blir följande dag regn, men om solen går necL i en klar horisont blir vackert väder."@sv ;
+    :hasText "Om det är en sky eller moln i norr på kvällen så solen går ned bakom den, blir följande dag regn, men om solen går ned [?] i en klar horisont blir vackert väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

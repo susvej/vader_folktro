@@ -17,7 +17,8 @@
 saying:1-8-petri-fang-regnar-det-cab3ed
     a :Saying ;
     :hasID "1-8-petri-fang-regnar-det-cab3ed"^^xsd:token ;
-    :hasText "1 8, Petri fäng: Regnar det på \" Petri fäng \" plägar det regna hela månaden ut."@sv ;
+    :hasText "1/8, Petri fäng: Regnar det på \" Petri fäng \" plägar det regna hela månaden ut."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

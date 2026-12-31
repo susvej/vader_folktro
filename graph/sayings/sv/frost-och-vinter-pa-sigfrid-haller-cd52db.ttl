@@ -17,7 +17,8 @@
 saying:frost-och-vinter-pa-sigfrid-haller-cd52db
     a :Saying ;
     :hasID "frost-och-vinter-pa-sigfrid-haller-cd52db"^^xsd:token ;
-    :hasText "Frost och vinter på Sigfrid håller då.i sig i 7 veckor, såvida icke Peter Cath., 22 i samma mån., bryter det (med annan väderlek)."@sv ;
+    :hasText "Frost och vinter på Sigfrid håller då i sig i 7 veckor, såvida icke Peter Cath., 22 i samma mån., bryter det (med annan väderlek)."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

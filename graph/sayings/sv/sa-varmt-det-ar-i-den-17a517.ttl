@@ -17,7 +17,8 @@
 saying:sa-varmt-det-ar-i-den-17a517
     a :Saying ;
     :hasID "sa-varmt-det-ar-i-den-17a517"^^xsd:token ;
-    :hasText "Så varmt det är i den förra månaden, så kallt"@sv ;
+    :hasText "Så varmt det är i den förra månaden, så kallt blir det i den senare."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable false ;

@@ -17,7 +17,8 @@
 saying:rakt-igenom-rymaen-blir-det-mera-4b205c
     a :Saying ;
     :hasID "rakt-igenom-rymaen-blir-det-mera-4b205c"^^xsd:token ;
-    :hasText "rakt igenom ryMäen, blir det mera tö eller snö, men om dom håller sig vid horisonten helst i norr blir kalt och klart väder."@sv ;
+    :hasText "Om norrskenet flamma rakt igenom rymden[?], blir det mera tö eller snö, men om dom håller sig vid horisonten helst i norr blir kalt och klart väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

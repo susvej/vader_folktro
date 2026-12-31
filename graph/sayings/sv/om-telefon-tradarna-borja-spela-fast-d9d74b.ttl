@@ -17,7 +17,8 @@
 saying:om-telefon-tradarna-borja-spela-fast-d9d74b
     a :Saying ;
     :hasID "om-telefon-tradarna-borja-spela-fast-d9d74b"^^xsd:token ;
-    :hasText "Om telefon trådarna.börja spela fast det är lungt, blir blåst och dålig väder snart."@sv ;
+    :hasText "Om telefon trådarna börja spela fast det är lungt, blir blåst och dålig väder snart."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;

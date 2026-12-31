@@ -448,7 +448,6 @@ saying:allhelgona-natt-skall-alla-stumblar-fa-c8a206 :noPriorWorkAsOf "2026-12-2
 saying:allhelgonadag-1-skall-man-i-skogen-d05940 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:allhelgonadag-bestammer-vinterns-vader-6d3539 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:allhelgonadag-heljemass-om-gott-vader-da-dd241e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:allt-som-raknades-som-jordbruksarbete-borde-dc3072 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:alltid-blev-det-styggt-vader-efterat-9ca6ae :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:alluding-to-the-wet-usually-prevalent-10fee9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:alma-dei-genitrix-qua-luce-assumpta-432a53 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -668,7 +667,6 @@ saying:anfang-und-ende-vom-januar-zeigt-a3a187 :noPriorWorkAsOf "2026-12-23"^^xs
 saying:angaende-bargningsvadret-under-sommaren-sa-gav-cffc82 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:angaende-spindelvav-det-hade-sitt-intresse-4dd35f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:animals-making-unusual-noise-indicates-change-1c40bb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:anledningen-hartill-ar-ej-kand-men-572883 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:annae-de-biseaannae-de-prise-df59ed :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:annan-dag-ef-eins-vill-ijoma-b877d7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:annan-dagh-ta-skal-forswinna-myckit-95f233 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -684,7 +682,6 @@ saying:annee-seiche-n-apovrit-son-maistre-b6f905 :noPriorWorkAsOf "2026-12-23"^^
 saying:annee-venteuse-annee-fruiteuse-calvados-bd4f5d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:annee-venteuse-annee-pommeuse-a76a8b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ansago-de-gamle-som-goda-forebud-80d6ce :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:anser-man-det-ar-fara-for-d2d3e6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ants-are-very-busy-gnats-bite-374f08 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ants-sometimes-get-down-fifteen-inches-57cd93 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ants-withdraw-into-their-nests-and-419b39 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -850,10 +847,6 @@ saying:aro-nymanens-horn-skarpa-och-dess-726ce4 :noPriorWorkAsOf "2026-12-23"^^x
 saying:aro-ollonen-manga-och-tidigt-komna-f53a33 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:aro-skyarna-smaknottriga-hvita-och-hoga-44d742 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:arsol-garu-og-sky-undir-ollstorregn-e71183 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:arter-borde-sas-i-sunnanvader-halst-e4ae9e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:arter-i-fiskarveckan-fiskarnas-stjarnbild-i-3f0dc1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:arter-skulle-sas-i-nedan-vid-ee8980 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:arterna-borde-darjamte-enligt-valgren-sas-01f084 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:arterna-skulle-sas-den-19-maj-14fbcd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:artor-skulle-sas-vid-nolavar-daedce :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:as-a-rule-northeast-rains-indicate-ede0d2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -934,7 +927,6 @@ saying:att-det-brakade-och-small-i-4f6857 :noPriorWorkAsOf "2026-12-23"^^xsd:dat
 saying:att-dromma-om-avlidna-kanda-personer-d77be6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:att-dromma-om-kanda-avlidna-personer-60f823 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:att-man-var-glad-at-att-8ed92b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:att-nagot-samband-mellan-vind-o-148878 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:att-om-de-skriker-i-skogen-df3f87 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:att-traden-blomma-annu-en-gang-6ba421 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:attunda-dag-ef-sol-birtir-aflanaeg-efd71e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1016,12 +1008,10 @@ saying:autant-l-alouette-chante-avant-la-78da48 :noPriorWorkAsOf "2026-12-23"^^x
 saying:av-brota-vintergatan-kunde-man-pa-7f27b0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avant-bonne-dame-de-mars-autant-e28288 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:aven-da-korpen-lat-hora-sin-cc75ff :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:aven-horde-jag-sagas-att-vid-b5e061 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:aven-tecknen-hade-sin-betydelse-t-13d29d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avff-liechtmess-schaner-schein-der-sonnen-ecfe7c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avff-s-georg-vnd-marci-gut-71f4a1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avjfrostdagar-var-det-sarskilt-bemarkta3-natter-1c276c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:avmejande-af-saden-nar-den-spildes-4a6d0a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avril-a-trente-jours-s-il-b8579f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avril-al-na-trenta-sel-ne-8085e8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:avril-entrant-comme-un-agneau-s-abea04 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1040,7 +1030,6 @@ saying:baddar-under-sig-vid-nedgangen-4cde0e :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:banns-of-gehannestak-gitt-raa-da-562fa4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:baptistae-fuerit-quum-lux-pluviosa-johannis-93c10a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bar-asparna-rikligt-med-palmer-pa-e115c4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:bara-sjalva-atmosfaren-fore-ett-askvader-b02b0d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:barbara-baut-die-brucken-sara-5-bc37bc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:barbara-bruht-sara-hartet-und-nikola-a83f86 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:barbara-makes-bridges-of-ice-sara-7ce6ef :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1087,7 +1076,6 @@ saying:bees-early-at-work-will-not-cd0d2e :noPriorWorkAsOf "2026-12-23"^^xsd:dat
 saying:bees-early-at-work-will-not-e426c0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bees-returning-hastily-and-in-large-dcd356 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bees-will-not-swarm-before-a-18dfd3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:befarades-frost-var-det-battre-att-538162 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:before-heavy-rains-the-birds-whose-fcd79e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:before-rain-beetles-and-crickets-are-e50553 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:before-rain-glow-worms-numerous-clear-c23400 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1139,7 +1127,6 @@ saying:besser-im-hornung-an-die-finger-5e2bbf :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:besser-im-winter-a-pupel-popel-67c73e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:besser-strenge-weihnachten-als-feuchte-056367 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bestammer-vadret-for-40-dagar-5b3c51 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:betingelser-na-for-fortvarande-godt-kornmata-55c5e5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:betraffande-dessa-marken-galler-att-gregorius-c5c0a6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:betraffande-vaderleken-ma-framhallas-att-oktober-5bf8b3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:better-slaughter-in-the-country-than-9fcf22 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1200,7 +1187,6 @@ saying:blast-der-wind-am-stephanitag-recht-94e4f1 :noPriorWorkAsOf "2026-12-23"^
 saying:blaste-det-i-tre-dagar-blev-1d3893 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bleak-is-the-morn-when-blows-fa9016 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:blef-det-storm-pa-mattiasdagen-brot-c5c92d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:blef-sad-ofvermogen-mejades-den-gerna-71e41d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bleiben-die-storche-noch-nach-bartholomae-0c3c09 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bleibt-der-april-recht-sonnig-warm-f7b904 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bleibt-der-winter-zu-fern-nachwintert-402410 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1239,7 +1225,6 @@ saying:bliver-frost-midsommarnatten-da-far-kronan-4f2afd :noPriorWorkAsOf "2026-
 saying:blodiglar-halla-sig-emot-vackert-vader-2fa007 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:blosi-vinter-stark-bratar-broar-sjo-09bb34 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:blossoms-in-may-are-not-good-d9214c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:blott-i-det-fall-att-havren-cda184 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:blue-fish-pike-and-other-fish-b1d91c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bluht-im-juni-der-stock-im-b031fc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:boa-de-wint-hiarka14emt-van-karfridach-543c2f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1248,7 +1233,6 @@ saying:boj-sie-w-styczniu-wiosny-bo-469e4a :noPriorWorkAsOf "2026-12-23"^^xsd:da
 saying:bon-aqua-de-febrar-empieniss-el-84f0fb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:boneskrikan-notvackan-kommer-fram-till-husen-15234d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bonifacius-5-juni-man-keine-gerste-75e957 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:bonorna-skulle-inte-sas-forr-an-87f79b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bonsondagen-om-det-regna-denna-dag-b3c77f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:boots-and-shoes-easy-to-pull-30f123 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:borjar-det-regna-efter-middagen-sa-44aeff :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1257,7 +1241,6 @@ saying:botolfsregn-ger-skord-som-ar-battre-e5f9cb :noPriorWorkAsOf "2026-12-23"^
 saying:bourbes-en-may-espies-en-aoust-1817e2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:bourgeon-qui-pousse-en-avril-met-6e41db :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:boze-narodzenie-biae-wielkanoc-zielona-boze-3ed7ca :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:bra-att-skorda-kornet-vid-daggig-934329 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brachmonat-warm-na-kuhl-und-trocken-cc7010 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brachmond-juni-nass-leert-scheuer-und-cbcce2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brachmonds-brach-und-augusts-rohr-gibt-352859 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1282,7 +1265,6 @@ saying:bringt-rosamunde-sturm-und-wind-so-db6562 :noPriorWorkAsOf "2026-12-23"^^
 saying:bringt-sanct-gorgon-regen-folgt-ein-8cdafb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brisk-winds-from-the-south-for-24ad9a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:britmassa-skulle-det-vara-vackert-vader-ca4e08 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:brittsommar-kallades-tiden-fran-7-oktober-6bbae3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brostbenet-i-marten-gas-ar-brunt-55fafa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brouillard-dans-le-croissant-c-est-3c0fb8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:brouillard-qui-ne-tombe-pas-donne-7d9902 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1465,7 +1447,6 @@ saying:d-er-best-hava-vinter-naar-8f32a8 :noPriorWorkAsOf "2026-12-23"^^xsd:date
 saying:d-er-godt-aa-hava-vetter-2598b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:d-ete-bien-chaud-vient-un-f41211 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:d-hanen-katten-en-de-honden-cc89a5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:d-v-s-havre-i-solsken-399642 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:d-v-s-lordagsny-var-antingen-560b57 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-a-drjop-sa-mytje-sa-429509 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-ajeln-vinner-pa-lofven-kommer-12ed22 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1500,7 +1481,6 @@ saying:da-kallen-kom-var-vintern-slut-77b217 :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:da-kastade-han-den-heta-stenen-ce2501 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-katten-sover-pa-hjarnan-blir-8308c8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-kommt-der-februar-der-uns-8b4fe6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:da-korn-blixten-lyste-om-ostarna-b33b67 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-lommen-skriker-i-sjon-blir-79aa5e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-luften-under-isen-pa-sjoar-e42615 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-man-am-rhein-auf-ein-19dcac :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1540,7 +1520,6 @@ saying:da-uppstar-en-vaderhvirfvel-som-pa-695521 :noPriorWorkAsOf "2026-12-23"^^
 saying:da-utgick-fyrtio-martyrer-och-sedan-e0342c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-vaderleken-var-sadan-att-vaxtlighet-b245f2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-var-det-vanligen-kallt-pa-4ad244 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:da-varande-skorde-mannen-sade-det-fc85aa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-wenn-die-alten-hahne-die-ae9d1f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-wenn-es-am-pfingstmontage-regnet-ed7453 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:da-wenn-groe-spinnen-auf-der-baef1a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1608,16 +1587,12 @@ saying:de-eerste-dag-zegt-niets-de-73e950 :noPriorWorkAsOf "2026-12-23"^^xsd:dat
 saying:de-eerste-en-de-laatste-koude-583bc8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-eerste-regen-van-den-oogst-50010a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-galli-hocket-ufem-stei-wenn-d1ad43 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-gamla-folket-pasta-att-artsattningen-84c923 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-gamla-trodde-att-den-krakade-990a48 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-gamla-trodde-om-nymanen-att-38b14d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-gamle-bruka-a-ga-ut-5820f7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-gamle-brukade-ha-det-till-3a4af9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-gamle-brukade-saga-att-om-ba5aee :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-gamle-sade-att-da-de-ec0843 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-gamle-sade-att-om-det-fae99e :noPriorWorkAsOf "2026-12-27"^^xsd:date .
 saying:de-gamle-sade-att-om-goken-a4683b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-gamle-som-provat-samma-metod-60196c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-gewitters-hebbet-aren-eigenen-wind-3254e3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-glans-sera-votre-porc-depouille-8fe63f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-grele-n-est-mauvaise-annee-0748ec :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1635,7 +1610,6 @@ saying:de-maand-maart-heeft-venijn-in-d0a94c :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:de-mart-rohrt-de-stert-c41dbb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-merz-is-der-lammer-scherz-713916 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-mist-heeft-vorst-in-de-040c48 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-namnda-jarnnatterna-medforde-forr-alltid-ba60b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-oostenwind-een-koningskind-zie-kind-e74596 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-prall-drawt-treibt-de-su-9803a4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-sa-la-inte-gasten-med-55a798 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1646,13 +1620,11 @@ saying:de-sainte-pharailde-la-chaleur-c-5319eb :noPriorWorkAsOf "2026-12-23"^^xs
 saying:de-sen-laourens-a-nostro-damo-800d5d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-sex-staende-skulle-resas-sa-8c3fdf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-sik-wahrt-vor-marzens-sunn-b66558 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-sjuksomar-som-forekommit-pa-seden-118712 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-skulle-ha-foder-inne-till-11ca85 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-sneeuw-is-goed-als-ze-5128ef :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-storch-bringt-de-quekstert-op-78cf4a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-sunne-het-noch-keinen-bueren-51391a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-sunne-verdorwet-nits-bf111f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:de-sydvastliga-torra-vindar-som-bruka-10d6ac :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-tre-sista-dagarna-i-april-142558 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-trodde-det-bada-styggt-vader-63c617 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:de-vackert-tros-det-bli-bra-5b9f57 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1713,7 +1685,6 @@ saying:den-dagens-vaderlek-forutsager-foljande-sommarva-137574 :noPriorWorkAsOf 
 saying:den-dar-s-k-brittsommaren-blir-49c6aa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:den-eersten-donder-in-maart-vat-7d4a42 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:den-fierde-tid-ar-vinteren-som-7b5903 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:den-forsta-snon-eller-rimfrosten-efter-dc3f1f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:den-forsta-snon-kommer-ofta-under-33fac6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:den-ganzen-april-hindurch-decke-dich-b0c9ee :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:den-grona-hackspetten-vannsvallpan-lat-tillavent-819356 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1931,7 +1902,6 @@ saying:der-winter-macht-ra14stige-leute-effd57 :noPriorWorkAsOf "2026-12-23"^^xs
 saying:der-winter-scheidet-nicht-ohne-noch-68d275 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:der-winter-thut-mehr-uebles-als-92e4ff :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:der-winter-verzieht-wol-zuweilen-aber-22e4c7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:deremot-under-vatar-blev-det-mjoldrygor-d90797 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:derijp-staat-drie-dagen-en-vergaat-e95423 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dermed-forstas-att-om-frost-infaller-16e9fc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:derselben-ansicht-sind-die-kroaten-welche-63e930 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1944,7 +1914,6 @@ saying:des-winters-schnee-zerrinnt-nicht-zum-5adacd :noPriorWorkAsOf "2026-12-23
 saying:deshabillez-vous-pour-la-saint-jean-cff3cf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dess-farg-ar-rod-mork-eller-a3bd41 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dess-sommers-sol-man-sich-winterlich-5a3666 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:dessa-411-blixstrar-trodde-man-ej-a43dbd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dessa-dagars-vaderlek-bestamma-vadret-for-370bc0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:deszcz-na-pierwszym-maju-chyba-w-7cca99 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:deszcz-na-sw-jakobana-pszeniczke-pewna-f48c96 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1953,8 +1922,6 @@ saying:deszcz-swietego-jana-obiecuje-mokre-zniwa-0f06e4 :noPriorWorkAsOf "2026-1
 saying:deszcz-w-sw-florjana-skrzynia-groszem-d7e880 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:deszcz-w-sw-marek-to-ziemia-8ad633 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:deszcz-we-zniwa-pacz-przy-obiedzie-ada30e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-ansags-att-det-regn-som-d971ae :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-ansags-nyttigt-om-det-var-3a60c6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-ar-aldrig-bra-om-goken-39105d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-ar-battre-att-det-regnar-839f93 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-ar-bra-nar-det-ar-b23e02 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1965,7 +1932,6 @@ saying:det-bada-alltid-ombyte-i-vadret-8d1fa2 :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:det-bada-ocksa-styggt-vader-nar-b5adda :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-badade-regn-om-brod-foll-31eb2b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-badar-afven-blast-och-storm-08a9ef :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-basta-ryknings-vadret-ansags-vara-dfbe7c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-betydde-att-en-skulle-fa-12abcf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-betydde-sadant-vader-som-han-6bb74e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-betyder-regn-da-lopporna-ar-73490d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -1990,31 +1956,24 @@ saying:det-fanns-lyktegubbar-harnere-vid-an-9c36f3 :noPriorWorkAsOf "2026-12-23"
 saying:det-gamla-pastaendet-att-om-goken-2c232a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-gor-ocksa-musvraken-nar-han-b0ab77 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-har-varit-den-flygande-hollandaren-cbf2d1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-hette-en-ska-sau-raj-65e71f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-kan-ej-bli-4-lordagar-b7d75d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-kjem-ikkje-alltid-uveder-um-d56d09 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-klagades-allmant-att-akerna-inte-b678fc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-lar-vara-olika-manga-ljusa-e4542e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-maste-vara-baris-var-det-7178ae :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-modar-att-hardt-vader-snart-f92f04 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-mycket-askvader-under-sommaren-ty-0f713b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-namnda-ordstavet-betyder-alltsa-man-bff86d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-nedan-som-kommer-efter-forsta-5e0ba6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-ovadret-har-jag-haft-i-828a7f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-ovadret-har-jag-haft-i-834b44 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-regner-om-petri-fang-sa-b2dc17 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-regner-sjeldan-i-klaare-heide-01b24f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-sades-att-den-larkan-som-7df2f7 :noPriorWorkAsOf "2026-12-27"^^xsd:date .
-saying:det-sades-aven-har-att-det-5efa71 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-skriket-efter-barnet-horde-vi-62a4d9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-skroar-danar-i-isen-4c0e6c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-skulle-alltid-vara-lite-ruskigt-121627 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-skulle-inte-vara-bra-det-1b7789 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-skulle-vara-mot-daligt-vader-0b8b1a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-skulle-vara-styggt-vader-med-d8245e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-torde-saledes-berott-harpa-att-9be23a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-troddes-aven-att-nar-sjojungfru-cc33b9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-troddes-vara-askvader-langt-utanfor-a5b89b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-vackraste-vadret-brukar-intraffa-3-776ad8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-vader-som-ar-annandagpask-skall-8fb4b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-vader-som-ar-den-dagen-1626a9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2022,7 +1981,6 @@ saying:det-vader-som-rader-dessa-dagar-0d0db0 :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:det-vader-vi-har-pa-fredan-3f7d4f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-vaderstreck-ditat-krakorna-flyga-till-248cfe :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-vaderstrek-eller-den-vind-som-2418b2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-var-bra-att-sa-korn-df3e9c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-den-forsta-sommarperioden-da-171f84 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-en-allman-tro-har-79493c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-en-kand-sak-att-5cca7c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2030,9 +1988,7 @@ saying:det-var-en-viss-natt-pa-5b60fb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-ett-gammalt-tal-att-95fe46 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-inte-bra-om-det-05b002 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-inte-bra-om-det-479c2f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-var-inte-lont-borja-med-5a5f7c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-mot-hart-vader-han-8ad404 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:det-var-tid-att-sa-nar-09e773 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:det-var-under-havreskorden-nagon-gang-30f47b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:detached-masses-of-clouds-more-nearly-30e956 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:detached-patches-of-cirrus-like-little-768124 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2125,7 +2081,6 @@ saying:do-sw-mateusza-nie-zdejmuj-kapelusza-8eebe1 :noPriorWorkAsOf "2026-12-23"
 saying:do-swietego-ducha-nie-skadaj-kozucha-c62dda :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:do-swietego-jana-woa-deszczu-kania-a826b6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:doch-vieler-regen-nahm-ihm-den-0691bd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:dock-om-det-var-bra-riatorka-477799 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:doftar-ovanligt-kraftigt-blir-det-regn-63c023 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dog-before-you-ll-have-no-912f94 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dog-days-bright-and-clear-indicate-1c6d45 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2139,8 +2094,6 @@ saying:dolphins-pursuing-one-another-in-calm-28832c :noPriorWorkAsOf "2026-12-23
 saying:dolphins-sporting-in-a-calm-sea-6b3680 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dom-gamle-trodde-att-om-istapparna-d9f2ef :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dom-sade-att-det-blef-regn-0813ae :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:dom-sager-att-potatis-nar-den-cafc6f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:dom-sprakade-ock-sade-gud-ska-56960d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dom-trodde-att-sadan-vaderleken-var-01af0f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:domestic-animals-stand-with-their-heads-5a5249 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:domestic-fowls-dress-their-feathers-when-b2fd83 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2183,7 +2136,6 @@ saying:drei-nebel-machen-einen-regen-drei-9fa0f5 :noPriorWorkAsOf "2026-12-23"^^
 saying:drei-wochen-vor-ostern-da-thaut-5f579f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dreikonigsabend-hell-und-klar-verspricht-ein-a9c60d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:dricker-honan-denna-dag-i-takdroppet-7cad54 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:drojde-det-att-fa-saden-skuren-a8168c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:drop-det-av-kyrktaket-pa-kyndelsmass-8da4a4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:drop-det-en-droppe-fran-kyrktaket-fddf36 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:drop-det-vid-mattesmass-kyndelsmasso-av-ba01ed :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2398,7 +2350,6 @@ saying:eins-og-viorar-medardusdag-8-jun-e91580 :noPriorWorkAsOf "2026-12-23"^^xs
 saying:eins-og-virar-ann-dag-sem-d2e002 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:eins-og-virar-matthiasmessunott-milli-23-0e7785 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:eins-og-virar-naesta-dag-fyrir-79b259 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ej-sa-i-kall-nordanviad-cc8101 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:el-caligo-purga-l-tempo-b8d90a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:el-ciel-pecoun-promete-un-bel-95b229 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:el-su-d-agost-l-ingana-a73428 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2424,7 +2375,6 @@ saying:en-bisvarm-i-maj-ar-likasa-8c81fc :noPriorWorkAsOf "2026-12-23"^^xsd:date
 saying:en-brukade-ta-henne-pa-handen-486dae :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-dag-efter-vilken-man-tog-a7d967 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-del-pastod-att-gokdagen-urbanusdagen-6cd97d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:en-del-pastod-att-kornblixten-harrorde-942604 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-dolk-betydde-nederbord-var-den-bb9f74 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-ef-hun-goa-oll-er-6e3634 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-egar-sol-skin-1-reykja-22624f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2432,10 +2382,8 @@ saying:en-ensam-skata-i-december-forkunnar-8490c8 :noPriorWorkAsOf "2026-12-23"^
 saying:en-feck-hore-gasten-mot-ane-f1a9ad :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-fevrier-s-il-grele-et-a69932 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-gammal-gubbe-fran-hallso-brukade-2387cc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:en-gammal-iakttagelse-ar-att-nar-34b1f7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-gron-jul-bringer-snehvid-paaske-08fa6c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-gron-jul-giver-en-fed-567ac6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:en-gulaktig-farg-pa-sadeshalmen-badade-fb336f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-hiver-au-lit-ou-aupres-5bbc2d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-hiver-comme-en-ete-jamais-f2db9c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:en-hyver-eau-ou-bruyne-vent-80dca4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2540,8 +2488,6 @@ saying:eter-from-falling-to-rising-in-347b5d :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:ett-alldeles-sarskilt-gott-tecken-pa-ea3f58 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ett-annat-ordsprak-att-nar-juldag-6dd4d4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ett-gammalt-marke-var-010-ocksa-2ab011 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ett-gammalt-ordstav-sager-blasten-skall-e26b9f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ett-godt-tecken-var-om-akern-fdf05e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ett-gott-tecken-om-det-regnar-5ed6da :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ett-gott-tecken-var-det-om-60535a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ett-moln-i-vaster-tyder-pa-a818a8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2608,7 +2554,6 @@ saying:fanns-det-manga-nockasnar-spindelnat-pa-aaa835 :noPriorWorkAsOf "2026-12-
 saying:fanns-en-gubbe-i-medelplana-i-f38869 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:far-man-bara-med-af-det-37a8a8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:far-sa-att-nar-vintern-var-1d1622 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:faren-slapptes-forst-pa-bete-de-bf47d8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:farewell-thou-latter-spring-farewell-thou-af924c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:farnaett-glaest-sem-gull-efljomar-geysiveur-822d0f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:fast-krankleikar-bornum-visir-6d3f68 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2658,7 +2603,6 @@ saying:fevrier-entre-tous-les-mois-le-edebbc :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:fevrier-fevriot-si-tu-geles-t-b62fe5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:fevrier-qui-donne-neige-bel-ete-7978b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:fick-de-en-gullhona-pa-sig-33a207 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:fick-det-ej-skordas-utan-det-704fc0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:fick-man-bara-ett-gott-regn-94404f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:fick-man-ett-gott-regn-den-af5253 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:field-larks-congregating-in-flocks-indicate-29e51d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2751,7 +2695,6 @@ saying:for-an-east-wind-in-may-dcec56 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:for-anglers-in-spring-it-is-3f6d6c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:for-anglers-in-spring-it-is-997db5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:for-att-borja-vid-nyaret-sa-c01f9f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:for-att-ej-riskera-att-mycken-bf609a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:for-att-kunna-veta-sommarens-beskaffenhet-546488 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:for-ere-the-rising-winds-begin-711124 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:for-every-fog-in-october-a-5952ea :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2769,7 +2712,6 @@ saying:for-when-they-to-the-north-40b287 :noPriorWorkAsOf "2026-12-23"^^xsd:date
 saying:fore-en-kall-vinter-brukar-det-0c7b06 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:fore-uppehallsvader-ar-manen-vit-fore-29d900 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:foregaende-dags-iaktagelse-pa-vaderleksmarken-ia-c74dad :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:forekomst-av-mjoldrygor-boxhorn-ansags-dock-0d4163 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:forekomsten-av-spindelnat-pa-akern-var-757d8d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:forked-lightning-at-night-the-next-65959c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:forkunnar-har-for-bonden-varen-och-2fee75 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -2856,7 +2798,6 @@ saying:frost-will-occur-in-the-spring-acd597 :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:frost-will-probably-occur-when-the-488c4d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:frost-year-fruit-year-2346fa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:frost-year-wheat-year-65d786 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:frosten-kunde-aven-ta-ragen-om-d32021 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:frostjahr-getreidejahr-1cc916 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:frostjahr-kornjahr-1d0189 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:frosts-end-in-foul-weather-c03eba :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3104,7 +3045,6 @@ saying:gregorius-to-a-batter-an-aanga-bfcdb3 :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:gregorsmess-tid-12-marts-natt-og-850a16 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:greta-vater-i-noten-regn-den-383119 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:grimmur-gour-skyldi-gou-dagurinn-fyrsti-771068 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:grisagodseln-kordes-ut-och-tvarades-ner-5f4aa8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:grodorna-mycket-knarra-8a3486 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:groe-kalte-im-januar-fullt-den-07a024 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:groe-kalte-im-januar-schlechtes-wetter-4982e7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3151,14 +3091,12 @@ saying:gut-sind-aermel-wenn-ostern-vorbei-67b6f4 :noPriorWorkAsOf "2026-12-23"^^
 saying:gut-wetter-das-kommt-a14ber-nacht-2b0548 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:gutes-fischjahr-schlechtes-fruhjahr-ce79cc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ha-de-forsta-tordyflarna-sina-loss-d33b4a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ha-hjalper-varken-regn-eller-dynja-fc83d7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:haben-um-michaelis-die-gallapfel-maden-e31625 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:haben-wir-vor-dem-jenner-und-2efa3e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:haben-zu-lichtmess-die-ganse-nass-25129c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:habet-wohl-acht-auf-den-tag-16c1c0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hackspatten-benamningar-hackspatt-ragnspatt-spil-57ab15 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hackspetten-ansags-bada-regn-1e2171 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:hade-akern-fatt-sa-for-lange-f5e579 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hade-manen-vid-nytandning-en-liggande-2a3096 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hade-sno-i-haret-sa-skulle-c5c780 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:haf-frun-som-haller-pa-med-330c9a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3229,7 +3167,6 @@ saying:haufiger-regen-im-januar-dungt-des-b5b415 :noPriorWorkAsOf "2026-12-23"^^
 saying:have-rivers-much-water-in-january-19ee4e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:havmaager-betyder-uvejr-k-1667-04413d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:havmunken-betyder-uvejr-2-282-2e14b6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:havren-rinne-ure-rinner-ur-om-4cde99 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:havsfrua-har-de-talat-om-det-e86769 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hazy-and-smoky-atmosphere-indicates-rain-9a7447 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hazy-weather-is-thought-to-prognosticate-b29341 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3271,7 +3208,6 @@ saying:hel-ring-vid-nytandning-badar-godt-f7470f :noPriorWorkAsOf "2026-12-23"^^
 saying:hela-hosten-formenes-skola-fa-lika-043268 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hela-hoyrer-haustnatti-til-0095fc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hela-septembris-manad-skal-vara-sadan-37d538 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:hela-sommaren-har-varitt-kylig-som-7b58e2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:helgamess-1-novb-er-vetteren-viss-f146c8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:helgomassovinter-skridande-kommer-anders-med-mod-42c2b8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hell-und-heiter-der-marz-ganz-64ff93 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3281,7 +3217,6 @@ saying:helle-weihnacht-schwere-garben-3f93e4 :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:heller-mond-und-strenge-kalt-lange-97f23b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:heller-mondschein-im-april-d-h-939a75 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:helst-om-molnen-flyger-fort-fram-f7ca2f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:helst-saddes-saden-i-torrt-och-13fa29 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hens-and-chicks-run-helter-skelter-6dd5ad :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:her-er-kyndelmisse-knude-tilbage-endnu-aa024d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:her-i-ejde-geck-dimma-ta-ea2126 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3374,7 +3309,6 @@ saying:hungersnoth-kommt-zu-kahn-in-die-e58926 :noPriorWorkAsOf "2026-12-23"^^xs
 saying:hunters-say-that-the-direction-in-a92c78 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:huomeneksi-hywaa-saata-paiwaksi-pahaa-saata-d77ae4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hur-daligt-vader-det-an-ar-a7d417 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:hur-man-langt-tillbaka-i-tiden-22b2bc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hurricanes-occur-when-winds-conflict-with-cfca46 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hurudan-sommarn-var-skulle-vintern-i-f0a613 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:hurudant-vadrat-ty-om-det-regnade-0304f8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -3392,10 +3326,8 @@ saying:hvitasunnu-regn-mun-sjaldan-syna-nema-1c3966 :noPriorWorkAsOf "2026-12-23
 saying:i-andra-sjoar-visar-sig-fore-d7b600 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-augusti-fanns-det-vissa-natter-b75d5d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-bjare-harad-sages-ocksa-att-28b9df :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:i-bland-sager-min-kropp-eller-dc4212 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-borjan-och-slutet-dryper-mars-6e75e7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-de-flesta-fall-brukar-det-c8bbdd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:i-ede-i-allmanhet-ingen-frost-a41933 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-enlighet-harmed-sager-ock-skaningen-e9b526 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-februari-var-det-tre-natter-b584a2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:i-forna-tider-brukade-man-alltid-204a8a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -4275,16 +4207,11 @@ saying:ingen-loverdag-uden-sol-2-283-79f3a7 :noPriorWorkAsOf "2026-12-23"^^xsd:d
 saying:ingen-vecka-pa-hela-aret-ar-82cb0b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ingleichen-zeigen-spate-rosen-einen-schonen-cf934c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:injriad-an-marenriad-kem-eg-altidj-4f13df :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:innan-forsta-september-skars-dock-saden-75a1b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:innan-korsmasse-vecka-har-varit-far-358ddc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:innan-man-sadde-nagon-sad-borde-5e31f8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:innehaltender-marz-ist-gold-werth-55e0af :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:inom-3-dagar-efter-frost-blir-3e10bc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ins-reil-an-miarrensreil-kum-ek-04bee5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:insaddes-hofro-som-borjades-omkring-1860-b640fa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:insects-flying-in-numbers-just-at-cbd16a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:intraffade-av-vissa-orsaker-att-nagon-4436de :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:intraffade-det-saden-maste-sta-for-f85415 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:intraffar-varm-och-torr-vaderlek-under-d84bde :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:inverna-sut-dry-d-esta-bon-fdce73 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:is-det-marien-gries-denn-lohnt-4c0247 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -4455,7 +4382,6 @@ saying:jackdaws-if-they-come-late-home-8bb38e :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:jacobi-klar-und-rein-wird-s-2ffb8a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jag-har-for-mig-att-det-b00f25 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jag-har-ocksa-hort-sjalv-hur-8dc7bf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:jag-mar-inte-bra-fore-ett-f0397c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jaincoaq-nahidouen-orduan-aisae-gusaiez-eguitend-7c5e8e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jak-bartomiej-nie-zasieje-nie-pokropi-d8e61f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jak-ciepy-sw-jakob-tak-zimne-9b5a26 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -4533,7 +4459,6 @@ saying:janvier-et-febvrier-comblent-ou-vuident-57e6b9 :noPriorWorkAsOf "2026-12-
 saying:janvier-le-fier-froid-et-frilleux-77451b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:janvier-le-frileux-gele-la-merlesse-6cad40 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jarnnatterna-anses-vanligen-vara-de-sista-4f3a48 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:jarnnatterna-i-juli-manad-har-alltid-3c64bd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jaskoki-przyniosy-sniegu-niecuki-097d13 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jasna-gromniczka-za-oredowniczka-2df825 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:jasny-dzien-podczas-gromnice-lnu-przyczynia-b5cdd3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -4775,7 +4700,6 @@ saying:kommer-hastigt-moln-pa-klar-himmel-80eefc :noPriorWorkAsOf "2026-12-23"^^
 saying:kommer-jag-med-havt-blir-jag-fcc23c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kommer-maven-masen-upp-och-gar-3be614 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kommer-regn-i-juni-blir-det-a2466e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kommer-sa-sadesknappen-med-stark-varme-0a16cd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kommer-sno-forran-lovet-fallit-av-c051c4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kommer-strandmaagerne-fra-havet-til-landet-e5eabc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kommer-toordoon-i-thenna-manaden-thet-2dbca7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -4793,15 +4717,8 @@ saying:kommt-michel-heiter-und-schon-so-288c9c :noPriorWorkAsOf "2026-12-23"^^xs
 saying:kommt-sanct-georg-auf-dem-schimmel-b29edc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kommt-vor-allerheiligen-frost-so-kommt-48e687 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:komt-wind-voor-regen-dan-is-dae2d4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:korn-klarade-sig-bast-sad-med-a6d088 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kornblixtarna-sellablekena-betydde-ombyte-pa-vad-d40f5c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kornblixtarnas-invarkan-pa-skorden-troddes-att-7b5f3e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kornblixten-eller-kornmon-som-den-kallades-27f7f9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kornblixten-eller-kornskymten-som-den-har-eefd3a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kornblixten-stod-ej-i-nagot-forhallande-6384d1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:kornblixten-var-inte-nagott-forebud-for-a6b8d5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kornet-var-mest-omtaligt-av-alla-50495a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:kornets-mognad-sattes-ofta-i-forening-29d09e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:korp-badar-ont-vader-9ab1db :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:korpen-det-blev-alltid-ont-vader-579ea7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:korpen-som-vaderleksspaman-da-tva-korpar-4807b0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -4912,13 +4829,11 @@ saying:la-veglia-de-sant-juan-el-dd47c0 :noPriorWorkAsOf "2026-12-23"^^xsd:date 
 saying:la-veille-de-la-chandeleur-l-09456f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:la-venessa-o-la-spurca-o-01921d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lacht-der-januar-im-kommen-und-990335 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:laddja-blev-det-alltid-om-sadden-3d93c5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lagt-byggda-skatbon-regnig-sommar-25d490 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lake-ontario-black-bass-leave-shoal-2572ea :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lamminta-sykysyrusko-9ebf6f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lampoinen-teran-tekepi-6fc39a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:land-birds-are-observed-to-bathe-d60a5a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:landagar-pa-varen-aprilla-prilla-sa-c30f1b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lang-foul-lang-fair-98ea45 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:langa-alhangen-spadde-grodeligt-ar-men-f57791 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:langa-istappar-betyder-langt-lin-29303f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5071,7 +4986,6 @@ saying:likasa-om-ekot-svarar-klart-nar-b63e61 :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:likasa-om-fullmanen-om-sommaren-ar-f4e344 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:likasa-om-solen-skiner-pa-sigfrid-0f02c0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:likasa-om-spillkrakan-skrek-ihardigt-15fd24 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:likasa-skulle-man-ej-sa-arter-9d4eaa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:likasom-vi-nyss-fortaljt-om-haf-338245 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:liksa-tupparne-da-de-gala-om-d53301 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:liksom-hogt-gaende-s-k-fjadermoln-379aab :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5081,10 +4995,7 @@ saying:lindrig-kold-gor-strang-kold-i-750d90 :noPriorWorkAsOf "2026-12-23"^^xsd:
 saying:lindrigt-regn-om-paskdagen-badade-litet-686b9d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lips-is-the-wind-that-makes-8c948c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:liscie-padaja-droge-scielaja-dla-marcina-1adca3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:lite-huvudvark-fore-aska-b9859c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:lite-regn-pa-huggna-arter-gjorde-103920 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:liti-frost-og-snjor-i-januarius-7d912c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ljusa-och-klara-dagar-med-solsken-ed22f7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ljusa-sma-knottriga-och-hoga-skyar-68fa05 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ljusa-vagar-pa-sjon-betyda-regn-9a0071 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:local-showers-are-usually-preceded-by-c41894 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5123,7 +5034,6 @@ saying:lorsque-le-pivert-crie-il-annonce-c62827 :noPriorWorkAsOf "2026-12-23"^^x
 saying:loud-and-long-singing-of-robins-4e928f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:loud-sonorous-asses-bray-frequent-crows-83a871 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lovisa-25-8-var-en-farlig-076b4e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:lovskake-kallades-hard-vind-som-kom-dbe476 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:luces-crescentes-faciunt-decrescere-sepes-8bad11 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lucia-hell-weihnachten-dunkel-d-h-489473 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:lucia-macht-die-langste-nacht-veit-6851db :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5199,9 +5109,6 @@ saying:majmaaneds-regn-er-mere-vaerd-end-1f97d2 :noPriorWorkAsOf "2026-12-23"^^x
 saying:majsno-gor-frukten-ve-hette-det-8e32e3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:majus-kallt-och-junius-vatt-uppfyller-acd40b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mammillate-cumulus-from-the-southeast-indicate-ce9a79 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-antog-att-dessa-blixtar-voro-829f4a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-avvaktade-inte-sarskild-hostvind-eller-e196b7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-bor-se-till-att-man-9172c3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-bruevet-kuuftic-weter-an-dem-37b340 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-hade-inget-gott-vader-att-51086b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-har-har-lange-hallit-pa-75488d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5209,27 +5116,19 @@ saying:man-holl-ocksa-reda-pa-rotma-826bbb :noPriorWorkAsOf "2026-12-23"^^xsd:da
 saying:man-kan-aldrig-fa-nog-regn-dae7c4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-kan-borja-och-lasa-for-6a5f2e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-kan-se-i-vintergatan-om-3e476d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-litade-pa-blast-och-dimma-a07307 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-meint-wenn-der-erste-fallende-72ba68 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-mot-den-april-namen-as-4a126f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-nimmt-an-da-bei-sonnenaufgang-17a3a9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-radfragade-ofta-gamla-mjolnare-vid-411215 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-raknade-med-att-skorden-av-d0d69b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-sade-blev-det-inte-vackert-f04e93 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-sade-namligen-att-sa-mycken-a878da :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-sade-nar-goken-gal-i-7372f1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-satt-aven-vikt-pa-med-cad46c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-schliet-wie-das-wetter-vom-17814b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-skall-fa-se-vintergatan-nu-98be45 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-skar-inte-sadan-sad-i-9d6217 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-skulle-halla-dem-pa-fingret-65a863 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-skulle-lagga-marke-till-den-145f68 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-spadde-den-narmaste-vaderleken-efter-7545ec :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-trodde-att-de-under-sensommarnatterna-1ce441 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-trodde-att-om-det-regnade-f9d197 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-trodde-att-vaderleken-vid-jultiden-5470dc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-tror-att-det-ar-aska-bbe66f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:man-vande-alltid-roten-at-regnvadershallet-93e368 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-ville-ej-garna-klippa-ett-41aef7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:man-will-auch-noch-bemerkt-haben-1f8a3d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mandagen-krank-ruskvader-blir-hela-veckan-6a0f54 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5247,7 +5146,6 @@ saying:manga-ronnbar-bada-vit-host-3b6f61 :noPriorWorkAsOf "2026-12-23"^^xsd:dat
 saying:manga-stjarnor-a-blanka-da-ska-9b1087 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:manga-stjarnor-och-sma-sydeli-vind-23fffb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:manga-stjarnor-och-sno-a-det-f32c74 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:manga-trodde-att-de-harrorde-fran-632487 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mans-19-aug-blif-hemma-med-56cfb3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:many-centipedes-crawling-towards-a-wall-e702fc :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:many-gnats-in-spring-indicate-that-3eb9aa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5432,7 +5330,6 @@ saying:marzu-pazzu-65725c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:marzwasser-ist-maiseife-werth-39421f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:marzwasser-ist-schlimmer-als-flecken-im-3bcac9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mas-vale-un-agua-entre-abril-422ef7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:mask-och-snigel-berodde-pa-from-00b777 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:maste-veta-vad-t-ex-en-cbc2a5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mateusz-bez-dzdzow-potoku-da-win-9f49ac :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mathias-med-sitt-langa-skagg-lockar-2677c0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5464,7 +5361,6 @@ saying:meczennicy-jesli-psoca-bedzie-dzysto-wielka-3156f6 :noPriorWorkAsOf "2026
 saying:med-genvader-menas-att-ifall-det-c23984 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:med-genvader-menas-dels-om-det-760b65 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:med-mycken-solrok-foljer-langvarig-torka-f2e389 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:med-tanke-pa-frosten-brukade-man-916ea2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:medard-bringt-keinen-frost-mehr-der-975b6b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:medard-cztery-niedziele-podobnych-po-sobie-12bba6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:medardi-4-hebd-imitantur-c9f98f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5485,11 +5381,8 @@ saying:men-blek-eller-gul-ragn-och-851592 :noPriorWorkAsOf "2026-12-23"^^xsd:dat
 saying:men-blifwer-then-samma-dagh-skont-63ca19 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-blifwer-thet-klart-soolskijn-ar-6fd989 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-blir-onsdagsny-pa-en-eftermiddag-d6e2df :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:men-darmed-icke-sagt-utan-att-217379 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-de-gamla-sade-att-det-0c9dce :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-de-gamla-sade-att-var-1af5a3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:men-de-hade-likval-sina-markesdagar-57dd8c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:men-deremot-for-frost-under-sa-7d9f37 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-det-ar-bara-nar-det-c134c9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-det-var-ej-bra-att-749f79 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:men-efter-doden-vardt-han-en-be2405 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5620,7 +5513,6 @@ saying:morning-red-foul-weather-and-great-d674e6 :noPriorWorkAsOf "2026-12-23"^^
 saying:morning-thunder-is-followed-by-a-bdb574 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:most-other-kinds-of-fish-when-8fb209 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mot-borjan-eller-slutet-serverar-mars-0b7019 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:mot-frost-under-de-sa-kallade-a86f47 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mot-regn-kommer-krakorna-och-skriker-1bb1cf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:mot-vaderskifte-skallde-den-stora-hunden-36e3d6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:motes-af-moln-som-dela-sig-3357f6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5801,13 +5693,10 @@ saying:naddarna-tva-dagar-fore-den-1-55b85e :noPriorWorkAsOf "2026-12-23"^^xsd:d
 saying:naddarna-valborgs-noran-eller-ludde-natterna-bc24e4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nae-hurry-wi-your-corns-nae-d0d002 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nael-heina-kiwi-kaewu-7be78b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:nagon-har-sagt-att-det-inte-4f7989 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nagon-sarskild-hoststorm-invantades-inte-men-28ae75 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nagon-sarskild-vind-vantade-man-ej-2b522c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:nagot-regn-da-och-da-med-249007 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nagot-tecken-hurudant-vadret-komme-att-0fe4f2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:najahr-ist-kaltjahr-und-notjahr-2d34f5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:namn-pa-vind-som-brukade-forekomma-6640ee :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-adalsbleka-visar-sig-blir-det-75632c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-aftradeshusen-och-dypolar-lukta-starkt-a27675 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-alarna-icke-ga-eller-ock-fc3005 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5817,7 +5706,6 @@ saying:nar-april-blaser-i-sitt-horn-65fc6c :noPriorWorkAsOf "2026-12-23"^^xsd:da
 saying:nar-arter-och-farska-soppor-svartna-a88f81 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-ask-moln-uppstiga-pa-himlen-e0ca66 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-askan-gick-sent-pa-hosten-1e4d8e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:nar-askmolna-borja-synas-vid-horisonten-005a69 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-axen-varda-sma-om-aret-6fab98 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-baggarna-vilja-slass-blir-fult-73c7b3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-barn-om-varen-mycket-blasa-a8cb69 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -5970,7 +5858,6 @@ saying:nar-husen-sla-sig-blir-omslag-126e14 :noPriorWorkAsOf "2026-12-23"^^xsd:d
 saying:nar-ingen-sno-ar-om-jul-b55ed1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-inte-bartolomeus-far-huden-sa-e6d3ca :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-jag-var-barn-horde-jag-5e9e75 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:nar-jag-var-barn-kunde-man-639ef7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-jul-kommer-emellan-ny-och-b51e62 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-kalkonerna-om-qvallarna-flyga-upp-f38c77 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nar-katten-garna-vill-ligga-pa-17f275 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6363,7 +6250,6 @@ saying:novemberdonner-verspricht-guten-sommer-9a312c :noPriorWorkAsOf "2026-12-2
 saying:novemberschnee-thut-der-saat-nicht-weh-b3d2bb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:now-clouds-combine-and-spread-o-e90b7b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:now-mark-where-high-upon-the-1535df :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:nu-ar-ratta-tiden-att-plocka-3454aa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nu-ar-regnbogen-uppe-sa-nu-45c4b7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nu-atminstone-slutar-vintern-87ef98 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:nu-blir-det-dali-var-daligt-aba215 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6507,7 +6393,6 @@ saying:om-den-ofre-spetsen-af-manan-8d134f :noPriorWorkAsOf "2026-12-23"^^xsd:da
 saying:om-den-uppgaende-solen-motes-af-0fb1ff :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-den-var-ljus-hela-da-afb55d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-derimot5nymanen-gick-in-i-fesken-5c8361 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-dessa-blixtar-som-lyste-ibland-2d9f2c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-ar-blidt-och-gott-713054 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-ar-dimma-i-augusti-925b77 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-ar-dimmigt-fran-jul-b89299 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6646,7 +6531,6 @@ saying:om-det-var-rim-och-det-07e0f4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-var-soligt-och-vackert-ff463f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-var-solsken-da-sa-7e15f8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-var-solsken-och-stark-30045f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-det-var-stilla-vader-julafton-474770 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-var-stora-stjarnhopar-och-ab8526 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-var-torrtaen-dagen-sa-659e77 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-det-var-tort-och-varmt-e4aa12 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6667,8 +6551,6 @@ saying:om-dymmeldagarna-ar-vata-ma-hela-ae56a4 :noPriorWorkAsOf "2026-12-23"^^xs
 saying:om-ej-all-hostrag-ar-i-d585d5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-elden-sprakar-och-brusar-starkt-689f6e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-elden-ville-posa-fram-ur-2f51ba :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-en-aker-fatt-sta-oskuren-956f9c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-en-aker-statt-for-lange-ac188e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-en-ar-ute-och-gar-13f71a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-en-person-drunknar-i-stormigt-1637ae :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-en-stjarna-foljer-nara-manen-39cc79 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6751,7 +6633,6 @@ saying:om-huskatten-ser-somnig-och-frusen-fda3a7 :noPriorWorkAsOf "2026-12-23"^^
 saying:om-huskatten-vill-ty-sig-till-0ed459 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-i-luften-om-vintern-ar-ce1d38 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-inte-alla-frostnatterna-gick-ut-3aafd7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-inte-handelsevis-insaller-sig-mullen-373687 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-inte-roken-ville-ryka-upp-6b90af :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-inte-valtarn-ar-vit-nar-cb00db :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-isen-fick-ligga-stilla-och-0691e0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6851,7 +6732,6 @@ saying:om-paskdagen-ar-regnig-blifver-det-051795 :noPriorWorkAsOf "2026-12-23"^^
 saying:om-perpetua-sig-visar-gron-blir-bca09e :noPriorWorkAsOf "2026-12-27"^^xsd:date .
 saying:om-pingst-kommer-sent-harma-mi-7d532c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-polykarpusar-ren-och-skard-v-4759b9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-rag-var-fullt-mogen-och-0cda01 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-raken-slar-ner-blir-det-62d932 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-ravesa-skrek-i-skogen-sa-8dd0a9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-regn-faller-pa-eriksdagen-stodslar-b67a23 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -6865,7 +6745,6 @@ saying:om-rotmanan-gar-torr-in-gar-e3efa6 :noPriorWorkAsOf "2026-12-23"^^xsd:dat
 saying:om-rya-rajner-i-forlanda-var-faa239 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-s-bengtz-dagh-ar-waat-6687cd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-s-t-gullicks-eller-gallii-3bf8d5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:om-saden-visade-sarskild-benagenhet-att-d1fbf2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-sal-visade-sig-forut-betydde-b56a6b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-salttraa-vatskas-blir-to-men-f63c95 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:om-sjusovare-ar-regnig-och-petri-47d16f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7020,7 +6899,6 @@ saying:orages-avant-la-saint-jean-ne-431dbb :noPriorWorkAsOf "2026-12-23"^^xsd:d
 saying:orange-sun-usually-foul-weather-0977e2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:orangefarbener-untergang-ist-hoffnung-auf-gutes-5095c1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ordsprak-72d905 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ordspraket-om-hur-dan-vaderleken-skulle-a2fe24 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ostanvind-ar-regnvind-aa2015 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ostenveir-og-kvindetraebe-laegges-sjelden-uden-69714c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ostenvejr-og-kvindetraette-begynder-med-storm-871875 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7051,7 +6929,6 @@ saying:pa-det-hallet-dar-solulven-forsvinner-4dbe29 :noPriorWorkAsOf "2026-12-23
 saying:pa-en-torr-mars-foljer-vanligen-ffb19e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:pa-en-vat-april-foljer-en-fbf33e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:pa-en-vat-maj-foljer-en-a1614f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:pa-grund-av-risken-for-alvens-04bf9d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:pa-manformorkelser-foljer-vanligen-blast-69573c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:pa-meckelsmassnean-tog-man-marken-hur-8afa13 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:pa-miltra-av-svin-spadde-di-a02ae3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7354,12 +7231,8 @@ saying:raand-ed-sonndags-iwer-d-mossebuch-e83acb :noPriorWorkAsOf "2026-12-23"^^
 saying:rabbits-seek-the-woods-before-a-92c44f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:radde-stark-torka-vid-midsommar-sa-dd7152 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:radowa-sie-starzec-kiedy-mina-marzec-88d643 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:rag-borde-sas-1-i-torrt-29833d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:rag-hostrag-var-mest-omtalig-ifraga-04e797 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:rag-och-havre-voro-mest-utsatta-bd8f54 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ragen-kan-aven-ga-bort-eller-7d9081 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ragen-kan-icke-frysa-ihjal-men-10dc71 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ragen-skulle-sas-i-torrt-vader-d98e5f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ragent-et-abends-na-sesse-in-ed08ce :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ragn-pa-langfredag-badade-en-torr-2b14b6 :noPriorWorkAsOf "2026-12-27"^^xsd:date .
 saying:ragnar-det-i-krakenedanet-derefter-kommer-c7210d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7401,7 +7274,6 @@ saying:rakt-igenom-rymaen-blir-det-mera-4b205c :noPriorWorkAsOf "2026-12-23"^^xs
 saying:rama-korna-mycket-ute-pa-falten-602bee :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ranne-sonce-nie-cay-dzien-swieci-a257a0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ratta-savekan-var-och-kanske-ar-873bbe :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:ratta-vinden-nar-man-sadde-var-afda6e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:rauher-montag-glatte-woche-6f4f30 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:rautt-ef-ykir-a-tilsyndar-a-ef3285 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ravens-when-they-croak-continuously-denote-887c02 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7803,11 +7675,8 @@ saying:sadant-vadret-ar-pa-gregorius-sadan-40ab4b :noPriorWorkAsOf "2026-12-23"^
 saying:sadant-vadret-ar-sista-torsdagen-i-f02559 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sadant-vadret-var-den-15-febr-9ce03f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sadant-vadret-var-hogasondag-trefaldighetssondag-42a6cb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:saddes-de-i-sydhg-vind-blev-d0a7db :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sade-nu-fa-vi-millvae-som-2299e1 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:saden-blir-tranad-av-kyla-alldeles-b11e6f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sadesknappen-ragknappen-etter-som-han-har-1d7844 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:sadesknappen-saaknappen-aven-kallad-fattigmansto-f11f36 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:saepe-etiam-stellas-vento-impendente-videbis-19ab0e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sag-bjork-och-andra-lovtrad-rodaktiga-ed9ee5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sag-man-en-katt-stalla-sig-4b7b5b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7917,8 +7786,6 @@ saying:sanct-vit-bringt-die-fliegen-mit-dfabd4 :noPriorWorkAsOf "2026-12-23"^^xs
 saying:sanct-vitus-hat-den-langsten-tag-e6192e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sancti-bartholomaei-autumnus-imitatur-0cb41e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:saningsdagar9-forl-allwslags-sad4-sadant-vader-857284 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:saningsdagen-fick-inte-vara-blasig-och-f0f5f4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:saningsmannen-skulle-barja-sig-i-skjortarmarna-994a18 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sankt-antoni-bricht-eis-find-t-0fcb71 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sankt-antonius-mit-dem-weissen-bart-02f4cb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sankt-dorothee-bringt-den-meisten-schnee-203148 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -7944,7 +7811,6 @@ saying:santa-catarina-la-porta-el-sach-da2bdc :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:santa-lucia-la-note-piu-longa-f68123 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sarskilt-frestande-var-jernnatterna-3-dyng-9b38f7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sarskilt-hostvind-var-om-dat-var-831984 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:sasom-daligt-vader-ansags-storm-och-d10669 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sasom-de-12-dagar-i-julhelgen-2beeca :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sasom-de-forsta-tva-eller-tre-a47482 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sasom-isen-ligger-och-ruttnar-bort-b33527 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -8184,7 +8050,6 @@ saying:sieht-der-hase-wie-ein-pudel-669bf8 :noPriorWorkAsOf "2026-12-23"^^xsd:da
 saying:sieht-die-ka14ste-heiter-aus-iss-3b5d98 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sierpien-pogodny-winom-przygodny-316262 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:siette-natt-da-skole-wij-bade-d0be17 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:sig-pa-alla-dessa-buskar-men-bce7d0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sigfrid-da-marknad-i-vaxjo-sigfridsmassan-6c3600 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sigfrid-sant-vader-blir-det-i-1dc6aa :noPriorWorkAsOf "2026-12-27"^^xsd:date .
 saying:sign-too-of-rain-his-outstretched-9ad6a6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -8236,10 +8101,7 @@ saying:sjotta-dag-ef-solskin-biur-saetum-63c65a :noPriorWorkAsOf "2026-12-23"^^x
 saying:sjottu-nott-ef-sendist-bylur-saelu-eb68ab :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sjounda-skin-sult-hallaeri-samt-aflagang-2f4e85 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sjoundu-nott-me-gust-metur-meoalar-20ada3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:sjukdomar-o-rag-aro-de-vanliga-09b0f7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:sjukdommarna-ansags-varst-after-mild-vinter-106999 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:skaer-palsdagur-beztur-biur-blasi-vindur-7a6891 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:skall-det-bli-blast-eller-aska-32d277 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:skatan-spar-vaderleken-for-om-hon-46a12d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:skate-jump-in-the-direction-that-2b39de :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:skijn-solen-jwledagh-fullkomligh-klaar-thet-41d4ff :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -8270,7 +8132,6 @@ saying:skulle-rasken-borja-frata-fore-sigfrid-e8740d :noPriorWorkAsOf "2026-12-2
 saying:skydd-mot-nattfrost-nar-det-var-dabf99 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:skyner-han-rodh-ta-kommer-stoort-a047c6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:skyner-solen-pa-s-jacobs-dagh-039612 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:slar-han-inte-nar-det-regnar-4d1eac :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:slightly-undulating-lines-of-cirrus-occur-ff16b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:slog-askan-fore-korsmass-3-dj-c55ff8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sma-knottrade-moln-betyda-att-fiskare-89b2a7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -8291,7 +8152,6 @@ saying:snailie-snailie-shoot-out-your-horn-7e5188 :noPriorWorkAsOf "2026-12-23"^
 saying:snails-moving-on-bushes-or-grass-10938f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:snart-sagt-allt-av-vikt-skulle-5cdf35 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:sneeuw-op-slik-geeft-ijs-dun-18540e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:snestorkan-kallades-den-lampliga-torra-vinden-0ecf2d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:snieg-marcowy-owcom-niezdrowy-60d61b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:snieg-w-gody-niesie-urody-427375 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:snieg-w-swieto-narodzenia-gdy-na-0592a9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -8388,7 +8248,6 @@ saying:som-forste-sondan-atter-pask-va-40054d :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:som-forut-namts-hade-ocksa-andersmass-00340d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:som-notterna-sigh-skicka-och-mogna-acbde5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:som-nyarsnyet-var-skulle-tva-ny-371926 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:som-snesvind-a-lofskaka-den-kommer-f9c80e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:som-vaderleken-ar-3-veckor-fore-37b522 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:som-vadret-var-om-trefaldigsondagen-sa-3bd40b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:some-mariners-call-it-st-herme-c61fdb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -8729,13 +8588,11 @@ saying:sydvestvind-og-kvindesind-og-faareangst-det-dc9c4b :noPriorWorkAsOf "2026
 saying:sylvester-s-nachtwind-und-warme-morgensonne-5ec6bf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:symphor-der-herbst-anhebt-sanct-clemens-c180ef :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:synes-manan-pa-tredje-4-de-c42f49 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:synnerligen-fallmogen-sad-skars-vid-mulet-f800ce :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:syns-da-en-molnvagg-fore-larsmass-a5fb70 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:syntes-inget-spetsigt-badade-detta-kyla-6f3a48 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:syysrusko-kesan-jatko-926f8c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:szymona-i-judy-uciekaj-do-budy-e9b7b6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:szymona-swieto-i-judy-nabawi-cie-2142e4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:t-ex-fargen-pa-himlen-nar-0f7368 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:t-ex-om-manen-vid-nytandning-bd376b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:t-ex-till-oss-skriver-ni-0ac247 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:t-gift-boll-regen-de-swalkes-afda9e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9216,7 +9073,6 @@ saying:tidligt-lovfald-bringer-tidlig-vinter-6ac09b :noPriorWorkAsOf "2026-12-23
 saying:tijd-na-tijd-regen-na-wind-04ff82 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:till-annersmass-blir-det-annersmassblien-82c77a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:till-april-s-dead-change-not-3f6188 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:till-foljd-av-den-fuktiga-och-438baa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:till-haljamass-brukar-det-bli-ruskvader-5222ef :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:till-mattesmass-blir-det-ett-blidvader-b25eeb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:till-may-be-out-leave-not-49d3e6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9376,7 +9232,6 @@ saying:und-schliet-wenn-er-die-eicheln-f55065 :noPriorWorkAsOf "2026-12-23"^^xsd
 saying:und-was-der-marz-nicht-will-fb3947 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:under-dessa-dagar-vantade-man-regn-c511b9 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:under-manga-ar-framat-kunde-folk-03ba4c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:under-stormvader-som-forekom-alltid-innan-0d0e24 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:ungestumer-regen-kommt-aus-vorubergehendem-wind-dc6a33 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:unsteadiness-of-the-wind-is-an-b70e13 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:unsteadiness-of-wind-shows-changing-weather-f83aaa :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9398,7 +9253,6 @@ saying:urbanus-kallades-for-tone-lindag-och-398bb1 :noPriorWorkAsOf "2026-12-23"
 saying:urbinet-le-pire-de-tous-quand-cfe599 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:urpo-suweksi-saantaa-3ade88 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:utaf-maj-nida-regn-gar-torkan-4bcf77 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:uteblev-blasten-kunde-blomman-torka-fast-2bade4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:uti-mulna-och-ragnacktiga-veckor-synes-3dd2b8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vaade-peder-om-hosten-da-der-c2f6b2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vackert-pa-andra-sondagen-efter-pask-942264 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9408,10 +9262,7 @@ saying:vackert-vader-dessa-dagar-gav-fin-313a76 :noPriorWorkAsOf "2026-12-23"^^x
 saying:vackert-vader-for-solens-upgang-om-2d44f2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vackert-vader-pa-vincentiusdagen-betydde-gott-06c4fe :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vackert-vader-sondag-efter-pask-betyder-e9c4da :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vackertsoligt-vader-i-october-kallas-for-54690c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vad-som-grodde-i-9-de-2e6dfb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vad-vadret-betraffar-for-sadden-far-eb271c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vaderlek-pa-en-bestamd-dag-eller-440ed3 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vaderleken-iaktogs-noga-den-dagen-for-acc58a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vaderleken-pa-julaftonen-af-hvilka-hvar-f143f7 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vaderleken-pa-karl-dagen-huvudvader-till-0a1357 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9434,7 +9285,6 @@ saying:van-eenen-natten-oogst-kwam-nooit-2d15ce :noPriorWorkAsOf "2026-12-23"^^x
 saying:van-noorderstof-komt-mooi-weer-of-b64106 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:van-sinte-lucie-tot-kersmis-meerdert-05374d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vanligen-var-det-vackert-och-mycketthett-d95753 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vantas-omslag-i-vaderleken-blir-det-93bca4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-a-solskin-varmt-me-skurum-27f44e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-arets-forsta-ny-kall-skall-bd769b :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-bengts-dagen-den-21-mars-e10b93 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9463,7 +9313,6 @@ saying:var-det-ruskigt-i-goja-sa-bc132d :noPriorWorkAsOf "2026-12-23"^^xsd:date 
 saying:var-det-skiftesam-vaderlek-pa-trefaldighetssonda-9b1bbb :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-det-sno-pa-taken-da-c85ad6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-det-starkt-norrske-blev-det-9f8748 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:var-det-t-ex-torr-vaderlek-19eb3f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-det-tretton-ny-pa-ett-83d47a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-det-vackert-vader-da-sa-b4d966 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-det-vinter-i-januari-sa-1e53ea :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9479,11 +9328,9 @@ saying:var-luften-mycket-disig-om-hosten-11e963 :noPriorWorkAsOf "2026-12-23"^^x
 saying:var-paskdagen-och-annandagen-kall-sa-34c2a0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-pingstdagen-varm-skulle-sommaren-bli-04ebf0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-ragen-sadd-i-god-tid-7b28b8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:var-saden-overmogen-och-risk-for-f9a6a2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-salunda-hyskan-upp-och-nerg-f327d0 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-sten-torr-kunde-det-dock-29efcd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-vaderleken-kall-och-regnig-tog-1d2898 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:var-vaderleken-mycket-torr-och-varm-f92784 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-vadret-fromt-och-marken-frostfri-ef5034 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-vadret-lite-olika-pa-de-6437ba :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:var-vadret-vackert-och-klart-da-04d4b4 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9531,7 +9378,6 @@ saying:vi-har-ofta-mycket-haftiga-askvader-9a3193 :noPriorWorkAsOf "2026-12-23"^
 saying:vi-spa-redan-pa-hosten-nar-1b684a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:viben-kommer-og-storken-kommer-men-2e2d92 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-dorothea-tiden-faller-mesta-snon-dcd5ed :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vid-hart-a-torrt-var-vader-09c62c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-jacobsmasso-tiden-hores-merendels-torndon-a6cc38 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-jultid-tog-di-marke-pa-b3d6b5 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-klemens-och-katarina-dagarna-den-20bd74 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9539,13 +9385,10 @@ saying:vid-korsmass-blev-det-en-koldknapp-5ec76f :noPriorWorkAsOf "2026-12-23"^^
 saying:vid-korsmassa-ar-det-alltid-sa-9e740a :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-kyndermassa-formodas-starkaste-vinterkjolden-776932 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-kyndersmesse-beraknades-att-varstormarna-med-b569b2 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vid-langvarig-torka-bildades-det-ett-6a547c :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-mickaeli-borde-havren-och-aven-7b8b29 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-midsommartiden-borjade-jarnnatternaoch-varad-022d48 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vid-morgondagg-eller-dimmigt-vader-brukade-acdd2f :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-nytandning-i-synnerhet-nyarsny-kan-726401 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vid-ombyte-av-vader-kom-sjoraa-44f324 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vid-skord-af-sadan-sad-onskade-4a56cd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vidare-sa-kunde-det-handa-att-6ecce6 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vidare-sades-att-om-solen-sken-f5b683 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vidare-studerades-skatorna-byggande-byggde-dessa-2b0527 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9590,7 +9433,6 @@ saying:vind-fran-vast-a-sydvast-har-2fd8e3 :noPriorWorkAsOf "2026-12-23"^^xsd:da
 saying:vind-og-vaeta-vil-fylgjast-aat-d7fcdf :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vindarne-aro-ganska-foranderliga-samt-ask-67c568 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vinden-ifran-solens-nedgang-ar-regnets-ad0f60 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vinden-spelade-nog-in-ocksa-det-6e2e43 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vine-that-buds-in-april-will-e4fb19 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vinter-blifver-sallan-stadig-foran-tjugonde-d5f73d :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vinter-laegger-loft-paa-vande-da-8bf33e :noPriorWorkAsOf "2026-12-23"^^xsd:date .
@@ -9612,7 +9454,6 @@ saying:visade-hon-framdelen-och-sitt-langa-a7e8e3 :noPriorWorkAsOf "2026-12-23"^
 saying:visade-sig-norrsken-i-vaster-badade-4a10d8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:visade-sig-varoxen-badade-det-varmare-e8d1bd :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:visar-sig-en-sadan-solvarg-eller-5b10c8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
-saying:vissa-xaderforstasejpaare-kan-forutse-morgondage-3f8ce8 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vittren-brukar-visa-sej-fore-regnilar-a18499 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vitus-medfor-vanligen-regn-4a1c11 :noPriorWorkAsOf "2026-12-23"^^xsd:date .
 saying:vitusregen-den-hafer-verdirbt-d463fb :noPriorWorkAsOf "2026-12-23"^^xsd:date .

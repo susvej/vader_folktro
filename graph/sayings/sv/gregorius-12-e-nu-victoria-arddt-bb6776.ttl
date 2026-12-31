@@ -17,7 +17,8 @@
 saying:gregorius-12-e-nu-victoria-arddt-bb6776
     a :Saying ;
     :hasID "gregorius-12-e-nu-victoria-arddt-bb6776"^^xsd:token ;
-    :hasText "Gregorius 12 - e (Nu Victoria) Ärddt oväder denna dag så blir det gott väder med föga frost den följande tiden."@sv ;
+    :hasText "Gregorius 12 - e (Nu Victoria) Är det [?] oväder denna dag så blir det gott väder med föga frost den följande tiden."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

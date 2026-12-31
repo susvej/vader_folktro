@@ -17,7 +17,8 @@
 saying:om-varen-var-kall-sa-inget-6d9068
     a :Saying ;
     :hasID "om-varen-var-kall-sa-inget-6d9068"^^xsd:token ;
-    :hasText "Om våren var kall, så inget grönt syntes vid \" 9 de veke \" och \" Göken gol \", då sade de gamla, \" lår gol göken på bar kvist, så Gud oss hjälpe, vi få hårdår."@sv ;
+    :hasText "Om våren var kall, så inget grönt syntes vid \" 9 de veke \" och \" Göken gol \", då sade de gamla, \" I år [?] gol göken på bar kvist, så Gud oss hjälpe, vi få hårdår.\""@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

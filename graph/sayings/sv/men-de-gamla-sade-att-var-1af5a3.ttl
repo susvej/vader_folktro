@@ -17,7 +17,8 @@
 saying:men-de-gamla-sade-att-var-1af5a3
     a :Saying ;
     :hasID "men-de-gamla-sade-att-var-1af5a3"^^xsd:token ;
-    :hasText "Men de gamla sade, \"att var första hälften av okt; Vacker var bäst å bärja havre å päran.potater, för ble dä frost 3 nätter å ra i \"Lövfällninga\" så var starkt rusk och regn att vänta.\""@sv ;
+    :hasText "Men de gamla sade, \"att var första hälften av okt. vacker var bäst å bärja havre å päran, potater, för ble dä frost 3 nätter å ra i \"Lövfällninga\" så var starkt rusk och regn att vänta.\""@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

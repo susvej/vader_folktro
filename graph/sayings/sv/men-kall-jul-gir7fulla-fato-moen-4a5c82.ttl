@@ -17,7 +17,8 @@
 saying:men-kall-jul-gir7fulla-fato-moen-4a5c82
     a :Saying ;
     :hasID "men-kall-jul-gir7fulla-fato-moen-4a5c82"^^xsd:token ;
-    :hasText "Men kall jul gir7fulla fato möen mat ' 1"@sv ;
+    :hasText "Men kall jul gir fulla fat o möen mat."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

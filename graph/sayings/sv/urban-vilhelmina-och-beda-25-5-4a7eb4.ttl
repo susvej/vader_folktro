@@ -17,7 +17,8 @@
 saying:urban-vilhelmina-och-beda-25-5-4a7eb4
     a :Saying ;
     :hasID "urban-vilhelmina-och-beda-25-5-4a7eb4"^^xsd:token ;
-    :hasText "Urban, Vilhelmina och Beda (25 5, 26 5, 27 5) skola sommaren leda \", säger man, d.v.s. samma väder, som är dessa dagar skall det vara under hela sommaren."@sv ;
+    :hasText "Urban, Vilhelmina och Beda (25/5, 26/5, 27/5) skola sommaren leda, säger man, d.v.s. samma väder, som är dessa dagar skall det vara under hela sommaren."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

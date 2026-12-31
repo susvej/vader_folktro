@@ -17,7 +17,8 @@
 saying:sa-om-genvader-om-vintren-var-fcecfc
     a :Saying ;
     :hasID "sa-om-genvader-om-vintren-var-fcecfc"^^xsd:token ;
-    :hasText "Så om genväder om vintren var kall och lite nederbörd blef det en varm och torr sommar Julen Motsvarade."@sv ;
+    :hasText "Så om genväder om vintren var kall och lite nederbörd blef det en varm och torr sommar Julen Motsvarade Midsommar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

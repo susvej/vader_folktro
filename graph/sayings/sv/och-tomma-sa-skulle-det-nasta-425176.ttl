@@ -17,7 +17,8 @@
 saying:och-tomma-sa-skulle-det-nasta-425176
     a :Saying ;
     :hasID "och-tomma-sa-skulle-det-nasta-425176"^^xsd:token ;
-    :hasText "och tomma:, så skulle det nästa året bli vått och kallt."@sv ;
+    :hasText "Voro de fuktiga de flesta äpplena och tomma, så skulle det nästa året bli vått och kallt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

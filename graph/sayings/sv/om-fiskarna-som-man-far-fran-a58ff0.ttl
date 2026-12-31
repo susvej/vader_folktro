@@ -17,7 +17,8 @@
 saying:om-fiskarna-som-man-far-fran-a58ff0
     a :Saying ;
     :hasID "om-fiskarna-som-man-far-fran-a58ff0"^^xsd:token ;
-    :hasText "om fiskarna som man får från sjön äro för hala _ blir det mycke regn så det blir sommarflod."@sv ;
+    :hasText "om fiskarna som man får från sjön äro för hala blir det mycke regn så det blir sommarflod."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

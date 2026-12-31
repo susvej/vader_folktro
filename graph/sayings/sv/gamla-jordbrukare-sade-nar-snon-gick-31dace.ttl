@@ -17,7 +17,8 @@
 saying:gamla-jordbrukare-sade-nar-snon-gick-31dace
     a :Saying ;
     :hasID "gamla-jordbrukare-sade-nar-snon-gick-31dace"^^xsd:token ;
-    :hasText "Gamla jordbrukare sade när snön gick bort i Februari månad, vi får nåck lite dyngef öre i Mars."@sv ;
+    :hasText "Gamla jordbrukare sade när snön gick bort i Februari månad, vi får nåck lite dyngeföre i Mars."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

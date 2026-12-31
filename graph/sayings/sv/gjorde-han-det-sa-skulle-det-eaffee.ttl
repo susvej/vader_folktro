@@ -17,7 +17,8 @@
 saying:gjorde-han-det-sa-skulle-det-eaffee
     a :Saying ;
     :hasID "gjorde-han-det-sa-skulle-det-eaffee"^^xsd:token ;
-    :hasText "Gjorde han det, så skulle det.bli god ' vinter-och inte mycket snö, men gick han med nästan godvilligt; då skulle: det bli sträng vinter."@sv ;
+    :hasText "Man gav även akt på om grisen gjorde mycket motstånd, då han leddes [?] till avrättsplatsen. Gjorde han det, så skulle det bli god vinter och inte mycket snö, men gick han med nästan godvilligt; då skulle det bli sträng vinter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

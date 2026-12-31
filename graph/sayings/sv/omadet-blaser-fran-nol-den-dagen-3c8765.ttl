@@ -17,7 +17,9 @@
 saying:omadet-blaser-fran-nol-den-dagen-3c8765
     a :Saying ;
     :hasID "omadet-blaser-fran-nol-den-dagen-3c8765"^^xsd:token ;
-    :hasText "Omadet blåser från nol den dagen, blir det.nola, vär2i 40 dygn."@sv ;
+    :hasText "Om det blåser från nol den dagen, blir det nola vär i 40 dygn."@sv ;
+    :hasSayingComment "Dagen det gäller är de 40 martyrernas dag, den 9 mars."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:ett-annat-ordsprak-att-nar-juldag-6dd4d4
     a :Saying ;
     :hasID "ett-annat-ordsprak-att-nar-juldag-6dd4d4"^^xsd:token ;
-    :hasText "Ett annat ordspråk att när juldag är på Onsdag blir tö om jul.- Ordspråket, om att juldagens infallande på de särskilda veckodagarn - e hade sin betydelse på det kommande årets händelser, har jag här ej hört vara utbredt."@sv ;
+    :hasText "Ett annat ordspråk att när juldag är på Onsdag blir tö om jul. - Ordspråket, om att juldagens infallande på de särskilda veckodagarne hade sin betydelse på det kommande årets händelser, har jag här ej hört vara utbredt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

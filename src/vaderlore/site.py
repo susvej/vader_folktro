@@ -1120,6 +1120,11 @@ class Site:
             return f"utdraget maskinellt av {extracted}, ännu inte granskat av en person"
         return ""
 
+    def correction_note(self, saying: Node) -> str:
+        """Says that the wording is repaired, so that it is not read as the source's own."""
+        by = self.agents(saying, self.v.textCorrectedBy)
+        return f"rättad av {by}; den ursprungliga står under Källa. Ännu inte granskad av en person." if by else ""
+
     def translation_note(self, saying: Node) -> str:
         """Who translated the saying's wording into Swedish, and whether a person has
         checked it (story 3.2)."""
@@ -1284,6 +1289,7 @@ class Site:
         body = f"<p class=\"kind\">Ordspråk</p>\n<h1>{h1}</h1>\n{translation}{self.modern(saying)}{about.saying_picture(self, saying)}" + self.dl([
             ("Kommentar", " ".join(text(c) for c in g.objects(saying, v.hasSayingComment))),
             ("Språk", ", ".join(e(language_name(x)) for x in langs)),
+            ("Avskriften", self.correction_note(saying)),
             ("Översättning", self.translation_note(saying)),
             ("Dag", self.calendar_day(saying)),
             ("Ämnen", self.topics(saying)),

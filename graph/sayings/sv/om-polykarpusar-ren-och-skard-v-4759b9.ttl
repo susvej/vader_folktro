@@ -17,7 +17,8 @@
 saying:om-polykarpusar-ren-och-skard-v-4759b9
     a :Saying ;
     :hasID "om-polykarpusar-ren-och-skard-v-4759b9"^^xsd:token ;
-    :hasText "Om polykarpusär ren.och skärd.v.s. fint väder råder /, får man så, såf ort åker; bär."@sv ;
+    :hasText "Om polykarpus är ren och skär - / d.v.s. fint väder råder /, får man så, så fort åker bär."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

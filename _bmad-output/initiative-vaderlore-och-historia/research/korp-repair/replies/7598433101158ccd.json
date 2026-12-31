@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "[\n  {\"i\": 501, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 502, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 503, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 504, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 505, \"label\": \"fix\", \"corrected\": \"När det började blåsa sade man: \\\" Nu rustar det upp och blir grannt vär \\\"\", \"day\": \"\"},\n  {\"i\": 506, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 507, \"label\": \"fix\", \"corrected\": \"När en krukväxt, som man kallade \\\"spåman\\\", hade vattendroppar på bladen, var det regn att vänta.\", \"day\": \"\"},\n  {\"i\": 508, \"label\": \"fix\", \"corrected\": \"När en slags bromsart man kallade för stingen[?] satte efter nötboskapen, väntade man snart regn\", \"day\": \"\"},\n  {\"i\": 509, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 510, \"label\": \"fix\", \"corrected\": \"när grisarna buro halmstrån i mun betydde det oväder strax\", \"day\": \"\"}\n]",
+      "thoughtSignature": "Eq0BCqoBAVjVB3vkrgSpr1pH0bikw+B0FLFxh0//5qGaKG2VJ+JfJ+JmE59/38Jk2UmTeFMlBemVutkva5BNBwjSyYf3FBh9MbcHDqY2qI1SGyHeexUGZcpVanl+8bGInipkS9pzaelyRxxlA6EcE1jQLA3YWPqSN9g2YSHiBgTbszfPIYYZMwqfPScYspPNUNClXlGDUPBnxWYTY/4/GiByadSBxHaBTGVlERQfJrM="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 2825,
+  "candidatesTokenCount": 359,
+  "totalTokenCount": 3184,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2825
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.8-flash",
+ "responseId": "Scs1a8iHH7S9xdIP1tCmIQ"
+}

@@ -17,7 +17,9 @@
 saying:yrkar-vidare-om-solen-gick-ned-d29d3b
     a :Saying ;
     :hasID "yrkar-vidare-om-solen-gick-ned-d29d3b"^^xsd:token ;
-    :hasText "yrkar vidare om solen gick ned i regn den dagen sa.varslaen d s strang vinter."@sv ;
+    :hasText "yrkar vidare om solen gick ned i regn den dagen så varslade[?] det[?] sträng vinter."@sv ;
+    :hasSayingComment "Dagen det gäller är Petri fäng."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

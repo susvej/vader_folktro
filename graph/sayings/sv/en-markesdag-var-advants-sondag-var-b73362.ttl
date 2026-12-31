@@ -17,7 +17,8 @@
 saying:en-markesdag-var-advants-sondag-var-b73362
     a :Saying ;
     :hasID "en-markesdag-var-advants-sondag-var-b73362"^^xsd:token ;
-    :hasText "En märkesdag var Advänts Söndag, var skogen å träden betäckta med mycket snö, så skulle det bli ett:, fruktsamt år: det kommande."@sv ;
+    :hasText "En märkesdag var Advänts Söndag, var skogen å träden betäckta med mycket snö, så skulle det bli ett fruktsamt år det kommande."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

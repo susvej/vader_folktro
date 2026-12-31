@@ -17,7 +17,8 @@
 saying:1-latter-vi-bara-saa-sta-29340a
     a :Saying ;
     :hasID "1-latter-vi-bara-saa-sta-29340a"^^xsd:token ;
-    :hasText "1 lätter vi bara säa stå te krings ve \"Rankela måten\" Ramkvilla marknad, så bi de nog blåst\", - (Denna marknad hållas alltid första dagarna i oktober) hette det då."@sv ;
+    :hasText "\" lätter vi bara säa stå te krings ve \"Rankela måten\" Ramkvilla marknad, så bi de nog blåst\", - (Denna marknad hållas alltid första dagarna i oktober) hette det då."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable false ;

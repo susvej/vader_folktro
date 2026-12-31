@@ -17,7 +17,8 @@
 saying:det-fanns-ett-gammalt-rim-som-7bbb0b
     a :Saying ;
     :hasID "det-fanns-ett-gammalt-rim-som-7bbb0b"^^xsd:token ;
-    :hasText "Det fanns ett gammalt rim som sade at-K \" Vinterns väder är känt, det har:Allhelgonadagen bestämt \"."@sv ;
+    :hasText "Det fanns ett gammalt rim som sade att [?] \" Vinterns väder är känt, det har Allhelgonadagen bestämt \"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

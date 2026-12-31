@@ -17,7 +17,8 @@
 saying:da-sidensvansen-borjar-visa-sig-kan-546786
     a :Saying ;
     :hasID "da-sidensvansen-borjar-visa-sig-kan-546786"^^xsd:token ;
-    :hasText "Då sidensvansen börjar visa sig, kan man varat säker på, att frost och snö ej länge utebliva."@sv ;
+    :hasText "Då sidensvansen börjar visa sig, kan man vara säker på, att frost och snö ej länge utebliva."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

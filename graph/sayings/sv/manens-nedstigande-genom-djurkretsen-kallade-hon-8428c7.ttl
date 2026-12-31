@@ -17,7 +17,8 @@
 saying:manens-nedstigande-genom-djurkretsen-kallade-hon-8428c7
     a :Saying ;
     :hasID "manens-nedstigande-genom-djurkretsen-kallade-hon-8428c7"^^xsd:token ;
-    :hasText "= Månens nedstigande genom \" Djurkretsen \" kallade hon för avi märle, ock det betydde oväder, snö på vintern, regn på sommaren"@sv ;
+    :hasText "Månens nedstigande genom \" Djurkretsen \" kallade hon för avi märle, ock det betydde oväder, snö på vintern, regn på sommaren"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

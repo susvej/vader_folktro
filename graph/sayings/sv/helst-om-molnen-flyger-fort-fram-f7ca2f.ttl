@@ -17,7 +17,8 @@
 saying:helst-om-molnen-flyger-fort-fram-f7ca2f
     a :Saying ;
     :hasID "helst-om-molnen-flyger-fort-fram-f7ca2f"^^xsd:token ;
-    :hasText "helst om molnen flyger fort fram bebådar det långvarig regn och solen vadar t.v.s."@sv ;
+    :hasText "helst om molnen flyger fort fram bebådar det långvarig regn och solen vadar d.v.s. solen syns genom molnen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

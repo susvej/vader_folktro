@@ -18,6 +18,7 @@ saying:var-frost-den-natten-skulle-40-4ec787
     a :Saying ;
     :hasID "var-frost-den-natten-skulle-40-4ec787"^^xsd:token ;
     :hasText "Var frost den natten skulle 40 frostnätter följa på vårens, och då kunde somliga dröja något med en del sådd."@sv ;
+    :hasSayingComment "Natten det gäller är vårfrudagsnatten."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "frost"@en ;
     :observable true ;

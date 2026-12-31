@@ -17,7 +17,8 @@
 saying:men-sprang-de-i-la-for-40f604
     a :Saying ;
     :hasID "men-sprang-de-i-la-for-40f604"^^xsd:token ;
-    :hasText "Men språng de i lä för regnet troddes att de förutsåg snart blivande vackert väder."@sv ;
+    :hasText "När hönsen gick ute under stritt regn, troddes de vänta ännu mer regn. Men språng de i lä för regnet troddes att de förutsåg snart blivande vackert väder."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

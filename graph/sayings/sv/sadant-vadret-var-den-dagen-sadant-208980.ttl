@@ -18,6 +18,7 @@ saying:sadant-vadret-var-den-dagen-sadant-208980
     a :Saying ;
     :hasID "sadant-vadret-var-den-dagen-sadant-208980"^^xsd:token ;
     :hasText "Sådant vädret var den dagen sådant blev det hela månaden om än sjusovaredagen var annorlunda."@sv ;
+    :hasSayingComment "Dagen det gäller är Petri fängelses dag, den 1 augusti."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:men-ar-det-vitt-blir-det-2d0091
     a :Saying ;
     :hasID "men-ar-det-vitt-blir-det-2d0091"^^xsd:token ;
-    :hasText "Men är det vitt blir det kallt av bara: dän Ihträffar en vinterknäpp som räcker både över Klemens 23 och 410 Katarina den 25 så säger man: \" I år slår Klämett o Katrina knutorna ihop, så blir dä radigt.gille\"."@sv ;
+    :hasText "Är bröstbenet i Mårtens gås brunt så kommer mycken snö. Men är det vitt blir det kallt av bara dän. Inträffar en vinterknäpp som räcker både över Klemens 23 och Katarina den 25 så säger man: \" I år slår Klämett o Katrina knutorna ihop, så blir dä radigt gille\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

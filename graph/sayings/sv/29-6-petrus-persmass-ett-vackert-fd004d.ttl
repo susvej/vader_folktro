@@ -17,7 +17,8 @@
 saying:29-6-petrus-persmass-ett-vackert-fd004d
     a :Saying ;
     :hasID "29-6-petrus-persmass-ett-vackert-fd004d"^^xsd:token ;
-    :hasText "29 6, Petrus, \" Persmäss \": \" Ett vackert persmässregn är mer värt.än Konungens alla skatter \"."@sv ;
+    :hasText "29/6, Petrus, \"Persmäss\": \"Ett vackert persmässregn är mer värt än Konungens alla skatter\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

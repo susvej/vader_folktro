@@ -17,7 +17,8 @@
 saying:dom-gamle-trodde-att-om-istapparna-d9f2ef
     a :Saying ;
     :hasID "dom-gamle-trodde-att-om-istapparna-d9f2ef"^^xsd:token ;
-    :hasText "Dom gamle trodde, att om istapparna på fähusens halmtak, (vid takfoten) voro långa Fastlagsnatten, så blef toet= livet långt."@sv ;
+    :hasText "Dom gamle trodde, att om istapparna på fähusens halmtak, (vid takfoten) voro långa Fastlagsnatten, så blef toet= linet långt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable false ;

@@ -17,7 +17,8 @@
 saying:sadant-vader-som-det-ar-fyrai-c8118f
     a :Saying ;
     :hasID "sadant-vader-som-det-ar-fyrai-c8118f"^^xsd:token ;
-    :hasText "Sådant väder som det är fyrai dagar föres och fyra dagar efter midsommar, sådant skulle det bli i fyra veckor framåt."@sv ;
+    :hasText "Sådant väder som det är fyra dagar föres och fyra dagar efter midsommar, sådant skulle det bli i fyra veckor framåt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

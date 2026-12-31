@@ -1,0 +1,31 @@
+{
+ "candidates": [
+  {
+   "content": {
+    "parts": [
+     {
+      "text": "[\n  {\"i\": 921, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 922, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 923, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"vårfrudagsnattens\"},\n  {\"i\": 924, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 925, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 926, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 927, \"label\": \"ok\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 928, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 929, \"label\": \"not\", \"corrected\": \"\", \"day\": \"\"},\n  {\"i\": 930, \"label\": \"fix\", \"corrected\": \"Var sålunda \\\"hyskan\\\" upp och ner blev det regn.\", \"day\": \"\"}\n]",
+      "thoughtSignature": "Eq0BCqoBAVjVB3vLl/h57V14LMMEi9XSVbKyymPmR2E7O0CgabieQjO4JqEo9f5fvPBigBlT+X3AKuLsj724q0eVYXIHsMhfmZpiWzub1ZFJyeHb+UU00kSxkiK/sU2TrmAtubuOh3pwDciYbWofm7awBttL5U/FnC8D/ScwmDlfb+z5lhSmihtUFSSHdUi5ey6MpUDMPddWl5xy8LwfrWT3Alkmy2AYybCOOSYImME="
+     }
+    ],
+    "role": "model"
+   },
+   "finishReason": "STOP",
+   "index": 0
+  }
+ ],
+ "usageMetadata": {
+  "promptTokenCount": 2751,
+  "candidatesTokenCount": 277,
+  "totalTokenCount": 3028,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2751
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "modelVersion": "gemini-3.8-flash",
+ "responseId": "I9I1a_LrFMe4wbUPnsmpmQs"
+}

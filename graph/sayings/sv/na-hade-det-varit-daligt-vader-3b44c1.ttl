@@ -17,7 +17,8 @@
 saying:na-hade-det-varit-daligt-vader-3b44c1
     a :Saying ;
     :hasID "na-hade-det-varit-daligt-vader-3b44c1"^^xsd:token ;
-    :hasText "\" Nä \" hade det varit dåligt väder brukad man säga det är halvlidet Ny respkt: Nä måndag t.ex. då ändrar. nog väderleken sig eller det 010 blirpå Ny."@sv ;
+    :hasText "\" Nä \" hade det varit dåligt väder brukad man säga det är halvlidet Ny respkt: Nä måndag t.ex. då ändrar nog väderleken sig eller det blir på Ny."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

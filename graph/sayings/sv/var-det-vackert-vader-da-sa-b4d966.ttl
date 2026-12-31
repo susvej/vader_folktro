@@ -17,7 +17,9 @@
 saying:var-det-vackert-vader-da-sa-b4d966
     a :Saying ;
     :hasID "var-det-vackert-vader-da-sa-b4d966"^^xsd:token ;
-    :hasText "Var det vackert väder då, så blevi det ett gott år."@sv ;
+    :hasText "Var det vackert väder då, så blev det ett gott år."@sv ;
+    :hasSayingComment "Dagen det gäller är Ansgariusdagen, den 4 februari."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

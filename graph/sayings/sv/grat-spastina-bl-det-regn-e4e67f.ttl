@@ -17,7 +17,8 @@
 saying:grat-spastina-bl-det-regn-e4e67f
     a :Saying ;
     :hasID "grat-spastina-bl-det-regn-e4e67f"^^xsd:token ;
-    :hasText "Grät Spåstina bl det regn"@sv ;
+    :hasText "Grät Spåstina blev [?] det regn"@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "animals"@en ;
     :observable true ;

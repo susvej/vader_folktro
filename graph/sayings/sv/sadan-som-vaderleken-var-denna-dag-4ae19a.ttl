@@ -18,6 +18,7 @@ saying:sadan-som-vaderleken-var-denna-dag-4ae19a
     a :Saying ;
     :hasID "sadan-som-vaderleken-var-denna-dag-4ae19a"^^xsd:token ;
     :hasText "Sådan som väderleken var denna dag, sådan skulle den överhuvudtaget bliva under loppet av hela sommaren nästföljande år."@sv ;
+    :hasSayingComment "Dagen det gäller är Gallus, den 16 oktober."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable true ;

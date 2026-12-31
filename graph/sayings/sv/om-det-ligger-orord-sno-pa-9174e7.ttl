@@ -17,7 +17,8 @@
 saying:om-det-ligger-orord-sno-pa-9174e7
     a :Saying ;
     :hasID "om-det-ligger-orord-sno-pa-9174e7"^^xsd:token ;
-    :hasText "Om det ligger orörd snö på taken vid Vårfrumäss ligger det snö i skogeh vid Ersmäss."@sv ;
+    :hasText "Om det ligger orörd snö på taken vid Vårfrumäss ligger det snö i skogen vid Ersmäss."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

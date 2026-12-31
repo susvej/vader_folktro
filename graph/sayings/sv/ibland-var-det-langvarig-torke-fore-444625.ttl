@@ -17,7 +17,8 @@
 saying:ibland-var-det-langvarig-torke-fore-444625
     a :Saying ;
     :hasID "ibland-var-det-langvarig-torke-fore-444625"^^xsd:token ;
-    :hasText "Ibland var det långvarig törke före den 18 de,.men då trösta man sig med, att fruntimmersveckan skulle nog bjuda på rotblöta, \" för då bruka det kunna regna \"."@sv ;
+    :hasText "Ibland var det långvarig törke före den 18 de, men då trösta man sig med, att fruntimmersveckan skulle nog bjuda på rotblöta, \"för då bruka det kunna regna\"."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

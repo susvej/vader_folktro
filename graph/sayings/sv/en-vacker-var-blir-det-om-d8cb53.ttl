@@ -17,7 +17,8 @@
 saying:en-vacker-var-blir-det-om-d8cb53
     a :Saying ;
     :hasID "en-vacker-var-blir-det-om-d8cb53"^^xsd:token ;
-    :hasText "En vacker vår:blir.det om, marwär: torr, särskilt om flyttfåglarna börja komma, men en _ fivåti, mars komme=ången att gråte, säger en annan spådom."@sv ;
+    :hasText "En vacker vår blir det om mars [?] är [?] torr, särskilt om flyttfåglarna börja komma, men en våt [?] mars komme ången att gråte, säger en annan spådom."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable false ;

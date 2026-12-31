@@ -17,7 +17,8 @@
 saying:010-sadant-vadret-var-hela-november-75463b
     a :Saying ;
     :hasID "010-sadant-vadret-var-hela-november-75463b"^^xsd:token ;
-    :hasText "010 Sådant vädret var hela november månad, sådantJskulle det bli i mars, dag eften.. dag, trodde man."@sv ;
+    :hasText "Sådant vädret var hela november månad, sådant skulle det bli i mars, dag efter[?] dag, trodde man."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

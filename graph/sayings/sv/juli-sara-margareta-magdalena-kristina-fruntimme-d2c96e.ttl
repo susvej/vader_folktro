@@ -17,7 +17,8 @@
 saying:juli-sara-margareta-magdalena-kristina-fruntimme-d2c96e
     a :Saying ;
     :hasID "juli-sara-margareta-magdalena-kristina-fruntimme-d2c96e"^^xsd:token ;
-    :hasText "Juli Sara, Margareta, Magdalena, Kristina, fruntimmersveckan då det 010 alltid regnade."@sv ;
+    :hasText "Juli Sara, Margareta, Magdalena, Kristina, fruntimmersveckan då det alltid regnade."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable false ;

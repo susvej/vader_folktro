@@ -17,7 +17,8 @@
 saying:efter-gammal-och-ny-tidrakning-derfor-45ef23
     a :Saying ;
     :hasID "efter-gammal-och-ny-tidrakning-derfor-45ef23"^^xsd:token ;
-    :hasText "efter gammal och ny tidräkning derför sa de gamle att man kan inte få något gott väder innan midio av maj för det mästa."@sv ;
+    :hasText "Så var det den gamla och nya korsm. efter gammal och ny tidräkning derför sa de gamle att man kan inte få något gott väder innan midio av maj för det mästa."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable false ;

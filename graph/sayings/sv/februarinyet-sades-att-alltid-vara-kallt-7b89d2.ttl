@@ -17,7 +17,8 @@
 saying:februarinyet-sades-att-alltid-vara-kallt-7b89d2
     a :Saying ;
     :hasID "februarinyet-sades-att-alltid-vara-kallt-7b89d2"^^xsd:token ;
-    :hasText "Februarinyet sades att.alltid vara kallt och snöigt."@sv ;
+    :hasText "Februarinyet sades att alltid vara kallt och snöigt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable false ;

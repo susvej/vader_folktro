@@ -17,7 +17,8 @@
 saying:december-hade-flera-bemarkelsedagar-den-anna-11b226
     a :Saying ;
     :hasID "december-hade-flera-bemarkelsedagar-den-anna-11b226"^^xsd:token ;
-    :hasText "December hade flera bemärkelsedagar: den Anna dagen hette det: om stubben har hatt (e-e&td med snö) Annesmässe natt-så skall den ligga kvar till Wårfrudags natt."@sv ;
+    :hasText "December hade flera bemärkelsedagar: den Anna dagen hette det: om stubben har hatt (betäckt[?] med snö) Annesmässe natt - så skall den ligga kvar till Wårfrudags natt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

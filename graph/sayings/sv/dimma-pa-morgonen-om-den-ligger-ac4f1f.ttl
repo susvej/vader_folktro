@@ -17,7 +17,8 @@
 saying:dimma-pa-morgonen-om-den-ligger-ac4f1f
     a :Saying ;
     :hasID "dimma-pa-morgonen-om-den-ligger-ac4f1f"^^xsd:token ;
-    :hasText "Dimma på morgonen om den Ligger Länge vacker dag. den fort blir det regn."@sv ;
+    :hasText "Dimma på morgonen om den Ligger Länge vacker dag. Försvinner den fort blir det regn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;

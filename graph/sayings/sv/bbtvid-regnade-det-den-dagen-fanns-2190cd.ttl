@@ -17,7 +17,8 @@
 saying:bbtvid-regnade-det-den-dagen-fanns-2190cd
     a :Saying ;
     :hasID "bbtvid-regnade-det-den-dagen-fanns-2190cd"^^xsd:token ;
-    :hasText "Bbtvid: Regnade det den dagen, fanns det ingen \" bot vid \" det."@sv ;
+    :hasText "Botvid: Regnade det den dagen, fanns det ingen \"bot vid\" det."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

@@ -17,7 +17,8 @@
 saying:stark-010-blast-varar-mest-i-e630cb
     a :Saying ;
     :hasID "stark-010-blast-varar-mest-i-e630cb"^^xsd:token ;
-    :hasText "Stark 010 blåst varar mest i tre dagar."@sv ;
+    :hasText "Stark blåst varar mest i tre dagar."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "wind"@en ;
     :observable true ;

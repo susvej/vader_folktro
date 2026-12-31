@@ -17,7 +17,8 @@
 saying:om-det-regnar-mariejbesokelsedag-2-juli-816011
     a :Saying ;
     :hasID "om-det-regnar-mariejbesokelsedag-2-juli-816011"^^xsd:token ;
-    :hasText "Om det regnar MarieJbesökelsedag, (2:juli) blev dat regn.fle, ra dagar i rad."@sv ;
+    :hasText "Om det regnar Mariebesökelsedag, (2 juli) blev det regn flera dagar i rad."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

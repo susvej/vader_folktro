@@ -17,7 +17,8 @@
 saying:bland-blommor-som-givit-marken-om-7edc08
     a :Saying ;
     :hasID "bland-blommor-som-givit-marken-om-7edc08"^^xsd:token ;
-    :hasText "Bland blommor, som \"givit märken om vädret, må nämnas harsyren, vilken ansetts som en mycket tillförlitlig väderlekspåman, ty om oväder är för handen, uppreser den sina blad över sig liksom den ville strida mot ovädret."@sv ;
+    :hasText "Bland blommor, som givit märken om vädret, må nämnas harsyren, vilken ansetts som en mycket tillförlitlig väderlekspåman, ty om oväder är för handen, uppreser den sina blad över sig liksom den ville strida mot ovädret."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

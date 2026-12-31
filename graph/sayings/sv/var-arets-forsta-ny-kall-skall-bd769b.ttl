@@ -17,7 +17,8 @@
 saying:var-arets-forsta-ny-kall-skall-bd769b
     a :Saying ;
     :hasID "var-arets-forsta-ny-kall-skall-bd769b"^^xsd:token ;
-    :hasText "Var årets första ny kall skall det bli lika i tre kommande.nyn."@sv ;
+    :hasText "Var årets första ny kall skall det bli lika i tre kommande nyn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

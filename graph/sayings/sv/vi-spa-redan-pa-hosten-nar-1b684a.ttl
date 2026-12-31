@@ -17,7 +17,8 @@
 saying:vi-spa-redan-pa-hosten-nar-1b684a
     a :Saying ;
     :hasID "vi-spa-redan-pa-hosten-nar-1b684a"^^xsd:token ;
-    :hasText "Vi spå redan på hösten när lövet gulnar hur den kommande sommaren skall bli.Gulnar löven kollektivt och ramlar av samtidigt då är det ett gott märke."@sv ;
+    :hasText "Vi spå redan på hösten när lövet gulnar hur den kommande sommaren skall bli. Gulnar löven kollektivt och ramlar av samtidigt då är det ett gott märke."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "plants"@en ;
     :observable true ;

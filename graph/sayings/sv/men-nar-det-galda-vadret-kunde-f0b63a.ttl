@@ -17,7 +17,8 @@
 saying:men-nar-det-galda-vadret-kunde-f0b63a
     a :Saying ;
     :hasID "men-nar-det-galda-vadret-kunde-f0b63a"^^xsd:token ;
-    :hasText "Men när det gälda vädret, kunde andel märken omfatta en längre tidsperiod, till ex. \" Om det rima i advente, \" blev rimfrost på träden, skulle det följande året bli ett går (gått år), med bra gröda."@sv ;
+    :hasText "Men när det gälda vädret, kunde en del märken omfatta en längre tidsperiod, till ex. \"Om det rima i advente,\" blev rimfrost på träden, skulle det följande året bli ett går (gått år), med bra gröda."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

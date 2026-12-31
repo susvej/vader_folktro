@@ -17,7 +17,9 @@
 saying:darmed-menade-man-att-om-det-0c9d4a
     a :Saying ;
     :hasID "darmed-menade-man-att-om-det-0c9d4a"^^xsd:token ;
-    :hasText "Därmed menade man ” att om det var snö på stubbarna då, så skulle vintern bli långvarig."@sv ;
+    :hasText "Därmed menade man att om det var snö på stubbarna då, så skulle vintern bli långvarig."@sv ;
+    :hasSayingComment "Det gäller Annandagsmässonatten, som källan kallar Annersmässenatt."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "snow"@en ;
     :observable true ;

@@ -17,7 +17,9 @@
 saying:var-vadret-vackert-och-klart-da-04d4b4
     a :Saying ;
     :hasID "var-vadret-vackert-och-klart-da-04d4b4"^^xsd:token ;
-    :hasText "Vår vädret vackert och klart då så skulle det bli ett mycket gott år med god skörd."@sv ;
+    :hasText "Var vädret vackert och klart då så skulle det bli ett mycket gott år med god skörd."@sv ;
+    :hasSayingComment "Dagen det gäller är Josefsdagen, den 19 mars."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

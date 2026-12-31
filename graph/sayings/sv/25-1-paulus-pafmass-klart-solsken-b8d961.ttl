@@ -17,7 +17,8 @@
 saying:25-1-paulus-pafmass-klart-solsken-b8d961
     a :Saying ;
     :hasID "25-1-paulus-pafmass-klart-solsken-b8d961"^^xsd:token ;
-    :hasText "25 1, Paulus, \"påfmäss\": Klart solsken den dagen bådar tjänlig väderlek.. och riklig gröda; ruskväder, dåliga skördeutsikter."@sv ;
+    :hasText "25/1, Paulus, \"påfmäss\": Klart solsken den dagen bådar tjänlig väderlek och riklig gröda; ruskväder, dåliga skördeutsikter."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

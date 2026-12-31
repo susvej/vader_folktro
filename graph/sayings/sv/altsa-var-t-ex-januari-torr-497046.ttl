@@ -17,7 +17,8 @@
 saying:altsa-var-t-ex-januari-torr-497046
     a :Saying ;
     :hasID "altsa-var-t-ex-januari-torr-497046"^^xsd:token ;
-    :hasText "Altså var t.ex. januari torr och kall så skulle juli bli torr och varm - genväder var altså månaderna, efter den t juli till januari året efter, ty sådana som månaderna voro till 1 juli sådana skulle de bli efteyu den månaden t.ex. var, det tort och kalt i jan och fel, blev det tort och varmt i juli o aug: var det däremot snöväder och blås.li deJovannämda månaden blev det regn."@sv ;
+    :hasText "Altså var t.ex. januari torr och kall så skulle juli bli torr och varm - genväder var altså månaderna, efter den 1 [?] juli till januari året efter, ty sådana som månaderna voro till 1 juli sådana skulle de bli efter [?] den månaden t.ex. var, det tort och kalt i jan och feb, blev det tort och varmt i juli o aug: var det däremot snöväder och blåsigt [?] i de ovannämda månaden blev det regn och ostadigt i juli - aug, o.s.v."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "seasons"@en ;
     :observable true ;

@@ -18,6 +18,7 @@ saying:vadret-pa-dessa-namnsdagar-skulle-forutsaga-329f1d
     a :Saying ;
     :hasID "vadret-pa-dessa-namnsdagar-skulle-forutsaga-329f1d"^^xsd:token ;
     :hasText "Vädret på dessa namnsdagar skulle förutsäga väderleken under sommaren, - resp. början, mitten och slutet."@sv ;
+    :hasSayingComment "Dagarna det gäller är Urbanus, Vilhelmina och Beda."@sv ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

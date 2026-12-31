@@ -17,7 +17,8 @@
 saying:16-2-juliana-ar-den-dagen-7ae0d1
     a :Saying ;
     :hasID "16-2-juliana-ar-den-dagen-7ae0d1"^^xsd:token ;
-    :hasText "16 2, Juliana: Är den dagen klart solsken, mognar ärterna, vadan det var utsikt till god äring; ty de.här på orten förr så vanliga gråärterna voro sena."@sv ;
+    :hasText "16/2, Juliana: Är den dagen klart solsken, mognar ärterna, vadan det var utsikt till god äring; ty de här på orten förr så vanliga gråärterna voro sena."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

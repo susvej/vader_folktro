@@ -17,7 +17,8 @@
 saying:dryper-af-kyrkotaket-om-det-var-bab213
     a :Saying ;
     :hasID "dryper-af-kyrkotaket-om-det-var-bab213"^^xsd:token ;
-    :hasText "dryper af kyrkotaket (om det var snö kunde solens verkan åstadkomma dett a) blir godt år."@sv ;
+    :hasText "Likaledes om det på Kyndelsmessodag, 2 febr. dryper af kyrkotaket (om det var snö kunde solens verkan åstadkomma detta) blir godt år."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "rain"@en ;
     :observable true ;

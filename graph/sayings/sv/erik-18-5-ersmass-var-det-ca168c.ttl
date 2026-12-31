@@ -17,7 +17,8 @@
 saying:erik-18-5-ersmass-var-det-ca168c
     a :Saying ;
     :hasID "erik-18-5-ersmass-var-det-ca168c"^^xsd:token ;
-    :hasText "Erik (18 5) \" Ersmäss \" Var det kallt och tomt i ladorna på \" Ersmäss \", då blev.det ett dåligt år."@sv ;
+    :hasText "Erik (18/5) \"Ersmäss\" Var det kallt och tomt i ladorna på \"Ersmäss\", då blev det ett dåligt år."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "harvest"@en ;
     :observable true ;

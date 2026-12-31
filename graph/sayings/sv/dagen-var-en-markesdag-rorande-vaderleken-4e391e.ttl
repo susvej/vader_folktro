@@ -17,7 +17,8 @@
 saying:dagen-var-en-markesdag-rorande-vaderleken-4e391e
     a :Saying ;
     :hasID "dagen-var-en-markesdag-rorande-vaderleken-4e391e"^^xsd:token ;
-    :hasText "Dagen var en märkesdag rörande väderleken, Som vädret var 1 aug."@sv ;
+    :hasText "Dagen var en märkesdag rörande väderleken, Som vädret var 1 aug., sådant skulle det sedan bliva under hela augusti månad."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "calendar days"@en ;
     :observable true ;

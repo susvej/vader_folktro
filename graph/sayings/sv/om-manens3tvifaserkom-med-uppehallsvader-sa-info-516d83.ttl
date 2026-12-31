@@ -17,7 +17,8 @@
 saying:om-manens3tvifaserkom-med-uppehallsvader-sa-info-516d83
     a :Saying ;
     :hasID "om-manens3tvifaserkom-med-uppehallsvader-sa-info-516d83"^^xsd:token ;
-    :hasText "Om månens3tvifaserkom med uppehållsväder så inföll ochså, hela tredje fasen med samma väderlek."@sv ;
+    :hasText "Om månens första två [?] faser kom med uppehållsväder så inföll ochså hela tredje fasen med samma väderlek."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

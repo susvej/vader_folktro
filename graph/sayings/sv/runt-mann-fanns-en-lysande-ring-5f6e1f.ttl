@@ -17,7 +17,8 @@
 saying:runt-mann-fanns-en-lysande-ring-5f6e1f
     a :Saying ;
     :hasID "runt-mann-fanns-en-lysande-ring-5f6e1f"^^xsd:token ;
-    :hasText "Runt månn fanns en lysande ring, den som de gamla kallade gård.blär månen har en sådan rin bådade det ruskväder inom tre dygn."@sv ;
+    :hasText "Runt månen [?] fanns en lysande ring, den som de gamla kallade gård. När [?] månen har en sådan ring [?] bådade det ruskväder inom tre dygn."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "sun, moon and stars"@en ;
     :observable true ;

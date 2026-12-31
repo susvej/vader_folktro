@@ -17,7 +17,8 @@
 saying:med-genvader-menas-att-ifall-det-c23984
     a :Saying ;
     :hasID "med-genvader-menas-att-ifall-det-c23984"^^xsd:token ;
-    :hasText "Med genväder menas att ifall det t.ex. kommer rikligt med nederbörd under den första veckan månad, så blir det samma väderlek d.v.s. regn under 010 idenjanuari första veckan i juli månad och så undan för undan, men var det solsken och uppehållsväder, så blev det samma väderlek sex månader senare."@sv ;
+    :hasText "Med genväder menas att ifall det t.ex. kommer rikligt med nederbörd under den första veckan månad, så blir det samma väderlek d.v.s. regn under i den[?] januari första veckan i juli månad och så undan för undan, men var det solsken och uppehållsväder, så blev det samma väderlek sex månader senare."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "weather signs"@en ;
     :observable false ;

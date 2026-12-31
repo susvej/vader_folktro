@@ -481,6 +481,32 @@ def read_comments(digests: Path, known_uids: set[str]) -> dict[str, str]:
     return out
 
 
+def read_corrections(digests: Path, known_uids: set[str]) -> dict[str, tuple[str, str]]:
+    """{unique_id: (wording as imported, corrected wording)} from ``digests/corrections-*.jsonl``:
+    machine-reading errors and cut-off sentences in a typed transcript, repaired. The attestation
+    keeps the original. Raises on a saying that is not in the input, has two corrections or lacks
+    ``was`` or ``text``."""
+    out = {}
+    for file in sorted(digests.glob("corrections-*.jsonl")):
+        for n, entry in enumerate(read_rows(file), 1):
+            uid, was, text = entry.get("unique_id"), entry.get("was"), (entry.get("text") or "").strip()
+            if uid not in known_uids or uid in out or not was or not text:
+                raise ValueError(f"{file.name}:{n}: {uid!r} is not in the input, is repeated, or lacks was or text")
+            out[uid] = (was, text)
+    return out
+
+
+def correct(sayings: list[Saying], corrections: dict[str, tuple[str, str]]) -> None:
+    """Put the corrected wordings on ``sayings``; their IDs stay. Raises when a correction has no
+    saying, or was made against another wording than the one now imported."""
+    by_uid = {s.unique_id: s for s in sayings}
+    for uid, (was, text) in corrections.items():
+        saying = by_uid.get(uid)
+        if saying is None or saying.text != was:
+            raise ValueError(f"the correction of {uid} does not match an imported Swedish saying's wording")
+        saying.text, saying.corrected = text, True
+
+
 def taken(row: dict) -> bool:
     """A weather saying in any language: not excluded, strand ``saying``, not figurative."""
     return not row.get("excluded") and row.get("strand") == "saying" and not row.get("figurative")
@@ -811,6 +837,7 @@ class Saying:
         """On the variant-grouping work list: dated, or tied to a weekday (story 3.2)."""
         return self.precision in DATED
     comment: str | None = None  # our comment on the saying (digests/comments-*.jsonl)
+    corrected: bool = False  # the wording is repaired (digests/corrections-*.jsonl)
 
 
 def locator(row: dict, info: SourceInfo) -> str:
@@ -1034,6 +1061,8 @@ def saying_turtle(s: Saying) -> str:
         pairs += [(":swedishText", lit(s.swedish)), (":translatedBy", "agent:claude")]
     if s.comment:
         pairs.append((":hasSayingComment", lit(s.comment)))
+    if s.corrected:
+        pairs.append((":textCorrectedBy", "agent:claude"))
     pairs += [
         (":hasPrimarySource", f"source:{s.source}"),
         (":hasTopic", lit(s.topic, "en")),
@@ -1515,6 +1544,7 @@ def run(input_path: Path = DEFAULT_INPUT, graph_dir: Path = GRAPH_DIR, corpus: P
     result = resolve(rows, corpus)
     other = resolve_other(rows, read_translations(digests), corpus)
     comments = read_comments(digests, {r.get("unique_id") for r in rows})
+    correct(result.sayings, read_corrections(digests, {r.get("unique_id") for r in rows}))
     not_testable = read_not_testable(digests, {r.get("unique_id") for r in rows})
     for s in result.sayings + other.sayings:
         s.comment = comments.pop(s.unique_id, None)

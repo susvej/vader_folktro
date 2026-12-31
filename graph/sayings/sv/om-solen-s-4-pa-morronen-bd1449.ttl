@@ -17,7 +17,8 @@
 saying:om-solen-s-4-pa-morronen-bd1449
     a :Saying ;
     :hasID "om-solen-s-4-pa-morronen-bd1449"^^xsd:token ;
-    :hasText "Om solen s.4 på morronen skiner på ett mörk moln i väster blir det regn innan kvällen."@sv ;
+    :hasText "Om solen kl. [?] 4 på morronen skiner på ett mörk moln i väster blir det regn innan kvällen."@sv ;
+    :textCorrectedBy agent:claude ;
     :hasPrimarySource source:korp-fragelistor-weather ;
     :hasTopic "clouds and sky"@en ;
     :observable true ;
