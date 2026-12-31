@@ -4094,7 +4094,38 @@
    "https://en.wikipedia.org/wiki/John_Campanius",
    "https://sv.wikipedia.org/wiki/Thomas_Campanius_Holm"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Fil:NouvSuede.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/NouvSuede.jpg/330px-NouvSuede.jpg?utm_source=sv.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/NouvSuede.jpg?utm_source=sv.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:NouvSuede.jpg",
+    "licence": "Public domain",
+    "artist": "",
+    "description": "",
+    "painted": true
+   },
+   {
+    "title": "Fil:Kartskiss över Nya Sverige.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Kartskiss_%C3%B6ver_Nya_Sverige.png/330px-Kartskiss_%C3%B6ver_Nya_Sverige.png?utm_source=sv.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Kartskiss_%C3%B6ver_Nya_Sverige.png?utm_source=sv.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Kartskiss_%C3%B6ver_Nya_Sverige.png",
+    "licence": "Public domain",
+    "artist": "",
+    "description": "Karta över Nya Sverige, efter en skiss av Amandes Johnson",
+    "painted": false
+   },
+   {
+    "title": "Fil:Model of Fort Cristina.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Model_of_Fort_Cristina.jpg/330px-Model_of_Fort_Cristina.jpg?utm_source=sv.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Model_of_Fort_Cristina.jpg?utm_source=sv.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Model_of_Fort_Cristina.jpg",
+    "licence": "CC BY-SA 3.0",
+    "artist": "Stilfehler",
+    "description": "Model of Fort Cristina, American Swedish Historical Museum, Philadelphia",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1709-stora-frostvintern",
@@ -4109,7 +4140,28 @@
    "https://www.czasopisma.uni.lodz.pl/pnh/article/view/7113",
    "https://www.tidskriftenvatten.se/wp-content/uploads/2017/09/19-24-Vatten-1-2-17_opt.pdf"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Venice frozen lagoon 1708.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Venice_frozen_lagoon_1708.jpg/330px-Venice_frozen_lagoon_1708.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/Venice_frozen_lagoon_1708.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Venice_frozen_lagoon_1708.jpg",
+    "licence": "Public domain",
+    "artist": "Gabriele Bella",
+    "description": "Part of a lagoon which froze over in 1709, Venice, Italy.",
+    "painted": true
+   },
+   {
+    "title": "Winter1709.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Winter1709.png/330px-Winter1709.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Winter1709.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Winter1709.png",
+    "licence": "CC BY-SA 3.0",
+    "artist": "Giorgiogp2",
+    "description": "1708/1709 winter temperature anomaly (°C) with respect to 1971-2000 climatology. Data source: ftp://ftp.ncdc.noaa.gov/pub/data/paleo/historical/europe-seasonal-files/ Reference: Luterbacher, J., D. Di",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1719-armfeldts-karoliner",
@@ -4154,7 +4206,28 @@
    "https://www.battlefields.org/learn/articles/washingtons-encampment-morristown-new-jersey-and-hard-winter-1779-1780",
    "https://www.nps.gov/morr/learn/historyculture/hard-winter-news.htm"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Hut at Jockey Hollow.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Hut_at_Jockey_Hollow.JPG/330px-Hut_at_Jockey_Hollow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Hut_at_Jockey_Hollow.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Hut_at_Jockey_Hollow.JPG",
+    "licence": "CC BY-SA 4.0",
+    "artist": "Lebrsm",
+    "description": "Hut at Jockey Hollow, Morristown National Historical Park (July 2015)",
+    "painted": false
+   },
+   {
+    "title": "Jockey Hollow in the snow 2-4-2026 04.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jockey_Hollow_in_the_snow_2-4-2026_04.jpg/330px-Jockey_Hollow_in_the_snow_2-4-2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Jockey_Hollow_in_the_snow_2-4-2026_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Jockey_Hollow_in_the_snow_2-4-2026_04.jpg",
+    "licence": "CC BY 4.0",
+    "artist": "Magpieturtle",
+    "description": "Jockey Hollow in the snow 2-4-2026",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1783-1785-laki-och-moduhardindin",
@@ -4168,7 +4241,28 @@
    "https://lup.lub.lu.se/record/8001054",
    "https://nhess.copernicus.org/articles/24/2971/2024/"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Laki fissure (2).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Laki_fissure_%282%29.jpg/330px-Laki_fissure_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Laki_fissure_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Laki_fissure_(2).jpg",
+    "licence": "CC BY-SA 3.0",
+    "artist": "Chmee2 / Valtameri",
+    "description": "Sight to the central fissure of Laki volcano, Iceland",
+    "painted": false
+   },
+   {
+    "title": "Laki fissure (3).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Laki_fissure_%283%29.jpg/330px-Laki_fissure_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Laki_fissure_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Laki_fissure_(3).jpg",
+    "licence": "CC BY-SA 3.0",
+    "artist": "Chmee2 / Valtameri",
+    "description": "View of the central fissure of Laki volcano, Iceland",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1800-gabriels-uppror",
@@ -4260,7 +4354,28 @@
    "https://www.smhi.se/blogg/blogg/2017-05-15-nodaren-1867-1868",
    "https://www.smhi.se/kunskapsbanken/hydrologi/historiska-torrperioder/1868---ett-av-nodaren"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Starvation image from Fäderneslandet 1867.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Starvation_image_from_F%C3%A4derneslandet_1867.jpg/330px-Starvation_image_from_F%C3%A4derneslandet_1867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Starvation_image_from_F%C3%A4derneslandet_1867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Starvation_image_from_F%C3%A4derneslandet_1867.jpg",
+    "licence": "Public domain",
+    "artist": "Fäderneslandet, old Swedish newspaper",
+    "description": "Illustration of starvation in northern Sweden",
+    "painted": true
+   },
+   {
+    "title": "Emergency help image Fäderneslandet 1867.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Emergency_help_image_F%C3%A4derneslandet_1867.jpg/330px-Emergency_help_image_F%C3%A4derneslandet_1867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Emergency_help_image_F%C3%A4derneslandet_1867.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Emergency_help_image_F%C3%A4derneslandet_1867.jpg",
+    "licence": "Public domain",
+    "artist": "Fäderneslandet, old Swedish newspaper",
+    "description": "Illustration of the inefficiency of emergency food aid during the famine in northern Sweden 1867. From left can be seen the county governor, the police and tax authorities and rich farmers - all of th",
+    "painted": true
+   }
+  ]
  },
  {
   "slug": "1895-1902-federationstorkan",
@@ -4361,7 +4476,28 @@
    "https://www.metoffice.gov.uk/research/library-and-archive/archive-hidden-treasures/d-day",
    "https://www.rmets.org/metmatters/how-weather-forecast-made-history-d-day-landings"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Operation Overlord (the Normandy Landings)- D-day 6 June 1944- Personalities CH14235.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Operation_Overlord_%28the_Normandy_Landings%29-_D-day_6_June_1944-_Personalities_CH14235.jpg/330px-Operation_Overlord_%28the_Normandy_Landings%29-_D-day_6_June_1944-_Personalities_CH14235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/76/Operation_Overlord_%28the_Normandy_Landings%29-_D-day_6_June_1944-_Personalities_CH14235.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Operation_Overlord_(the_Normandy_Landings)-_D-day_6_June_1944-_Personalities_CH14235.jpg",
+    "licence": "Public domain",
+    "artist": "Royal Air Force official photographer",
+    "description": "Operation Overlord (the Normandy Landings)- D-day 6 June 1944- Personalities Group Captain J M Stagg, Chief Meteorological Officer with the Royal Air Force, responsible for forecasting weather conditi",
+    "painted": false
+   },
+   {
+    "title": "Into the Jaws of Death 23-0455M edit.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/330px-Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+    "licence": "Public domain",
+    "artist": "Chief Photographer's Mate (CPHoM) Robert F. Sargent",
+    "description": "A LCVP (Landing Craft, Vehicle, Personnel) from the U.S. Coast Guard -manned USS Samuel Chase disembarks troops of Company A, 16th Infantry , 1st Infantry Division (the Big Red One) wading onto the Fo",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "1948-smogen-i-donora",
@@ -4405,7 +4541,18 @@
    "https://www.smhi.se/kunskapsbanken/meteorologi/omfattande-snofall/snofallet-i-gavle-4-7-december-1998",
    "https://www.sverigesradio.se/artikel/20-ar-sedan-snokanonen-lamslog-gavle"
   ],
-  "candidates": []
+  "candidates": [
+   {
+    "title": "Snow in Gävle apelgatan - panoramio.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Snow_in_G%C3%A4vle_apelgatan_-_panoramio.jpg/330px-Snow_in_G%C3%A4vle_apelgatan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Snow_in_G%C3%A4vle_apelgatan_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/File:Snow_in_G%C3%A4vle_apelgatan_-_panoramio.jpg",
+    "licence": "CC BY 3.0",
+    "artist": "Jan E",
+    "description": "Snow in Gävle apelgatan",
+    "painted": false
+   }
+  ]
  },
  {
   "slug": "2018-torkan-och-skogsbranderna",
