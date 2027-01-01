@@ -35,6 +35,7 @@ _ISO_DATE = re.compile(r"^(\d{4})-(\d{2})-(\d{2})$")
 
 TEMPERATURE_RANGE = (Decimal("-60"), Decimal("45"))
 PRECIPITATION_RANGE = (Decimal("0"), Decimal("300"))
+SUNSHINE_RANGE = (Decimal("0"), Decimal("18"))
 
 PRECIPITATION_HEADER = (
     "Från Datum Tid (UTC);Till Datum Tid (UTC);Representativt dygn;Nederbördsmängd;Kvalitet"
@@ -299,7 +300,8 @@ def parse_dwd_daily(path: Path, file: str | None = None) -> Series:
     lines = [line.rstrip("\r") for line in _decode(archive.read(members[0]), where, "latin-1").split("\n")]
     heads = [c.strip() for c in lines[0].split(";")]
     wanted = (("tmean", "TMK", TEMPERATURE_RANGE), ("tmin", "TNK", TEMPERATURE_RANGE),
-              ("tmax", "TXK", TEMPERATURE_RANGE), ("precipitation", "RSK", PRECIPITATION_RANGE))
+              ("tmax", "TXK", TEMPERATURE_RANGE), ("precipitation", "RSK", PRECIPITATION_RANGE),
+              ("sunshine", "SDK", SUNSHINE_RANGE))
     missing = [c for _, c, _ in wanted if c not in heads] + ([] if "MESS_DATUM" in heads else ["MESS_DATUM"])
     if missing:
         raise SeriesError(where, 1, f"no column {', '.join(missing)}")
@@ -392,3 +394,7 @@ def parse_smhi_archive(path: Path, station: str, file: str | None = None) -> dic
     if not values:
         raise SeriesError(file, None, "no data rows")
     return values
+
+
+def parse_hadcet_min(path: Path, file: str | None = None) -> Series:
+    return _parse_hadley(path, file, "tmin", TEMPERATURE_RANGE)

@@ -1069,7 +1069,7 @@ class Site:
             ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
             ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
         ])
-        definitions = "tests-january.toml" if test.startswith("jan-") else "tests.toml"
+        definitions = {"jan": "tests-january.toml", "feb": "tests-february.toml"}.get(test[:3], "tests.toml")
         method = "".join(f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description))
         results = self.section("Resultat", self.test_results(test))
         if words := self.wording(verdict):
@@ -1079,8 +1079,9 @@ class Site:
             method, results = (
                 "".join(f"<p>{p}</p>\n" for p in (
                     *words["method"],
-                    WORDING["rules"]["compare" if "number_column" in words else
-                                     "share" if "without_sign" not in words else "if"])),
+                    WORDING["rules"][words.get("rule") or (
+                        "compare" if "number_column" in words else
+                        "share" if "without_sign" not in words else "if")])),
                 self.section("För den som vill ha statistiken",
                              statistics + method + self.test_results(test)))
         body = (f"<h1>Vår prövning: {e(title)}</h1>\n"

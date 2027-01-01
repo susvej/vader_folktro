@@ -38,7 +38,7 @@ from vaderlore.pipeline import (
     raw_input, script_state, script_version, sha256_of,
 )
 from vaderlore.series import (
-    SeriesError, parse_dwd_daily, parse_hadcet, parse_hadewp, parse_smhi_precipitation, parse_stockholm_minmax,
+    SeriesError, parse_dwd_daily, parse_hadcet, parse_hadcet_min, parse_hadewp, parse_smhi_precipitation, parse_stockholm_minmax,
     parse_stockholm_temperature, parse_uppsala_temperature,
 )
 
@@ -49,7 +49,9 @@ JANUARY_DEFINITIONS = RESEARCH / "tests-january.toml"
 JANUARY_RESULTS_JSON = RESEARCH / "results-january.json"
 RESULTS_TTL = "own-tests.ttl"
 JANUARY_TTL = "own-tests-january.ttl"
-LINKED_TEXTS = "linked-january.toml"  # beside the January definitions, worded after the results
+FEBRUARY_DEFINITIONS = RESEARCH / "tests-february.toml"
+FEBRUARY_RESULTS_JSON = RESEARCH / "results-february.json"
+FEBRUARY_TTL = "own-tests-february.ttl"
 CSV_SUBDIR = "own-tests"
 UNIT_PERCENT = "http://qudt.org/vocab/unit/PERCENT"
 Z95 = 1.959963984540054
@@ -61,6 +63,7 @@ PARSERS = {
     "stockholm-temperature-minmax": parse_stockholm_minmax,
     "dwd-potsdam-daily": parse_dwd_daily,
     "hadcet-daily-mean": parse_hadcet,
+    "hadcet-daily-min": parse_hadcet_min,
     "hadewp-daily": parse_hadewp,
 }
 VALUE_SV = {"stammer": "stämmer", "stammer-delvis": "stämmer delvis", "stammer-inte": "stämmer inte",
@@ -705,40 +708,44 @@ def keep_dates(new: str, path: Path) -> str:
 def run_owntests(root: Path = REPO_ROOT, definitions_path: Path = DEFINITIONS, results_json_path: Path = RESULTS_JSON,
                  now: Callable[[], datetime] = lambda: datetime.now(UTC), state: ScriptState | None = None,
                  committed: Callable[[Path, Path], None] = check_committed,
-                 january: tuple[Path, Path] | None = None) -> list[TestRun]:
+                 january: tuple[Path, Path] | None = None,
+                 february: tuple[Path, Path] | None = None) -> list[TestRun]:
     """Compute, check and write. ``january``: the definitions and the results file of the
-    January sayings (story 4.7), computed in the same run. Raises before anything is written."""
+    January sayings (story 4.7), computed in the same run; ``february`` likewise (story 4.8).
+    Raises before anything is written."""
     from vaderlore import owntests_january as jan
 
     started = now().replace(microsecond=0)
     root = Path(root).resolve()
     committed(definitions_path, root)
     definitions = tomllib.loads(definitions_path.read_text(encoding="utf-8"))
-    if january:
-        committed(january[0], root)
+    months = [(name, paths, ttl) for name, paths, ttl in (("january", january, JANUARY_TTL),
+                                                          ("february", february, FEBRUARY_TTL)) if paths]
+    for _, paths, _ in months:
+        committed(paths[0], root)
     graph_dir = root / "graph"
     shapes_dir = (graph_dir / SHAPES_SUBDIR).resolve()
     base = configured_base()
     results_file = graph_dir / "results" / RESULTS_TTL
-    replaced = [results_file] + ([graph_dir / "results" / JANUARY_TTL] if january else [])
+    replaced = [results_file] + [graph_dir / "results" / ttl for _, _, ttl in months]
     descriptions = _graph_without(graph_dir, shapes_dir, replaced, None, base)
     daily, raws = load_daily(definitions, descriptions, base, root)
     runs = run_tests(definitions, daily)
 
     csvs = {csv_name(r.definition["id"], v.id): csv_bytes(v.rows) for r in runs for v in all_variants(r)}
     state = state or script_state()
-    if january:
-        rules = tomllib.loads(january[0].read_text(encoding="utf-8"))
-        january_daily, january_raws = jan.load_daily(rules, descriptions, base, root)
-        january_runs = jan.run_tests(rules, january_daily)
-        january_csvs = jan.csv_files(january_runs)
+    computed = []
+    for name, paths, ttl in months:
+        rules = tomllib.loads(paths[0].read_text(encoding="utf-8"))
+        month_daily, month_raws = jan.load_daily(rules, descriptions, base, root)
+        month_runs = jan.run_tests(rules, month_daily)
+        computed.append((name, paths, ttl, rules, month_raws, month_runs, jan.csv_files(month_runs)))
     ended = now().replace(microsecond=0)
-    turtle = results_turtle(runs, definitions, raws, csvs, base, state, started, ended)
-    turtles = {results_file: turtle}
-    if january:
-        turtles[replaced[1]] = jan.results_turtle(january_runs, rules, january_raws, january_csvs, base, state,
-                                                  started, ended)
-        csvs |= january_csvs
+    turtles = {results_file: results_turtle(runs, definitions, raws, csvs, base, state, started, ended)}
+    for name, paths, ttl, rules, month_raws, month_runs, month_csvs in computed:
+        turtles[graph_dir / "results" / ttl] = jan.results_turtle(month_runs, rules, month_raws, month_csvs, base,
+                                                                  state, started, ended, name)
+        csvs |= month_csvs
     # The new graph is checked as it will be once the verdicts are reimported.
     new_graph = _graph_without(graph_dir, shapes_dir, replaced, "\n".join(turtles.values()), base)
     problems = check_graph(LoadedGraph(data=new_graph, shapes=_shapes(shapes_dir, base), base=base,
@@ -750,11 +757,10 @@ def run_owntests(root: Path = REPO_ROOT, definitions_path: Path = DEFINITIONS, r
     outputs |= {path: text.encode("utf-8") for path, text in turtles.items()}
     drafted = ended.date().isoformat()
     outputs[results_json_path] = keep_dates(results_json(runs, definitions, drafted), results_json_path).encode("utf-8")
-    if january:
-        linked = january[0].with_name(LINKED_TEXTS)
+    for name, paths, _, rules, _, month_runs, _ in computed:
+        linked = paths[0].with_name(f"linked-{name}.toml")
         texts = tomllib.loads(linked.read_text(encoding="utf-8"))["linked"] if linked.exists() else []
-        january_json = jan.results_json(january_runs, rules, drafted, texts)
-        outputs[january[1]] = keep_dates(january_json, january[1]).encode("utf-8")
+        outputs[paths[1]] = keep_dates(jan.results_json(month_runs, rules, drafted, texts), paths[1]).encode("utf-8")
     _write_all(outputs)
     return runs
 
@@ -765,7 +771,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="vaderlore-owntests", description=__doc__.splitlines()[0])
     parser.parse_args(argv)
     try:
-        runs = run_owntests(january=(JANUARY_DEFINITIONS, JANUARY_RESULTS_JSON))
+        runs = run_owntests(january=(JANUARY_DEFINITIONS, JANUARY_RESULTS_JSON),
+                            february=(FEBRUARY_DEFINITIONS, FEBRUARY_RESULTS_JSON))
     except (OwnTestError, SeriesError, PipelineError) as exc:
         print(f"FAIL {exc}")
         print("Nothing was written.")

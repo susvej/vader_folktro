@@ -484,10 +484,10 @@ def external_turtle(record: dict, survey: SurveyRow, accessed: str) -> str:
 
 
 def read_own_tests(input_path: Path) -> list[dict]:
-    """The results of our own tests (stories 4.4 and 4.7), in the folder beside the input's;
+    """The results of our own tests (stories 4.4, 4.7 and 4.8), in the folder beside the input's;
     none when there is no file."""
     folder = input_path.resolve().parent.parent / "own-tests"
-    paths = [folder / name for name in ("results.json", "results-january.json")]
+    paths = [folder / name for name in ("results.json", "results-january.json", "results-february.json")]
     tests = [t for p in paths if p.exists() for t in json.loads(p.read_text(encoding="utf-8"))["tests"]]
     if len({t["saying"] for t in tests}) != len(tests):
         raise ImportError_("two own tests name the same saying")

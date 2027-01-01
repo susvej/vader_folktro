@@ -1,4 +1,5 @@
-"""The January sayings on historical series (story 4.7), run by ``vaderlore-owntests``.
+"""The January and February sayings on historical series (stories 4.7 and 4.8), run by
+``vaderlore-owntests``.
 
 The rules are in ``research/own-tests/tests-january.toml``, committed before anything was
 computed. This module adds what those rules need to the engine in :mod:`vaderlore.owntests`
@@ -23,10 +24,15 @@ from vaderlore.pipeline import (
 )
 from vaderlore.series import SeriesError
 
+CF_SUNSHINE = "http://vocab.nerc.ac.uk/standard_name/duration_of_sunshine/"
+
 # Day numbers, months and places as written in the Swedish texts.
 PLACES = {"uppsala": "Uppsala", "stockholm": "Stockholm", "potsdam": "Potsdam",
           "central-england": "mellersta England", "england-wales": "England och Wales"}
-YES_NO = {"any_rain", "all_rain", "frost_day", "any_frost", "thaw", "all_ice", "new_moon_rain"}
+YES_NO = {"any_rain", "all_rain", "frost_day", "any_frost", "thaw", "all_ice", "new_moon_rain", "snow_day",
+          "snow_days_at_least", "spring_by"}
+SNOW_KINDS = {"snow", "snow_day", "snow_days", "snow_days_at_least"}
+SEASON_KINDS = {"spring_start", "spring_by", "spring_length", "summer_start"}
 MOON_KINDS = {"new_moon_mean", "new_moon_rain"}
 
 
@@ -79,6 +85,24 @@ def new_moons(year: int) -> list[date]:
     return [_moon_date(k + i) for i in range(4)]
 
 
+# --- Movable feasts --------------------------------------------------------------------------
+
+def easter(year: int) -> date:
+    """Easter Sunday in the Gregorian calendar (Meeus/Jones/Butcher)."""
+    a, (b, c) = year % 19, divmod(year, 100)
+    d, e = divmod(b, 4)
+    g = (8 * b + 13) // 25
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = divmod(c, 4)
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 19 * l) // 433
+    month = (h + l - 7 * m + 90) // 25
+    return date(year, month, (h + l - 7 * m + 33 * month + 19) % 32)
+
+
+MOVABLE = {"ash-wednesday": lambda year: easter(year) - timedelta(days=46)}
+
+
 # --- One condition, year by year ------------------------------------------------------------
 
 @dataclass
@@ -95,6 +119,10 @@ def cond_days(cond: dict, year: int, shift: int) -> list[date]:
     if cond["kind"] in MOON_KINDS:
         moons = new_moons(year)
         return [moons[i] for i in cond["moons"]]
+    if "movable" in cond:
+        first = MOVABLE[cond["movable"]](year) + timedelta(days=cond.get("offset", 0))
+        last = date(year, *o._month_day(cond["to"])) if "to" in cond else first
+        return [first + timedelta(days=i) for i in range((last - first).days + 1)]
     if "days" in cond:
         month, day = o._month_day(cond["from"])
         first = date(year, month, day) + timedelta(days=shift)
@@ -104,9 +132,9 @@ def cond_days(cond: dict, year: int, shift: int) -> list[date]:
 
 def _needs(cond: dict) -> tuple[str, ...]:
     kind = cond["kind"]
-    if kind == "snow":
+    if kind in SNOW_KINDS:
         return "r", "t"
-    if kind in ("frost_day", "any_frost", "last_frost"):
+    if kind in ("frost_day", "frost_days", "any_frost", "last_frost"):
         return ("min",)
     if kind in ("thaw", "all_ice", "ice_days"):
         return ("max",)
@@ -118,8 +146,8 @@ def year_value(cond: dict, source: Source, year: int, shift: int, rules: dict) -
     when the series has none of the days."""
     kind, days = cond["kind"], cond_days(cond, year, shift)
     data = [source.values[name] for name in _needs(cond)]
-    if kind == "spring_start":
-        return _spring(data[0], days, rules)
+    if kind in SEASON_KINDS:
+        return _season(kind, data[0], days, rules)
     present = sum(1 for d in days if all(d in series for series in data))
     if not present:
         return "outside", 0.0
@@ -137,6 +165,13 @@ def year_value(cond: dict, source: Source, year: int, shift: int, rules: dict) -
         return "ok", min(x)
     if kind == "snow":
         return "ok", math.fsum(r for r, d in zip(x, days) if data[1][d] < rules["snow_below"])
+    if kind in ("snow_day", "snow_days", "snow_days_at_least"):
+        snowy = sum(1 for r, d in zip(x, days) if rain(r) and data[1][d] < rules["snow_below"])
+        if kind == "snow_days_at_least":
+            return "ok", float(snowy >= cond["at_least"])
+        return "ok", float(snowy > 0 if kind == "snow_day" else snowy)
+    if kind == "frost_days":
+        return "ok", float(sum(map(frost, x)))
     if kind == "any_rain":
         return "ok", float(any(map(rain, x)))
     if kind == "all_rain":
@@ -170,6 +205,37 @@ def _spring(temperature: dict[date, float], days: list[date], rules: dict) -> tu
             return "missing", 0.0
         if all(temperature[d] > 0 for d in run):
             return "ok", float(start.timetuple().tm_yday)
+    return "missing", 0.0
+
+
+def _season(kind: str, temperature: dict[date, float], days: list[date], rules: dict) -> tuple[str, float]:
+    """SMHI's spring and summer. ``days``: the span searched. ``spring_by``: whether spring
+    has started within it. ``spring_length``: days from the start of spring (searched to 31
+    July) to the start of summer (searched to the span's end); ``summer_start``: that day."""
+    if kind == "spring_start":
+        return _spring(temperature, days, rules)
+    if not any(d in temperature for d in days):
+        return "outside", 0.0
+    if kind == "spring_by":
+        for start in days:
+            run = [start + timedelta(days=i) for i in range(rules["spring_run_days"])]
+            if any(d not in temperature for d in run):
+                return "missing", 0.0
+            if all(temperature[d] > 0 for d in run):
+                return "ok", 1.0
+        return "ok", 0.0
+    year = days[0].year
+    state, spring = _spring(temperature, [d for d in days if d <= date(year, 7, 31)], rules)
+    if state != "ok":
+        return state, 0.0
+    first = date(year, 1, 1) + timedelta(days=int(spring) - 1)
+    for start in (d for d in days if d >= first):
+        run = [start + timedelta(days=i) for i in range(rules["summer_run_days"])]
+        if any(d not in temperature for d in run):
+            return "missing", 0.0
+        if all(temperature[d] >= rules["summer_at_least"] for d in run):
+            day = start.timetuple().tm_yday
+            return "ok", float(day if kind == "summer_start" else day - spring)
     return "missing", 0.0
 
 
@@ -340,7 +406,7 @@ def source_of(spec: dict, country: dict, daily: dict, series_override: str | Non
     """The series a computation reads, and their keys, the outcome's first."""
     values, keys = {}, []
     mean_mode = False
-    used = [v for c in reversed(conds) for v in ([c.get("var")] + (["t"] if c.get("kind") == "snow" else []))]
+    used = [v for c in reversed(conds) for v in ([c.get("var")] + (["t"] if c.get("kind") in SNOW_KINDS else []))]
     for var in used:
         if var is None:
             continue
@@ -349,7 +415,7 @@ def source_of(spec: dict, country: dict, daily: dict, series_override: str | Non
             values["min"] = values["max"] = daily[key]
         elif var == "f":
             key = country["f"]
-            values["min"], values["max"] = daily[key]["min"], daily[key]["max"]
+            values["min"], values["max"] = daily[key]["min"], daily[key].get("max", {})  # HadCET: minimum only
         else:
             key = series_override if series_override and var == "t" else country[var]
             values[var] = daily[key]
@@ -459,7 +525,7 @@ def comment_text(test: dict, result: Result, corrected: float, value: str, place
                f"{o.points(s.high)}), {p_value}, {significant}.")
     if "against" in test:
         return (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). I {o.percent(s.with_sign)} procent "
-                f"av åren {test['outcome']['sv'].replace('det var frost', 'var det frost')}. Ordspråket säger att det "
+                f"av åren {test['outcome']['sv'].replace('det var frost', 'var det frost').replace('våren hade börjat', 'hade våren börjat')}. Ordspråket säger att det "
                 f"är mer troligt än inte, alltså över {o.percent(s.without_sign)} procent. {numbers}")
     if "compare" in test:
         text = (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). Den 19 januari var det uppehåll i "
@@ -583,11 +649,15 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
         parts.append(
             f"Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de "
             f"{rules['normal_years']} omgivande åren, utan året självt.")
-    if kinds & {"any_rain", "all_rain", "new_moon_rain"}:
+    if kinds & {"any_rain", "all_rain", "new_moon_rain"} | (SNOW_KINDS - {"snow"}):
         parts.append(f"Regn är minst {comma(rules['rain_day_mm'])} mm nederbörd på ett dygn.")
-    if "snow" in kinds:
+    if kinds & SNOW_KINDS:
         parts.append("Snö är nederbörd under dygn med medeltemperatur under noll.")
-    if kinds & {"frost_day", "any_frost", "last_frost"}:
+    if any(c and c.get("movable") for c in conds):
+        parts.append("Askonsdagen är 46 dagar före påskdagen i den gregorianska kalendern.")
+    if any(c and c.get("var") == "s" for c in conds):
+        parts.append("Solig betyder många solskenstimmar.")
+    if kinds & {"frost_day", "frost_days", "any_frost", "last_frost"}:
         parts.append(f"Frostdag (SMHI): dygnets lägsta temperatur är {comma(rules['frost_at_most'])} grader eller "
                      "kallare.")
     if kinds & {"all_ice", "ice_days"}:
@@ -595,15 +665,25 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
                      "kallare.")
     if "thaw" in kinds:
         parts.append("Tö: dygnets högsta temperatur är 0,0 grader eller varmare.")
-    if "spring_start" in kinds:
+    if kinds & SEASON_KINDS:
         parts.append("Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast "
                      "15 februari.")
+    if kinds & {"spring_length", "summer_start"}:
+        parts.append("Sommaren börjar (SMHI) med det första av fem dygn i rad med medeltemperatur på minst 10,0 "
+                     "grader.")
+    if "spring_length" in kinds:
+        parts.append("Lång betyder bland den högsta tredjedelen.")
     if kinds & MOON_KINDS:
         parts.append("Nymånarnas datum är beräknade (Meeus), i centraleuropeisk normaltid.")
     if any(v.get("series") for v in test.get("variant", [])):
         parts.append("I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över "
                      "noll för tö.")
-    if "against" in test:
+    if "against" in test and test["outcome"]["kind"] == "spring_by":
+        parts.append(
+            "Ordspråket har inget tecken. Vi räknar andelen år då våren hade börjat senast den 14 mars och jämför "
+            f"den med {o.percent(test['against'])} procent, med ett exakt binomialtest. Intervallet är "
+            "Wilsonintervallet för andelen minus det talet.")
+    elif "against" in test:
         parts.append(
             "Ordspråket har inget tecken. Vi räknar andelen år med en frostdag den 18 eller 19 januari (dygnet den 18 "
             "rymmer natten före, dygnet den 19 natten efter) och jämför den med "
@@ -658,8 +738,8 @@ def csv_files(runs: list[Run]) -> dict[str, bytes]:
 
 
 def results_turtle(runs: list[Run], definitions: dict, raws: dict[str, RawInput], csvs: dict[str, bytes],
-                   base: str, state: ScriptState, started: datetime, ended: datetime) -> str:
-    run_id = f"run:own-tests-january-{ended.strftime('%Y%m%dT%H%M%SZ')}"
+                   base: str, state: ScriptState, started: datetime, ended: datetime, month: str = "january") -> str:
+    run_id = f"run:own-tests-{month}-{ended.strftime('%Y%m%dT%H%M%SZ')}"
     ended_lex = ended.strftime("%Y-%m-%dT%H:%M:%SZ")
     ex = o.PLACEHOLDER_BASE
     out = o.turtle_header(run_id, raws, base, state, started, ended)
@@ -738,7 +818,8 @@ def results_turtle(runs: list[Run], definitions: dict, raws: dict[str, RawInput]
             out += o.observation_lines(
                 name=slug if result_id == "main" else f"{slug}-{result_id}", title=t["title"], label=label,
                 test_id=t["id"], variant_id=result_id, place=series["place"],
-                observed=CF_PRECIPITATION if series.get("variable") == "precipitation" else CF_AIR_TEMPERATURE,
+                observed={"precipitation": CF_PRECIPITATION, "sunshine": CF_SUNSHINE}.get(series.get("variable"),
+                                                                                   CF_AIR_TEMPERATURE),
                 s=s, source=source, ended_lex=ended_lex, run_id=run_id, extra=extra, p_places=9)
     return "\n".join(out) + "\n"
 

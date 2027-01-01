@@ -1,0 +1,43 @@
+# Met Office Hadley Centre Central England Temperature, daily minimum, from 1878.
+# The file stays a file (data/raw/, A-05); only its description is in the graph. To refresh:
+# download again, update the distribution below and rerun (see data/README.md).
+
+@prefix :        <https://example.org/vaderlore/> .
+@prefix dataset: <https://example.org/vaderlore/dataset/> .
+@prefix place:   <https://example.org/vaderlore/place/> .
+@prefix agent:   <https://example.org/vaderlore/agent/> .
+@prefix dcat:    <http://www.w3.org/ns/dcat#> .
+@prefix dct:     <http://purl.org/dc/terms/> .
+@prefix spdx:    <http://spdx.org/rdf/terms#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+
+dataset:hadcet-daily-min
+    a dcat:Dataset ;
+    dct:title "HadCET: dygnets lägsta temperatur i mellersta England, från 1878"@sv ,
+        "HadCET: daily minimum Central England temperature, from 1878"@en ;
+    dct:description "Dygnets lägsta temperatur för mellersta England (Met Office Hadley Centre)."@sv ,
+        "Daily minimum temperature for central England (Met Office Hadley Centre)."@en ;
+    dct:publisher agent:met-office ;
+    dct:license <http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/> ;
+    dcat:landingPage <https://www.metoffice.gov.uk/hadobs/hadcet/> ;
+    dct:spatial place:central-england ;
+    :creditText "Källa: Met Office Hadley Centre, HadCET. Innehåller information från den brittiska offentliga sektorn, licensierad under Open Government Licence v3.0."@sv ;
+    :processingNote "Bearbetad av Väderlore: värden per år för prövningar av ordspråk. Rådata är oförändrade."@sv ,
+        "Processed by Väderlore: values per year for tests of sayings. The raw data are unchanged."@en ;
+    dcat:distribution dataset:hadcet-daily-min-2027-01-01 .
+
+dataset:hadcet-daily-min-2027-01-01
+    a dcat:Distribution ;
+    dct:title "HadCET: dygnets lägsta temperatur i mellersta England, från 1878 (nedladdad 2027-01-01)"@sv ,
+        "HadCET: daily minimum Central England temperature, from 1878 (downloaded 2027-01-01)"@en ;
+    dcat:accessURL <https://www.metoffice.gov.uk/hadobs/hadcet/> ;
+    dcat:downloadURL <https://hadleyserver.metoffice.gov.uk/hadobs/hadcet/data/mintemp_daily_totals.txt> ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/plain> ;
+    dcat:version "2027-01-01"^^xsd:token ;
+    :downloadedOn "2027-01-01"^^xsd:date ;
+    :localPath "data/raw/hadcet-mintemp_daily_totals.txt"^^xsd:anyURI ;
+    spdx:checksum [
+        a spdx:Checksum ;
+        spdx:algorithm spdx:checksumAlgorithm_sha256 ;
+        spdx:checksumValue "d3ad93cad8d4adc4a5caade165e40d783bebae87ee0da466efbf847a56e44aef"^^xsd:hexBinary
+    ] .
