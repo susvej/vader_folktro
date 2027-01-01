@@ -3,7 +3,7 @@ title: 'The testable February sayings are tested on historical series'
 type: feature
 ticket: '8'
 created: '2027-01-01'
-status: in-review
+status: done
 route: full
 route_source: auto
 risk: high

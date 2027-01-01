@@ -25,11 +25,11 @@ script:vaderlore-owntests
     rdfs:label "vaderlore-owntests (src/vaderlore/owntests.py)"@en ;
     schema:codeRepository <https://github.com/susvej/vader_folktro> ;
     schema:version "0.1.0"^^xsd:token ;
-    :gitCommit "fbb544956338b296197565e538f3791a5c5bef80"^^xsd:token .
+    :gitCommit "d4ad235a5d16f9d43d63ec12419baf1dd90e6074"^^xsd:token .
 
-run:own-tests-february-20270101T202805Z
+run:own-tests-february-20270101T233227Z
     a prov:Activity ;
-    rdfs:label "Körning av vaderlore-owntests 2027-01-01T20:28:05Z"@sv ;
+    rdfs:label "Körning av vaderlore-owntests 2027-01-01T23:32:27Z"@sv ;
     prov:used <https://example.org/vaderlore/dataset/uppsala-temperature-2026-01-09> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520-2026-12-24> ,
         <https://example.org/vaderlore/dataset/stockholm-temperature-minmax-2026-12-29> ,
@@ -39,15 +39,15 @@ run:own-tests-february-20270101T202805Z
         <https://example.org/vaderlore/dataset/hadcet-daily-min-2027-01-01> ,
         script:vaderlore-owntests ;
     prov:wasAssociatedWith agent:vaderlore ;
-    prov:startedAtTime "2027-01-01T20:27:33Z"^^xsd:dateTime ;
-    prov:endedAtTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
+    prov:startedAtTime "2027-01-01T23:31:55Z"^^xsd:dateTime ;
+    prov:endedAtTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
     :uncommittedChanges "false"^^xsd:boolean .
 
 procedure:own-test-feb-01
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Lärkan före Kyndelsmäss tiger efter"@sv ;
     rdfs:comment "Om 15 januari–1 februari är bland de varmaste blir resten av februari oftare bland de kallaste än annars."@sv ;
-    dct:description "Vi har inga uppgifter om lärkor. Sång före Kyndelsmäss tolkas som milt väder. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "Vi har inga uppgifter om lärkor. Sång före Kyndelsmäss tolkas som milt väder. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: 15 januari–1 februari var bland de varmaste. Utfall: 3 februari och månaden ut blev bland de kallaste. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur. Vi har inga uppgifter om lärkor. Sång före Kyndelsmäss tolkas som milt väder."@sv .
 
 dataset:own-test-feb-01
@@ -60,7 +60,7 @@ dataset:own-test-feb-01
     :creditText "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-01-main-csv ,
         dataset:own-test-feb-01-historiskt-csv ,
         dataset:own-test-feb-01-juliansk-csv .
@@ -133,8 +133,8 @@ result:own-test-feb-01
         qudt:numericValue "-38.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-01-historiskt
     a sosa:Observation , prov:Entity ;
@@ -167,8 +167,8 @@ result:own-test-feb-01-historiskt
         qudt:numericValue "-27.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-01-juliansk
     a sosa:Observation , prov:Entity ;
@@ -197,8 +197,8 @@ result:own-test-feb-01-juliansk
         qudt:numericValue "-26.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-01-period-early
     a sosa:Observation , prov:Entity ;
@@ -227,8 +227,8 @@ result:own-test-feb-01-period-early
         qudt:numericValue "-23.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-01-period-late
     a sosa:Observation , prov:Entity ;
@@ -257,14 +257,14 @@ result:own-test-feb-01-period-late
         qudt:numericValue "-38.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-02
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Dropp vid Kyndelsmäss, tidig grönska"@sv ;
     rdfs:comment "Om det är tö den 2 februari börjar våren oftare tidigt än annars."@sv ;
-    dct:description "Dropp från taket tolkas som tö, och tidig grönska som tidig vår enligt SMHI. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Tö: dygnets högsta temperatur är 0,0 grader eller varmare. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "Dropp från taket tolkas som tö, och tidig grönska som tidig vår enligt SMHI. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Tö: dygnets högsta temperatur är 0,0 grader eller varmare. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. I varianten med dygnsmedeltemperatur står medeltemperatur under noll för frost och is, över noll för tö. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: det var tö den 2 februari. Utfall: våren började tidigt. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur; Stockholm, dygnets lägsta och högsta temperatur. Dropp från taket tolkas som tö, och tidig grönska som tidig vår enligt SMHI."@sv .
 
 dataset:own-test-feb-02
@@ -279,7 +279,7 @@ dataset:own-test-feb-02
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-02-main-csv ,
         dataset:own-test-feb-02-historiskt-csv ,
         dataset:own-test-feb-02-uppsala-dygnsmedel-csv ,
@@ -366,8 +366,8 @@ result:own-test-feb-02
         qudt:numericValue "5.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-02-historiskt
     a sosa:Observation , prov:Entity ;
@@ -398,8 +398,8 @@ result:own-test-feb-02-historiskt
         qudt:numericValue "5.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-02-uppsala-dygnsmedel
     a sosa:Observation , prov:Entity ;
@@ -428,8 +428,8 @@ result:own-test-feb-02-uppsala-dygnsmedel
         qudt:numericValue "12.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-02-juliansk
     a sosa:Observation , prov:Entity ;
@@ -458,8 +458,8 @@ result:own-test-feb-02-juliansk
         qudt:numericValue "20.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-03
     a sosa:Procedure , prov:Plan ;
@@ -480,7 +480,7 @@ dataset:own-test-feb-03
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-03-main-csv ,
         dataset:own-test-feb-03-historiskt-csv ,
         dataset:own-test-feb-03-juliansk-csv .
@@ -553,8 +553,8 @@ result:own-test-feb-03
         qudt:numericValue "8.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-03-historiskt
     a sosa:Observation , prov:Entity ;
@@ -587,8 +587,8 @@ result:own-test-feb-03-historiskt
         qudt:numericValue "9.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-03-juliansk
     a sosa:Observation , prov:Entity ;
@@ -617,8 +617,8 @@ result:own-test-feb-03-juliansk
         qudt:numericValue "6.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-03-period-early
     a sosa:Observation , prov:Entity ;
@@ -647,8 +647,8 @@ result:own-test-feb-03-period-early
         qudt:numericValue "21.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-03-period-late
     a sosa:Observation , prov:Entity ;
@@ -677,8 +677,8 @@ result:own-test-feb-03-period-late
         qudt:numericValue "8.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-04
     a sosa:Procedure , prov:Plan ;
@@ -699,7 +699,7 @@ dataset:own-test-feb-04
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-04-main-csv ,
         dataset:own-test-feb-04-historiskt-csv ,
         dataset:own-test-feb-04-varm-csv ,
@@ -786,8 +786,8 @@ result:own-test-feb-04
         qudt:numericValue "-5.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-04-historiskt
     a sosa:Observation , prov:Entity ;
@@ -820,8 +820,8 @@ result:own-test-feb-04-historiskt
         qudt:numericValue "-1.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-04-varm
     a sosa:Observation , prov:Entity ;
@@ -850,8 +850,8 @@ result:own-test-feb-04-varm
         qudt:numericValue "0.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-04-juliansk
     a sosa:Observation , prov:Entity ;
@@ -880,8 +880,8 @@ result:own-test-feb-04-juliansk
         qudt:numericValue "-2.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-04-period-early
     a sosa:Observation , prov:Entity ;
@@ -910,8 +910,8 @@ result:own-test-feb-04-period-early
         qudt:numericValue "-3.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-04-period-late
     a sosa:Observation , prov:Entity ;
@@ -940,14 +940,14 @@ result:own-test-feb-04-period-late
         qudt:numericValue "-5.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-08
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Mygg i februari, spara fodret"@sv ;
     rdfs:comment "Om februari är bland de varmaste blir mars–april oftare bland de kallaste än annars."@sv ;
-    dct:description "Vi har inga uppgifter om mygg. Mygg tolkas som en mild februari, och att spara fodret som en kall vår. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "Vi har inga uppgifter om mygg. Mygg tolkas som en mild februari, och att spara fodret som en kall vår. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: februari var bland de varmaste. Utfall: mars och april blev bland de kallaste. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur; Potsdam, dygnsmedeltemperatur. Vi har inga uppgifter om mygg. Mygg tolkas som en mild februari, och att spara fodret som en kall vår."@sv .
 
 dataset:own-test-feb-08
@@ -962,7 +962,7 @@ dataset:own-test-feb-08
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-08-main-csv ,
         dataset:own-test-feb-08-historiskt-csv ,
         dataset:own-test-feb-08-sen-var-csv ,
@@ -1049,8 +1049,8 @@ result:own-test-feb-08
         qudt:numericValue "-17.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-08-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1081,8 +1081,8 @@ result:own-test-feb-08-historiskt
         qudt:numericValue "-22.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-08-sen-var
     a sosa:Observation , prov:Entity ;
@@ -1111,8 +1111,8 @@ result:own-test-feb-08-sen-var
         qudt:numericValue "-36.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-08-juliansk
     a sosa:Observation , prov:Entity ;
@@ -1141,8 +1141,8 @@ result:own-test-feb-08-juliansk
         qudt:numericValue "-4.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-10
     a sosa:Procedure , prov:Plan ;
@@ -1165,7 +1165,7 @@ dataset:own-test-feb-10
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-10-main-csv ,
         dataset:own-test-feb-10-historiskt-csv ,
         dataset:own-test-feb-10-fyrtio-csv .
@@ -1238,8 +1238,8 @@ result:own-test-feb-10
         qudt:numericValue "22.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-10-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1270,8 +1270,8 @@ result:own-test-feb-10-historiskt
         qudt:numericValue "39.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-10-fyrtio
     a sosa:Observation , prov:Entity ;
@@ -1300,14 +1300,14 @@ result:own-test-feb-10-fyrtio
         qudt:numericValue "0.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-11
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Kall och torr februari, het augusti"@sv ;
     rdfs:comment "Om februari är både bland de kallaste och bland de torraste blir augusti oftare bland de varmaste än annars."@sv ;
-    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: februari var bland de kallaste och torraste. Utfall: augusti blev bland de varmaste. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur; Uppsala, dygnsnederbörd (station 97520); Potsdam, dygnsmedeltemperatur; Potsdam, dygnsnederbörd."@sv .
 
 dataset:own-test-feb-11
@@ -1324,7 +1324,7 @@ dataset:own-test-feb-11
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-11-main-csv ,
         dataset:own-test-feb-11-historiskt-csv ,
         dataset:own-test-feb-11-bara-kall-csv ,
@@ -1439,8 +1439,8 @@ result:own-test-feb-11
         qudt:numericValue "9.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-11-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1471,8 +1471,8 @@ result:own-test-feb-11-historiskt
         qudt:numericValue "11.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-11-bara-kall
     a sosa:Observation , prov:Entity ;
@@ -1501,8 +1501,8 @@ result:own-test-feb-11-bara-kall
         qudt:numericValue "-8.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-11-bara-torr
     a sosa:Observation , prov:Entity ;
@@ -1531,8 +1531,8 @@ result:own-test-feb-11-bara-torr
         qudt:numericValue "8.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-11-sommar
     a sosa:Observation , prov:Entity ;
@@ -1561,8 +1561,8 @@ result:own-test-feb-11-sommar
         qudt:numericValue "25.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-11-juliansk
     a sosa:Observation , prov:Entity ;
@@ -1591,14 +1591,14 @@ result:own-test-feb-11-juliansk
         qudt:numericValue "-13.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-14
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Våren är nära på Valentin"@sv ;
     rdfs:comment "Det är mer troligt än inte att våren har börjat senast den 14 mars, fyra veckor efter Valentin."@sv ;
-    dct:description "Nära tolkas som inom fyra veckor, och våren räknas enligt SMHI. För varje år räknade vi fram utfallet ur dygnsvärdena. Regn är minst 0,1 mm nederbörd på ett dygn. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Ordspråket har inget tecken. Vi räknar andelen år då våren hade börjat senast den 14 mars och jämför den med 50 procent, med ett exakt binomialtest. Intervallet är Wilsonintervallet för andelen minus det talet. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "Nära tolkas som inom fyra veckor, och våren räknas enligt SMHI. För varje år räknade vi fram utfallet ur dygnsvärdena. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Ordspråket har inget tecken. Vi räknar andelen år då våren hade börjat senast den 14 mars och jämför den med 50 procent, med ett exakt binomialtest. Intervallet är Wilsonintervallet för andelen minus det talet. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Utfall: våren hade börjat senast den 14 mars. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur; Potsdam, dygnsmedeltemperatur. Nära tolkas som inom fyra veckor, och våren räknas enligt SMHI."@sv .
 
 dataset:own-test-feb-14
@@ -1613,7 +1613,7 @@ dataset:own-test-feb-14
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-14-main-csv ,
         dataset:own-test-feb-14-historiskt-csv ,
         dataset:own-test-feb-14-sista-mars-csv .
@@ -1686,8 +1686,8 @@ result:own-test-feb-14
         qudt:numericValue "-8.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-14-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1718,8 +1718,8 @@ result:own-test-feb-14-historiskt
         qudt:numericValue "35.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-14-sista-mars
     a sosa:Observation , prov:Entity ;
@@ -1748,8 +1748,8 @@ result:own-test-feb-14-sista-mars
         qudt:numericValue "50.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-15
     a sosa:Procedure , prov:Plan ;
@@ -1770,7 +1770,7 @@ dataset:own-test-feb-15
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ,
         <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-15-main-csv ,
         dataset:own-test-feb-15-historiskt-csv ,
         dataset:own-test-feb-15-mild-csv ,
@@ -1871,8 +1871,8 @@ result:own-test-feb-15
         qudt:numericValue "13.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-15-historiskt
     a sosa:Observation , prov:Entity ;
@@ -1905,8 +1905,8 @@ result:own-test-feb-15-historiskt
         qudt:numericValue "22.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-15-mild
     a sosa:Observation , prov:Entity ;
@@ -1935,8 +1935,8 @@ result:own-test-feb-15-mild
         qudt:numericValue "16.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-15-regn
     a sosa:Observation , prov:Entity ;
@@ -1965,8 +1965,8 @@ result:own-test-feb-15-regn
         qudt:numericValue "-2.4"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-15-juliansk
     a sosa:Observation , prov:Entity ;
@@ -1995,8 +1995,8 @@ result:own-test-feb-15-juliansk
         qudt:numericValue "34.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-15-period-early
     a sosa:Observation , prov:Entity ;
@@ -2025,8 +2025,8 @@ result:own-test-feb-15-period-early
         qudt:numericValue "26.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-15-period-late
     a sosa:Observation , prov:Entity ;
@@ -2055,14 +2055,14 @@ result:own-test-feb-15-period-late
         qudt:numericValue "13.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-17
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Tö i början av februari, lång vår"@sv ;
     rdfs:comment "Om 1–10 februari är bland de varmaste blir våren oftare bland de längsta än annars."@sv ;
-    dct:description "Lång vår tolkas som många dagar från vårens början till sommarens, båda enligt SMHI. En mild februari kan i sig få våren att börja tidigt och därmed bli längre. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Sommaren börjar (SMHI) med det första av fem dygn i rad med medeltemperatur på minst 10,0 grader. Lång betyder bland den högsta tredjedelen. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "Lång vår tolkas som många dagar från vårens början till sommarens, båda enligt SMHI. En mild februari kan i sig få våren att börja tidigt och därmed bli längre. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Våren börjar (SMHI) med det första av sju dygn i rad med medeltemperatur över noll, tidigast 15 februari. Sommaren börjar (SMHI) med det första av fem dygn i rad med medeltemperatur på minst 10,0 grader. Lång betyder bland den högsta tredjedelen. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: 1–10 februari var bland de varmaste. Utfall: våren blev bland de längsta. Mätserier: Uppsala, stadskorrigerad dygnsmedeltemperatur. Lång vår tolkas som många dagar från vårens början till sommarens, båda enligt SMHI. En mild februari kan i sig få våren att börja tidigt och därmed bli längre."@sv .
 
 dataset:own-test-feb-17
@@ -2075,7 +2075,7 @@ dataset:own-test-feb-17
     :creditText "Källa: SMHI, Uppsalas temperaturserie (bearbetad av H. Bergström, Uppsala universitet; Bergström & Moberg 2002, Climatic Change 53:213–252). Licens CC BY 4.0."@sv ;
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/uppsala-temperature> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-17-main-csv ,
         dataset:own-test-feb-17-historiskt-csv ,
         dataset:own-test-feb-17-sen-sommar-csv ,
@@ -2162,8 +2162,8 @@ result:own-test-feb-17
         qudt:numericValue "5.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-17-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2196,8 +2196,8 @@ result:own-test-feb-17-historiskt
         qudt:numericValue "21.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-17-sen-sommar
     a sosa:Observation , prov:Entity ;
@@ -2226,8 +2226,8 @@ result:own-test-feb-17-sen-sommar
         qudt:numericValue "5.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-17-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2256,8 +2256,8 @@ result:own-test-feb-17-juliansk
         qudt:numericValue "21.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-17-period-early
     a sosa:Observation , prov:Entity ;
@@ -2286,8 +2286,8 @@ result:own-test-feb-17-period-early
         qudt:numericValue "24.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-17-period-late
     a sosa:Observation , prov:Entity ;
@@ -2316,14 +2316,14 @@ result:own-test-feb-17-period-late
         qudt:numericValue "5.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-24
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Regnig februari, strålande sommar"@sv ;
     rdfs:comment "Om februari är bland de blötaste blir sommaren (juni–augusti) oftare bland de torraste än annars."@sv ;
-    dct:description "En strålande sommar tolkas som en torr sommar. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Solig betyder många solskenstimmar. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "En strålande sommar tolkas som en torr sommar. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Solig betyder många solskenstimmar. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: februari var bland de blötaste. Utfall: sommaren blev bland de torraste. Mätserier: Uppsala, dygnsnederbörd (station 97520); Potsdam, dygnsnederbörd. En strålande sommar tolkas som en torr sommar."@sv .
 
 dataset:own-test-feb-24
@@ -2338,7 +2338,7 @@ dataset:own-test-feb-24
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/dwd-potsdam-daily> ,
         <https://example.org/vaderlore/dataset/uppsala-precipitation-97520> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-24-main-csv ,
         dataset:own-test-feb-24-historiskt-csv ,
         dataset:own-test-feb-24-varm-csv ,
@@ -2439,8 +2439,8 @@ result:own-test-feb-24
         qudt:numericValue "4.2"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-24-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2471,8 +2471,8 @@ result:own-test-feb-24-historiskt
         qudt:numericValue "-10.3"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-24-varm
     a sosa:Observation , prov:Entity ;
@@ -2501,8 +2501,8 @@ result:own-test-feb-24-varm
         qudt:numericValue "-9.9"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-24-sol
     a sosa:Observation , prov:Entity ;
@@ -2531,8 +2531,8 @@ result:own-test-feb-24-sol
         qudt:numericValue "-7.6"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-24-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2561,14 +2561,14 @@ result:own-test-feb-24-juliansk
         qudt:numericValue "-6.5"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 procedure:own-test-feb-25
     a sosa:Procedure , prov:Plan ;
     rdfs:label "Frost vid Mattias varar en månad"@sv ;
     rdfs:comment "Om den 24 februari är en frostdag får de följande 30 dagarna oftare bland de flesta frostdagarna."@sv ;
-    dct:description "Källan säger Matteus. Vi läser det som Mattias, den 24 februari. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Regn är minst 0,1 mm nederbörd på ett dygn. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
+    dct:description "Källan säger Matteus. Vi läser det som Mattias, den 24 februari. För varje år räknade vi fram tecknet och utfallet ur dygnsvärdena. Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de 30 omgivande åren, utan året självt. Frostdag (SMHI): dygnets lägsta temperatur är −0,1 grader eller kallare. Vi jämför hur ofta utfallet inträffade år med tecknet och år utan. Osäkerheten är ett 95-procentigt intervall för skillnaden (Newcombes metod), och p-värdet kommer från Fishers exakta test. Ett år där någon dag saknas lämnas utanför; inget fylls i. Varje ordspråk får två bedömningar: en för i dag (Sverige från 1961) och en historisk (alla år, där ordspråket sades). De 12 bedömningarna av varje slag korrigeras för att vi har gjort många test (Holms metod). Regeln bestämdes före räkningen. Stämmer: skillnaden är minst 10 procentenheter åt det håll ordspråket säger och håller efter korrektionen. Stämmer delvis: den går åt rätt håll men är mindre än så, eller håller bara före korrektionen. Stämmer inte: den går åt motsatt håll och håller efter korrektionen, eller intervallets övre gräns ligger under 15 procentenheter. Annars: Kan ej avgöras. Vi jämför också åren till och med 1900 med åren från 1961, när serien har minst 50 år i båda."@sv ;
     :operationalisation "Tecken: den 24 februari var en frostdag. Utfall: de följande 30 dagarna hade bland de flesta frostdagarna. Mätserier: Stockholm, dygnets lägsta och högsta temperatur; Mellersta England, dygnets lägsta temperatur (HadCET, från 1878). Källan säger Matteus. Vi läser det som Mattias, den 24 februari."@sv .
 
 dataset:own-test-feb-25
@@ -2584,7 +2584,7 @@ dataset:own-test-feb-25
     :processingNote "Bearbetad av Väderlore: värden per år för prövningens perioder, jämförda med de omgivande åren. Rådata är oförändrade."@sv ;
     prov:wasDerivedFrom <https://example.org/vaderlore/dataset/hadcet-daily-min> ,
         <https://example.org/vaderlore/dataset/stockholm-temperature-minmax> ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z ;
     dcat:distribution dataset:own-test-feb-25-main-csv ,
         dataset:own-test-feb-25-historiskt-csv ,
         dataset:own-test-feb-25-25-februari-csv ,
@@ -2671,8 +2671,8 @@ result:own-test-feb-25
         qudt:numericValue "36.0"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-25-historiskt
     a sosa:Observation , prov:Entity ;
@@ -2703,8 +2703,8 @@ result:own-test-feb-25-historiskt
         qudt:numericValue "28.7"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-25-25-februari
     a sosa:Observation , prov:Entity ;
@@ -2733,8 +2733,8 @@ result:own-test-feb-25-25-februari
         qudt:numericValue "32.8"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
 
 result:own-test-feb-25-juliansk
     a sosa:Observation , prov:Entity ;
@@ -2763,5 +2763,5 @@ result:own-test-feb-25-juliansk
         qudt:numericValue "31.1"^^xsd:decimal ;
         qudt:unit <http://qudt.org/vocab/unit/PERCENT>
     ] ;
-    sosa:resultTime "2027-01-01T20:28:05Z"^^xsd:dateTime ;
-    prov:wasGeneratedBy run:own-tests-february-20270101T202805Z .
+    sosa:resultTime "2027-01-01T23:32:27Z"^^xsd:dateTime ;
+    prov:wasGeneratedBy run:own-tests-february-20270101T233227Z .
