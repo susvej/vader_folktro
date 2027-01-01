@@ -472,7 +472,7 @@ def run_tests(definitions: dict, daily: dict) -> list[Run]:
         today = _subset(sweden, summarise, lambda y: y >= rules["today_from"], "main",
                         f"I dag: Sverige från {rules['today_from']}")
         origin = compute(test, definitions, daily, {}, test["country"], "historiskt", "")
-        place = PLACES[definitions["series"][origin.series[0]]["place"]]
+        place = _place(definitions, origin)
         origin.label = f"Historiskt: {place}, alla år"
         variants = [compute(test, definitions, daily, v, test["country"], v["id"], v["label"])
                     for v in test.get("variant", [])]
@@ -580,7 +580,8 @@ def uncertainty_text(result: Result, place: str, tests_run: int, variants: list[
 
 
 def _place(definitions: dict, result: Result) -> str:
-    return PLACES[definitions["series"][result.series[0]]["place"]]
+    """Every place the result's series are from, so a sign and an outcome apart are both named."""
+    return " och ".join(sorted({PLACES[definitions["series"][k]["place"]] for k in result.series}))
 
 
 def linked_texts(runs: list[Run], linked: list[dict]) -> dict[str, str]:
