@@ -18,3 +18,5 @@ year" means at least 360 days without a quality flag. Nothing has been imported.
 - Spain's SDATS (1850-2003) exists; no download was found.
 - Completeness was counted for TMIN and rain only, not TMAX or the daily mean.
 - Terms of use must be checked before any series is imported (NFR-LIC-02).
+
+Owner, 2027-01-01: for Poland, Potsdam from 1893 stands in; 1966 is too recent.

@@ -72,5 +72,5 @@ Verify: Open one tested February saying page and read what was tested, how often
 - Decision (2027-01-01): story approved by the builder.
 - Decision (2027-01-01): find series for France, Spain and Poland; candidates in _bmad-output/initiative-vaderlore-och-historia/research/own-tests/foreign-series-search.md.
 - Decision (2027-01-01): no Gemini unless it beats Claude alone, and then only after asking.
-- Open question: Poland has only a series from 1966; use it, or let Potsdam stand in as in January? Settled with the test sheet.
+- Decision (2027-01-01): for Polish sayings the historical verdict uses Potsdam from 1893; the Polish series from 1966 is too recent.
 - Check beyond the criteria (high risk): the builder reads every February saying page before it is deployed.

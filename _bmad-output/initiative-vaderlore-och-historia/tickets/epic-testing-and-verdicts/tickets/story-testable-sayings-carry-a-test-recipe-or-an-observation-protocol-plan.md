@@ -3,7 +3,7 @@ title: 'Testable sayings carry a test recipe or an observation protocol'
 type: feature
 ticket: '2'
 created: '2026-12-27'
-status: built
+status: done
 baseline_revision: '76d0d9f9d6ecffe9492204fd372de84fb0ebc9a1'
 route: full
 route_source: auto

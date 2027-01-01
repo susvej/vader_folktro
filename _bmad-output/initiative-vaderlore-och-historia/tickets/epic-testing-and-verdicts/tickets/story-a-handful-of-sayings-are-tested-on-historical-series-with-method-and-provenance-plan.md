@@ -3,7 +3,7 @@ title: 'A handful of sayings are tested on historical series, with method and pr
 type: feature
 ticket: '4'
 created: '2026-12-27'
-status: built
+status: done
 baseline_revision: '4b4cdec5dbb5aaca6eb891bbadffa7aca89701b8'
 route: full
 route_source: auto
