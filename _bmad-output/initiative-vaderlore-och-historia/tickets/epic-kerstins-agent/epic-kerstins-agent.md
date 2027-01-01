@@ -50,3 +50,4 @@ Kerstin talks with the agent as an expert colleague in Swedish, gets only source
 - Decision (2026-12-23): Epic only; stories wait for the gate.
 - Open question: OQ-02 — agent writes to a staging graph for review (proposed) or straight into the main graph. Owner: the builder.
 - Open question: OQ-04 — the LLM API budget. Owner: the builder.
+- Decision (2026-12-31): The builder wants a small trial before the gate: a NotebookLM notebook for Kerstin only, read-only, no record of corrections, at zero or a few dollars. Sources are made by tools/notebooklm_export.py. The full agent still waits for the gate.

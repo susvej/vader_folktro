@@ -10,3 +10,7 @@ dist/
 # Built site (vaderlore-site)
 site/
 .site-*/
+
+# Generated, rebuilt by their scripts
+drafts/notebooklm/
+_bmad-output/initiative-vaderlore-och-historia/research/modern-swedish/full-review.html
