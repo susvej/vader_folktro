@@ -24,6 +24,7 @@ every list is sorted (NFR-DUR-01).
 from __future__ import annotations
 
 import argparse
+import csv
 import re
 import shutil
 import sys
@@ -32,6 +33,7 @@ import time
 import tomllib
 from collections.abc import Iterable
 from dataclasses import dataclass
+from datetime import date, timedelta
 from html import escape
 from pathlib import Path
 from urllib.parse import quote
@@ -45,6 +47,8 @@ from vaderlore.check import check_graph, event_year
 from vaderlore import diary
 from vaderlore.weather_history import HistoryError, history_files
 from vaderlore.daynames import is_weekday
+from vaderlore.owntests import CSV_SUBDIR, csv_name
+from vaderlore.pipeline import DERIVED_SUBDIR
 from vaderlore.graph import (GRAPH_DIR, REPO_ROOT, LoadedGraph, child_motifs, contradicting_motifs, is_parent_motif, load, parent_motifs,
                              sharing_topic, variants_of, verdicts_of, vocab,
                              assessed_by_motif, assessed_mates)
@@ -60,6 +64,9 @@ SCRIPT_FILE = Path(__file__).with_name("today.js")
 FILTER_FILE = Path(__file__).with_name("filter.js")
 EVENTS_FILE = Path(__file__).with_name("events.js")
 WEATHER_FILE = Path(__file__).with_name("weather.js")
+# The plain wording of single tests' sections; see the file.
+WORDING_FILE = Path(__file__).with_name("test_wording.toml")
+WORDING = tomllib.loads(WORDING_FILE.read_text(encoding="utf-8"))
 # The site's logo, drawn for the site; the header, the footer and "Om sajten" show it.
 LOGO_FILE = Path(__file__).with_name("logo.png")
 # The pictures on the event pages (story 6.5), copied to bild/ in the built site.
@@ -160,6 +167,7 @@ WIDESPREAD_LABEL = "Spritt överallt, men stämmer inte"
 NO_OWN_TEST = "Vi har inte gjort något eget test; bedömningen bygger på andras arbete."
 LOW_TRUST_ONLY = "Bygger bara på källor med låg trovärdighet."
 # Shown with Ordagrant and Testbart on every tested saying (FR-TST-05).
+NOT_WORD_FOR_WORD_SHORT = "Ordspråk prövas inte ord för ord."
 NOT_WORD_FOR_WORD = ("Ordspråk prövas inte ord för ord. Vi skiljer på vad ordspråket säger ordagrant "
                      "och det testbara påstående som bedömningen gäller.")
 
@@ -249,6 +257,22 @@ def licence_html(iri: Node) -> str:
 def _swedish_order(name: str) -> str:
     """A sort key in Swedish alphabetical order: å, ä and ö after z."""
     return name.casefold().translate(str.maketrans("åäö", "{|}"))
+
+
+def share(k: int, n: int) -> str:
+    return f"{k} av {n} ({100 * k / n:.0f} %)" if n else "–"
+
+
+def measured_value(mean: float | None, measure: str) -> str:
+    """A mean from a yearly table, as a reader would say it."""
+    if mean is None:
+        return "–"
+    if measure == "deg":
+        return f"{mean:.1f} °C".replace(".", ",").replace("-", "−")
+    if measure == "date":  # a day number counted from 1 January, in a year that is not a leap year
+        day = date(2001, 1, 1) + timedelta(days=round(mean) - 1)
+        return f"{day.day} {MONTHS[day.month - 1]}"
+    return f"{mean:.0f} {'dagar' if measure == 'days' else measure}"
 
 
 def language_name(code: str) -> str:
@@ -709,10 +733,158 @@ class Site:
 
     # our own tests (FR-TST-07, NFR-RIG-01)
 
+    def wording(self, verdict: Node) -> dict | None:
+        """The plain wording of the test our verdict rests on, if it has one and the
+        verdicts are still the ones it was worded for."""
+        g, v = self.g, self.v
+        history = self.historical_of(verdict)
+        result = g.value(verdict, v.supportedBy)
+        if history is None or result is None:
+            return None
+        words = WORDING.get(str(g.value(result, v.testId)))
+        if words is None:
+            return None
+        for key, node in (("today", verdict), ("history", history)):
+            if str(g.value(node, v.hasVerdictValue)).rsplit("/", 1)[-1] != words[key]:
+                raise SiteError(f"{WORDING_FILE.name}: {g.value(result, v.testId)}: the verdict is no longer "
+                                f"the one the {key} summary was worded for")
+        return words
+
+    def yearly_table(self, result: Node) -> list[dict[str, str]]:
+        """The rows of the yearly table behind ``result``, for the years it covers."""
+        g, v = self.g, self.v
+        path = (REPO_ROOT / DERIVED_SUBDIR / CSV_SUBDIR
+                / csv_name(str(g.value(result, v.testId)), str(g.value(result, v.testVariant))))
+        begin, end = self.years(result)
+        with path.open(encoding="utf-8", newline="") as file:
+            return [r for r in csv.DictReader(file) if begin <= r["year"] <= end]
+
+    def years(self, result: Node) -> tuple[str, str]:
+        span = self.g.value(result, SOSA.phenomenonTime)
+        begin, end = (str(self.g.value(self.g.value(span, p), TIME.inXSDDate))[:4]
+                      for p in (TIME.hasBeginning, TIME.hasEnd))
+        return begin, end
+
+    def groups(self, result: Node) -> list[tuple[int, int, float | None]]:
+        """Per group compared: its size, how many had the outcome and the mean measured value
+        (``None`` when nothing was measured). A test with a sign: years with it and without.
+        A day against the days around it: the day, then the days around. A day against a fixed
+        share: that day only."""
+        rows = self.yearly_table(result)
+        if "dry" in rows[0]:
+            day = (len(rows), sum(int(r["dry"]) for r in rows), None)
+            around = sum(int(r["neighbours"]) for r in rows)
+            return [day] if not around else [day, (around, sum(int(r["dry_neighbours"]) for r in rows), None)]
+        out = []
+        for sign in ("1", "0"):
+            mine = [r for r in rows if r["sign"] == sign]
+            out.append((len(mine), sum(r["outcome"] == "1" for r in mine),
+                        sum(float(r["outcome_value"]) for r in mine) / len(mine) if mine else None))
+        return out
+
+    def plain_answer(self, verdict: Node, words: dict, place: str, summary: str, link: str,
+                     after: str = "", note: str = "") -> str:
+        g, v = self.g, self.v
+        result = g.value(verdict, v.supportedBy)
+        begin, end = self.years(result)
+        measured = words.get("measure")
+        rows = ""
+        for key, (n, k, mean) in zip(("with_sign", "without_sign"), self.groups(result)):
+            rows += (f'<tr><th scope="row">{e(words[key])}</th><td>{n}</td>'
+                     + (f"<td>{measured_value(mean, measured)}</td>" if measured else "")
+                     + f"<td>{share(k, n)}</td></tr>\n")
+        heads = (words["if_column"], words.get("number_column", "Antal år"),
+                 *((words["mean_column"],) if measured else ()), words["count_column"])
+        conditions = [text(c) for c in _swedish(g, verdict, v.hasCondition)]
+        return (f"<p><strong>Vår bedömning: {self.label(g.value(verdict, v.hasVerdictValue))}</strong></p>\n"
+                f'<p class="meta">{e(place)} {begin}–{end}</p>\n'
+                '<div class="table-scroll">\n<table>\n<thead><tr>'
+                + "".join(f'<th scope="col">{e(h)}</th>' for h in heads)
+                + f"</tr></thead>\n<tbody>\n{rows}</tbody>\n</table>\n</div>\n<p>{e(summary)}</p>\n"
+                + "".join(f"<p>{e(x)}</p>\n" for x in (note, after) if x)
+                + self.dl([("Villkor", self.ul(conditions) if conditions else ""),
+                           ("Granskning", self.review_status(verdict)), ("Vår prövning", link)]))
+
+    def side_note(self, verdict: Node, deciding: Node) -> str:
+        """When the deciding result shows nothing certain but another way of counting does,
+        the answer says so (owner, 2026-12-29)."""
+        g, v = self.g, self.v
+
+        def bounds(node: Node) -> tuple[float, float]:
+            return tuple(float(g.value(node, p).toPython()) for p in (v.intervalLow, v.intervalHigh))
+
+        result = g.value(deciding, v.supportedBy)
+        low, high = bounds(result)
+        if not low <= 0 <= high:
+            return ""
+        others = [bounds(n) for n in g.subjects(v.testId, g.value(g.value(verdict, v.supportedBy), v.testId))
+                  if str(g.value(n, v.testVariant)) not in ("main", "historiskt")
+                  and not str(g.value(n, v.testVariant)).startswith("period-")]
+        found = [words for words, clear in (("ett samband", any(lo > 0 for lo, _ in others)),
+                                            ("ett samband åt motsatt håll mot vad ordspråket säger",
+                                             any(hi < 0 for _, hi in others))) if clear]
+        if not found:
+            return ""
+        return (f"Räknar man på andra sätt syns {' och '.join(found)}, se ”Andra sätt att räkna”. "
+                "Det avgör inte bedömningen.")
+
+    def plain_sides(self, verdict: Node, words: dict) -> str:
+        """The other ways of counting, each as one sentence and what it shows."""
+        g, v = self.g, self.v
+        test = g.value(g.value(verdict, v.supportedBy), v.testId)
+        out = []
+        for node in sorted(g.subjects(v.testId, test), key=lambda n: str(g.value(n, v.testVariant))):
+            variant = str(g.value(node, v.testVariant))
+            if variant in ("main", "historiskt") or variant.startswith("period-"):
+                continue
+            counts = [f"{k} av {n} {'gånger' if 'number_column' in words else 'år'} ({100 * k / n:.0f} %)"
+                      for n, k, _ in self.groups(node)]
+            sentence = words["sides"][variant].format(**dict(zip(("with", "without"), counts)))
+            low, high = (float(g.value(node, p).toPython()) for p in (v.intervalLow, v.intervalHigh))
+            above, below, neither = (
+                ("Tydligt oftare än vartannat år.", "Tydligt mer sällan än vartannat år.",
+                 "Inte tydligt skilt från vartannat år.") if "without_sign" not in words else
+                ("Här syns ett samband.", "Här syns ett samband åt motsatt håll.", "Inget säkert samband."))
+            shows = above if low > 0 else below if high < 0 else neither
+            begin, end = self.years(node)
+            name = label(g, node).split(": ", 1)[-1]
+            out.append(f"<strong>{e(name)}</strong> ({begin}–{end}): {e(sentence)} {shows}")
+        if not out:
+            return ""
+        intro = ("Andra val vi kunde ha gjort. De avgör inte bedömningen, och för dem har vi inte tagit hänsyn "
+                 "till att vi har gjort många test.")
+        return f"<p>{intro}</p>\n" + self.ul(out)
+
+    def plain_sections(self, verdict: Node, words: dict, on_test_page: bool) -> str:
+        """``tested_sections`` in the plain wording."""
+        g, v = self.g, self.v
+        history = self.historical_of(verdict)
+        saying = g.value(None, v.hasTruthVerdict, verdict)
+        literal = " ".join(text(x) for x in _swedish(g, saying, v.literalClaim))
+        question = (e(words["question"]) if "question" in words else
+                    f"<strong>OM</strong> {e(words['if'])} → <strong>BLIR DÅ</strong> {e(words['if_then'])}?")
+        how = (f'<p class="not-literal" id="ordagrant">{e(NOT_WORD_FOR_WORD_SHORT)}</p>\n'
+               f"<p><strong>Ordspråket säger:</strong> {literal}</p>\n"
+               f"<p><strong>Det vi kunde pröva:</strong><br>\n{question}</p>\n"
+               f"<p>{' '.join(x for x in (words.get('proxy'), words['why']) if x)}</p>\n")
+        link = "" if on_test_page else self.test_link(verdict)
+        past = words["place_history"]
+        sides = self.plain_sides(verdict, words)
+        return (self.section("Så prövade vi ordspråket", how)
+                + self.section("Stämmer det i dag i Sverige?",
+                               self.plain_answer(verdict, words, words["place"], words["today_summary"], link,
+                                                 words.get("after", ""), self.side_note(verdict, verdict)))
+                + self.section(f"Stämde det historiskt i {COUNTRY_OF.get(past, past)}?",
+                               self.plain_answer(history, words, past, words["history_summary"], link,
+                                                 note=self.side_note(verdict, history)))
+                + (self.section("Andra sätt att räkna", sides) if sides else ""))
+
     def tested_sections(self, verdict: Node, on_test_page: bool = False) -> str:
         """For a saying tested with two verdicts: how it was made measurable, whether it holds
         today and whether it held historically, and the other ways of counting (story 4.7)."""
         g, v = self.g, self.v
+        if words := self.wording(verdict):
+            return self.plain_sections(verdict, words, on_test_page)
         history = self.historical_of(verdict)
         result = g.value(verdict, v.supportedBy)
         test, procedure = g.value(result, v.testId), g.value(result, SOSA.usedProcedure)
@@ -898,14 +1070,26 @@ class Site:
             ("Villkor", self.ul([text(c) for c in _swedish(g, verdict, v.hasCondition)])),
         ])
         definitions = "tests-january.toml" if test.startswith("jan-") else "tests.toml"
+        method = "".join(f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description))
+        results = self.section("Resultat", self.test_results(test))
+        if words := self.wording(verdict):
+            statistics = "".join(
+                f"<p>{text(c)}</p>\n" for x in (verdict, self.historical_of(verdict))
+                for c in _swedish(g, x, v.hasTruthComment))
+            method, results = (
+                "".join(f"<p>{p}</p>\n" for p in (
+                    *words["method"],
+                    WORDING["rules"]["compare" if "number_column" in words else
+                                     "share" if "without_sign" not in words else "if"])),
+                self.section("För den som vill ha statistiken",
+                             statistics + method + self.test_results(test)))
         body = (f"<h1>Vår prövning: {e(title)}</h1>\n"
                 + self.our_heading(verdict, self.label(value))
                 + (f"<p>Ordspråket: {self.link(saying)}</p>\n" + self.tested_sections(verdict, on_test_page=True)
                    if self.historical_of(verdict) is not None
                    else verdict_rows + self.section("Vad vi prövade", self.claims(saying)))
-                + self.section("Metod", "".join(
-                    f"<p>{text(d)}</p>\n" for d in _swedish(g, procedure, DCTERMS.description)))
-                + self.section("Resultat", self.test_results(test))
+                + self.section("Metod", method)
+                + results
                 + self.section("Data", self.test_data(result))
                 + self.section("Skript", self.dl([
                     ("Version", external_link(URIRef(f"{repo}/blob/{commit}/src/vaderlore/owntests.py"),
@@ -1044,9 +1228,10 @@ class Site:
         externals = sorted((d for d in g.objects(ours, PROV.wasDerivedFrom) if (d, RDF.type, v.Verdict) in g),
                            key=self._verdict_order)
         sources = {s for d in externals for s in g.objects(d, v.verdictSource)}
+        words = self.wording(ours)
         which = ("Det är det här ordspråket vi har bedömt." if saying == tested
                  else f"Märkningen bygger på vår bedömning av en annan variant: {self.link(tested)}.")
-        out = f"<p>{which}</p>\n" + self.dl([
+        out = f"<p>{which}</p>\n" + self.dl([("I korthet", e(words["today_summary"]))] if words else [
             ("Testbart", " ".join(text(x) for x in _swedish(g, tested, v.testableClaim))),
             ("Vår analys", " ".join(text(c) for c in _swedish(g, ours, v.hasTruthComment))),
             ("Osäkerhet", " ".join(text(u) for u in _swedish(g, ours, v.uncertainty))),
@@ -1375,8 +1560,12 @@ class Site:
             value_html = self.label(value) if value is not None else "Bedömning"
             conditions = [("Villkor", " ".join(text(c) for c in _swedish(g, verdict, v.hasCondition)))]
             if self.is_ours(verdict):
+                words = self.wording(verdict)
+                doubt = (("I korthet", e(" ".join(x for x in (words["today_summary"], words.get("proxy")) if x)))
+                          if words else
+                         ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))))
                 lines.append(self.our_heading(verdict, value_html) + self.dl(conditions + [
-                    ("Osäkerhet", " ".join(text(u) for u in _swedish(g, verdict, v.uncertainty))),
+                    doubt,
                     ("Granskning", self.review_status(verdict)),
                 ]))
             else:
@@ -1387,7 +1576,8 @@ class Site:
                              + self.dl(conditions + [("Källans trovärdighet", self.label(tier) if tier is not None else "")])
                              + "".join(self.source_html(s) for s in sources))
         claims = _swedish(g, saying, v.literalClaim) + _swedish(g, saying, v.testableClaim)
-        link = (f'<a href="{href}#ordagrant">Ordagrant och Testbart</a>' if claims
+        plain = any(self.is_ours(x) and self.wording(x) for x in verdicts)
+        link = (f'<a href="{href}#ordagrant">{"Så prövade vi" if plain else "Ordagrant och Testbart"}</a>' if claims
                 else f'<a href="{href}">Mer om ordspråket och källan</a>')
         return "".join(lines) + f"<p>{link}</p>\n"
 

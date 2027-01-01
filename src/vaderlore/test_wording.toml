@@ -1,0 +1,404 @@
+# The plain-Swedish wording of a test's sections (owner, 2027-01-01). One table per test id;
+# a test without one keeps the general layout. The counts and averages are read from the
+# test's yearly tables at build time, never written here. `today` and `history` are the
+# verdicts the summaries were worded for: the build stops if a verdict no longer matches.
+# Worded by Claude after the results, not reviewed by a person.
+
+[rules]
+"if" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> det ordspråket lovar händer minst 10 fler gånger av hundra efter tecknet i OM-ledet än annars, och det kan knappast vara slumpen. <strong>Stämmer delvis:</strong> det går åt rätt håll, men skillnaden är mindre eller kan bero på att vi prövat många ordspråk. <strong>Stämmer inte:</strong> det går tydligt åt andra hållet, eller så kan vi utesluta en ökning på 15 av hundra eller mer. <strong>Annars:</strong> kan ej avgöras."
+"compare" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> det är uppehåll på själva dagen minst 10 gånger av hundra oftare än dagarna omkring, och det kan knappast vara slumpen. <strong>Stämmer inte:</strong> det går tydligt åt andra hållet, eller så kan vi utesluta en skillnad på 15 av hundra eller mer. <strong>Annars:</strong> stämmer delvis eller kan ej avgöras."
+"share" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> det är frost minst 60 år av hundra, och det kan knappast vara slumpen att det är mer än vartannat år. <strong>Stämmer inte:</strong> det är tydligt mer sällan än vartannat år, eller så kan vi utesluta att det händer 65 år av hundra. <strong>Annars:</strong> stämmer delvis eller kan ej avgöras."
+
+[jan-01]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "det regnar 1 och 2 januari"
+"if_then" = "augusti och september samma år regnigare"
+"proxy" = "Vi har inga mätningar av hur skörden gick, så vi mäter regnet under skördetiden."
+"why" = "<strong>Ovanligt mycket regn</strong> betyder att augusti och september tillsammans hörde till den blötaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: vädret 1 och 2 januari"
+"with_sign" = "Regn båda dagarna"
+"without_sign" = "Minst en av dagarna uppehåll"
+"mean_column" = "DÅ: regn i augusti–september, medel per år"
+"measure" = "mm"
+"count_column" = "DÅ: år med ovanligt mycket regn i augusti–september"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Ovanligt mycket regn blev det ungefär lika ofta vare sig nyåret var regnigt eller inte. Med så få år kan vi ändå inte utesluta ett samband som vi inte ser."
+"history" = "kan-ej-avgoras"
+"history_summary" = "Efter ett regnigt nyår blev det ovanligt regnigt i augusti–september lite oftare, men skillnaden är så liten att den kan vara en slump."
+"method" = ["Först tittade vi på 1 och 2 januari: regnade det båda dagarna? Som regn räknar vi minst 0,1 mm på ett dygn.", "Sedan lade vi ihop allt regn i augusti och september samma år."]
+
+[jan-01.sides]
+"juliansk" = "Efter regn båda dagarna blev sensommaren ovanligt regnig {with}, annars {without}."
+
+[jan-02]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "det regnar den 2 januari"
+"if_then" = "september samma år regnigare"
+"proxy" = "Ordspråket talar om mulet eller klart väder. Vi har inga uppgifter om moln, så vi tittar på regn."
+"why" = "<strong>Ovanligt mycket regn</strong> betyder att september hörde till den blötaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: vädret den 2 januari"
+"with_sign" = "Regn"
+"without_sign" = "Uppehåll"
+"mean_column" = "DÅ: regn i september, medel per år"
+"measure" = "mm"
+"count_column" = "DÅ: år med ovanligt mycket regn i september"
+"today" = "stammer-inte"
+"today_summary" = "Efter regn den 2 januari blev september inte oftare ovanligt regnig, snarare tvärtom. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "kan-ej-avgoras"
+"history_summary" = "I Potsdam blev september oftare ovanligt regnig efter regn den 2 januari, men skillnaden kan vara en slump."
+"method" = ["Först tittade vi på den 2 januari: regnade det? Som regn räknar vi minst 0,1 mm på ett dygn.", "Sedan lade vi ihop allt regn i september samma år."]
+
+[jan-02.sides]
+"torr" = "Efter uppehåll den 2 januari blev september ovanligt torr {with}, annars {without}."
+"juliansk" = "Efter regn på det datumet blev september ovanligt regnig {with}, annars {without}."
+
+[jan-04]
+"place" = "Uppsala"
+"place_history" = "mellersta England"
+"if" = "den 4 januari är ovanligt varm"
+"if_then" = "november samma år också ovanligt varm"
+"proxy" = "Vi läser ”novembers art” som att november får samma slags väder, och jämför temperaturen."
+"why" = "<strong>Ovanligt varm</strong> betyder att det hörde till den varmaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 4 januari"
+"with_sign" = "Ovanligt varm"
+"without_sign" = "Inte ovanligt varm"
+"mean_column" = "DÅ: temperatur i november, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt varm november"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en varm 4 januari blev november oftare varm, men åren är få och skillnaden kan vara en slump."
+"history" = "stammer-inte"
+"history_summary" = "I England blev november inte oftare varm efter en varm 4 januari, snarare tvärtom."
+"method" = ["Först tittade vi på temperaturen den 4 januari: var den ovanligt hög?", "Sedan räknade vi ut medeltemperaturen för november samma år."]
+
+[jan-04.sides]
+"kall" = "Efter en ovanligt kall 4 januari blev november ovanligt kall {with}, annars {without}."
+"regn" = "Efter regn den 4 januari blev november ovanligt regnig {with}, annars {without}."
+"juliansk" = "Efter en varm dag på det datumet blev november ovanligt varm {with}, annars {without}."
+
+[jan-06]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "det har kommit ovanligt mycket snö före trettondagen"
+"if_then" = "resten av vintern också ovanligt snörik"
+"proxy" = "Vi har inga uppgifter om snödjup. Som snö räknar vi nederbörd de dygn då det var kallare än noll grader."
+"why" = "<strong>Ovanligt mycket snö</strong> betyder att mängden hörde till den största tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: snön 1 december–5 januari"
+"with_sign" = "Ovanligt mycket"
+"without_sign" = "Inte ovanligt mycket"
+"mean_column" = "DÅ: snö 6 januari–31 mars, medel per år (smält till vatten)"
+"measure" = "mm"
+"count_column" = "DÅ: år med ovanligt mycket snö 6 januari–31 mars"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Ovanligt mycket snö kom ungefär lika ofta vare sig förvintern var snörik eller inte. Med så få år kan vi ändå inte utesluta ett samband."
+"history" = "kan-ej-avgoras"
+"history_summary" = "Efter en snörik förvinter blev resten av vintern oftare snörik, men skillnaden kan vara en slump."
+"method" = ["Först lade vi ihop snön från 1 december till 5 januari.", "Sedan lade vi ihop snön från 6 januari till 31 mars."]
+
+[jan-06.sides]
+"juliansk" = "Efter en snörik förvinter blev resten av vintern ovanligt snörik {with}, annars {without}."
+
+[jan-08]
+"place" = "Uppsala"
+"place_history" = "mellersta England"
+"if" = "den 8 januari är ovanligt varm"
+"if_then" = "maj och juni samma år också ovanligt varma"
+"proxy" = "Ordspråket skiljer på förmiddag och eftermiddag. Vi har bara ett värde per dygn, så vi prövar hela dagen mot maj och juni tillsammans."
+"why" = "<strong>Ovanligt varm</strong> betyder att det hörde till den varmaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 8 januari"
+"with_sign" = "Ovanligt varm"
+"without_sign" = "Inte ovanligt varm"
+"mean_column" = "DÅ: temperatur i maj–juni, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt varm maj–juni"
+"today" = "stammer-inte"
+"today_summary" = "Efter en varm 8 januari blev försommaren mer sällan varm, tvärtemot ordspråket. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "I England blev försommaren ungefär lika ofta varm vare sig den 8 januari var varm eller inte."
+"method" = ["Först tittade vi på temperaturen den 8 januari: var den ovanligt hög?", "Sedan räknade vi ut medeltemperaturen för maj och juni samma år."]
+
+[jan-08.sides]
+"kall" = "Efter en ovanligt kall 8 januari blev maj–juni ovanligt kalla {with}, annars {without}."
+"regn" = "Efter regn den 8 januari blev maj–juni ovanligt regniga {with}, annars {without}."
+"juliansk" = "Efter en varm dag på det datumet blev maj–juni ovanligt varma {with}, annars {without}."
+
+[jan-11]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "årets första nymåne kommer med ovanligt varmt väder"
+"if_then" = "de tre följande nymånarna också ovanligt varma"
+"proxy" = "Vi prövar temperaturen på själva dagen för nymåne."
+"why" = "<strong>Ovanligt varm</strong> betyder att det hörde till den varmaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: januaris första nymånedag"
+"with_sign" = "Ovanligt varm"
+"without_sign" = "Inte ovanligt varm"
+"mean_column" = "DÅ: temperatur de tre följande nymånedagarna, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år då de var ovanligt varma"
+"today" = "stammer-inte"
+"today_summary" = "Efter en varm nymånedag blev de tre följande mer sällan varma, tvärtemot ordspråket. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "De tre följande nymånedagarna blev ungefär lika ofta varma vare sig den första var varm eller inte."
+"method" = ["Först räknade vi ut när januaris första nymåne inföll och tittade på temperaturen den dagen.", "Sedan räknade vi ut medeltemperaturen de tre följande nymånedagarna."]
+
+[jan-11.sides]
+"kall" = "Efter en ovanligt kall nymånedag blev de tre följande ovanligt kalla {with}, annars {without}."
+"regn" = "Efter regn vid nymånen regnade det vid minst två av de tre följande {with}, annars {without}."
+
+[jan-13]
+"place" = "Stockholm"
+"place_history" = "Stockholm"
+"if" = "det är isdagar hela tiden från Knut (13 januari) till Kyndelsmäss"
+"if_then" = "vårens sista frost ovanligt sen"
+"proxy" = "En isdag är en dag då det aldrig blir plusgrader."
+"why" = "<strong>Ovanligt sen</strong> betyder att den sista frosten hörde till den senaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: 13 januari–1 februari"
+"with_sign" = "Isdag alla dagar"
+"without_sign" = "Tö minst en dag"
+"mean_column" = "DÅ: vårens sista frost, medeldatum"
+"measure" = "date"
+"count_column" = "DÅ: år med ovanligt sen sista frost"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Det går inte att säga något: bara ett enda år sedan 1961 har haft isdag alla dagarna."
+"history" = "kan-ej-avgoras"
+"history_summary" = "Bara tre år har haft isdag alla dagarna. Det är alldeles för få för att säga något."
+"method" = ["Först tittade vi på varje dag från 13 januari till 1 februari: var alla isdagar?", "Sedan letade vi upp vårens sista frostdag samma år."]
+
+[jan-13.sides]
+"uppsala-dygnsmedel" = "Mätt med dygnets medeltemperatur kom den sista frosten ovanligt sent {with} efter en sådan köldperiod, annars {without}."
+"juliansk" = "Den sista frosten kom ovanligt sent {with} efter en sådan köldperiod, annars {without}."
+
+[jan-15]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "den 15 januari är ovanligt varm"
+"if_then" = "februari och mars ovanligt kalla"
+"proxy" = "Vi har inga uppgifter om mygg. Mygg i januari tolkar vi som en mild dag."
+"why" = "<strong>Ovanligt varm</strong> eller <strong>kall</strong> betyder att det hörde till den varmaste eller kallaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 15 januari"
+"with_sign" = "Ovanligt varm"
+"without_sign" = "Inte ovanligt varm"
+"mean_column" = "DÅ: temperatur i februari–mars, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt kall februari–mars"
+"today" = "stammer-inte"
+"today_summary" = "Det gick tvärtom: efter en mild 15 januari blev februari och mars mycket mer sällan kalla. Det är knappast en slump."
+"history" = "kan-ej-avgoras"
+"history_summary" = "I Potsdam blev februari och mars ungefär lika ofta kalla vare sig den 15 januari var mild eller inte."
+"after" = "Det här är första delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari)."
+"method" = ["Först tittade vi på temperaturen den 15 januari: var den ovanligt hög?", "Sedan räknade vi ut medeltemperaturen för februari och mars samma år."]
+
+[jan-15.sides]
+"juliansk" = "Efter en mild dag på det datumet blev februari–mars ovanligt kalla {with}, annars {without}."
+
+[jan-16]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "januari är ovanligt varm"
+"if_then" = "våren ovanligt sen"
+"proxy" = "Vi har inga uppgifter om mullvadar. Mullhögar i januari tolkar vi som en mild januari."
+"why" = "Våren börjar, enligt SMHI, med sju dygn i rad med plusgrader i medeltal. <strong>Ovanligt sen</strong> betyder att den hörde till den senaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: januari"
+"with_sign" = "Ovanligt varm"
+"without_sign" = "Inte ovanligt varm"
+"mean_column" = "DÅ: vårens början, medeldatum"
+"measure" = "date"
+"count_column" = "DÅ: år med ovanligt sen vår"
+"today" = "stammer-inte"
+"today_summary" = "Efter en mild januari började våren mer sällan sent, tvärtemot ordspråket. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "Inte heller i Potsdam började våren oftare sent efter en mild januari."
+"after" = "Andra delen av tre om tron att en mild vinter måste betalas tillbaka (15, 16 och 17 januari). Inte heller här kommer någon återbetalning."
+"method" = ["Först räknade vi ut medeltemperaturen för hela januari.", "Sedan letade vi upp dagen då våren började samma år."]
+
+[jan-17]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "januari är ovanligt varm"
+"if_then" = "den kallaste dagen i februari–mars ovanligt kall"
+"proxy" = "Vi har inga uppgifter om åska. Ordspråket förklarar självt att det gäller värme."
+"why" = "<strong>Ovanligt varm</strong> eller <strong>kall</strong> betyder att det hörde till den varmaste eller kallaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: januari"
+"with_sign" = "Ovanligt varm"
+"without_sign" = "Inte ovanligt varm"
+"mean_column" = "DÅ: kallaste dygnet i februari–mars, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år då det var ovanligt kallt"
+"today" = "stammer-inte"
+"today_summary" = "Det gick tvärtom: efter en mild januari kom den stränga kölden mer sällan. Eftersom vi har prövat många ordspråk kan så stor skillnad ändå uppstå av en slump."
+"history" = "stammer-inte"
+"history_summary" = "Även i Potsdam kom den stränga kölden mer sällan efter en mild januari."
+"after" = "Tredje delen, och summan: inget av de tre januariorden får stöd för att en mild vinter betalas tillbaka. I Sverige sedan 1961 pekar alla tre åt motsatt håll, alltså att kölden kom mer sällan efter mildvädret. I Potsdam sedan 1893 pekar de två orden om hela januari åt samma håll, medan en enskild mild 15 januari varken gjorde till eller från."
+"method" = ["Först räknade vi ut medeltemperaturen för hela januari.", "Sedan letade vi upp det kallaste dygnet i februari och mars samma år."]
+
+[jan-18]
+"place" = "Stockholm"
+"place_history" = "Stockholm"
+"if" = "det är frost på Petri stol (22 februari)"
+"if_then" = "de följande 40 dagarna ovanligt isiga"
+"proxy" = "En isdag är en dag då det aldrig blir plusgrader. Petri stol har firats både 18 januari och 22 februari. Vi prövade först 18 januari, där vår källa har versen, och fann inget säkert samband. Därför prövar vi 22 februari, den äldst belagda dagen."
+"why" = "<strong>Ovanligt många isdagar</strong> betyder att antalet hörde till den största tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 22 februari"
+"with_sign" = "Frost"
+"without_sign" = "Ingen frost"
+"mean_column" = "DÅ: isdagar de följande 40 dagarna, medel"
+"measure" = "days"
+"count_column" = "DÅ: år med ovanligt många isdagar"
+"today" = "stammer-delvis"
+"today_summary" = "Efter frost på Petri stol blev de följande veckorna oftare isiga. Åren utan frost är dock få, och eftersom vi prövat många ordspråk kan det ändå vara en slump."
+"history" = "stammer"
+"history_summary" = "Efter frost på Petri stol blev de följande veckorna klart oftare isiga, och det är knappast en slump."
+"method" = ["Först tittade vi på den 22 februari: var det frost?", "Sedan räknade vi isdagarna de följande 40 dagarna."]
+
+[jan-18.sides]
+"18-januari" = "Efter frost den 18 januari blev de följande 40 dagarna ovanligt isiga {with}, annars {without}."
+"uppsala-dygnsmedel" = "Mätt med dygnets medeltemperatur blev det ovanligt isigt {with} efter frost, annars {without}."
+"juliansk" = "Efter frost på det datumet blev det ovanligt isigt {with}, annars {without}."
+
+[jan-18-priska]
+"place" = "Stockholm"
+"place_history" = "Potsdam"
+"question" = "Är det oftare än vartannat år frost natten före eller efter den 18 januari?"
+"proxy" = "Ordspråket talar om sträng kyla. Vi prövar bara om det är frost. Vi har ingen polsk mätserie, så för äldre tid får Potsdam stå för Polen."
+"why" = "Det finns inget ”OM” här: ordspråket säger bara hur vädret brukar vara den dagen."
+"if_column" = "Vad vi räknade"
+"with_sign" = "Frost natten före eller efter den 18 januari"
+"count_column" = "År med frost"
+"today" = "stammer"
+"today_summary" = "Det var frost betydligt oftare än vartannat år. Det säger mer om att januari är kall än om just Priskadagen."
+"history" = "stammer"
+"history_summary" = "Även i Potsdam var det frost betydligt oftare än vartannat år."
+"method" = ["För varje år tittade vi om det var frost natten före eller efter den 18 januari.", "Sedan räknade vi hur stor andel av åren det hände."]
+
+[jan-18-priska.sides]
+"uppsala-dygnsmedel" = "Mätt med dygnets medeltemperatur var det frost {with}."
+"juliansk" = "Elva dagar senare var det frost {with}."
+
+[jan-19]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"question" = "Är det oftare uppehåll den 19 januari (Hindriksmässan) än dagarna omkring?"
+"proxy" = "Vackert väder prövar vi som uppehåll. Vi har inga uppgifter om sol."
+"why" = "Det finns inget ”OM” här: ordspråket säger bara att den dagen brukar ha vackert väder."
+"if_column" = "Dagar"
+"with_sign" = "19 januari"
+"without_sign" = "16–18 och 20–22 januari"
+"count_column" = "Dagar med uppehåll"
+"number_column" = "Antal dagar"
+"today" = "stammer-inte"
+"today_summary" = "Den 19 januari var det inte oftare uppehåll än dagarna omkring, snarare mer sällan."
+"history" = "stammer-inte"
+"history_summary" = "Inte heller sett över hela mätserien var det oftare uppehåll den 19 januari."
+"method" = ["För varje år tittade vi om det var uppehåll den 19 januari.", "Sedan gjorde vi samma sak för 16, 17, 18, 20, 21 och 22 januari."]
+
+[jan-19.sides]
+"juliansk" = "Elva dagar senare var det uppehåll på själva dagen {with}, dagarna omkring {without}."
+
+[jan-22]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "den 22 januari (Vincentius) är ovanligt kall"
+"if_then" = "den 10 augusti (Lars) ovanligt varm"
+"why" = "<strong>Ovanligt kall</strong> eller <strong>varm</strong> betyder att det hörde till den kallaste eller varmaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 22 januari"
+"with_sign" = "Ovanligt kall"
+"without_sign" = "Inte ovanligt kall"
+"mean_column" = "DÅ: temperatur den 10 augusti, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt varm 10 augusti"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en kall 22 januari blev den 10 augusti ungefär lika ofta varm som annars. Med så få år kan vi inte utesluta ett samband."
+"history" = "kan-ej-avgoras"
+"history_summary" = "I Potsdam blev den 10 augusti lite oftare varm efter en kall 22 januari, men skillnaden kan vara en slump."
+"method" = ["Först tittade vi på temperaturen den 22 januari: var den ovanligt låg?", "Sedan tittade vi på temperaturen den 10 augusti samma år."]
+
+[jan-22.sides]
+"juliansk" = "Efter en kall dag på det datumet blev motsvarande augustidag ovanligt varm {with}, annars {without}."
+
+[jan-25]
+"place" = "Stockholm"
+"place_history" = "Potsdam"
+"if" = "det är frost den 17 januari (Antonius bygger bron)"
+"if_then" = "det tö den 25 januari (Paulus bryter den)"
+"why" = "<strong>Tö</strong> betyder att temperaturen någon gång under dygnet nådde noll grader eller mer."
+"if_column" = "OM: den 17 januari"
+"with_sign" = "Frost"
+"without_sign" = "Ingen frost"
+"count_column" = "DÅ: år med tö den 25 januari"
+"today" = "stammer-inte"
+"today_summary" = "Efter frost den 17 januari var det inte oftare tö den 25, snarare mer sällan. Skillnaden kan vara en slump."
+"history" = "kan-ej-avgoras"
+"history_summary" = "I Potsdam var det tö den 25 januari ungefär lika ofta vare sig det var frost den 17 eller inte."
+"method" = ["Först tittade vi på den 17 januari: var det frost?", "Sedan tittade vi på den 25 januari: var det tö?"]
+
+[jan-25.sides]
+"uppsala-dygnsmedel" = "Mätt med dygnets medeltemperatur var det tö {with} efter frost, annars {without}."
+"juliansk" = "Med datumen elva dagar senare var det tö {with} efter frost, annars {without}."
+
+[jan-26]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "den 26 januari (Polykarpus) är ovanligt kall"
+"if_then" = "sommaren samma år ovanligt varm"
+"why" = "<strong>Ovanligt kall</strong> eller <strong>varm</strong> betyder att det hörde till den kallaste eller varmaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 26 januari"
+"with_sign" = "Ovanligt kall"
+"without_sign" = "Inte ovanligt kall"
+"mean_column" = "DÅ: temperatur juni–augusti, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt varm sommar"
+"today" = "stammer-inte"
+"today_summary" = "Efter en kall 26 januari blev sommaren mer sällan varm, tvärtemot ordspråket. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "Sommaren blev ungefär lika ofta varm vare sig den 26 januari var kall eller inte."
+"method" = ["Först tittade vi på temperaturen den 26 januari: var den ovanligt låg?", "Sedan räknade vi ut medeltemperaturen för juni, juli och augusti samma år."]
+
+[jan-26.sides]
+"mild-och-vat" = "Efter en mild och regnig 26 januari blev sommaren både kall och torr {with}, annars {without}."
+"juliansk" = "Efter en kall dag på det datumet blev sommaren ovanligt varm {with}, annars {without}."
+
+[jan-28]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "den 28 januari (Karl) är ovanligt kall"
+"if_then" = "de följande sju veckorna också ovanligt kalla"
+"why" = "<strong>Ovanligt kall</strong> betyder att det hörde till den kallaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 28 januari"
+"with_sign" = "Ovanligt kall"
+"without_sign" = "Inte ovanligt kall"
+"mean_column" = "DÅ: temperatur 29 januari–18 mars, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år då de sju veckorna var ovanligt kalla"
+"today" = "stammer-delvis"
+"today_summary" = "Efter en kall 28 januari blev de sju följande veckorna mycket oftare kalla. Eftersom vi har prövat många ordspråk kan det ändå vara en slump."
+"history" = "stammer"
+"history_summary" = "Efter en kall 28 januari blev de sju följande veckorna klart oftare kalla, och det är knappast en slump. Kyla brukar hålla i sig en tid, vilken dag man än börjar."
+"method" = ["Först tittade vi på temperaturen den 28 januari: var den ovanligt låg?", "Sedan räknade vi ut medeltemperaturen för de sju följande veckorna."]
+
+[jan-28.sides]
+"mild" = "Efter en ovanligt mild 28 januari blev de sju veckorna ovanligt milda {with}, annars {without}."
+"regn" = "Efter regn den 28 januari blev de sju veckorna ovanligt regniga {with}, annars {without}."
+"juliansk" = "Efter en kall dag på det datumet blev de sju följande veckorna ovanligt kalla {with}, annars {without}."
+
+[jan-29]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "januari är ovanligt torr"
+"if_then" = "sommaren samma år ovanligt regnig"
+"why" = "<strong>Ovanligt torr</strong> eller <strong>regnig</strong> betyder att det hörde till den torraste eller blötaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: januari"
+"with_sign" = "Ovanligt torr"
+"without_sign" = "Inte ovanligt torr"
+"mean_column" = "DÅ: regn juni–augusti, medel per år"
+"measure" = "mm"
+"count_column" = "DÅ: år med ovanligt regnig sommar"
+"today" = "stammer-inte"
+"today_summary" = "Efter en torr januari blev sommaren mer sällan regnig, tvärtemot ordspråket. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "Sett över hela mätserien blev sommaren inte oftare regnig efter en torr januari."
+"method" = ["Först lade vi ihop allt regn och snö i januari: var den ovanligt torr?", "Sedan lade vi ihop allt regn i juni, juli och augusti samma år."]
+
+[jan-29.sides]
+"vat" = "Efter en ovanligt regnig januari blev sommaren ovanligt torr {with}, annars {without}."
