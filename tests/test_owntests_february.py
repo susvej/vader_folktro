@@ -70,6 +70,13 @@ def test_every_february_test_computes_on_invented_series(definitions):
     assert all(j.method_text(r.definition, definitions, len(runs)) for r in runs)
 
 
+def test_the_rain_threshold_is_named_only_where_rain_is_used(definitions):
+    tests = {t["id"]: t for t in definitions["test"]}
+    named = lambda i: "Regn är minst" in j.method_text(tests[i], definitions, len(tests))  # noqa: E731
+    assert not named("feb-01") and not named("feb-25")
+    assert named("feb-03") and named("feb-10")
+
+
 def test_uncommitted_february_definitions_stop_the_run(tmp_path):  # FR-TST-07
     def committed(path, repo):
         if path.name == "tests-february.toml":

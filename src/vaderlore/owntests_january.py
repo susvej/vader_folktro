@@ -652,7 +652,7 @@ def method_text(test: dict, definitions: dict, tests_run: int) -> str:
         parts.append(
             f"Varm, kall, blöt, torr, sen och många betyder bland den högsta eller lägsta tredjedelen jämfört med de "
             f"{rules['normal_years']} omgivande åren, utan året självt.")
-    if kinds & {"any_rain", "all_rain", "new_moon_rain"} | (SNOW_KINDS - {"snow"}):
+    if kinds & ({"any_rain", "all_rain", "new_moon_rain"} | (SNOW_KINDS - {"snow"})):
         parts.append(f"Regn är minst {comma(rules['rain_day_mm'])} mm nederbörd på ett dygn.")
     if kinds & SNOW_KINDS:
         parts.append("Snö är nederbörd under dygn med medeltemperatur under noll.")

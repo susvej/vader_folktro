@@ -870,14 +870,16 @@ class Site:
                f"<p>{' '.join(x for x in (words.get('proxy'), words['why']) if x)}</p>\n")
         link = "" if on_test_page else self.test_link(verdict)
         past = words["place_history"]
+        # A share test has no sign, so another way of counting shows no "samband".
+        aside = (lambda node: "") if words.get("rule") == "spring_by" else (lambda node: self.side_note(verdict, node))
         sides = self.plain_sides(verdict, words)
         return (self.section("Så prövade vi ordspråket", how)
                 + self.section("Stämmer det i dag i Sverige?",
                                self.plain_answer(verdict, words, words["place"], words["today_summary"], link,
-                                                 words.get("after", ""), self.side_note(verdict, verdict)))
+                                                 words.get("after", ""), aside(verdict)))
                 + self.section(f"Stämde det historiskt i {COUNTRY_OF.get(past, past)}?",
                                self.plain_answer(history, words, past, words["history_summary"], link,
-                                                 note=self.side_note(verdict, history)))
+                                                 note=aside(history)))
                 + (self.section("Andra sätt att räkna", sides) if sides else ""))
 
     def tested_sections(self, verdict: Node, on_test_page: bool = False) -> str:

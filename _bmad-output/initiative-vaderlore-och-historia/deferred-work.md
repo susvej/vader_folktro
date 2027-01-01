@@ -86,3 +86,6 @@
 - source_plan: none
   summary: Show the geographic place each saying comes from, such as the parish (socken), preferably with a Google Maps link; when only the country is known (such as Tyskland), the country alone is fine (note from Kerstin, passed on by the owner, 2026-12-28; fix after 2027-01-01).
   evidence: Kerstin's example is https://vader.vejdemo.se/saying/arter-skulle-sas-i-nedan-vid-ee8980/, which shows only "Ställe: frågelista NM 27, dokument 1-3, s. 77, mening adb83006". The import data (research/content-volume/sayings.jsonl) has no place for that record, so it would have to be looked up in the source. Place names exist there for 2,270 Swedish records (see story-a-map-shows-where-sayings-come-from and the Isof "Ställe" item above); they are not in the graph. A saying's language does not give its country (German is not only Germany).
+- source_plan: `_bmad-output/initiative-vaderlore-och-historia/tickets/epic-testing-and-verdicts/tickets/story-the-testable-february-sayings-are-tested-on-historical-series-plan.md`
+  summary: Side notes and uncertainty texts under the "today" (Sweden) answer can rest on a variant computed on another country's series, e.g. 8 February.
+  evidence: `side_note` and the uncertainty text scan every variant of the test, and variants run on the history series; older than story 4.8.

@@ -15,8 +15,8 @@ dataset:dwd-potsdam-daily
     a dcat:Dataset ;
     dct:title "Tyska vädertjänsten (DWD): dygnsvärden för Potsdam, från 1893"@sv ,
         "Deutscher Wetterdienst (DWD): daily values for Potsdam, from 1893"@en ;
-    dct:description "Dygnets medel-, lägsta och högsta temperatur och nederbörd vid station 03987 Potsdam 1893–2025."@sv ,
-        "Daily mean, minimum and maximum temperature and precipitation at station 03987 Potsdam, 1893–2025."@en ;
+    dct:description "Dygnets medel-, lägsta och högsta temperatur, nederbörd och solskenstid vid station 03987 Potsdam 1893–2025."@sv ,
+        "Daily mean, minimum and maximum temperature, precipitation and sunshine duration at station 03987 Potsdam, 1893–2025."@en ;
     dct:publisher agent:dwd ;
     dct:license <https://creativecommons.org/licenses/by/4.0/> ;
     dcat:landingPage <https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/> ;
