@@ -7,6 +7,7 @@
 [rules]
 "if" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> det ordspråket lovar händer minst 10 fler gånger av hundra efter tecknet i OM-ledet än annars, och det kan knappast vara slumpen. <strong>Stämmer delvis:</strong> det går åt rätt håll, men skillnaden är mindre eller kan bero på att vi prövat många ordspråk. <strong>Stämmer inte:</strong> det går tydligt åt andra hållet, eller så kan vi utesluta en ökning på 15 av hundra eller mer. <strong>Annars:</strong> kan ej avgöras."
 "compare" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> det är uppehåll på själva dagen minst 10 gånger av hundra oftare än dagarna omkring, och det kan knappast vara slumpen. <strong>Stämmer inte:</strong> det går tydligt åt andra hållet, eller så kan vi utesluta en skillnad på 15 av hundra eller mer. <strong>Annars:</strong> stämmer delvis eller kan ej avgöras."
+"spring_by" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> våren har börjat i tid minst 60 år av hundra, och det kan knappast vara slumpen att det är mer än vartannat år. <strong>Stämmer inte:</strong> det är tydligt mer sällan än vartannat år, eller så kan vi utesluta att det händer 65 år av hundra. <strong>Annars:</strong> stämmer delvis eller kan ej avgöras."
 "share" = "Vad som krävs för varje bedömning bestämde vi innan vi räknade. <strong>Stämmer:</strong> det är frost minst 60 år av hundra, och det kan knappast vara slumpen att det är mer än vartannat år. <strong>Stämmer inte:</strong> det är tydligt mer sällan än vartannat år, eller så kan vi utesluta att det händer 65 år av hundra. <strong>Annars:</strong> stämmer delvis eller kan ej avgöras."
 
 [jan-01]
@@ -492,3 +493,278 @@
 
 [kall-vinter.sides]
 "stockholm" = "I Stockholm blev sommaren varmare än normalt {with} efter en kall vinter, annars {without}."
+
+# --- February (story 4.8) ---
+
+[feb-01]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "slutet av januari är ovanligt milt"
+"if_then" = "resten av februari ovanligt kall"
+"proxy" = "Vi har inga uppgifter om lärkor. Att lärkan sjunger före Kyndelsmäss tolkar vi som milt väder."
+"why" = "<strong>Ovanligt mild eller kall</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: 15 januari–1 februari"
+"with_sign" = "Ovanligt milt"
+"without_sign" = "Inte ovanligt milt"
+"mean_column" = "DÅ: temperatur 3–28 februari, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt kall resten av februari"
+"today" = "stammer-inte"
+"today_summary" = "Det gick tvärtom: efter milda veckor före Kyndelsmäss blev resten av februari mycket mer sällan kall. Mildvädret brukade hålla i sig."
+"history" = "stammer-inte"
+"history_summary" = "Samma sak sett över tre hundra år: efter en mild senvinter kom den stränga kylan mer sällan."
+"method" = ["Först räknade vi ut medeltemperaturen 15 januari–1 februari.", "Sedan gjorde vi samma sak för 3 februari och månaden ut."]
+
+[feb-01.sides]
+"juliansk" = "Elva dagar senare blev tiden efteråt ovanligt kall {with} efter milt väder, annars {without}."
+
+[feb-02]
+"place" = "Stockholm och Uppsala"
+"place_history" = "Stockholm och Uppsala"
+"if" = "det är tö den 2 februari"
+"if_then" = "våren ovanligt tidig"
+"proxy" = "Dropp från taket tolkar vi som tö, och tidig grönska som tidig vår."
+"why" = "Våren börjar, enligt SMHI, med sju dygn i rad med plusgrader i medeltal. <strong>Ovanligt tidig</strong> betyder att den hörde till den tidigaste tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: den 2 februari"
+"with_sign" = "Tö"
+"without_sign" = "Ingen tö"
+"mean_column" = "DÅ: vårens början, medeldatum"
+"measure" = "date"
+"count_column" = "DÅ: år med ovanligt tidig vår"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter tö på Kyndelsmäss började våren ungefär lika ofta tidigt som annars. Vi kan varken bekräfta eller avfärda ett litet samband."
+"history" = "kan-ej-avgoras"
+"history_summary" = "Med mätningar från 1941 blir bilden densamma: skillnaden är liten och kan vara en slump."
+"method" = ["Först tittade vi på den 2 februari: blev det plusgrader eller nollgradigt någon gång under dygnet i Stockholm?", "Sedan letade vi upp dagen då våren började samma år i Uppsala."]
+
+[feb-02.sides]
+"juliansk" = "Efter tö på det datumet började våren ovanligt tidigt {with}, annars {without}."
+"uppsala-dygnsmedel" = "Mätt med dygnets medeltemperatur i Uppsala från 1722 började våren ovanligt tidigt {with} efter tö, annars {without}."
+
+[feb-03]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "det är uppehåll den 3 februari"
+"if_then" = "sommaren samma år ovanligt varm"
+"proxy" = "Vi har inga uppgifter om moln. Klart väder tolkar vi som uppehåll."
+"why" = "<strong>Ovanligt varm</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: den 3 februari"
+"with_sign" = "Uppehåll"
+"without_sign" = "Regn eller snö"
+"mean_column" = "DÅ: temperatur i juni–augusti, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt varm sommar"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter uppehåll på Blåsmässan blev sommaren något oftare varm, men skillnaden kan vara en slump."
+"history" = "kan-ej-avgoras"
+"history_summary" = "Sett över nästan två hundra år lutar det åt samma håll, men fortfarande så lite att det kan vara en slump."
+"method" = ["Först tittade vi på den 3 februari: var det uppehåll? Som regn eller snö räknar vi minst 0,1 mm på ett dygn.", "Sedan räknade vi ut medeltemperaturen för juni–augusti samma år."]
+
+[feb-03.sides]
+"juliansk" = "Efter uppehåll på det datumet blev sommaren ovanligt varm {with}, annars {without}."
+
+[feb-04]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "det är uppehåll den 4 februari"
+"if_then" = "april–september samma år ovanligt torra"
+"proxy" = "”Ett vackert år” tolkar vi som ett torrt sommarhalvår."
+"why" = "<strong>Ovanligt torr</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: den 4 februari"
+"with_sign" = "Uppehåll"
+"without_sign" = "Regn eller snö"
+"mean_column" = "DÅ: regn i april–september, medel per år"
+"measure" = "mm"
+"count_column" = "DÅ: år med ovanligt torrt sommarhalvår"
+"today" = "kan-ej-avgoras"
+"today_summary" = "April–september blev ungefär lika ofta torra vare sig det var uppehåll den 4 februari eller inte. Med så få år kan vi ändå inte utesluta ett samband."
+"history" = "stammer-inte"
+"history_summary" = "Sett över hela mätserien gjorde en regnfri Ansgarius ingen skillnad för hur torrt sommarhalvåret blev."
+"method" = ["Först tittade vi på den 4 februari: var det uppehåll?", "Sedan lade vi ihop allt regn april–september samma år."]
+
+[feb-04.sides]
+"juliansk" = "Efter uppehåll på det datumet blev sommarhalvåret ovanligt torrt {with}, annars {without}."
+"varm" = "Efter uppehåll den 4 februari blev sommarhalvåret ovanligt varmt {with}, annars {without}."
+
+[feb-08]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "februari är ovanligt mild"
+"if_then" = "mars och april ovanligt kalla"
+"proxy" = "Vi har inga uppgifter om mygg. Mygg tolkar vi som en mild februari, och att spara fodret som en kall vår."
+"why" = "<strong>Ovanligt mild eller kall</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: februari"
+"with_sign" = "Ovanligt mild"
+"without_sign" = "Inte ovanligt mild"
+"mean_column" = "DÅ: temperatur i mars–april, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt kall mars–april"
+"today" = "stammer-inte"
+"today_summary" = "Efter en mild februari blev mars och april inte oftare kalla, snarare mer sällan. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "Inte heller i Potsdam kom en kall vår oftare efter en mild februari. Det gick snarare tvärtom."
+"method" = ["Först räknade vi ut medeltemperaturen för hela februari.", "Sedan räknade vi ut medeltemperaturen för mars och april samma år."]
+
+[feb-08.sides]
+"juliansk" = "Med datumen elva dagar senare blev tiden efteråt ovanligt kall {with} efter milt väder, annars {without}."
+"sen-var" = "Efter en mild februari började våren ovanligt sent {with}, annars {without}."
+
+[feb-10]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "det snöar på askonsdagen"
+"if_then" = "resten av året ovanligt rik på snödagar"
+"proxy" = "En snödag är en dag med nederbörd och medeltemperatur under noll. Askonsdagen flyttar sig med påsken."
+"why" = "<strong>Ovanligt många</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: askonsdagen"
+"with_sign" = "Det snöade"
+"without_sign" = "Det snöade inte"
+"mean_column" = "DÅ: snödagar resten av året, medel"
+"measure" = "days"
+"count_column" = "DÅ: år med ovanligt många snödagar"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter snö på askonsdagen fick resten av året oftare många snödagar, men åren är för få för att utesluta en slump."
+"history" = "stammer"
+"history_summary" = "I Potsdam hade resten av året mycket oftare många snödagar när det snöade på askonsdagen. Snön som faller samma senvinter räknas med, så en snörik vinter som håller i sig räcker som förklaring. Fyrtio snödagar till kom aldrig."
+"method" = ["Först räknade vi ut vilken dag askonsdagen var och tittade om det snöade då.", "Sedan räknade vi snödagarna från nästa dag till nyår."]
+
+[feb-10.sides]
+"fyrtio" = "Minst 40 snödagar till efter en snöig askonsdag: {with}, annars {without}."
+
+[feb-11]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "februari är ovanligt kall och torr"
+"if_then" = "augusti samma år ovanligt varm"
+"proxy" = ""
+"why" = "<strong>Ovanligt kall, torr eller varm</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: februari"
+"with_sign" = "Både kall och torr"
+"without_sign" = "Inte båda"
+"mean_column" = "DÅ: temperatur i augusti, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med ovanligt varm augusti"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en kall och torr februari blev augusti något oftare varm, men så få februarimånader har varit både kalla och torra att det lika gärna kan vara en slump."
+"history" = "kan-ej-avgoras"
+"history_summary" = "I Potsdam ser det likadant ut: åt rätt håll, men för få år för att säga något säkert."
+"method" = ["Först tittade vi på februari: hörde den både till de kallaste och till de torraste?", "Sedan räknade vi ut medeltemperaturen för augusti samma år."]
+
+[feb-11.sides]
+"bara-kall" = "Efter bara en kall februari blev augusti ovanligt varm {with}, annars {without}."
+"bara-torr" = "Efter bara en torr februari blev augusti ovanligt varm {with}, annars {without}."
+"juliansk" = "Med datumen elva dagar senare blev det ovanligt varmt efteråt {with} efter kyla och torka, annars {without}."
+"sommar" = "Efter en kall och torr februari blev hela sommaren ovanligt varm {with}, annars {without}."
+
+[feb-14]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"rule" = "spring_by"
+"question" = "Har våren oftare än vartannat år börjat senast den 14 mars, fyra veckor efter Valentin?"
+"proxy" = "”Nära” tolkar vi som inom fyra veckor. Det valet avgör mycket av svaret."
+"why" = "Våren börjar, enligt SMHI, med sju dygn i rad med plusgrader i medeltal, tidigast 15 februari. Det finns inget ”OM” här: ordspråket säger bara hur det brukar vara."
+"if_column" = "Vad vi räknade"
+"with_sign" = "Våren har börjat senast 14 mars"
+"count_column" = "År med så tidig vår"
+"today" = "stammer-inte"
+"today_summary" = "I Uppsala hade våren börjat senast den 14 mars i färre än hälften av åren. Så ofta att man kan kalla den nära på Valentin händer det inte."
+"history" = "stammer"
+"history_summary" = "I Potsdam, närmare där ordspråket sades, hade våren för det mesta börjat inom fyra veckor. Det säger mer om den tyska senvintern än om just Valentin."
+"method" = ["För varje år letade vi upp dagen då våren började.", "Sedan räknade vi hur stor andel av åren det var senast den 14 mars."]
+
+[feb-14.sides]
+"sista-mars" = "Senast den 31 mars hade våren börjat {with}."
+
+[feb-15]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "den 15 februari är ovanligt kall"
+"if_then" = "de följande sex veckorna ovanligt kalla"
+"proxy" = ""
+"why" = "<strong>Ovanligt kall</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: den 15 februari"
+"with_sign" = "Ovanligt kall"
+"without_sign" = "Inte ovanligt kall"
+"mean_column" = "DÅ: temperatur de sex följande veckorna, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med sex ovanligt kalla veckor"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en kall Sigfrid blev de sex följande veckorna oftare kalla, men åren är få och skillnaden kan vara en slump."
+"history" = "stammer"
+"history_summary" = "Sett över tre hundra år följdes en kall Sigfrid klart oftare av sex kalla veckor. Veckorna börjar dagen efter, så att kyla håller i sig räcker som förklaring."
+"method" = ["Först tittade vi på temperaturen den 15 februari: var den ovanligt låg?", "Sedan räknade vi ut medeltemperaturen för de 42 följande dagarna."]
+
+[feb-15.sides]
+"juliansk" = "Med datumen elva dagar senare blev veckorna efteråt ovanligt kalla {with} efter en kall dag, annars {without}."
+"mild" = "Efter en mild 15 februari blev de sex veckorna ovanligt milda {with}, annars {without}."
+"regn" = "Efter regn eller snö den 15 februari blev de sex veckorna ovanligt blöta {with}, annars {without}."
+
+[feb-17]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "början av februari är ovanligt mild"
+"if_then" = "våren ovanligt lång"
+"proxy" = "”Lång vår” tolkar vi som många dagar från vårens början till sommarens."
+"why" = "Våren börjar, enligt SMHI, med sju dygn i rad med plusgrader och sommaren med fem dygn i rad på minst 10 grader. <strong>Ovanligt lång</strong> betyder att våren hörde till den längsta tredjedelen jämfört med de 30 åren omkring."
+"if_column" = "OM: 1–10 februari"
+"with_sign" = "Ovanligt milt"
+"without_sign" = "Inte ovanligt milt"
+"mean_column" = "DÅ: vårens längd, medel"
+"measure" = "days"
+"count_column" = "DÅ: år med ovanligt lång vår"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en mild början av februari blev våren ungefär lika ofta lång som annars."
+"history" = "stammer"
+"history_summary" = "Sett över tre hundra år blev våren klart oftare lång efter en mild början av februari. Men sommaren kom inte säkert oftare sent, så det verkar mest bero på att milt väder låter våren börja tidigt."
+"method" = ["Först räknade vi ut medeltemperaturen 1–10 februari.", "Sedan räknade vi dagarna från vårens början till sommarens samma år."]
+
+[feb-17.sides]
+"juliansk" = "Med datumen elva dagar senare blev våren ovanligt lång {with} efter milt väder, annars {without}."
+"sen-sommar" = "Efter en mild början av februari kom sommaren ovanligt sent {with}, annars {without}."
+
+[feb-24]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "februari är ovanligt blöt"
+"if_then" = "sommaren samma år ovanligt torr"
+"proxy" = "En ”strålande” sommar tolkar vi som en torr sommar."
+"why" = "<strong>Ovanligt blöt eller torr</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: februari"
+"with_sign" = "Ovanligt blöt"
+"without_sign" = "Inte ovanligt blöt"
+"mean_column" = "DÅ: regn i juni–augusti, medel per år"
+"measure" = "mm"
+"count_column" = "DÅ: år med ovanligt torr sommar"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en blöt februari blev sommaren ungefär lika ofta torr som annars."
+"history" = "stammer-inte"
+"history_summary" = "I Potsdam blev sommaren inte oftare torr efter en blöt februari, snarare mer sällan. Skillnaden kan vara en slump."
+"method" = ["Först lade vi ihop allt regn och all snö i februari.", "Sedan lade vi ihop allt regn i juni–augusti samma år."]
+
+[feb-24.sides]
+"juliansk" = "Med datumen elva dagar senare blev sommaren ovanligt torr {with} efter en blöt månad, annars {without}."
+"sol" = "Efter en blöt februari blev sommaren i Potsdam ovanligt solig {with}, annars {without}."
+"varm" = "Efter en blöt februari blev sommaren ovanligt varm {with}, annars {without}."
+
+[feb-25]
+"place" = "Stockholm"
+"place_history" = "mellersta England"
+"if" = "det är frost den 24 februari (Mattias)"
+"if_then" = "de följande 30 dagarna ovanligt rika på frostdagar"
+"proxy" = "Källan säger Matteus. Vi läser det som Mattias, den 24 februari. ”En hel månad i sträck” prövar vi som en månad med ovanligt många frostdagar."
+"why" = "En frostdag är en dag då det blir minusgrader. <strong>Ovanligt många</strong> betyder att det hörde till den tredjedel som låg längst åt det hållet jämfört med de 30 åren omkring."
+"if_column" = "OM: den 24 februari"
+"with_sign" = "Frost"
+"without_sign" = "Ingen frost"
+"mean_column" = "DÅ: frostdagar de följande 30 dagarna, medel"
+"measure" = "days"
+"count_column" = "DÅ: år med ovanligt många frostdagar"
+"today" = "stammer"
+"today_summary" = "Efter frost på Mattias fick den följande månaden klart oftare många frostdagar. Efter en frostfri Mattias hände det inte ett enda år. Månaden börjar dagen efter, så att kyla håller i sig räcker som förklaring."
+"history" = "stammer"
+"history_summary" = "Även i England följdes frost den dagen oftare av en månad med många frostdagar."
+"method" = ["Först tittade vi på den 24 februari: var det frost?", "Sedan räknade vi frostdagarna de 30 följande dagarna."]
+
+[feb-25.sides]
+"25-februari" = "Med den 25 februari i stället blev månaden efter ovanligt frostig {with} efter frost, annars {without}."
+"juliansk" = "Elva dagar senare blev månaden efter ovanligt frostig {with} efter frost, annars {without}."

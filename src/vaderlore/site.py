@@ -112,7 +112,8 @@ LICENCE_LABELS = {
 
 # The country a historical result speaks of, by the series it was read from.
 COUNTRY_OF = {"Uppsala": "Sverige", "Stockholm": "Sverige", "Potsdam": "Tyskland (Potsdam)",
-              "mellersta England": "England", "Mellersta england": "England", "England och Wales": "England"}
+              "mellersta England": "England", "Mellersta england": "England", "England och Wales": "England",
+              "Stockholm och Uppsala": "Sverige"}
 
 LANGUAGE_NAMES = {
     "sv": "svenska", "en": "engelska", "da": "danska", "no": "norska", "nb": "norska",

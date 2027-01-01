@@ -526,7 +526,9 @@ def comment_text(test: dict, result: Result, corrected: float, value: str, place
     if "against" in test:
         return (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). I {o.percent(s.with_sign)} procent "
                 f"av åren {test['outcome']['sv'].replace('det var frost', 'var det frost').replace('våren hade börjat', 'hade våren börjat')}. Ordspråket säger att det "
-                f"är mer troligt än inte, alltså över {o.percent(s.without_sign)} procent. {numbers}")
+                f"är mer troligt än inte, alltså över {o.percent(s.without_sign)} procent. {numbers}"
+                + (f" Intervallets övre gräns ligger under {o.percent(rules['max_top'])} procentenheter över det, så "
+                   "så ofta händer det inte." if value == "stammer-inte" and corrected >= rules["alpha"] else ""))
     if "compare" in test:
         text = (f"Vi räknade {s.n} år ({s.first_year}–{s.last_year}, {place}). Den 19 januari var det uppehåll i "
                 f"{o.percent(s.with_sign)} procent av åren, dagarna runt omkring i {o.percent(s.without_sign)} "
