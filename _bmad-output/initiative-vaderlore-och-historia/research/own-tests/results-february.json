@@ -1,0 +1,232 @@
+{
+ "tests": [
+  {
+   "id": "feb-01",
+   "saying": "sa-lange-larkan-sjunger-fore-kyndelsmessodagen-2e64f4",
+   "value": "stammer-inte",
+   "drafted": "2027-01-01",
+   "literal_claim": "Så länge lärkan sjunger före Kyndelsmäss, så länge tiger hon efter den.",
+   "testable_claim": "Om 15 januari–1 februari är bland de varmaste blir resten av februari oftare bland de kallaste än annars.",
+   "result": "own-test-feb-01",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När 15 januari–1 februari var bland de varmaste (24 år) gällde det att 3 februari och månaden ut blev bland de kallaste i 8 procent av åren, annars i 46 procent. Skillnaden är −38 procentenheter (95 % intervall −54 till −15), p = 0,002, även efter korrektion för att vi har gjort flera test.",
+   "uncertainty": "Intervallet för skillnaden är −54 till −15 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Vi har inga uppgifter om lärkor. Sång före Kyndelsmäss tolkas som milt väder.",
+   "conditions": [],
+   "history": {
+    "value": "stammer-inte",
+    "result": "own-test-feb-01-historiskt",
+    "comment": "Vi räknade 304 år (1722–2025, Uppsala). När 15 januari–1 februari var bland de varmaste (108 år) gällde det att 3 februari och månaden ut blev bland de kallaste i 15 procent av åren, annars i 42 procent. Skillnaden är −28 procentenheter (95 % intervall −36 till −17), p under 0,001, även efter korrektion för att vi har gjort flera test.",
+    "uncertainty": "Intervallet för skillnaden är −36 till −17 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Vi har inga uppgifter om lärkor. Sång före Kyndelsmäss tolkas som milt väder.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-02",
+   "saying": "de-gamle-sade-att-om-det-fae99e",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Om det dryper av kyrkotakets norra sida om Kyndelsmässodagen blir det tidig grönska.",
+   "testable_claim": "Om det är tö den 2 februari börjar våren oftare tidigt än annars.",
+   "result": "own-test-feb-02",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det var tö den 2 februari (36 år) gällde det att våren började tidigt i 36 procent av åren, annars i 31 procent. Skillnaden är +5 procentenheter (95 % intervall −18 till +26), p = 0,794, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −18 till +26 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Dropp från taket tolkas som tö, och tidig grönska som tidig vår enligt SMHI. Med andra val syns ett samband: Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: +12 procentenheter, 95 % intervall 0 till +24). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
+   "conditions": [],
+   "history": {
+    "value": "kan-ej-avgoras",
+    "result": "own-test-feb-02-historiskt",
+    "comment": "Vi räknade 85 år (1941–2025, Uppsala). När det var tö den 2 februari (48 år) gällde det att våren började tidigt i 35 procent av åren, annars i 30 procent. Skillnaden är +6 procentenheter (95 % intervall −14 till +24), p = 0,646, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är −14 till +24 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Dropp från taket tolkas som tö, och tidig grönska som tidig vår enligt SMHI. Med andra val syns ett samband: Uppsala från 1722, dygnsmedeltemperatur (Uppsala 1722–2025: +12 procentenheter, 95 % intervall 0 till +24). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-03",
+   "saying": "ar-blasius-klar-da-blir-det-8e0759",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Är Blasius klar, då blir det en varm sommar.",
+   "testable_claim": "Om det är uppehåll den 3 februari blir sommaren (juni–augusti) oftare bland de varmaste än annars.",
+   "result": "own-test-feb-03",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det var uppehåll den 3 februari (30 år) gällde det att sommaren blev bland de varmaste i 40 procent av åren, annars i 31 procent. Skillnaden är +9 procentenheter (95 % intervall −14 till +30), p = 0,604, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −14 till +30 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Vi har inga uppgifter om moln. Klart väder tolkas som uppehåll.",
+   "conditions": [],
+   "history": {
+    "value": "kan-ej-avgoras",
+    "result": "own-test-feb-03-historiskt",
+    "comment": "Vi räknade 190 år (1836–2025, Uppsala). När det var uppehåll den 3 februari (97 år) gällde det att sommaren blev bland de varmaste i 38 procent av åren, annars i 29 procent. Skillnaden är +9 procentenheter (95 % intervall −4 till +22), p = 0,220, och skillnaden kan vara slump.",
+    "uncertainty": "Intervallet för skillnaden är −4 till +22 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Vi har inga uppgifter om moln. Klart väder tolkas som uppehåll.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-04",
+   "saying": "ar-ansgarius-regnfri-blir-ett-vackert-e4b275",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Är Ansgarius regnfri blir det ett vackert år.",
+   "testable_claim": "Om det är uppehåll den 4 februari blir april–september oftare bland de torraste än annars.",
+   "result": "own-test-feb-04",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det var uppehåll den 4 februari (24 år) gällde det att april–september blev bland de torraste i 29 procent av åren, annars i 34 procent. Skillnaden är −5 procentenheter (95 % intervall −26 till +19), p = 0,787, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −26 till +19 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Ett vackert år tolkas som ett torrt sommarhalvår.",
+   "conditions": [],
+   "history": {
+    "value": "stammer-inte",
+    "result": "own-test-feb-04-historiskt",
+    "comment": "Vi räknade 190 år (1836–2025, Uppsala). När det var uppehåll den 4 februari (94 år) gällde det att april–september blev bland de torraste i 32 procent av åren, annars i 33 procent. Skillnaden är −1 procentenheter (95 % intervall −15 till +12), p = 0,878, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
+    "uncertainty": "Intervallet för skillnaden är −15 till +12 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Ett vackert år tolkas som ett torrt sommarhalvår.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-08",
+   "saying": "wenn-im-februar-tanzen-die-mucken-a02bb3",
+   "value": "stammer-inte",
+   "drafted": "2027-01-01",
+   "literal_claim": "Dansar myggen på gödselstacken i februari, så lås in ditt foder i kistan.",
+   "testable_claim": "Om februari är bland de varmaste blir mars–april oftare bland de kallaste än annars.",
+   "result": "own-test-feb-08",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När februari var bland de varmaste (24 år) gällde det att mars och april blev bland de kallaste i 17 procent av åren, annars i 34 procent. Skillnaden är −17 procentenheter (95 % intervall −36 till +5), p = 0,159, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte.",
+   "uncertainty": "Intervallet för skillnaden är −36 till +5 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Vi har inga uppgifter om mygg. Mygg tolkas som en mild februari, och att spara fodret som en kall vår. Med andra val syns ett samband åt motsatt håll mot vad ordspråket säger: Mild februari, sen vår (SMHI) (Potsdam 1893–2025: −37 procentenheter, 95 % intervall −49 till −21). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
+   "conditions": [],
+   "history": {
+    "value": "stammer-inte",
+    "result": "own-test-feb-08-historiskt",
+    "comment": "Vi räknade 133 år (1893–2025, Potsdam). När februari var bland de varmaste (48 år) gällde det att mars och april blev bland de kallaste i 17 procent av åren, annars i 39 procent. Skillnaden är −22 procentenheter (95 % intervall −35 till −6), p = 0,011, men inte efter korrektion för att vi har gjort flera test. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är −35 till −6 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Gamla stilens datum (elva dagar senare). Vi har inga uppgifter om mygg. Mygg tolkas som en mild februari, och att spara fodret som en kall vår.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-10",
+   "saying": "wenn-s-an-aschermittwoch-schneit-schneit-216ce9",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Snöar det på askonsdagen snöar det 40 gånger till samma år.",
+   "testable_claim": "Om det snöar på askonsdagen får resten av året oftare bland de flesta snödagarna.",
+   "result": "own-test-feb-10",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När det snöade på askonsdagen (23 år) gällde det att resten av året hade bland de flesta snödagarna i 43 procent av åren, annars i 21 procent. Skillnaden är +22 procentenheter (95 % intervall −1 till +44), p = 0,088, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −1 till +44 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Snö är nederbörd under dygn med medeltemperatur under noll. Ordspråket är från Tyrolen, och Potsdam får stå för det i den historiska bedömningen.",
+   "conditions": [],
+   "history": {
+    "value": "stammer",
+    "result": "own-test-feb-10-historiskt",
+    "comment": "Vi räknade 133 år (1893–2025, Potsdam). När det snöade på askonsdagen (21 år) gällde det att resten av året hade bland de flesta snödagarna i 67 procent av åren, annars i 27 procent. Skillnaden är +40 procentenheter (95 % intervall +17 till +58), p under 0,001, även efter korrektion för att vi har gjort flera test. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är +17 till +58 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Minst 40 snödagar under resten av året. Snö är nederbörd under dygn med medeltemperatur under noll. Ordspråket är från Tyrolen, och Potsdam får stå för det i den historiska bedömningen.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-11",
+   "saying": "wenn-es-im-februar-kalt-und-fccf8d",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Är februari kall och torr blir augusti het.",
+   "testable_claim": "Om februari är både bland de kallaste och bland de torraste blir augusti oftare bland de varmaste än annars.",
+   "result": "own-test-feb-11",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När februari var bland de kallaste och torraste (12 år) gällde det att augusti blev bland de varmaste i 42 procent av åren, annars i 32 procent. Skillnaden är +10 procentenheter (95 % intervall −16 till +38), p = 0,521, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −16 till +38 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången.",
+   "conditions": [],
+   "history": {
+    "value": "kan-ej-avgoras",
+    "result": "own-test-feb-11-historiskt",
+    "comment": "Vi räknade 133 år (1893–2025, Potsdam). När februari var bland de kallaste och torraste (15 år) gällde det att augusti blev bland de varmaste i 47 procent av åren, annars i 36 procent. Skillnaden är +11 procentenheter (95 % intervall −13 till +36), p = 0,409, och skillnaden kan vara slump. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är −13 till +36 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-14",
+   "saying": "an-st-valentinstag-ist-der-fruhling-0d65c1",
+   "value": "stammer-inte",
+   "drafted": "2027-01-01",
+   "literal_claim": "På S:t Valentins dag är våren nära.",
+   "testable_claim": "Det är mer troligt än inte att våren har börjat senast den 14 mars, fyra veckor efter Valentin.",
+   "result": "own-test-feb-14",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). I 42 procent av åren hade våren börjat senast den 14 mars. Ordspråket säger att det är mer troligt än inte, alltså över 50 procent. Skillnaden är −8 procentenheter (95 % intervall −20 till +4), p = 0,215, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter över det, så så ofta händer det inte.",
+   "uncertainty": "Intervallet för skillnaden är −20 till +4 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Nära tolkas som inom fyra veckor, och våren räknas enligt SMHI. Med andra val syns ett samband: Våren har börjat senast den 31 mars (Potsdam 1893–2025: +50 procentenheter, 95 % intervall +47 till +50). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
+   "conditions": [],
+   "history": {
+    "value": "stammer",
+    "result": "own-test-feb-14-historiskt",
+    "comment": "Vi räknade 133 år (1893–2025, Potsdam). I 86 procent av åren hade våren börjat senast den 14 mars. Ordspråket säger att det är mer troligt än inte, alltså över 50 procent. Skillnaden är +36 procentenheter (95 % intervall +29 till +41), p under 0,001, även efter korrektion för att vi har gjort flera test. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är +29 till +41 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Nära tolkas som inom fyra veckor, och våren räknas enligt SMHI.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-15",
+   "saying": "sigfrid-sant-vader-blir-det-i-1dc6aa",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Sigfrid, sådant väder blir det i sex veckor.",
+   "testable_claim": "Om den 15 februari är bland de kallaste blir de följande sex veckorna oftare bland de kallaste än annars.",
+   "result": "own-test-feb-15",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När den 15 februari var bland de kallaste (21 år) gällde det att de sex följande veckorna blev bland de kallaste i 43 procent av åren, annars i 30 procent. Skillnaden är +13 procentenheter (95 % intervall −10 till +37), p = 0,401, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −10 till +37 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Med andra val syns ett samband: Mild 15 februari, milda sex veckor (Uppsala 1722–2025: +16 procentenheter, 95 % intervall +5 till +27); Gamla stilens datum (elva dagar senare) (Uppsala 1722–2025: +34 procentenheter, 95 % intervall +23 till +45). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
+   "conditions": [],
+   "history": {
+    "value": "stammer",
+    "result": "own-test-feb-15-historiskt",
+    "comment": "Vi räknade 304 år (1722–2025, Uppsala). När den 15 februari var bland de kallaste (97 år) gällde det att de sex följande veckorna blev bland de kallaste i 47 procent av åren, annars i 25 procent. Skillnaden är +22 procentenheter (95 % intervall +11 till +34), p under 0,001, även efter korrektion för att vi har gjort flera test.",
+    "uncertainty": "Intervallet för skillnaden är +11 till +34 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Regn den 15 februari, blöta sex veckor.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-17",
+   "saying": "to-i-vintertid-synnerligen-i-borjan-9d1687",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Tö i vintertid, särskilt i början av februari, bådar lång vår.",
+   "testable_claim": "Om 1–10 februari är bland de varmaste blir våren oftare bland de längsta än annars.",
+   "result": "own-test-feb-17",
+   "comment": "Vi räknade 65 år (1961–2025, Uppsala). När 1–10 februari var bland de varmaste (24 år) gällde det att våren blev bland de längsta i 42 procent av åren, annars i 37 procent. Skillnaden är +5 procentenheter (95 % intervall −18 till +29), p = 0,793, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −18 till +29 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Lång vår tolkas som många dagar från vårens början till sommarens, båda enligt SMHI. En mild februari kan i sig få våren att börja tidigt och därmed bli längre. Med andra val syns ett samband: Gamla stilens datum (elva dagar senare) (Uppsala 1722–2025: +21 procentenheter, 95 % intervall +10 till +32). Sådana sidoresultat avgör inte bedömningen och är inte korrigerade för att vi har gjort många test.",
+   "conditions": [],
+   "history": {
+    "value": "stammer",
+    "result": "own-test-feb-17-historiskt",
+    "comment": "Vi räknade 304 år (1722–2025, Uppsala). När 1–10 februari var bland de varmaste (110 år) gällde det att våren blev bland de längsta i 50 procent av åren, annars i 29 procent. Skillnaden är +21 procentenheter (95 % intervall +10 till +32), p under 0,001, även efter korrektion för att vi har gjort flera test.",
+    "uncertainty": "Intervallet för skillnaden är +10 till +32 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Med andra val är skillnaden inte längre säker (intervallet innehåller noll): Tö i februari, sen sommar (SMHI). Lång vår tolkas som många dagar från vårens början till sommarens, båda enligt SMHI. En mild februari kan i sig få våren att börja tidigt och därmed bli längre.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-24",
+   "saying": "februar-regnerisch-glanzender-sommer-17d6b9",
+   "value": "kan-ej-avgoras",
+   "drafted": "2027-01-01",
+   "literal_claim": "Är februari regnig blir sommaren strålande.",
+   "testable_claim": "Om februari är bland de blötaste blir sommaren (juni–augusti) oftare bland de torraste än annars.",
+   "result": "own-test-feb-24",
+   "comment": "Vi räknade 66 år (1961–2026, Uppsala). När februari var bland de blötaste (23 år) gällde det att sommaren blev bland de torraste i 39 procent av åren, annars i 35 procent. Skillnaden är +4 procentenheter (95 % intervall −18 till +28), p = 0,792, och skillnaden kan vara slump.",
+   "uncertainty": "Intervallet för skillnaden är −18 till +28 procentenheter. Prövningen gäller Uppsala och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. En strålande sommar tolkas som en torr sommar.",
+   "conditions": [],
+   "history": {
+    "value": "stammer-inte",
+    "result": "own-test-feb-24-historiskt",
+    "comment": "Vi räknade 133 år (1893–2025, Potsdam). När februari var bland de blötaste (48 år) gällde det att sommaren blev bland de torraste i 25 procent av åren, annars i 35 procent. Skillnaden är −10 procentenheter (95 % intervall −25 till +6), p = 0,249, och skillnaden kan vara slump. Intervallets övre gräns ligger under 15 procentenheter, så något samband av betydelse finns inte. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är −25 till +6 procentenheter. Prövningen gäller Potsdam och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. En strålande sommar tolkas som en torr sommar.",
+    "conditions": []
+   }
+  },
+  {
+   "id": "feb-25",
+   "saying": "if-it-freezes-on-saint-matthews-b4a16c",
+   "value": "stammer",
+   "drafted": "2027-01-01",
+   "literal_claim": "Fryser det på Mattias dag fryser det en hel månad i sträck.",
+   "testable_claim": "Om den 24 februari är en frostdag får de följande 30 dagarna oftare bland de flesta frostdagarna.",
+   "result": "own-test-feb-25",
+   "comment": "Vi räknade 66 år (1961–2026, Stockholm). När den 24 februari var en frostdag (50 år) gällde det att de följande 30 dagarna hade bland de flesta frostdagarna i 36 procent av åren, annars i 0 procent. Skillnaden är +36 procentenheter (95 % intervall +13 till +50), p = 0,003, även efter korrektion för att vi har gjort flera test.",
+   "uncertainty": "Intervallet för skillnaden är +13 till +50 procentenheter. Prövningen gäller Stockholm och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Källan säger Matteus. Vi läser det som Mattias, den 24 februari.",
+   "conditions": [],
+   "history": {
+    "value": "stammer",
+    "result": "own-test-feb-25-historiskt",
+    "comment": "Vi räknade 149 år (1878–2026, mellersta England). När den 24 februari var en frostdag (53 år) gällde det att de följande 30 dagarna hade bland de flesta frostdagarna i 55 procent av åren, annars i 26 procent. Skillnaden är +29 procentenheter (95 % intervall +12 till +43), p under 0,001, även efter korrektion för att vi har gjort flera test. Ingen jämförelse mellan perioderna: serien har under 50 år till och med 1900 eller från 1961.",
+    "uncertainty": "Intervallet för skillnaden är +12 till +43 procentenheter. Prövningen gäller mellersta England och vår egen tolkning av ordspråket; 12 ordspråk har prövats i den här omgången. Källan säger Matteus. Vi läser det som Mattias, den 24 februari.",
+    "conditions": []
+   }
+  }
+ ]
+}

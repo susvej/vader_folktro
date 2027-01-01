@@ -177,7 +177,8 @@ def test_a_result_that_depends_on_a_choice_says_so():
 def test_a_test_page_shows_claim_method_result_data_and_script(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
     january = [t["id"] for t in tomllib.loads(o.JANUARY_DEFINITIONS.read_text(encoding="utf-8"))["test"]]
-    assert sorted(site.tested()) == sorted(["anders", "februari-mars", "kall-vinter", "sjusovare", *january])
+    february = [t["id"] for t in tomllib.loads(o.FEBRUARY_DEFINITIONS.read_text(encoding="utf-8"))["test"]]
+    assert sorted(site.tested()) == sorted(["anders", "februari-mars", "kall-vinter", "sjusovare", *january, *february])
     html = site.test_page("sjusovare")
     for part in ("Ordspråket säger", "Det vi kunde pröva", "Metod", "Holms metod", "95 % intervall", "1836–2025",
                  "version 2026-12-24", 'href="/data/derived/own-tests/sjusovare.csv"', "/blob/",
@@ -233,10 +234,20 @@ def test_petri_stol_is_decided_on_22_february_and_explains_why(real_graph):
     assert "mer troligt än inte" in site.test_page("jan-18-priska")
 
 
+def test_a_february_page_shows_both_verdicts_counts_and_the_foreign_licence(real_graph):  # FR-TST-05, FR-TST-09
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    page = site.test_page("feb-25")
+    for part in ("Vår bedömning i dag", "Historiskt (mellersta England, 1878", "OM: den 24 februari", "DÅ: år med",
+                 "Open Government Licence", "tests-february.toml"):
+        assert part in page, part
+    answers = page.split("Stämmer det i dag i Sverige?")[1].split("För den som vill ha statistiken")[0]
+    assert "p = " not in answers and "intervall" not in answers
+
+
 def test_every_tested_saying_has_both_questions(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
     tested = site.tested()
-    assert len(tested) == 22
+    assert len(tested) == 34  # 4 of story 4.4, 18 January, 12 February
     for test, (_, verdict, saying) in tested.items():
         page = site.saying_page(saying)
         how = "Så prövade vi ordspråket" if test in WORDING else "Sätt att operationalisera"

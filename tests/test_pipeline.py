@@ -496,7 +496,8 @@ def test_real_graph_has_full_provenance_on_every_observation(real_graph, small_g
     # January sayings of story 4.7 (today, historically, variants, periods where both are long).
     own_tests = {o for o in observations if o.startswith(loaded.base + "result/own-test-")}
     january = {o for o in own_tests if o.startswith(loaded.base + "result/own-test-jan-")}
-    assert (len(own_tests - january), len(january)) == (21, 84)
+    february = {o for o in own_tests if o.startswith(loaded.base + "result/own-test-feb-")}  # story 4.8
+    assert (len(own_tests - january - february), len(january), len(february)) == (21, 84, 58)
     assert observations - own_tests == {
         loaded.base + "result/uppsala-temperature-observed-mean-0202",
         loaded.base + "result/stockholm-temperature-raw-mean-0202",
