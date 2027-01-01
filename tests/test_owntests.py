@@ -11,7 +11,7 @@ import pytest
 from vaderlore import import_verdicts as iv
 from vaderlore import owntests as o
 from vaderlore.graph import GRAPH_DIR
-from vaderlore.site import Config, Site
+from vaderlore.site import WORDING, Config, Site
 
 RULES = {"normal_years": 30, "rain_day_mm": 0.1, "alpha": 0.05, "min_effect": 0.10, "max_top": 0.15,
          "early_to": 1900, "late_from": 1961}
@@ -193,15 +193,15 @@ def test_a_january_page_shows_today_first_and_history_directly_under(real_graph)
     today, history = html.index("Vår bedömning i dag:"), html.index("Historiskt (mellersta England, 1772–")
     assert today < history < html.index("<dl")
     assert "</strong></p>\n<p class=\"history-verdict\">" in html
-    for part in ("Ordagrant", "Testbart", "Metod", "17", "Met Office", "Open Government Licence 3.0", "version 2026-12-29",
+    for part in ("Ordspråket säger", "Det vi kunde pröva", "Metod", "17", "Met Office", "Open Government Licence 3.0", "version 2026-12-29",
                  "tests-january.toml", "/blob/", 'href="/data/derived/own-tests/jan-04-historiskt.csv"'):
         assert part in html, part
     _, verdict, saying = site.tested()["jan-04"]
     page = site.saying_page(saying)
-    order = [page.index(x) for x in ("Sätt att operationalisera", "Stämmer det i dag i Sverige?",
+    order = [page.index(x) for x in ("Så prövade vi ordspråket", "Stämmer det i dag i Sverige?",
                                      "Stämde det historiskt i England?", "Andra sätt att räkna")]
     assert order == sorted(order)
-    assert 'href="/test/jan-04"' in page and "Det vi mäter" in page
+    assert 'href="/test/jan-04"' in page and "BLIR DÅ" in page
 
 
 def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
@@ -218,7 +218,7 @@ def test_january_pages_name_columns_stand_ins_and_licences(real_graph):
 
 def test_an_undecided_saying_names_the_clear_side_results_and_claims_no_agreement(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
-    assert "Med andra val syns ett samband åt motsatt håll" in site.test_page("jan-25")
+    assert "Räknar man på andra sätt syns ett samband åt motsatt håll" in site.test_page("jan-25")
     assert "varken håller med eller säger emot" in site.saying_page(site.tested()["jan-04"][2])
 
 
@@ -239,7 +239,8 @@ def test_every_tested_saying_has_both_questions(real_graph):
     assert len(tested) == 22
     for test, (_, verdict, saying) in tested.items():
         page = site.saying_page(saying)
-        for part in ("Sätt att operationalisera", "Stämmer det i dag i Sverige?", "Stämde det historiskt i "):
+        how = "Så prövade vi ordspråket" if test in WORDING else "Sätt att operationalisera"
+        for part in (how, "Stämmer det i dag i Sverige?", "Stämde det historiskt i "):
             assert part in page, (test, part)
     assert "Stämde det historiskt i Tyskland (Potsdam)?" in site.saying_page(tested["kall-vinter"][2])
 
@@ -263,3 +264,13 @@ def test_a_story_resting_on_our_test_alone_has_no_empty_source_list(real_graph):
     saying = site.tested()["februari-mars"][2]
     block = site.widespread(saying)
     assert 'href="/test/februari-mars"' in block and "Källor till bedömningen" not in block
+
+
+def test_every_january_test_has_plain_wording_for_each_of_its_variants(real_graph):
+    site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
+    for test, (_, verdict, saying) in site.tested().items():
+        if not test.startswith("jan-"):
+            continue
+        assert site.wording(verdict), test
+        page = site.saying_page(saying)  # a variant without a sentence raises KeyError
+        assert "Så prövade vi ordspråket" in page and "procentenheter" not in page.split("<h2>Källa</h2>")[0], test
