@@ -59,6 +59,9 @@ Kerstin sees, for each saying, a verdict on the four-step scale with what exactl
 | 4 | A handful of our own statistical tests | FR-TST-05, FR-TST-07, FR-TST-09, NFR-RIG-01 | INV-1, INV-2 | — |
 | 5 | Spread everywhere, yet not true | FR-CNT-08 | INV-1 | — |
 | 6 | Every saying has a verdict or a recorded no-prior-work outcome | FR-TST-01, FR-TST-02, FR-TST-05, NFR-RIG-01 | INV-1, INV-3, INV-4 | — |
+| 7 | The testable January sayings tested | FR-TST-05, FR-TST-07, FR-TST-09, NFR-RIG-01, NFR-LIC-02 | INV-1, INV-2 | — |
+| 8 | The testable February sayings tested | FR-TST-05, FR-TST-07, FR-TST-09, NFR-RIG-01, NFR-LIC-02 | INV-1, INV-2 | — |
+| 9 | The testable March sayings tested | FR-TST-05, FR-TST-07, FR-TST-09, NFR-RIG-01, NFR-LIC-02 | INV-1, INV-2 | — |
 
 ## Done when
 
@@ -83,4 +86,5 @@ Kerstin sees, for each saying, a verdict on the four-step scale with what exactl
 - Decision (2026-12-23): Builder's story note — when tests are added to claims, state that sayings are not tested word for word (Ordagrant vs Testbart, FR-TST-05).
 - Decision (2026-12-23): FR-CNT-08 ("spread everywhere, yet not true") sits here as story 5, since it needs verdicts.
 - Decision (2026-12-23): Story 3 (corrections) does not wait on the site; corrections arrive by email.
+- Decision (2027-01-01): stories 8 and 9 test the scheduled February and March sayings, February first, as story 7 did January.
 - Open question: OQ-05 — which handful of sayings get our own statistical tests; story 4 opens with a proposal the builder chooses from. Owner: the builder.

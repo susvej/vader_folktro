@@ -77,3 +77,29 @@ after = [4]
 hitl = true
 risk = "high"
 refine = true
+
+[[entry]]
+id = 8
+type = "story"
+title = "The testable February sayings are tested on historical series"
+description = "The scheduled February sayings are sorted into testable or not, and the testable ones are tested as in 4.7 and explained in plain Swedish."
+verify = "A tested February saying page shows OM and DÅ in plain Swedish, counts per group, today's verdict and the historical one directly under it."
+covers = ["FR-TST-05", "FR-TST-07", "FR-TST-09", "NFR-RIG-01", "NFR-LIC-02"]
+invariants = ["INV-1", "INV-2"]
+after = [7]
+hitl = true
+risk = "high"
+refine = true
+
+[[entry]]
+id = 9
+type = "story"
+title = "The testable March sayings are tested on historical series"
+description = "The scheduled March sayings are sorted into testable or not, and the testable ones are tested as in 4.7 and explained in plain Swedish."
+verify = "A tested March saying page shows OM and DÅ in plain Swedish, counts per group, today's verdict and the historical one directly under it."
+covers = ["FR-TST-05", "FR-TST-07", "FR-TST-09", "NFR-RIG-01", "NFR-LIC-02"]
+invariants = ["INV-1", "INV-2"]
+after = [8]
+hitl = true
+risk = "high"
+refine = true
