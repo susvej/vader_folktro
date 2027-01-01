@@ -402,3 +402,93 @@
 
 [jan-29.sides]
 "vat" = "Efter en ovanligt regnig januari blev sommaren ovanligt torr {with}, annars {without}."
+
+[februari-mars]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "februari är varmare än normalt"
+"if_then" = "mars samma år kallare än normalt"
+"proxy" = "Ordspråket talar om frostnätter när våren kommer. Vi prövar om mars blir kall."
+"why" = "<strong>Varmare</strong> eller <strong>kallare än normalt</strong> betyder jämfört med genomsnittet för de 30 åren omkring."
+"if_column" = "OM: februari"
+"with_sign" = "Varmare än normalt"
+"without_sign" = "Inte varmare än normalt"
+"mean_column" = "DÅ: temperatur i mars, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med kallare mars än normalt"
+"today" = "stammer-inte"
+"today_summary" = "Det gick tvärtom: efter en mild februari blev mars mer sällan kall. Eftersom vi har prövat flera ordspråk kan så stor skillnad ändå uppstå av en slump."
+"history" = "stammer-inte"
+"history_summary" = "Det gick tydligt tvärtom: efter en mild februari blev mars mycket mer sällan kall, och det är knappast en slump."
+"method" = ["Först räknade vi ut medeltemperaturen för februari: var den högre än normalt?", "Sedan räknade vi ut medeltemperaturen för mars samma år."]
+
+[februari-mars.sides]
+"stockholm" = "I Stockholm blev mars kallare än normalt {with} efter en mild februari, annars {without}."
+"mars-maj" = "Efter en mild februari blev hela våren (mars–maj) kallare än normalt {with}, annars {without}."
+
+[sjusovare]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "det regnar på sjusovaredagen den 27 juli"
+"if_then" = "det fler regndagar än normalt de följande sju veckorna"
+"why" = "En regndag är ett dygn med minst 0,1 mm regn. <strong>Fler än normalt</strong> betyder fler än genomsnittet för de 30 åren omkring. De sju veckorna är 28 juli–14 september."
+"if_column" = "OM: vädret 27 juli"
+"with_sign" = "Regn"
+"without_sign" = "Uppehåll"
+"mean_column" = "DÅ: regndagar 28 juli–14 september, medel"
+"measure" = "days"
+"count_column" = "DÅ: år med fler regndagar än normalt"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter regn på sjusovaredagen kom det oftare fler regndagar än normalt, men åren är få och skillnaden kan vara en slump."
+"history" = "stammer"
+"history_summary" = "Efter regn på sjusovaredagen kom det klart oftare fler regndagar än normalt, och det är knappast en slump. Mäter man regnmängden i stället för antalet regndagar är sambandet däremot inte säkert."
+"method" = ["Först tittade vi på den 27 juli: regnade det?", "Sedan räknade vi regndagarna från 28 juli till 14 september samma år."]
+
+[sjusovare.sides]
+"juliansk" = "Efter regn på det datumet kom det fler regndagar än normalt {with}, annars {without}."
+"mangd" = "Efter regn den 27 juli kom det mer regn än normalt {with}, annars {without}."
+
+[anders]
+"place" = "Uppsala"
+"place_history" = "Uppsala"
+"if" = "Andersdagen (30 november) är kallare än normalt"
+"if_then" = "julen samma år mildare än normalt"
+"proxy" = "Vi mäter inte slask, bara temperaturen 24–26 december."
+"why" = "<strong>Kallare</strong> eller <strong>mildare än normalt</strong> betyder jämfört med genomsnittet för de 30 åren omkring."
+"if_column" = "OM: den 30 november"
+"with_sign" = "Kallare än normalt"
+"without_sign" = "Inte kallare än normalt"
+"mean_column" = "DÅ: temperatur 24–26 december, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med mildare jul än normalt"
+"today" = "stammer-inte"
+"today_summary" = "Efter en kall Andersdag blev julen inte oftare mild, snarare tvärtom. Skillnaden kan vara en slump, men det samband ordspråket lovar syns inte."
+"history" = "stammer-inte"
+"history_summary" = "Det gick tvärtom: efter en kall Andersdag blev julen mer sällan mild, och det är knappast en slump. Med gamla kalenderns datum syns däremot inget säkert samband."
+"method" = ["Först tittade vi på temperaturen den 30 november: var den lägre än normalt?", "Sedan räknade vi ut medeltemperaturen för 24–26 december samma år."]
+
+[anders.sides]
+"stockholm" = "I Stockholm blev julen mildare än normalt {with} efter en kall Andersdag, annars {without}."
+"juliansk" = "Efter en kall dag på det datumet blev julen mildare än normalt {with}, annars {without}."
+
+[kall-vinter]
+"place" = "Uppsala"
+"place_history" = "Potsdam"
+"if" = "vintern (december–februari) är kallare än normalt"
+"if_then" = "sommaren efter (juni–augusti) varmare än normalt"
+"proxy" = "Ordspråket är tyskt, så för äldre tid mäter vi i Potsdam."
+"why" = "<strong>Kallare</strong> eller <strong>varmare än normalt</strong> betyder jämfört med genomsnittet för de 30 åren omkring."
+"if_column" = "OM: vintern december–februari"
+"with_sign" = "Kallare än normalt"
+"without_sign" = "Inte kallare än normalt"
+"mean_column" = "DÅ: temperatur juni–augusti, medel"
+"measure" = "deg"
+"count_column" = "DÅ: år med varmare sommar än normalt"
+"today" = "kan-ej-avgoras"
+"today_summary" = "Efter en kall vinter blev sommaren lite oftare varm, men åren är få och skillnaden kan vara en slump."
+"history" = "stammer-inte"
+"history_summary" = "I Potsdam blev sommaren inte oftare varm efter en kall vinter, snarare tvärtom."
+"method" = ["Först räknade vi ut medeltemperaturen för december, januari och februari: var den lägre än normalt?", "Sedan räknade vi ut medeltemperaturen för juni, juli och augusti efter den vintern."]
+
+[kall-vinter.sides]
+"stockholm" = "I Stockholm blev sommaren varmare än normalt {with} efter en kall vinter, annars {without}."

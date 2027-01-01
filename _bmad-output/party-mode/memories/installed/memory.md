@@ -1,0 +1,6 @@
+- (moment) Story 3.5: Sofia called 'evening red + morning gray' its own rule; Sally said any grandmother knows it's the same saying as red-sky-at-night. Susanne sided with Sally.
+- (outcome) Story 3.5: Susanne settled the wolf-in-the-fold fight (Sally+Mary: image; Winston: rule) with 'sayings in multiple motifs rather than force differences'. Winston uneasy that 'motif' now means both rule and image.
+- (callback) Amelia tried to dodge a schema change with a 'Bildspråk:' label prefix; John mocked it, and Susanne overruled the 'no new ontology terms' line outright. Winston gets his type field on everybody's wolf.
+- (moment) Candlemas ticket 3.6: John, of all people, wrote the winning translation ('får bonden ta tjänst som dräng'); Winston annoyed. Susanne sided with Sofia over Mary on where 'sehr kalt' goes, so Sofia is even again.
+- (outcome) Story 4.7 (2026-12-29): Susanne wants two results per January saying, all years ('historically') and modern period; asked how long a series must be. Mary had raised all-vs-recent; Winston had flagged daily means as a poor stand-in for night frost (day 13).
+- (outcome) Story 4.7: Susanne sided with Mary (foreign saying: history where it was said, then today in Sweden) and with John (today's verdict tops the page; Sally wanted history first).

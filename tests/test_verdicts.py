@@ -44,8 +44,9 @@ def page(site: Path, saying: str) -> str:
 
 def verdicts_block(content: str) -> str:
     """The verdicts of a saying page; for a tested saying from how it was operationalised."""
-    if "<h2>Sätt att operationalisera</h2>" in content:
-        return content[content.index("<h2>Sätt att operationalisera</h2>"):content.index("<h2>Källa</h2>")]
+    for how in ("Så prövade vi ordspråket", "Sätt att operationalisera"):
+        if f"<h2>{how}</h2>" in content:
+            return content[content.index(f"<h2>{how}</h2>"):content.index("<h2>Källa</h2>")]
     start = content.index("<h2>Bedömningar</h2>")
     return content[start:content.index("</section>", start)]
 
@@ -156,7 +157,7 @@ def test_smhi_tested_saying_shows_our_analysis_then_smhi_cited_and_linked(site):
     block = verdicts_block(page(site, ANDERS))
     ours, smhi = block.index("Vår bedömning: Stämmer inte"), block.index("– källa: SMHI")
     assert ours < smhi  # our analysis first
-    assert "<dt>Vår analys</dt>" in block
+    assert "DÅ: år med mildare jul än normalt" in block
     assert ('<a href="https://www.smhi.se/kunskapsbanken/meteorologi/kuriosa-om-vader/anders-slaskar-julen-braskar"'
             ' rel="noreferrer">Anders slaskar, julen braskar</a>') in block
     smhi_part = block[smhi:]
@@ -174,8 +175,12 @@ def test_smhi_tested_saying_shows_our_analysis_then_smhi_cited_and_linked(site):
 @pytest.mark.parametrize("saying", [ANDERS, RED_SKY, "the-sky-is-red-matt-16", "himmelen-ar-rod-matt-16"])
 def test_tested_saying_shows_ordagrant_testbart_and_not_word_for_word(site, saying):
     block = verdicts_block(page(site, saying))
-    assert NOT_WORD_FOR_WORD in block
-    assert "<dt>Ordagrant</dt><dd>" in block and "<dt>Testbart</dt><dd>" in block
+    if "<h2>Så prövade vi ordspråket</h2>" in block:  # a test of our own, in plain words
+        assert "Ordspråk prövas inte ord för ord." in block
+        assert "Ordspråket säger:" in block and "Det vi kunde pröva:" in block
+    else:
+        assert NOT_WORD_FOR_WORD in block
+        assert "<dt>Ordagrant</dt><dd>" in block and "<dt>Testbart</dt><dd>" in block
 
 
 def test_our_verdict_shows_that_no_person_has_reviewed_it(site):

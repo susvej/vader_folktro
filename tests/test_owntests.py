@@ -179,7 +179,7 @@ def test_a_test_page_shows_claim_method_result_data_and_script(real_graph):
     january = [t["id"] for t in tomllib.loads(o.JANUARY_DEFINITIONS.read_text(encoding="utf-8"))["test"]]
     assert sorted(site.tested()) == sorted(["anders", "februari-mars", "kall-vinter", "sjusovare", *january])
     html = site.test_page("sjusovare")
-    for part in ("Ordagrant", "Testbart", "Metod", "Holms metod", "95 % intervall", "4 test", "1836–2025",
+    for part in ("Ordspråket säger", "Det vi kunde pröva", "Metod", "Holms metod", "95 % intervall", "1836–2025",
                  "version 2026-12-24", 'href="/data/derived/own-tests/sjusovare.csv"', "/blob/",
                  "Regnmängd i stället för antal regndagar"):
         assert part in html, part
@@ -266,11 +266,9 @@ def test_a_story_resting_on_our_test_alone_has_no_empty_source_list(real_graph):
     assert 'href="/test/februari-mars"' in block and "Källor till bedömningen" not in block
 
 
-def test_every_january_test_has_plain_wording_for_each_of_its_variants(real_graph):
+def test_every_test_has_plain_wording_for_each_of_its_variants(real_graph):
     site = Site(real_graph, Config(real_graph.base, "x@example.org"), GRAPH_DIR)
     for test, (_, verdict, saying) in site.tested().items():
-        if not test.startswith("jan-"):
-            continue
         assert site.wording(verdict), test
         page = site.saying_page(saying)  # a variant without a sentence raises KeyError
         assert "Så prövade vi ordspråket" in page and "procentenheter" not in page.split("<h2>Källa</h2>")[0], test

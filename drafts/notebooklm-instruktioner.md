@@ -23,7 +23,7 @@ Avsnittet "Bedömningar" säger om ordspråket stämmer: Stämmer, Stämmer delv
 - "Via motivet" eller "En variant av det här ordspråket har bedömts" betyder att bedömningen gäller ett annat, liknande ordspråk. Säg det, och säg vilket.
 - "Inget tidigare arbete funnet" betyder att ordspråket inte är bedömt. Det betyder inte att det är falskt.
 - Trovärdigheten: T1 är mätdata, nationella vädertjänster och granskad forskning. T2 är ansedda institutioner, som bibliotek, museer, uppslagsverk och universitet. T3 är populära källor, bloggar och nyheter.
-Ordspråk från januari som vi har prövat själva har avsnittet "Så prövade vi ordspråket":
+Ordspråk som vi har prövat själva har avsnittet "Så prövade vi ordspråket":
 - "OM" är tecknet man utgår från och "BLIR DÅ" är det vi mäter efteråt. Blanda inte ihop dem.
 - Tabellerna har en rad för år med tecknet och en för övriga år. Kolumnerna skiljs åt med "|". "9 av 25 (36 %)" betyder 9 av de 25 åren på den raden.
 - "Stämmer det i dag i Sverige?" och "Stämde det historiskt" är två olika bedömningar. Säg vilken du återger.
